@@ -2,4208 +2,654 @@
 
 <h2>Daftar Bab Buku 14</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Bangun Ruang Sisi Datar" menguraikan rangkaian bab berikut: kubus dan unsur-unsurnya; balok dan perbandingan sisinya; prisma tegak bersegi tiga; prisma miring dan jaring-jaringnya; limas beraturan; limas terpancung; jaring-jaring bangun sisi datar; diagonal sisi dan diagonal ruang — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 04. Geometri Ruang yang sama — Buku 15 ("Bangun Ruang Sisi Lengkung"); Buku 16 ("Luas Permukaan dan Volume") — membahas pokoknya masing-masing dan tidak diulang di sini. Sisanya sengaja tidak dimasukkan ke dalam buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku &quot;Bangun Ruang Sisi Datar&quot; (Bidang Matematika, Cabang Geometri, Rumpun 04. Geometri Ruang) membahas struktur, unsur, hubungan metrik, proyeksi, irisan, simetri, jaring-jaring, serta konstruksi model polihedra datar dalam 18 bab: kubus dan unsur-unsurnya; balok dan perbandingan sisinya; prisma tegak segitiga; prisma miring dan jaring-jaringnya; limas beraturan; limas terpancung; jaring-jaring bangun sisi datar; diagonal sisi dan diagonal ruang; sudut antara rusuk dan bidang; proyeksi titik pada bidang; irisan bidang datar pada kubus; menggambar ruang dengan garis bantu; simetri bangun ruang sisi datar; gabungan dua bangun sisi datar; bangun sisi datar pada kemasan; model kawat dan model kertas; kajian kasus dus kemasan; serta proyek mini replika bangunan. Buku tetangga dalam rumpun yang sama, yaitu Buku 15 (&quot;Bangun Ruang Sisi Lengkung&quot;) untuk tabung, kerucut, dan bola serta Buku 16 (&quot;Luas Permukaan dan Volume&quot;) untuk kajian komprehensif luas permukaan dan volume berbagai bangun ruang, tidak diulang di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Kubus dan unsur-unsurnya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui enam sisi persegi; Dua belas rusuk; Delapan titik sudut; Diagonal sisi dan ruang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kubus dan unsur-unsurnya sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Enam sisi persegi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam sisi persegi secara tepat dalam rangkaian kubus dan unsur-unsurnya. Pada akhir subbab, pembaca sanggup membedakan enam sisi persegi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kubus dan unsur-unsurnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok enam sisi persegi dalam kubus dan unsur-unsurnya</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam sisi persegi sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — enam sisi persegi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kubus dan unsur-unsurnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam sisi persegi diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam sisi persegi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam sisi persegi dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada enam sisi persegi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam sisi persegi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam sisi persegi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kubus dan unsur-unsurnya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Dua belas rusuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enam sisi persegi meletakkan bekal bagi seluruh rangkaian kubus dan unsur-unsurnya. Ke depan, hasilnya diteruskan ke "Dua belas rusuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam sisi persegi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada enam sisi persegi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kubus dan unsur-unsurnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Dua belas rusuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua belas rusuk secara tepat dalam rangkaian kubus dan unsur-unsurnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua belas rusuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua belas rusuk dalam kubus dan unsur-unsurnya</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dua belas rusuk sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (dua belas rusuk) diurai lebih dulu, sebab kekeliruan pada kubus dan unsur-unsurnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dua belas rusuk diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dua belas rusuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dua belas rusuk dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada dua belas rusuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dua belas rusuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dua belas rusuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kubus dan unsur-unsurnya. Ruang subbab sebelumnya ("Enam sisi persegi") dan subbab berikutnya ("Delapan titik sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Enam sisi persegi" sebagai bekal masuk; tanpa bekal itu, dua belas rusuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Delapan titik sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dua belas rusuk sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dua belas rusuk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kubus dan unsur-unsurnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Delapan titik sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan delapan titik sudut secara tepat dalam rangkaian kubus dan unsur-unsurnya. Pada akhir subbab, pembaca sanggup membedakan delapan titik sudut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kubus dan unsur-unsurnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok delapan titik sudut dalam kubus dan unsur-unsurnya</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah delapan titik sudut, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (delapan titik sudut) diurai lebih dulu, sebab kekeliruan pada kubus dan unsur-unsurnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks delapan titik sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada delapan titik sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kubus dan unsur-unsurnya yang memuat delapan titik sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada delapan titik sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada delapan titik sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada delapan titik sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kubus dan unsur-unsurnya. Ruang subbab sebelumnya ("Dua belas rusuk") dan subbab berikutnya ("Diagonal sisi dan ruang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua belas rusuk" sebagai bekal masuk; tanpa bekal itu, delapan titik sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagonal sisi dan ruang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Diagonal sisi dan ruang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagonal sisi dan ruang secara tepat dalam rangkaian kubus dan unsur-unsurnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagonal sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok diagonal sisi dalam kubus dan unsur-unsurnya</li>
-    <li>Pokok ruang pada subbab ini</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagonal sisi dan ruang dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (diagonal sisi; ruang) diurai lebih dulu, sebab kekeliruan pada kubus dan unsur-unsurnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagonal sisi dan ruang bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagonal sisi dan ruang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kubus dan unsur-unsurnya diambil kasus yang memuat diagonal sisi, lalu diagonal sisi dan ruang dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagonal sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagonal sisi dan ruang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kubus dan unsur-unsurnya. Ruang subbab sebelumnya ("Delapan titik sudut") dan subbab berikutnya ("Panjang rusuk yang sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Delapan titik sudut" sebagai bekal masuk; tanpa bekal itu, diagonal sisi dan ruang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Panjang rusuk yang sama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kubus dan unsur-unsurnya dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada diagonal sisi dan ruang, kekeliruan khas pembaca adalah tertukar antara diagonal sisi dan ruang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Panjang rusuk yang sama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang rusuk yang sama secara tepat dalam rangkaian kubus dan unsur-unsurnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok panjang rusuk yang sama tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panjang rusuk yang sama dalam kubus dan unsur-unsurnya</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah panjang rusuk yang sama, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (panjang rusuk yang sama) diurai lebih dulu, sebab kekeliruan pada kubus dan unsur-unsurnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks panjang rusuk yang sama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada panjang rusuk yang sama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kubus dan unsur-unsurnya yang memuat panjang rusuk yang sama: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada panjang rusuk yang sama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada panjang rusuk yang sama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada panjang rusuk yang sama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kubus dan unsur-unsurnya. Ruang subbab sebelumnya ("Diagonal sisi dan ruang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagonal sisi dan ruang" sebagai bekal masuk; tanpa bekal itu, panjang rusuk yang sama kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kubus dan unsur-unsurnya untuk dipakai pada bab berikutnya, "Balok dan perbandingan sisinya". Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada panjang rusuk yang sama ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memetakan seluruh unsur pembentuk kubus (6 sisi persegi kongruen, 12 rusuk sama panjang, 8 titik sudut siku-siku) beserta relasi diagonal dasarnya, tanpa masuk ke perhitungan volume total yang dibahas pada Buku 16.</p>
+<details>
+<summary><h3>A. Enam sisi persegi</h3></summary>
+<p><strong>Catatan:</strong> enam bidang sisi persegi kongruen pada kubus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi pasangan sisi berhadapan dan sisi bersebelahan pada kubus serta memeriksa kekongruenan keenam bidang perseginya.</p><h4>Poin bahasan</h4><ul><li>enam bidang sisi persegi kongruen pada kubus</li><li>Unsur polihedron (sisi, rusuk, sudut), kekongruenan, dan sifat metrik.</li></ul><h4>Definisi &amp; notasi</h4><p>Kubus ABCD.EFGH dibatasi oleh enam sisi (faces, F = 6) berbentuk persegi kongruen dengan panjang sisi s. Pasangan sisi sejajar berhadapan meliputi ABCD dengan EFGH, ABFE dengan DCGH, serta ADHE dengan BCGF.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas satu bidang sisi persegi dengan L_sisi = s^2.</li><li>Verifikasi sudut antar-rusuk pada tiap sisi sebesar 90 derajat.</li><li>Kelompokkan tiga pasang sisi sejajar yang tidak berpotongan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kubus ABCD.EFGH memiliki panjang rusuk s = 7 cm. Luas satu sisi persegi ABCD adalah 7^2 = 49 cm^2, dan total enam sisi membentuk himpunan {ABCD, EFGH, ABFE, DCGH, ADHE, BCGF} yang masing-masing berluas 49 cm^2.</p><p><strong>Latihan Mandiri:</strong> Diketahui kubus PQRS.TUVW dengan luas satu sisi PQRS sebesar 64 cm^2. Tentukan panjang rusuk s dan sebutkan sisi yang sejajar dengan PQTU. Kunci: s = 8 cm; sisi sejajar PQTU adalah SRVW.</p><h4>Batas Cakupan</h4><p>Hanya membahas identifikasi dan luas satu sisi persegi penyusun kubus; rumus luas permukaan total enam sisi secara sistematis diserahkan ke Buku 16.</p><h4>Keterkaitan</h4><p>Dari: Sifat persegi pada geometri datar; ke: Subbab 1B tentang dua belas rusuk kubus. Sumber: Euclid, Elements Book XI-XII (ratherthanpaper.com/11.d); Alexander & Koeberlein (2020), Cengage.</p><h4>Kesalahan umum</h4><p>Mengira dua sisi yang bertemu di satu rusuk memiliki kedudukan sejajar, padahal keduanya saling tegak lurus membentuk sudut dihedral 90 derajat.</p>
+</details>
+<details>
+<summary><h3>B. Dua belas rusuk</h3></summary>
+<p><strong>Catatan:</strong> dua belas rusuk kubus dan pengelompokan arah sejajarnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah rusuk kubus, mengelompokkan rusuk berdasarkan tiga arah sumbu ruang yang saling tegak lurus, dan menentukan panjang total kerangka rusuk.</p><h4>Poin bahasan</h4><ul><li>dua belas rusuk kubus dan pengelompokan arah sejajarnya</li><li>Hitung F, E, V, verifikasi relasi V - E + F = 2, dan klasifikasi polihedron.</li></ul><h4>Definisi &amp; notasi</h4><p>Rusuk (edge, E) adalah ruas garis perpotongan dua bidang sisi yang bersebelahan. Kubus memiliki E = 12 rusuk sama panjang s yang terbagi menjadi tiga kelompok sejajar (masing-masing 4 rusuk): sejajar AB, sejajar AD, dan sejajar AE.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan panjang satu rusuk s.</li><li>Kelompokkan 4 rusuk mendatar-depan, 4 rusuk mendatar-samping, dan 4 rusuk tegak.</li><li>Hitung panjang seluruh rusuk dengan P_total = 12 * s.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kubus KLMN.OPQR dengan panjang rusuk s = 9 cm, kelompok rusuk tegaknya adalah KO, LP, MQ, dan NR. Panjang total seluruh rusuk adalah 12 * 9 = 108 cm.</p><p><strong>Latihan Mandiri:</strong> Jika jumlah panjang seluruh rusuk sebuah kubus adalah 156 cm, tentukan panjang satu rusuk s dan sebutkan rusuk yang sejajar dengan KL. Kunci: s = 156 / 12 = 13 cm; rusuk sejajar KL adalah NM, OP, dan RQ.</p><h4>Batas Cakupan</h4><p>Dibatasi pada topologi dan panjang total 12 rusuk kubus beraturan; kerangka kawat gabungan beberapa bangun dibahas pada Bab 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1A tentang enam sisi persegi; ke: Subbab 1C tentang delapan titik sudut. Sumber: Euler (1758), V - E + F = 2 (plus.maths.org/eulers-polyhedron-formula); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menghitung rusuk yang sama dua kali saat menelusuri sisi atas dan sisi tegak secara terpisah sehingga memperoleh 16 atau 24 rusuk.</p>
+</details>
+<details>
+<summary><h3>C. Delapan titik sudut</h3></summary>
+<p><strong>Catatan:</strong> delapan titik sudut kubus dan verifikasi rumus Euler V - E + F = 2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan posisi delapan titik sudut kubus, menghitung jumlah sudut siku-siku yang bertemu di tiap titik sudut, serta memverifikasi rumus polihedron Euler.</p><h4>Poin bahasan</h4><ul><li>delapan titik sudut kubus dan verifikasi rumus Euler V - E + F = 2</li><li>Hitung F, E, V, verifikasi relasi V - E + F = 2, dan klasifikasi polihedron.</li></ul><h4>Definisi &amp; notasi</h4><p>Titik sudut (vertex, V) adalah titik temu tiga rusuk yang saling tegak lurus. Kubus memiliki V = 8 titik sudut (A, B, C, D pada alas dan E, F, G, H pada tutup). Pada setiap titik sudut bertemu 3 sisi dan 3 sudut bidang masing-masing 90 derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Data nilai V = 8, E = 12, dan F = 6 pada kubus.</li><li>Substitusikan ke karakteristik Euler chi = V - E + F.</li><li>Hitung jumlah seluruh sudut siku-siku pada permukaan kubus: 8 * 3 = 24 atau 6 * 4 = 24 sudut.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kubus ABCD.EFGH, di titik sudut A bertemu rusuk AB, AD, dan AE yang masing-masing membentuk sudut 90 derajat. Verifikasi Euler menghasilkan V - E + F = 8 - 12 + 6 = 2.</p><p><strong>Latihan Mandiri:</strong> Pada titik sudut G kubus ABCD.EFGH, sebutkan tiga rusuk dan tiga bidang sisi yang bertemu di G, lalu hitung V - E + F jika salah satu sudut kubus dipancung datar membentuk 1 sisi segitiga baru. Kunci: rusuk CG, FG, HG; sisi BCGF, DCGH, EFGH; pemancungan menambah 2 titik sudut (V=10), 3 rusuk (E=15), 1 sisi (F=7), sehingga 10 - 15 + 7 = 2.</p><h4>Batas Cakupan</h4><p>Hanya membahas titik sudut kubus dan verifikasi Euler dasar; pemetaan simetri polihedra lebih luas dibahas pada Bab 13.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1B tentang dua belas rusuk; ke: Subbab 1D tentang diagonal sisi dan ruang. Sumber: Euler (1758), V - E + F = 2 (plus.maths.org/eulers-polyhedron-formula); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira di setiap titik sudut kubus hanya bertemu dua rusuk seperti pada bangun datar persegi.</p>
+</details>
+<details>
+<summary><h3>D. Diagonal sisi dan ruang</h3></summary>
+<p><strong>Catatan:</strong> pengenalan diagonal sisi dan diagonal ruang pada kubus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan diagonal sisi dan diagonal ruang pada kubus berdasarkan letak titik sudut ujungnya serta menghitung panjangnya pada kasus rusuk bilangan bulat.</p><h4>Poin bahasan</h4><ul><li>pengenalan diagonal sisi dan diagonal ruang pada kubus</li><li>Penerapan Teorema Pythagoras ruang untuk diagonal sisi dan diagonal ruang.</li></ul><h4>Definisi &amp; notasi</h4><p>Diagonal sisi (d_s) menghubungkan dua titik sudut berhadapan pada satu bidang sisi (contoh: AC pada alas ABCD), berjumlah 12 buah, dengan rumus d_s = s * sqrt(2). Diagonal ruang (d_r) menghubungkan dua titik sudut berhadapan melalui interior kubus (contoh: AG), berjumlah 4 buah, dengan rumus d_r = s * sqrt(3).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan panjang rusuk s.</li><li>Hitung diagonal sisi dengan d_s = sqrt(s^2 + s^2) = s * sqrt(2).</li><li>Hitung diagonal ruang dari segitiga siku-siku ACG dengan d_r = sqrt(d_s^2 + s^2) = s * sqrt(3).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kubus dengan rusuk s = 6 cm memiliki diagonal sisi AC = 6 * sqrt(2) cm (sekitar 8,49 cm) dan diagonal ruang AG = sqrt((6 * sqrt(2))^2 + 6^2) = sqrt(72 + 36) = sqrt(108) = 6 * sqrt(3) cm.</p><p><strong>Latihan Mandiri:</strong> Hitung panjang diagonal sisi EG dan diagonal ruang BH pada kubus ABCD.EFGH berusuk 10 cm. Kunci: EG = 10 * sqrt(2) cm; BH = 10 * sqrt(3) cm.</p><h4>Batas Cakupan</h4><p>Pengenalan konsep awal pada kubus saja; perluasan lengkap diagonal pada balok dan aplikasi ruang kelas dibahas pada Bab 8.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1C tentang delapan titik sudut; ke: Subbab 1E tentang sifat panjang rusuk yang sama. Sumber: Alexander & Koeberlein (2020), Pythagoras 3D; Kemendikbudristek (2022), Diagonal Ruang.</p><h4>Kesalahan umum</h4><p>Menyamakan jumlah diagonal ruang kubus dengan diagonal sisinya atau menulis d_r = 2 * s.</p>
+</details>
+<details>
+<summary><h3>E. Panjang rusuk yang sama</h3></summary>
+<p><strong>Catatan:</strong> implikasi kesamaan panjang dua belas rusuk kubus terhadap kesebangunan dan penskalaan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan sifat keseragaman panjang rusuk kubus untuk menentukan rasio diagonal, luas sisi, serta perubahan ukuran saat rusuk diperbesar atau diperkecil.</p><h4>Poin bahasan</h4><ul><li>implikasi kesamaan panjang dua belas rusuk kubus terhadap kesebangunan dan penskalaan</li><li>Unsur polihedron (sisi, rusuk, sudut), kekongruenan, dan sifat metrik.</li></ul><h4>Definisi &amp; notasi</h4><p>Karena seluruh 12 rusuk bernilai sama s, kubus ditentukan secara tunggal oleh satu parameter s. Jika rusuk diperbesar dengan faktor skala k > 0 (s' = k * s), maka semua panjang linier (rusuk, diagonal sisi, diagonal ruang) ikut dikalikan k, sedangkan luas tiap sisi dikalikan k^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi faktor skala k = s_baru / s_lama.</li><li>Kalikan panjang linier dengan k.</li><li>Kalikan luas sisi atau bidang diagonal dengan k^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kubus P berusuk 4 cm dan kubus Q berusuk 12 cm (faktor skala k = 3). Diagonal ruang Q adalah 3 kali diagonal ruang P, yakni 12 * sqrt(3) cm berbanding 4 * sqrt(3) cm, dan luas satu sisi Q adalah 3^2 = 9 kali luas sisi P (144 cm^2 berbanding 16 cm^2).</p><p><strong>Latihan Mandiri:</strong> Sebuah kubus memiliki luas satu sisi 25 cm^2. Jika panjang rusuknya diperbesar 2 kali lipat, tentukan panjang total ke-12 rusuk kubus baru tersebut. Kunci: s_lama = 5 cm, s_baru = 10 cm, total rusuk = 12 * 10 = 120 cm.</p><h4>Batas Cakupan</h4><p>Berfokus pada penskalaan rusuk dan dimensi linier-luas sisi kubus; perbandingan tiga dimensi tak sama dibahas di Bab 2.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1D tentang diagonal sisi dan ruang; ke: Bab 2 tentang balok dan perbandingan sisinya. Sumber: Euclid, Elements Book XI-XII (ratherthanpaper.com/11.d); Alexander & Koeberlein (2020), Cengage.</p><h4>Kesalahan umum</h4><p>Mengalikan luas sisi dengan k saja bukan k^2 ketika rusuk kubus diperbesar k kali.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Balok dan perbandingan sisinya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui tiga pasang sisi sejajar; Panjang lebar dan tinggi; Balok dari kubus yang direntang; Contoh kardus sepatu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan balok dan perbandingan sisinya sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tiga pasang sisi sejajar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga pasang sisi sejajar secara tepat dalam rangkaian balok dan perbandingan sisinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tiga pasang sisi sejajar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tiga pasang sisi sejajar dalam balok dan perbandingan sisinya</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tiga pasang sisi sejajar, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — tiga pasang sisi sejajar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam balok dan perbandingan sisinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tiga pasang sisi sejajar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tiga pasang sisi sejajar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang balok dan perbandingan sisinya yang memuat tiga pasang sisi sejajar: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada tiga pasang sisi sejajar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tiga pasang sisi sejajar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tiga pasang sisi sejajar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini balok dan perbandingan sisinya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Panjang lebar dan tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tiga pasang sisi sejajar meletakkan bekal bagi seluruh rangkaian balok dan perbandingan sisinya. Ke depan, hasilnya diteruskan ke "Panjang lebar dan tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Panjang lebar dan tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang lebar dan tinggi secara tepat dalam rangkaian balok dan perbandingan sisinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai panjang lebar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panjang lebar dalam balok dan perbandingan sisinya</li>
-    <li>Pokok tinggi pada subbab ini</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah panjang lebar dan tinggi, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (panjang lebar; tinggi) diurai lebih dulu, sebab kekeliruan pada balok dan perbandingan sisinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks panjang lebar dan tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada panjang lebar dan tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang balok dan perbandingan sisinya yang memuat panjang lebar: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada panjang lebar dan tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada panjang lebar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada panjang lebar dan tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam balok dan perbandingan sisinya. Ruang subbab sebelumnya ("Tiga pasang sisi sejajar") dan subbab berikutnya ("Balok dari kubus yang direntang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga pasang sisi sejajar" sebagai bekal masuk; tanpa bekal itu, panjang lebar dan tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Balok dari kubus yang direntang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada panjang lebar dan tinggi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat berpenyiku 90 derajat dan berpelurus 180 derajat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Balok dari kubus yang direntang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan balok dari kubus yang direntang secara tepat dalam rangkaian balok dan perbandingan sisinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai balok dari kubus yang direntang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok balok dari kubus yang direntang dalam balok dan perbandingan sisinya</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti balok dari kubus yang direntang sebagaimana dirumuskan pakem cabang Geometri: fraktal Sierpinski dan Koch serta isometri determinan. Istilah penyusunnya — balok dari kubus yang direntang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam balok dan perbandingan sisinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur balok dari kubus yang direntang diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi balok dari kubus yang direntang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus balok dari kubus yang direntang dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada balok dari kubus yang direntang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data balok dari kubus yang direntang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang balok dari kubus yang direntang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam balok dan perbandingan sisinya. Ruang subbab sebelumnya ("Panjang lebar dan tinggi") dan subbab berikutnya ("Contoh kardus sepatu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang lebar dan tinggi" sebagai bekal masuk; tanpa bekal itu, balok dari kubus yang direntang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kardus sepatu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil balok dari kubus yang direntang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada balok dari kubus yang direntang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam balok dan perbandingan sisinya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh kardus sepatu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kardus sepatu secara tepat dalam rangkaian balok dan perbandingan sisinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kardus sepatu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kardus sepatu dalam balok dan perbandingan sisinya</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kardus sepatu sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — contoh kardus sepatu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam balok dan perbandingan sisinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kardus sepatu diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kardus sepatu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kardus sepatu dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada contoh kardus sepatu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kardus sepatu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kardus sepatu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam balok dan perbandingan sisinya. Ruang subbab sebelumnya ("Balok dari kubus yang direntang") dan subbab berikutnya ("Contoh balok memanjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Balok dari kubus yang direntang" sebagai bekal masuk; tanpa bekal itu, contoh kardus sepatu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh balok memanjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kardus sepatu sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh balok memanjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh balok memanjang secara tepat dalam rangkaian balok dan perbandingan sisinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh balok memanjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh balok memanjang dalam balok dan perbandingan sisinya</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh balok memanjang sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh balok memanjang) diurai lebih dulu, sebab kekeliruan pada balok dan perbandingan sisinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh balok memanjang diringkas oleh pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh balok memanjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh balok memanjang dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada contoh balok memanjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh balok memanjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh balok memanjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam balok dan perbandingan sisinya. Ruang subbab sebelumnya ("Contoh kardus sepatu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kardus sepatu" sebagai bekal masuk; tanpa bekal itu, contoh balok memanjang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal balok dan perbandingan sisinya untuk dipakai pada bab berikutnya, "Prisma tegak bersegi tiga". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh balok memanjang sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengkaji struktur balok (prisma siku-siku dengan tiga parameter p, l, t), pengelompokan pasangan sisi sejajar, rasio dimensi, serta contoh terapan kardus dan balok memanjang.</p>
+<details>
+<summary><h3>A. Tiga pasang sisi sejajar</h3></summary>
+<p><strong>Catatan:</strong> tiga pasang bidang sisi persegi panjang yang sejajar dan kongruen pada balok.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan enam sisi balok menjadi tiga pasang sisi berhadapan yang kongruen dan menghitung luas masing-masing pasangan.</p><h4>Poin bahasan</h4><ul><li>tiga pasang bidang sisi persegi panjang yang sejajar dan kongruen pada balok</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Balok ABCD.EFGH memiliki 6 sisi berbentuk persegi panjang yang terdiri atas 3 pasang kongruen dan sejajar: alas-tutup (ABCD = EFGH berluas p * l), depan-belakang (ABFE = DCGH berluas p * t), serta kiri-kanan (ADHE = BCGF berluas l * t).</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi rusuk panjang p, lebar l, dan tinggi t.</li><li>Hitung luas tiap pasang sisi: L_1 = p * l, L_2 = p * t, L_3 = l * t.</li><li>Pastikan dua sisi dalam satu pasangan tidak memiliki rusuk persekutuan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada balok berukuran p = 12 cm, l = 5 cm, t = 4 cm, pasangan sisi alas-tutup masing-masing berluas 12 * 5 = 60 cm^2, depan-belakang 12 * 4 = 48 cm^2, dan kiri-kanan 5 * 4 = 20 cm^2.</p><p><strong>Latihan Mandiri:</strong> Diketahui luas sisi alas balok 40 cm^2, sisi depan 32 cm^2, dan sisi samping kanan 20 cm^2. Tentukan ukuran p, l, dan t balok tersebut. Kunci: p * l = 40, p * t = 32, l * t = 20 menghasilkan p = 8 cm, l = 5 cm, t = 4 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada identifikasi dan luas masing-masing pasangan sisi balok; jaring-jaring balok lengkap dibahas di Bab 7.</p><h4>Keterkaitan</h4><p>Dari: Bab 1 tentang sisi persegi kubus; ke: Subbab 2B tentang panjang, lebar, dan tinggi. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Menganggap seluruh 6 sisi balok memiliki luas yang sama seperti pada kubus.</p>
+</details>
+<details>
+<summary><h3>B. Panjang lebar dan tinggi</h3></summary>
+<p><strong>Catatan:</strong> hubungan tiga dimensi p, l, t dan total panjang rusuk balok.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan kelompok rusuk p, l, t pada balok serta menghitung panjang total ke-12 rusuknya dari nilai atau rasio ketiga dimensi.</p><h4>Poin bahasan</h4><ul><li>hubungan tiga dimensi p, l, t dan total panjang rusuk balok</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Sebuah balok memiliki 4 rusuk panjang (p), 4 rusuk lebar (l), dan 4 rusuk tinggi (t). Panjang total kerangka rusuk balok dirumuskan sebagai K_rusuk = 4 * (p + l + t).</p><h4>Rumus &amp; prosedur</h4><ol><li>Kelompokkan 4 rusuk yang sejajar untuk p, 4 untuk l, dan 4 untuk t.</li><li>Jumlahkan satu wakil dari tiap kelompok: p + l + t.</li><li>Kalikan dengan 4 untuk memperoleh total panjang seluruh rusuk.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah balok memiliki rasio p : l : t = 5 : 3 : 2 dan total panjang seluruh rusuk 120 cm. Karena 4 * (5x + 3x + 2x) = 40x = 120, diperoleh x = 3 cm, sehingga p = 15 cm, l = 9 cm, dan t = 6 cm.</p><p><strong>Latihan Mandiri:</strong> Panjang total rusuk sebuah balok adalah 96 cm dengan p = 11 cm dan l = 7 cm. Hitunglah tinggi t balok tersebut. Kunci: 4 * (11 + 7 + t) = 96 -> 18 + t = 24 -> t = 6 cm.</p><h4>Batas Cakupan</h4><p>Dibatasi pada relasi linier rusuk p, l, t dan rasionya; tidak membahas optimasi volume balok.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2A tentang tiga pasang sisi sejajar; ke: Subbab 2C tentang transformasi kubus menjadi balok. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Mengalikan (p + l + t) dengan 2 atau 6 alih-alih 4 saat menghitung panjang total rusuk balok.</p>
+</details>
+<details>
+<summary><h3>C. Balok dari kubus yang direntang</h3></summary>
+<p><strong>Catatan:</strong> kubus sebagai kasus khusus balok ketika p = l = t dan efek perentangan satu sumbu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan kedudukan kubus sebagai subkelas balok serta menghitung perubahan luas sisi dan total rusuk ketika satu dimensi kubus direntang.</p><h4>Poin bahasan</h4><ul><li>kubus sebagai kasus khusus balok ketika p = l = t dan efek perentangan satu sumbu</li><li>Unsur polihedron (sisi, rusuk, sudut), kekongruenan, dan sifat metrik.</li></ul><h4>Definisi &amp; notasi</h4><p>Secara taksonomi geometri, kubus adalah balok berdimensi p = l = t = s. Jika kubus direntang sepanjang satu sumbu dengan faktor k > 1 (misal p' = k * s, l' = s, t' = s), terbentuk balok persegi (square prism) dengan dua sisi persegi s x s dan empat sisi persegi panjang (k * s) x s.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan kubus awal berusuk s.</li><li>Ubah satu dimensi menjadi p' = k * s sambil mempertahankan l' = t' = s.</li><li>Hitung total rusuk baru: 4 * (k * s + 2 * s) = 4 * s * (k + 2).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kubus berusuk s = 5 cm (total rusuk 60 cm) direntang memanjang 3 kali pada sumbu panjang (p' = 15 cm, l' = 5 cm, t' = 5 cm). Total rusuk baru menjadi 4 * (15 + 5 + 5) = 100 cm, dengan 2 sisi persegi 25 cm^2 dan 4 sisi persegi panjang 75 cm^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah kubus berusuk 6 cm direntang tingginya menjadi 2,5 kali lipat. Berapa selisih total panjang rusuk balok baru terhadap kubus awal? Kunci: t' = 15 cm, total rusuk baru = 4 * (6 + 6 + 15) = 108 cm; awal = 72 cm; selisih = 36 cm.</p><h4>Batas Cakupan</h4><p>Hanya membahas perentangan pada satu sumbu utama tanpa deformasi miring (shear); balok miring tidak masuk bagian ini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2B tentang p, l, t; ke: Subbab 2D tentang contoh kardus sepatu. Sumber: Euclid, Elements Book XI-XII (ratherthanpaper.com/11.d); Alexander & Koeberlein (2020), Cengage.</p><h4>Kesalahan umum</h4><p>Mengira perentangan satu dimensi dengan faktor k membuat seluruh rusuk memanjang k kali.</p>
+</details>
+<details>
+<summary><h3>D. Contoh kardus sepatu</h3></summary>
+<p><strong>Catatan:</strong> pemodelan kardus sepatu sebagai balok nyata lengkap dengan identifikasi sisi dan ukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memodelkan objek kemasan sehari-hari seperti kardus sepatu ke dalam parameter p, l, t serta menghitung panjang tali pengikat silang minimal.</p><h4>Poin bahasan</h4><ul><li>pemodelan kardus sepatu sebagai balok nyata lengkap dengan identifikasi sisi dan ukuran</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Kardus sepatu standar dimodelkan sebagai balok dengan alas p x l dan tinggi t. Pengikatan tali silang satu putaran penuh melingkari keliling p-t dan keliling l-t membutuhkan panjang tali T = 2*(p + t) + 2*(l + t) = 2*p + 2*l + 4*t (di luar simpul).</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur dimensi panjang p, lebar l, dan tinggi t kardus.</li><li>Hitung keliling vertikal memanjang 2 * (p + t) dan keliling vertikal melintang 2 * (l + t).</li><li>Jumlahkan keduanya dan tambahkan panjang cadangan simpul bila disyaratkan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kardus sepatu berukuran p = 32 cm, l = 20 cm, t = 12 cm. Panjang tali untuk mengikat menyilang satu putaran penuh (tanpa simpul) adalah 2*(32 + 12) + 2*(20 + 12) = 88 + 64 = 152 cm.</p><p><strong>Latihan Mandiri:</strong> Kardus paket berukuran p = 30 cm, l = 25 cm, t = 15 cm diikat pita menyilang dengan cadangan simpul 18 cm. Hitung total pita yang diperlukan. Kunci: 2*(30+15) + 2*(25+15) + 18 = 90 + 80 + 18 = 188 cm.</p><h4>Batas Cakupan</h4><p>Berfokus pada pemodelan dimensi balok dan pengikatan tali pada kardus tertutup; perhitungan luas karton kemasan dibahas pada Bab 15 dan 17.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2C tentang balok persegi; ke: Subbab 2E tentang balok memanjang. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Hanya menghitung 2 * (p + l) dan melupakan 4 * t pada tali yang melintasi tinggi kardus di keempat sisi tegaknya.</p>
+</details>
+<details>
+<summary><h3>E. Contoh balok memanjang</h3></summary>
+<p><strong>Catatan:</strong> karakteristik balok memanjang (p >> l, t) seperti balok kayu atau besi siku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menganalisis rasio dimensi pada balok memanjang serta menghitung pemotongan panjang efektif dan sisa batang dari ukuran standar.</p><h4>Poin bahasan</h4><ul><li>karakteristik balok memanjang (p >> l, t) seperti balok kayu atau besi siku</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Balok memanjang (elongated cuboid) memiliki salah satu dimensi jauh lebih besar daripada dua dimensi lainnya (misal p >= 5 * l). Pada profil batang, dua sisi ujung berukuran l x t disebut penampang melintang, sedangkan empat sisi memanjang berukuran p x l dan p x t.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi ukuran penampang melintang (l x t) dan panjang batang p.</li><li>Hitung kebutuhan rusuk rangka atau jumlah potongan dari batang standar L_std.</li><li>Tentukan sisa panjang dengan modulo atau pengurangan langsung.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah balok kayu kaso berpenampang 5 cm x 7 cm dan panjang p = 400 cm memiliki 4 rusuk memanjang masing-masing 400 cm (total 1.600 cm) serta dua pasang penampang ujung berluas masing-masing 35 cm^2.</p><p><strong>Latihan Mandiri:</strong> Dari balok aluminium berpenampang 4 cm x 4 cm dan panjang 300 cm, akan dipotong beberapa balok kecil sepanjang 45 cm. Berapa potong utuh yang diperoleh dan berapa panjang sisanya? Kunci: 300 // 45 = 6 potong utuh, sisa = 300 - 270 = 30 cm.</p><h4>Batas Cakupan</h4><p>Dibatasi pada geometri balok memanjang lurus; analisis tegangan lentur mekanik berada di luar cakupan Buku 14.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2D tentang contoh kardus sepatu; ke: Bab 3 tentang prisma tegak segitiga. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengabaikan luas penampang ujung atau tertukar antara lebar l dan panjang p saat menghitung jumlah rusuk memanjang.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Prisma tegak bersegi tiga</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui alas berbentuk segitiga; Tiga sisi tegak persegi panjang; Tinggi prisma; Jaring-jaring prisma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan prisma tegak bersegi tiga sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Alas berbentuk segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alas berbentuk segitiga secara tepat dalam rangkaian prisma tegak bersegi tiga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alas berbentuk segitiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok alas berbentuk segitiga dalam prisma tegak bersegi tiga</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alas berbentuk segitiga sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — alas berbentuk segitiga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prisma tegak bersegi tiga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alas berbentuk segitiga diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alas berbentuk segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alas berbentuk segitiga dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada alas berbentuk segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alas berbentuk segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alas berbentuk segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prisma tegak bersegi tiga. Ruang subbab berikutnya ("Tiga sisi tegak persegi panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alas berbentuk segitiga meletakkan bekal bagi seluruh rangkaian prisma tegak bersegi tiga. Ke depan, hasilnya diteruskan ke "Tiga sisi tegak persegi panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alas berbentuk segitiga sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada alas berbentuk segitiga rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam prisma tegak bersegi tiga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tiga sisi tegak persegi panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga sisi tegak persegi panjang secara tepat dalam rangkaian prisma tegak bersegi tiga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tiga sisi tegak persegi panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tiga sisi tegak persegi panjang dalam prisma tegak bersegi tiga</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tiga sisi tegak persegi panjang, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (tiga sisi tegak persegi panjang) diurai lebih dulu, sebab kekeliruan pada prisma tegak bersegi tiga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tiga sisi tegak persegi panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tiga sisi tegak persegi panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prisma tegak bersegi tiga yang memuat tiga sisi tegak persegi panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada tiga sisi tegak persegi panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tiga sisi tegak persegi panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tiga sisi tegak persegi panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prisma tegak bersegi tiga. Ruang subbab sebelumnya ("Alas berbentuk segitiga") dan subbab berikutnya ("Tinggi prisma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Alas berbentuk segitiga" sebagai bekal masuk; tanpa bekal itu, tiga sisi tegak persegi panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tinggi prisma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tiga sisi tegak persegi panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tinggi prisma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tinggi prisma secara tepat dalam rangkaian prisma tegak bersegi tiga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tinggi prisma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tinggi prisma dalam prisma tegak bersegi tiga</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tinggi prisma dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — tinggi prisma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prisma tegak bersegi tiga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tinggi prisma bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tinggi prisma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prisma tegak bersegi tiga diambil kasus yang memuat tinggi prisma, lalu tinggi prisma dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tinggi prisma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tinggi prisma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prisma tegak bersegi tiga. Ruang subbab sebelumnya ("Tiga sisi tegak persegi panjang") dan subbab berikutnya ("Jaring-jaring prisma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga sisi tegak persegi panjang" sebagai bekal masuk; tanpa bekal itu, tinggi prisma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jaring-jaring prisma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan prisma tegak bersegi tiga dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Jaring-jaring prisma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jaring-jaring prisma secara tepat dalam rangkaian prisma tegak bersegi tiga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jaring-jaring prisma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jaring-jaring prisma dalam prisma tegak bersegi tiga</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jaring-jaring prisma dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (jaring-jaring prisma) diurai lebih dulu, sebab kekeliruan pada prisma tegak bersegi tiga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jaring-jaring prisma bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jaring-jaring prisma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prisma tegak bersegi tiga diambil kasus yang memuat jaring-jaring prisma, lalu jaring-jaring prisma dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jaring-jaring prisma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jaring-jaring prisma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prisma tegak bersegi tiga. Ruang subbab sebelumnya ("Tinggi prisma") dan subbab berikutnya ("Contoh prisma segitiga sama sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tinggi prisma" sebagai bekal masuk; tanpa bekal itu, jaring-jaring prisma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh prisma segitiga sama sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan prisma tegak bersegi tiga dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh prisma segitiga sama sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh prisma segitiga sama sisi secara tepat dalam rangkaian prisma tegak bersegi tiga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh prisma segitiga sama sisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh prisma segitiga sama sisi dalam prisma tegak bersegi tiga</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh prisma segitiga sama sisi sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — contoh prisma segitiga sama sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prisma tegak bersegi tiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh prisma segitiga sama sisi diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh prisma segitiga sama sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh prisma segitiga sama sisi dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada contoh prisma segitiga sama sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh prisma segitiga sama sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh prisma segitiga sama sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prisma tegak bersegi tiga. Ruang subbab sebelumnya ("Jaring-jaring prisma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jaring-jaring prisma" sebagai bekal masuk; tanpa bekal itu, contoh prisma segitiga sama sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prisma tegak bersegi tiga untuk dipakai pada bab berikutnya, "Prisma miring dan jaring-jaringnya". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh prisma segitiga sama sisi sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 3: Prisma tegak segitiga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas definisi prisma tegak segitiga menurut stereometri klasik, identifikasi alas segitiga dan tiga sisi tegak persegi panjang, penentuan tinggi prisma, jaring-jaring dasarnya, serta kasus prisma segitiga sama sisi.</p>
+<details>
+<summary><h3>A. Alas berbentuk segitiga</h3></summary>
+<p><strong>Catatan:</strong> dua bidang alas segitiga kongruen dan sejajar pada prisma tegak segitiga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali dua bidang segitiga kongruen sebagai alas dan tutup prisma meskipun posisi prisma diletakkan merebah pada sisi persegi panjangnya.</p><h4>Poin bahasan</h4><ul><li>dua bidang alas segitiga kongruen dan sejajar pada prisma tegak segitiga</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Menurut Definisi 13 Buku XI Euclid, prisma adalah polihedron yang memiliki dua sisi berhadapan kongruen dan sejajar (alas dan tutup), sedangkan sisi lainnya berupa jajar genjang. Pada prisma tegak segitiga ABC.DEF, alas ABC dan tutup DEF berupa segitiga kongruen sehingga F = 5, E = 9, V = 6.</p><h4>Rumus &amp; prosedur</h4><ol><li>Cari dua bidang sisi yang sejajar dan berbentuk segitiga.</li><li>Verifikasi kesamaan panjang ketiga pasangan sisi segitiga (s_1, s_2, s_3).</li><li>Periksa relasi Euler: V - E + F = 6 - 9 + 5 = 2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Prisma segitiga ABC.DEF memiliki alas segitiga siku-siku dengan sisi 6 cm, 8 cm, 10 cm. Meski diletakkan merebah pada sisi persegi panjang 10 cm x 15 cm, alas dan tutupnya tetap segitiga ABC dan DEF yang luas masing-masingnya 0,5 * 6 * 8 = 24 cm^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah prisma segitiga memiliki 6 titik sudut dan alas segitiga sama kaki bersisi 5 cm, 5 cm, 6 cm. Tentukan jumlah sisi F, jumlah rusuk E, dan tinggi segitiga alas tersebut. Kunci: F = 5, E = 9; tinggi segitiga alas = sqrt(5^2 - 3^2) = 4 cm.</p><h4>Batas Cakupan</h4><p>Hanya membahas identifikasi alas segitiga pada prisma tegak; prisma miring dibahas pada Bab 4.</p><h4>Keterkaitan</h4><p>Dari: Bab 2 tentang balok; ke: Subbab 3B tentang tiga sisi tegak persegi panjang. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Menganggap bidang yang menyentuh meja selalu menjadi alas prisma padahal prisma segitiga sedang diletakkan dalam posisi tidur.</p>
+</details>
+<details>
+<summary><h3>B. Tiga sisi tegak persegi panjang</h3></summary>
+<p><strong>Catatan:</strong> tiga bidang sisi tegak persegi panjang pada prisma tegak segitiga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan ukuran masing-masing dari tiga sisi tegak persegi panjang dan menghitung luas selubung tegaknya dari keliling alas.</p><h4>Poin bahasan</h4><ul><li>tiga bidang sisi tegak persegi panjang pada prisma tegak segitiga</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada prisma tegak segitiga, ketiga rusuk tegak (AD, BE, CF) tegak lurus terhadap bidang alas sehingga ketiga sisi tegaknya berbentuk persegi panjang dengan panjang masing-masing sesuai sisi segitiga alas (a, b, c) dan lebar sama dengan tinggi prisma t_p. Luas selimut tegak L_selimut = (a + b + c) * t_p.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi panjang ketiga sisi segitiga alas: a, b, c.</li><li>Tentukan tinggi prisma t_p sebagai panjang rusuk tegak.</li><li>Hitung luas tiap sisi tegak: a*t_p, b*t_p, c*t_p, lalu jumlahkan menjadi K_alas * t_p.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Prisma tegak segitiga dengan sisi alas 5 cm, 12 cm, 13 cm dan tinggi prisma t_p = 10 cm memiliki tiga sisi tegak persegi panjang berukuran 5x10 cm, 12x10 cm, dan 13x10 cm. Luas selimut tegaknya adalah (5 + 12 + 13) * 10 = 300 cm^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah prisma tegak segitiga memiliki keliling alas 24 cm dan luas selimut tegaknya 360 cm^2. Tentukan tinggi prisma t_p. Kunci: t_p = 360 / 24 = 15 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada tiga sisi tegak prisma segitiga; penentuan luas permukaan total (alas + tutup + selimut) menjadi pokok Bab 2 Buku 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3A tentang alas segitiga; ke: Subbab 3C tentang tinggi prisma. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Menganggap ketiga sisi tegak persegi panjang selalu kongruen padahal sisi segitiga alasnya tidak sama panjang.</p>
+</details>
+<details>
+<summary><h3>C. Tinggi prisma</h3></summary>
+<p><strong>Catatan:</strong> definisi tinggi prisma sebagai jarak tegak lurus antara bidang alas dan bidang tutup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan tinggi segitiga alas (t_alas) dengan tinggi prisma (t_p) serta menentukan nilai t_p pada posisi prisma tegak maupun merebah.</p><h4>Poin bahasan</h4><ul><li>definisi tinggi prisma sebagai jarak tegak lurus antara bidang alas dan bidang tutup</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Tinggi prisma (t_p) adalah jarak tegak lurus antara bidang alas dan bidang tutup. Pada prisma tegak, panjang setiap rusuk tegak tepat sama dengan t_p. Jangan tertukar dengan tinggi segitiga alas (t_alas) yang berada di dalam bidang alas.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bedakan dua bidang sejajar (alas dan tutup).</li><li>Ukur panjang rusuk yang menghubungkan titik sudut bersesuaian antara alas dan tutup.</li><li>Verifikasi sudut 90 derajat antara rusuk tegak dan bidang alas.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah tenda berbentuk prisma tegak segitiga diletakkan horizontal di tanah dengan panjang tenda 4 m dan segitiga depan bertinggi 1,8 m serta lebar alas segitiga 2,4 m. Dalam definisi prisma, tinggi prisma adalah panjang tenda t_p = 4 m, sedangkan 1,8 m adalah tinggi segitiga alas.</p><p><strong>Latihan Mandiri:</strong> Pada prisma tegak segitiga ABC.DEF, diketahui AB = 6 cm, BC = 8 cm, AC = 10 cm, dan BE = 14 cm. Tentukan tinggi segitiga alas (jika alas AB) dan tinggi prisma. Kunci: tinggi segitiga alas (dari C ke AB) = 8 cm; tinggi prisma t_p = BE = 14 cm.</p><h4>Batas Cakupan</h4><p>Dibatasi pada prisma tegak di mana t_p sama dengan panjang rusuk tegak; pada prisma miring t_p lebih pendek dari rusuk tegak (Bab 4).</p><h4>Keterkaitan</h4><p>Dari: Subbab 3B tentang tiga sisi tegak; ke: Subbab 3D tentang jaring-jaring prisma. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Tertukar antara tinggi segitiga alas dan tinggi prisma ketika gambar prisma disajikan mendatar.</p>
+</details>
+<details>
+<summary><h3>D. Jaring-jaring prisma</h3></summary>
+<p><strong>Catatan:</strong> pembukaan prisma tegak segitiga menjadi jaring-jaring datar 5 bidang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar dan memverifikasi jaring-jaring prisma tegak segitiga yang terdiri atas 3 persegi panjang sejajar dan 2 segitiga kongruen di sisi berlawanan.</p><h4>Poin bahasan</h4><ul><li>pembukaan prisma tegak segitiga menjadi jaring-jaring datar 5 bidang</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jaring-jaring prisma tegak segitiga terdiri atas 5 bidang (2 segitiga kongruen + 3 persegi panjang) yang terhubung oleh F - 1 = 4 garis lipatan. Tiga persegi panjang disusun berdampingan dengan lebar a, b, c dan panjang t_p, sementara dua segitiga menempel di sisi atas dan bawah persegi panjang tengah.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar tiga persegi panjang berdampingan berukuran a x t_p, b x t_p, dan c x t_p.</li><li>Tempelkan satu segitiga alas di tepi atas persegi panjang tengah (sisi b).</li><li>Tempelkan segitiga tutup yang kongruen dan terbalik simetris di tepi bawah persegi panjang tersebut.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk prisma segitiga dengan alas 3 cm, 4 cm, 5 cm dan t_p = 8 cm, jaring-jaringnya berupa pita persegi panjang selebar (3 + 4 + 5) = 12 cm dan tinggi 8 cm, ditambah dua segitiga siku-siku 3-4-5 yang menempel pada ruas 4 cm di sisi atas dan bawah.</p><p><strong>Latihan Mandiri:</strong> Sebuah jaring-jaring prisma segitiga memiliki tiga persegi panjang selebar 6 cm, 7 cm, dan 9 cm serta dua segitiga sama kaki di salah satu sisi saja (keduanya di atas). Jelaskan mengapa pola ini gagal dilipat. Kunci: dua segitiga berada pada sisi yang sama sehingga akan bertumpuk menutup sisi atas yang sama dan membiarkan alas bawah terbuka.</p><h4>Batas Cakupan</h4><p>Khusus membahas jaring-jaring prisma tegak segitiga; jaring-jaring gabungan seluruh bangun ruang dibahas di Bab 7.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3C tentang tinggi prisma; ke: Subbab 3E tentang contoh prisma segitiga sama sisi. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menempelkan kedua segitiga pada tepi yang sama dari persegi panjang sehingga tidak membentuk ruang tertutup.</p>
+</details>
+<details>
+<summary><h3>E. Contoh prisma segitiga sama sisi</h3></summary>
+<p><strong>Catatan:</strong> sifat simetri dan perhitungan metrik khusus prisma tegak segitiga sama sisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung tinggi segitiga alas, luas alas, serta luas selimut prisma tegak segitiga beraturan (alas segitiga sama sisi).</p><h4>Poin bahasan</h4><ul><li>sifat simetri dan perhitungan metrik khusus prisma tegak segitiga sama sisi</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika alas prisma berupa segitiga sama sisi berusuk a, ketiga sisi tegak persegi panjang menjadi kongruen berukuran a x t_p. Tinggi segitiga alas adalah t_alas = (a/2) * sqrt(3), dan luas satu alas adalah L_alas = (a^2 / 4) * sqrt(3).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung tinggi segitiga alas dengan t_alas = (a * sqrt(3)) / 2.</li><li>Hitung luas alas L_alas = (a^2 * sqrt(3)) / 4.</li><li>Hitung luas ketiga sisi tegak identik: L_selimut = 3 * a * t_p.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah prisma tegak segitiga sama sisi memiliki rusuk alas a = 8 cm dan tinggi prisma t_p = 15 cm. Tinggi segitiga alasnya t_alas = 4 * sqrt(3) cm, luas satu alas L_alas = 16 * sqrt(3) cm^2, dan luas selimut ketiga sisi tegaknya = 3 * 8 * 15 = 360 cm^2.</p><p><strong>Latihan Mandiri:</strong> Diketahui prisma tegak segitiga sama sisi dengan keliling alas 18 cm dan tinggi prisma 12 cm. Hitung panjang rusuk alas a, tinggi segitiga alas, dan luas salah satu sisi tegaknya. Kunci: a = 6 cm; t_alas = 3 * sqrt(3) cm; luas satu sisi tegak = 6 * 12 = 72 cm^2.</p><h4>Batas Cakupan</h4><p>Terbatas pada prisma tegak beraturan segitiga; prisma beraturan segi-n lainnya dirangkum pada bab jaring-jaring dan kemasan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3D tentang jaring-jaring prisma; ke: Bab 4 tentang prisma miring. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Menggunakan rumus luas segitiga (a * a) / 2 untuk segitiga sama sisi, padahal tingginya bukan a melainkan (a/2)*sqrt(3).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Prisma miring dan jaring-jaringnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui rusuk tegak tidak tegak lurus alas; Jaring-jaring prisma miring; Perbedaan dengan prisma tegak; Contoh atap miring. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan prisma miring dan jaring-jaringnya sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Rusuk tegak tidak tegak lurus alas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rusuk tegak tidak tegak lurus alas secara tepat dalam rangkaian prisma miring dan jaring-jaringnya. Pada akhir subbab, pembaca sanggup membedakan rusuk tegak tidak tegak lurus alas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prisma miring dan jaring-jaringnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rusuk tegak tidak tegak lurus alas dalam prisma miring dan jaring-jaringnya</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rusuk tegak tidak tegak lurus alas, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — rusuk tegak tidak tegak lurus alas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prisma miring dan jaring-jaringnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rusuk tegak tidak tegak lurus alas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rusuk tegak tidak tegak lurus alas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prisma miring dan jaring-jaringnya yang memuat rusuk tegak tidak tegak lurus alas: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada rusuk tegak tidak tegak lurus alas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rusuk tegak tidak tegak lurus alas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rusuk tegak tidak tegak lurus alas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prisma miring dan jaring-jaringnya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Jaring-jaring prisma miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rusuk tegak tidak tegak lurus alas meletakkan bekal bagi seluruh rangkaian prisma miring dan jaring-jaringnya. Ke depan, hasilnya diteruskan ke "Jaring-jaring prisma miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rusuk tegak tidak tegak lurus alas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat berpenyiku 90 derajat dan berpelurus 180 derajat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Jaring-jaring prisma miring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jaring-jaring prisma miring secara tepat dalam rangkaian prisma miring dan jaring-jaringnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jaring-jaring prisma miring tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jaring-jaring prisma miring dalam prisma miring dan jaring-jaringnya</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jaring-jaring prisma miring dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — jaring-jaring prisma miring — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prisma miring dan jaring-jaringnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jaring-jaring prisma miring bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jaring-jaring prisma miring dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prisma miring dan jaring-jaringnya diambil kasus yang memuat jaring-jaring prisma miring, lalu jaring-jaring prisma miring dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jaring-jaring prisma miring dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jaring-jaring prisma miring harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prisma miring dan jaring-jaringnya. Ruang subbab sebelumnya ("Rusuk tegak tidak tegak lurus alas") dan subbab berikutnya ("Perbedaan dengan prisma tegak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rusuk tegak tidak tegak lurus alas" sebagai bekal masuk; tanpa bekal itu, jaring-jaring prisma miring kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbedaan dengan prisma tegak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan prisma miring dan jaring-jaringnya dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perbedaan dengan prisma tegak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan dengan prisma tegak secara tepat dalam rangkaian prisma miring dan jaring-jaringnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan dengan prisma tegak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbedaan dengan prisma tegak dalam prisma miring dan jaring-jaringnya</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan dengan prisma tegak dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (perbedaan dengan prisma tegak) diurai lebih dulu, sebab kekeliruan pada prisma miring dan jaring-jaringnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan dengan prisma tegak bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan dengan prisma tegak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prisma miring dan jaring-jaringnya diambil kasus yang memuat perbedaan dengan prisma tegak, lalu perbedaan dengan prisma tegak dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan dengan prisma tegak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan dengan prisma tegak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prisma miring dan jaring-jaringnya. Ruang subbab sebelumnya ("Jaring-jaring prisma miring") dan subbab berikutnya ("Contoh atap miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jaring-jaring prisma miring" sebagai bekal masuk; tanpa bekal itu, perbedaan dengan prisma tegak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh atap miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan prisma miring dan jaring-jaringnya dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh atap miring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh atap miring secara tepat dalam rangkaian prisma miring dan jaring-jaringnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh atap miring — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh atap miring dalam prisma miring dan jaring-jaringnya</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh atap miring dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (contoh atap miring) diurai lebih dulu, sebab kekeliruan pada prisma miring dan jaring-jaringnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh atap miring bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh atap miring dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prisma miring dan jaring-jaringnya diambil kasus yang memuat contoh atap miring, lalu contoh atap miring dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh atap miring dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh atap miring harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prisma miring dan jaring-jaringnya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbedaan dengan prisma tegak") dan subbab berikutnya ("Menghitung panjang sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbedaan dengan prisma tegak" sebagai bekal masuk; tanpa bekal itu, contoh atap miring kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung panjang sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan prisma miring dan jaring-jaringnya dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh atap miring, kekeliruan khas pembaca adalah tertukar antara contoh atap miring dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menghitung panjang sisi miring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung panjang sisi miring secara tepat dalam rangkaian prisma miring dan jaring-jaringnya. Pada akhir subbab, pembaca sanggup membedakan menghitung panjang sisi miring dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prisma miring dan jaring-jaringnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung panjang sisi miring dalam prisma miring dan jaring-jaringnya</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung panjang sisi miring dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (menghitung panjang sisi miring) diurai lebih dulu, sebab kekeliruan pada prisma miring dan jaring-jaringnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung panjang sisi miring bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung panjang sisi miring dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prisma miring dan jaring-jaringnya diambil kasus yang memuat menghitung panjang sisi miring, lalu menghitung panjang sisi miring dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung panjang sisi miring dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung panjang sisi miring harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prisma miring dan jaring-jaringnya. Ruang subbab sebelumnya ("Contoh atap miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh atap miring" sebagai bekal masuk; tanpa bekal itu, menghitung panjang sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prisma miring dan jaring-jaringnya untuk dipakai pada bab berikutnya, "Limas beraturan". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan prisma miring dan jaring-jaringnya dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung panjang sisi miring, kekeliruan khas pembaca adalah tertukar antara menghitung panjang sisi miring dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membedakan prisma miring (oblique prism) dari prisma tegak, mengkaji sifat rusuk tegak yang membentuk sudut lancip terhadap alas, perubahan bentuk sisi tegak menjadi jajar genjang, serta penerapannya pada struktur atap miring.</p>
+<details>
+<summary><h3>A. Rusuk tegak tidak tegak lurus alas</h3></summary>
+<p><strong>Catatan:</strong> karakteristik rusuk miring dan hubungan trigonometri antara tinggi prisma dan panjang rusuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan panjang rusuk miring (l) dengan tinggi tegak lurus prisma miring (t_p) menggunakan proyeksi sudut kemiringan terhadap bidang alas.</p><h4>Poin bahasan</h4><ul><li>karakteristik rusuk miring dan hubungan trigonometri antara tinggi prisma dan panjang rusuk</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada prisma miring, rusuk lateral (panjang l) tidak membentuk sudut 90 derajat terhadap bidang alas, melainkan sudut kemiringan alpha (0 < alpha < 90 derajat). Tinggi prisma tetap merupakan jarak tegak lurus kedua alas: t_p = l * sin(alpha), sehingga t_p < l.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi panjang rusuk lateral miring l dan sudut kemiringannya alpha terhadap alas.</li><li>Tarik garis tinggi tegak lurus dari titik sudut atas ke bidang alas.</li><li>Hitung tinggi tegak lurus dengan t_p = l * sin(alpha).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah prisma miring memiliki panjang rusuk lateral l = 12 cm dan kemiringan alpha = 30 derajat terhadap bidang alas. Tinggi tegak lurus prisma adalah t_p = 12 * sin(30 deg) = 12 * 0,5 = 6 cm.</p><p><strong>Latihan Mandiri:</strong> Diketahui tinggi tegak lurus sebuah prisma miring adalah 8 * sqrt(3) cm dengan sudut kemiringan rusuk lateral 60 derajat terhadap alas. Tentukan panjang rusuk lateral l. Kunci: l = (8 * sqrt(3)) / sin(60 deg) = (8 * sqrt(3)) / (sqrt(3)/2) = 16 cm.</p><h4>Batas Cakupan</h4><p>Membahas hubungan tinggi tegak lurus dan rusuk miring pada prisma miring; tidak membahas proyeksi sudut umum pada Bab 9.</p><h4>Keterkaitan</h4><p>Dari: Bab 3 tentang prisma tegak segitiga; ke: Subbab 4B tentang jaring-jaring prisma miring. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Menganggap panjang rusuk lateral miring l sama dengan tinggi prisma t_p.</p>
+</details>
+<details>
+<summary><h3>B. Jaring-jaring prisma miring</h3></summary>
+<p><strong>Catatan:</strong> bentuk sisi tegak jajar genjang pada jaring-jaring prisma miring.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merancang jaring-jaring prisma miring yang sisi-sisi selimutnya terdiri atas bangun jajar genjang alih-alih persegi panjang.</p><h4>Poin bahasan</h4><ul><li>bentuk sisi tegak jajar genjang pada jaring-jaring prisma miring</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika prisma miring dibuka, bidang sisi tegak tidak berbentuk persegi panjang melainkan jajar genjang dengan sisi sejajar l dan sudut lancip/tumpul sesuai kemiringan rusuk terhadap tepi alas. Agar jaring-jaring menutup rapat tanpa celah, panjang sisi pertemuan dua jajar genjang bersebelahan harus sama (l).</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar bidang alas poligon terlebih dahulu.</li><li>Konstruksi sisi-sisi jajar genjang sesuai kemiringan tiap rusuk terhadap sisi alas.</li><li>Tambahkan tutup yang kongruen dan sejajar di ujung salah satu jajar genjang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Prisma miring ber-alas persegi 6 cm x 6 cm yang condong ke satu arah saja memiliki dua sisi tegak berbentuk jajar genjang (alas 6 cm, rusuk miring 10 cm, sudut 60 deg) dan dua sisi tegak lain berbentuk persegi panjang (6 cm x 10 cm) jika bidang condongnya sejajar dua sisi alas.</p><p><strong>Latihan Mandiri:</strong> Mengapa tiga sisi tegak pada jaring-jaring prisma segitiga miring tidak selalu identik sudut jajar genjangnya? Kunci: proyeksi arah kemiringan rusuk lateral membuat sudut antara rusuk dan masing-masing sisi segitiga alas berbeda-beda.</p><h4>Batas Cakupan</h4><p>Dibatasi pada prinsip geometri jaring-jaring prisma miring sederhana; konstruksi pemotongan karton aktual dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4A tentang rusuk miring; ke: Subbab 4C tentang perbandingan prisma miring dan tegak. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggambar semua sisi tegak prisma miring sebagai persegi panjang sehingga gagal menutup rapat saat dilipat.</p>
+</details>
+<details>
+<summary><h3>C. Perbedaan dengan prisma tegak</h3></summary>
+<p><strong>Catatan:</strong> komparasi sifat geometris prisma tegak dan prisma miring (prinsip Cavalieri pada tinggi).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan prisma tegak dan prisma miring dari sisi bentuk bidang lateral, tinggi terhadap rusuk, luas selimut, serta kesetaraan tinggi pada alas kongruen.</p><h4>Poin bahasan</h4><ul><li>komparasi sifat geometris prisma tegak dan prisma miring (prinsip Cavalieri pada tinggi)</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Prisma tegak dan prisma miring sama-sama memiliki F, E, dan V identik untuk jumlah sisi alas n (F = n + 2, E = 3n, V = 2n) serta memenuhi Euler V - E + F = 2. Perbedaan utamanya: (1) sisi tegak prisma tegak selalu persegi panjang, sedangkan prisma miring minimal memiliki dua jajar genjang bukan persegi panjang; (2) t_p = l pada prisma tegak, sedangkan t_p < l pada prisma miring.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bandingkan jumlah F, E, V untuk n sisi alas yang sama.</li><li>Periksa kesamaan tinggi tegak lurus t_p dan panjang rusuk lateral l.</li><li>Hitung selisih panjang rusuk lateral l - t_p akibat sudut miring.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Prisma segi empat tegak dan miring masing-masing memiliki F = 6, E = 12, V = 8. Jika keduanya beralas sama dan tinggi tegak lurus t_p = 10 cm, rusuk lateral prisma tegak adalah 10 cm, sedangkan prisma miring bersudut 45 deg memiliki rusuk lateral 10 * sqrt(2) = 14,14 cm (lebih panjang 41,4%).</p><p><strong>Latihan Mandiri:</strong> Sebuah prisma segi lima memiliki F = 7, E = 15, V = 10. Jika diubah dari prisma tegak menjadi prisma miring dengan tinggi t_p tetap 12 cm dan sudut kemiringan rusuk 30 deg, apakah F, E, V berubah dan berapa panjang rusuk lateral barunya? Kunci: F, E, V tidak berubah; panjang rusuk lateral baru = 12 / sin(30 deg) = 24 cm.</p><h4>Batas Cakupan</h4><p>Membahas komparasi struktural dan metrik dasar tanpa menurunkan integral volume Cavalieri secara kalkulus.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4B tentang jaring-jaring prisma miring; ke: Subbab 4D tentang contoh atap miring. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Mengira perubahan kemiringan prisma mengubah jumlah titik sudut V atau jumlah rusuk E.</p>
+</details>
+<details>
+<summary><h3>D. Contoh atap miring</h3></summary>
+<p><strong>Catatan:</strong> pemodelan konstruksi atap atau kanopi miring sebagai prisma miring.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memodelkan bentuk atap miring sederhana sebagai prisma miring serta menentukan panjang kaso miring dari jarak horizontal dan selisih tinggi.</p><h4>Poin bahasan</h4><ul><li>pemodelan konstruksi atap atau kanopi miring sebagai prisma miring</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada konstruksi atap miring (monopitch roof) atau penopang kanopi, kemiringan balok atap memodelkan prisma miring dengan pergeseran horizontal (run) = d dan selisih tinggi vertikal (rise) = h. Panjang rusuk miring mengikuti Pythagoras l = sqrt(d^2 + h^2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan jarak horizontal pergeseran tutup terhadap alas (d).</li><li>Tentukan tinggi tegak lurus (h = t_p).</li><li>Hitung panjang rusuk miring dengan l = sqrt(d^2 + h^2).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kanopi berbentuk prisma miring bergeser horizontal d = 3 m dan tinggi vertikal h = 4 m. Panjang rusuk miring kanopi adalah l = sqrt(3^2 + 4^2) = 5 m, dengan sudut kemiringan tan(alpha) = 4/3 (sekitar 53,13 derajat).</p><p><strong>Latihan Mandiri:</strong> Atap miring berbentuk prisma miring memiliki tinggi vertikal 2,4 m dan pergeseran horizontal 3,2 m. Hitung panjang balok miring atap tersebut. Kunci: l = sqrt(2,4^2 + 3,2^2) = sqrt(5,76 + 10,24) = sqrt(16) = 4 m.</p><h4>Batas Cakupan</h4><p>Terbatas pada model geometri ruang atap sederhana; perhitungan beban struktur atap masuk disiplin Teknik Sipil.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4C tentang perbedaan prisma tegak dan miring; ke: Subbab 4E tentang menghitung panjang sisi miring. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menjumlahkan langsung pergeseran horizontal dan tinggi vertikal (d + h) sebagai panjang sisi miring atap.</p>
+</details>
+<details>
+<summary><h3>E. Menghitung panjang sisi miring</h3></summary>
+<p><strong>Catatan:</strong> perhitungan panjang rusuk miring prisma dari pergeseran dua sumbu alas dan tinggi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang rusuk lateral prisma miring ketika pergeseran titik puncak tutup terjadi pada dua arah sumbu bidang alas (dx, dy) secara bersamaan.</p><h4>Poin bahasan</h4><ul><li>perhitungan panjang rusuk miring prisma dari pergeseran dua sumbu alas dan tinggi</li><li>Penerapan Teorema Pythagoras ruang untuk diagonal sisi dan diagonal ruang.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika titik sudut tutup bergeser sebesar dx dan dy pada bidang alas dan berada pada ketinggian t_p, panjang rusuk lateral miring merupakan diagonal ruang sub-balok imajiner: l = sqrt(dx^2 + dy^2 + t_p^2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung jarak pergeseran mendatar total pada bidang alas: r_alas = sqrt(dx^2 + dy^2).</li><li>Gabungkan r_alas dengan tinggi tegak lurus t_p dalam segitiga siku-siku vertikal.</li><li>Hitung l = sqrt(r_alas^2 + t_p^2).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik sudut atas E pada prisma miring bergeser dx = 3 cm ke kanan dan dy = 4 cm ke belakang relatif terhadap titik A di alas, dengan tinggi prisma t_p = 12 cm. Pergeseran alas r_alas = sqrt(3^2 + 4^2) = 5 cm, sehingga panjang rusuk miring AE = sqrt(5^2 + 12^2) = 13 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah prisma miring bertinggi t_p = 8 cm mengalami pergeseran tutup dx = 6 cm dan dy = 0 cm, lalu diuji ulang dengan pergeseran dx = 6 cm dan dy = 24 cm pada tinggi yang sama. Hitung kedua panjang rusuk miringnya. Kunci: kasus 1: sqrt(6^2 + 8^2) = 10 cm; kasus 2: sqrt(6^2 + 24^2 + 8^2) = sqrt(36 + 576 + 64) = sqrt(676) = 26 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada geometri metrik rusuk lateral miring; penggunaan vektor 3D dibahas pada cabang Geometri Analitik.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4D tentang contoh atap miring; ke: Bab 5 tentang limas beraturan. Sumber: Alexander & Koeberlein (2020), Pythagoras 3D; Kemendikbudristek (2022), Diagonal Ruang.</p><h4>Kesalahan umum</h4><p>Lupa mengkuadratkan ketiga komponen pergeseran (dx, dy, t_p) secara bersamaan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Limas beraturan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui alas segi banyak beraturan; Titik puncak limas; Rusuk tegak sama panjang; Apotema limas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan limas beraturan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Alas segi banyak beraturan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alas segi banyak beraturan secara tepat dalam rangkaian limas beraturan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alas segi banyak beraturan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok alas segi banyak beraturan dalam limas beraturan</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alas segi banyak beraturan sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (alas segi banyak beraturan) diurai lebih dulu, sebab kekeliruan pada limas beraturan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alas segi banyak beraturan diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alas segi banyak beraturan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alas segi banyak beraturan dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada alas segi banyak beraturan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alas segi banyak beraturan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alas segi banyak beraturan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini limas beraturan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Titik puncak limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alas segi banyak beraturan meletakkan bekal bagi seluruh rangkaian limas beraturan. Ke depan, hasilnya diteruskan ke "Titik puncak limas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alas segi banyak beraturan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Titik puncak limas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik puncak limas secara tepat dalam rangkaian limas beraturan. Pada akhir subbab, pembaca sanggup membedakan titik puncak limas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam limas beraturan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok titik puncak limas dalam limas beraturan</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titik puncak limas dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — titik puncak limas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di limas beraturan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titik puncak limas bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titik puncak limas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi limas beraturan diambil kasus yang memuat titik puncak limas, lalu titik puncak limas dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titik puncak limas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titik puncak limas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam limas beraturan. Ruang subbab sebelumnya ("Alas segi banyak beraturan") dan subbab berikutnya ("Rusuk tegak sama panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Alas segi banyak beraturan" sebagai bekal masuk; tanpa bekal itu, titik puncak limas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rusuk tegak sama panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan limas beraturan dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Rusuk tegak sama panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rusuk tegak sama panjang secara tepat dalam rangkaian limas beraturan. Pada akhir subbab, pembaca sanggup membedakan rusuk tegak sama panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam limas beraturan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rusuk tegak sama panjang dalam limas beraturan</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rusuk tegak sama panjang dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (rusuk tegak sama panjang) diurai lebih dulu, sebab kekeliruan pada limas beraturan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rusuk tegak sama panjang bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rusuk tegak sama panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi limas beraturan diambil kasus yang memuat rusuk tegak sama panjang, lalu rusuk tegak sama panjang dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rusuk tegak sama panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rusuk tegak sama panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam limas beraturan. Ruang subbab sebelumnya ("Titik puncak limas") dan subbab berikutnya ("Apotema limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik puncak limas" sebagai bekal masuk; tanpa bekal itu, rusuk tegak sama panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Apotema limas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan limas beraturan dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada rusuk tegak sama panjang, kekeliruan khas pembaca adalah tertukar antara rusuk tegak sama panjang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Apotema limas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan apotema limas secara tepat dalam rangkaian limas beraturan. Pada akhir subbab, pembaca sanggup membedakan apotema limas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam limas beraturan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok apotema limas dalam limas beraturan</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah apotema limas, dibaca persis dalam pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Pembaca dikenalkan pada kosakata pokoknya — apotema limas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di limas beraturan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks apotema limas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada apotema limas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang limas beraturan yang memuat apotema limas: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada apotema limas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada apotema limas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada apotema limas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini limas beraturan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Rusuk tegak sama panjang") dan subbab berikutnya ("Contoh limas segi empat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rusuk tegak sama panjang" sebagai bekal masuk; tanpa bekal itu, apotema limas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh limas segi empat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh limas segi empat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh limas segi empat secara tepat dalam rangkaian limas beraturan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh limas segi empat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh limas segi empat dalam limas beraturan</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh limas segi empat dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — contoh limas segi empat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di limas beraturan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh limas segi empat bertumpu pada pakem cabang ini: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh limas segi empat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi limas beraturan diambil kasus yang memuat contoh limas segi empat, lalu contoh limas segi empat dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh limas segi empat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh limas segi empat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam limas beraturan. Ruang subbab sebelumnya ("Apotema limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Apotema limas" sebagai bekal masuk; tanpa bekal itu, contoh limas segi empat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal limas beraturan untuk dipakai pada bab berikutnya, "Limas terpancung". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan limas beraturan dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh limas segi empat, kekeliruan khas pembaca adalah tertukar antara contoh limas segi empat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menguraikan definisi limas beraturan (regular pyramid), sifat alas segi banyak beraturan, kedudukan titik puncak di atas pusat alas, kesamaan panjang rusuk tegak, peran apotema sisi tegak, serta penerapan pada limas segi empat.</p>
+<details>
+<summary><h3>A. Alas segi banyak beraturan</h3></summary>
+<p><strong>Catatan:</strong> syarat alas segi-n beraturan pada limas beraturan dan relasi jumlah unsurnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan syarat poligon beraturan sebagai alas limas beraturan serta menghitung jumlah sisi, rusuk, dan titik sudut limas segi-n.</p><h4>Poin bahasan</h4><ul><li>syarat alas segi-n beraturan pada limas beraturan dan relasi jumlah unsurnya</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Limas beraturan (regular pyramid) memiliki alas berupa poligon beraturan bersisi n dengan panjang sisi sama s dan besar tiap sudut dalam ((n - 2)*180)/n derajat. Pada limas segi-n, berlaku F = n + 1, E = 2n, dan V = n + 1, sehingga V - E + F = (n + 1) - 2n + (n + 1) = 2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi jumlah sisi alas n dan panjang sisinya s.</li><li>Hitung F = n + 1, E = 2n, dan V = n + 1.</li><li>Verifikasi bahwa alas memiliki panjang sisi seragam dan sudut dalam identik.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas segi enam beraturan (n = 6) bersisi alas s = 5 cm memiliki 1 alas segi enam beraturan + 6 sisi tegak segitiga sehingga F = 7, rusuk E = 12 (6 rusuk alas + 6 rusuk tegak), dan titik sudut V = 7. Cek Euler: 7 - 12 + 7 = 2.</p><p><strong>Latihan Mandiri:</strong> Diketahui sebuah limas beraturan memiliki 16 rusuk. Tentukan jenis alasnya (nilai n), jumlah sisi F, dan jumlah titik sudut V. Kunci: 2n = 16 -> n = 8 (limas segi delapan beraturan); F = 9; V = 9.</p><h4>Batas Cakupan</h4><p>Membahas struktur alas poligon beraturan hingga segi-n; limas beralas sembarang tidak termasuk definisi limas beraturan.</p><h4>Keterkaitan</h4><p>Dari: Bab 4 tentang prisma miring; ke: Subbab 5B tentang titik puncak limas. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Tertukar antara jumlah rusuk prisma (3n) dengan jumlah rusuk limas (2n).</p>
+</details>
+<details>
+<summary><h3>B. Titik puncak limas</h3></summary>
+<p><strong>Catatan:</strong> kedudukan titik puncak (apex) limas beraturan tepat tegak lurus di atas pusat alas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan letak proyeksi titik puncak limas beraturan pada titik pusat alas serta menghitung tinggi limas dari jari-jari lingkaran luar alas.</p><h4>Poin bahasan</h4><ul><li>kedudukan titik puncak (apex) limas beraturan tepat tegak lurus di atas pusat alas</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada limas beraturan T.A_1A_2...A_n, proyeksi tegak lurus titik puncak T pada bidang alas jatuh tepat di titik pusat simetri O alas. Ruas TO adalah tinggi limas (t). Hubungan dengan jari-jari lingkaran luar alas R dan rusuk tegak r memenuhi r^2 = R^2 + t^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan pusat simetri O dari alas poligon beraturan.</li><li>Hitung jarak dari O ke salah satu titik sudut alas (R).</li><li>Gunakan Teorema Pythagoras pada segitiga siku-siku TOA: t = sqrt(r^2 - R^2).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas persegi beraturan T.ABCD memiliki sisi alas 8 cm, sehingga setengah diagonal alas R = 4 * sqrt(2) cm. Jika panjang rusuk tegak TA = 9 cm, tinggi limas adalah TO = sqrt(9^2 - (4*sqrt(2))^2) = sqrt(81 - 32) = sqrt(49) = 7 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah limas segitiga beraturan T.ABC memiliki jarak pusat O ke titik sudut A sebesar R = 6 cm dan tinggi TO = 8 cm. Hitung panjang rusuk tegak TA. Kunci: TA = sqrt(6^2 + 8^2) = 10 cm.</p><h4>Batas Cakupan</h4><p>Berlaku khusus pada limas tegak beraturan dengan proyeksi T di pusat O; limas miring dibahas sekilas sebagai kontras saja.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5A tentang alas segi banyak beraturan; ke: Subbab 5C tentang rusuk tegak sama panjang. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Mengira titik puncak limas selalu berproyeksi di salah satu titik sudut alas atau di pertengahan salah satu rusuk alas.</p>
+</details>
+<details>
+<summary><h3>C. Rusuk tegak sama panjang</h3></summary>
+<p><strong>Catatan:</strong> kekongruenan seluruh sisi tegak segitiga sama kaki akibat rusuk tegak sama panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa seluruh rusuk tegak limas beraturan sama panjang dan menghitung sudut atau panjang rusuk tegak tersebut.</p><h4>Poin bahasan</h4><ul><li>kekongruenan seluruh sisi tegak segitiga sama kaki akibat rusuk tegak sama panjang</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Karena O berjarak sama R ke semua titik sudut alas dan TO tegak lurus bidang alas, semua segitiga siku-siku TOA_i kongruen (sisi-sudut-sisi). Akibatnya, seluruh rusuk tegak TA_1 = TA_2 = ... = TA_n = r, dan semua sisi tegak adalah segitiga sama kaki kongruen.</p><h4>Rumus &amp; prosedur</h4><ol><li>Buktikan R_i = OA_i sama panjang untuk seluruh sudut alas.</li><li>Terapkan Pythagoras pada setiap segitiga TOA_i untuk memperoleh r yang identik.</li><li>Hitung jumlah panjang seluruh rusuk limas: K_total = n*s + n*r = n*(s + r).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas segi empat beraturan T.ABCD memiliki sisi alas s = 10 cm dan panjang seluruh rusuk tegak sama r = 13 cm. Total panjang kawat untuk seluruh 8 rusuknya adalah 4*(10 + 13) = 92 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah limas segi lima beraturan memiliki keliling alas 35 cm dan panjang total seluruh rusuknya 95 cm. Tentukan panjang satu rusuk tegak r. Kunci: rusuk alas s = 7 cm; 5*r = 95 - 35 = 60 -> r = 12 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada kesamaan rusuk tegak limas beraturan; limas tidak beraturan dengan rusuk tegak berbeda panjang berada di luar bab ini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5B tentang titik puncak limas; ke: Subbab 5D tentang apotema limas. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Menganggap sisi tegak limas beraturan selalu berupa segitiga sama sisi, padahal umumnya segitiga sama kaki (r != s).</p>
+</details>
+<details>
+<summary><h3>D. Apotema limas</h3></summary>
+<p><strong>Catatan:</strong> apotema limas (slant height) sebagai tinggi segitiga sisi tegak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan apotema limas (l_s) dengan tinggi limas (t) dan rusuk tegak (r), serta menghitung panjang apotema secara tepat.</p><h4>Poin bahasan</h4><ul><li>apotema limas (slant height) sebagai tinggi segitiga sisi tegak</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Menurut Alexander dan Koeberlein (2020), apotema limas atau slant height (l_s) hanya dimiliki oleh limas beraturan, yaitu tinggi dari segitiga sisi tegak yang ditarik dari titik puncak T tegak lurus ke titik tengah salah satu rusuk alas. Apotema alas adalah jarak dari pusat O tegak lurus ke sisi alas (a_alas). Berlaku l_s^2 = t^2 + a_alas^2 dan r^2 = l_s^2 + (s/2)^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan apotema alas a_alas (untuk persegi: a_alas = s/2).</li><li>Hitung apotema limas dari tinggi limas t: l_s = sqrt(t^2 + a_alas^2).</li><li>Atau hitung dari rusuk tegak r: l_s = sqrt(r^2 - (s/2)^2).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas segi empat beraturan bersisi alas s = 12 cm (a_alas = 6 cm) dan tinggi limas t = 8 cm memiliki apotema limas l_s = sqrt(8^2 + 6^2) = 10 cm. Rusuk tegaknya dapat dicek: r = sqrt(10^2 + 6^2) = sqrt(136) cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah limas segi empat beraturan memiliki rusuk alas s = 10 cm dan rusuk tegak r = 13 cm. Hitung apotema limas l_s dan tinggi limas t. Kunci: l_s = sqrt(13^2 - 5^2) = sqrt(144) = 12 cm; t = sqrt(12^2 - 5^2) = sqrt(119) cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada definisi dan perhitungan metrik apotema; penggunaan l_s dalam rumus luas selimut 0,5 * P * l_s dirujuk ke Buku 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5C tentang rusuk tegak sama panjang; ke: Subbab 5E tentang contoh limas segi empat. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Menggunakan tinggi limas t sebagai tinggi segitiga sisi tegak saat menghitung sisi tegak.</p>
+</details>
+<details>
+<summary><h3>E. Contoh limas segi empat</h3></summary>
+<p><strong>Catatan:</strong> analisis menyeluruh limas segi empat beraturan pada model atap piramida.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyatukan perhitungan sisi alas, tinggi limas, apotema, rusuk tegak, serta luas satu sisi tegak pada konteks limas segi empat beraturan.</p><h4>Poin bahasan</h4><ul><li>analisis menyeluruh limas segi empat beraturan pada model atap piramida</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada limas segi empat beraturan T.ABCD bersisi alas s dan tinggi t, terdapat empat besaran saling terkait: setengah sisi s/2, setengah diagonal (s/2)*sqrt(2), apotema l_s = sqrt(t^2 + (s/2)^2), dan rusuk tegak r = sqrt(t^2 + s^2/2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan parameter diketahui (misal s dan t atau s dan l_s).</li><li>Hitung parameter lainnya secara berurutan lewat dua segitiga siku-siku (TOE dan TOA).</li><li>Verifikasi urutan besar: t < l_s < r.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah atap paviliun berbentuk limas segi empat beraturan memiliki alas persegi 16 m x 16 m dan tinggi puncak t = 6 m. Maka a_alas = 8 m, apotema atap l_s = sqrt(6^2 + 8^2) = 10 m, dan panjang jurai/rusuk tegak r = sqrt(10^2 + 8^2) = sqrt(164) = 2*sqrt(41) m (sekitar 12,81 m). Luas satu bidang atap = 0,5 * 16 * 10 = 80 m^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah limas segi empat beraturan memiliki alas persegi 18 cm x 18 cm dan tinggi 12 cm. Hitung apotema limas dan total panjang ke-8 rusuknya. Kunci: l_s = sqrt(12^2 + 9^2) = 15 cm; r = sqrt(15^2 + 9^2) = sqrt(306) = 3*sqrt(34) cm; total rusuk = 72 + 12*sqrt(34) cm.</p><h4>Batas Cakupan</h4><p>Khusus limas segi empat beraturan simetris; pemancungan limas menjadi frustum dibahas pada Bab 6.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5D tentang apotema limas; ke: Bab 6 tentang limas terpancung. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menukar nilai apotema limas l_s dengan rusuk tegak r padahal selalu berlaku t < l_s < r.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Limas terpancung</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui memotong limas sejajar alas; Dua alas sebangun; Sisi tegak berbentuk trapesium; Contoh pot bunga. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan limas terpancung sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memotong limas sejajar alas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memotong limas sejajar alas secara tepat dalam rangkaian limas terpancung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memotong limas sejajar alas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memotong limas sejajar alas dalam limas terpancung</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memotong limas sejajar alas sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (memotong limas sejajar alas) diurai lebih dulu, sebab kekeliruan pada limas terpancung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memotong limas sejajar alas diringkas oleh pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memotong limas sejajar alas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memotong limas sejajar alas dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada memotong limas sejajar alas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memotong limas sejajar alas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memotong limas sejajar alas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini limas terpancung dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Dua alas sebangun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memotong limas sejajar alas meletakkan bekal bagi seluruh rangkaian limas terpancung. Ke depan, hasilnya diteruskan ke "Dua alas sebangun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memotong limas sejajar alas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Dua alas sebangun</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua alas sebangun secara tepat dalam rangkaian limas terpancung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dua alas sebangun tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua alas sebangun dalam limas terpancung</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dua alas sebangun sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (dua alas sebangun) diurai lebih dulu, sebab kekeliruan pada limas terpancung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dua alas sebangun diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dua alas sebangun pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dua alas sebangun dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada dua alas sebangun, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dua alas sebangun yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dua alas sebangun dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam limas terpancung. Ruang subbab sebelumnya ("Memotong limas sejajar alas") dan subbab berikutnya ("Sisi tegak berbentuk trapesium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memotong limas sejajar alas" sebagai bekal masuk; tanpa bekal itu, dua alas sebangun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sisi tegak berbentuk trapesium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dua alas sebangun sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dua alas sebangun rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam limas terpancung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sisi tegak berbentuk trapesium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisi tegak berbentuk trapesium secara tepat dalam rangkaian limas terpancung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sisi tegak berbentuk trapesium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sisi tegak berbentuk trapesium dalam limas terpancung</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sisi tegak berbentuk trapesium, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — sisi tegak berbentuk trapesium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam limas terpancung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sisi tegak berbentuk trapesium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sisi tegak berbentuk trapesium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang limas terpancung yang memuat sisi tegak berbentuk trapesium: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik diterapkan pada sisi tegak berbentuk trapesium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sisi tegak berbentuk trapesium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sisi tegak berbentuk trapesium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam limas terpancung. Ruang subbab sebelumnya ("Dua alas sebangun") dan subbab berikutnya ("Contoh pot bunga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua alas sebangun" sebagai bekal masuk; tanpa bekal itu, sisi tegak berbentuk trapesium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pot bunga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh pot bunga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pot bunga secara tepat dalam rangkaian limas terpancung. Pada akhir subbab, pembaca sanggup membedakan contoh pot bunga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam limas terpancung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pot bunga dalam limas terpancung</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pot bunga, dibaca persis dalam pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — contoh pot bunga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di limas terpancung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pot bunga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pot bunga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang limas terpancung yang memuat contoh pot bunga: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada contoh pot bunga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pot bunga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pot bunga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam limas terpancung. Ruang subbab sebelumnya ("Sisi tegak berbentuk trapesium") dan subbab berikutnya ("Menghitung perbandingan alas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisi tegak berbentuk trapesium" sebagai bekal masuk; tanpa bekal itu, contoh pot bunga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung perbandingan alas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pot bunga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menghitung perbandingan alas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung perbandingan alas secara tepat dalam rangkaian limas terpancung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung perbandingan alas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung perbandingan alas dalam limas terpancung</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung perbandingan alas, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — menghitung perbandingan alas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di limas terpancung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung perbandingan alas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung perbandingan alas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang limas terpancung yang memuat menghitung perbandingan alas: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada menghitung perbandingan alas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung perbandingan alas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung perbandingan alas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini limas terpancung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pot bunga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pot bunga" sebagai bekal masuk; tanpa bekal itu, menghitung perbandingan alas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal limas terpancung untuk dipakai pada bab berikutnya, "Jaring-jaring bangun sisi datar". Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung perbandingan alas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas konsep limas terpancung (frustum of a pyramid) hasil pemotongan sejajar alas, kesebangunan dua alas, sifat sisi tegak trapesium sama kaki, contoh pot bunga, serta perhitungan perbandingan alas dan tinggi.</p>
+<details>
+<summary><h3>A. Memotong limas sejajar alas</h3></summary>
+<p><strong>Catatan:</strong> pembentukan limas terpancung dari pemotongan limas oleh bidang sejajar alas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan pembentukan frustum limas melalui pemotongan sejajar alas serta menentukan jumlah unsur F, E, V setelah pemancungan.</p><h4>Poin bahasan</h4><ul><li>pembentukan limas terpancung dari pemotongan limas oleh bidang sejajar alas</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika sebuah limas dipotong oleh bidang datar sejajar alas pada ketinggian tertentu, bagian antara bidang potong dan alas disebut limas terpancung (frustum), sedangkan bagian atasnya adalah limas kecil yang sebangun. Pada frustum segi-n, F = n + 2, E = 3n, V = 2n (identik secara topologis dengan prisma segi-n, namun alas dan tutup tidak kongruen).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tarik bidang potong sejajar alas pada jarak h_frustum dari alas bawah.</li><li>Pisahkan limas kecil bagian atas bertinggi t_kecil = t_asal - h_frustum.</li><li>Hitung F = n + 2, E = 3n, V = 2n untuk frustum.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas segi empat beraturan bertinggi t_asal = 15 cm dipotong sejajar alas pada ketinggian 10 cm dari alas. Terbentuk limas kecil bertinggi t_kecil = 5 cm di atas, dan limas terpancung bertinggi h = 10 cm di bawah dengan F = 6, E = 12, V = 8.</p><p><strong>Latihan Mandiri:</strong> Jika sebuah limas segi lima beraturan dipancung sejajar alas, berapa jumlah sisi, rusuk, dan titik sudut pada limas terpancung yang terbentuk? Kunci: n = 5, maka F = 7, E = 15, V = 10 (Euler: 10 - 15 + 7 = 2).</p><h4>Batas Cakupan</h4><p>Hanya membahas pemotongan sejajar alas (frustum); pemotongan miring (truncated pyramid tidak sejajar alas) di luar cakupan.</p><h4>Keterkaitan</h4><p>Dari: Bab 5 tentang limas beraturan; ke: Subbab 6B tentang dua alas sebangun. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Menganggap limas terpancung memiliki jumlah titik sudut yang sama dengan limas utuh (n + 1), padahal bertambah menjadi 2n.</p>
+</details>
+<details>
+<summary><h3>B. Dua alas sebangun</h3></summary>
+<p><strong>Catatan:</strong> kesebangunan antara alas bawah dan tutup atas pada limas terpancung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan rasio kesebangunan tinggi untuk menentukan panjang sisi dan luas tutup atas terhadap alas bawah.</p><h4>Poin bahasan</h4><ul><li>kesebangunan antara alas bawah dan tutup atas pada limas terpancung</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Karena bidang potong sejajar alas, tutup atas B_2 dan alas bawah B_1 sebangun dengan faktor skala k = t_kecil / t_asal (0 < k < 1). Panjang sisi tutup s_2 = k * s_1, dan luas tutup memenuhi B_2 = k^2 * B_1.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung rasio tinggi k = t_kecil / t_asal.</li><li>Tentukan panjang sisi tutup atas s_2 = k * s_1.</li><li>Hitung luas tutup atas B_2 = k^2 * B_1.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas segi empat beraturan bersisi alas s_1 = 12 cm dan tinggi total t_asal = 18 cm dipotong pada jarak 12 cm dari alas (sehingga t_kecil = 6 cm). Faktor skala k = 6 / 18 = 1/3, sehingga sisi tutup atas s_2 = (1/3)*12 = 4 cm dan luas tutup B_2 = (1/9)*144 = 16 cm^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah limas beraturan dengan luas alas 100 cm^2 dan tinggi total 20 cm dipotong sejajar alas pada ketinggian 8 cm dari alas. Tentukan luas tutup atas B_2. Kunci: t_kecil = 12 cm, k = 12/20 = 0,6; B_2 = 0,6^2 * 100 = 36 cm^2.</p><h4>Batas Cakupan</h4><p>Berlaku pada perbandingan bidang alas-tutup limas terpancung; tidak membahas rumus volume frustum 1/3 * h * (B1 + B2 + sqrt(B1*B2)) secara penuh (Buku 16).</p><h4>Keterkaitan</h4><p>Dari: Subbab 6A tentang pemotongan sejajar alas; ke: Subbab 6C tentang sisi tegak berbentuk trapesium. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Mengalikan luas alas bawah dengan k alih-alih k^2 untuk mencari luas tutup atas.</p>
+</details>
+<details>
+<summary><h3>C. Sisi tegak berbentuk trapesium</h3></summary>
+<p><strong>Catatan:</strong> analisis bentuk trapesium sama kaki pada sisi tegak limas terpancung beraturan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan sisi sejajar dan apotema sisi miring (tinggi trapesium) pada setiap sisi tegak limas terpancung beraturan.</p><h4>Poin bahasan</h4><ul><li>analisis bentuk trapesium sama kaki pada sisi tegak limas terpancung beraturan</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada frustum limas beraturan, setiap sisi tegak berbentuk trapesium sama kaki dengan dua sisi sejajar s_1 (alas) dan s_2 (tutup), kaki miring sepanjang e_f (selisih rusuk tegak), dan tinggi trapesium berupa apotema frustum l_f. Jika tinggi frustum h dan selisih apotema alas delta_a = a_1 - a_2, berlaku l_f = sqrt(h^2 + delta_a^2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan panjang sisi sejajar s_1 dan s_2 serta selisih apotema alas delta_a.</li><li>Hitung tinggi trapesium sisi tegak l_f = sqrt(h^2 + delta_a^2).</li><li>Hitung luas satu trapesium: L_trap = 0,5 * (s_1 + s_2) * l_f.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Frustum limas segi empat beraturan memiliki s_1 = 14 cm (a_1 = 7 cm), s_2 = 6 cm (a_2 = 3 cm), dan tinggi frustum h = 3 cm. Maka delta_a = 7 - 3 = 4 cm, tinggi trapesium l_f = sqrt(3^2 + 4^2) = 5 cm, dan luas satu sisi tegak trapesium = 0,5 * (14 + 6) * 5 = 50 cm^2.</p><p><strong>Latihan Mandiri:</strong> Diketahui frustum limas persegi dengan s_1 = 20 cm, s_2 = 8 cm, dan tinggi trapesium sisi tegak l_f = 10 cm. Hitung tinggi vertikal frustum h dan luas keempat sisi tegaknya. Kunci: delta_a = 10 - 4 = 6 cm; h = sqrt(10^2 - 6^2) = 8 cm; luas 4 trapesium = 4 * 0,5*(20+8)*10 = 560 cm^2.</p><h4>Batas Cakupan</h4><p>Terbatas pada frustum limas beraturan dengan sisi tegak trapesium sama kaki kongruen.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6B tentang dua alas sebangun; ke: Subbab 6D tentang contoh pot bunga. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Menggunakan tinggi vertikal h frustum secara langsung sebagai tinggi trapesium miring l_f.</p>
+</details>
+<details>
+<summary><h3>D. Contoh pot bunga</h3></summary>
+<p><strong>Catatan:</strong> pemodelan pot bunga kotak melebar ke atas sebagai limas terpancung terbalik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memodelkan wadah terbuka berbentuk limas terpancung terbalik dan menghitung dimensi rusuk miring serta kebutuhan luas dinding sisi tegaknya.</p><h4>Poin bahasan</h4><ul><li>pemodelan pot bunga kotak melebar ke atas sebagai limas terpancung terbalik</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Pot bunga atau corong persegi berbentuk frustum terbalik memiliki alas bawah kecil s_2, bukaan atas lebih lebar s_1, dan tinggi tegak h. Untuk satu rusuk miring pojok, pergeseran diagonal per sudut adalah delta_R = ((s_1 - s_2)/2) * sqrt(2), sehingga rusuk miring e_f = sqrt(h^2 + delta_R^2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi ukuran bukaan atas s_1, alas bawah s_2, dan tinggi pot h.</li><li>Hitung tinggi trapesium sisi tegak l_f = sqrt(h^2 + ((s_1 - s_2)/2)^2).</li><li>Hitung luas dinding samping (4 trapesium) dan alas bawah (tanpa tutup atas).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah pot bunga kayu berbentuk frustum terbalik memiliki bukaan atas 30 cm x 30 cm, alas bawah 18 cm x 18 cm, dan tinggi h = 8 cm. Maka delta_a = (30 - 18)/2 = 6 cm, tinggi sisi miring l_f = sqrt(8^2 + 6^2) = 10 cm, dan luas 4 dinding kayu = 4 * 0,5*(30+18)*10 = 960 cm^2.</p><p><strong>Latihan Mandiri:</strong> Pot persegi terbuka berbukaan atas 24 cm x 24 cm, alas bawah 12 cm x 12 cm, dan tinggi sisi miring trapesium l_f = 10 cm. Hitung tinggi tegak pot h dan total luas kayu dinding + alas bawah. Kunci: delta_a = 6 cm -> h = 8 cm; dinding = 4*0,5*(24+12)*10 = 720 cm^2; alas = 144 cm^2; total = 864 cm^2.</p><h4>Batas Cakupan</h4><p>Khusus model pot bersisi datar (limas terpancung); pot bulat atau kerucut terpancung masuk cakupan Buku 15.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6C tentang sisi tegak trapesium; ke: Subbab 6E tentang menghitung perbandingan alas. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memasukkan luas tutup atas pada perhitungan pot bunga padahal bagian atas pot terbuka.</p>
+</details>
+<details>
+<summary><h3>E. Menghitung perbandingan alas</h3></summary>
+<p><strong>Catatan:</strong> menentukan tinggi limas asal dan rasio luas alas dari dua penampang limas terpancung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merekonstruksi tinggi limas asal t_asal dari ukuran alas bawah s_1, tutup atas s_2, dan tinggi frustum h melalui perbandingan segitiga sebangun.</p><h4>Poin bahasan</h4><ul><li>menentukan tinggi limas asal dan rasio luas alas dari dua penampang limas terpancung</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Dengan kesebangunan segitiga siku-siku pada irisan tengah limas, berlaku t_kecil / (t_kecil + h) = s_2 / s_1. Dari sini diperoleh rumus eksplisit t_kecil = (h * s_2) / (s_1 - s_2) dan t_asal = (h * s_1) / (s_1 - s_2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Masukkan nilai s_1, s_2, dan h ke persamaan kesebangunan.</li><li>Hitung t_kecil = (h * s_2) / (s_1 - s_2) dan t_asal = t_kecil + h.</li><li>Verifikasi rasio luas alas B_2 / B_1 = (s_2 / s_1)^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah limas terpancung memiliki sisi alas s_1 = 15 cm, sisi tutup s_2 = 5 cm, dan tinggi frustum h = 12 cm. Tinggi limas kecil yang terpotong adalah t_kecil = (12 * 5) / (15 - 5) = 60 / 10 = 6 cm, sehingga tinggi limas asal adalah 6 + 12 = 18 cm. Perbandingan luas tutup terhadap alas adalah (5/15)^2 = 1 : 9.</p><p><strong>Latihan Mandiri:</strong> Suatu frustum bersisi alas s_1 = 20 cm, sisi tutup s_2 = 12 cm, dan tinggi frustum h = 10 cm. Tentukan tinggi limas asal sebelum dipancung dan rasio luas B_2 : B_1. Kunci: t_kecil = (10*12)/(20-12) = 15 cm; t_asal = 25 cm; B_2 : B_1 = 9 : 25.</p><h4>Batas Cakupan</h4><p>Membahas rekonstruksi tinggi dan rasio luas alas pada limas terpancung; perbandingan volume dibahas di Buku 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6D tentang contoh pot bunga; ke: Bab 7 tentang jaring-jaring bangun sisi datar. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Memakai rasio luas langsung (B_2 / B_1) alih-alih rasio panjang sisi (s_2 / s_1) pada perbandingan kesebangunan tinggi.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Jaring-jaring bangun sisi datar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui jaring-jaring kubus; Jaring-jaring balok; Jaring-jaring prisma; Jaring-jaring limas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jaring-jaring bangun sisi datar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Jaring-jaring kubus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jaring-jaring kubus secara tepat dalam rangkaian jaring-jaring bangun sisi datar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jaring-jaring kubus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jaring-jaring kubus dalam jaring-jaring bangun sisi datar</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jaring-jaring kubus, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — jaring-jaring kubus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jaring-jaring bangun sisi datar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jaring-jaring kubus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jaring-jaring kubus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jaring-jaring bangun sisi datar yang memuat jaring-jaring kubus: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada jaring-jaring kubus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jaring-jaring kubus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jaring-jaring kubus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jaring-jaring bangun sisi datar. Ruang subbab berikutnya ("Jaring-jaring balok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jaring-jaring kubus meletakkan bekal bagi seluruh rangkaian jaring-jaring bangun sisi datar. Ke depan, hasilnya diteruskan ke "Jaring-jaring balok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Jaring-jaring balok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jaring-jaring balok secara tepat dalam rangkaian jaring-jaring bangun sisi datar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jaring-jaring balok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jaring-jaring balok dalam jaring-jaring bangun sisi datar</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jaring-jaring balok dipahami mengikuti pakem cabang Geometri — konstruksi berjangka-penggaris serta GPS trilaterasi. Pembaca dikenalkan pada kosakata pokoknya — jaring-jaring balok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jaring-jaring bangun sisi datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jaring-jaring balok bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jaring-jaring balok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jaring-jaring bangun sisi datar diambil kasus yang memuat jaring-jaring balok, lalu jaring-jaring balok dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jaring-jaring balok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jaring-jaring balok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jaring-jaring bangun sisi datar. Ruang subbab sebelumnya ("Jaring-jaring kubus") dan subbab berikutnya ("Jaring-jaring prisma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jaring-jaring kubus" sebagai bekal masuk; tanpa bekal itu, jaring-jaring balok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jaring-jaring prisma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan jaring-jaring bangun sisi datar dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Jaring-jaring prisma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jaring-jaring prisma secara tepat dalam rangkaian jaring-jaring bangun sisi datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jaring-jaring prisma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jaring-jaring prisma dalam jaring-jaring bangun sisi datar</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jaring-jaring prisma dipahami mengikuti pakem cabang Geometri — syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Istilah penyusunnya — jaring-jaring prisma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jaring-jaring bangun sisi datar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jaring-jaring prisma bertumpu pada pakem cabang ini: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jaring-jaring prisma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jaring-jaring bangun sisi datar diambil kasus yang memuat jaring-jaring prisma, lalu jaring-jaring prisma dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jaring-jaring prisma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jaring-jaring prisma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jaring-jaring bangun sisi datar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jaring-jaring balok") dan subbab berikutnya ("Jaring-jaring limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jaring-jaring balok" sebagai bekal masuk; tanpa bekal itu, jaring-jaring prisma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jaring-jaring limas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan jaring-jaring bangun sisi datar dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada jaring-jaring prisma, kekeliruan khas pembaca adalah tertukar antara jaring-jaring prisma dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Jaring-jaring limas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jaring-jaring limas secara tepat dalam rangkaian jaring-jaring bangun sisi datar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jaring-jaring limas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jaring-jaring limas dalam jaring-jaring bangun sisi datar</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jaring-jaring limas sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Pembaca dikenalkan pada kosakata pokoknya — jaring-jaring limas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jaring-jaring bangun sisi datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jaring-jaring limas diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jaring-jaring limas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jaring-jaring limas dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada jaring-jaring limas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jaring-jaring limas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jaring-jaring limas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jaring-jaring bangun sisi datar. Ruang subbab sebelumnya ("Jaring-jaring prisma") dan subbab berikutnya ("Memilih jaring-jaring yang benar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jaring-jaring prisma" sebagai bekal masuk; tanpa bekal itu, jaring-jaring limas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih jaring-jaring yang benar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jaring-jaring limas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada jaring-jaring limas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jaring-jaring bangun sisi datar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memilih jaring-jaring yang benar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih jaring-jaring yang benar secara tepat dalam rangkaian jaring-jaring bangun sisi datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih jaring-jaring yang benar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih jaring-jaring yang benar dalam jaring-jaring bangun sisi datar</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih jaring-jaring yang benar dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — memilih jaring-jaring yang benar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jaring-jaring bangun sisi datar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih jaring-jaring yang benar bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih jaring-jaring yang benar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jaring-jaring bangun sisi datar diambil kasus yang memuat memilih jaring-jaring yang benar, lalu memilih jaring-jaring yang benar dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih jaring-jaring yang benar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih jaring-jaring yang benar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jaring-jaring bangun sisi datar. Ruang subbab sebelumnya ("Jaring-jaring limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jaring-jaring limas" sebagai bekal masuk; tanpa bekal itu, memilih jaring-jaring yang benar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jaring-jaring bangun sisi datar untuk dipakai pada bab berikutnya, "Diagonal sisi dan diagonal ruang". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan jaring-jaring bangun sisi datar dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengklasifikasikan seluruh 11 jaring-jaring kubus, prinsip jaring-jaring balok, prisma, dan limas, aturan F - 1 garis lipatan serta pemeriksaan keliling potongan untuk memvalidasi jaring-jaring.</p>
+<details>
+<summary><h3>A. Jaring-jaring kubus</h3></summary>
+<p><strong>Catatan:</strong> klasifikasi 11 jaring-jaring kubus unik beserta aturan penolakan pola 2x2 dan 5-segaris.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengelompokkan 11 jaring-jaring kubus (enam pola 1-4-1, tiga pola 2-3-1, satu pola 2-2-2, satu pola 3-3) serta membedakan mana yang bukan jaring-jaring kubus dari 35 heksamino.</p><h4>Poin bahasan</h4><ul><li>klasifikasi 11 jaring-jaring kubus unik beserta aturan penolakan pola 2x2 dan 5-segaris</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Dari 35 heksamino (gabungan 6 persegi), hanya 11 yang dapat dilipat menjadi kubus (di bawah rotasi dan pencerminan): enam pola 1-4-1, tiga pola 2-3-1, satu tangga 2-2-2, dan satu pola 3-3. Setiap jaring-jaring kubus bersisi 1 satuan memiliki tepat F - 1 = 5 garis lipatan dan keliling luar tepat 14 satuan (karena 7 rusuk dipotong, tiap potongan memberi 2 tepi luar).</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa apakah terdapat blok 2x2 persegi atau baris 5 persegi lurus; jika ada, langsung tolak.</li><li>Hitung keliling luar; jaring-jaring kubus valid harus berkeliling 14 satuan.</li><li>Lakukan uji lipat mental dengan menetapkan satu persegi tengah sebagai alas.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pola 1-4-1 berbentuk salib terdiri dari 4 persegi berderet mendatar dengan 1 persegi di atas dan 1 di bawah. Ia memiliki 5 garis lipatan, tanpa blok 2x2, dan keliling 14 satuan sehingga valid. Sebaliknya, blok 2x3 persegi memiliki dua blok 2x2 dan keliling hanya 10 satuan sehingga gagal dilipat.</p><p><strong>Latihan Mandiri:</strong> Dari dua pola 6 persegi: (a) tangga 2-2-2 dan (b) deret 5 persegi dengan 1 persegi di atasnya, manakah yang valid menjadi jaring-jaring kubus dan berapa keliling masing-masing? Kunci: (a) valid, keliling 14 satuan; (b) tidak valid karena 5 persegi segaris bertumpuk saat dilipat, keliling 14 satuan.</p><h4>Batas Cakupan</h4><p>Khusus klasifikasi 11 jaring-jaring kubus; pembahasan detail sisi berhadapan diperdalam pada subbab E.</p><h4>Keterkaitan</h4><p>Dari: Bab 6 tentang limas terpancung; ke: Subbab 7B tentang jaring-jaring balok. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap pola hasil rotasi atau pencerminan dari pola 1-4-1 sebagai jaring-jaring kubus baru yang ke-12.</p>
+</details>
+<details>
+<summary><h3>B. Jaring-jaring balok</h3></summary>
+<p><strong>Catatan:</strong> syarat kesesuaian ukuran sisi yang bertemu saat jaring-jaring balok dilipat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi validitas jaring-jaring balok berdasarkan kesesuaian panjang rusuk tepi yang bertemu (edge-matching) pada tiga pasangan ukuran p, l, t.</p><h4>Poin bahasan</h4><ul><li>syarat kesesuaian ukuran sisi yang bertemu saat jaring-jaring balok dilipat</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Berbeda dari kubus yang seluruh sisinya persegi sama besar, jaring-jaring balok terdiri atas 3 pasang persegi panjang (p x l, p x t, l x t). Syarat mutlak selain topologi 11 pola dasar adalah panjang setiap tepi bebas yang akan bertemu saat dilipat harus sama persis.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi ukuran panjang dan lebar setiap persegi panjang pada jaring-jaring.</li><li>Pasangkan sisi berhadapan yang kongruen (harus berjarak tepat satu bidang pada deret lurus).</li><li>Periksa bahwa dua tepi yang berdekatan saat dilipat berukuran sama (misal t dengan t).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Balok berukuran 8 cm x 5 cm x 3 cm memiliki pita tengah berisi empat persegi panjang 8x3, 5x3, 8x3, 5x3. Tutup atas dan tutup bawah berukuran 8x5 menempel pada dua sisi 8x3 dengan tepi sepanjang 8 cm menempel dan tepi sepanjang 5 cm sejajar tepi 5x3.</p><p><strong>Latihan Mandiri:</strong> Jika pita tengah jaring-jaring balok berukuran 10x4, 6x4, 10x4, 6x4, tentukan ukuran dua persegi panjang penutupnya dan tepi mana yang harus menempel agar tidak salah ukuran. Kunci: penutup berukuran 10 cm x 6 cm; harus ditempelkan di tepi 10 cm (atau di tepi 6 cm dengan panjang sisi bebas 10 cm).</p><h4>Batas Cakupan</h4><p>Dibatasi pada verifikasi ukuran dan pelipatan jaring-jaring balok; desain kemasan lengkap dibahas di Bab 15 dan 17.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7A tentang jaring-jaring kubus; ke: Subbab 7C tentang jaring-jaring prisma. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menempelkan persegi panjang 8x5 pada sisi 5x3 dengan orientasi terbalik (tepi 8 cm menempel ke tepi 5 cm).</p>
+</details>
+<details>
+<summary><h3>C. Jaring-jaring prisma</h3></summary>
+<p><strong>Catatan:</strong> generalisasi jaring-jaring prisma tegak segi-n dengan F - 1 lipatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merancang jaring-jaring prisma tegak segi-n (segitiga, trapesium, segi lima, segi enam) dan menentukan jumlah persegi panjang penyusun selimutnya.</p><h4>Poin bahasan</h4><ul><li>generalisasi jaring-jaring prisma tegak segi-n dengan F - 1 lipatan</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jaring-jaring prisma tegak segi-n terdiri atas n persegi panjang yang berderet memanjang (total panjang sama dengan keliling alas K_alas, lebar sama dengan tinggi prisma t_p) serta 2 bidang alas-tutup segi-n kongruen di sisi berlawanan dengan F - 1 = n + 1 garis lipatan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung panjang sisi-sisi alas segi-n: s_1, s_2, ..., s_n.</li><li>Susun n persegi panjang selebar s_i dan tinggi t_p secara berurutan.</li><li>Tempelkan dua poligon segi-n di sisi atas dan bawah salah satu persegi panjang dengan orientasi pencerminan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Prisma tegak trapesium sama kaki dengan sisi alas 4 cm, 5 cm, 10 cm, 5 cm dan tinggi prisma 12 cm memiliki jaring-jaring berupa 4 persegi panjang berdampingan selebar total 24 cm (panjang 12 cm) serta 2 trapesium sama kaki yang menempel pada sisi 10 cm di atas dan bawah.</p><p><strong>Latihan Mandiri:</strong> Sebuah prisma tegak segi enam beraturan memiliki rusuk alas 4 cm dan tinggi prisma 9 cm. Berapa jumlah bidang pada jaring-jaringnya, jumlah garis lipatan, dan ukuran persegi panjang gabungan selimutnya? Kunci: 8 bidang (2 segi enam + 6 persegi panjang), 7 garis lipatan, pita persegi panjang berukuran 24 cm x 9 cm.</p><h4>Batas Cakupan</h4><p>Membahas jaring-jaring prisma tegak segi-n secara umum; prisma miring telah dibahas pada Bab 4.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7B tentang jaring-jaring balok; ke: Subbab 7D tentang jaring-jaring limas. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membuat pita selimut prisma dengan panjang kurang dari keliling alas atau menempelkan tutup tidak berlawanan sisi.</p>
+</details>
+<details>
+<summary><h3>D. Jaring-jaring limas</h3></summary>
+<p><strong>Catatan:</strong> dua tipe jaring-jaring limas: tipe bintang berpusat alas dan tipe kipas berpusat puncak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun jaring-jaring limas segi-n dalam pola bintang (semua segitiga menempel di rusuk alas) maupun pola kipas (segitiga saling bersambung di titik puncak).</p><h4>Poin bahasan</h4><ul><li>dua tipe jaring-jaring limas: tipe bintang berpusat alas dan tipe kipas berpusat puncak</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jaring-jaring limas segi-n memiliki n + 1 bidang (1 alas segi-n dan n segitiga sisi tegak) serta n garis lipatan. Pada pola bintang, setiap segitiga menempel pada masing-masing sisi alas. Pada pola kipas, satu segitiga menempel di alas dan n - 1 segitiga lainnya berjejer melalui rusuk tegak.</p><h4>Rumus &amp; prosedur</h4><ol><li>Untuk pola bintang: gambar alas segi-n lalu bangun segitiga sisi tegak pada tiap sisinya.</li><li>Untuk pola kipas: gambar alas, tempelkan 1 segitiga di satu sisi alas, lalu sambungkan segitiga berikutnya pada rusuk tegak dengan sudut puncak yang sama.</li><li>Verifikasi kesamaan panjang rusuk tegak yang saling bertemu saat dilipat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada limas segi empat beraturan alas persegi 6 cm x 6 cm dan rusuk tegak 5 cm (tinggi segitiga 4 cm), pola bintang berupa persegi 6x6 di tengah dikelilingi 4 segitiga sama kaki berkaki 5 cm dan tinggi 4 cm di keempat sisinya.</p><p><strong>Latihan Mandiri:</strong> Limas segitiga beraturan (tetrahedron) bersisi 8 cm dibuka menjadi jaring-jaring. Sebutkan dua pola jaring-jaring yang mungkin terbentuk dari 4 segitiga sama sisi tersebut. Kunci: pola segitiga besar bersisi 16 cm (1 alas tengah + 3 segitiga di tepinya) dan pola jajar genjang berderet 4 segitiga.</p><h4>Batas Cakupan</h4><p>Fokus pada pola jaring-jaring limas beraturan dan limas segitiga; kelonggaran lem kertas dibahas pada Bab 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7C tentang jaring-jaring prisma; ke: Subbab 7E tentang memilih jaring-jaring yang benar. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggambar sisi tegak limas segi empat beraturan sebagai segitiga sembarang yang panjang rusuk kakinya berbeda-beda.</p>
+</details>
+<details>
+<summary><h3>E. Memilih jaring-jaring yang benar</h3></summary>
+<p><strong>Catatan:</strong> metode penentuan sisi berhadapan dan pengujian cepat kesalahan jaring-jaring.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan pasangan sisi yang saling berhadapan pada jaring-jaring kubus/balok yang diberikan serta menemukan alasan penolakan pada pola pengecoh.</p><h4>Poin bahasan</h4><ul><li>metode penentuan sisi berhadapan dan pengujian cepat kesalahan jaring-jaring</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada jaring-jaring kubus/balok, dua sisi dalam satu deret lurus yang dipisahkan tepat satu persegi selalu berhadapan. Aturan L-loncat (huruf Z atau pola 2-2-2) memetakan sisi berhadapan dengan memutar 90 derajat melintasi sudut engsel.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan satu sisi tengah sebagai alas bawah (Bawah).</li><li>Tandai empat sisi yang langsung menempel atau berlipat ke atas sebagai Depan, Belakang, Kiri, Kanan.</li><li>Periksa apakah sisi ke-6 jatuh tepat di posisi Atas atau menimpa salah satu sisi lain.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada pola tangga 2-2-2 yang diberi nomor 1-2 (baris atas), 3-4 (baris tengah, 3 di bawah 2), 5-6 (baris bawah, 5 di bawah 4): jika 3 adalah Alas, maka 2 adalah Belakang, 4 adalah Kanan, 1 menjadi Kiri (melipat dari 2), 5 menjadi Depan (melipat dari 4), dan 6 menjadi Atas. Jadi pasangan berhadapannya (3,6), (2,5), (1,4).</p><p><strong>Latihan Mandiri:</strong> Pada pola 1-4-1 berisi deret mendatar A-B-C-D dengan E di atas B dan F di bawah D, tentukan sisi yang berhadapan dengan A dan B. Kunci: A berhadapan dengan C; B berhadapan dengan D; E berhadapan dengan F.</p><h4>Batas Cakupan</h4><p>Dibatasi pada pengujian logika pelipatan jaring-jaring kubus, balok, prisma, dan limas pada soal pilihan atau rancangan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7D tentang jaring-jaring limas; ke: Bab 8 tentang diagonal sisi dan diagonal ruang. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira dua sisi yang bersentuhan tepi pada jaring-jaring bisa menjadi sisi yang saling berhadapan setelah dilipat.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Diagonal sisi dan diagonal ruang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui menghitung diagonal sisi; Menghitung diagonal ruang; Rumus akar tiga; Contoh balok ruang kelas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagonal sisi dan diagonal ruang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menghitung diagonal sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung diagonal sisi secara tepat dalam rangkaian diagonal sisi dan diagonal ruang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung diagonal sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung diagonal sisi dalam diagonal sisi dan diagonal ruang</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung diagonal sisi dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — menghitung diagonal sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagonal sisi dan diagonal ruang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung diagonal sisi bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung diagonal sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagonal sisi dan diagonal ruang diambil kasus yang memuat menghitung diagonal sisi, lalu menghitung diagonal sisi dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung diagonal sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung diagonal sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam diagonal sisi dan diagonal ruang. Ruang subbab berikutnya ("Menghitung diagonal ruang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung diagonal sisi meletakkan bekal bagi seluruh rangkaian diagonal sisi dan diagonal ruang. Ke depan, hasilnya diteruskan ke "Menghitung diagonal ruang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan diagonal sisi dan diagonal ruang dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung diagonal sisi, kekeliruan khas pembaca adalah tertukar antara menghitung diagonal sisi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung diagonal ruang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung diagonal ruang secara tepat dalam rangkaian diagonal sisi dan diagonal ruang. Pada akhir subbab, pembaca sanggup membedakan menghitung diagonal ruang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagonal sisi dan diagonal ruang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung diagonal ruang dalam diagonal sisi dan diagonal ruang</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung diagonal ruang dipahami mengikuti pakem cabang Geometri — konstruksi berjangka-penggaris serta GPS trilaterasi. Istilah penyusunnya — menghitung diagonal ruang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagonal sisi dan diagonal ruang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung diagonal ruang bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung diagonal ruang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagonal sisi dan diagonal ruang diambil kasus yang memuat menghitung diagonal ruang, lalu menghitung diagonal ruang dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung diagonal ruang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung diagonal ruang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam diagonal sisi dan diagonal ruang. Ruang subbab sebelumnya ("Menghitung diagonal sisi") dan subbab berikutnya ("Rumus akar tiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung diagonal sisi" sebagai bekal masuk; tanpa bekal itu, menghitung diagonal ruang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rumus akar tiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan diagonal sisi dan diagonal ruang dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung diagonal ruang, kekeliruan khas pembaca adalah tertukar antara menghitung diagonal ruang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Rumus akar tiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus akar tiga secara tepat dalam rangkaian diagonal sisi dan diagonal ruang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rumus akar tiga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus akar tiga dalam diagonal sisi dan diagonal ruang</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rumus akar tiga, dibaca persis dalam pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (rumus akar tiga) diurai lebih dulu, sebab kekeliruan pada diagonal sisi dan diagonal ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rumus akar tiga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rumus akar tiga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagonal sisi dan diagonal ruang yang memuat rumus akar tiga: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada rumus akar tiga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rumus akar tiga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rumus akar tiga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagonal sisi dan diagonal ruang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung diagonal ruang") dan subbab berikutnya ("Contoh balok ruang kelas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung diagonal ruang" sebagai bekal masuk; tanpa bekal itu, rumus akar tiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh balok ruang kelas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rumus akar tiga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat berpenyiku 90 derajat dan berpelurus 180 derajat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh balok ruang kelas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh balok ruang kelas secara tepat dalam rangkaian diagonal sisi dan diagonal ruang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh balok ruang kelas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh balok ruang kelas dalam diagonal sisi dan diagonal ruang</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh balok ruang kelas, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh balok ruang kelas) diurai lebih dulu, sebab kekeliruan pada diagonal sisi dan diagonal ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh balok ruang kelas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh balok ruang kelas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagonal sisi dan diagonal ruang yang memuat contoh balok ruang kelas: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada contoh balok ruang kelas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh balok ruang kelas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh balok ruang kelas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam diagonal sisi dan diagonal ruang. Ruang subbab sebelumnya ("Rumus akar tiga") dan subbab berikutnya ("Contoh kubus rusuk dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus akar tiga" sebagai bekal masuk; tanpa bekal itu, contoh balok ruang kelas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kubus rusuk dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh balok ruang kelas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh kubus rusuk dua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kubus rusuk dua secara tepat dalam rangkaian diagonal sisi dan diagonal ruang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kubus rusuk dua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kubus rusuk dua dalam diagonal sisi dan diagonal ruang</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kubus rusuk dua dipahami mengikuti pakem cabang Geometri — postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (contoh kubus rusuk dua) diurai lebih dulu, sebab kekeliruan pada diagonal sisi dan diagonal ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kubus rusuk dua bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kubus rusuk dua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagonal sisi dan diagonal ruang diambil kasus yang memuat contoh kubus rusuk dua, lalu contoh kubus rusuk dua dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kubus rusuk dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kubus rusuk dua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagonal sisi dan diagonal ruang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh balok ruang kelas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh balok ruang kelas" sebagai bekal masuk; tanpa bekal itu, contoh kubus rusuk dua kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagonal sisi dan diagonal ruang untuk dipakai pada bab berikutnya, "Sudut antara rusuk dan bidang". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan diagonal sisi dan diagonal ruang dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memperdalam perhitungan diagonal sisi dan diagonal ruang pada kubus dan balok menggunakan Teorema Pythagoras dua tahap, termasuk analisis rumus a*sqrt(3) serta aplikasi ruang kelas.</p>
+<details>
+<summary><h3>A. Menghitung diagonal sisi</h3></summary>
+<p><strong>Catatan:</strong> perhitungan enam jenis panjang diagonal sisi pada balok (tiga pasang sisi berbeda).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang diagonal sisi pada ketiga pasang bidang sisi balok serta menentukan mana yang terpanjang dan terpendek.</p><h4>Poin bahasan</h4><ul><li>perhitungan enam jenis panjang diagonal sisi pada balok (tiga pasang sisi berbeda)</li><li>Penerapan Teorema Pythagoras ruang untuk diagonal sisi dan diagonal ruang.</li></ul><h4>Definisi &amp; notasi</h4><p>Berbeda dari kubus yang seluruh 12 diagonal sisinya sama, balok p x l x t memiliki 3 nilai panjang diagonal sisi (masing-masing 4 buah): d_alas = sqrt(p^2 + l^2), d_depan = sqrt(p^2 + t^2), dan d_samping = sqrt(l^2 + t^2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi bidang sisi yang memuat diagonal yang ditanyakan.</li><li>Ambil dua rusuk tegak lurus pembentuk bidang sisi tersebut.</li><li>Hitung panjang diagonal sisi menggunakan Teorema Pythagoras 2D.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Balok KLMN.OPQR memiliki p = 12 cm, l = 9 cm, dan t = 8 cm. Panjang diagonal alas KM = sqrt(12^2 + 9^2) = 15 cm, diagonal depan KP = sqrt(12^2 + 8^2) = sqrt(208) = 4*sqrt(13) cm, dan diagonal samping LQ = sqrt(9^2 + 8^2) = sqrt(145) cm.</p><p><strong>Latihan Mandiri:</strong> Diketahui balok dengan p = 15 cm, l = 8 cm, t = 6 cm. Hitung panjang ketiga jenis diagonal sisinya. Kunci: d_alas = sqrt(15^2+8^2) = 17 cm; d_depan = sqrt(15^2+6^2) = sqrt(261) = 3*sqrt(29) cm; d_samping = sqrt(8^2+6^2) = 10 cm.</p><h4>Batas Cakupan</h4><p>Dibatasi pada diagonal sisi bangun ruang berbentuk kubus dan balok; diagonal bidang pada prisma miring atau trapesium tidak dibahas di sini.</p><h4>Keterkaitan</h4><p>Dari: Bab 7 tentang jaring-jaring; ke: Subbab 8B tentang menghitung diagonal ruang. Sumber: Alexander & Koeberlein (2020), Pythagoras 3D; Kemendikbudristek (2022), Diagonal Ruang.</p><h4>Kesalahan umum</h4><p>Menggunakan rusuk tinggi t saat menghitung diagonal sisi alas p x l.</p>
+</details>
+<details>
+<summary><h3>B. Menghitung diagonal ruang</h3></summary>
+<p><strong>Catatan:</strong> penurunan rumus umum diagonal ruang balok d_r = sqrt(p^2 + l^2 + t^2).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan dan menerapkan rumus umum diagonal ruang balok serta membuktikan bahwa keempat diagonal ruang balok sama panjang dan berpotongan di satu titik tengah.</p><h4>Poin bahasan</h4><ul><li>penurunan rumus umum diagonal ruang balok d_r = sqrt(p^2 + l^2 + t^2)</li><li>Penerapan Teorema Pythagoras ruang untuk diagonal sisi dan diagonal ruang.</li></ul><h4>Definisi &amp; notasi</h4><p>Diagonal ruang balok menghubungkan dua titik sudut berseberangan melalui pusat balok (AG, BH, CE, DF). Dengan menyusun segitiga siku-siku ACG (AC = sqrt(p^2 + l^2), CG = t), diperoleh d_r = sqrt(AC^2 + CG^2) = sqrt(p^2 + l^2 + t^2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung diagonal alas AC = sqrt(p^2 + l^2) atau langsung kuadratkan ketiga dimensi.</li><li>Tambahkan kuadrat tinggi t^2 lalu tarik akar kuadratnya.</li><li>Verifikasi bahwa d_r lebih panjang daripada ketiga rusuk dan ketiga diagonal sisi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah balok memiliki p = 12 cm, l = 4 cm, dan t = 3 cm. Panjang diagonal ruangnya adalah d_r = sqrt(12^2 + 4^2 + 3^2) = sqrt(144 + 16 + 9) = sqrt(169) = 13 cm (tripel kuadrat sempurna 3-4-12-13).</p><p><strong>Latihan Mandiri:</strong> Hitung panjang diagonal ruang balok berukuran p = 8 cm, l = 6 cm, t = 24 cm. Kunci: d_r = sqrt(8^2 + 6^2 + 24^2) = sqrt(64 + 36 + 576) = sqrt(676) = 26 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada perhitungan panjang diagonal ruang dan perpotongannya di titik pusat balok.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8A tentang menghitung diagonal sisi; ke: Subbab 8C tentang rumus akar tiga. Sumber: Alexander & Koeberlein (2020), Pythagoras 3D; Kemendikbudristek (2022), Diagonal Ruang.</p><h4>Kesalahan umum</h4><p>Menghitung sqrt(p + l + t) tanpa mengkuadratkan masing-masing dimensi.</p>
+</details>
+<details>
+<summary><h3>C. Rumus akar tiga</h3></summary>
+<p><strong>Catatan:</strong> pembuktian aljabar dan sifat invers rumus d_r = s * sqrt(3) pada kubus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan rumus diagonal ruang kubus d_r = s * sqrt(3) dan membalik rumus tersebut untuk mencari panjang rusuk s atau luas sisi jika diketahui d_r.</p><h4>Poin bahasan</h4><ul><li>pembuktian aljabar dan sifat invers rumus d_r = s * sqrt(3) pada kubus</li><li>Penerapan Teorema Pythagoras ruang untuk diagonal sisi dan diagonal ruang.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada kubus (p = l = t = s), rumus balok menyederhana menjadi d_r = sqrt(s^2 + s^2 + s^2) = sqrt(3*s^2) = s * sqrt(3). Secara terbalik, jika panjang diagonal ruang d_r diketahui, panjang rusuk adalah s = d_r / sqrt(3) = (d_r * sqrt(3)) / 3, dan luas satu sisi adalah L_sisi = d_r^2 / 3.</p><h4>Rumus &amp; prosedur</h4><ol><li>Substitusikan p = l = t = s ke d_r = sqrt(p^2 + l^2 + t^2).</li><li>Untuk mencari s dari d_r, rasionalkan penyebut: s = (d_r * sqrt(3)) / 3.</li><li>Untuk mencari luas sisi tanpa mencari s lebih dulu, gunakan L_sisi = d_r^2 / 3.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kubus memiliki diagonal ruang d_r = 12 cm. Panjang rusuknya adalah s = 12 / sqrt(3) = 4 * sqrt(3) cm, dan luas satu sisi perseginya adalah L_sisi = 12^2 / 3 = 144 / 3 = 48 cm^2.</p><p><strong>Latihan Mandiri:</strong> Jika panjang diagonal ruang kubus adalah 15 cm, hitung panjang rusuk s dan panjang diagonal sisi d_s kubus tersebut. Kunci: s = 15 / sqrt(3) = 5 * sqrt(3) cm; d_s = s * sqrt(2) = 5 * sqrt(6) cm.</p><h4>Batas Cakupan</h4><p>Khusus penurunan dan manipulasi aljabar rumus s * sqrt(3) pada kubus.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8B tentang diagonal ruang balok; ke: Subbab 8D tentang contoh balok ruang kelas. Sumber: Alexander & Koeberlein (2020), Pythagoras 3D; Kemendikbudristek (2022), Diagonal Ruang.</p><h4>Kesalahan umum</h4><p>Mengira diagonal ruang kubus bernilai 12 cm berarti rusuknya juga 12 / 3 = 4 cm (lupa akar kuadrat pada 3).</p>
+</details>
+<details>
+<summary><h3>D. Contoh balok ruang kelas</h3></summary>
+<p><strong>Catatan:</strong> pemodelan jarak terjauh di dalam ruang kelas berbentuk balok.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep diagonal sisi dan diagonal ruang untuk menentukan panjang bentangan kabel atau jangkauan maksimum di dalam ruang kelas.</p><h4>Poin bahasan</h4><ul><li>pemodelan jarak terjauh di dalam ruang kelas berbentuk balok</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Ruang kelas standar dimodelkan sebagai balok berdimensi panjang p, lebar l, dan tinggi langit-langit t. Jarak lurus terjauh antara dua sudut ruangan (dari pojok lantai ke pojok langit-langit seberang) adalah tepat sama dengan panjang diagonal ruang d_r = sqrt(p^2 + l^2 + t^2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur panjang, lebar, dan tinggi ruang kelas dalam satuan meter.</li><li>Bandingkan jalur bentangan kabel menempel dinding (p + l + t) dengan jalur melayang lurus diagonal ruang d_r.</li><li>Hitung selisih panjang jalur untuk analisis efisiensi kabel.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah ruang kelas berukuran p = 8 m, l = 6 m, dan t = 3 m. Jarak lurus dari sudut lantai depan-kiri ke sudut plafon belakang-kanan adalah d_r = sqrt(8^2 + 6^2 + 3^2) = sqrt(64 + 36 + 9) = sqrt(109) m (sekitar 10,44 m), jauh lebih pendek daripada menempel tepi rusuk (8 + 6 + 3 = 17 m).</p><p><strong>Latihan Mandiri:</strong> Sebuah aula berbentuk balok berukuran 12 m x 9 m x 8 m. Berapa panjang tali lurus terpendek yang menghubungkan sudut lantai A ke sudut langit-langit G yang berseberangan? Kunci: AG = sqrt(12^2 + 9^2 + 8^2) = sqrt(144 + 81 + 64) = sqrt(289) = 17 m.</p><h4>Batas Cakupan</h4><p>Berfokus pada jarak lurus diagonal di ruang balok nyata; aturan pemasangan listrik riil di luar buku ini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8C tentang rumus akar tiga; ke: Subbab 8E tentang contoh kubus rusuk dua. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menghitung panjang diagonal lantai sqrt(p^2 + l^2) saja dan lupa memasukkan tinggi plafon t.</p>
+</details>
+<details>
+<summary><h3>E. Contoh kubus rusuk dua</h3></summary>
+<p><strong>Catatan:</strong> analisis lengkap dimensi dan bidang diagonal pada kubus satuan dasar berusuk s = 2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung seluruh ukuran metrik internal kubus berusuk 2 satuan (diagonal sisi, diagonal ruang, luas bidang diagonal, dan jarak pusat ke titik sudut) dalam bentuk akar eksak.</p><h4>Poin bahasan</h4><ul><li>analisis lengkap dimensi dan bidang diagonal pada kubus satuan dasar berusuk s = 2</li><li>Penerapan Teorema Pythagoras ruang untuk diagonal sisi dan diagonal ruang.</li></ul><h4>Definisi &amp; notasi</h4><p>Kubus berusuk s = 2 satuan sering dipakai sebagai model acuan koordinat dan pembanding. Nilainya: rusuk s = 2, diagonal sisi d_s = 2*sqrt(2), diagonal ruang d_r = 2*sqrt(3), jarak pusat kubus ke titik sudut = d_r / 2 = sqrt(3), dan luas satu bidang diagonal (persegi panjang s x d_s) = 2 * 2*sqrt(2) = 4*sqrt(2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung d_s = 2 * sqrt(2) dan d_r = 2 * sqrt(3).</li><li>Tentukan luas bidang diagonal ACGE = AB * AC = s * d_s.</li><li>Hitung jarak dari titik pusat kubus O ke titik sudut A sebesar 0,5 * d_r.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kubus ABCD.EFGH berusuk s = 2 cm: diagonal sisi AC = 2*sqrt(2) cm, diagonal ruang AG = 2*sqrt(3) cm, jarak pusat O ke titik A adalah sqrt(3) cm, dan luas bidang diagonal ACGE = 2 * 2*sqrt(2) = 4*sqrt(2) cm^2.</p><p><strong>Latihan Mandiri:</strong> Untuk kubus berusuk s = 2 cm, hitung keliling bidang diagonal BDHF dan panjang ruas garis dari titik tengah rusuk AB ke titik G. Kunci: keliling BDHF = 2*(2 + 2*sqrt(2)) = 4 + 4*sqrt(2) cm; jarak titik tengah M(AB) ke G = sqrt(1^2 + 2^2 + 2^2) = sqrt(9) = 3 cm.</p><h4>Batas Cakupan</h4><p>Studi kasus metrik lengkap pada kubus s = 2 tanpa melibatkan sudut trigonometri; sudut dibahas pada Bab 9.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8D tentang contoh balok ruang kelas; ke: Bab 9 tentang sudut antara rusuk dan bidang. Sumber: Alexander & Koeberlein (2020), Pythagoras 3D; Kemendikbudristek (2022), Diagonal Ruang.</p><h4>Kesalahan umum</h4><p>Menganggap bidang diagonal ACGE berbentuk persegi berluas s^2, padahal berbentuk persegi panjang berukuran s x (s*sqrt(2)).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Sudut antara rusuk dan bidang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui proyeksi rusuk pada bidang; Menentukan sudut; Contoh rusuk tegak pada alas; Menghitung dengan tangen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut antara rusuk dan bidang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Proyeksi rusuk pada bidang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan proyeksi rusuk pada bidang secara tepat dalam rangkaian sudut antara rusuk dan bidang. Pada akhir subbab, pembaca sanggup membedakan proyeksi rusuk pada bidang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut antara rusuk dan bidang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok proyeksi rusuk pada bidang dalam sudut antara rusuk dan bidang</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah proyeksi rusuk pada bidang, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — proyeksi rusuk pada bidang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut antara rusuk dan bidang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks proyeksi rusuk pada bidang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada proyeksi rusuk pada bidang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut antara rusuk dan bidang yang memuat proyeksi rusuk pada bidang: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada proyeksi rusuk pada bidang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada proyeksi rusuk pada bidang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada proyeksi rusuk pada bidang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut antara rusuk dan bidang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menentukan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, proyeksi rusuk pada bidang meletakkan bekal bagi seluruh rangkaian sudut antara rusuk dan bidang. Ke depan, hasilnya diteruskan ke "Menentukan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menentukan sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan sudut secara tepat dalam rangkaian sudut antara rusuk dan bidang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menentukan sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menentukan sudut dalam sudut antara rusuk dan bidang</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menentukan sudut, dibaca persis dalam pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Unsur istilah yang menyusunnya (menentukan sudut) diurai lebih dulu, sebab kekeliruan pada sudut antara rusuk dan bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menentukan sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menentukan sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut antara rusuk dan bidang yang memuat menentukan sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada menentukan sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menentukan sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menentukan sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut antara rusuk dan bidang. Ruang subbab sebelumnya ("Proyeksi rusuk pada bidang") dan subbab berikutnya ("Contoh rusuk tegak pada alas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Proyeksi rusuk pada bidang" sebagai bekal masuk; tanpa bekal itu, menentukan sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh rusuk tegak pada alas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menentukan sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (geometri bola Riemann dan sajian proyektif dua-titik-hilang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh rusuk tegak pada alas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rusuk tegak pada alas secara tepat dalam rangkaian sudut antara rusuk dan bidang. Pada akhir subbab, pembaca sanggup membedakan contoh rusuk tegak pada alas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut antara rusuk dan bidang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rusuk tegak pada alas dalam sudut antara rusuk dan bidang</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh rusuk tegak pada alas dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (contoh rusuk tegak pada alas) diurai lebih dulu, sebab kekeliruan pada sudut antara rusuk dan bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh rusuk tegak pada alas bertumpu pada pakem cabang ini: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh rusuk tegak pada alas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut antara rusuk dan bidang diambil kasus yang memuat contoh rusuk tegak pada alas, lalu contoh rusuk tegak pada alas dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh rusuk tegak pada alas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh rusuk tegak pada alas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut antara rusuk dan bidang. Ruang subbab sebelumnya ("Menentukan sudut") dan subbab berikutnya ("Menghitung dengan tangen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan sudut" sebagai bekal masuk; tanpa bekal itu, contoh rusuk tegak pada alas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung dengan tangen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan sudut antara rusuk dan bidang dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh rusuk tegak pada alas, kekeliruan khas pembaca adalah tertukar antara contoh rusuk tegak pada alas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menghitung dengan tangen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung dengan tangen secara tepat dalam rangkaian sudut antara rusuk dan bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung dengan tangen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dengan tangen dalam sudut antara rusuk dan bidang</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung dengan tangen sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (menghitung dengan tangen) diurai lebih dulu, sebab kekeliruan pada sudut antara rusuk dan bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung dengan tangen diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung dengan tangen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dengan tangen dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada menghitung dengan tangen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung dengan tangen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dengan tangen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut antara rusuk dan bidang. Ruang subbab sebelumnya ("Contoh rusuk tegak pada alas") dan subbab berikutnya ("Contoh rusuk miring pada alas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rusuk tegak pada alas" sebagai bekal masuk; tanpa bekal itu, menghitung dengan tangen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh rusuk miring pada alas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung dengan tangen sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung dengan tangen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut antara rusuk dan bidang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh rusuk miring pada alas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rusuk miring pada alas secara tepat dalam rangkaian sudut antara rusuk dan bidang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh rusuk miring pada alas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rusuk miring pada alas dalam sudut antara rusuk dan bidang</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh rusuk miring pada alas sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — contoh rusuk miring pada alas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut antara rusuk dan bidang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh rusuk miring pada alas diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh rusuk miring pada alas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh rusuk miring pada alas dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada contoh rusuk miring pada alas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh rusuk miring pada alas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh rusuk miring pada alas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut antara rusuk dan bidang. Ruang subbab sebelumnya ("Menghitung dengan tangen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung dengan tangen" sebagai bekal masuk; tanpa bekal itu, contoh rusuk miring pada alas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut antara rusuk dan bidang untuk dipakai pada bab berikutnya, "Proyeksi titik pada bidang". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh rusuk miring pada alas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rusuk miring pada alas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut antara rusuk dan bidang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas definisi sudut antara garis/rusuk dan bidang melalui proyeksi ortogonal, teknik membangun segitiga siku-siku ruang, perhitungan sudut dengan rasio tangen, serta analisis rusuk tegak dan rusuk miring terhadap alas.</p>
+<details>
+<summary><h3>A. Proyeksi rusuk pada bidang</h3></summary>
+<p><strong>Catatan:</strong> penentuan proyeksi ortogonal ruas garis/rusuk pada suatu bidang datar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan bayangan proyeksi tegak lurus sebuah rusuk atau diagonal ruang pada bidang alas maupun bidang sisi lain.</p><h4>Poin bahasan</h4><ul><li>penentuan proyeksi ortogonal ruas garis/rusuk pada suatu bidang datar</li><li>Proyeksi ortogonal titik/garis ke bidang, jarak terpendek, dan rasio tangen.</li></ul><h4>Definisi &amp; notasi</h4><p>Proyeksi ortogonal ruas garis PQ terhadap bidang V (dengan Q terletak pada V) diperoleh dengan menjatuhkan garis tegak lurus dari P ke bidang V di titik R (sesuai Definisi 3 Buku XI Euclid). Ruas garis RQ adalah proyeksi PQ pada bidang V.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan titik potong garis terhadap bidang (misal Q pada bidang V).</li><li>Tarik garis tegak lurus dari ujung lain P ke bidang V hingga mengenai R.</li><li>Hubungkan R dan Q sebagai segmen proyeksi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kubus ABCD.EFGH, proyeksi diagonal ruang AG terhadap bidang alas ABCD diperoleh dengan menjatuhkan titik G tegak lurus ke alas di titik C. Jadi proyeksi AG pada alas ABCD adalah diagonal sisi AC.</p><p><strong>Latihan Mandiri:</strong> Pada balok ABCD.EFGH, tentukan proyeksi diagonal ruang HB pada bidang sisi DCGH dan pada bidang alas ABCD. Kunci: pada DCGH proyeksi H tetap H dan B jatuh ke C sehingga proyeksinya HC; pada ABCD proyeksi H jatuh ke D sehingga proyeksinya DB.</p><h4>Batas Cakupan</h4><p>Terbatas pada proyeksi garis lurus terhadap bidang datar pada bangun ruang sisi datar; titik ke bidang diperdalam di Bab 10.</p><h4>Keterkaitan</h4><p>Dari: Bab 8 tentang diagonal sisi dan ruang; ke: Subbab 9B tentang menentukan sudut garis-bidang. Sumber: RevisionDojo & SketchMath (2026), Angle Between Line and Plane; Euclid Book XI Def. 3.</p><h4>Kesalahan umum</h4><p>Mengambil garis sembarang pada bidang sebagai proyeksi tanpa memastikan jatuhnya titik ujung tegak lurus terhadap bidang.</p>
+</details>
+<details>
+<summary><h3>B. Menentukan sudut</h3></summary>
+<p><strong>Catatan:</strong> definisi sudut antara garis dan bidang sebagai sudut antara garis dengan proyeksinya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan sudut yang mewakili kemiringan antara garis/rusuk dan bidang, dan membedakannya dari sudut komplemen terhadap garis normal.</p><h4>Poin bahasan</h4><ul><li>definisi sudut antara garis dan bidang sebagai sudut antara garis dengan proyeksinya</li><li>Proyeksi ortogonal titik/garis ke bidang, jarak terpendek, dan rasio tangen.</li></ul><h4>Definisi &amp; notasi</h4><p>Sudut antara garis PQ dan bidang V adalah sudut lancip theta = sudut(PQR) yang dibentuk oleh garis PQ dan proyeksi ortogonalnya RQ pada bidang V, bukan sudut terhadap garis normal (sudut QPR = 90 - theta).</p><h4>Rumus &amp; prosedur</h4><ol><li>Temukan proyeksi RQ dari garis PQ pada bidang V.</li><li>Bentuk segitiga siku-siku PQR dengan siku-siku di R.</li><li>Tandai sudut theta pada titik temu Q antara garis dan proyeksinya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kubus ABCD.EFGH berusuk 5 cm, sudut antara diagonal ruang AG dan bidang alas ABCD adalah sudut GAC pada segitiga siku-siku ACG (siku-siku di C), dengan sisi depan CG = 5 cm dan sisi samping AC = 5*sqrt(2) cm.</p><p><strong>Latihan Mandiri:</strong> Pada balok ABCD.EFGH berukuran p = 6 cm, l = 8 cm, t = 10 cm, sudut antara diagonal ruang DF dan bidang alas ABCD terletak pada titik sudut mana dan dibentuk oleh ruas garis apa saja? Kunci: sudut FDB pada segitiga siku-siku DBF, antara DF dan proyeksinya DB.</p><h4>Batas Cakupan</h4><p>Dibatasi pada identifikasi segitiga siku-siku dan sudut theta antara garis dan bidang.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9A tentang proyeksi rusuk; ke: Subbab 9C tentang rusuk tegak pada alas. Sumber: RevisionDojo & SketchMath (2026), Angle Between Line and Plane; Euclid Book XI Def. 3.</p><h4>Kesalahan umum</h4><p>Mengambil sudut terhadap garis tegak lurus bidang (komplemennya) alih-alih sudut terhadap proyeksi garis.</p>
+</details>
+<details>
+<summary><h3>C. Contoh rusuk tegak pada alas</h3></summary>
+<p><strong>Catatan:</strong> sudut 90 derajat pada rusuk tegak kubus/balok/prisma tegak serta pengecekan tegak lurus bidang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan secara geometris mengapa rusuk tegak prisma tegak/kubus membentuk sudut tepat 90 derajat terhadap bidang alas.</p><h4>Poin bahasan</h4><ul><li>sudut 90 derajat pada rusuk tegak kubus/balok/prisma tegak serta pengecekan tegak lurus bidang</li><li>Proyeksi ortogonal titik/garis ke bidang, jarak terpendek, dan rasio tangen.</li></ul><h4>Definisi &amp; notasi</h4><p>Menurut Definisi 3 Buku XI Euclid, sebuah garis g tegak lurus terhadap bidang V jika g tegak lurus terhadap seluruh garis di V yang melalui titik potongnya (cukup dibuktikan tegak lurus terhadap dua garis berpotongan di V). Proyeksi garis tegak lurus hanyalah satu titik, sehingga sudutnya tepat 90 derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi titik kaki garis pada bidang alas (misal titik A).</li><li>Periksa sudut antara rusuk tegak AE dengan dua rusuk alas yang berpotongan di A (AB dan AD).</li><li>Jika sudut EAB = 90 deg dan sudut EAD = 90 deg, maka AE tegak lurus bidang ABCD (sudut 90 derajat).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada balok KLMN.OPQR, rusuk KO tegak lurus terhadap KL (sisi KLP O adalah persegi panjang) dan tegak lurus terhadap KN (sisi KNRO adalah persegi panjang). Karena KL dan KN berpotongan di K pada bidang KLMN, maka KO tegak lurus bidang KLMN dengan sudut 90 derajat.</p><p><strong>Latihan Mandiri:</strong> Pada prisma tegak segitiga ABC.DEF, sebutkan dua rusuk alas yang membuktikan bahwa rusuk tegak CF membentuk sudut 90 derajat terhadap bidang alas ABC. Kunci: CF tegak lurus CA dan CF tegak lurus CB yang keduanya berpotongan di C pada bidang ABC.</p><h4>Batas Cakupan</h4><p>Fokus pada bukti tegak lurus garis terhadap bidang pada prisma tegak dan kubus.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9B tentang menentukan sudut; ke: Subbab 9D tentang menghitung dengan tangen. Sumber: RevisionDojo & SketchMath (2026), Angle Between Line and Plane; Euclid Book XI Def. 3.</p><h4>Kesalahan umum</h4><p>Menganggap garis yang hanya tegak lurus satu garis di bidang alas sudah pasti tegak lurus bidang alas.</p>
+</details>
+<details>
+<summary><h3>D. Menghitung dengan tangen</h3></summary>
+<p><strong>Catatan:</strong> penggunaan rasio tangen (tan theta = tinggi / proyeksi) untuk menghitung besar sudut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung nilai tangen dan besar sudut dalam derajat antara diagonal/rusuk dengan bidang alas menggunakan panjang proyeksi dan tinggi tegak lurus.</p><h4>Poin bahasan</h4><ul><li>penggunaan rasio tangen (tan theta = tinggi / proyeksi) untuk menghitung besar sudut</li><li>Proyeksi ortogonal titik/garis ke bidang, jarak terpendek, dan rasio tangen.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada segitiga siku-siku PQR dengan PR = tinggi tegak lurus (h) dan RQ = panjang proyeksi (d_proj), rasio tangen sudut garis-bidang adalah tan(theta) = h / d_proj, sehingga theta = arctan(h / d_proj).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung tinggi tegak lurus h = PR.</li><li>Hitung panjang proyeksi pada bidang alas d_proj = RQ.</li><li>Hitung tan(theta) = h / d_proj dan tentukan theta = arctan(h / d_proj) dalam derajat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada balok berukuran p = 8 cm, l = 6 cm, dan t = 5 cm, panjang proyeksi diagonal ruang pada alas adalah d_proj = sqrt(8^2 + 6^2) = 10 cm. Maka tan(theta) = 5 / 10 = 0,5, sehingga theta = arctan(0,5) sekitar 26,57 derajat.</p><p><strong>Latihan Mandiri:</strong> Pada kubus ABCD.EFGH berusuk s cm, hitung nilai eksak tan(theta) untuk sudut antara diagonal ruang AG dan bidang alas ABCD. Kunci: h = s, d_proj = s*sqrt(2), sehingga tan(theta) = s / (s*sqrt(2)) = 1 / sqrt(2) = 0,5 * sqrt(2) (sekitar 35,26 derajat).</p><h4>Batas Cakupan</h4><p>Menghitung sudut dengan rasio tangen serta inversnya pada bangun ruang sisi datar; perhitungan sudut antar-dua bidang di luar fokus utama bab ini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9C tentang sudut 90 derajat; ke: Subbab 9E tentang contoh rusuk miring pada alas. Sumber: RevisionDojo & SketchMath (2026), Angle Between Line and Plane; Euclid Book XI Def. 3.</p><h4>Kesalahan umum</h4><p>Membalik rasio menjadi d_proj / h sehingga menghasilkan sudut komplemen (63,43 deg alih-alih 26,57 deg).</p>
+</details>
+<details>
+<summary><h3>E. Contoh rusuk miring pada alas</h3></summary>
+<p><strong>Catatan:</strong> perhitungan sudut kemiringan rusuk tegak limas dan prisma miring terhadap alas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung sudut kemiringan rusuk tegak limas beraturan atau prisma miring terhadap bidang alas menggunakan proyeksi rusuk ke pusat alas.</p><h4>Poin bahasan</h4><ul><li>perhitungan sudut kemiringan rusuk tegak limas dan prisma miring terhadap alas</li><li>Proyeksi ortogonal titik/garis ke bidang, jarak terpendek, dan rasio tangen.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada limas beraturan T.ABCD, proyeksi rusuk tegak TA pada alas ABCD adalah ruas OA (jari-jari lingkaran luar alas R). Segitiga TOA siku-siku di O memberikan tan(theta) = TO / OA = t / R atau cos(theta) = R / r.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan proyeksi rusuk miring pada alas (OA pada limas).</li><li>Hitung panjang proyeksi R dan tinggi t (atau panjang rusuk miring r).</li><li>Hitung sudut dengan tan(theta) = t / R atau cos(theta) = R / r.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas segi empat beraturan T.ABCD memiliki sisi alas 10 cm sehingga setengah diagonal alas OA = 5 * sqrt(2) cm. Jika tinggi limas TO = 5 * sqrt(2) cm, maka tan(theta) = (5*sqrt(2)) / (5*sqrt(2)) = 1, sehingga sudut antara rusuk TA dan alas ABCD tepat 45 derajat.</p><p><strong>Latihan Mandiri:</strong> Sebuah limas segi enam beraturan memiliki rusuk alas 6 cm (sehingga OA = 6 cm) dan tinggi limas t = 6 * sqrt(3) cm. Hitung besar sudut antara rusuk tegak TA dan bidang alas. Kunci: tan(theta) = (6*sqrt(3)) / 6 = sqrt(3) -> theta = 60 derajat.</p><h4>Batas Cakupan</h4><p>Terbatas pada sudut rusuk miring terhadap alas limas dan prisma miring.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9D tentang menghitung dengan tangen; ke: Bab 10 tentang proyeksi titik pada bidang. Sumber: RevisionDojo & SketchMath (2026), Angle Between Line and Plane; Euclid Book XI Def. 3.</p><h4>Kesalahan umum</h4><p>Menggunakan setengah sisi alas (apotema alas) alih-alih setengah diagonal (R) sebagai proyeksi rusuk tegak limas.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Proyeksi titik pada bidang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui titik proyeksi tegak lurus; Jarak titik ke bidang; Menentukan titik bantu; Contoh sudut puncak limas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyeksi titik pada bidang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Titik proyeksi tegak lurus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik proyeksi tegak lurus secara tepat dalam rangkaian proyeksi titik pada bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai titik proyeksi tegak lurus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok titik proyeksi tegak lurus dalam proyeksi titik pada bidang</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik proyeksi tegak lurus, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — titik proyeksi tegak lurus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyeksi titik pada bidang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik proyeksi tegak lurus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik proyeksi tegak lurus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyeksi titik pada bidang yang memuat titik proyeksi tegak lurus: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada titik proyeksi tegak lurus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik proyeksi tegak lurus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik proyeksi tegak lurus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyeksi titik pada bidang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Jarak titik ke bidang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titik proyeksi tegak lurus meletakkan bekal bagi seluruh rangkaian proyeksi titik pada bidang. Ke depan, hasilnya diteruskan ke "Jarak titik ke bidang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada titik proyeksi tegak lurus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Jarak titik ke bidang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak titik ke bidang secara tepat dalam rangkaian proyeksi titik pada bidang. Pada akhir subbab, pembaca sanggup membedakan jarak titik ke bidang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyeksi titik pada bidang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jarak titik ke bidang dalam proyeksi titik pada bidang</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak titik ke bidang dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — jarak titik ke bidang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyeksi titik pada bidang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak titik ke bidang bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jarak titik ke bidang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyeksi titik pada bidang diambil kasus yang memuat jarak titik ke bidang, lalu jarak titik ke bidang dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak titik ke bidang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak titik ke bidang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyeksi titik pada bidang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Titik proyeksi tegak lurus") dan subbab berikutnya ("Menentukan titik bantu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik proyeksi tegak lurus" sebagai bekal masuk; tanpa bekal itu, jarak titik ke bidang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menentukan titik bantu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyeksi titik pada bidang dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menentukan titik bantu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan titik bantu secara tepat dalam rangkaian proyeksi titik pada bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menentukan titik bantu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menentukan titik bantu dalam proyeksi titik pada bidang</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menentukan titik bantu, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (menentukan titik bantu) diurai lebih dulu, sebab kekeliruan pada proyeksi titik pada bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menentukan titik bantu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menentukan titik bantu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyeksi titik pada bidang yang memuat menentukan titik bantu: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada menentukan titik bantu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menentukan titik bantu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menentukan titik bantu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyeksi titik pada bidang. Ruang subbab sebelumnya ("Jarak titik ke bidang") dan subbab berikutnya ("Contoh sudut puncak limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak titik ke bidang" sebagai bekal masuk; tanpa bekal itu, menentukan titik bantu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh sudut puncak limas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menentukan titik bantu ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konstruksi berjangka-penggaris serta GPS trilaterasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh sudut puncak limas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut puncak limas secara tepat dalam rangkaian proyeksi titik pada bidang. Pada akhir subbab, pembaca sanggup membedakan contoh sudut puncak limas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyeksi titik pada bidang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut puncak limas dalam proyeksi titik pada bidang</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sudut puncak limas dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — contoh sudut puncak limas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyeksi titik pada bidang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sudut puncak limas bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sudut puncak limas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyeksi titik pada bidang diambil kasus yang memuat contoh sudut puncak limas, lalu contoh sudut puncak limas dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sudut puncak limas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sudut puncak limas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyeksi titik pada bidang. Ruang subbab sebelumnya ("Menentukan titik bantu") dan subbab berikutnya ("Menggambar titik proyeksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan titik bantu" sebagai bekal masuk; tanpa bekal itu, contoh sudut puncak limas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar titik proyeksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyeksi titik pada bidang dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menggambar titik proyeksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar titik proyeksi secara tepat dalam rangkaian proyeksi titik pada bidang. Pada akhir subbab, pembaca sanggup membedakan menggambar titik proyeksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyeksi titik pada bidang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar titik proyeksi dalam proyeksi titik pada bidang</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggambar titik proyeksi, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (menggambar titik proyeksi) diurai lebih dulu, sebab kekeliruan pada proyeksi titik pada bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggambar titik proyeksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggambar titik proyeksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyeksi titik pada bidang yang memuat menggambar titik proyeksi: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada menggambar titik proyeksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggambar titik proyeksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggambar titik proyeksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyeksi titik pada bidang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sudut puncak limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut puncak limas" sebagai bekal masuk; tanpa bekal itu, menggambar titik proyeksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proyeksi titik pada bidang untuk dipakai pada bab berikutnya, "Irisan bidang datar pada kubus". Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar titik proyeksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas proyeksi tegak lurus sebuah titik pada suatu bidang, penentuan jarak titik ke bidang melalui bidang bantu tegak lurus, contoh pada puncak limas, serta teknik menggambar titik proyeksi.</p>
+<details>
+<summary><h3>A. Titik proyeksi tegak lurus</h3></summary>
+<p><strong>Catatan:</strong> definisi proyeksi ortogonal titik P pada bidang V.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan letak kaki proyeksi tegak lurus titik sudut kubus atau balok terhadap bidang sisi maupun bidang diagonal.</p><h4>Poin bahasan</h4><ul><li>definisi proyeksi ortogonal titik P pada bidang V</li><li>Proyeksi ortogonal titik/garis ke bidang, jarak terpendek, dan rasio tangen.</li></ul><h4>Definisi &amp; notasi</h4><p>Proyeksi titik P pada bidang V adalah titik P' pada V sedemikian sehingga ruas PP' tegak lurus terhadap seluruh garis pada V yang melalui P'. Jika P sudah terletak pada V, proyeksinya adalah P sendiri.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi titik P dan bidang sasaran V.</li><li>Cari bidang bantu W yang memuat P dan tegak lurus terhadap V.</li><li>Tarik garis dari P tegak lurus garis potong (W, V) hingga memotong di P'.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kubus ABCD.EFGH berusuk 6 cm, proyeksi titik E pada bidang diagonal BDHF dicari lewat bidang tutup EFGH yang tegak lurus BDHF dengan garis potong FH. Tarik garis dari E tegak lurus FH tepat di titik tengah P_tengah(FH), sehingga jarak EP' = 3*sqrt(2) cm.</p><p><strong>Latihan Mandiri:</strong> Pada kubus ABCD.EFGH berusuk 8 cm, tentukan titik proyeksi C pada bidang diagonal BDHF dan panjang ruas proyeksinya. Kunci: proyeksi C pada BDHF adalah titik tengah BD (sebut O), dengan panjang CO = 4 * sqrt(2) cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada proyeksi titik terhadap bidang pada polihedra siku-siku dan limas beraturan.</p><h4>Keterkaitan</h4><p>Dari: Bab 9 tentang proyeksi garis pada bidang; ke: Subbab 10B tentang jarak titik ke bidang. Sumber: RevisionDojo & SketchMath (2026), Angle Between Line and Plane; Euclid Book XI Def. 3.</p><h4>Kesalahan umum</h4><p>Menganggap proyeksi titik selalu jatuh di salah satu titik sudut bidang sasaran.</p>
+</details>
+<details>
+<summary><h3>B. Jarak titik ke bidang</h3></summary>
+<p><strong>Catatan:</strong> perhitungan jarak terpendek titik ke bidang miring pada kubus (misal bidang BDG).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jarak titik sudut ke bidang irisan miring pada kubus maupun balok menggunakan proyeksi tinggi pada segitiga bidang bantu.</p><h4>Poin bahasan</h4><ul><li>perhitungan jarak terpendek titik ke bidang miring pada kubus (misal bidang BDG)</li><li>Proyeksi ortogonal titik/garis ke bidang, jarak terpendek, dan rasio tangen.</li></ul><h4>Definisi &amp; notasi</h4><p>Jarak titik P ke bidang V sama dengan panjang ruas proyeksi tegak lurus PP'. Pada kubus ABCD.EFGH berusuk s, bidang BDG berjarak (s/3)*sqrt(3) dari titik C dan (2s/3)*sqrt(3) dari titik E (karena bidang BDG dan AFH membagi diagonal ruang EC menjadi tiga bagian sama panjang).</p><h4>Rumus &amp; prosedur</h4><ol><li>Bentuk bidang bantu ACGE yang tegak lurus bidang BDG.</li><li>Tentukan garis potong antara ACGE dan BDG (ruas GP dengan P titik tengah AC).</li><li>Hitung tinggi segitiga siku-siku CGP dari C ke GP: d = (CP * CG) / GP.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kubus ABCD.EFGH berusuk s = 6 cm, jarak titik C ke bidang BDG dihitung pada segitiga CGP (CP = 3*sqrt(2) cm, CG = 6 cm, GP = sqrt(18 + 36) = 3*sqrt(6) cm). Jarak d = (3*sqrt(2) * 6) / (3*sqrt(6)) = 6 / sqrt(3) = 2*sqrt(3) cm.</p><p><strong>Latihan Mandiri:</strong> Dengan kubus berusuk s = 9 cm, hitung jarak titik E ke bidang BDG. Kunci: jarak C ke BDG = (9/3)*sqrt(3) = 3*sqrt(3) cm, sehingga jarak E ke BDG = (2*9/3)*sqrt(3) = 6*sqrt(3) cm.</p><h4>Batas Cakupan</h4><p>Fokus pada jarak titik ke bidang menggunakan geometri sintetis segitiga bantu, tanpa persamaan bidang koordinat.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10A tentang titik proyeksi; ke: Subbab 10C tentang menentukan titik bantu. Sumber: RevisionDojo & SketchMath (2026), Angle Between Line and Plane; Euclid Book XI Def. 3.</p><h4>Kesalahan umum</h4><p>Mengambil jarak dari titik C ke titik tengah P(AC) = 3*sqrt(2) cm sebagai jarak ke bidang BDG padahal garis CP tidak tegak lurus bidang BDG.</p>
+</details>
+<details>
+<summary><h3>C. Menentukan titik bantu</h3></summary>
+<p><strong>Catatan:</strong> strategi memilih titik bantu (titik tengah rusuk atau perpotongan diagonal) untuk membentuk segitiga siku-siku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih titik bantu paling efisien guna mereduksi masalah 3D jarak titik ke bidang menjadi soal segitiga siku-siku 2D.</p><h4>Poin bahasan</h4><ul><li>strategi memilih titik bantu (titik tengah rusuk atau perpotongan diagonal) untuk membentuk segitiga siku-siku</li><li>Proyeksi ortogonal titik/garis ke bidang, jarak terpendek, dan rasio tangen.</li></ul><h4>Definisi &amp; notasi</h4><p>Titik bantu yang paling sering digunakan pada bangun ruang sisi datar adalah titik tengah rusuk, perpotongan diagonal alas, atau titik proyeksi alami. Pemilihan titik bantu harus menjamin garis penghubung tegak lurus terhadap garis potong dua bidang.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi dua bidang yang saling tegak lurus untuk mereduksi dimensi ke 2D.</li><li>Tentukan garis potong kedua bidang tersebut.</li><li>Pilih titik bantu pada garis potong yang membentuk segitiga siku-siku dengan titik asal.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk mencari jarak titik A ke bidang BCHE pada balok ABCD.EFGH (AB = 8 cm, BC = 6 cm, AE = 6 cm), gunakan bidang ABFE sebagai bidang bantu dengan garis potong BE. Jarak A ke bidang BCHE sama dengan tinggi dari A ke BE pada segitiga ABE: d = (8 * 6) / sqrt(8^2 + 6^2) = 48 / 10 = 4,8 cm.</p><p><strong>Latihan Mandiri:</strong> Pada balok ABCD.EFGH dengan p = 12 cm, l = 4 cm, dan t = 5 cm, tentukan bidang bantu dan hitung jarak titik D ke bidang BCGF. Kunci: bidang alas ABCD tegak lurus BCGF dengan garis potong BC; jarak D ke BCGF adalah panjang CD = 12 cm.</p><h4>Batas Cakupan</h4><p>Dibatasi pada pemilihan titik bantu pada bangun ruang sisi datar dasar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10B tentang jarak titik ke bidang; ke: Subbab 10D tentang contoh sudut puncak limas. Sumber: RevisionDojo & SketchMath (2026), Angle Between Line and Plane; Euclid Book XI Def. 3.</p><h4>Kesalahan umum</h4><p>Memilih titik bantu pada bidang yang tidak tegak lurus bidang sasaran sehingga panjang ruas yang dihitung bukan jarak terpendek.</p>
+</details>
+<details>
+<summary><h3>D. Contoh sudut puncak limas</h3></summary>
+<p><strong>Catatan:</strong> proyeksi puncak limas dan perhitungan sudut puncak pada irisan simetris maupun sudut antar-bidang sisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan sudut antara dua sisi tegak berhadapan pada titik puncak limas beraturan menggunakan proyeksi titik puncak ke alas.</p><h4>Poin bahasan</h4><ul><li>proyeksi puncak limas dan perhitungan sudut puncak pada irisan simetris maupun sudut antar-bidang sisi</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada limas segi empat beraturan T.ABCD bersisi alas s dan tinggi t, proyeksi T jatuh di O. Irisan tengah yang melalui T dan titik tengah dua sisi alas berhadapan E, F membentuk segitiga sama kaki TEF (EF = s, tinggi TO = t). Sudut puncak penampang adalah 2 * arctan((s/2) / t).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan proyeksi puncak T di pusat alas O.</li><li>Ambil titik tengah E dan F pada dua sisi alas yang berhadapan.</li><li>Hitung setengah sudut puncak alpha/2 dengan tan(alpha/2) = (s/2) / t, lalu kalikan 2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas persegi beraturan T.ABCD memiliki sisi alas s = 10 cm dan tinggi TO = 5*sqrt(3) cm. Karena OE = 5 cm, maka tan(sudut ETO) = 5 / (5*sqrt(3)) = 1/sqrt(3), sehingga sudut ETO = 30 derajat dan sudut puncak antar-bidang berhadapan (sudut ETF) = 60 derajat.</p><p><strong>Latihan Mandiri:</strong> Jika limas persegi beraturan bersisi alas 12 cm memiliki sudut puncak antar-sisi berhadapan tepat 90 derajat, tentukan tinggi limas TO dan apotema TE. Kunci: setengah sudut = 45 deg -> TO = s/2 = 6 cm; TE = 6*sqrt(2) cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada sudut puncak pada irisan simetris limas beraturan; tidak membahas sudut dihedral antar-sisi bersebelahan lewat vektor.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10C tentang titik bantu; ke: Subbab 10E tentang menggambar titik proyeksi. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Menyamakan sudut puncak bidang sisi segitiga (sudut ATB) dengan sudut puncak irisan penampang (sudut ETF).</p>
+</details>
+<details>
+<summary><h3>E. Menggambar titik proyeksi</h3></summary>
+<p><strong>Catatan:</strong> teknik konstruksi grafis titik proyeksi pada gambar perspektif miring bangun ruang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melukis garis bantu tegak lurus, tanda siku-siku proyeksi, serta letak titik proyeksi secara akurat pada sketsa 2D bangun ruang.</p><h4>Poin bahasan</h4><ul><li>teknik konstruksi grafis titik proyeksi pada gambar perspektif miring bangun ruang</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam gambar proyeksi miring (oblique cavalier/cabinet), garis vertikal tetap digambar vertikal dan garis horizontal sejajar sumbu x tetap mendatar. Untuk menggambar proyeksi titik P pada bidang alas, gambar garis vertikal ke bawah sejajar rusuk tegak hingga menembus garis bantu pada bidang alas.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar bangun ruang utama dengan rusuk tersembunyi putus-putus.</li><li>Tarik garis putus-putus sejajar arah rusuk tegak dari titik P ke bidang alas.</li><li>Tandai kaki proyeksi P' dengan titik tebal dan simbol siku-siku kecil terhadap dua garis alas.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk menggambar proyeksi titik tengah rusuk GH (sebut M) ke bidang alas ABCD pada kubus ABCD.EFGH, gambar garis vertikal dari M sejajar GC hingga mengenai rusuk CD tepat di titik tengah N(CD), lalu beri simbol siku-siku antara MN dan CD.</p><p><strong>Latihan Mandiri:</strong> Jelaskan langkah menggambar proyeksi titik puncak T limas sembarang T.ABCD yang tidak beraturan jika diketahui T berada tepat di atas titik tengah diagonal AC dan berjarak 4 cm di depan rusuk AB. Kunci: gambar alas ABCD, lukis diagonal AC dan titik tengah O, lalu tarik garis vertikal ke atas dari O untuk menempatkan T dan hubungkan ke A, B, C, D.</p><h4>Batas Cakupan</h4><p>Fokus pada ketepatan konstruksi grafis proyeksi titik pada gambar tangan/sketsa geometri.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10D tentang sudut puncak limas; ke: Bab 11 tentang irisan bidang datar pada kubus. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menarik garis proyeksi miring mengikuti rusuk perspektif ke belakang alih-alih vertikal sejajar tinggi ruang.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Irisan bidang datar pada kubus</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui irisan sejajar sisi; Irisan lewat tiga titik; Bentuk irisan segitiga; Bentuk irisan segi enam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan irisan bidang datar pada kubus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Irisan sejajar sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan irisan sejajar sisi secara tepat dalam rangkaian irisan bidang datar pada kubus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai irisan sejajar sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok irisan sejajar sisi dalam irisan bidang datar pada kubus</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti irisan sejajar sisi sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — irisan sejajar sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam irisan bidang datar pada kubus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur irisan sejajar sisi diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi irisan sejajar sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus irisan sejajar sisi dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada irisan sejajar sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data irisan sejajar sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang irisan sejajar sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini irisan bidang datar pada kubus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Irisan lewat tiga titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, irisan sejajar sisi meletakkan bekal bagi seluruh rangkaian irisan bidang datar pada kubus. Ke depan, hasilnya diteruskan ke "Irisan lewat tiga titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil irisan sejajar sisi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Irisan lewat tiga titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan irisan lewat tiga titik secara tepat dalam rangkaian irisan bidang datar pada kubus. Pada akhir subbab, pembaca sanggup membedakan irisan lewat tiga titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam irisan bidang datar pada kubus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok irisan lewat tiga titik dalam irisan bidang datar pada kubus</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah irisan lewat tiga titik, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (irisan lewat tiga titik) diurai lebih dulu, sebab kekeliruan pada irisan bidang datar pada kubus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks irisan lewat tiga titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada irisan lewat tiga titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang irisan bidang datar pada kubus yang memuat irisan lewat tiga titik: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada irisan lewat tiga titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada irisan lewat tiga titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada irisan lewat tiga titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini irisan bidang datar pada kubus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Irisan sejajar sisi") dan subbab berikutnya ("Bentuk irisan segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Irisan sejajar sisi" sebagai bekal masuk; tanpa bekal itu, irisan lewat tiga titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bentuk irisan segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada irisan lewat tiga titik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bentuk irisan segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk irisan segitiga secara tepat dalam rangkaian irisan bidang datar pada kubus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bentuk irisan segitiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk irisan segitiga dalam irisan bidang datar pada kubus</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bentuk irisan segitiga sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — bentuk irisan segitiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam irisan bidang datar pada kubus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bentuk irisan segitiga diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bentuk irisan segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bentuk irisan segitiga dari awal sampai akhir: rumusan soal, penerapan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat pada bentuk irisan segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bentuk irisan segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bentuk irisan segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam irisan bidang datar pada kubus. Ruang subbab sebelumnya ("Irisan lewat tiga titik") dan subbab berikutnya ("Bentuk irisan segi enam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Irisan lewat tiga titik" sebagai bekal masuk; tanpa bekal itu, bentuk irisan segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bentuk irisan segi enam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bentuk irisan segitiga sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bentuk irisan segitiga rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam irisan bidang datar pada kubus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bentuk irisan segi enam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk irisan segi enam secara tepat dalam rangkaian irisan bidang datar pada kubus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bentuk irisan segi enam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk irisan segi enam dalam irisan bidang datar pada kubus</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bentuk irisan segi enam sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (bentuk irisan segi enam) diurai lebih dulu, sebab kekeliruan pada irisan bidang datar pada kubus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bentuk irisan segi enam diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bentuk irisan segi enam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bentuk irisan segi enam dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada bentuk irisan segi enam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bentuk irisan segi enam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bentuk irisan segi enam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam irisan bidang datar pada kubus. Ruang subbab sebelumnya ("Bentuk irisan segitiga") dan subbab berikutnya ("Irisan berbentuk persegi panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk irisan segitiga" sebagai bekal masuk; tanpa bekal itu, bentuk irisan segi enam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Irisan berbentuk persegi panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bentuk irisan segi enam sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bentuk irisan segi enam rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam irisan bidang datar pada kubus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Irisan berbentuk persegi panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan irisan berbentuk persegi panjang secara tepat dalam rangkaian irisan bidang datar pada kubus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil irisan berbentuk persegi panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok irisan berbentuk persegi panjang dalam irisan bidang datar pada kubus</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti irisan berbentuk persegi panjang sebagaimana dirumuskan pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (irisan berbentuk persegi panjang) diurai lebih dulu, sebab kekeliruan pada irisan bidang datar pada kubus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur irisan berbentuk persegi panjang diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi irisan berbentuk persegi panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus irisan berbentuk persegi panjang dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada irisan berbentuk persegi panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data irisan berbentuk persegi panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang irisan berbentuk persegi panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam irisan bidang datar pada kubus. Ruang subbab sebelumnya ("Bentuk irisan segi enam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk irisan segi enam" sebagai bekal masuk; tanpa bekal itu, irisan berbentuk persegi panjang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal irisan bidang datar pada kubus untuk dipakai pada bab berikutnya, "Menggambar ruang dengan garis bantu". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil irisan berbentuk persegi panjang sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengkaji penampang irisan (plane sections) yang terbentuk ketika kubus dipotong bidang datar: irisan sejajar sisi, metode tiga titik melalui sumbu afinitas, serta bukti bentuk segitiga, persegi panjang, hingga segi enam beraturan.</p>
+<details>
+<summary><h3>A. Irisan sejajar sisi</h3></summary>
+<p><strong>Catatan:</strong> penampang irisan kubus oleh bidang yang sejajar salah satu bidang sisi atau bidang diagonal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan bentuk dan ukuran irisan kubus apabila bidang potong sejajar dengan bidang sisi maupun sejajar bidang diagonal kubus.</p><h4>Poin bahasan</h4><ul><li>penampang irisan kubus oleh bidang yang sejajar salah satu bidang sisi atau bidang diagonal</li><li>Titik tembus rusuk, sumbu afinitas, dan poligon hasil irisan pada kubus.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika bidang potong sejajar dengan salah satu sisi kubus berusuk s (misal sejajar ABCD), irisan yang terbentuk selalu berupa persegi kongruen berukuran s x s. Jika bidang potong sejajar bidang diagonal (misal sejajar ACGE) dan memotong keempat sisi vertikal, irisannya berupa persegi panjang.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa kesejajaran bidang potong terhadap bidang sisi kubus.</li><li>Tentukan keempat titik potong pada rusuk-rusuk sejajar.</li><li>Hitung panjang sisi-sisi penampang irisan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kubus ABCD.EFGH berusuk 8 cm dipotong oleh bidang datar melalui titik tengah AE, BF, CG, dan DH. Karena bidang potong sejajar alas ABCD, penampang irisannya berupa persegi berukuran 8 cm x 8 cm dengan keliling 32 cm dan luas 64 cm^2.</p><p><strong>Latihan Mandiri:</strong> Kubus berusuk 10 cm dipotong oleh bidang sejajar bidang diagonal BDHF yang melalui titik tengah rusuk AB dan AD. Sebutkan bentuk penampang irisan dan ukurannya. Kunci: persegi panjang berukuran tinggi 10 cm dan lebar 5*sqrt(2) cm (luas 50*sqrt(2) cm^2).</p><h4>Batas Cakupan</h4><p>Dibatasi pada bidang potong yang sejajar sisi kubus atau sejajar bidang diagonal.</p><h4>Keterkaitan</h4><p>Dari: Bab 10 tentang proyeksi titik; ke: Subbab 11B tentang irisan lewat tiga titik. Sumber: Euclid Book XI Prop. 28; Alexander & Koeberlein (2020), Plane Sections of Solids.</p><h4>Kesalahan umum</h4><p>Mengira irisan sejajar bidang diagonal selalu berbentuk persegi padahal berbentuk persegi panjang.</p>
+</details>
+<details>
+<summary><h3>B. Irisan lewat tiga titik</h3></summary>
+<p><strong>Catatan:</strong> metode konstruksi irisan kubus melalui tiga titik tak segaris (metode perluasan rusuk dan sumbu afinitas).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melukis penampang irisan kubus melalui tiga titik pada rusuk atau sisi menggunakan perluasan garis potong dengan bidang alas (sumbu afinitas) serta sifat dua garis potong sejajar pada sisi berhadapan.</p><h4>Poin bahasan</h4><ul><li>metode konstruksi irisan kubus melalui tiga titik tak segaris (metode perluasan rusuk dan sumbu afinitas)</li><li>Titik tembus rusuk, sumbu afinitas, dan poligon hasil irisan pada kubus.</li></ul><h4>Definisi &amp; notasi</h4><p>Tiga titik tak segaris menentukan tepat satu bidang potong. Jika dua titik sebidang pada satu sisi kubus, hubungkan langsung. Jika tidak, perpanjang garis potong hingga menembus bidang alas membentuk sumbu afinitas, atau gunakan sifat bahwa irisan pada dua sisi kubus yang sejajar selalu berupa dua ruas garis yang sejajar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hubungkan pasangan titik yang berada pada bidang sisi kubus yang sama.</li><li>Perpanjang ruas garis potong dan rusuk kubus sebidang untuk menemukan titik tembus baru atau sumbu afinitas pada alas.</li><li>Gunakan kesejajaran garis potong pada pasangan sisi berhadapan untuk melengkapi poligon tertutup.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bidang potong melalui titik A, titik tengah BF (sebut P), dan titik tengah CG (sebut Q). Ruas AP memotong sisi ABFE, ruas PQ sejajar BC memotong BCGF. Karena ADHE sejajar BCGF, tarik garis dari A sejajar PQ hingga memotong DH di titik tengahnya R, lalu hubungkan R ke Q. Irisan berupa persegi panjang APQR.</p><p><strong>Latihan Mandiri:</strong> Jika bidang potong melalui titik B, D, dan titik tengah rusuk CG (sebut M), tentukan titik potongnya pada rusuk AE atau jelaskan mengapa irisan hanya berupa tiga sisi. Kunci: bidang BDM tidak memotong sisi ADHE dan ABFE di dalam kubus karena garis melalui M sejajar BD memotong perpanjangan AE di luar kubus sehingga irisannya berbentuk segitiga BDM? Periksa: D pada DCGH dan M pada DCGH (DM segaris), B dan D pada alas ABCD (BD), B dan M pada BCGF (BM) -> ketiga pasang titik sebidang langsung membentuk segitiga BDM.</p><h4>Batas Cakupan</h4><p>Membahas metode geometris klasik konstruksi irisan pada kubus tanpa aljabar vektor 3D.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11A tentang irisan sejajar sisi; ke: Subbab 11C tentang bentuk irisan segitiga. Sumber: Euclid Book XI Prop. 28; Alexander & Koeberlein (2020), Plane Sections of Solids.</p><h4>Kesalahan umum</h4><p>Menghubungkan langsung dua titik yang berada pada dua sisi kubus berbeda melalui ruang dalam kubus sebagai tepi irisan.</p>
+</details>
+<details>
+<summary><h3>C. Bentuk irisan segitiga</h3></summary>
+<p><strong>Catatan:</strong> syarat terbentuknya penampang segitiga (lancip maupun sama sisi) pada pemotongan sudut kubus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi irisan segitiga sama kaki dan segitiga sama sisi pada pemotongan sudut kubus serta menghitung panjang sisi dan luasnya.</p><h4>Poin bahasan</h4><ul><li>syarat terbentuknya penampang segitiga (lancip maupun sama sisi) pada pemotongan sudut kubus</li><li>Titik tembus rusuk, sumbu afinitas, dan poligon hasil irisan pada kubus.</li></ul><h4>Definisi &amp; notasi</h4><p>Memotong tepat satu pojok kubus menghasilkan irisan segitiga (3 sisi kubus terpotong). Jika bidang potong memotong tiga rusuk yang bertemu di satu titik sudut pada jarak yang sama a dari titik sudut itu, terbentuk segitiga sama sisi berusuk a*sqrt(2). Contoh terbesar adalah segitiga BDG berusuk s*sqrt(2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan jarak titik potong dari titik sudut pojok pada ketiga rusuk (a, b, c).</li><li>Hitung panjang ketiga sisi segitiga dengan Pythagoras: sqrt(a^2+b^2), sqrt(b^2+c^2), sqrt(a^2+c^2).</li><li>Hitung luas segitiga sama sisi (jika a=b=c) dengan L = (a^2 * sqrt(3)) / 2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah pojok kubus berusuk 10 cm dipotong melalui tiga titik yang masing-masing berjarak 4 cm dari titik sudut A (pada AB, AD, AE). Terbentuk segitiga sama sisi dengan panjang sisi 4*sqrt(2) cm dan luas L = ((4*sqrt(2))^2 * sqrt(3)) / 4 = 8*sqrt(3) cm^2.</p><p><strong>Latihan Mandiri:</strong> Pada kubus ABCD.EFGH berusuk 6 cm, tentukan bentuk dan keliling penampang irisan AFC. Kunci: AF = FC = AC = 6*sqrt(2) cm, sehingga AFC adalah segitiga sama sisi dengan keliling 18*sqrt(2) cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada irisan berbentuk segitiga pada kubus (selalu lancip untuk kubus).</p><h4>Keterkaitan</h4><p>Dari: Subbab 11B tentang irisan lewat tiga titik; ke: Subbab 11D tentang bentuk irisan segi enam. Sumber: Euclid Book XI Prop. 28; Alexander & Koeberlein (2020), Plane Sections of Solids.</p><h4>Kesalahan umum</h4><p>Mengira irisan segitiga pada kubus bisa membentuk segitiga siku-siku atau tumpul (padahal kuadrat tiap sisi hasil a^2+b^2 selalu memenuhi syarat segitiga lancip).</p>
+</details>
+<details>
+<summary><h3>D. Bentuk irisan segi enam</h3></summary>
+<p><strong>Catatan:</strong> syarat terbentuknya penampang segi enam beraturan melalui enam titik tengah rusuk kubus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan mengapa bidang potong melalui enam titik tengah rusuk tidak sejajar pada kubus membentuk segi enam beraturan serta menghitung panjang sisi dan luasnya.</p><h4>Poin bahasan</h4><ul><li>syarat terbentuknya penampang segi enam beraturan melalui enam titik tengah rusuk kubus</li><li>Titik tembus rusuk, sumbu afinitas, dan poligon hasil irisan pada kubus.</li></ul><h4>Definisi &amp; notasi</h4><p>Bidang yang memotong keenam sisi kubus sekaligus membentuk penampang segi enam. Khususnya, bidang yang melalui titik tengah enam rusuk secara melingkar (misal tengah AB, BC, CG, GH, HE, EA) berjarak sama dari pusat kubus dan tegak lurus diagonal ruang DF, membentuk segi enam beraturan dengan panjang sisi (s/2)*sqrt(2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Verifikasi bahwa keenam titik potong terletak tepat di titik tengah enam rusuk yang berurutan antar-sisi.</li><li>Hitung panjang tiap sisi segi enam: u = sqrt((s/2)^2 + (s/2)^2) = (s/2)*sqrt(2).</li><li>Hitung luas segi enam beraturan: L = (3*sqrt(3)/2) * u^2 = (3*sqrt(3)/4) * s^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kubus berusuk s = 8 cm dipotong oleh bidang melalui titik tengah AB, BC, CG, GH, HE, dan EA. Panjang tiap sisi segi enam beraturan adalah u = 4*sqrt(2) cm, kelilingnya 24*sqrt(2) cm, dan luasnya = (3*sqrt(3)/2) * (4*sqrt(2))^2 = 48*sqrt(3) cm^2.</p><p><strong>Latihan Mandiri:</strong> Jika irisan segi enam beraturan pada sebuah kubus memiliki keliling 18*sqrt(2) cm, tentukan panjang rusuk kubus s tersebut. Kunci: 6 * (s/2)*sqrt(2) = 3*s*sqrt(2) = 18*sqrt(2) -> s = 6 cm.</p><h4>Batas Cakupan</h4><p>Khusus irisan segi enam pada kubus (tidak membahas segi-7 karena kubus hanya memiliki 6 bidang sisi).</p><h4>Keterkaitan</h4><p>Dari: Subbab 11C tentang irisan segitiga; ke: Subbab 11E tentang irisan persegi panjang. Sumber: Euclid Book XI Prop. 28; Alexander & Koeberlein (2020), Plane Sections of Solids.</p><h4>Kesalahan umum</h4><p>Menganggap irisan segi tujuh mungkin terjadi pada kubus, padahal jumlah sisi poligon irisan maksimum sama dengan jumlah sisi kubus (6).</p>
+</details>
+<details>
+<summary><h3>E. Irisan berbentuk persegi panjang</h3></summary>
+<p><strong>Catatan:</strong> syarat terbentuknya irisan persegi panjang dan perbandingannya dengan trapesium serta segi lima.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan kondisi irisan persegi panjang (4 rusuk sejajar terpotong) dengan irisan trapesium atau segi lima pada kubus.</p><h4>Poin bahasan</h4><ul><li>syarat terbentuknya irisan persegi panjang dan perbandingannya dengan trapesium serta segi lima</li><li>Titik tembus rusuk, sumbu afinitas, dan poligon hasil irisan pada kubus.</li></ul><h4>Definisi &amp; notasi</h4><p>Irisan berbentuk persegi panjang terjadi jika bidang potong memotong empat rusuk sejajar (misal AE, BF, CG, DH) atau memotong dua pasang sisi berhadapan dengan sudut potong sama sehingga garis potong berhadapan sejajar dan tegak lurus tepi sisi. Contoh klasiknya adalah bidang diagonal BDHF berukuran s x s*sqrt(2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa pasangan rusuk yang terpotong apakah membentuk dua pasang sisi sejajar yang saling tegak lurus.</li><li>Hitung panjang sisi pertama (s) dan sisi miring pada bidang sisi kubus (sqrt(s^2 + x^2)).</li><li>Bandingkan dengan kasus 4 titik tak sejajar yang menghasilkan trapesium.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bidang potong melalui rusuk EH dan dua titik P (pada AB, AP = 3 cm) dan Q (pada CD, DQ = 3 cm) pada kubus berusuk s = 4 cm. Panjang EQ = HP = sqrt(4^2 + 3^2) = 5 cm dan EH = PQ = 4 cm, membentuk persegi panjang EHPQ berukuran 5 cm x 4 cm (luas 20 cm^2).</p><p><strong>Latihan Mandiri:</strong> Pada kubus berusuk 6 cm, bidang melalui rusuk AD serta titik tengah BF (sebut M) dan titik tengah CG (sebut N). Tentukan bentuk irisan ADNM dan hitung luasnya. Kunci: persegi panjang dengan AD = 6 cm dan AM = sqrt(6^2 + 3^2) = 3*sqrt(5) cm; luas = 18*sqrt(5) cm^2.</p><h4>Batas Cakupan</h4><p>Dibatasi pada irisan empat sisi kubus berbentuk persegi panjang; ringkasan seluruh 5 tipe poligon irisan kubus (segitiga, segi empat, segi lima, segi enam) terangkum di bab ini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11D tentang irisan segi enam; ke: Bab 12 tentang menggambar ruang dengan garis bantu. Sumber: Euclid Book XI Prop. 28; Alexander & Koeberlein (2020), Plane Sections of Solids.</p><h4>Kesalahan umum</h4><p>Mengira setiap irisan empat sisi pada kubus pasti berbentuk persegi panjang, padahal dapat berupa jajar genjang atau trapesium.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Menggambar ruang dengan garis bantu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui garis putus untuk rusuk tersembunyi; Titik bantu di belakang; Menggambar balok miring; Menggambar limas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menggambar ruang dengan garis bantu sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Garis putus untuk rusuk tersembunyi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis putus untuk rusuk tersembunyi secara tepat dalam rangkaian menggambar ruang dengan garis bantu. Pada akhir subbab, pembaca sanggup membedakan garis putus untuk rusuk tersembunyi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menggambar ruang dengan garis bantu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok garis putus untuk rusuk tersembunyi dalam menggambar ruang dengan garis bantu</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis putus untuk rusuk tersembunyi, dibaca persis dalam pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (garis putus untuk rusuk tersembunyi) diurai lebih dulu, sebab kekeliruan pada menggambar ruang dengan garis bantu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis putus untuk rusuk tersembunyi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis putus untuk rusuk tersembunyi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menggambar ruang dengan garis bantu yang memuat garis putus untuk rusuk tersembunyi: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada garis putus untuk rusuk tersembunyi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis putus untuk rusuk tersembunyi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis putus untuk rusuk tersembunyi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menggambar ruang dengan garis bantu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Titik bantu di belakang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis putus untuk rusuk tersembunyi meletakkan bekal bagi seluruh rangkaian menggambar ruang dengan garis bantu. Ke depan, hasilnya diteruskan ke "Titik bantu di belakang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Titik bantu di belakang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik bantu di belakang secara tepat dalam rangkaian menggambar ruang dengan garis bantu. Pada akhir subbab, pembaca sanggup membedakan titik bantu di belakang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menggambar ruang dengan garis bantu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok titik bantu di belakang dalam menggambar ruang dengan garis bantu</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik bantu di belakang sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — titik bantu di belakang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menggambar ruang dengan garis bantu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik bantu di belakang diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik bantu di belakang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik bantu di belakang dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada titik bantu di belakang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik bantu di belakang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik bantu di belakang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menggambar ruang dengan garis bantu. Ruang subbab sebelumnya ("Garis putus untuk rusuk tersembunyi") dan subbab berikutnya ("Menggambar balok miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis putus untuk rusuk tersembunyi" sebagai bekal masuk; tanpa bekal itu, titik bantu di belakang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar balok miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik bantu di belakang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menggambar balok miring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar balok miring secara tepat dalam rangkaian menggambar ruang dengan garis bantu. Pada akhir subbab, pembaca sanggup membedakan menggambar balok miring dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menggambar ruang dengan garis bantu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar balok miring dalam menggambar ruang dengan garis bantu</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggambar balok miring sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — menggambar balok miring — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menggambar ruang dengan garis bantu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggambar balok miring diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggambar balok miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggambar balok miring dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada menggambar balok miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggambar balok miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggambar balok miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menggambar ruang dengan garis bantu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Titik bantu di belakang") dan subbab berikutnya ("Menggambar limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik bantu di belakang" sebagai bekal masuk; tanpa bekal itu, menggambar balok miring kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar limas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggambar balok miring sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menggambar balok miring rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menggambar ruang dengan garis bantu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menggambar limas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar limas secara tepat dalam rangkaian menggambar ruang dengan garis bantu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggambar limas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar limas dalam menggambar ruang dengan garis bantu</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar limas dipahami mengikuti pakem cabang Geometri — fraktal Sierpinski dan Koch serta isometri determinan. Pembaca dikenalkan pada kosakata pokoknya — menggambar limas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menggambar ruang dengan garis bantu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar limas bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar limas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menggambar ruang dengan garis bantu diambil kasus yang memuat menggambar limas, lalu menggambar limas dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar limas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar limas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menggambar ruang dengan garis bantu. Ruang subbab sebelumnya ("Menggambar balok miring") dan subbab berikutnya ("Menandai titik sudut tersembunyi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar balok miring" sebagai bekal masuk; tanpa bekal itu, menggambar limas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai titik sudut tersembunyi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan menggambar ruang dengan garis bantu dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menggambar limas, kekeliruan khas pembaca adalah tertukar antara menggambar limas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menandai titik sudut tersembunyi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai titik sudut tersembunyi secara tepat dalam rangkaian menggambar ruang dengan garis bantu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menandai titik sudut tersembunyi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai titik sudut tersembunyi dalam menggambar ruang dengan garis bantu</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai titik sudut tersembunyi sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — menandai titik sudut tersembunyi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menggambar ruang dengan garis bantu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai titik sudut tersembunyi diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai titik sudut tersembunyi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai titik sudut tersembunyi dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada menandai titik sudut tersembunyi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai titik sudut tersembunyi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai titik sudut tersembunyi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menggambar ruang dengan garis bantu. Ruang subbab sebelumnya ("Menggambar limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar limas" sebagai bekal masuk; tanpa bekal itu, menandai titik sudut tersembunyi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menggambar ruang dengan garis bantu untuk dipakai pada bab berikutnya, "Simetri bangun ruang sisi datar". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai titik sudut tersembunyi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menandai titik sudut tersembunyi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menggambar ruang dengan garis bantu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas kaidah menggambar bangun ruang sisi datar pada bidang datar 2D (proyeksi miring/kavalier), penggunaan garis putus-putus untuk rusuk tersembunyi, teknik titik bantu di belakang, serta sketsa balok miring dan limas.</p>
+<details>
+<summary><h3>A. Garis putus untuk rusuk tersembunyi</h3></summary>
+<p><strong>Catatan:</strong> konvensi garis penuh dan garis putus-putus untuk kejelasan kedalaman ruang 3D.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan rusuk mana saja yang harus digambar dengan garis penuh dan mana yang harus putus-putus sesuai sudut pandang pengamat.</p><h4>Poin bahasan</h4><ul><li>konvensi garis penuh dan garis putus-putus untuk kejelasan kedalaman ruang 3D</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam gambar teknik geometri ruang (perspektif sejajar/miring), rusuk yang menghadap pengamat dan membatasi sisi tampak digambar dengan garis penuh (solid), sedangkan rusuk yang terhalang oleh bidang sisi depan digambar putus-putus (dashed) untuk mencegah ambiguitas depan-belakang (efek kubus Necker).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan sisi depan bangun ruang (misal bidang ABFE pada kubus).</li><li>Gambar seluruh rusuk luar dan rusuk sisi depan dengan garis penuh.</li><li>Identifikasi titik sudut belakang-bawah yang terhalang (titik D) lalu gambar tiga rusuk yang bertemu di titik itu dengan garis putus-putus.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada gambar kubus ABCD.EFGH standar dilihat dari kanan-depan-atas, sisi tampak adalah ABFE (depan), BCGF (kanan), dan EFGH (atas). Tiga rusuk yang bertemu di titik sudut belakang-bawah D (yaitu AD, CD, dan HD) tersembunyi sehingga digambar putus-putus.</p><p><strong>Latihan Mandiri:</strong> Pada gambar limas segi empat T.ABCD yang dilihat dari depan-kanan-atas dengan rusuk AB di depan, rusuk mana saja yang harus digambar putus-putus? Kunci: rusuk alas belakang AD dan CD serta rusuk tegak belakang TD.</p><h4>Batas Cakupan</h4><p>Berlaku pada kaidah sketsa standar geometri ruang; gambar teknik CAD proyeksi ortografik multi-pandang dibahas pada Teknik Mesin.</p><h4>Keterkaitan</h4><p>Dari: Bab 11 tentang irisan kubus; ke: Subbab 12B tentang titik bantu di belakang. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggambar seluruh rusuk dengan garis penuh sehingga pengamat bingung membedakan sisi depan dan sisi belakang.</p>
+</details>
+<details>
+<summary><h3>B. Titik bantu di belakang</h3></summary>
+<p><strong>Catatan:</strong> penentuan posisi rusuk mundur (garis menyurut) dengan sudut surut dan faktor pemendekan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan sudut surut (receding angle) dan rasio pemendekan (foreshortening ratio) untuk menempatkan titik sudut belakang secara proporsional.</p><h4>Poin bahasan</h4><ul><li>penentuan posisi rusuk mundur (garis menyurut) dengan sudut surut dan faktor pemendekan</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada proyeksi miring standar (kavalier/kabinet), bidang frontal digambar sesuai ukuran asli (1:1). Rusuk yang mengarah ke belakang digambar membentuk sudut surut alpha (lazimnya 30 atau 45 derajat) terhadap garis horizontal dengan faktor pemendekan k = 0,5 (kabinet) atau k = 1 (kavalier).</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar persegi atau persegi panjang sisi depan sesuai skala.</li><li>Tarik garis miring ke kanan-atas bersudut 45 derajat dari titik sudut depan sepanjang k * lebar.</li><li>Tandai titik bantu belakang dan lengkapi sisi belakang sejajar sisi depan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk menggambar balok p = 8 cm, l = 6 cm, t = 4 cm secara proyeksi kabinet (alpha = 45 deg, k = 0,5), sisi depan digambar 8 cm x 4 cm, lalu rusuk lebar ke belakang digambar bersudut 45 derajat sepanjang 0,5 * 6 = 3 cm.</p><p><strong>Latihan Mandiri:</strong> Jika kubus berusuk 6 cm digambar dengan sudut surut 30 derajat dan faktor pemendekan 0,5, berapa panjang ruas gambar untuk rusuk belakang-atas yang mengarah ke dalam? Kunci: 0,5 * 6 = 3 cm pada sudut 30 derajat.</p><h4>Batas Cakupan</h4><p>Terbatas pada teknik penempatan titik belakang pada bidang gambar kertas berpetak atau polos.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12A tentang garis putus-putus; ke: Subbab 12C tentang menggambar balok miring. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggambar rusuk miring ke belakang terlalu panjang atau dengan sudut berbeda-beda antar titik sudut sehingga bangun terlihat penyok.</p>
+</details>
+<details>
+<summary><h3>C. Menggambar balok miring</h3></summary>
+<p><strong>Catatan:</strong> teknik menggambar balok atau prisma miring dengan pergeseran sumbu vertikal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melukis prisma atau balok miring secara jelas dengan memisahkan titik proyeksi tutup dari titik alasnya.</p><h4>Poin bahasan</h4><ul><li>teknik menggambar balok atau prisma miring dengan pergeseran sumbu vertikal</li><li>Alas sejajar kongruen, jarak tegak lurus tinggi prisma, dan sisi tegak.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk menggambar balok miring, alas digambar terlebih dahulu sebagai jajar genjang. Titik pusat atau titik sudut tutup digeser sejauh vektor pergeseran horizontal (dx) sebelum ditarik garis vertikal setinggi t_p, lalu hubungkan titik-titik sudut tutup ke alas.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar bidang alas jajar genjang ABCD.</li><li>Tentukan pergeseran mendatar dx dari titik A untuk menempatkan proyeksi titik E (sebut E'), lalu tarik vertikal setinggi t_p untuk mendapatkan E.</li><li>Salin vektor geser AE ke B, C, D untuk menempatkan F, G, H dan bedakan garis putus-putus pada bagian belakang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk menggambar prisma miring beralas persegi 4 cm x 4 cm dengan tinggi gambar 5 cm dan condong ke kanan sejauh 2 cm, titik E ditempatkan 2 cm di kanan dan 5 cm di atas A. Titik F, G, H masing-masing juga 2 cm di kanan dan 5 cm di atas B, C, D.</p><p><strong>Latihan Mandiri:</strong> Jelaskan cara menandai bahwa balok yang digambar adalah balok miring dan bukan balok tegak dalam perspektif. Kunci: gambar garis tinggi putus-putus tegak lurus dari tutup ke alas beserta tanda siku-siku di titik proyeksi (terpisah dari titik sudut alas) agar kemiringannya terbedakan dari efek perspektif.</p><h4>Batas Cakupan</h4><p>Fokus pada representasi visual prisma/balok miring pada bidang datar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12B tentang titik bantu belakang; ke: Subbab 12D tentang menggambar limas. Sumber: Euclid Book XI Def. 13; Alexander & Koeberlein (2020); OpenStax Contemporary Mathematics (2023).</p><h4>Kesalahan umum</h4><p>Menggambar rusuk tegak miring tanpa menyertakan garis tinggi tegak lurus sehingga pembaca mengira gambar tersebut adalah balok tegak yang miring kameranya.</p>
+</details>
+<details>
+<summary><h3>D. Menggambar limas</h3></summary>
+<p><strong>Catatan:</strong> urutan menggambar limas beraturan dimulai dari perpotongan diagonal alas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melukis limas beraturan dengan titik puncak tepat di atas pusat perspektif alas sehingga simetri gambar terjaga.</p><h4>Poin bahasan</h4><ul><li>urutan menggambar limas beraturan dimulai dari perpotongan diagonal alas</li><li>Titik puncak, rusuk tegak, apotema sisi tegak, dan pemotongan sejajar alas.</li></ul><h4>Definisi &amp; notasi</h4><p>Kesalahan tersering dalam menggambar limas adalah menaruh titik puncak T secara acak. Pada limas segi empat beraturan, titik O harus ditemukan terlebih dahulu melalui perpotongan dua diagonal alas AC dan BD, baru kemudian garis tinggi TO ditarik vertikal ke atas.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar jajar genjang alas ABCD (rusuk belakang AD dan CD putus-putus).</li><li>Gambar diagonal AC dan BD putus-putus untuk menemukan titik pusat O.</li><li>Tarik garis putus-putus vertikal ke atas dari O sepanjang t untuk menandai puncak T, lalu hubungkan T ke A, B, C, D.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Saat menggambar limas T.ABCD dengan alas 6 cm (garis depan AB = 6 cm, sudut surut 45 deg, pemendekan 3 cm) dan tinggi 5 cm, diagonal AC dan BD berpotongan di O, lalu T diletakkan tepat 5 cm vertikal di atas O sehingga garis TB, TC, TA penuh dan TD putus-putus.</p><p><strong>Latihan Mandiri:</strong> Bagaimana cara menempatkan titik puncak limas segitiga beraturan T.ABC pada sketsa 2D? Kunci: gambar segitiga alas ABC, tentukan titik berat O dengan menghubungkan dua titik sudut ke titik tengah sisi di hadapannya, lalu tarik vertikal ke atas dari O ke T.</p><h4>Batas Cakupan</h4><p>Khusus teknik sketsa limas beraturan dan limas segitiga di kertas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12C tentang menggambar balok miring; ke: Subbab 12E tentang menandai titik sudut tersembunyi. Sumber: Euclid Book XI Def. 12 & XII Prop. 7; Alexander & Koeberlein (2020), Pyramid & Frustum.</p><h4>Kesalahan umum</h4><p>Menggambar sisi tegak belakang limas dengan garis penuh atau menaruh puncak T sejajar tepi sisi depan alas.</p>
+</details>
+<details>
+<summary><h3>E. Menandai titik sudut tersembunyi</h3></summary>
+<p><strong>Catatan:</strong> konvensi pelabelan titik sudut tersembunyi dan pengecekan konsistensi arah huruf.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memberi nama titik sudut bangun ruang secara siklik konsisten (berlawanan arah jarum jam pada alas dan sejajar pada tutup) termasuk titik tersembunyi.</p><h4>Poin bahasan</h4><ul><li>konvensi pelabelan titik sudut tersembunyi dan pengecekan konsistensi arah huruf</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Penamaan standar polihedron ABCD.EFGH mewajibkan urutan melingkar konsisten pada alas (A -> B -> C -> D berlawanan arah jarum jam dilihat dari atas) dan urutan yang sejajar persis pada tutup (E di atas A, F di atas B, G di atas C, H di atas D).</p><h4>Rumus &amp; prosedur</h4><ol><li>Beri label alas secara berurutan melingkar (misal A depan-kiri, B depan-kanan, C belakang-kanan, D belakang-kiri).</li><li>Tandai titik sudut tersembunyi (D) dengan label jelas di samping simpul pertemuan garis putus-putus.</li><li>Beri label tutup E, F, G, H tepat di atas pasangan alasnya masing-masing.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika kubus dinamai KLMN.OPQR dengan K di depan-kiri-bawah dan L di depan-kanan-bawah, maka titik tersembunyi N berada di belakang-kiri-bawah, sedangkan titik O wajib berada tepat di atas K (depan-kiri-atas) dan R di atas N.</p><p><strong>Latihan Mandiri:</strong> Sebuah balok diberi label alas ABCD (urut melingkar) dan tutup EFGH, tetapi E diletakkan di atas B dan F di atas C. Apa akibat kesalahan pelabelan ini pada rumus diagonal? Kunci: ruas AG tidak lagi menjadi diagonal ruang melainkan diagonal sisi atau rusuk salah posisi karena susunan titik terpuntir.</p><h4>Batas Cakupan</h4><p>Menutup kaidah menggambar ruang 2D; materi beralih ke analisis simetri pada Bab 13.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12D tentang menggambar limas; ke: Bab 13 tentang simetri bangun ruang sisi datar. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menamai tutup dengan arah berbalik (A-B-C-D searah jarum jam, E-F-G-H berlawanan) sehingga notasi diagonal ruang menjadi keliru.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Simetri bangun ruang sisi datar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui bidang simetri kubus; Sumbu simetri limas; Simetri putar prisma; Contoh motif ubin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan simetri bangun ruang sisi datar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bidang simetri kubus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bidang simetri kubus secara tepat dalam rangkaian simetri bangun ruang sisi datar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bidang simetri kubus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bidang simetri kubus dalam simetri bangun ruang sisi datar</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bidang simetri kubus sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — bidang simetri kubus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simetri bangun ruang sisi datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bidang simetri kubus diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bidang simetri kubus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bidang simetri kubus dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada bidang simetri kubus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bidang simetri kubus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bidang simetri kubus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam simetri bangun ruang sisi datar. Ruang subbab berikutnya ("Sumbu simetri limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bidang simetri kubus meletakkan bekal bagi seluruh rangkaian simetri bangun ruang sisi datar. Ke depan, hasilnya diteruskan ke "Sumbu simetri limas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bidang simetri kubus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sumbu simetri limas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumbu simetri limas secara tepat dalam rangkaian simetri bangun ruang sisi datar. Pada akhir subbab, pembaca sanggup membedakan sumbu simetri limas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam simetri bangun ruang sisi datar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sumbu simetri limas dalam simetri bangun ruang sisi datar</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sumbu simetri limas dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (sumbu simetri limas) diurai lebih dulu, sebab kekeliruan pada simetri bangun ruang sisi datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sumbu simetri limas bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sumbu simetri limas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi simetri bangun ruang sisi datar diambil kasus yang memuat sumbu simetri limas, lalu sumbu simetri limas dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sumbu simetri limas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sumbu simetri limas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam simetri bangun ruang sisi datar. Ruang subbab sebelumnya ("Bidang simetri kubus") dan subbab berikutnya ("Simetri putar prisma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bidang simetri kubus" sebagai bekal masuk; tanpa bekal itu, sumbu simetri limas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Simetri putar prisma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan simetri bangun ruang sisi datar dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Simetri putar prisma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simetri putar prisma secara tepat dalam rangkaian simetri bangun ruang sisi datar. Pada akhir subbab, pembaca sanggup membedakan simetri putar prisma dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam simetri bangun ruang sisi datar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok simetri putar prisma dalam simetri bangun ruang sisi datar</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simetri putar prisma, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — simetri putar prisma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simetri bangun ruang sisi datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simetri putar prisma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simetri putar prisma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simetri bangun ruang sisi datar yang memuat simetri putar prisma: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada simetri putar prisma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simetri putar prisma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simetri putar prisma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam simetri bangun ruang sisi datar. Ruang subbab sebelumnya ("Sumbu simetri limas") dan subbab berikutnya ("Contoh motif ubin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sumbu simetri limas" sebagai bekal masuk; tanpa bekal itu, simetri putar prisma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh motif ubin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada simetri putar prisma ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh motif ubin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh motif ubin secara tepat dalam rangkaian simetri bangun ruang sisi datar. Pada akhir subbab, pembaca sanggup membedakan contoh motif ubin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam simetri bangun ruang sisi datar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh motif ubin dalam simetri bangun ruang sisi datar</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh motif ubin dipahami mengikuti pakem cabang Geometri — postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (contoh motif ubin) diurai lebih dulu, sebab kekeliruan pada simetri bangun ruang sisi datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh motif ubin bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh motif ubin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi simetri bangun ruang sisi datar diambil kasus yang memuat contoh motif ubin, lalu contoh motif ubin dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh motif ubin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh motif ubin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini simetri bangun ruang sisi datar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Simetri putar prisma") dan subbab berikutnya ("Bidang diagonal sebagai bidang simetri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simetri putar prisma" sebagai bekal masuk; tanpa bekal itu, contoh motif ubin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bidang diagonal sebagai bidang simetri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan simetri bangun ruang sisi datar dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh motif ubin, kekeliruan khas pembaca adalah tertukar antara contoh motif ubin dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Bidang diagonal sebagai bidang simetri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bidang diagonal sebagai bidang simetri secara tepat dalam rangkaian simetri bangun ruang sisi datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bidang diagonal sebagai bidang simetri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bidang diagonal sebagai bidang simetri dalam simetri bangun ruang sisi datar</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bidang diagonal sebagai bidang simetri, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — bidang diagonal sebagai bidang simetri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simetri bangun ruang sisi datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bidang diagonal sebagai bidang simetri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bidang diagonal sebagai bidang simetri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simetri bangun ruang sisi datar yang memuat bidang diagonal sebagai bidang simetri: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada bidang diagonal sebagai bidang simetri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bidang diagonal sebagai bidang simetri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bidang diagonal sebagai bidang simetri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini simetri bangun ruang sisi datar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh motif ubin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh motif ubin" sebagai bekal masuk; tanpa bekal itu, bidang diagonal sebagai bidang simetri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal simetri bangun ruang sisi datar untuk dipakai pada bab berikutnya, "Gabungan dua bangun sisi datar". Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengkaji simetri refleksi (bidang simetri) dan simetri rotasi (sumbu simetri putar) pada kubus, balok, prisma, dan limas, pemanfaatan bidang diagonal sebagai bidang simetri, serta contoh motif ubin 3D.</p>
+<details>
+<summary><h3>A. Bidang simetri kubus</h3></summary>
+<p><strong>Catatan:</strong> sembilan bidang simetri refleksi pada kubus (tiga bidang tengah dan enam bidang diagonal).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung dan memetakan seluruh 9 bidang simetri kubus serta membedakannya dari balok biasa.</p><h4>Poin bahasan</h4><ul><li>sembilan bidang simetri refleksi pada kubus (tiga bidang tengah dan enam bidang diagonal)</li><li>Pemetaan bidang simetri refleksi, sumbu simetri putar, dan bidang diagonal.</li></ul><h4>Definisi &amp; notasi</h4><p>Bidang simetri membagi bangun ruang menjadi dua bagian kongruen yang saling mencerminkan. Kubus memiliki tepat 9 bidang simetri: 3 bidang simetri tengah (sejajar masing-masing pasang sisi, melalui titik tengah rusuk) dan 6 bidang diagonal (masing-masing memuat dua rusuk berhadapan, misal ACGE dan ABGH). Balok biasa (p != l != t) hanya memiliki 3 bidang simetri tengah.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi 3 bidang simetri yang sejajar dengan tiga pasang sisi kubus.</li><li>Identifikasi 6 bidang diagonal yang menghubungkan pasangan rusuk berseberangan.</li><li>Jumlahkan dan verifikasi bahwa kubus memiliki 9 bidang simetri (sedangkan balok tak bersisi sama hanya 3).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kubus ABCD.EFGH, bidang melalui titik tengah AB, CD, GH, EF adalah satu dari 3 bidang simetri tengah. Bidang BCHE (memuat BC dan EH) adalah satu dari 6 bidang diagonal yang juga menjadi bidang simetri karena kedua belahan kubus di kiri-kanannya kongruen.</p><p><strong>Latihan Mandiri:</strong> Berapa banyak bidang simetri yang dimiliki balok persegi (p = 10 cm, l = 10 cm, t = 6 cm)? Kunci: 5 bidang simetri (3 bidang simetri tengah + 2 bidang diagonal vertikal ACGE dan BDHF yang membelah alas persegi).</p><h4>Batas Cakupan</h4><p>Membahas simetri refleksi kubus dan balok; simetri rotasi dibahas pada subbab C.</p><h4>Keterkaitan</h4><p>Dari: Bab 12 tentang menggambar ruang; ke: Subbab 13B tentang sumbu simetri limas. Sumber: Euclid Book XIII; Euler (1758), Euler Characteristic; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap balok biasa (p != l != t) juga memiliki 9 bidang simetri seperti kubus, padahal bidang diagonal balok bukan bidang simetri.</p>
+</details>
+<details>
+<summary><h3>B. Sumbu simetri limas</h3></summary>
+<p><strong>Catatan:</strong> sumbu simetri putar dan bidang simetri pada limas beraturan segi-n.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan orde sumbu simetri putar serta jumlah bidang simetri pada limas beraturan segi-n.</p><h4>Poin bahasan</h4><ul><li>sumbu simetri putar dan bidang simetri pada limas beraturan segi-n</li><li>Pemetaan bidang simetri refleksi, sumbu simetri putar, dan bidang diagonal.</li></ul><h4>Definisi &amp; notasi</h4><p>Limas beraturan segi-n memiliki tepat satu sumbu simetri putar utama, yaitu garis tinggi TO yang menghubungkan puncak T dengan pusat alas O, berorde n (sudut putar terkecil 360/n derajat). Selain itu, limas beraturan segi-n memiliki n bidang simetri refleksi yang semuanya memuat garis TO.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan garis tinggi TO sebagai sumbu simetri putar.</li><li>Hitung sudut putar terkecil = 360 / n derajat untuk orde n.</li><li>Petakan n bidang simetri yang melalui TO (untuk n genap: n/2 melalui sudut alas berhadapan dan n/2 melalui titik tengah sisi alas berhadapan).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Limas segi empat beraturan T.PQRS memiliki sumbu simetri putar TO berorde 4 (kembali ke bentuk semula setiap putaran 90, 180, 270, 360 derajat) dan 4 bidang simetri refleksi (bidang TPR, TQS, serta dua bidang melalui titik tengah sisi alas berhadapan).</p><p><strong>Latihan Mandiri:</strong> Tentukan orde sumbu simetri putar dan jumlah bidang simetri pada limas segi enam beraturan. Kunci: 1 sumbu simetri putar TO berorde 6 (sudut putar 60 derajat) dan 6 bidang simetri refleksi.</p><h4>Batas Cakupan</h4><p>Khusus simetri pada limas beraturan tegak; limas miring umumnya tidak memiliki sumbu simetri putar berorde > 1.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13A tentang bidang simetri kubus; ke: Subbab 13C tentang simetri putar prisma. Sumber: Euclid Book XIII; Euler (1758), Euler Characteristic; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira limas segi empat beraturan memiliki sumbu simetri putar mendatar seperti kubus.</p>
+</details>
+<details>
+<summary><h3>C. Simetri putar prisma</h3></summary>
+<p><strong>Catatan:</strong> sumbu simetri putar utama dan sumbu simetri putar mendatar pada prisma tegak beraturan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi seluruh sumbu simetri putar pada prisma tegak segi-n beraturan beserta orde rotasinya.</p><h4>Poin bahasan</h4><ul><li>sumbu simetri putar utama dan sumbu simetri putar mendatar pada prisma tegak beraturan</li><li>Pemetaan bidang simetri refleksi, sumbu simetri putar, dan bidang diagonal.</li></ul><h4>Definisi &amp; notasi</h4><p>Prisma tegak segi-n beraturan memiliki 1 sumbu vertikal utama melalui pusat alas-tutup berorde n (putaran 360/n derajat), ditambah n sumbu simetri putar mendatar (berorde 2, putaran 180 derajat) yang menembus bidang tengah prisma. Pada kubus (n = 4 khusus p = l = t), terdapat 13 sumbu simetri putar (3 orde-4, 4 orde-3 diagonal ruang, 6 orde-2 titik tengah rusuk berhadapan).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan sumbu vertikal utama berorde n.</li><li>Identifikasi n sumbu horizontal orde-2 pada bidang tengah.</li><li>Pada kubus, verifikasi total 13 sumbu simetri putar (total 24 simetri rotasi sejati).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Prisma tegak segitiga sama sisi memiliki 1 sumbu vertikal berorde 3 (putaran 120 derajat) dan 3 sumbu mendatar berorde 2 (masing-masing melalui titik tengah satu rusuk tegak dan titik tengah sisi tegak di hadapannya).</p><p><strong>Latihan Mandiri:</strong> Berapa banyak sumbu simetri putar berorde 3 yang dimiliki sebuah kubus, dan garis apakah itu? Kunci: 4 buah, yaitu keempat diagonal ruang kubus (AG, BH, CE, DF), masing-masing berputar 120 derajat.</p><h4>Batas Cakupan</h4><p>Dibatasi pada simetri rotasi sejati prisma tegak beraturan dan kubus.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13B tentang sumbu simetri limas; ke: Subbab 13D tentang contoh motif ubin. Sumber: Euclid Book XIII; Euler (1758), Euler Characteristic; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Melupakan 4 diagonal ruang kubus sebagai sumbu simetri putar berorde 3.</p>
+</details>
+<details>
+<summary><h3>D. Contoh motif ubin</h3></summary>
+<p><strong>Catatan:</strong> penerapan simetri polihedra pada pola ubin 3D (isometrik kubus) dan pengubinan ruang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menganalisis pola ubin/teselasi ilusi 3D berbentuk kubus (rhombic/cube tiling) dan sifat pengubinan ruang oleh kubus dan balok.</p><h4>Poin bahasan</h4><ul><li>penerapan simetri polihedra pada pola ubin 3D (isometrik kubus) dan pengubinan ruang</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Secara 3D, kubus dan balok dapat mengisi ruang secara rapat tanpa celah (space-filling honeycomb) karena sudut dihedralnya 90 derajat (4 kubus bertemu mengelilingi satu rusuk: 4 * 90 = 360 derajat). Dalam proyeksi isometrik 2D, satu kubus tampak sebagai segi enam beraturan yang dibagi menjadi 3 belah ketupat bersudut 60 dan 120 derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa apakah sudut dihedral bangun ruang membagi 360 derajat atau dapat tersusun rapat tanpa celah.</li><li>Pada motif ubin ilusi kubus 2D, bagi segi enam beraturan menjadi 3 belah ketupat kongruen.</li><li>Terapkan tiga gradasi warna untuk menonjolkan simetri tiga arah sumbu ruang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah lantai bermotif kubus 3D (tumbling blocks) disusun dari ubin belah ketupat bersudut 60 dan 120 derajat. Setiap 3 belah ketupat bertemu membentuk satu kubus isometrik berorde simetri putar 3 di titik sudut pusatnya, mencerminkan sumbu diagonal ruang kubus.</p><p><strong>Latihan Mandiri:</strong> Mengapa prisma tegak segitiga sama sisi dapat mengisi ruang secara rapat tanpa celah sedangkan limas segi empat beraturan tunggal tidak? Kunci: sudut dalam alas segitiga sama sisi 60 derajat (6 prisma bertemu mengelilingi satu rusuk tegak = 360 derajat), sedangkan limas tidak memiliki dua bidang alas sejajar untuk menyambung rata ke segala arah.</p><h4>Batas Cakupan</h4><p>Fokus pada keterkaitan simetri kubus/prisma dengan pola ubin dan pengubinan ruang dasar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13C tentang simetri putar prisma; ke: Subbab 13E tentang bidang diagonal sebagai bidang simetri. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira semua poligon beraturan atau polihedron Platonik dapat mengisi ruang tanpa celah (padahal dari 5 bangun Platonik hanya kubus yang bisa mengisi ruang sendiri).</p>
+</details>
+<details>
+<summary><h3>E. Bidang diagonal sebagai bidang simetri</h3></summary>
+<p><strong>Catatan:</strong> uji syarat kapan bidang diagonal prisma/balok bertindak sebagai bidang simetri refleksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji dan membuktikan mengapa bidang diagonal hanya menjadi bidang simetri jika bidang alasnya memiliki simetri refleksi terhadap diagonal tersebut.</p><h4>Poin bahasan</h4><ul><li>uji syarat kapan bidang diagonal prisma/balok bertindak sebagai bidang simetri refleksi</li><li>Pemetaan bidang simetri refleksi, sumbu simetri putar, dan bidang diagonal.</li></ul><h4>Definisi &amp; notasi</h4><p>Bidang diagonal prisma tegak adalah bidang simetri refleksi jika dan hanya jika diagonal alasnya merupakan sumbu simetri lipat bagi bidang alas itu. Pada persegi (kubus/balok persegi), diagonal adalah sumbu simetri lipat sehingga bidang diagonal adalah bidang simetri. Pada persegi panjang bukan persegi (p != l), diagonal bukan sumbu simetri lipat sehingga bidang diagonal bukan bidang simetri.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar bidang alas dan garis diagonal yang menjadi jejak bidang diagonal.</li><li>Uji pencerminan titik sudut alas lain terhadap garis diagonal tersebut.</li><li>Jika bayangan tidak jatuh di titik sudut alas lawannya, maka bidang diagonal bukan bidang simetri.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada balok p = 8 cm, l = 6 cm, t = 5 cm, bayangan titik B saat dicerminkan terhadap diagonal AC tidak jatuh di D (karena sudut BAC != 45 deg, melainkan arctan(6/8) = 36,87 deg). Jadi bidang diagonal ACGE membagi balok menjadi dua prisma segitiga yang kongruen secara rotasi, tetapi BUKAN pencerminan langsung terhadap bidang ACGE.</p><p><strong>Latihan Mandiri:</strong> Apakah bidang diagonal melalui rusuk berhadapan pada prisma belah ketupat tegak merupakan bidang simetri? Kunci: ya, karena kedua diagonal belah ketupat selalu tegak lurus dan menjadi sumbu simetri lipat bagi belah ketupat tersebut.</p><h4>Batas Cakupan</h4><p>Menutup Bab 13 tentang simetri; dilanjutkan ke bangun ruang gabungan pada Bab 14.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13D tentang contoh motif ubin; ke: Bab 14 tentang gabungan dua bangun sisi datar. Sumber: Euclid Book XIII; Euler (1758), Euler Characteristic; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap dua bagian yang kongruen hasil pemotongan bidang diagonal pasti berarti bidang pemotongnya adalah bidang simetri refleksi.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Gabungan dua bangun sisi datar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui menempelkan dua balok; Limas di atas kubus; Menghitung panjang rusuk gabungan; Menentukan titik temu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan dua bangun sisi datar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menempelkan dua balok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menempelkan dua balok secara tepat dalam rangkaian gabungan dua bangun sisi datar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menempelkan dua balok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menempelkan dua balok dalam gabungan dua bangun sisi datar</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menempelkan dua balok dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (menempelkan dua balok) diurai lebih dulu, sebab kekeliruan pada gabungan dua bangun sisi datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menempelkan dua balok bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menempelkan dua balok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan dua bangun sisi datar diambil kasus yang memuat menempelkan dua balok, lalu menempelkan dua balok dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menempelkan dua balok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menempelkan dua balok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan dua bangun sisi datar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Limas di atas kubus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menempelkan dua balok meletakkan bekal bagi seluruh rangkaian gabungan dua bangun sisi datar. Ke depan, hasilnya diteruskan ke "Limas di atas kubus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan gabungan dua bangun sisi datar dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menempelkan dua balok, kekeliruan khas pembaca adalah tertukar antara menempelkan dua balok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Limas di atas kubus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan limas di atas kubus secara tepat dalam rangkaian gabungan dua bangun sisi datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil limas di atas kubus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok limas di atas kubus dalam gabungan dua bangun sisi datar</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti limas di atas kubus sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — limas di atas kubus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan dua bangun sisi datar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur limas di atas kubus diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi limas di atas kubus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus limas di atas kubus dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada limas di atas kubus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data limas di atas kubus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang limas di atas kubus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan dua bangun sisi datar. Ruang subbab sebelumnya ("Menempelkan dua balok") dan subbab berikutnya ("Menghitung panjang rusuk gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menempelkan dua balok" sebagai bekal masuk; tanpa bekal itu, limas di atas kubus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung panjang rusuk gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil limas di atas kubus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung panjang rusuk gabungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung panjang rusuk gabungan secara tepat dalam rangkaian gabungan dua bangun sisi datar. Pada akhir subbab, pembaca sanggup membedakan menghitung panjang rusuk gabungan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan dua bangun sisi datar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung panjang rusuk gabungan dalam gabungan dua bangun sisi datar</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung panjang rusuk gabungan sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — menghitung panjang rusuk gabungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan dua bangun sisi datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung panjang rusuk gabungan diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung panjang rusuk gabungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung panjang rusuk gabungan dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada menghitung panjang rusuk gabungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung panjang rusuk gabungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung panjang rusuk gabungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan dua bangun sisi datar. Ruang subbab sebelumnya ("Limas di atas kubus") dan subbab berikutnya ("Menentukan titik temu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Limas di atas kubus" sebagai bekal masuk; tanpa bekal itu, menghitung panjang rusuk gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menentukan titik temu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung panjang rusuk gabungan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung panjang rusuk gabungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan dua bangun sisi datar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menentukan titik temu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan titik temu secara tepat dalam rangkaian gabungan dua bangun sisi datar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menentukan titik temu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menentukan titik temu dalam gabungan dua bangun sisi datar</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menentukan titik temu, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (menentukan titik temu) diurai lebih dulu, sebab kekeliruan pada gabungan dua bangun sisi datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menentukan titik temu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menentukan titik temu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan dua bangun sisi datar yang memuat menentukan titik temu: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada menentukan titik temu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menentukan titik temu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menentukan titik temu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan dua bangun sisi datar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung panjang rusuk gabungan") dan subbab berikutnya ("Menghitung rusuk yang hilang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung panjang rusuk gabungan" sebagai bekal masuk; tanpa bekal itu, menentukan titik temu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung rusuk yang hilang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menentukan titik temu ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fraktal Sierpinski dan Koch serta isometri determinan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menghitung rusuk yang hilang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung rusuk yang hilang secara tepat dalam rangkaian gabungan dua bangun sisi datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung rusuk yang hilang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung rusuk yang hilang dalam gabungan dua bangun sisi datar</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung rusuk yang hilang dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (menghitung rusuk yang hilang) diurai lebih dulu, sebab kekeliruan pada gabungan dua bangun sisi datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung rusuk yang hilang bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung rusuk yang hilang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan dua bangun sisi datar diambil kasus yang memuat menghitung rusuk yang hilang, lalu menghitung rusuk yang hilang dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung rusuk yang hilang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung rusuk yang hilang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan dua bangun sisi datar. Ruang subbab sebelumnya ("Menentukan titik temu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan titik temu" sebagai bekal masuk; tanpa bekal itu, menghitung rusuk yang hilang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan dua bangun sisi datar untuk dipakai pada bab berikutnya, "Bangun sisi datar pada kemasan". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan gabungan dua bangun sisi datar dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung rusuk yang hilang, kekeliruan khas pembaca adalah tertukar antara menghitung rusuk yang hilang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas strategi penggabungan dua bangun ruang sisi datar (dua balok, limas di atas kubus/balok), pemetaan bidang temu yang berimpit, penentuan titik sudut baru, serta perhitungan rusuk yang hilang atau tertutup.</p>
+<details>
+<summary><h3>A. Menempelkan dua balok</h3></summary>
+<p><strong>Catatan:</strong> penggabungan dua balok (bentuk L atau T) dan identifikasi perubahan jumlah unsur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah sisi, rusuk, dan titik sudut bangun gabungan dua balok yang ditempelkan sebagian atau seluruh satu bidang sisinya.</p><h4>Poin bahasan</h4><ul><li>penggabungan dua balok (bentuk L atau T) dan identifikasi perubahan jumlah unsur</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika dua balok ditempelkan rapat pada seluruh satu bidang sisi yang kongruen, terbentuk satu balok lebih besar (F = 6, E = 12, V = 8). Namun jika ditempelkan membentuk huruf L (bidang temu lebih kecil dari sisi penempel), sisi penempel terpecah dan unsur F, E, V bertambah sesuai geometri pertemuan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi bidang temu (area berimpit) antara balok 1 dan balok 2.</li><li>Hitung sisi luar yang tetap terlihat (tidak tertutup bidang temu).</li><li>Periksa kelanjutan bidang datar sebidang (jika dua bidang sejajar berada pada satu bidang datar, keduanya menyatu menjadi satu sisi).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua kubus identik berusuk 5 cm ditempelkan rapat tepat pada satu sisinya. Dua sisi yang berimpit hilang dari permukaan luar, empat pasang sisi samping menyatu menjadi 4 persegi panjang 10 cm x 5 cm, sehingga bangun gabungan berupa balok 10x5x5 dengan F = 6, E = 12, V = 8.</p><p><strong>Latihan Mandiri:</strong> Sebuah balok 10x4x4 cm ditempelkan tegak lurus di ujung atas balok 12x4x4 cm membentuk huruf L sempurna. Jika panjang total rusuk luar dihitung, berapa rusuk yang tersembunyi di dalam bidang temu? Kunci: bidang temu berukuran 4x4 cm memiliki 4 rusuk keliling yang kini menjadi rusuk persekutuan luar (garis lipat sudut L dalam dan datar di luar), tidak ada rusuk dalam terpisah kecuali 2 rusuk yang berimpit menyatu.</p><h4>Batas Cakupan</h4><p>Fokus pada perubahan topologi F, E, V dan ukuran dimensi luar saat menempelkan dua balok; tidak membahas volume gabungan (Buku 16).</p><h4>Keterkaitan</h4><p>Dari: Bab 13 tentang simetri; ke: Subbab 14B tentang limas di atas kubus. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap jumlah sisi bangun gabungan dua bangun selalu sama dengan F_1 + F_2 tanpa mengurangi dua bidang yang berimpit.</p>
+</details>
+<details>
+<summary><h3>B. Limas di atas kubus</h3></summary>
+<p><strong>Catatan:</strong> struktur rumah/menara gabungan kubus dan limas segi empat beraturan di atasnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan tinggi total bangun, panjang rusuk luar, serta jumlah sisi, rusuk, dan titik sudut gabungan kubus dan limas beraturan di atas tutupnya.</p><h4>Poin bahasan</h4><ul><li>struktur rumah/menara gabungan kubus dan limas segi empat beraturan di atasnya</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika limas segi empat beraturan T.EFGH diletakkan tepat di atas tutup kubus ABCD.EFGH dengan alas limas kongruen tutup kubus (rusuk s), maka tutup EFGH hilang ke bagian dalam. Unsur gabungan menjadi: F = 1 (alas) + 4 (tegak kubus) + 4 (tegak limas) = 9 sisi; E = 4 + 4 + 4 + 4 = 16 rusuk; V = 4 + 4 + 1 = 9 titik sudut. Cek Euler: 9 - 16 + 9 = 2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan panjang rusuk kubus s dan tinggi limas t_limas.</li><li>Hitung tinggi total bangunan H_total = s + t_limas.</li><li>Hitung jarak dari titik sudut alas bawah A ke puncak T menggunakan Pythagoras 3D.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah tugu berbentuk kubus berusuk 6 m dengan atap limas segi empat beraturan bertinggi 4 m di atasnya. Tinggi total tugu adalah 6 + 4 = 10 m, apotema atap limas l_s = sqrt(4^2 + 3^2) = 5 m, dan panjang total seluruh rusuk luarnya (12 rusuk kubus + 4 rusuk tegak limas) = 12*6 + 4*sqrt(4^2 + (3*sqrt(2))^2) = 72 + 4*sqrt(34) m.</p><p><strong>Latihan Mandiri:</strong> Suatu bangun gabungan terdiri atas kubus berusuk 8 cm dan limas persegi di atasnya dengan tinggi total bangun 11 cm. Hitung apotema sisi tegak limas dan jumlah sisi luar bangun gabungan tersebut. Kunci: t_limas = 11 - 8 = 3 cm; l_s = sqrt(3^2 + 4^2) = 5 cm; jumlah sisi luar F = 9.</p><h4>Batas Cakupan</h4><p>Terbatas pada gabungan kongruen alas limas dan tutup kubus/balok; perhitungan luas permukaan total dan volume gabungan masuk Buku 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14A tentang menempelkan dua balok; ke: Subbab 14C tentang menghitung panjang rusuk gabungan. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap 4 rusuk tutup kubus ikut hilang saat ditumpangi limas, padahal keempat rusuk tersebut tetap tampak di luar sebagai batas antara dinding kubus dan atap limas.</p>
+</details>
+<details>
+<summary><h3>C. Menghitung panjang rusuk gabungan</h3></summary>
+<p><strong>Catatan:</strong> perhitungan total panjang rusuk rangka luar maupun kerangka kawat pada bangun gabungan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang total rusuk luar maupun panjang kawat minimal rangka bangun gabungan dengan menghindari penghitungan ganda pada rusuk persekutuan.</p><h4>Poin bahasan</h4><ul><li>perhitungan total panjang rusuk rangka luar maupun kerangka kawat pada bangun gabungan</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk kerangka kawat yang dirakit menjadi satu kesatuan, rusuk pada bidang temu antara dua bangun hanya dipasang satu kali (tidak ganda). Maka K_gabungan = K_1 + K_2 - K_berimpit.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung panjang total rusuk bangun pertama (K_1).</li><li>Hitung panjang total rusuk bangun kedua (K_2).</li><li>Kurangkan panjang rusuk yang berimpit tepat pada bidang pertemuan (K_berimpit).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah menara kawat terdiri atas balok 10 cm x 10 cm x 15 cm (K_1 = 4*(10+10+15) = 140 cm) dan limas segi empat beraturan di atasnya beralas 10x10 cm dan rusuk tegak 13 cm (K_2 = 4*10 + 4*13 = 92 cm). Karena 4 rusuk alas limas (40 cm) berimpit dengan 4 rusuk tutup balok, kawat yang diperlukan = 140 + 92 - 40 = 192 cm.</p><p><strong>Latihan Mandiri:</strong> Dua kubus berusuk 7 cm ditempelkan tepat pada satu sisi penuhnya untuk dibuat kerangka kawat tunggal (tanpa rusuk ganda di bidang temu). Berapa panjang kawat yang dibutuhkan? Kunci: 2*(12*7) - 4*7 = 168 - 28 = 140 cm (atau 20 rusuk * 7 cm = 140 cm).</p><h4>Batas Cakupan</h4><p>Berfokus pada penghitungan panjang rusuk kerangka gabungan dua bangun.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14B tentang limas di atas kubus; ke: Subbab 14D tentang menentukan titik temu. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menjumlahkan K_1 + K_2 langsung tanpa mengurangkan rusuk-rusuk persekutuan pada bidang temu.</p>
+</details>
+<details>
+<summary><h3>D. Menentukan titik temu</h3></summary>
+<p><strong>Catatan:</strong> analisis titik temu (simpul persekutuan) ketika dua bangun yang ditempelkan tidak sama besar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan titik sudut baru dan rusuk baru ketika alas bangun atas lebih kecil atau posisinya bergeser terhadap tutup bangun bawah.</p><h4>Poin bahasan</h4><ul><li>analisis titik temu (simpul persekutuan) ketika dua bangun yang ditempelkan tidak sama besar</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika limas kecil beralas s_2 x s_2 diletakkan di tengah tutup kubus s_1 x s_1 (s_2 < s_1), titik sudut alas limas tidak berimpit dengan titik sudut kubus. Akibatnya keempat titik sudut alas limas menjadi 4 titik sudut baru, dan tutup kubus tidak hilang melainkan berlubang/tertutup sebagian seluas s_2^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa kesamaan ukuran alas bangun atas dengan tutup bangun bawah.</li><li>Jika s_2 < s_1, tandai titik sudut alas bangun atas sebagai titik sudut terpisah di atas bidang tutup.</li><li>Hitung V_total = V_1 + V_2 (tidak ada titik sudut yang melebur jika s_2 < s_1 dan simetris di tengah).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah limas persegi beralas 4 cm x 4 cm diletakkan di tengah tutup kubus berusuk 10 cm x 10 cm. Tidak ada rusuk maupun titik sudut yang berimpit: total titik sudut adalah 8 (kubus) + 5 (limas) = 13 titik sudut, sedangkan bidang tutup kubus tetap ada dengan sisi terpapar seluas 100 - 16 = 84 cm^2.</p><p><strong>Latihan Mandiri:</strong> Jika balok kecil 4x4x3 cm ditempelkan di sudut tutup kubus 8x8x8 cm sehingga dua sisi sampingnya rata dengan dua sisi kubus, berapa titik sudut balok kecil yang melebur dengan titik sudut kubus? Kunci: tepat 1 titik sudut alas balok kecil melebur dengan 1 titik sudut tutup kubus.</p><h4>Batas Cakupan</h4><p>Membahas pemetaan titik temu pada penempelan tak kongruen.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14C tentang panjang rusuk gabungan; ke: Subbab 14E tentang menghitung rusuk yang hilang. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap penempelan bangun kecil di tengah tutup bangun besar mengurangi jumlah rusuk atau titik sudutnya.</p>
+</details>
+<details>
+<summary><h3>E. Menghitung rusuk yang hilang</h3></summary>
+<p><strong>Catatan:</strong> audit unsur V, E, F pada bangun gabungan dan verifikasi rumus Euler pada benda gabungan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengaudit jumlah rusuk yang hilang (masuk ke dalam atau melebur menjadi bidang datar) dan memverifikasi bahwa bangun gabungan tetap memenuhi V - E + F = 2.</p><h4>Poin bahasan</h4><ul><li>audit unsur V, E, F pada bangun gabungan dan verifikasi rumus Euler pada benda gabungan</li><li>Hitung F, E, V, verifikasi relasi V - E + F = 2, dan klasifikasi polihedron.</li></ul><h4>Definisi &amp; notasi</h4><p>Rusuk dikatakan 'hilang' jika (1) berimpit dengan rusuk lain dalam satu kerangka, atau (2) dua bidang sisi datar menjadi sebidang (koplanar) sehingga garis batas di antaranya tidak lagi menjadi tepi poligon. Selama bangun gabungan tetap topologis setara bola (tanpa lubang tembus), selalu berlaku V - E + F = 2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung rusuk yang melebur karena dua bidang menjadi sebidang datar.</li><li>Hitung rusuk dan sisi yang hilang karena tertutup penuh di dalam interior.</li><li>Verifikasi kembali V_akhir - E_akhir + F_akhir = 2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada penempelan dua kubus identik berusuk s menjadi balok 2s x s x s, 4 rusuk temu di tengah keempat sisi memanjang menjadi bagian dari bidang persegi panjang datar sehingga 'hilang' sebagai tepi (rusuk berubah dari 24 menjadi 12, sisi dari 12 menjadi 6, titik sudut dari 16 menjadi 8; 8 - 12 + 6 = 2).</p><p><strong>Latihan Mandiri:</strong> Sebuah prisma segitiga tegak (alas segitiga sama sisi bersisi 6 cm) ditempelkan pada salah satu sisi tegaknya ke sisi kubus berusuk 6 cm secara tepat kongruen. Hitung V, E, F bangun gabungan akhir dan verifikasi Euler! Kunci: 1 sisi kubus + 1 sisi tegak prisma hilang di dalam; jika tidak ada sisi yang koplanar, V = 8 + 6 - 4 = 10, E = 12 + 9 - 4 = 17, F = 6 + 5 - 2 = 9; cek: 10 - 17 + 9 = 2.</p><h4>Batas Cakupan</h4><p>Menutup analisis bangun gabungan dua polihedra tanpa membahas bangun berlubang (torus, chi = 0).</p><h4>Keterkaitan</h4><p>Dari: Subbab 14D tentang menentukan titik temu; ke: Bab 15 tentang bangun sisi datar pada kemasan. Sumber: Euler (1758), V - E + F = 2 (plus.maths.org/eulers-polyhedron-formula); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa memeriksa apakah dua sisi yang bersebelahan menjadi sebidang (koplanar) sehingga rusuk di antaranya sebenarnya hilang.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Bangun sisi datar pada kemasan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui kemasan berbentuk prisma; Kemasan berbentuk limas; Memilih bentuk hemat bahan; Contoh dus makanan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bangun sisi datar pada kemasan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kemasan berbentuk prisma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kemasan berbentuk prisma secara tepat dalam rangkaian bangun sisi datar pada kemasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kemasan berbentuk prisma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kemasan berbentuk prisma dalam bangun sisi datar pada kemasan</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kemasan berbentuk prisma, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — kemasan berbentuk prisma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bangun sisi datar pada kemasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kemasan berbentuk prisma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kemasan berbentuk prisma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bangun sisi datar pada kemasan yang memuat kemasan berbentuk prisma: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada kemasan berbentuk prisma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kemasan berbentuk prisma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kemasan berbentuk prisma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bangun sisi datar pada kemasan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kemasan berbentuk limas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kemasan berbentuk prisma meletakkan bekal bagi seluruh rangkaian bangun sisi datar pada kemasan. Ke depan, hasilnya diteruskan ke "Kemasan berbentuk limas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kemasan berbentuk limas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kemasan berbentuk limas secara tepat dalam rangkaian bangun sisi datar pada kemasan. Pada akhir subbab, pembaca sanggup membedakan kemasan berbentuk limas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bangun sisi datar pada kemasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kemasan berbentuk limas dalam bangun sisi datar pada kemasan</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kemasan berbentuk limas dipahami mengikuti pakem cabang Geometri — postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (kemasan berbentuk limas) diurai lebih dulu, sebab kekeliruan pada bangun sisi datar pada kemasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kemasan berbentuk limas bertumpu pada pakem cabang ini: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kemasan berbentuk limas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bangun sisi datar pada kemasan diambil kasus yang memuat kemasan berbentuk limas, lalu kemasan berbentuk limas dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kemasan berbentuk limas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kemasan berbentuk limas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bangun sisi datar pada kemasan. Ruang subbab sebelumnya ("Kemasan berbentuk prisma") dan subbab berikutnya ("Memilih bentuk hemat bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kemasan berbentuk prisma" sebagai bekal masuk; tanpa bekal itu, kemasan berbentuk limas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih bentuk hemat bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan bangun sisi datar pada kemasan dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kemasan berbentuk limas, kekeliruan khas pembaca adalah tertukar antara kemasan berbentuk limas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memilih bentuk hemat bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih bentuk hemat bahan secara tepat dalam rangkaian bangun sisi datar pada kemasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih bentuk hemat bahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih bentuk hemat bahan dalam bangun sisi datar pada kemasan</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih bentuk hemat bahan sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (memilih bentuk hemat bahan) diurai lebih dulu, sebab kekeliruan pada bangun sisi datar pada kemasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih bentuk hemat bahan diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih bentuk hemat bahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih bentuk hemat bahan dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada memilih bentuk hemat bahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih bentuk hemat bahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih bentuk hemat bahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bangun sisi datar pada kemasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kemasan berbentuk limas") dan subbab berikutnya ("Contoh dus makanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kemasan berbentuk limas" sebagai bekal masuk; tanpa bekal itu, memilih bentuk hemat bahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dus makanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih bentuk hemat bahan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih bentuk hemat bahan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bangun sisi datar pada kemasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh dus makanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dus makanan secara tepat dalam rangkaian bangun sisi datar pada kemasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dus makanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dus makanan dalam bangun sisi datar pada kemasan</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dus makanan, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — contoh dus makanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bangun sisi datar pada kemasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dus makanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dus makanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bangun sisi datar pada kemasan yang memuat contoh dus makanan: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada contoh dus makanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dus makanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dus makanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bangun sisi datar pada kemasan. Ruang subbab sebelumnya ("Memilih bentuk hemat bahan") dan subbab berikutnya ("Contoh kemasan berbentuk prisma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih bentuk hemat bahan" sebagai bekal masuk; tanpa bekal itu, contoh dus makanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kemasan berbentuk prisma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dus makanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh kemasan berbentuk prisma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kemasan berbentuk prisma secara tepat dalam rangkaian bangun sisi datar pada kemasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kemasan berbentuk prisma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kemasan berbentuk prisma dalam bangun sisi datar pada kemasan</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kemasan berbentuk prisma sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — contoh kemasan berbentuk prisma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bangun sisi datar pada kemasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kemasan berbentuk prisma diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kemasan berbentuk prisma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kemasan berbentuk prisma dari awal sampai akhir: rumusan soal, penerapan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat pada contoh kemasan berbentuk prisma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kemasan berbentuk prisma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kemasan berbentuk prisma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bangun sisi datar pada kemasan. Ruang subbab sebelumnya ("Contoh dus makanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dus makanan" sebagai bekal masuk; tanpa bekal itu, contoh kemasan berbentuk prisma kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bangun sisi datar pada kemasan untuk dipakai pada bab berikutnya, "Model kawat dan model kertas". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kemasan berbentuk prisma sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kemasan berbentuk prisma rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bangun sisi datar pada kemasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menghubungkan teori bangun ruang sisi datar dengan desain kemasan nyata: kemasan prisma, kemasan limas, prinsip penghematan bahan permukaan untuk isi tetap, contoh dus makanan, serta perbandingan kemasan prisma tegak.</p>
+<details>
+<summary><h3>A. Kemasan berbentuk prisma</h3></summary>
+<p><strong>Catatan:</strong> analisis fungsi geometris kemasan berbentuk prisma segitiga dan segi enam dalam industri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan keunggulan struktural dan penumpukan (stacking) kemasan berbentuk prisma segitiga, balok, dan prisma segi enam.</p><h4>Poin bahasan</h4><ul><li>analisis fungsi geometris kemasan berbentuk prisma segitiga dan segi enam dalam industri</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Kemasan berbentuk prisma (seperti kotak cokelat batang prisma segitiga atau kemasan teh prisma segi enam) memanfaatkan dua bidang alas sejajar agar dapat berdiri stabil atau ditumpuk rapat. Kemasan prisma segi enam beraturan memiliki rasio keliling terhadap luas alas lebih kecil daripada persegi untuk luas alas sama.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi bentuk alas prisma kemasan dan jumlah bidang lipatnya.</li><li>Hitung luas bahan selimut (K_alas * t_p) dibandingkan ukuran isi.</li><li>Evaluasi kemudahan penumpukan pada rak atau kardus induk.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kemasan cokelat berbentuk prisma tegak segitiga sama sisi memiliki rusuk alas 5 cm dan panjang kemasan 20 cm. Luas selimutnya = 3 * 5 * 20 = 300 cm^2 dengan 2 segitiga alas penutup di kedua ujung.</p><p><strong>Latihan Mandiri:</strong> Bandingkan keliling alas antara kemasan prisma persegi (luas alas 36 cm^2, sisi 6 cm) dengan kemasan balok memanjang (luas alas 36 cm^2, 9 cm x 4 cm) pada tinggi yang sama. Mana yang selimutnya lebih hemat bahan? Kunci: persegi (keliling 24 cm) lebih hemat daripada 9x4 cm (keliling 26 cm).</p><h4>Batas Cakupan</h4><p>Membahas aspek bentuk dan efisiensi bahan bangun prisma pada kemasan; tidak membahas desain grafis kemasan.</p><h4>Keterkaitan</h4><p>Dari: Bab 14 tentang bangun gabungan; ke: Subbab 15B tentang kemasan berbentuk limas. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira dua kemasan dengan luas alas sama selalu memiliki luas bahan selimut yang sama.</p>
+</details>
+<details>
+<summary><h3>B. Kemasan berbentuk limas</h3></summary>
+<p><strong>Catatan:</strong> penggunaan bentuk limas dan limas terpancung pada kemasan piramida atau kotak kado.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menganalisis struktur jaring-jaring dan sudut lipat kemasan berbentuk limas atau tetrahedron.</p><h4>Poin bahasan</h4><ul><li>penggunaan bentuk limas dan limas terpancung pada kemasan piramida atau kotak kado</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Kemasan berbentuk limas (seperti kotak kado piramida atau kemasan teh celup piramida/tetrahedron) tidak dapat ditumpuk vertikal secara langsung tanpa kotak pelindung, namun efektif menonjolkan estetika dan mudah dirakit dari satu lembar jaring-jaring tipe bintang maupun kipas.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan bentuk alas poligon dan tinggi kemasan limas.</li><li>Hitung panjang apotema sisi tegak untuk menentukan tinggi segitiga pada jaring-jaring.</li><li>Tambahkan lidah lem pada salah satu sisi tiap segitiga.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kemasan kue berbentuk limas segi empat beraturan memiliki alas persegi 10 cm x 10 cm dan tinggi 12 cm. Panjang apotema sisi tegaknya l_s = sqrt(12^2 + 5^2) = 13 cm, sehingga tiap sisi tegak berupa segitiga beralas 10 cm dan tinggi 13 cm (luas 65 cm^2 per sisi).</p><p><strong>Latihan Mandiri:</strong> Sebuah kemasan tetrahedron beraturan memiliki rusuk 8 cm. Berapa luas total bahan karton minimal (tanpa lidah lem) untuk 4 sisi segitiga sama sisi tersebut? Kunci: luas satu sisi = (8^2 * sqrt(3))/4 = 16*sqrt(3) cm^2; total 4 sisi = 64*sqrt(3) cm^2 (sekitar 110,85 cm^2).</p><h4>Batas Cakupan</h4><p>Dibatasi pada kemasan bentuk limas datar; kemasan kerucut es krim dibahas pada Buku 15.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15A tentang kemasan prisma; ke: Subbab 15C tentang memilih bentuk hemat bahan. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggunakan tinggi limas t alih-alih apotema l_s saat memotong tinggi segitiga sisi tegak pada karton.</p>
+</details>
+<details>
+<summary><h3>C. Memilih bentuk hemat bahan</h3></summary>
+<p><strong>Catatan:</strong> prinsip optimasi bentuk balok (mendekati kubus) untuk meminimalkan luas bahan pada kapasitas tetap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan beberapa desain balok berkapasitas sama untuk menentukan rancangan dengan kebutuhan luas bahan terkecil.</p><h4>Poin bahasan</h4><ul><li>prinsip optimasi bentuk balok (mendekati kubus) untuk meminimalkan luas bahan pada kapasitas tetap</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk kapasitas ruang (p * l * t) yang tetap, di antara seluruh bentuk balok, bentuk kubus (p = l = t) memiliki luas permukaan total paling kecil. Semakin gepeng atau memanjang suatu balok, semakin besar luas permukaan yang dibutuhkan untuk menampung isi yang sama.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan kapasitas target V = p * l * t.</li><li>Susun beberapa kombinasi faktor bulat (p, l, t) yang menghasilkan V sama.</li><li>Hitung luas permukaan total 2*(pl + pt + lt) tiap kombinasi dan pilih yang terkecil.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk kapasitas V = 64 cm^3: rancangan A (kubus 4x4x4) butuh bahan 6 * 16 = 96 cm^2; rancangan B (8x4x2) butuh 2*(32 + 16 + 16) = 128 cm^2; rancangan C (16x2x2) butuh 2*(32 + 32 + 4) = 136 cm^2. Kubus menghemat 25% bahan dibanding 8x4x2.</p><p><strong>Latihan Mandiri:</strong> Bandingkan kebutuhan luas bahan dua dus tertutup berkapasitas 1.000 cm^3: balok A berukuran 10x10x10 cm dan balok B berukuran 20x10x5 cm. Berapa cm^2 bahan yang dihemat oleh A? Kunci: A = 600 cm^2; B = 2*(200+100+50) = 700 cm^2; penghematan = 100 cm^2.</p><h4>Batas Cakupan</h4><p>Berfokus pada perbandingan diskret ukuran dimensi kemasan balok tanpa memakai turunan kalkulus.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15B tentang kemasan limas; ke: Subbab 15D tentang contoh dus makanan. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira kemasan yang terlihat lebih ramping atau lebih tipis membutuhkan bahan karton lebih sedikit daripada bentuk kubus.</p>
+</details>
+<details>
+<summary><h3>D. Contoh dus makanan</h3></summary>
+<p><strong>Catatan:</strong> analisis geometris dus makanan (lipatan penutup atas berlidah dan alas kunci) sebagai balok terbuka/tertutup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memodelkan dus makanan siap saji beserta bagian tutup tumpang-tindihnya ke dalam perhitungan dimensi jaring-jaring.</p><h4>Poin bahasan</h4><ul><li>analisis geometris dus makanan (lipatan penutup atas berlidah dan alas kunci) sebagai balok terbuka/tertutup</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Dus makanan berbentuk balok umumnya tidak sekadar 6 sisi pas, melainkan memiliki tutup lipat atau bagian atas terbuka dengan bibir pengunci. Luas bahan total adalah luas 6 sisi dasar balok ditambah luas lidah pengunci dan lipatan penutup ganda jika ada.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur p, l, t dus makanan bagian dalam.</li><li>Tambahkan lebar lidah penutup dan kuping pengunci samping.</li><li>Hitung luas total lembaran datar sebelum dilipat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah dus nasi kotak berukuran 18 cm x 18 cm x 7 cm memiliki 1 alas (324 cm^2), 4 sisi tegak (4 * 18 * 7 = 504 cm^2), 1 tutup atas (324 cm^2), plus 3 lidah pengunci tutup masing-masing lebar 2 cm sepanjang (18 + 18 + 18) = 54 cm (luas lidah = 108 cm^2). Total bahan = 1.260 cm^2.</p><p><strong>Latihan Mandiri:</strong> Dus kue persegi berukuran 20 cm x 20 cm x 8 cm dibuat tanpa tutup atas, namun memiliki lipatan bibir atas selebar 1,5 cm di keempat sisinya. Hitung luas total karton yang dipakai. Kunci: alas 400 + 4 dinding (640) + 4 bibir (4*20*1,5 = 120) = 1.160 cm^2.</p><h4>Batas Cakupan</h4><p>Studi kasus geometris dus makanan; aspek keamanan pangan material kertas di luar cakupan matematika.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15C tentang bentuk hemat bahan; ke: Subbab 15E tentang contoh kemasan berbentuk prisma. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa menghitung luas lidah pengunci tutup dan kuping lem saat menaksir kebutuhan kertas dus makanan.</p>
+</details>
+<details>
+<summary><h3>E. Contoh kemasan berbentuk prisma</h3></summary>
+<p><strong>Catatan:</strong> perbandingan kemasan prisma segitiga dan balok untuk produk memanjang (seperti poster atau cokelat).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan ruang sisa dan luas bahan antara kemasan prisma segitiga dan balok untuk memuat benda silindris atau memanjang.</p><h4>Poin bahasan</h4><ul><li>perbandingan kemasan prisma segitiga dan balok untuk produk memanjang (seperti poster atau cokelat)</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk mengemas produk memanjang berpenampang lingkaran berjari-jari r (misal gulungan poster), penampang persegi bersisi 2r memiliki luas 4*r^2, sedangkan penampang segitiga sama sisi bersisi 2*r*sqrt(3) memiliki luas 3*sqrt(3)*r^2 sekitar 5,20*r^2, namun struktur segitiga lebih tahan tekanan sudut.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan diameter benda yang dikemas (2r) dan panjangnya (t_p).</li><li>Hitung ukuran sisi alas kemasan balok (2r) atau prisma segitiga (2*r*sqrt(3)).</li><li>Bandingkan keliling alas dan luas selimut kedua bentuk.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kemasan prisma segitiga sama sisi berusuk alas 6 cm dan panjang 25 cm memiliki luas selimut 3 * 6 * 25 = 450 cm^2 dan luas dua alas = 2 * (36*sqrt(3)/4) = 18*sqrt(3) cm^2 (sekitar 31,18 cm^2), total bahan dasar 481,18 cm^2.</p><p><strong>Latihan Mandiri:</strong> Kemasan prisma segi enam beraturan memiliki rusuk alas 4 cm dan tinggi 15 cm. Hitung luas total 6 sisi tegak persegi panjangnya. Kunci: 6 * 4 * 15 = 360 cm^2.</p><h4>Batas Cakupan</h4><p>Menutup analisis kemasan; pembuatan fisik model kawat dan kertas dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15D tentang contoh dus makanan; ke: Bab 16 tentang model kawat dan model kertas. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap diameter benda bulat sama dengan sisi segitiga sama sisi tanpa memperhitungkan jari-jari lingkaran dalam segitiga.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Model kawat dan model kertas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui menghitung panjang kawat; Menyusun kerangka; Memotong jaring-jaring kertas; Merakit model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model kawat dan model kertas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menghitung panjang kawat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung panjang kawat secara tepat dalam rangkaian model kawat dan model kertas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung panjang kawat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung panjang kawat dalam model kawat dan model kertas</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung panjang kawat dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (menghitung panjang kawat) diurai lebih dulu, sebab kekeliruan pada model kawat dan model kertas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung panjang kawat bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung panjang kawat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kawat dan model kertas diambil kasus yang memuat menghitung panjang kawat, lalu menghitung panjang kawat dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung panjang kawat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung panjang kawat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model kawat dan model kertas. Ruang subbab berikutnya ("Menyusun kerangka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung panjang kawat meletakkan bekal bagi seluruh rangkaian model kawat dan model kertas. Ke depan, hasilnya diteruskan ke "Menyusun kerangka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan model kawat dan model kertas dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung panjang kawat, kekeliruan khas pembaca adalah tertukar antara menghitung panjang kawat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun kerangka</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kerangka secara tepat dalam rangkaian model kawat dan model kertas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun kerangka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun kerangka dalam model kawat dan model kertas</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun kerangka dipahami mengikuti pakem cabang Geometri — postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Pembaca dikenalkan pada kosakata pokoknya — menyusun kerangka — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model kawat dan model kertas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun kerangka bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun kerangka dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kawat dan model kertas diambil kasus yang memuat menyusun kerangka, lalu menyusun kerangka dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun kerangka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun kerangka harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model kawat dan model kertas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung panjang kawat") dan subbab berikutnya ("Memotong jaring-jaring kertas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung panjang kawat" sebagai bekal masuk; tanpa bekal itu, menyusun kerangka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memotong jaring-jaring kertas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan model kawat dan model kertas dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun kerangka, kekeliruan khas pembaca adalah tertukar antara menyusun kerangka dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memotong jaring-jaring kertas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memotong jaring-jaring kertas secara tepat dalam rangkaian model kawat dan model kertas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memotong jaring-jaring kertas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memotong jaring-jaring kertas dalam model kawat dan model kertas</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memotong jaring-jaring kertas, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — memotong jaring-jaring kertas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model kawat dan model kertas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memotong jaring-jaring kertas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memotong jaring-jaring kertas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model kawat dan model kertas yang memuat memotong jaring-jaring kertas: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada memotong jaring-jaring kertas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memotong jaring-jaring kertas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memotong jaring-jaring kertas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model kawat dan model kertas. Ruang subbab sebelumnya ("Menyusun kerangka") dan subbab berikutnya ("Merakit model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kerangka" sebagai bekal masuk; tanpa bekal itu, memotong jaring-jaring kertas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Merakit model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Merakit model</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu merakit model secara tepat dalam rangkaian model kawat dan model kertas. Pada akhir subbab, pembaca sanggup membedakan merakit model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model kawat dan model kertas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok merakit model dalam model kawat dan model kertas</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: merakit model dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (merakit model) diurai lebih dulu, sebab kekeliruan pada model kawat dan model kertas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada merakit model bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal merakit model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kawat dan model kertas diambil kasus yang memuat merakit model, lalu merakit model dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data merakit model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga merakit model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model kawat dan model kertas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memotong jaring-jaring kertas") dan subbab berikutnya ("Memilih bahan kawat dan kertas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memotong jaring-jaring kertas" sebagai bekal masuk; tanpa bekal itu, merakit model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih bahan kawat dan kertas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan model kawat dan model kertas dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memilih bahan kawat dan kertas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih bahan kawat dan kertas secara tepat dalam rangkaian model kawat dan model kertas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih bahan kawat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih bahan kawat dalam model kawat dan model kertas</li>
-    <li>Pokok kertas pada subbab ini</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih bahan kawat dan kertas, dibaca persis dalam pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (memilih bahan kawat; kertas) diurai lebih dulu, sebab kekeliruan pada model kawat dan model kertas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih bahan kawat dan kertas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih bahan kawat dan kertas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model kawat dan model kertas yang memuat memilih bahan kawat: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada memilih bahan kawat dan kertas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih bahan kawat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih bahan kawat dan kertas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model kawat dan model kertas. Ruang subbab sebelumnya ("Merakit model") dan subbab berikutnya ("Kertas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Merakit model" sebagai bekal masuk; tanpa bekal itu, memilih bahan kawat dan kertas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kertas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih bahan kawat dan kertas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kertas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kertas secara tepat dalam rangkaian model kawat dan model kertas. Pada akhir subbab, pembaca sanggup membedakan kertas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model kawat dan model kertas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kertas dalam model kawat dan model kertas</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kertas dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — kertas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model kawat dan model kertas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kertas bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kertas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kawat dan model kertas diambil kasus yang memuat kertas, lalu kertas dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kertas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kertas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model kawat dan model kertas. Ruang subbab sebelumnya ("Memilih bahan kawat dan kertas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih bahan kawat dan kertas" sebagai bekal masuk; tanpa bekal itu, kertas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model kawat dan model kertas untuk dipakai pada bab berikutnya, "Kajian kasus dus kemasan". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan model kawat dan model kertas dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menguraikan prosedur praktis membuat model fisik bangun ruang sisi datar: menghitung panjang kawat, menyusun kerangka, memotong jaring-jaring kertas, merakit model, memilih bahan, serta menentukan ketebalan kertas dan toleransi lipatan.</p>
+<details>
+<summary><h3>A. Menghitung panjang kawat</h3></summary>
+<p><strong>Catatan:</strong> perhitungan kebutuhan panjang kawat total untuk membuat satu atau beberapa kerangka bangun ruang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang kawat yang dibutuhkan untuk berbagai kerangka bangun ruang sisi datar dan menentukan jumlah kerangka maksimum dari stok kawat tersedia.</p><h4>Poin bahasan</h4><ul><li>perhitungan kebutuhan panjang kawat total untuk membuat satu atau beberapa kerangka bangun ruang</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Kebutuhan kawat satu kerangka sama dengan jumlah panjang seluruh rusuknya: kubus = 12*s; balok = 4*(p+l+t); prisma segitiga sama sisi = 6*a + 3*t_p; limas persegi beraturan = 4*(s + r). Jika tersedia stok kawat L_stok, jumlah model utuh = floor(L_stok / K_model).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung panjang total rusuk satu model kerangka (K_model).</li><li>Bagi panjang stok kawat L_stok dengan K_model dan bulatkan ke bawah.</li><li>Hitung sisa kawat dengan L_stok - (jumlah_model * K_model).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tersedia kawat sepanjang 5 meter (500 cm) untuk membuat kerangka balok berukuran p = 14 cm, l = 9 cm, dan t = 7 cm. Satu kerangka butuh 4*(14 + 9 + 7) = 120 cm. Dari 500 cm kawat dapat dibuat 500 // 120 = 4 buah kerangka dengan sisa kawat 500 - 480 = 20 cm.</p><p><strong>Latihan Mandiri:</strong> Dengan kawat sepanjang 400 cm akan dibuat kerangka limas segi empat beraturan bersisi alas 10 cm dan rusuk tegak 15 cm sebanyak mungkin. Berapa buah kerangka yang dapat dibuat dan berapa sisanya? Kunci: K_1 = 4*(10+15) = 100 cm; dapat dibuat 4 buah, sisa 0 cm.</p><h4>Batas Cakupan</h4><p>Khusus perhitungan panjang kawat lurus tanpa memperhitungkan sambungan tekuk tambahan.</p><h4>Keterkaitan</h4><p>Dari: Bab 15 tentang kemasan; ke: Subbab 16B tentang menyusun kerangka. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menghitung panjang kawat balok dengan 2*(p + l + t) sehingga kawat hanya cukup untuk separuh kerangka.</p>
+</details>
+<details>
+<summary><h3>B. Menyusun kerangka</h3></summary>
+<p><strong>Catatan:</strong> teknik penyusunan dan penyambungan simpul kawat (lilitan atau konektor) agar kerangka kaku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merencanakan urutan perakitan kerangka kawat dari alas ke sisi tegak serta menghitung tambahan panjang kawat untuk tekukan sambungan.</p><h4>Poin bahasan</h4><ul><li>teknik penyusunan dan penyambungan simpul kawat (lilitan atau konektor) agar kerangka kaku</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Saat merakit kerangka kawat dengan teknik tekuk atau lilitan di titik sudut, setiap titik temu membutuhkan cadangan tekukan c per ujung rusuk. Penambahan panjang per rusuk sebesar 2*c membuat kebutuhan aktual menjadi K_aktual = K_geometris + (jumlah_ujung * c).</p><h4>Rumus &amp; prosedur</h4><ol><li>Rakit alas poligon terlebih dahulu dan pastikan sudut-sudutnya akurat (90 deg untuk persegi/persegi panjang).</li><li>Pasang rusuk-rusuk tegak dan kunci titik sudut atas/puncak.</li><li>Tambahkan kelonggaran panjang tekukan c di setiap ujung sambungan kawat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kerangka kubus berusuk 10 cm membutuhkan kawat geometris 120 cm. Jika tiap ujung rusuk (ada 24 ujung untuk 12 rusuk) memerlukan tambahan 0,5 cm untuk lilitan sambungan, total kawat yang dipotong adalah 120 + (24 * 0,5) = 132 cm.</p><p><strong>Latihan Mandiri:</strong> Jika sebatang kawat dipotong menjadi 3 bagian untuk alas segitiga sama sisi (sisi 12 cm) dan 3 rusuk tegak (15 cm) prisma segitiga dengan tambahan tekuk 1 cm per rusuk, berapa total kawat yang harus disiapkan? Kunci: (3*12 + 3*15) + 6*1 = 81 + 6 = 87 cm (atau 93 cm jika ditambah 3 rusuk tutup).</p><h4>Batas Cakupan</h4><p>Fokus pada langkah penyusunan kerangka dan cadangan panjang sambungan; teknik pengelasan logam di luar bahasan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16A tentang menghitung panjang kawat; ke: Subbab 16C tentang memotong jaring-jaring kertas. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memotong kawat pas sesuai panjang rusuk tanpa cadangan lilitan ketika menggunakan metode lilitan manual.</p>
+</details>
+<details>
+<summary><h3>C. Memotong jaring-jaring kertas</h3></summary>
+<p><strong>Catatan:</strong> penambahan lidah lem (glue tabs) pada sisi bebas jaring-jaring sebelum pemotongan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan jumlah dan posisi lidah lem pada jaring-jaring kertas agar seluruh tepi terbuka dapat direkatkan rapi tanpa tumpang tindih.</p><h4>Poin bahasan</h4><ul><li>penambahan lidah lem (glue tabs) pada sisi bebas jaring-jaring sebelum pemotongan</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap bangun ruang berjumlah F sisi memiliki F - 1 garis lipatan pada jaring-jaringnya dan E - (F - 1) pasangan tepi bebas yang harus disambung. Artinya, dibutuhkan tepat E - F + 1 lidah lem (untuk kubus: 12 - 6 + 1 = 7 lidah lem; untuk limas persegi: 8 - 5 + 1 = 4 lidah lem) dengan bentuk trapesium bersudut ujung 45 derajat agar tidak bertabrakan di pojok.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar jaring-jaring utama sesuai ukuran asli.</li><li>Hitung jumlah lidah lem yang diperlukan: N_tab = E - F + 1.</li><li>Tambahkan lidah lem berbentuk trapesium selebar 0,8-1,2 cm pada tepat satu sisi dari setiap pasangan tepi yang bertemu.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada jaring-jaring kubus berusuk 6 cm (F = 6, E = 12), terdapat 5 garis lipat dan 7 tepi pertemuan yang harus direkatkan, sehingga digambar 7 lidah lem selebar 1 cm dengan sudut miring 45 deg di kedua ujungnya. Jika total luas 6 sisi 216 cm^2, 7 lidah lem sekitar 7 * 5 * 1 = 35 cm^2 menambah luas potong menjadi 251 cm^2.</p><p><strong>Latihan Mandiri:</strong> Berapa jumlah lidah lem yang diperlukan pada jaring-jaring prisma tegak segitiga (F = 5, E = 9) agar seluruh tepi tertutup rapat? Kunci: N_tab = E - F + 1 = 9 - 5 + 1 = 5 buah lidah lem.</p><h4>Batas Cakupan</h4><p>Terbatas pada penentuan jumlah, posisi, dan bentuk lidah lem pada jaring-jaring kertas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16B tentang menyusun kerangka; ke: Subbab 16D tentang merakit model. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memasang lidah lem berbentuk persegi penuh tanpa memotong miring 45 derajat di ujungnya sehingga menumpuk di titik sudut.</p>
+</details>
+<details>
+<summary><h3>D. Merakit model</h3></summary>
+<p><strong>Catatan:</strong> teknik penekanan garis lipat (scoring) dan urutan pengeleman dari bagian dalam ke tutup akhir.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melakukan penekukan garis lipat dan merakit model kertas secara berurutan sehingga bentuk bangun ruang presisi dan tidak penyok.</p><h4>Poin bahasan</h4><ul><li>teknik penekanan garis lipat (scoring) dan urutan pengeleman dari bagian dalam ke tutup akhir</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Agar lipatan kertas tebal tajam dan lurus tepat pada garis rusuk, garis lipat harus digores tumpul (scoring) sebelum dipotong/dilipat. Perakitan dimulai dari dinding sisi tegak membentuk selubung, lalu mengunci alas, dan terakhir menutup sisi atas secara bertahap.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gores seluruh garis lipat dengan penggaris dan benda tumpul (scoring).</li><li>Lipat dan tekuk awal seluruh rusuk serta lidah lem sebelum mengoleskan perekat.</li><li>Rekatkan sambungan selubung lebih dulu, baru alas dan penutup terakhir.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Saat merakit model balok 8x5x4 cm, keempat sisi tegak direkatkan menjadi tabung persegi panjang terlebih dahulu, kemudian alas 8x5 direkatkan pada tiga lidah lemnya, dan tutup 8x5 direkatkan terakhir sambil menekan perlahan dari tepi luar.</p><p><strong>Latihan Mandiri:</strong> Mengapa lidah lem sebaiknya dilipat ke arah dalam bangun ruang dan direkatkan di sisi bagian dalam tutup akhir? Kunci: agar sambungan lem tersembunyi di dalam sehingga permukaan luar model tetap mulus dan sudut rusuknya tajam.</p><h4>Batas Cakupan</h4><p>Membahas urutan perakitan fisik model kertas geometri.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16C tentang memotong jaring-jaring kertas; ke: Subbab 16E tentang memilih bahan kawat dan kertas. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Langsung melipat kertas karton tebal tanpa digores tumpul (scoring) sehingga lipatan melengkung tidak lurus dan kertas retak.</p>
+</details>
+<details>
+<summary><h3>E. Memilih bahan kawat dan kertas</h3></summary>
+<p><strong>Catatan:</strong> kriteria pemilihan jenis kawat (tembaga, besi, aluminium) dan jenis kertas (HVS, karton manila, dupleks).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih bahan kawat dan kertas yang sesuai dengan ukuran skala model serta fungsi peragaannya.</p><h4>Poin bahasan</h4><ul><li>kriteria pemilihan jenis kawat (tembaga, besi, aluminium) dan jenis kertas (HVS, karton manila, dupleks)</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Kertas HVS 70-80 gsm hanya cocok untuk model kecil (rusuk < 5 cm) karena mudah melengkung. Karton manila atau art carton 210-310 gsm ideal untuk model sedang (rusuk 6-20 cm), sedangkan dupleks atau kardus gelombang dipakai untuk model besar. Untuk kerangka kawat, kawat aluminium lunak mudah dibentuk, sedangkan kawat besi galvanis lebih kaku untuk bentang > 20 cm.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan rentang ukuran panjang rusuk model.</li><li>Cocokkan kekakuan bahan dengan panjang bentangan rusuk agar tidak melendut.</li><li>Sesuaikan jenis perekat (lem putih PVA untuk kertas tebal, isolasi/solder untuk kawat).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk membuat model kerangka kubus berukuran besar (rusuk 30 cm) sebagai alat peraga kelas, kawat tembaga tipis 0,8 mm akan melengkung di tengah bentangan, sehingga dipilih kawat besi berdiameter 2 mm yang kaku dengan pengikat kawat halus di titik sudut.</p><p><strong>Latihan Mandiri:</strong> Jika ingin membuat model limas segi empat berusuk alas 15 cm dan apotema 20 cm dari kertas, bahan mana yang lebih tepat antara HVS 80 gsm dan karton 260 gsm? Kunci: karton 260 gsm karena bentang segitiga 20 cm membutuhkan kekakuan cukup agar sisi miring tidak melengkung ke dalam.</p><h4>Batas Cakupan</h4><p>Fokus pada kesesuaian mekanis bahan peraga sekolah/kuliah sederhana.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16D tentang merakit model; ke: Subbab 16F tentang ketebalan kertas dan toleransi lipatan. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memakai kertas tipis HVS untuk model berukuran besar sehingga sisi datar melesak ke dalam saat dipegang.</p>
+</details>
+<details>
+<summary><h3>F. Memilih ketebalan kertas dan toleransi lipatan</h3></summary>
+<p><strong>Catatan:</strong> kompensasi ketebalan kertas (bending allowance) terhadap ketepatan ukuran luar dan dalam model.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memperhitungkan kelonggaran lipatan akibat ketebalan karton (t_kertas) agar tutup model tetap pas dan tidak membesar atau macet.</p><h4>Poin bahasan</h4><ul><li>kompensasi ketebalan kertas (bending allowance) terhadap ketepatan ukuran luar dan dalam model</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Kertas tebal atau karton (misal tebal d = 0,5 hingga 2 mm) memiliki radius tekukan pada setiap garis lipatan. Jika dilipat ke dalam sebesar 90 derajat, ukuran bagian dalam berkurang sekitar 1*d per lipatan atau ukuran luar bertambah sesuai ketebalan karton. Pada kardus gelombang 3 mm, toleransi lipatan 1-2 mm wajib ditambahkan pada tutup luar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur ketebalan bahan kertas/karton d dalam milimeter.</li><li>Tentukan arah lipatan (bagian dalam atau bagian luar) untuk dimensi kritis.</li><li>Tambahkan toleransi lipatan +d hingga +2d pada sisi penutup yang membungkus dinding samping.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kotak persegi dalam berdimensi 100 mm x 100 mm dibuat dari karton dupleks tebal d = 1,5 mm. Jika tutup luar harus membungkus dinding kotak dari luar, ukuran tutup harus dibuat minimal 100 + 2*(1,5) + 1 = 104 mm agar dapat menutup tanpa merusak dinding.</p><p><strong>Latihan Mandiri:</strong> Karton berketebalan d = 2 mm dilipat membentuk balok tertutup dengan ukuran dalam tepat 120 mm x 80 mm x 50 mm. Berapa perkiraan lebar dan panjang luar balok tersebut? Kunci: panjang luar = 120 + 2*2 = 124 mm, lebar luar = 80 + 2*2 = 84 mm, tinggi luar = 50 + 2*2 = 54 mm.</p><h4>Batas Cakupan</h4><p>Menutup Bab 16 tentang pembuatan model fisik; studi kasus terintegrasi dus kemasan dibahas di Bab 17.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16E tentang memilih bahan; ke: Bab 17 tentang kajian kasus dus kemasan. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengabaikan ketebalan karton tebal (2-3 mm) saat membuat tutup kotak sehingga tutup tidak bisa masuk atau menggelembung.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Kajian kasus dus kemasan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui mengukur dus di rumah; Menggambar jaring-jaringnya; Menghitung kebutuhan karton; Membandingkan dua rancangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus dus kemasan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengukur dus di rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur dus di rumah secara tepat dalam rangkaian kajian kasus dus kemasan. Pada akhir subbab, pembaca sanggup membedakan mengukur dus di rumah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus dus kemasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur dus di rumah dalam kajian kasus dus kemasan</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengukur dus di rumah dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (mengukur dus di rumah) diurai lebih dulu, sebab kekeliruan pada kajian kasus dus kemasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur dus di rumah bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengukur dus di rumah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dus kemasan diambil kasus yang memuat mengukur dus di rumah, lalu mengukur dus di rumah dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengukur dus di rumah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengukur dus di rumah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dus kemasan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menggambar jaring-jaringnya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengukur dus di rumah meletakkan bekal bagi seluruh rangkaian kajian kasus dus kemasan. Ke depan, hasilnya diteruskan ke "Menggambar jaring-jaringnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kajian kasus dus kemasan dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengukur dus di rumah, kekeliruan khas pembaca adalah tertukar antara mengukur dus di rumah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menggambar jaring-jaringnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar jaring-jaringnya secara tepat dalam rangkaian kajian kasus dus kemasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggambar jaring-jaringnya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar jaring-jaringnya dalam kajian kasus dus kemasan</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggambar jaring-jaringnya, dibaca persis dalam pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Pembaca dikenalkan pada kosakata pokoknya — menggambar jaring-jaringnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dus kemasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggambar jaring-jaringnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggambar jaring-jaringnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dus kemasan yang memuat menggambar jaring-jaringnya: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada menggambar jaring-jaringnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggambar jaring-jaringnya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggambar jaring-jaringnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dus kemasan. Ruang subbab sebelumnya ("Mengukur dus di rumah") dan subbab berikutnya ("Menghitung kebutuhan karton") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur dus di rumah" sebagai bekal masuk; tanpa bekal itu, menggambar jaring-jaringnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung kebutuhan karton", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar jaring-jaringnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung kebutuhan karton</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung kebutuhan karton secara tepat dalam rangkaian kajian kasus dus kemasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung kebutuhan karton tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung kebutuhan karton dalam kajian kasus dus kemasan</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung kebutuhan karton dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — menghitung kebutuhan karton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dus kemasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung kebutuhan karton bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung kebutuhan karton dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dus kemasan diambil kasus yang memuat menghitung kebutuhan karton, lalu menghitung kebutuhan karton dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung kebutuhan karton dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung kebutuhan karton harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dus kemasan. Ruang subbab sebelumnya ("Menggambar jaring-jaringnya") dan subbab berikutnya ("Membandingkan dua rancangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar jaring-jaringnya" sebagai bekal masuk; tanpa bekal itu, menghitung kebutuhan karton kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua rancangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kajian kasus dus kemasan dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung kebutuhan karton, kekeliruan khas pembaca adalah tertukar antara menghitung kebutuhan karton dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membandingkan dua rancangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua rancangan secara tepat dalam rangkaian kajian kasus dus kemasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan dua rancangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan dua rancangan dalam kajian kasus dus kemasan</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan dua rancangan sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Unsur istilah yang menyusunnya (membandingkan dua rancangan) diurai lebih dulu, sebab kekeliruan pada kajian kasus dus kemasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan dua rancangan diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan dua rancangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan dua rancangan dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada membandingkan dua rancangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan dua rancangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan dua rancangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dus kemasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung kebutuhan karton") dan subbab berikutnya ("Menaksir biaya karton") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung kebutuhan karton" sebagai bekal masuk; tanpa bekal itu, membandingkan dua rancangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir biaya karton", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan dua rancangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan dua rancangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus dus kemasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konstruksi berjangka-penggaris serta GPS trilaterasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menaksir biaya karton</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir biaya karton secara tepat dalam rangkaian kajian kasus dus kemasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir biaya karton tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir biaya karton dalam kajian kasus dus kemasan</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir biaya karton, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — menaksir biaya karton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dus kemasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir biaya karton.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir biaya karton, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dus kemasan yang memuat menaksir biaya karton: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada menaksir biaya karton baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir biaya karton diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir biaya karton, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dus kemasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan dua rancangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua rancangan" sebagai bekal masuk; tanpa bekal itu, menaksir biaya karton kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kajian kasus dus kemasan untuk dipakai pada bab berikutnya, "Proyek mini replika bangunan". Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir biaya karton ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan pengukuran dus nyata di rumah, pemetaan jaring-jaring aslinya, perhitungan kebutuhan karton beserta sisa potongan (waste), perbandingan dua rancangan tata letak, serta penaksiran biaya karton.</p>
+<details>
+<summary><h3>A. Mengukur dus di rumah</h3></summary>
+<p><strong>Catatan:</strong> pengukuran dimensi luar-dalam dus kemasan rumah tangga (p, l, t) dan identifikasi komponen penutup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengukur dimensi p, l, t dus kemasan nyata secara konsisten beserta lebar lidah lem dan penutup atas-bawahnya.</p><h4>Poin bahasan</h4><ul><li>pengukuran dimensi luar-dalam dus kemasan rumah tangga (p, l, t) dan identifikasi komponen penutup</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Pengukuran dus kemasan nyata meliputi tiga dimensi utama (p, l, t) dalam satuan sentimeter atau milimeter, ditambah lebar lidah lem samping (w_lem) dan tinggi sayap penutup atas-bawah (h_flap, umumnya 0,5 * l pada tipe RSC/Regular Slotted Container).</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur panjang p, lebar l, dan tinggi t pada posisi dus berdiri normal.</li><li>Bongkar sambungan lem dus dengan hati-hati agar terbentang datar.</li><li>Ukur lebar lidah lem w_lem dan tinggi sayap penutup atas-bawah h_flap.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah dus teh celup di rumah memiliki ukuran luar p = 14 cm, l = 7 cm, t = 8 cm, lebar lidah lem w_lem = 1,5 cm, dan tutup atas-bawah bertipe flap penuh (masing-masing sepanjang l = 7 cm + lidah masuk 1,5 cm).</p><p><strong>Latihan Mandiri:</strong> Jika sebuah dus kemasan standar bertipe RSC (4 sayap penutup bertemu tepat di tengah lebar dus) berukuran p = 30 cm, l = 20 cm, t = 25 cm, berapa tinggi masing-masing sayap penutup atasnya? Kunci: 0,5 * l = 10 cm agar kedua sayap panjang bertemu di garis tengah.</p><h4>Batas Cakupan</h4><p>Khusus pengukuran dus balok rumah tangga; pengukuran kemasan silinder masuk Buku 15.</p><h4>Keterkaitan</h4><p>Dari: Bab 16 tentang model kawat dan kertas; ke: Subbab 17B tentang menggambar jaring-jaring dus. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengukur ukuran luar saja tanpa mencatat lebar lidah lem dan ukuran sayap penutup saat membongkar dus.</p>
+</details>
+<details>
+<summary><h3>B. Menggambar jaring-jaringnya</h3></summary>
+<p><strong>Catatan:</strong> menggambar ulang jaring-jaring bentangan dus nyata lengkap dengan garis potong dan garis tekuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar peta bentangan (dieline) dus kemasan nyata dengan membedakan garis potong penuh dan garis tekuk putus-putus.</p><h4>Poin bahasan</h4><ul><li>menggambar ulang jaring-jaring bentangan dus nyata lengkap dengan garis potong dan garis tekuk</li><li>Pola pembukaan berengsel F - 1 lipatan tanpa tumpuk dan sisi berhadapan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada gambar kerja jaring-jaring dus (dieline), garis penuh menandai garis potong luar (cut line), sedangkan garis putus-putus menandai garis lipat/tekuk (crease line). Lebar total bentangan mendatar dus balok dengan lidah lem di tepi adalah P_bentang = 2*(p + l) + w_lem, dan tinggi total bentangan adalah T_bentang = t + 2*h_flap.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar persegi panjang utama untuk empat sisi dinding berdampingan selebar p, l, p, l.</li><li>Tambahkan lidah lem selebar w_lem di salah satu ujung.</li><li>Tambahkan sayap penutup h_flap di bagian atas dan bawah dengan celah pemisah antar-sayap.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk dus berukuran p = 20 cm, l = 12 cm, t = 15 cm dengan w_lem = 2 cm dan sayap penutup h_flap = 6 cm, ukuran kotak pembatas (bounding box) bentangannya adalah P_bentang = 2*(20+12) + 2 = 66 cm dan T_bentang = 15 + 2*6 = 27 cm.</p><p><strong>Latihan Mandiri:</strong> Tentukan panjang dan tinggi kotak pembatas (bounding box) jaring-jaring dus RSC berukuran p = 24 cm, l = 16 cm, t = 18 cm, w_lem = 2,5 cm, dan h_flap = 0,5 * l. Kunci: P_bentang = 2*(24+16) + 2,5 = 82,5 cm; T_bentang = 18 + 2*8 = 34 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada pemetaan 2D bentangan dus balok; perangkat lunak CAD industri berada di luar bahasan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17A tentang mengukur dus di rumah; ke: Subbab 17C tentang menghitung kebutuhan karton. Sumber: Bhanzu & Academy11+ (2026), Nets of 3D Figures (11 Cube Nets); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa memberi celah potong di antara empat sayap penutup atas sehingga sayap saling menempel dan tidak bisa dilipat.</p>
+</details>
+<details>
+<summary><h3>C. Menghitung kebutuhan karton</h3></summary>
+<p><strong>Catatan:</strong> menghitung luas bersih jaring-jaring versus luas kotor lembar karton (termasuk sisa potongan/waste).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas bersih bentangan dus, luas kotor persegi panjang pembatas, serta persentase sisa bahan (waste) dari lembaran karton standar.</p><h4>Poin bahasan</h4><ul><li>menghitung luas bersih jaring-jaring versus luas kotor lembar karton (termasuk sisa potongan/waste)</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Luas bersih (L_bersih) adalah jumlah luas bidang dinding, sayap, dan lidah lem yang benar-benar terpakai. Luas kotor satu dus dari pemotongan persegi panjang adalah L_kotor = P_bentang * T_bentang. Persentase sisa potongan (waste) dihitung dengan ((L_kotor - L_bersih) / L_kotor) * 100%.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung L_bersih = 2*(p + l)*t + w_lem*t + luas seluruh sayap penutup.</li><li>Hitung L_kotor = P_bentang * T_bentang.</li><li>Hitung selisih L_waste = L_kotor - L_bersih dan persentasenya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada dus RSC p = 20 cm, l = 12 cm, t = 15 cm, w_lem = 2 cm, h_flap = 6 cm: L_kotor = 66 * 27 = 1.782 cm^2. Karena seluruh 4 sayap atas dan bawah berbentuk persegi panjang selebar 20 atau 12 cm dan tinggi 6 cm tanpa celah buang di antara sayap, luas buangan hanya di atas dan bawah lidah lem: L_waste = 2 * (2 * 6) = 24 cm^2 (1,35%), sehingga L_bersih = 1.758 cm^2.</p><p><strong>Latihan Mandiri:</strong> Hitung persentase waste satu unit dus jika diketahui L_kotor = 1.500 cm^2 dan L_bersih = 1.275 cm^2. Kunci: L_waste = 225 cm^2; persentase waste = (225 / 1.500) * 100% = 15%.</p><h4>Batas Cakupan</h4><p>Fokus pada perhitungan luas bersih, luas kotor, dan rasio efisiensi potongan karton.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17B tentang menggambar jaring-jaring; ke: Subbab 17D tentang membandingkan dua rancangan. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menghitung biaya produksi hanya berdasarkan luas bersih jaring-jaring tanpa menyertakan sisa potongan pada lembar karton.</p>
+</details>
+<details>
+<summary><h3>D. Membandingkan dua rancangan</h3></summary>
+<p><strong>Catatan:</strong> evaluasi tata letak pemotongan (nesting) antara dua orientasi atau dua desain kemasan pada lembar plano.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan jumlah unit bentangan yang muat pada satu lembar karton plano standar di bawah dua orientasi atau dua rancangan dimensi berbeda.</p><h4>Poin bahasan</h4><ul><li>evaluasi tata letak pemotongan (nesting) antara dua orientasi atau dua desain kemasan pada lembar plano</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Lembar karton plano standar memiliki ukuran tetap (misal 79 cm x 109 cm atau 65 cm x 100 cm). Penempatan bentangan (nesting) secara memanjang (portrait) versus melintang (landscape) menghasilkan jumlah unit muat yang berbeda: N = max(floor(W/a)*floor(H/b), floor(W/b)*floor(H/a)).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan ukuran lembar karton plano W x H.</li><li>Uji penempatan bentangan a x b dalam orientasi 0 derajat dan 90 derajat.</li><li>Pilih rancangan atau orientasi yang menghasilkan jumlah unit per lembar paling banyak (efisiensi tertinggi).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah lembar karton berukuran 80 cm x 100 cm dipakai memotong bentangan berukuran 25 cm x 35 cm. Orientasi 1 (25 pada 80, 35 pada 100): (80//25)*(100//35) = 3 * 2 = 6 unit. Orientasi 2 (35 pada 80, 25 pada 100): (80//35)*(100//25) = 2 * 4 = 8 unit. Orientasi 2 lebih unggul 2 unit per lembar.</p><p><strong>Latihan Mandiri:</strong> Sebuah karton 60 cm x 90 cm akan dipotong menjadi pola jaring-jaring berukuran 22 cm x 28 cm. Bandingkan hasil kedua orientasi pemotongan lurus! Kunci: Orientasi A: (60//22)*(90//28) = 2 * 3 = 6 unit; Orientasi B: (60//28)*(90//22) = 2 * 4 = 8 unit (Orientasi B lebih optimal).</p><h4>Batas Cakupan</h4><p>Membahas perbandingan tata letak pemotongan kisi lurus (guillotine cut) pada karton plano.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17C tentang menghitung kebutuhan karton; ke: Subbab 17E tentang menaksir biaya karton. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membagi luas plano langsung dengan luas satu bentangan (W*H / (a*b)) tanpa memeriksa sisa pinggir yang tidak muat satu unit utuh.</p>
+</details>
+<details>
+<summary><h3>E. Menaksir biaya karton</h3></summary>
+<p><strong>Catatan:</strong> estimasi biaya bahan baku per unit kemasan berdasarkan harga per lembar plano atau per meter persegi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung biaya karton per unit dus kemasan dari harga lembar plano serta menganalisis penurunan biaya bila efisiensi tata letak meningkat.</p><h4>Poin bahasan</h4><ul><li>estimasi biaya bahan baku per unit kemasan berdasarkan harga per lembar plano atau per meter persegi</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Biaya bahan per unit dus dirumuskan sebagai Biaya_unit = Harga_plano / N_unit_per_lembar (jika sisa tidak terpakai). Untuk pemesanan massal M unit, jumlah lembar plano yang wajib dibeli adalah N_plano = ceil(M / N_unit_per_lembar).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung jumlah dus per lembar plano N_unit dari orientasi terbaik.</li><li>Hitung biaya per dus = Harga_plano / N_unit.</li><li>Untuk target produksi M dus, hitung jumlah lembar N_plano = ceil(M / N_unit) dan total biaya bahan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika harga 1 lembar karton dupleks plano adalah Rp6.400 dan orientasi terbaik menghasilkan 8 dus per lembar, maka biaya karton per dus adalah Rp6.400 / 8 = Rp800. Untuk memproduksi 100 dus, dibutuhkan ceil(100 / 8) = 13 lembar plano dengan total biaya bahan 13 * Rp6.400 = Rp83.200 (tersisa 4 unit cadangan).</p><p><strong>Latihan Mandiri:</strong> Harga selembar karton adalah Rp9.000. Rancangan A muat 6 unit per lembar, sedangkan Rancangan B muat 9 unit per lembar. Berapa penghematan biaya karton untuk memproduksi 180 unit dus jika memilih Rancangan B? Kunci: Rancangan A butuh 30 lembar (Rp270.000); Rancangan B butuh 20 lembar (Rp180.000); hemat Rp90.000.</p><h4>Batas Cakupan</h4><p>Menutup kajian kasus dus kemasan pada aspek geometri dan taksiran bahan; akuntansi biaya tenaga kerja/mesin di luar buku ini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17D tentang membandingkan dua rancangan; ke: Bab 18 tentang proyek mini replika bangunan. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membulatkan ke bawah jumlah lembar plano yang dibeli (floor) sehingga kekurangan bahan pada unit terakhir.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Proyek mini replika bangunan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini memandu pembaca menjalankan proyek mini pembuatan replika bangunan nyata berbasis bangun ruang sisi datar: pemilihan objek sekitar, penetapan skala, penyusunan kerangka, perakitan replika gabungan, serta evaluasi ketepatan skala.</p>
+<details>
+<summary><h3>A. Memilih bangunan sekitar</h3></summary>
+<p><strong>Catatan:</strong> dekomposisi bentuk arsitektur sederhana (pos jaga, gazebo, rumah tradisional) menjadi bangun ruang sisi datar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih satu bangunan sederhana di lingkungan sekitar dan menguraikannya menjadi komponen balok, prisma segitiga, atau limas.</p><h4>Poin bahasan</h4><ul><li>dekomposisi bentuk arsitektur sederhana (pos jaga, gazebo, rumah tradisional) menjadi bangun ruang sisi datar</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Bangunan sederhana di sekitar kita umumnya tersusun atas gabungan polihedra dasar: badan bangunan berupa balok atau kubus, sedangkan atapnya berupa prisma segitiga (atap pelana) atau limas segi empat (atap piramida/limasan). Dekomposisi memetakan setiap bagian beserta ukuran nyatanya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Amati bangunan pilihan dan sketsa tampak depan, samping, dan atasnya.</li><li>Pecah struktur bangunan menjadi komponen dasar (misal 1 balok + 1 prisma segitiga).</li><li>Catat dimensi nyata (panjang, lebar, tinggi dinding, tinggi bubungan atap) dalam satuan meter.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah pos keamanan berukuran tapak 3 m x 3 m, tinggi dinding 2,5 m, dan atap limas persegi setinggi 1,5 m diuraikan menjadi: (1) kubus/balok dasar 3 m x 3 m x 2,5 m, dan (2) limas persegi beraturan alas 3 m x 3 m dengan tinggi 1,5 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah rumah sederhana bertapak 6 m x 8 m, tinggi dinding 3 m, dan atap pelana simetris dengan puncak bubungan 2 m di atas plafon (bubungan membujur sepanjang sisi 8 m). Uraikan menjadi dua bangun ruang sisi datar beserta ukurannya! Kunci: (1) balok 8 m x 6 m x 3 m; (2) prisma tegak segitiga dengan alas segitiga sama kaki (alas 6 m, tinggi 2 m) dan tinggi prisma 8 m.</p><h4>Batas Cakupan</h4><p>Dibatasi pada bangunan berbidang datar sederhana; kubah setengah bola atau menara silinder masuk Buku 15.</p><h4>Keterkaitan</h4><p>Dari: Bab 17 tentang kajian kasus dus kemasan; ke: Subbab 18B tentang menetapkan skala. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memilih bangunan berlekuk kompleks sehingga tidak dapat didekomposisi secara akurat menjadi bangun ruang sisi datar.</p>
+</details>
+<details>
+<summary><h3>B. Menetapkan skala</h3></summary>
+<p><strong>Catatan:</strong> pemilihan rasio skala (misal 1 : 25 atau 1 : 50) untuk mengonversi ukuran meter ke sentimeter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menetapkan faktor skala yang proporsional terhadap ukuran meja kerja dan mengonversi seluruh dimensi bangunan nyata menjadi ukuran model.</p><h4>Poin bahasan</h4><ul><li>pemilihan rasio skala (misal 1 : 25 atau 1 : 50) untuk mengonversi ukuran meter ke sentimeter</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Skala 1 : k berarti 1 cm pada model mewakili k cm pada bangunan asli. Karena 1 m = 100 cm, ukuran model dalam cm dihitung dengan U_model(cm) = (U_asli(m) * 100) / k. Skala yang baik menghasilkan tinggi model antara 15 cm hingga 40 cm agar mudah dirakit dan detail terlihat jelas.</p><h4>Rumus &amp; prosedur</h4><ol><li>Konversi seluruh ukuran bangunan asli dari meter ke sentimeter (kalikan 100).</li><li>Uji faktor skala bulat (1:20, 1:25, 1:50, atau 1:100) agar model berada di rentang 15-40 cm.</li><li>Hitung seluruh ukuran komponen model (dinding, atap, tinggi puncak) dengan skala yang sama persis.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bangunan asli berukuran 6 m x 4 m x 3 m (tinggi dinding) dengan tinggi atap 2 m (total tinggi 5 m). Jika dipilih skala 1 : 25, maka pada model: panjang = 600/25 = 24 cm, lebar = 400/25 = 16 cm, tinggi dinding = 300/25 = 12 cm, dan tinggi atap = 200/25 = 8 cm (total tinggi model 20 cm).</p><p><strong>Latihan Mandiri:</strong> Sebuah gazebo memiliki ukuran asli 4 m x 4 m dengan tinggi total 3,5 m. Jika dibuat replika berskala 1 : 20, tentukan ukuran alas dan tinggi total replika tersebut dalam cm. Kunci: alas = 400/20 = 20 cm x 20 cm; tinggi total = 350/20 = 17,5 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada penskalaan linier seragam untuk seluruh komponen replika.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18A tentang memilih bangunan; ke: Subbab 18C tentang menyusun kerangka. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggunakan skala berbeda antara ukuran lebar lantai (1:50) dan tinggi bangunan (1:25) sehingga proporsi bangunan menjadi gepeng atau terlalu tinggi.</p>
+</details>
+<details>
+<summary><h3>C. Menyusun kerangka</h3></summary>
+<p><strong>Catatan:</strong> perencanaan kerangka struktur gabungan dan perhitungan panjang batang penyangga pada ukuran skala.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang seluruh rusuk kerangka replika termasuk rusuk miring atap (kaso/jurai) pada ukuran skala serta menyusunnya kokoh.</p><h4>Poin bahasan</h4><ul><li>perencanaan kerangka struktur gabungan dan perhitungan panjang batang penyangga pada ukuran skala</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Sebelum menutup dinding dengan karton, penyusunan kerangka (dari tusuk sate, stik kayu balsa, atau kawat) memerlukan panjang rusuk alas, tiang vertikal, dan rusuk miring atap yang dihitung memakai Teorema Pythagoras dalam skala model.</p><h4>Rumus &amp; prosedur</h4><ol><li>Daftar seluruh batang vertikal dan horizontal komponen bawah.</li><li>Hitung panjang rusuk miring atap pada skala model menggunakan tinggi atap dan setengah lebar/diagonal.</li><li>Rakit kerangka bawah hingga siku-siku sempurna sebelum memasang kerangka atap.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada replika pos jaga berskala (alas 12 cm x 12 cm, tinggi dinding 10 cm, atap limas persegi tinggi 6 cm), panjang rusuk jurai atap = sqrt(6^2 + (6*sqrt(2))^2) = sqrt(36 + 72) = sqrt(108) = 6*sqrt(3) cm (sekitar 10,39 cm). Keempat jurai dipotong 10,4 cm dan dipertemukan tepat di puncak.</p><p><strong>Latihan Mandiri:</strong> Replika atap pelana prisma segitiga memiliki lebar alas 16 cm, panjang bubungan 24 cm, dan tinggi puncak atap 6 cm. Hitung panjang batang miring sisi atap (kaso miring) pada model. Kunci: setengah lebar = 8 cm, sehingga panjang sisi miring = sqrt(8^2 + 6^2) = 10 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada geometri panjang batang dan perakitan kerangka replika mini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18B tentang menetapkan skala; ke: Subbab 18D tentang merakit replika. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memotong panjang rusuk miring atap sama dengan tinggi atap (6 cm) alih-alih sisi miring segitiga siku-siku (10 cm).</p>
+</details>
+<details>
+<summary><h3>D. Merakit replika</h3></summary>
+<p><strong>Catatan:</strong> pembuatan selubung jaring-jaring dinding dan atap pada ukuran skala lalu merakitnya pada kerangka.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merancang pola selubung kertas/karton berdasarkan dimensi skala, memotong bukaan dasar, dan merakit selubung rapat di atas kerangka.</p><h4>Poin bahasan</h4><ul><li>pembuatan selubung jaring-jaring dinding dan atap pada ukuran skala lalu merakitnya pada kerangka</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Selubung bangunan bawah berupa 4 persegi panjang bersambung sepanjang keliling alas model, sedangkan selubung atap menggunakan jaring-jaring limas (segitiga sama kaki berapotema l_s) atau jaring-jaring prisma (dua persegi panjang atap plus dua segitiga gunung-gunung/gable).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung tinggi miring atap (apotema l_s) untuk ukuran jaring-jaring penutup atap.</li><li>Buat selubung dinding dan selubung atap secara terpisah dengan lidah lem di tepi sambungan.</li><li>Pasang selubung dinding pada kerangka, lalu rekatkan penutup atap di atasnya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada replika atap pelana (lebar 16 cm, panjang 24 cm, tinggi atap 6 cm), sisi miringnya 10 cm. Maka penutup atap terdiri atas 2 persegi panjang berukuran 24 cm x 10 cm dan 2 segitiga penutup depan-belakang beralas 16 cm dan tinggi 6 cm (sisi miring 10 cm).</p><p><strong>Latihan Mandiri:</strong> Sebuah replika atap limas persegi beralas 12 cm x 12 cm memiliki tinggi puncak atap 8 cm. Hitung tinggi segitiga penutup atap (apotema) pada jaring-jaring kertasnya! Kunci: l_s = sqrt(8^2 + 6^2) = 10 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada perakitan fisik replika polihedra skala mini; tidak membahas pengecatan dan lanskap maket.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18C tentang menyusun kerangka; ke: Subbab 18E tentang menilai ketepatan skala. Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memakai panjang rusuk jurai (10,39 cm) sebagai tinggi segitiga jaring-jaring atap limas padahal seharusnya memakai apotema l_s.</p>
+</details>
+<details>
+<summary><h3>E. Menilai ketepatan skala</h3></summary>
+<p><strong>Catatan:</strong> audit pasca-perakitan: mengukur dimensi replika jadi, menghitung galat relatif, dan memverifikasi kesebangunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengukur ulang dimensi replika yang telah selesai dirakit, menghitung persentase galat relatif terhadap ukuran target skala, serta menilai kesebangunan sudutnya.</p><h4>Poin bahasan</h4><ul><li>audit pasca-perakitan: mengukur dimensi replika jadi, menghitung galat relatif, dan memverifikasi kesebangunan</li><li>Pemodelan gabungan, rangka kawat/karton, efisiensi bahan, dan uji skala.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketepatan skala dievaluasi dengan membandingkan ukuran hasil ukur fisik (U_aktual) terhadap ukuran target skala (U_target). Galat relatif = (|U_aktual - U_target| / U_target) * 100%. Replika dinilai presisi apabila seluruh dimensi utama dan kesikuan sudut memiliki galat di bawah batas toleransi (misal <= 2%).</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur panjang, lebar, tinggi dinding, dan tinggi total replika dengan penggaris milimeter.</li><li>Hitung galat relatif tiap dimensi: (|U_aktual - U_target| / U_target) * 100%.</li><li>Periksa kesamaan rasio p : l : t replika terhadap bangunan asli serta ketegaklurusan sudut 90 derajat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Target lebar model adalah 16,0 cm dan tinggi total 20,0 cm. Setelah dirakit, pengukuran ulang menunjukkan lebar 16,2 cm dan tinggi total 19,7 cm. Galat lebar = (|16,2 - 16,0| / 16,0) * 100% = 1,25%, dan galat tinggi = (|19,7 - 20,0| / 20,0) * 100% = 1,50%. Keduanya berada di bawah batas toleransi 2%.</p><p><strong>Latihan Mandiri:</strong> Sebuah replika kubus berskala target rusuk 15,0 cm terukur setelah dirakit memiliki panjang rusuk 15,6 cm. Hitung persentase galat relatifnya dan tentukan apakah lolos batas toleransi 2%! Kunci: galat = (0,6 / 15,0) * 100% = 4,0%; tidak lolos batas toleransi 2% sehingga perlu perbaikan perakitan.</p><h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian Buku 14 Bangun Ruang Sisi Datar dengan evaluasi kuantitatif proyek replika.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18D tentang merakit replika; ke: Buku 15 tentang Bangun Ruang Sisi Lengkung (rumpun 04. Geometri Ruang). Sumber: OpenStax Contemporary Mathematics (2023), Ch. 10; Bhanzu (2026); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Hanya memeriksa selisih absolut dalam milimeter tanpa menghitung persentase galat relatif terhadap ukuran target.</p>
+</details>
+</details>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bangun Ruang Sisi Datar" (Bidang Matematika, cabang Geometri, kelompok 04. Geometri Ruang). Isi bab bergerak melalui memilih bangunan sekitar; Menetapkan skala; Menyusun kerangka; Merakit replika. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek mini replika bangunan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih bangunan sekitar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih bangunan sekitar secara tepat dalam rangkaian proyek mini replika bangunan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih bangunan sekitar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih bangunan sekitar dalam proyek mini replika bangunan</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih bangunan sekitar dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — memilih bangunan sekitar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek mini replika bangunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih bangunan sekitar bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih bangunan sekitar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini replika bangunan diambil kasus yang memuat memilih bangunan sekitar, lalu memilih bangunan sekitar dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih bangunan sekitar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih bangunan sekitar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek mini replika bangunan. Ruang subbab berikutnya ("Menetapkan skala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih bangunan sekitar meletakkan bekal bagi seluruh rangkaian proyek mini replika bangunan. Ke depan, hasilnya diteruskan ke "Menetapkan skala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini replika bangunan dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menetapkan skala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menetapkan skala secara tepat dalam rangkaian proyek mini replika bangunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menetapkan skala tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menetapkan skala dalam proyek mini replika bangunan</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menetapkan skala dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — menetapkan skala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek mini replika bangunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menetapkan skala bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menetapkan skala dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini replika bangunan diambil kasus yang memuat menetapkan skala, lalu menetapkan skala dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menetapkan skala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menetapkan skala harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek mini replika bangunan. Ruang subbab sebelumnya ("Memilih bangunan sekitar") dan subbab berikutnya ("Menyusun kerangka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih bangunan sekitar" sebagai bekal masuk; tanpa bekal itu, menetapkan skala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun kerangka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini replika bangunan dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyusun kerangka</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kerangka secara tepat dalam rangkaian proyek mini replika bangunan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun kerangka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun kerangka dalam proyek mini replika bangunan</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun kerangka sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (menyusun kerangka) diurai lebih dulu, sebab kekeliruan pada proyek mini replika bangunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun kerangka diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun kerangka pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun kerangka dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada menyusun kerangka, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun kerangka yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun kerangka dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek mini replika bangunan. Ruang subbab sebelumnya ("Menetapkan skala") dan subbab berikutnya ("Merakit replika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menetapkan skala" sebagai bekal masuk; tanpa bekal itu, menyusun kerangka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Merakit replika", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun kerangka sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun kerangka rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek mini replika bangunan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Merakit replika</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu merakit replika secara tepat dalam rangkaian proyek mini replika bangunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok merakit replika tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok merakit replika dalam proyek mini replika bangunan</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti merakit replika sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — merakit replika — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek mini replika bangunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur merakit replika diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi merakit replika pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus merakit replika dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada merakit replika, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data merakit replika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang merakit replika dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyek mini replika bangunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun kerangka") dan subbab berikutnya ("Menilai ketepatan skala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kerangka" sebagai bekal masuk; tanpa bekal itu, merakit replika kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai ketepatan skala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil merakit replika sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai ketepatan skala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai ketepatan skala secara tepat dalam rangkaian proyek mini replika bangunan. Pada akhir subbab, pembaca sanggup membedakan menilai ketepatan skala dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek mini replika bangunan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai ketepatan skala dalam proyek mini replika bangunan</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai ketepatan skala sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — menilai ketepatan skala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek mini replika bangunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai ketepatan skala diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai ketepatan skala pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai ketepatan skala dari awal sampai akhir: rumusan soal, penerapan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat pada menilai ketepatan skala, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai ketepatan skala yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai ketepatan skala dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek mini replika bangunan. Ruang subbab sebelumnya ("Merakit replika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Merakit replika" sebagai bekal masuk; tanpa bekal itu, menilai ketepatan skala kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Geometri Ruang. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai ketepatan skala sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Rujukan primer dan buku teks otoritatif berikut digunakan secara konsisten untuk memverifikasi definisi stereometri, rumus Euler, jaring-jaring polihedra, proyeksi ortogonal, sudut garis-bidang, serta contoh terhitung pada seluruh Bab 1 hingga Bab 18.</p>
+<ul>
+  <li>Alexander, D. C., &amp; Koeberlein, G. M. (2020). <em>Elementary Geometry for College Students</em> (Edisi ke-7). Boston: Cengage Learning. <a href="https://faculty.cengage.com/works/9781337614085">https://faculty.cengage.com/works/9781337614085</a></li>
+  <li>Bhanzu &amp; Academy11+. (2026). <em>Nets of 3D Figures: All 11 Cube Nets and Polyhedral Unfolding</em>. <a href="https://bhanzu.com/math/6th-grade-math/nets-of-3d-figures">https://bhanzu.com/math/6th-grade-math/nets-of-3d-figures</a></li>
+  <li>Euclid. <em>The Thirteen Books of Euclid&#39;s Elements</em> (Books XI-XIII: Elementary Stereometry, Proportional Stereometry, Platonic Solids). Terjemahan T. L. Heath, edisi digital RatherThanPaper &amp; Clark University. <a href="https://elements.ratherthanpaper.com/11.d">https://elements.ratherthanpaper.com/11.d</a></li>
+  <li>Euler, L. (1758). <em>Elementa doctrinae solidorum</em> (Karakteristik Euler V - E + F = 2), dibahas dalam <em>Plus Magazine</em>, University of Cambridge. <a href="https://plus.maths.org/eulers-polyhedron-formula">https://plus.maths.org/eulers-polyhedron-formula</a></li>
+  <li>Kemendikbudristek. (2022). <em>Matematika untuk SMP/MTs Kelas VIII (Kurikulum Merdeka): Bangun Ruang Sisi Datar</em>. Jakarta: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI.</li>
+  <li>Kirk, D. (2023). <em>Contemporary Mathematics</em> (Chapter 10: Geometry). Houston: OpenStax, Rice University. <a href="https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference">https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference</a></li>
+  <li>RevisionDojo &amp; SketchMath. (2026). <em>3D Geometry: Orthogonal Projection and Angle Between a Line and a Plane</em>. <a href="https://www.revisiondojo.com/student-faq/angle-between-line-and-plane-3d">https://www.revisiondojo.com/student-faq/angle-between-line-and-plane-3d</a></li>
+</ul>
 </details>
