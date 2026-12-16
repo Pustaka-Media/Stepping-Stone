@@ -2,5244 +2,1709 @@
 
 <h2>Daftar Bab Buku 29</h2>
 
-<p><strong>Batas Cakupan:</strong> Getaran torsional sistem dengan massa inersia berganda (cakram, roda, kopling); momen inersia ekuivalen dan kekakuan torsi poros; frekuensi alami torsional; resonansi torsional pada sistem poros dan pengaruhnya terhadap kopling serta roda gigi; kecepatan kritis lateral poros dengan bantalan (model terpusat/Jeffcott; pemeriksaan awal hanya dengan aturan praktis di Buku 04 (Konstruksi dan Perancangan Mekanikal)) — solusi eksak poros sebagai sistem kontinu diserahkan ke Buku 32 (Konstruksi dan Perancangan Mekanikal). TIDAK membahas prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan).</p>
+<p><strong>Batas Cakupan:</strong> Getaran torsional sistem dengan massa inersia berganda (cakram, roda, kopling); momen inersia ekuivalen dan kekakuan torsi poros; frekuensi alami torsional; resonansi torsional pada sistem poros dan pengaruhnya terhadap kopling serta roda gigi; kecepatan kritis lateral poros dengan bantalan (model terpusat/Jeffcott; pemeriksaan awal dengan aturan praktis Buku 04) dengan solusi eksak poros kontinu di Buku 32. TIDAK membahas prosedur balancing massa berputar (milik Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, maupun kegagalan poros secara rinci (milik Kekuatan Material dan Teori Kegagalan).</p>
 
 <details>
 <summary><h2>Bab 1: Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya; Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya; Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya; Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas model torsional poros bercakram majemuk dan inersia ekuivalennya secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada unit uji motor dengan cakram inersia, keputusan desain akhir adalah mempertahankan model dua cakram yang dihubungkan poros elastis untuk pemeriksaan awal frekuensi alami. Model ini memisahkan pengaruh inersia rotor dari kelenturan poros tanpa mengaburkan respons puntir utama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Pada akhir subbab, pembaca sanggup membedakan model Torsional Poros Bercakram Majemuk dari inersia Ekuivalennya: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk model Torsional Poros Bercakram Majemuk</li>
-    <li>Pokok inersia Ekuivalennya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: syarat pembatal keputusan, penentu akhir suku cadang, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — model Torsional Poros Bercakram Majemuk; inersia Ekuivalennya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Torsional Poros Bercakram Majemuk dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Torsional Poros Bercakram Majemuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Ke depan, hasilnya diteruskan ke "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan tingkat penyederhanaan model yang memadai sebelum dimensi poros dan jarak operasi ditentukan.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan model dua cakram bila dua inersia dominan dihubungkan oleh satu segmen poros yang kelenturannya berarti.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model torsional dua cakram merepresentasikan rotor dan beban sebagai inersia J₁ dan J₂, sedangkan poros di antaranya direpresentasikan oleh kekakuan puntir k_t.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J₁+J₂)/(J₁J₂))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan G = 80 GPa, d = 0,040 m, dan L = 0,80 m, I_p = π(0,040)⁴/32 = 2,513 × 10⁻⁷ m⁴ dan k_t = 25.133 N·m/rad. Jika J₁ = 0,12 kg·m² dan J₂ = 0,08 kg·m², maka ω_n = √(25.133 × 0,20/0,0096) = 723,6 rad/s dan f_n = 115,2 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Hasil tersebut mengabaikan massa terdistribusi poros, redaman, kelenturan bantalan.</p>
+  <h4>Keterkaitan</h4><p>Keputusan model ini menjadi dasar untuk memilih notasi pada subbab B dan menyusun persamaan gerak pada subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan desain yang umum adalah menganggap poros kaku hanya karena panjangnya pendek.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kotak roda gigi konveyor, semua inersia harus dinyatakan terhadap koordinat sudut acuan yang sama sebelum dijumlahkan. Penetapan arah positif dan rasio perpindahan mencegah kekeliruan ketika beban dipantulkan ke sisi motor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai model Torsional Poros Bercakram Majemuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk model Torsional Poros Bercakram Majemuk</li>
-    <li>Pokok inersia Ekuivalennya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: putaran poros (rpm), lebar muka (mm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — model Torsional Poros Bercakram Majemuk; inersia Ekuivalennya: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya yang memuat model Torsional Poros Bercakram Majemuk: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada model Torsional Poros Bercakram Majemuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyamakan arti simbol, satuan, dan koordinat yang digunakan dalam perhitungan torsional.</p>
+  <h4>Poin bahasan</h4><p>['J menyatakan momen inersia massa dalam kg·m².', 'G adalah modulus geser dalam Pa, I_p adalah momen inersia polar luas dalam m⁴.</p>
+  <h4>Definisi &amp; notasi</h4><p>Inersia ekuivalen adalah inersia yang, bila dinyatakan pada koordinat acuan tertentu, menghasilkan energi kinetik yang sama dengan komponen aslinya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n²J', 'n = φ_i/φ_ref', 'E_k = ½Jω²']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada transmisi konveyor, jika koordinat beban memenuhi φ_beban = 3φ_ref dan inersia beban J = 0,015 kg·m², maka inersia ekuivalen pada koordinat acuan adalah J_eq = 3² × 0,015 = 0,135 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Rumus pantulan tersebut berlaku untuk hubungan kinematik ideal dengan rasio tetap; gunakan definisi n yang konsisten dengan koordinat acuan yang dipilih.</p>
+  <h4>Keterkaitan</h4><p>Notasi ini digunakan untuk membentuk matriks inersia dan kekakuan pada model dengan lebih dari dua cakram.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mencampur rad/s pada satu poros dengan putaran per menit pada poros lain tanpa konversi rasio dan satuan.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 1</p>
   </details>
-
   <details>
   <summary><h3>C. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada pompa sentrifugal dengan kopling elastis, persamaan kerja harus membedakan torsi luar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil model Torsional Poros Bercakram Majemuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk model Torsional Poros Bercakram Majemuk</li>
-    <li>Pokok inersia Ekuivalennya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: batas tegangan izin, pengaruh beban kejut, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — model Torsional Poros Bercakram Majemuk; inersia Ekuivalennya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Torsional Poros Bercakram Majemuk dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Torsional Poros Bercakram Majemuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan persamaan gerak yang menghubungkan torsi, percepatan sudut, redaman, dan deformasi poros.</p>
+  <h4>Poin bahasan</h4><p>['Untuk satu cakram bermomen inersia J, keseimbangan torsi menghasilkan persamaan gerak rotasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional linier mengaitkan torsi poros dengan beda sudut puntir melalui konstanta k_t.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Jθ̈ + c_tθ̇ + k_tθ = T(t)', 'J₁θ̈₁ + c_t(θ̇₁−θ̇₂) + k_t(θ₁−θ₂) = T₁(t)', 'J₂θ̈₂ + c_t(θ̇₂−θ̇₁) + k_t(θ₂−θ₁) = T₂(t)', 'τ = k_t(θ₁−θ₂)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros pompa dengan k_t = 12.000 N·m/rad dan beda sudut antarcakram 0,002 rad, torsi elastis yang ditransmisikan adalah τ = 12.000 × 0,002 = 24 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan linier tidak menggambarkan kelonggaran gigi, gesekan kering, retak yang membuka-menutup.</p>
+  <h4>Keterkaitan</h4><p>Setelah persamaan gerak dipilih, parameter sistem dapat dihitung dengan urutan kerja pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan salah satu suku torsi kopling dapat mengubah prediksi respons relatif antara rotor pompa dan poros penggerak.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>D. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Untuk pengaduk industri dengan dua cakram dominan, prosedur hitung berurutan mengurangi kesalahan satuan dan memudahkan audit hasil. Setiap tahap harus mempertahankan konsistensi antara dimensi geometri dan satuan SI.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai model Torsional Poros Bercakram Majemuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk model Torsional Poros Bercakram Majemuk</li>
-    <li>Pokok inersia Ekuivalennya pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: ukuran akhir siap gambar, ukuran akhir siap gambar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (model Torsional Poros Bercakram Majemuk; inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Torsional Poros Bercakram Majemuk dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Torsional Poros Bercakram Majemuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memberikan urutan praktis untuk memperoleh kekakuan poros, frekuensi alami, dan frekuensi dalam hertz.</p>
+  <h4>Poin bahasan</h4><p>['Catat diameter, panjang, modulus geser, dan momen inersia masing-masing cakram.', 'Hitung I_p untuk poros pejal, lalu hitung k_t.</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi alami adalah frekuensi osilasi bebas sistem setelah gangguan awal, sedangkan frekuensi dalam hertz menyatakan siklus per detik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J₁+J₂)/(J₁J₂))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja pengaduk dengan G = 80 GPa, d = 0,050 m, L = 1,00 m, J₁ = 0,20 kg·m², dan J₂ = 0,30 kg·m², diperoleh I_p = π(0,050)⁴/32 = 6,136 × 10⁻⁷ m⁴. Maka k_t = 49.087 N·m/rad, ω_n = √(49.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan ini menganggap poros seragam dan cakram terkonsentrasi; poros bertingkat perlu dihitung per segmen lalu dirangkai dalam model yang sesuai.</p>
+  <h4>Keterkaitan</h4><p>Nilai frekuensi hasil prosedur ini dapat dibandingkan dengan data katalog atau kurva respons yang dibahas pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan diameter dalam milimeter sementara G dan L memakai satuan SI menyebabkan kekakuan salah beberapa orde besaran.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>E. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor bolak-balik, grafik Campbell membantu menilai perpotongan antara orde eksitasi dan frekuensi alami. Tabel sifat material dan geometri kemudian dipakai untuk memeriksa apakah parameter model berada pada rentang yang masuk akal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil model Torsional Poros Bercakram Majemuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk model Torsional Poros Bercakram Majemuk</li>
-    <li>Pokok inersia Ekuivalennya pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, satuan kepala kolom, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (model Torsional Poros Bercakram Majemuk; inersia Ekuivalennya: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya diambil kasus yang memuat model Torsional Poros Bercakram Majemuk, lalu model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data model Torsional Poros Bercakram Majemuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan data standar dan grafik respons tanpa menyamakan frekuensi alami dengan frekuensi putaran.</p>
+  <h4>Poin bahasan</h4><p>['Pastikan satuan pada tabel modulus geser dan momen inersia konsisten dengan satuan perhitungan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafik Campbell adalah diagram frekuensi terhadap putaran yang digunakan untuk mengidentifikasi perpotongan frekuensi eksitasi dengan frekuensi alami.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['f_n = ω_n/(2π)', 'f_exc = qN/60']</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika cabang frekuensi alami kompresor berada pada 120 Hz dan eksitasi orde 2, kondisi perpotongan terjadi pada putaran N = 60 × 120/2 = 3.600 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Pembacaan grafik tidak menggantikan analisis amplitudo, redaman, spektrum torsi, atau validasi pengukuran lapangan.</p>
+  <h4>Keterkaitan</h4><p>Sesudah kandidat resonansi diketahui, keputusan operasi dan kekuatan poros dinilai menurut batas pada subbab F.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap perpotongan sebagai kondisi gagal tanpa menilai redaman dan amplitudo dapat menghasilkan keputusan operasi yang terlalu konservatif.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>F. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak ekstruder, batas aman ditentukan dengan memeriksa tegangan geser akibat torsi sekaligus jarak frekuensi operasi dari resonansi. Faktor keamanan harus merujuk pada material, kondisi beban, dan standar desain yang berlaku.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Pada akhir subbab, pembaca sanggup membedakan model Torsional Poros Bercakram Majemuk dari inersia Ekuivalennya: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk model Torsional Poros Bercakram Majemuk</li>
-    <li>Pokok inersia Ekuivalennya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: pencatatan angka penentu, pencatatan angka penentu, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — model Torsional Poros Bercakram Majemuk; inersia Ekuivalennya: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Torsional Poros Bercakram Majemuk dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Torsional Poros Bercakram Majemuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan respons torsional dengan pemeriksaan kekuatan dan keputusan batas operasi.</p>
+  <h4>Poin bahasan</h4><p>['Hitung tegangan geser maksimum poros pejal dari torsi desain.', 'Bandingkan tegangan kerja dengan tegangan geser izin material.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan adalah rasio kapasitas atau batas izin terhadap tuntutan desain yang dihitung.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['τ_max = 16T/(πd³)', 'n_s = τ_izin/τ_max', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros pejal ekstruder berdiameter 0,040 m yang menerima torsi 100 N·m, τ_max = 16 × 100/(π × 0,040³) = 7,96 MPa. Jika tegangan geser izin yang telah ditetapkan adalah 40 MPa, faktor keamanan terhadap tegangan adalah n_s = 40/7,96 = 5,03.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan tegangan statik ini tidak mencakup konsentrasi tegangan, kelelahan, korosi, beban kejut.</p>
+  <h4>Keterkaitan</h4><p>Batas operasi yang lolos pemeriksaan harus tetap ditinjau terhadap mekanisme kerusakan pada subbab G.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tegangan izin tanpa memperhitungkan faktor kelelahan dan konsentrasi tegangan dapat melebihkan kapasitas poros.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>G. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rangkaian turbin dan generator, riwayat torsi transien dapat memicu retak lelah di dekat perubahan diameter meskipun tegangan nominal tampak rendah. Pemantauan bentuk gelombang dan inspeksi terarah membantu membedakan masalah resonansi dari cacat sambungan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok model Torsional Poros Bercakram Majemuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk model Torsional Poros Bercakram Majemuk</li>
-    <li>Pokok inersia Ekuivalennya pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, keausan berlebih, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — model Torsional Poros Bercakram Majemuk; inersia Ekuivalennya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Torsional Poros Bercakram Majemuk dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Torsional Poros Bercakram Majemuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya untuk dipakai pada bab berikutnya, "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mekanisme kerusakan yang berkaitan dengan puntiran berulang dan ketidakcocokan model.</p>
+  <h4>Poin bahasan</h4><p>['Resonansi torsional dapat memperbesar amplitudo tegangan berulang.', 'Retak lelah dapat bermula pada alur pasak, bahu poros.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan torsional adalah hilangnya fungsi komponen akibat tegangan puntir berlebih, akumulasi kerusakan lelah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_cr = √(k/m)', 'I_p = πd⁴/32', 'k_t = G·I_p/L']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk penyaring getaran translasi pada dudukan generator dengan k = 20.000 N/m dan m = 50 kg, ω_cr = √(20.000/50) = 20 rad/s dan f_n = 20/(2π) = 3,18 Hz. Nilai ini adalah frekuensi alami translasi dudukan, bukan frekuensi alami torsional poros.</p>
+  <h4>Batas Cakupan</h4><p>Rumus ω_cr = √(k/m) berlaku untuk model satu derajat kebebasan translasi; analisis torsional poros memerlukan kekakuan puntir dan inersia rotasi.</p>
+  <h4>Keterkaitan</h4><p>Temuan inspeksi dan pengukuran getaran dapat digunakan untuk memperbarui asumsi model, parameter redaman.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur frekuensi alami translasi dudukan dengan frekuensi torsional poros dapat mengarahkan diagnosis ke sumber masalah yang keliru.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram; Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram; Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram; Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas kekakuan torsi poros bertingkat dan poros penghubung antar cakram secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Contoh ini memakai poros penggerak pompa dengan dua diameter berurutan; kedua ruas menahan torsi yang sama dan puntirannya dijumlahkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kekakuan Torsi Poros Bertingkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kekakuan Torsi Poros Bertingkat</li>
-    <li>Pokok poros Penghubung antar Cakram pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pembulatan ukuran ke standar, data beban dan putaran, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (kekakuan Torsi Poros Bertingkat; poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram yang memuat kekakuan Torsi Poros Bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kekakuan Torsi Poros Bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Ke depan, hasilnya diteruskan ke "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kekakuan torsional ekuivalen poros bertingkat melalui perhitungan kekakuan tiap ruas dan susunan seri.</p>
+  <h4>Poin bahasan</h4><p>['Ubah seluruh panjang, diameter, dan modulus geser ke satuan SI.', 'Hitung momen kutub penampang untuk setiap diameter menggunakan Iₚ = πd⁴/32.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan torsi adalah rasio antara torsi yang diterapkan dan sudut puntir yang dihasilkan, dengan satuan N·m/rad.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Iₚ = πd⁴/32', 'kₜ = G·Iₚ/L', '1/kₑq = Σ(1/kᵢ)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pompa baja memiliki G = 80 GPa. Ruas pertama berdiameter 30 mm dan panjang 0,40 m; ruas kedua berdiameter 20 mm dan panjang 0,25 m. Untuk ruas pertama, Iₚ = 7,952 × 10⁻⁸ m⁴ dan k₁ = 15.904 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan mengasumsikan material elastis linier, penampang bulat pejal, dan tidak ada kelenturan tambahan pada sambungan atau pasak.</p>
+  <h4>Keterkaitan</h4><p>Nilai kₑq dapat dipakai sebagai kekakuan elemen penghubung dalam model getaran torsional dua cakram.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan kekakuan ruas secara langsung akan memberikan hasil keliru untuk ruas yang tersusun seri.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>B. Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Skenario ini meninjau poros penghubung antara cakram rotor dan roda inersia pada unit uji turbin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kekakuan Torsi Poros Bertingkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kekakuan Torsi Poros Bertingkat</li>
-    <li>Pokok poros Penghubung antar Cakram pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, kolom putaran atau ukuran, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (kekakuan Torsi Poros Bertingkat; poros Penghubung antar Cakram: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram yang memuat kekakuan Torsi Poros Bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kekakuan Torsi Poros Bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan data sifat material dan kurva acuan secara konsisten untuk memperoleh kekakuan poros serta frekuensi alami torsional.</p>
+  <h4>Poin bahasan</h4><p>['Pilih modulus geser pada tabel yang sesuai dengan jenis material dan rentang suhu kerja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pembacaan tabel atau grafik standar adalah pengambilan parameter teknik dari sumber terdokumentasi sambil mempertahankan satuan, kondisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Iₚ = πd⁴/32', 'kₜ = G·Iₚ/L', 'ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros penghubung baja, tabel material memberikan G = 79,3 GPa. Dengan d = 16 mm dan L = 0,30 m, Iₚ = 6,430 × 10⁻⁹ m⁴ dan kₜ ≈ 1.700 N·m/rad. Jika J₁ = 0,012 kg·m² dan J₂ = 0,020 kg·m², maka ωₙ = √(1.</p>
+  <h4>Batas Cakupan</h4><p>Nilai yang dibaca dari grafik memiliki ketidakpastian resolusi; catat sumber, edisi, interpolasi.</p>
+  <h4>Keterkaitan</h4><p>Frekuensi alami hasil evaluasi menjadi masukan untuk pemeriksaan pemisahan frekuensi terhadap putaran dan harmonik mesin.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur modulus geser dalam GPa dengan dimensi dalam milimeter tanpa konversi dapat mengubah hasil beberapa orde besaran.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>C. Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak konveyor tambang, poros keluaran menerima torsi puncak saat material tersangkut sehingga tegangan geser perlu dibandingkan dengan batas desain yang berlaku.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kekakuan Torsi Poros Bertingkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kekakuan Torsi Poros Bertingkat</li>
-    <li>Pokok poros Penghubung antar Cakram pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: batas suhu operasi, margin terhadap beban puncak, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (kekakuan Torsi Poros Bertingkat; poros Penghubung antar Cakram: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram diambil kasus yang memuat kekakuan Torsi Poros Bertingkat, lalu kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kekakuan Torsi Poros Bertingkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai kecukupan dimensi poros terhadap tegangan geser yang diizinkan dan menentukan faktor keamanan statik.</p>
+  <h4>Poin bahasan</h4><p>['Tetapkan torsi desain yang mencakup kondisi operasi relevan, termasuk transien yang ditentukan oleh analisis sistem.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan statik adalah perbandingan antara tegangan geser izin dan tegangan geser hitung pada kondisi pembebanan yang dinilai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['τmaks = 16T/(πd³)', 'nₛ = τizin/τmaks']</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pejal konveyor berdiameter 25 mm menerima torsi desain 120 N·m. Tegangan geser nominalnya τmaks = 16 × 120/(π × 0,025³) ≈ 39,1 MPa. Bila tegangan izin desain adalah 60 MPa, faktor keamanan nominal nₛ = 60/39,1 ≈ 1,53.</p>
+  <h4>Batas Cakupan</h4><p>Hasil contoh belum memasukkan konsentrasi tegangan, beban lelah, korosi, dan pengaruh sambungan; nilai faktor keamanan yang diwajibkan harus mengikuti kode serta kebijakan desain proyek.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan kekuatan perlu berjalan bersama pemeriksaan kekakuan karena poros yang tidak patah masih dapat menghasilkan puntiran berlebih atau resonansi.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tegangan izin material tanpa koreksi kondisi permukaan dan geometri dapat melebihkan margin aman poros bertakik.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>D. Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit kompresor berkecepatan variabel dapat mengalami retak lelah torsional pada transisi diameter apabila frekuensi eksitasi berulang mendekati mode alami rakitan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kekakuan Torsi Poros Bertingkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kekakuan Torsi Poros Bertingkat</li>
-    <li>Pokok poros Penghubung antar Cakram pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: pola kegagalan tipikal, bunyi tidak normal, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (kekakuan Torsi Poros Bertingkat; poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram yang memuat kekakuan Torsi Poros Bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kekakuan Torsi Poros Bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mekanisme kerusakan torsional dan menghubungkannya dengan geometri, spektrum torsi, serta frekuensi alami.</p>
+  <h4>Poin bahasan</h4><p>['Periksa retak lelah di bahu poros, alur pasak, dan perubahan penampang.', 'Nilai kemungkinan resonansi dari harmonik torsi mesin dan frekuensi alami sistem.', 'Tinjau kelonggaran sambungan, fretting, serta kerusakan akibat slip mikro pada antarmuka.', 'Gunakan pengukuran torsi atau puntiran untuk memvalidasi model saat tingkat risiko menuntutnya.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan torsional adalah hilangnya fungsi akibat tegangan geser, puntiran berlebih, resonansi, atau kerusakan berulang pada poros dan sambungannya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['kₜ = G·Iₚ/L', 'ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros penghubung kompresor memiliki G = 80 GPa, d = 12 mm, dan L = 0,50 m. Diperoleh Iₚ = 2,036 × 10⁻¹⁰ m⁴ dan kₜ ≈ 32,58 N·m/rad. Dengan J₁ = 0,0008 kg·m² dan J₂ = 0,0012 kg·m², ωₙ = √(32,58 × 0,0020/0,00000096) ≈ 260,6 rad/s, sehingga fₙ ≈ 41.</p>
+  <h4>Batas Cakupan</h4><p>Model dua cakram mengabaikan kelenturan bantalan, kopling, dan casing; sistem nyata dapat memiliki lebih banyak mode.</p>
+  <h4>Keterkaitan</h4><p>Hasil analisis mode membantu menentukan apakah perubahan diameter, panjang, inersia.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tidak adanya retak visual sebagai bukti bahwa poros bebas dari kerusakan lelah torsional.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>E. Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Perancangan pengaduk industri ini mencocokkan kopling fleksibel dari katalog dengan inersia motor dan beban yang direfleksikan ke koordinat poros acuan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kekakuan Torsi Poros Bertingkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kekakuan Torsi Poros Bertingkat</li>
-    <li>Pokok poros Penghubung antar Cakram pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ketersediaan suku cadang, alternatif merek setara, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (kekakuan Torsi Poros Bertingkat; poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram yang memuat kekakuan Torsi Poros Bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kekakuan Torsi Poros Bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram untuk dipakai pada bab berikutnya, "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memilih komponen berdasarkan kekakuan torsional, kapasitas torsi, inersia, batas kecepatan, dan kondisi pemasangan.</p>
+  <h4>Poin bahasan</h4><p>['Ambil kekakuan torsional dan kapasitas torsi dari katalog untuk ukuran serta konfigurasi komponen yang tepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan komponen katalog adalah proses mencocokkan karakteristik terverifikasi produk dengan kebutuhan beban, kekakuan, umur, dan batas operasi sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Jₑq = n²J', 'ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Katalog kopling pengaduk mencantumkan kₜ = 1.200 N·m/rad. Inersia beban J = 0,018 kg·m² direfleksikan ke koordinat acuan dengan rasio n = 1,5, sehingga Jₑq = n²J = 1,5² × 0,018 = 0,0405 kg·m². Dengan inersia motor J₁ = 0,006 kg·m², ωₙ = √(1.</p>
+  <h4>Batas Cakupan</h4><p>Pastikan definisi n pada katalog dan model sama; nilai kekakuan nominal tidak otomatis mencakup kelenturan poros, hub.</p>
+  <h4>Keterkaitan</h4><p>Komponen yang terpilih perlu divalidasi terhadap torsi puncak, frekuensi eksitasi.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kopling hanya dari kapasitas torsi tanpa memeriksa kekakuan torsional dapat menempatkan frekuensi alami dekat frekuensi operasi.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 3: Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia; Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia; Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia; Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas frekuensi alami torsional sistem dua dan tiga massa inersia secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada unit pompa sentrifugal yang digerakkan motor listrik, resonansi torsional dapat memperbesar tegangan siklik pada poros dan sambungan kopling.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Pada akhir subbab, pembaca sanggup membedakan frekuensi Alami Torsional Sistem Dua dari tiga Massa Inersia: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk frekuensi Alami Torsional Sistem Dua</li>
-    <li>Pokok tiga Massa Inersia pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: bunyi tidak normal, bunyi tidak normal, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — frekuensi Alami Torsional Sistem Dua; tiga Massa Inersia: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia yang memuat frekuensi Alami Torsional Sistem Dua: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada frekuensi Alami Torsional Sistem Dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Ke depan, hasilnya diteruskan ke "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi frekuensi alami torsional yang berpotensi berimpit dengan harmonik torsi penggerak.</p>
+  <h4>Poin bahasan</h4><p>['Untuk dua inersia yang terhubung oleh poros elastis, satu mode relatif memiliki frekuensi alami bukan nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode torsional adalah pola gerak sudut relatif antar-inersia dalam sistem yang terhubung secara elastis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros pompa, J₁ = 0,20 kg·m², J₂ = 0,05 kg·m², dan kₜ = 400 N·m/rad. Diperoleh ωₙ = √(400 × 0,25/0,01) = 100 rad/s dan fₙ = 100/(2π) ≈ 15,92 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia menganggap poros elastis tanpa massa dan redaman; model ini tidak memprediksi tegangan lokal di alur pasak atau perubahan kekakuan akibat sambungan.</p>
+  <h4>Keterkaitan</h4><p>Hasil identifikasi mode menjadi masukan untuk memilih kopling, mengubah kekakuan poros.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap frekuensi alami selalu sama dengan frekuensi putar motor dapat menyebabkan harmonik torsi yang sebenarnya terlewat.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak konveyor, pemilihan kopling elastomer perlu memakai kekakuan torsional dinamis yang sesuai dengan kondisi operasi, bukan sekadar ukuran poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai frekuensi Alami Torsional Sistem Dua — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk frekuensi Alami Torsional Sistem Dua</li>
-    <li>Pokok tiga Massa Inersia pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: alasan kandidat gugur, kapasitas beban dinamis, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (frekuensi Alami Torsional Sistem Dua; tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia yang memuat frekuensi Alami Torsional Sistem Dua: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada frekuensi Alami Torsional Sistem Dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan data katalog komponen dengan model kekakuan dan frekuensi alami torsional.</p>
+  <h4>Poin bahasan</h4><p>['Periksa satuan kekakuan torsional pada katalog, misalnya N·m/rad.', 'Bedakan kekakuan statis dari kekakuan dinamis dan pastikan data berlaku pada suhu serta torsi operasi.', 'Untuk poros silinder pejal, kekakuan torsional dapat diperkirakan dari modulus geser, momen inersia polar, dan panjang efektif.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional adalah torsi yang diperlukan per satuan perubahan sudut relatif, dengan satuan N·m/rad.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['kₜ = G·Iₚ/L', 'Iₚ = πd⁴/32', 'ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂))']</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros penghubung konveyor memiliki G = 80 × 10⁹ Pa, d = 0,020 m, dan L = 0,50 m. Iₚ = π(0,020)⁴/32 ≈ 1,5708 × 10⁻⁸ m⁴, sehingga kₜ = 80 × 10⁹ × 1,5708 × 10⁻⁸/0,50 ≈ 2513,3 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Nilai katalog dapat berubah terhadap amplitudo, frekuensi, temperatur, penuaan elastomer.</p>
+  <h4>Keterkaitan</h4><p>Kekakuan komponen yang tervalidasi digunakan dalam model dua atau tiga inersia untuk menghitung frekuensi alami dan respons torsional.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan kekakuan kopling paralel dengan poros, padahal keduanya tersusun seri pada jalur torsi.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>C. Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor bolak-balik dengan motor, poros engkol, dan roda gila.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok frekuensi Alami Torsional Sistem Dua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk frekuensi Alami Torsional Sistem Dua</li>
-    <li>Pokok tiga Massa Inersia pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: catatan pada lembar hitung, sumber selisih utama, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — frekuensi Alami Torsional Sistem Dua; tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia yang memuat frekuensi Alami Torsional Sistem Dua: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada frekuensi Alami Torsional Sistem Dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa hasil frekuensi alami tiga inersia menggunakan model sederhana yang dapat dihitung secara transparan.</p>
+  <h4>Poin bahasan</h4><p>['Model tiga inersia memerlukan inersia tiap komponen dan kekakuan setiap segmen penghubung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode benda tegar adalah gerak seluruh inersia tanpa puntiran relatif; pada sistem bebas, frekuensinya nol dalam model ideal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω₁ = 0', 'ω₂ = √(k/J)', 'ω₃ = √(3k/J)', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk model kompresor dengan tiga inersia sama J = 0,10 kg·m² dan dua kekakuan sama k = 900 N·m/rad, frekuensi mode relatif ialah ω₂ = √(900/0,10) ≈ 94,87 rad/s dan ω₃ = √(2700/0,10) ≈ 164,32 rad/s.</p>
+  <h4>Batas Cakupan</h4><p>Rumus contoh berlaku hanya untuk tiga inersia identik, dua pegas identik, dan kondisi bebas di kedua ujung; batas tumpuan atau kekakuan yang tidak sama mengubah nilai eigen.</p>
+  <h4>Keterkaitan</h4><p>Perbandingan dengan hasil perangkat lunak merupakan pemeriksaan silang, bukan pengganti model terperinci yang mencakup massa poros dan kondisi batas.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap mode benda tegar sebagai mode puntir yang dapat beresonansi akan membuat jumlah mode fleksibel sistem dihitung secara keliru.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>D. Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada gearbox mesin pengaduk, rasio roda gigi membuat inersia beban yang terlihat dari sisi motor berbeda dari inersia beban pada poros keluar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok frekuensi Alami Torsional Sistem Dua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk frekuensi Alami Torsional Sistem Dua</li>
-    <li>Pokok tiga Massa Inersia pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: tanda tegangan terbalik, koreksi setempat yang sah, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — frekuensi Alami Torsional Sistem Dua; tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus frekuensi Alami Torsional Sistem Dua dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data frekuensi Alami Torsional Sistem Dua yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kekeliruan dalam merujuk inersia melalui transmisi dan menetapkan rasio kecepatan.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan rasio kecepatan dengan definisi yang dinyatakan jelas.', 'Untuk rasio n = ω_motor/ω_beban, inersia beban yang dirujuk ke sisi motor adalah n²J_beban.', 'Pastikan semua inersia dinyatakan pada poros referensi yang sama sebelum menghitung frekuensi alami.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Inersia ekuivalen adalah inersia yang dirujuk ke poros tertentu dengan mempertahankan energi kinetik sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n²J', 'ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Gearbox pengaduk memiliki n = ω_motor/ω_beban = 3 dan inersia beban J_beban = 0,020 kg·m². Inersia yang dirujuk ke sisi motor ialah J_eq = 3² × 0,020 = 0,180 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Hubungan J_eq = n²J mengandaikan rasio kecepatan konstan dan transmisi ideal; kelenturan gigi, celah.</p>
+  <h4>Keterkaitan</h4><p>Inersia yang sudah dirujuk konsisten dapat dipakai bersama kekakuan poros atau kopling untuk pemeriksaan frekuensi alami sistem.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan inersia beban dengan n, bukan n², membuat nilai inersia ekuivalen dan prediksi frekuensi alami salah.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>E. Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada generator diesel, keputusan desain akhir dapat melibatkan perubahan diameter poros antara mesin dan alternator untuk menggeser frekuensi alami dari harmonik pembakaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok frekuensi Alami Torsional Sistem Dua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk frekuensi Alami Torsional Sistem Dua</li>
-    <li>Pokok tiga Massa Inersia pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, angka terpilih untuk gambar kerja, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (frekuensi Alami Torsional Sistem Dua; tiga Massa Inersia: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia diambil kasus yang memuat frekuensi Alami Torsional Sistem Dua, lalu frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data frekuensi Alami Torsional Sistem Dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun dasar teknis untuk memilih perubahan desain setelah frekuensi alami dibandingkan dengan sumber eksitasi.</p>
+  <h4>Poin bahasan</h4><p>['Evaluasi frekuensi alami bersama spektrum harmonik torsi pada rentang putaran operasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemisahan frekuensi adalah jarak antara frekuensi alami dan frekuensi eksitasi yang dinilai terhadap rentang operasi serta ketidakpastian model.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Iₚ = πd⁴/32', 'kₜ = G·Iₚ/L', 'ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros generator dengan G = 80 × 10⁹ Pa, d = 0,020 m, dan L = 0,50 m, kₜ ≈ 2513,3 N·m/rad. Untuk J₁ = 0,12 kg·m² dan J₂ = 0,08 kg·m², ωₙ = √(2513,3 × 0,20/(0,12 × 0,08)) ≈ 228,99 rad/s, sehingga fₙ ≈ 36,45 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Pergeseran frekuensi alami saja tidak membuktikan desain aman; respons amplitudo memerlukan redaman dan spektrum torsi.</p>
+  <h4>Keterkaitan</h4><p>Keputusan desain menggabungkan hasil hitungan, data material, batas komponen, dan kebutuhan operasi generator.</p>
+  <h4>Kesalahan umum</h4><p>Memilih diameter lebih kecil hanya untuk menggeser resonansi tanpa memeriksa tegangan geser dan kelelahan dapat menukar satu risiko dengan kegagalan poros.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>F. Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada turbin kecil yang terhubung ke pompa melalui kopling, keseragaman notasi dalam laporan membantu teknisi, analis, dan pemasok menafsirkan hasil yang sama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil frekuensi Alami Torsional Sistem Dua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk frekuensi Alami Torsional Sistem Dua</li>
-    <li>Pokok tiga Massa Inersia pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), sudut tekan (derajat), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — frekuensi Alami Torsional Sistem Dua; tiga Massa Inersia: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia diambil kasus yang memuat frekuensi Alami Torsional Sistem Dua, lalu frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data frekuensi Alami Torsional Sistem Dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia untuk dipakai pada bab berikutnya, "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan arti simbol dan satuan agar data model torsional tidak tertukar antarporos atau antar-komponen.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan J untuk momen inersia massa dan kₜ untuk kekakuan torsional.', 'Nyatakan frekuensi sudut dalam rad/s dan frekuensi biasa dalam Hz.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi teknik adalah sistem simbol yang mengaitkan besaran fisik dengan definisi dan satuan yang konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J: momen inersia massa, kg·m²', 'kₜ: kekakuan torsional, N·m/rad', 'θ dan φ: sudut puntir, rad', 'τ: torsi, N·m', 'ωₙ: frekuensi sudut alami, rad/s', 'fₙ = ωₙ/(2π), Hz'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk turbin dengan frekuensi sudut alami terhitung ωₙ = 120 rad/s, frekuensi biasa ialah fₙ = 120/(2π) ≈ 19,10 Hz. Penulisan ωₙ = 120 Hz adalah salah satuan; nilai 120 rad/s dan 19,10 Hz menyatakan frekuensi yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Radian secara dimensional tidak berdimensi, tetapi tetap dicantumkan agar besaran sudut dapat dibedakan secara praktis dari besaran tak berdimensi lainnya.</p>
+  <h4>Keterkaitan</h4><p>Notasi dan satuan yang konsisten memungkinkan hasil katalog, hitungan tangan, pengukuran.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur frekuensi sudut dalam rad/s dengan frekuensi dalam Hz tanpa faktor 2π menyebabkan perbandingan terhadap kecepatan putar menjadi keliru.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi; Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi; Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi; Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas resonansi torsional pada sistem poros, kopling, dan roda gigi secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada unit pompa sentrifugal yang baru dipasangi kopling elastomer, bunyi berulang saat putaran naik belum cukup untuk menyimpulkan bahwa kopling rusak; frekuensi eksitasi dan frekuensi alami torsional perlu dibandingkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi Torsional pada Sistem Poros dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk resonansi Torsional pada Sistem Poros</li>
-    <li>Pokok kopling pada subbab ini</li>
-    <li>Pokok dan Roda Gigi pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, daftar periksa satu halaman, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (resonansi Torsional pada Sistem Poros; kopling; dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi Torsional pada Sistem Poros dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi Torsional pada Sistem Poros yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Ke depan, hasilnya diteruskan ke "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kekeliruan diagnosis lapangan yang dapat menyamarkan resonansi torsional sebagai masalah keseimbangan atau keselarasan.</p>
+  <h4>Poin bahasan</h4><p>['Bedakan getaran sudut poros dari getaran radial pada rumah bantalan.', 'Catat putaran saat gejala muncul, lalu kaitkan dengan orde eksitasi mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi torsional terjadi ketika frekuensi eksitasi torsi mendekati frekuensi alami salah satu mode puntir sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros baja pada pompa memiliki G = 80 GPa, d = 0,020 m, L = 0,50 m, J_1 = 0,040 kg·m², dan J_2 = 0,010 kg·m². I_p = π(0,020)⁴/32 = 1,571 × 10⁻⁸ m⁴; k_t = 80 × 10⁹ × 1,571 × 10⁻⁸/0,50 = 2.513 N·m/rad. Maka ω_n = √(2.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia ini mengabaikan redaman, kelenturan kopling terdistribusi, dan mode poros tambahan; hasilnya merupakan estimasi awal, bukan verifikasi kelayakan akhir.</p>
+  <h4>Keterkaitan</h4><p>Diagnosis tersebut menjadi dasar bagi pemilihan parameter desain dan pemeriksaan respons pada subbab B dan G.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering dijumpai ialah mengganti kopling segera setelah mendengar dengung.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak konveyor tambang dengan gearbox, keputusan desain akhir harus mempertimbangkan torsi awal, perubahan beban, dan pengaruh inersia yang dipantulkan melalui rasio roda gigi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai resonansi Torsional pada Sistem Poros — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk resonansi Torsional pada Sistem Poros</li>
-    <li>Pokok kopling pada subbab ini</li>
-    <li>Pokok dan Roda Gigi pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, syarat pembatal keputusan, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — resonansi Torsional pada Sistem Poros; kopling; dan Roda Gigi: Keputusan Desain Akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi diambil kasus yang memuat resonansi Torsional pada Sistem Poros, lalu resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi Torsional pada Sistem Poros dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan pilihan desain yang mengurangi risiko resonansi tanpa mengorbankan kapasitas torsi dan keandalan transmisi.</p>
+  <h4>Poin bahasan</h4><p>['Pilih kekakuan kopling berdasarkan peta kecepatan dan spektrum torsi, bukan semata-mata kapasitas nominal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir ialah pemilihan konfigurasi poros, kopling, dan roda gigi yang memenuhi tuntutan operasi sekaligus menjaga pemisahan yang memadai antara eksitasi dan mode torsional kritis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>J_eq = n²J, dengan n = ω_cabang/ω_rujukan; ω_n = √(k_t(J_1+J_2)/(J_1J_2)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada konveyor, inersia beban yang dirujuk ke sisi dengan n = 0,25 dari kecepatan beban adalah J = 80 kg·m². Inersia ekuivalennya J_eq = n²J = 0,25² × 80 = 5 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Hubungan J_eq hanya berlaku untuk rasio kecepatan konstan pada pasangan roda gigi ideal; kelonggaran gigi, efisiensi.</p>
+  <h4>Keterkaitan</h4><p>Pemilihan konfigurasi memerlukan konsistensi notasi dan satuan sebagaimana dirangkum pada subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan desain yang khas pada konveyor ialah memakai inersia beban tanpa merujuknya ke sisi poros yang dianalisis.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>C. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rig uji gearbox laboratorium, pencatatan simbol dan satuan yang konsisten mencegah kekeliruan saat data sensor sudut, putaran, dan torsi dibandingkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Pada akhir subbab, pembaca sanggup membedakan resonansi Torsional pada Sistem Poros dari kopling dan memilih pendekatan yang tepat untuk masing-masing di dalam resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk resonansi Torsional pada Sistem Poros</li>
-    <li>Pokok kopling pada subbab ini</li>
-    <li>Pokok dan Roda Gigi pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: torsi terpasang (N·m), gaya tangensial (N), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — resonansi Torsional pada Sistem Poros; kopling; dan Roda Gigi: Notasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi yang memuat resonansi Torsional pada Sistem Poros: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi Torsional pada Sistem Poros diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan acuan notasi agar perhitungan dan laporan pengukuran dapat ditelusuri tanpa mencampur satuan sudut, frekuensi, atau kekakuan.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan k_t untuk kekakuan torsional dalam N·m/rad dan J untuk momen inersia massa dalam kg·m².</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi adalah sistem simbol dan satuan yang menyatakan besaran fisik secara konsisten dalam model torsional.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ω = 2πf; k_t = τ/θ; I_p = πd⁴/32.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros uji yang berputar pada f = 25 Hz, kecepatan sudutnya ω = 2π × 25 = 157,08 rad/s. Jika torsi terukur τ = 12 N·m menghasilkan puntiran θ = 0,006 rad, kekakuan statisnya k_t = 12/0,006 = 2.000 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Sudut dalam derajat harus dikonversi ke radian sebelum dipakai dalam hubungan k_t = τ/θ.</p>
+  <h4>Keterkaitan</h4><p>Notasi ini menjadi landasan untuk memakai persamaan kerja dan asumsi pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan pencatatan yang umum pada rig ialah mengisi kecepatan sudut dalam putaran per menit ke persamaan yang mensyaratkan rad/s tanpa konversi.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 / API 684</p>
   </details>
-
   <details>
   <summary><h3>D. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada poros penggerak kipas industri, model dua cakram memberi pendekatan yang berguna untuk menilai mode relatif puntir sebelum model elemen hingga dibuat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil resonansi Torsional pada Sistem Poros dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk resonansi Torsional pada Sistem Poros</li>
-    <li>Pokok kopling pada subbab ini</li>
-    <li>Pokok dan Roda Gigi pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: sifat material pada suhu kerja, pengaruh beban kejut, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — resonansi Torsional pada Sistem Poros; kopling; dan Roda Gigi: Persamaan Kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi diambil kasus yang memuat resonansi Torsional pada Sistem Poros, lalu resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi Torsional pada Sistem Poros dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan persamaan dasar serta kondisi yang membuat hasil analisis sederhana masih layak digunakan.</p>
+  <h4>Poin bahasan</h4><p>['Anggap poros sebagai pegas torsional linier bila deformasi kecil dan material bekerja elastis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan kerja adalah hubungan matematis yang menghubungkan kekakuan, inersia, dan frekuensi alami dalam model torsional.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua inersia yang dihubungkan poros tanpa massa, ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kipas uji, k_t = 1.200 N·m/rad, J_1 = 0,030 kg·m², dan J_2 = 0,020 kg·m². ω_n = √(1.200(0,030 + 0,020)/(0,030 × 0,020)) = √100.000 = 316,23 rad/s; f_n = 316,23/(2π) = 50,33 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan ini tidak mewakili poros bermassa terdistribusi, sambungan bergigi yang memiliki kelonggaran.</p>
+  <h4>Keterkaitan</h4><p>Setelah model dipilih, urutan penerapan numeriknya dapat dilakukan dengan prosedur subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Pada kipas, kesalahan pemodelan yang spesifik ialah mengabaikan inersia impeler besar ketika inersia rotor motor saja dipakai sebagai J_1.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>E. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak mesin pencacah, prosedur hitung bertahap membantu memeriksa apakah perubahan diameter poros akan menggeser mode torsional dari rentang operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Pada akhir subbab, pembaca sanggup membedakan resonansi Torsional pada Sistem Poros dari kopling dan memilih pendekatan yang tepat untuk masing-masing di dalam resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk resonansi Torsional pada Sistem Poros</li>
-    <li>Pokok kopling pada subbab ini</li>
-    <li>Pokok dan Roda Gigi pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemeriksaan tegangan yang terjadi, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — resonansi Torsional pada Sistem Poros; kopling; dan Roda Gigi: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi diambil kasus yang memuat resonansi Torsional pada Sistem Poros, lalu resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data resonansi Torsional pada Sistem Poros dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara resonansi Torsional pada Sistem Poros dan kopling, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun alur hitung yang dapat diaudit dari data geometri hingga frekuensi alami.</p>
+  <h4>Poin bahasan</h4><p>['Tentukan material, panjang aktif poros, diameter, serta inersia komponen yang terhubung.', 'Hitung momen kutub luas, kemudian kekakuan torsional poros.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prosedur hitung langkah demi langkah adalah urutan operasi yang mempertahankan konsistensi satuan dan memudahkan pemeriksaan hasil antara.</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pencacah memiliki G = 80 GPa, d = 0,030 m, L = 0,60 m, J_1 = 0,050 kg·m², dan J_2 = 0,020 kg·m². I_p = π(0,030)⁴/32 = 7,952 × 10⁻⁸ m⁴. k_t = 80 × 10⁹ × 7,952 × 10⁻⁸/0,60 = 10.603 N·m/rad. ω_n = √(10.</p>
+  <h4>Batas Cakupan</h4><p>Angka hasil hitung mengikuti asumsi poros pejal bulat dan modulus geser konstan; poros berongga harus memakai momen kutub luas yang sesuai.</p>
+  <h4>Keterkaitan</h4><p>Hasil prosedur ini dapat dipetakan terhadap kurva atau tabel pabrikan seperti dijelaskan pada subbab F.</p>
+  <h4>Kesalahan umum</h4><p>Pada mesin pencacah, kekeliruan yang sering terjadi ialah memakai diameter nominal poros ketika bagian bertakik atau beralur memiliki diameter efektif lebih kecil.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>F. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor resiprokal, grafik orde terhadap putaran membantu mengidentifikasi persilangan antara pulsa torsi dan mode alami poros engkol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi Torsional pada Sistem Poros tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk resonansi Torsional pada Sistem Poros</li>
-    <li>Pokok kopling pada subbab ini</li>
-    <li>Pokok dan Roda Gigi pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: interpolasi antarbaris, kurva faktor koreksi, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (resonansi Torsional pada Sistem Poros; kopling; dan Roda Gigi: Pembacaan Tabel) diurai lebih dulu, sebab kekeliruan pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi yang memuat resonansi Torsional pada Sistem Poros: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada resonansi Torsional pada Sistem Poros diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membaca data standar dan grafik respons secara benar, termasuk batas penggunaan kurva pabrikan.</p>
+  <h4>Poin bahasan</h4><p>['Pastikan sumbu grafik menunjukkan frekuensi, putaran, orde, amplitudo, atau sudut fase sebelum menafsirkan kurva.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafik standar menyajikan hubungan parameter dinamis yang dapat dipakai untuk membandingkan respons sistem dengan kondisi operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>f_exc = qN/60, dengan q sebagai orde eksitasi dan N dalam putaran per menit; ω = 2πf.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kompresor berputar pada N = 1.200 putaran per menit dengan eksitasi torsi orde q = 2. Frekuensi eksitasinya f_exc = 2 × 1.200/60 = 40 Hz, setara dengan ω = 2π × 40 = 251,33 rad/s.</p>
+  <h4>Batas Cakupan</h4><p>Pembacaan grafik tidak menggantikan analisis respons bila redaman, bentuk pulsa.</p>
+  <h4>Keterkaitan</h4><p>Pemisahan frekuensi yang ditemukan dari grafik perlu dinilai terhadap kriteria dan faktor keamanan pada subbab G.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan pembacaan yang khas pada kompresor ialah menafsirkan garis orde sebagai frekuensi alami.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 9</p>
   </details>
-
   <details>
   <summary><h3>G. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada turbin kecil yang menggerakkan pompa melalui roda gigi, batas aman perlu ditetapkan terhadap rentang kecepatan kontinu, kondisi lewat-kritis, dan torsi transien.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok resonansi Torsional pada Sistem Poros tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk resonansi Torsional pada Sistem Poros</li>
-    <li>Pokok kopling pada subbab ini</li>
-    <li>Pokok dan Roda Gigi pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan akibat gagal, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — resonansi Torsional pada Sistem Poros; kopling; dan Roda Gigi: Kriteria Batas Aman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus resonansi Torsional pada Sistem Poros dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data resonansi Torsional pada Sistem Poros yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi untuk dipakai pada bab berikutnya, "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan cara menilai margin terhadap resonansi tanpa menganggap satu angka faktor keamanan berlaku untuk semua mesin.</p>
+  <h4>Poin bahasan</h4><p>['Bandingkan frekuensi alami dengan seluruh orde eksitasi pada rentang operasi yang diizinkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan adalah rasio kapasitas yang tersedia terhadap tuntutan desain; untuk penilaian resonansi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>τ_max = T_max r/J_p; untuk poros pejal bulat, J_p = πd⁴/32 dan r = d/2. Rasio margin frekuensi dapat dinyatakan sebagai M_f = |f_n − f_exc|/f_exc.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros pejal turbin dengan d = 0,040 m dan torsi puncak T_max = 200 N·m, J_p = π(0,040)⁴/32 = 2,513 × 10⁻⁷ m⁴. Tegangan puntir nominal τ_max = 200 × 0,020/(2,513 × 10⁻⁷) = 15,92 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan tegangan nominal tidak mencakup konsentrasi tegangan, kelelahan, transien torsi.</p>
+  <h4>Keterkaitan</h4><p>Subbab A sampai F menyediakan diagnosis, model, dan hasil frekuensi yang diperlukan untuk menetapkan keputusan penerimaan sistem.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan evaluasi pada turbin kecil ialah menyatakan sistem aman hanya karena tegangan statis rendah.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas; Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas; Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas; Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas eksitasi torsional dari mesin resiprokal dan beban kerja berdenyut sekilas secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin diesel satu silinder untuk pompa irigasi, tekanan gas di dalam silinder menghasilkan torsi poros engkol yang berubah terhadap sudut engkol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksitasi Torsional dari Mesin Resiprokal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk eksitasi Torsional dari Mesin Resiprokal</li>
-    <li>Pokok beban Kerja Berdenyut Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: faktor beban aplikasi, batas tegangan izin, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — eksitasi Torsional dari Mesin Resiprokal; beban Kerja Berdenyut Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksitasi Torsional dari Mesin Resiprokal dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksitasi Torsional dari Mesin Resiprokal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Ke depan, hasilnya diteruskan ke "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan representasi torsi periodik yang dapat digunakan sebagai masukan analisis getaran torsional.</p>
+  <h4>Poin bahasan</h4><p>['Torsi eksitasi dapat diuraikan menjadi komponen rata-rata dan harmonik berdasarkan sudut engkol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Eksitasi torsional adalah torsi berubah waktu yang mendorong respons puntir pada poros, kopling, roda gigi, atau komponen transmisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['τ(θ) = τ₀ + Σ[τₕ cos(hθ + φₕ)]', 'ωₕ = hω', 'fₕ = hN/60']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin satu silinder empat langkah yang berputar 1.200 rpm, satu siklus kerja berlangsung setiap dua putaran. Frekuensi siklus kerja adalah 1.200/120 = 10 Hz. Komponen pada orde 0,5 karena itu memiliki frekuensi 0,5 × 1.200/60 = 10 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan harmonik kurang mewakili lonjakan tekanan yang sangat tajam jika hanya sedikit suku harmonik dipakai; gunakan data tekanan atau torsi terukur ketika bentuk pulsa menentukan respons puncak.</p>
+  <h4>Keterkaitan</h4><p>Persamaan eksitasi ini menjadi masukan bagi model dua inersia dan poros elastis pada subbab prosedur hitung.</p>
+  <h4>Kesalahan umum</h4><p>['Menyamakan frekuensi siklus empat langkah dengan frekuensi putaran tanpa memeriksa jumlah silinder dan pola pengapian.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Motor gas dua silinder yang menggerakkan kompresor bolak-balik memerlukan pemeriksaan frekuensi alami sebelum amplitudo harmonik dibandingkan dengan kondisi operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksitasi Torsional dari Mesin Resiprokal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk eksitasi Torsional dari Mesin Resiprokal</li>
-    <li>Pokok beban Kerja Berdenyut Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemeriksaan satuan tiap langkah, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — eksitasi Torsional dari Mesin Resiprokal; beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas yang memuat eksitasi Torsional dari Mesin Resiprokal: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksitasi Torsional dari Mesin Resiprokal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memberikan urutan perhitungan dasar untuk memperoleh kekakuan poros dan frekuensi alami torsional sistem dua inersia.</p>
+  <h4>Poin bahasan</h4><p>['Tentukan diameter poros, panjang efektif, modulus geser, dan momen inersia massa pada kedua sisi poros.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional poros adalah torsi yang diperlukan untuk menghasilkan satu radian puntiran elastis pada poros.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Iₚ = πd⁴/32', 'kₜ = G·Iₚ/L', 'ωₙ = √[kₜ(J₁ + J₂)/(J₁J₂)]', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan G = 80 × 10⁹ Pa, d = 0,04 m, dan L = 1,2 m, Iₚ = π(0,04)⁴/32 = 2,513 × 10⁻⁷ m⁴ dan kₜ = 80 × 10⁹ × 2,513 × 10⁻⁷/1,2 = 16.755 N·m/rad. Dengan J₁ = 0,8 kg·m² dan J₂ = 1,2 kg·m², ωₙ = √[16.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia menganggap poros tidak bermassa dan kekakuan terkonsentrasi; untuk poros panjang atau bercabang.</p>
+  <h4>Keterkaitan</h4><p>Frekuensi alami hasil hitung dibandingkan dengan data orde dan amplitudo harmonik yang dibaca dari spektrum atau diagram Campbell.</p>
+  <h4>Kesalahan umum</h4><p>['Mencampur satuan diameter milimeter dengan panjang dalam meter saat menghitung Iₚ.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 9</p>
   </details>
-
   <details>
   <summary><h3>C. Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin diesel enam silinder yang menggerakkan generator, spektrum torsi dan diagram Campbell membantu mengidentifikasi perpotongan orde pembakaran dengan frekuensi alami.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eksitasi Torsional dari Mesin Resiprokal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk eksitasi Torsional dari Mesin Resiprokal</li>
-    <li>Pokok beban Kerja Berdenyut Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: baris beban terdekat, baris beban terdekat, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (eksitasi Torsional dari Mesin Resiprokal; beban Kerja Berdenyut Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas diambil kasus yang memuat eksitasi Torsional dari Mesin Resiprokal, lalu eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksitasi Torsional dari Mesin Resiprokal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membaca data harmonik dan grafik kecepatan untuk menandai daerah operasi yang berpotensi mengalami resonansi torsional.</p>
+  <h4>Poin bahasan</h4><p>['Periksa satuan amplitudo pada tabel, misalnya N·m puncak, N·m RMS, atau persentase terhadap torsi rata-rata.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram Campbell adalah grafik frekuensi terhadap kecepatan putar yang menampilkan garis orde eksitasi dan frekuensi alami sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['fₒᵣdₑ = qN/60', 'Nₖᵣᵢₜ = 60fₙ/q']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 1.500 rpm, puncak spektrum torsi yang terukur pada 25 Hz memiliki orde q = 25/(1.500/60) = 1. Jadi puncak tersebut berada pada orde pertama, bukan orde pembakaran yang lebih tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Grafik pabrikan hanya berlaku untuk konfigurasi, kondisi beban, dan metode pengukuran yang disebutkan pada dokumennya; jangan mengekstrapolasi kurva di luar rentang tersebut tanpa validasi.</p>
+  <h4>Keterkaitan</h4><p>Identifikasi perpotongan pada diagram Campbell menyediakan kecepatan kritis untuk pemeriksaan batas tegangan dan faktor keamanan.</p>
+  <h4>Kesalahan umum</h4><p>['Membandingkan amplitudo RMS dari satu sumber dengan amplitudo puncak dari sumber lain tanpa konversi.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>D. Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak pompa lumpur berpiston, torsi pulsa dapat menaikkan tegangan geser bergantian pada poros keluaran meskipun torsi rata-ratanya masih rendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Pada akhir subbab, pembaca sanggup membedakan eksitasi Torsional dari Mesin Resiprokal dari beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk eksitasi Torsional dari Mesin Resiprokal</li>
-    <li>Pokok beban Kerja Berdenyut Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: faktor keamanan akibat gagal, pencatatan angka penentu, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (eksitasi Torsional dari Mesin Resiprokal; beban Kerja Berdenyut Sekilas: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksitasi Torsional dari Mesin Resiprokal dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksitasi Torsional dari Mesin Resiprokal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menilai tegangan geser akibat torsi bergantian dan menjelaskan penggunaan faktor keamanan terhadap batas material atau batas desain.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan amplitudo torsi yang sesuai dengan kondisi operasi dan bentuk gelombang yang dianalisis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan adalah rasio batas kekuatan atau batas tegangan izin terhadap nilai tegangan kerja yang relevan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['τₘₐₖₛ = 16T/(πd³)', 'n = τᵢⱼᵢₙ/τₖₑᵣⱼₐ']</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros padat berdiameter 0,04 m menerima amplitudo torsi 120 N·m. Tegangan gesernya adalah 16 × 120/[π(0,04)³] = 9,55 MPa. Jika tegangan izin siklik yang telah ditetapkan untuk kasus tersebut adalah 30 MPa, faktor keamanannya 30/9,55 = 3,14.</p>
+  <h4>Batas Cakupan</h4><p>Nilai tegangan izin pada contoh hanya berlaku sebagai masukan desain yang diasumsikan; kelayakan aktual memerlukan data material, detail alur pasak, ukuran, permukaan, spektrum beban, dan kriteria kode yang berlaku.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan ini melengkapi penentuan kecepatan kritis dengan memastikan bahwa tegangan dinamis yang diterima poros tetap dalam batas desain.</p>
+  <h4>Kesalahan umum</h4><p>['Menggunakan tegangan leleh statik sebagai satu-satunya kriteria untuk poros yang mengalami pembebanan berulang.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>E. Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada transmisi roda gigi mesin pengemas yang digerakkan engkol, pulsa beban berulang dapat memicu kelelahan gigi, kelonggaran sambungan, dan kerusakan kopling.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Pada akhir subbab, pembaca sanggup membedakan eksitasi Torsional dari Mesin Resiprokal dari beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk eksitasi Torsional dari Mesin Resiprokal</li>
-    <li>Pokok beban Kerja Berdenyut Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: keausan berlebih, umur pakai tersisa, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (eksitasi Torsional dari Mesin Resiprokal; beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas yang memuat eksitasi Torsional dari Mesin Resiprokal: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksitasi Torsional dari Mesin Resiprokal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas untuk dipakai pada bab berikutnya, "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan bentuk respons torsional dengan mode kerusakan yang perlu dicegah melalui desain, pemantauan, dan pemeliharaan.</p>
+  <h4>Poin bahasan</h4><p>['Kelelahan puntir poros dapat berkembang dari retak kecil pada perubahan penampang atau permukaan yang cacat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode gagal torsional adalah mekanisme kerusakan yang dipicu atau diperparah oleh puntiran berubah waktu, termasuk patah lelah, keausan sambungan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Jₑq = n²J', 'τₘₐₖₛ = 16T/(πd³)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Inersia rotor motor sebesar J = 0,05 kg·m² dilihat melalui rasio transmisi n = 2, dengan n didefinisikan sebagai rasio kecepatan sisi referensi terhadap sisi rotor. Inersia ekuivalennya adalah Jₑq = 2² × 0,05 = 0,20 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Persamaan inersia ekuivalen mengandaikan transmisi kaku dan rasio kecepatan tetap; kelenturan gigi, celah balik.</p>
+  <h4>Keterkaitan</h4><p>Prediksi mode gagal melengkapi batas tegangan dengan mengarahkan pemeriksaan pada lokasi dan komponen yang paling rentan.</p>
+  <h4>Kesalahan umum</h4><p>['Menganggap tidak adanya bunyi atau getaran yang terasa sebagai bukti bahwa tidak ada kerusakan lelah.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi; Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi; Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi; Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas pengaruh kopling fleksibel terhadap frekuensi torsional sistem transmisi secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak pompa sentrifugal, kekakuan torsional kopling menentukan letak frekuensi alami relatif terhadap putaran operasi dan harmoniknya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, faktor keamanan akibat gagal, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi diambil kasus yang memuat pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman, lalu pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Ke depan, hasilnya diteruskan ke "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai apakah frekuensi torsional hasil pemodelan memiliki pemisahan memadai dari frekuensi eksitasi yang relevan.</p>
+  <h4>Poin bahasan</h4><p>['Hitung frekuensi alami dengan inersia dan kekakuan dinamis kopling pada kondisi operasi yang sesuai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemisahan frekuensi adalah jarak relatif antara frekuensi alami torsional dan frekuensi eksitasi yang berpotensi memicu resonansi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_n = √(k_t(J_1 + J_2)/(J_1J_2))', 'f_n = ω_n/(2π)', 'Pemisahan relatif = |f_n − f_e|/f_e']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk motor pompa dengan J_1 = 0,12 kg·m², J_2 = 0,30 kg·m², dan k_t = 1800 N·m/rad, diperoleh ω_n = √(1800 × 0,42/0,036) = √21000 ≈ 144,91 rad/s dan f_n ≈ 23,07 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia mengabaikan kelenturan poros terdistribusi, redaman, dan perubahan kekakuan kopling; hasilnya merupakan penyaringan awal, bukan persetujuan desain final.</p>
+  <h4>Keterkaitan</h4><p>Frekuensi yang lolos kriteria pemisahan tetap perlu diperiksa terhadap mode gagal kopling dan batas torsi katalog.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap faktor keamanan terhadap resonansi sama dengan faktor keamanan kekuatan material dapat menghasilkan keputusan yang keliru.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor bolak-balik, pulsasi torsi dapat membebani elemen elastomer berulang kali meskipun torsi rata-rata tampak wajar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Pada akhir subbab, pembaca sanggup membedakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: deformasi permanen, pola kegagalan tipikal, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi yang memuat pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kerusakan yang dapat timbul ketika frekuensi sistem dan eksitasi berinteraksi dengan kemampuan kopling.</p>
+  <h4>Poin bahasan</h4><p>['Resonansi dapat menaikkan amplitudo sudut puntir dan torsi siklik.', 'Elastomer dapat mengalami pemanasan internal, retak lelah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode gagal adalah mekanisme kerusakan fisik yang membuat kopling atau transmisi tidak lagi memenuhi fungsi dan batas operasi yang dirancang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_n = √(k_t(J_1 + J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kompresor dengan J_1 = 0,40 kg·m², J_2 = 0,60 kg·m², dan k_t = 900 N·m/rad, ω_n = √(900 × 1,00/0,24) = √3750 ≈ 61,24 rad/s, sehingga f_n ≈ 9,75 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan frekuensi alami saja tidak memprediksi umur lelah atau temperatur; evaluasi tersebut memerlukan spektrum beban, redaman, dan data material atau katalog.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan mode gagal menjadi masukan untuk pemilihan kopling, batas torsi puncak, dan kebutuhan pemantauan kondisi.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan torsi rata-rata sebagai satu-satunya dasar pemilihan dapat mengabaikan torsi puncak dan siklus pembebanan kompresor.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 9</p>
   </details>
-
   <details>
   <summary><h3>C. Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kipas sentrifugal berkecepatan variabel, pemilihan kopling perlu memakai data kekakuan torsional yang sesuai dengan kecepatan, suhu, dan torsi kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Pada akhir subbab, pembaca sanggup membedakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, syarat pelumasan awal, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi yang memuat pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengubah informasi katalog pabrikan menjadi parameter yang dapat dipakai dalam evaluasi frekuensi torsional.</p>
+  <h4>Poin bahasan</h4><p>['Pastikan nilai kekakuan katalog bersifat statis atau dinamis dan periksa satuannya.', 'Cocokkan kapasitas torsi kontinu, torsi puncak, rentang putaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional katalog adalah hubungan torsi terhadap perubahan sudut puntir yang dinyatakan pabrikan untuk konfigurasi dan kondisi tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_n = √(k_t(J_1 + J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kipas dengan J_1 = 0,08 kg·m², J_2 = 0,20 kg·m², dan kekakuan dinamis katalog k_t = 2500 N·m/rad, ω_n = √(2500 × 0,28/0,016) = √43750 ≈ 209,17 rad/s, sehingga f_n ≈ 33,29 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Data katalog dapat berubah menurut frekuensi, amplitudo, temperatur, dan umur elemen; jangan mengekstrapolasi di luar kondisi yang dinyatakan pabrikan tanpa persetujuan teknis.</p>
+  <h4>Keterkaitan</h4><p>Hasil perhitungan dari katalog menjadi dasar pemeriksaan silang dan keputusan desain.</p>
+  <h4>Kesalahan umum</h4><p>Memakai kekakuan statis sebagai kekakuan dinamis tanpa memastikan kesetaraannya dapat menggeser prediksi frekuensi alami.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>D. Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak ekstruder, hitungan tangan untuk segmen poros dapat dibandingkan dengan model numerik agar kekakuan dan satuan tidak salah dimasukkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Pada akhir subbab, pembaca sanggup membedakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: data ukur lapangan, keputusan terima atau hitung ulang, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi diambil kasus yang memuat pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan, lalu pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memvalidasi kewajaran parameter kekakuan poros dan frekuensi torsional sebelum analisis yang lebih rinci.</p>
+  <h4>Poin bahasan</h4><p>['Hitung momen inersia polar poros bulat pejal dari diameter aktual.', 'Gunakan modulus geser dan panjang efektif sesuai material serta geometri.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah perbandingan independen untuk memastikan bahwa model dan hasil hitung berada pada kisaran yang konsisten secara fisik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1 + J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros ekstruder pejal memiliki d = 0,040 m, G = 80 × 10⁹ Pa, dan L = 0,80 m. I_p = π × 0,040⁴/32 ≈ 2,513 × 10⁻⁷ m⁴, sehingga k_t ≈ 80 × 10⁹ × 2,513 × 10⁻⁷/0,80 ≈ 25132,7 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Hitungan ini menganggap poros seragam dan elastis linear; perubahan diameter, sambungan.</p>
+  <h4>Keterkaitan</h4><p>Nilai hitung tangan menyediakan acuan untuk memeriksa input dan keluaran model rotor yang lebih lengkap.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan mengubah diameter dari milimeter ke meter dapat mengubah I_p secara besar karena diameter berpangkat empat.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>E. Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada bangku uji gearbox, kesalahan menentukan sisi acuan rasio transmisi dapat membuat inersia refleksi dan prediksi frekuensi menjadi tidak konsisten.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: arah beban terbalik, daftar periksa satu halaman, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kesalahan perakitan dan pemodelan sederhana yang mengubah respons torsional sistem transmisi.</p>
+  <h4>Poin bahasan</h4><p>['Nyatakan definisi rasio kecepatan sebelum memindahkan inersia antarsisi gearbox.', 'Periksa arah pemasangan elemen kopling dan keselarasan poros sesuai petunjuk pabrikan.', 'Catat torsi puncak saat start, perubahan beban, dan pengereman, bukan hanya torsi nominal.', 'Pastikan kekakuan yang dipakai cocok dengan konfigurasi kopling yang benar-benar terpasang.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Inersia refleksi adalah inersia pada sisi acuan yang secara dinamis mewakili inersia pada sisi lain transmisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n² J', 'ω_n = √(k_t(J_1 + J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gearbox bangku uji, definisikan n = ω_out/ω_in = 0,25 dan inersia beban keluaran J = 4,00 kg·m². Inersia yang direfleksikan ke sisi masukan adalah J_eq = 0,25² × 4,00 = 0,25 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Rumus refleksi mengasumsikan transmisi ideal dan rasio tetap; kelenturan gigi, kelonggaran.</p>
+  <h4>Keterkaitan</h4><p>Ketepatan rasio dan inersia refleksi diperlukan sebelum membandingkan frekuensi hasil hitung dengan pengukuran bangku uji.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kebalikan rasio tanpa mengubah definisi n dapat menghasilkan nilai inersia refleksi yang salah.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>F. Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada genset diesel, keputusan akhir tentang kopling harus mempertimbangkan harmonik pembakaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Pada akhir subbab, pembaca sanggup membedakan pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: syarat pembatal keputusan, kemudahan pasang dan ganti, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi untuk dipakai pada bab berikutnya, "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum dasar teknis untuk menerima, mengubah, atau menolak konfigurasi kopling yang diusulkan.</p>
+  <h4>Poin bahasan</h4><p>['Tinjau hasil frekuensi alami bersama spektrum eksitasi mesin penggerak dan beban.', 'Pastikan kekakuan, kapasitas torsi, redaman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah persetujuan konfigurasi berdasarkan pemeriksaan dinamis, kekuatan, kondisi operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_n = √(k_t(J_1 + J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk genset diesel dengan J_1 = 1,20 kg·m², J_2 = 0,80 kg·m², dan k_t = 3200 N·m/rad, ω_n = √(3200 × 2,00/0,96) = √6666,67 ≈ 81,65 rad/s dan f_n ≈ 13,00 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Contoh dua inersia belum mencakup fleksibilitas poros engkol, variasi pembakaran antarsilinder.</p>
+  <h4>Keterkaitan</h4><p>Keputusan yang terdokumentasi menghubungkan hasil perhitungan, data katalog, batas operasi.</p>
+  <h4>Kesalahan umum</h4><p>Menyetujui komponen hanya karena frekuensi alami berada di luar satu titik putaran dapat mengabaikan lintasan percepatan dan harmonik lain.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan; Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan; Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan; Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas model terpusat jeffcott untuk kecepatan kritis lateral poros bantalan secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rotor kipas sentrifugal dengan cakram tipis di tengah bentang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, keputusan terima atau hitung ulang, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan diambil kasus yang memuat model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Ke depan, hasilnya diteruskan ke "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan frekuensi kritis lateral dari hitungan tangan konsisten dengan model massa-terpusat dan poros lentur sederhana.</p>
+  <h4>Poin bahasan</h4><p>['Model menganggap massa rotor terkumpul pada satu cakram dan poros memberikan kekakuan lateral.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan kritis lateral adalah kecepatan putar saat frekuensi eksitasi sinkron satu kali putaran berimpit dengan frekuensi alami lateral rotor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k/m); f_n = ω_n/(2π); n_cr = 60f_n</p>
+  <h4>Contoh &amp; latihan</h4><p>Kipas memiliki kekakuan lateral ekuivalen k = 4,00 × 10⁶ N/m dan massa cakram m = 25,0 kg. Maka ω_cr = √(4,00 × 10⁶/25,0) = 400 rad/s, f_n = 400/(2π) ≈ 63,66 Hz, dan n_cr ≈ 3 820 r/min.</p>
+  <h4>Batas Cakupan</h4><p>Hasil ini mengabaikan massa poros, redaman, ketidakisotropian bantalan, efek giroskopik.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan ini menjadi acuan awal sebelum memakai model rotor yang memiliki beberapa cakram atau bentang poros bertingkat.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap 400 rad/s sebagai 400 r/min; konversi yang benar menggunakan 2π rad per putaran dan 60 s per menit.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada unit pompa proses yang baru selesai disejajarkan, pembacaan getaran tinggi di dekat putaran kerja dapat keliru dianggap sebagai bukti tunggal bahwa rotor tepat berada pada kecepatan kritis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: daftar periksa satu halaman, baris tabel bergeser, koreksi setempat yang sah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan kesalahan penerapan model dari gejala lapangan yang memerlukan pemeriksaan tambahan.</p>
+  <h4>Poin bahasan</h4><p>['Model Jeffcott adalah pendekatan analitis, bukan pengganti pengukuran respons saat rotor beroperasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan terjadi saat asumsi model ideal dipakai tanpa memastikan bahwa batas, kekakuan, massa, dan kondisi bantalan mesin nyata cukup sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k/m); f_n = ω_n/(2π)</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pompa dengan k ekuivalen 9,00 × 10⁶ N/m dan massa rotor 36,0 kg, perkiraan ω_cr = √(9,00 × 10⁶/36,0) = 500 rad/s dan f_n ≈ 79,58 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Model satu derajat kebebasan tidak dapat mengidentifikasi sendiri kelonggaran, misalignment, rub.</p>
+  <h4>Keterkaitan</h4><p>Jika prediksi dan pengukuran berbeda, evaluasi kondisi bantalan, kekakuan penumpu.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur diameter poros di lokasi yang salah, memakai massa rotor tanpa cakram atau kopling yang relevan.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 / API 684</p>
   </details>
-
   <details>
   <summary><h3>C. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Dalam pemilihan rotor blower berkecepatan tinggi, keputusan desain harus membandingkan kecepatan operasi, rentang transien, dan ketidakpastian kekakuan penumpu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Pada akhir subbab, pembaca sanggup membedakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: margin keamanan terpilih, angka terpilih untuk gambar kerja, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun alasan teknis untuk menerima, mengubah, atau menolak rancangan berdasarkan estimasi kecepatan kritis.</p>
+  <h4>Poin bahasan</h4><p>['Tetapkan kecepatan operasi kontinu dan rentang percepatan saat start serta coast-down.', 'Uji sensitivitas hasil terhadap perubahan massa dan kekakuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah pilihan rancangan yang didukung oleh estimasi dinamis, batas operasi, dan verifikasi terhadap kondisi mesin yang sebenarnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k/m); f_n = ω_n/(2π)</p>
+  <h4>Contoh &amp; latihan</h4><p>Blower rancangan memiliki k = 6,40 × 10⁶ N/m dan m = 40,0 kg. Perkiraan ω_cr = √(6,40 × 10⁶/40,0) ≈ 400 rad/s, sehingga f_n ≈ 63,66 Hz atau n_cr ≈ 3 820 r/min.</p>
+  <h4>Batas Cakupan</h4><p>Tidak ada satu margin universal yang dapat ditetapkan dari model Jeffcott saja; persyaratan proyek dan standar yang berlaku perlu diperiksa.</p>
+  <h4>Keterkaitan</h4><p>Keputusan menerima rancangan perlu diikuti verifikasi respons tak seimbang dan evaluasi kecepatan kritis pada konfigurasi penumpu aktual.</p>
+  <h4>Kesalahan umum</h4><p>Memilih diameter poros hanya untuk menaikkan kecepatan kritis tanpa menilai tegangan, defleksi, umur bantalan.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>D. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada lembar perhitungan rotor mesin uji, simbol yang konsisten mencegah massa dalam kilogram tertukar dengan momen inersia dalam kg·m².</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), putaran poros (rpm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan diambil kasus yang memuat model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, lalu model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan notasi dan satuan SI untuk parameter model lateral Jeffcott.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan m untuk massa terpusat dalam kg.', 'Gunakan k untuk kekakuan lateral dalam N/m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi adalah penamaan besaran fisik yang disertai satuan agar persamaan dan hasil perhitungan dapat ditafsirkan secara konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k/m); f_n = ω_n/(2π); n_cr = 60f_n</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rotor mesin uji, m = 12 kg dan k = 1,08 × 10⁶ N/m memberi ω_cr = √(1,08 × 10⁶/12) = 300 rad/s. Frekuensinya f_n = 300/(2π) ≈ 47,75 Hz, setara dengan n_cr ≈ 2 865 r/min.</p>
+  <h4>Batas Cakupan</h4><p>Radian secara dimensional tidak berdimensi, tetapi tetap dicantumkan pada rad/s untuk membedakan frekuensi sudut dari frekuensi dalam siklus per detik.</p>
+  <h4>Keterkaitan</h4><p>Notasi ini melengkapi simbol torsional seperti k_t dan J, yang tidak boleh disamakan dengan kekakuan lateral k dan massa m.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan momen inersia polar sebagai massa translasi tanpa transformasi model adalah kesalahan dimensi dan fisik.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
   <details>
   <summary><h3>E. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Untuk rotor penggerak konveyor dengan cakram di tengah bentang, persamaan kerja menjelaskan hubungan antara gaya pemulih poros dan gerak lateral massa rotor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Pada akhir subbab, pembaca sanggup membedakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, kondisi tumpuan ujung, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan persamaan dasar serta kondisi yang membuatnya layak dipakai sebagai pendekatan.</p>
+  <h4>Poin bahasan</h4><p>['Persamaan lateral tanpa redaman dan gaya luar adalah mẍ + kx = 0.', 'Frekuensi alami sudut sistem adalah ω_n = √(k/m).</p>
+  <h4>Definisi &amp; notasi</h4><p>Model Jeffcott terpusat merepresentasikan rotor sebagai massa cakram pada poros lentur dengan kekakuan lateral ekuivalen dan penumpu ideal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>mẍ + kx = 0; ω_n = √(k/m); f_n = ω_n/(2π)</p>
+  <h4>Contoh &amp; latihan</h4><p>Rotor konveyor bermassa terpusat 18,0 kg dengan kekakuan lateral ekuivalen 2,88 × 10⁶ N/m memiliki ω_n = √(2,88 × 10⁶/18,0) = 400 rad/s dan f_n ≈ 63,66 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan tersebut tidak mencakup redaman, gaya ketakseimbangan eksplisit, lentur terdistribusi.</p>
+  <h4>Keterkaitan</h4><p>Untuk memperkirakan respons di sekitar resonansi, tambahkan redaman dan gaya eksitasi; untuk rotor nyata.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan persamaan tanpa redaman untuk memprediksi amplitudo puncak aktual tidak tepat karena amplitudo resonansi bergantung pada redaman dan gaya eksitasi.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>F. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada desain poros penggerak mesin pengaduk, prosedur berurutan membantu menjaga ketertelusuran dari geometri poros hingga estimasi kecepatan kritis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memberikan alur hitung awal yang dapat diperiksa ulang sebelum analisis rotor terperinci.</p>
+  <h4>Poin bahasan</h4><p>['Tentukan massa rotor yang dimodelkan sebagai massa terpusat.', 'Tentukan kekakuan lateral ekuivalen poros dan penumpu untuk arah yang ditinjau.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prosedur hitung adalah urutan penetapan data, evaluasi persamaan, konversi satuan, dan pemeriksaan kewajaran hasil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k/m); f_n = ω_n/(2π); n_cr = 60f_n</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pengaduk dimodelkan dengan m = 32,0 kg dan k = 5,12 × 10⁶ N/m. Langkah hitung memberi ω_cr = √(5,12 × 10⁶/32,0) = 400 rad/s; f_n = 400/(2π) ≈ 63,66 Hz; n_cr ≈ 3 820 r/min.</p>
+  <h4>Batas Cakupan</h4><p>Ketelitian hasil bergantung pada mutu estimasi kekakuan ekuivalen dan kesesuaian massa terpusat dengan distribusi massa rotor.</p>
+  <h4>Keterkaitan</h4><p>Jika data geometri poros digunakan untuk membangun kekakuan, pastikan kondisi tumpuan dan lokasi cakram tercermin pada model lentur yang dipilih.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur N/mm dengan N/m tanpa konversi menghasilkan kesalahan skala besar pada kecepatan kritis.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>G. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada evaluasi grafik respons run-up turbin kecil, pembacaan sumbu frekuensi dan sumbu amplitudo perlu dipisahkan dari interpretasi puncak resonansi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Pada akhir subbab, pembaca sanggup membedakan model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: pembulatan ke arah aman, baris beban terdekat, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan yang memuat model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan untuk dipakai pada bab berikutnya, "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membaca tabel atau grafik standar secara tertib dan menghubungkan hasilnya dengan prediksi model terpusat.</p>
+  <h4>Poin bahasan</h4><p>['Periksa satuan sumbu, skala linear atau logaritmik, dan arah pengukuran.', 'Bedakan frekuensi dalam Hz dari kecepatan putar dalam r/min.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafik respons menunjukkan perubahan besaran getaran terhadap frekuensi atau kecepatan, sedangkan tabel standar merangkum data dan definisi pengukuran yang relevan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>f_n = ω_n/(2π); n = 60f</p>
+  <h4>Contoh &amp; latihan</h4><p>Grafik run-up turbin kecil menunjukkan puncak pada 50,0 Hz. Kecepatan sinkron yang bersesuaian adalah n = 60 × 50,0 = 3 000 r/min. Nilai ini dapat dibandingkan dengan prediksi model.</p>
+  <h4>Batas Cakupan</h4><p>Grafik yang resolusinya rendah, memakai penyaringan, atau berasal dari arah sensor berbeda dapat memberi lokasi puncak yang kurang presisi.</p>
+  <h4>Keterkaitan</h4><p>Gunakan tabel definisi besaran dan prosedur pengukuran standar untuk memastikan data pembanding berasal dari kondisi dan satuan yang sepadan.</p>
+  <h4>Kesalahan umum</h4><p>Membaca frekuensi 50 Hz sebagai 50 r/min mengabaikan konversi antara siklus per detik dan putaran per menit.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros; Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros; Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros; Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas pengaruh kekakuan bantalan terhadap kecepatan kritis lateral poros secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rotor pompa sentrifugal yang ditumpu dua bantalan, kekakuan lateral bantalan menentukan seberapa besar gaya radial diperlukan untuk menghasilkan simpangan tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: diameter nominal (mm), tegangan izin (MPa), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Ke depan, hasilnya diteruskan ke "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan kekakuan bantalan dari kekakuan poros dan mengenali satuan besaran yang digunakan dalam perhitungan kecepatan kritis lateral.</p>
+  <h4>Poin bahasan</h4><p>['Kekakuan lateral k menyatakan rasio gaya radial terhadap perpindahan lateral dan bersatuan N/m.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'k_b': 'Kekakuan radial bantalan, N/m.', 'k_eq': 'Kekakuan lateral ekuivalen yang terlihat oleh modus rotor, N/m.', 'M': 'Massa modal lateral, kg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_cr = √(k_eq/M)', 'f_cr = ω_cr/(2π)', 'N_cr = 60f_cr']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk rotor pompa dengan M = 18 kg dan k_eq = 1,8 × 10⁶ N/m, ω_cr = √(1,8 × 10⁶/18) = 316,23 rad/s, f_cr = 316,23/(2π) = 50,33 Hz, dan N_cr = 60 × 50,33 = 3.020 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Model satu derajat kebebasan ini menganggap kekakuan linear dan tidak membedakan kekakuan bantalan pada arah horizontal dan vertikal.</p>
+  <h4>Keterkaitan</h4><p>Besaran dan satuan ini menjadi dasar penyusunan persamaan pada subbab B serta pemeriksaan satuan pada setiap tahap analisis.</p>
+  <h4>Kesalahan umum</h4><p>Jangan memasukkan frekuensi dalam Hz ke rumus yang memerlukan rad/s tanpa mengalikan 2π.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor berporos pendek, bantalan dan poros dapat diperlakukan sebagai elemen elastis yang bersama-sama menentukan kekakuan efektif bagi gerak lateral.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, koefisien gesek permukaan kontak, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan persamaan pendekatan kecepatan kritis dan asumsi yang membatasi penerapannya pada model rotor sederhana.</p>
+  <h4>Poin bahasan</h4><p>['Untuk model massa dan pegas ekuivalen, frekuensi kritis meningkat ketika kekakuan efektif bertambah dan menurun ketika massa modal bertambah.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'k_s': 'Kekakuan lateral ekuivalen poros, N/m.', 'k_b': 'Kekakuan lateral bantalan pada arah yang dianalisis, N/m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_cr = √(k_eq/M)', 'f_cr = ω_cr/(2π)', '1/k_eq = 1/k_s + 1/k_b untuk elemen elastis seri']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk model kompresor dengan M = 24 kg dan k_eq = 2,4 × 10⁶ N/m, ω_cr = √(2,4 × 10⁶/24) = 316,23 rad/s dan f_cr = 316,23/(2π) = 50,33 Hz. Nilai ini berlaku bagi model satu modus dengan kekakuan ekuivalen yang telah ditentukan.</p>
+  <h4>Batas Cakupan</h4><p>Penggabungan seri hanya tepat bila elemen mengalami gaya yang sama dan simpangannya menjumlah pada lintasan yang dimodelkan; susunan bantalan nyata dapat memerlukan matriks kekakuan.</p>
+  <h4>Keterkaitan</h4><p>Asumsi persamaan ini menentukan apakah prosedur hitung sederhana pada subbab C layak digunakan atau perlu diganti dengan model rotor yang lebih lengkap.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kekakuan bantalan sebagai satu-satunya kekakuan sistem dapat menghasilkan prediksi keliru bila kelenturan poros atau rumah bantalan berarti.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>C. Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Untuk kipas industri dengan rotor kaku dan dua bantalan, perhitungan awal dapat dilakukan dengan massa modal dan kekakuan lateral ekuivalen yang mewakili modus pertama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemeriksaan satuan tiap langkah, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros diambil kasus yang memuat pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah, lalu pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan urutan perhitungan yang dapat ditelusuri dari data masukan hingga kecepatan kritis dalam rpm.</p>
+  <h4>Poin bahasan</h4><p>['Tentukan massa modal rotor dan kekakuan lateral efektif pada kondisi kerja yang relevan.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'M': 'Massa modal kipas yang digunakan dalam pendekatan satu modus, kg.', 'k_eq': 'Kekakuan lateral ekuivalen sistem poros dan bantalan, N/m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_cr = √(k_eq/M)', 'f_cr = ω_cr/(2π)', 'N_cr = 60f_cr']</p>
+  <h4>Contoh &amp; latihan</h4><p>Langkah 1: gunakan M = 12 kg dan k_eq = 1,2 × 10⁶ N/m. Langkah 2: ω_cr = √(1,2 × 10⁶/12) = √100.000 = 316,23 rad/s. Langkah 3: f_cr = 316,23/(2π) = 50,33 Hz. Langkah 4: N_cr = 60 × 50,33 = 3.020 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Hasil merupakan estimasi awal dan tidak memasukkan giroskopik, perubahan kekakuan terhadap kecepatan.</p>
+  <h4>Keterkaitan</h4><p>Nilai hasil hitung dapat dibandingkan dengan data pabrikan atau kurva pada subbab D sebelum dipakai untuk pemeriksaan batas operasi.</p>
+  <h4>Kesalahan umum</h4><p>Jangan membulatkan ω_cr terlalu dini karena pembulatan berulang dapat menggeser nilai frekuensi dan rpm yang dilaporkan.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>D. Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada turbin kecil, tabel pabrikan dapat memberikan kekakuan bantalan menurut beban dan kecepatan; angka dari kurva harus dibaca pada kondisi operasi yang sesuai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, satuan kepala kolom, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros yang memuat pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara memilih data kekakuan dari tabel atau grafik serta menilai konsistensinya dengan perhitungan frekuensi kritis.</p>
+  <h4>Poin bahasan</h4><p>['Periksa judul tabel, arah kekakuan, satuan, temperatur, beban, dan kecepatan yang menjadi dasar data.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'k_b': 'Kekakuan radial bantalan yang dibaca dari tabel atau kurva, N/m.', 'M': 'Massa modal untuk kondisi rotor yang sama dengan analisis, kg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_cr = √(k_eq/M)', 'f_cr = ω_cr/(2π)', 'Interpolasi linear: y = y₁ + [(x − x₁)/(x₂ − x₁)](y₂ − y₁)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Kurva pabrikan untuk turbin tertentu menunjukkan k_eq = 1,0 × 10⁶ N/m pada kondisi yang dipilih, sedangkan massa modalnya M = 16 kg. Estimasi frekuensi sudutnya ω_cr = √(1,0 × 10⁶/16) = 250 rad/s, sehingga f_cr = 250/(2π) = 39,79 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Interpolasi linear dapat kurang akurat bila karakteristik bantalan berubah tajam terhadap kecepatan, beban, temperatur.</p>
+  <h4>Keterkaitan</h4><p>Data tabel yang telah diverifikasi menyediakan masukan k_eq untuk perhitungan subbab C dan menjadi dasar pemeriksaan margin pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil angka kekakuan tanpa memeriksa satuan atau arah radial dapat menyebabkan hasil frekuensi kritis yang tidak mewakili kondisi mesin.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>E. Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada blower proses yang beroperasi dekat rentang putaran tinggi, keputusan batas aman harus mempertimbangkan jarak antara kecepatan operasi dan kecepatan kritis, bukan hanya nilai frekuensi alami.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: margin terhadap beban puncak, syarat diterima atau ditolak, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros diambil kasus yang memuat pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman, lalu pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros untuk dipakai pada bab berikutnya, "Diagram Campbell Tingkat Pengantar untuk Poros Berputar". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai pemisahan kecepatan operasi dari kecepatan kritis serta menjelaskan penggunaan faktor keamanan secara kontekstual.</p>
+  <h4>Poin bahasan</h4><p>['Hitung rasio pemisahan kecepatan sebagai perbandingan kecepatan kritis terhadap kecepatan operasi maksimum yang ditinjau.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'N_cr': 'Kecepatan kritis lateral, rpm.', 'N_op': 'Kecepatan operasi yang digunakan sebagai pembanding, rpm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['SF = N_cr/N_op', 'ω_cr = √(k_eq/M)', 'N_cr = 60ω_cr/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk blower dengan M = 20 kg dan k_eq = 1,9739 × 10⁶ N/m, ω_cr = √(1,9739 × 10⁶/20) = 314,16 rad/s, sehingga N_cr = 60 × 314,16/(2π) = 3.000 rpm. Jika N_op = 2.400 rpm, SF = 3.000/2.400 = 1,25.</p>
+  <h4>Batas Cakupan</h4><p>Nilai SF = 1,25 pada contoh adalah hasil rasio, bukan batas penerimaan universal.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan ini memakai frekuensi kritis dari perhitungan atau data yang telah diverifikasi pada subbab C dan D.</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan mesin aman hanya karena SF melebihi suatu angka umum mengabaikan toleransi kekakuan, perubahan kondisi bantalan.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Diagram Campbell Tingkat Pengantar untuk Poros Berputar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui diagram Campbell Tingkat Pengantar untuk Poros Berputar; Diagram Campbell Tingkat Pengantar untuk Poros Berputar; Diagram Campbell Tingkat Pengantar untuk Poros Berputar; Diagram Campbell Tingkat Pengantar untuk Poros Berputar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas diagram campbell tingkat pengantar untuk poros berputar secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak konveyor dengan motor dan drum bermassa inersia berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian diagram Campbell Tingkat Pengantar untuk Poros Berputar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, kurva faktor koreksi, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Campbell Tingkat Pengantar untuk Poros Berputar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Campbell Tingkat Pengantar untuk Poros Berputar diambil kasus yang memuat diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel, lalu diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian diagram Campbell Tingkat Pengantar untuk Poros Berputar. Ke depan, hasilnya diteruskan ke "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Campbell Tingkat Pengantar untuk Poros Berputar dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membaca sumbu, garis frekuensi alami, dan garis harmonik agar titik potong yang berpotensi menimbulkan resonansi dapat dikenali.</p>
+  <h4>Poin bahasan</h4><p>['Sumbu horizontal biasanya menyatakan kecepatan putar, sedangkan sumbu vertikal menyatakan frekuensi dalam Hz atau rad/s.</p>
+  <h4>Definisi &amp; notasi</h4><p>['Diagram Campbell adalah grafik yang membandingkan frekuensi alami sistem dengan frekuensi eksitasi sebagai fungsi kecepatan putar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Iₚ = πd⁴/32', 'kₜ = G·Iₚ/L', 'ωₙ = √(kₜ(J₁+J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan G = 80 GPa, d = 0,020 m, L = 0,80 m, J₁ = 0,080 kg·m², dan J₂ = 0,020 kg·m², Iₚ = π(0,020)⁴/32 = 1,5708 × 10⁻⁸ m⁴ dan kₜ = 80 × 10⁹ × 1,5708 × 10⁻⁸/0,80 = 1570,8 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia mengabaikan kelenturan kopling, redaman, serta distribusi massa dan kekakuan sepanjang poros; hasilnya merupakan pemeriksaan awal, bukan pengganti analisis sistem lengkap.</p>
+  <h4>Keterkaitan</h4><p>Pembacaan titik potong menjadi dasar untuk menilai jarak operasi terhadap resonansi dan menentukan kebutuhan pemeriksaan respons dinamis.</p>
+  <h4>Kesalahan umum</h4><p>['Mencampur satuan Hz dengan rad/s saat menggambar garis frekuensi.', 'Menganggap semua titik potong pasti menghasilkan amplitudo besar tanpa meninjau redaman dan besarnya eksitasi.']</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 7</p>
   </details>
-
   <details>
   <summary><h3>B. Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada pompa sentrifugal yang beroperasi pada rentang putaran lebar, batas aman perlu diperiksa terhadap seluruh rentang kecepatan, termasuk saat akselerasi dan deselerasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian diagram Campbell Tingkat Pengantar untuk Poros Berputar. Pada akhir subbab, pembaca sanggup membedakan diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Campbell Tingkat Pengantar untuk Poros Berputar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: margin terhadap beban puncak, faktor keamanan akibat gagal, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Campbell Tingkat Pengantar untuk Poros Berputar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Campbell Tingkat Pengantar untuk Poros Berputar yang memuat diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan jarak antara frekuensi eksitasi dan frekuensi alami sebagai dasar penyaringan risiko resonansi.</p>
+  <h4>Poin bahasan</h4><p>['Tentukan rentang kecepatan kontinu, kecepatan transien, dan harmonik yang relevan sebelum menilai jarak frekuensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>['Faktor pemisahan adalah ukuran relatif jarak antara frekuensi alami dan frekuensi eksitasi yang ditinjau.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Faktor pemisahan = |fₙ − fₑ|/fₙ', 'fₑ = N/60 untuk eksitasi 1×, dengan N dalam rpm']</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah pompa memiliki frekuensi alami terukur 48 Hz dan kecepatan operasi kontinu 1800 rpm. Eksitasi 1× adalah 1800/60 = 30 Hz. Dengan definisi faktor pemisahan = |fₙ − fₑ|/fₙ, nilainya adalah |48−30|/48 = 0,375 atau 37,5%.</p>
+  <h4>Batas Cakupan</h4><p>Faktor pemisahan tidak menggambarkan amplitudo getaran, tegangan siklik, atau pengaruh redaman.</p>
+  <h4>Keterkaitan</h4><p>Hasil pembacaan diagram Campbell pada subbab A dapat dipakai untuk memilih pasangan frekuensi alami dan frekuensi eksitasi yang perlu dievaluasi jaraknya.</p>
+  <h4>Kesalahan umum</h4><p>['Menyebut suatu persentase sebagai batas aman universal tanpa merujuk kriteria kontrak atau standar yang berlaku.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>C. Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rangkaian mesin diesel dan alternator, torsi periodik dapat memicu tegangan puntir berulang pada bagian poros yang memiliki konsentrasi tegangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian diagram Campbell Tingkat Pengantar untuk Poros Berputar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: retak permukaan, retak permukaan, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Campbell Tingkat Pengantar untuk Poros Berputar yang memuat diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan perpotongan frekuensi pada diagram dengan mekanisme kerusakan yang perlu dicegah.</p>
+  <h4>Poin bahasan</h4><p>['Resonansi torsional dapat meningkatkan amplitudo sudut puntir dan tegangan siklik.', 'Kelelahan dapat bermula pada alur pasak, perubahan diameter.</p>
+  <h4>Definisi &amp; notasi</h4><p>['Kelelahan torsional adalah kerusakan akibat tegangan geser berulang yang dapat berkembang menjadi retak dan patah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['τ = T·r/Iₚ', 'Iₚ = πd⁴/32', 'kₜ = G·Iₚ/L']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros padat berdiameter 0,040 m yang menerima torsi bolak-balik 500 N·m, r = 0,020 m dan Iₚ = π(0,040)⁴/32 = 2,5133 × 10⁻⁷ m⁴. Tegangan geser nominal adalah τ = 500×0,020/(2,5133×10⁻⁷) = 39,8 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan tegangan nominal tidak memprediksi umur lelah tanpa riwayat beban, sifat material, kondisi permukaan.</p>
+  <h4>Keterkaitan</h4><p>Titik potong pada diagram menunjukkan kondisi frekuensi yang perlu diprioritaskan dalam evaluasi tegangan, inspeksi.</p>
+  <h4>Kesalahan umum</h4><p>['Menyimpulkan poros aman hanya karena tegangan rata-rata berada di bawah kekuatan luluh.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>D. Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kotak roda gigi pengangkat, pilihan kopling dan rasio transmisi mengubah inersia yang terlihat dari sisi motor sehingga perlu dievaluasi bersama karakteristik kekakuan komponen katalog.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian diagram Campbell Tingkat Pengantar untuk Poros Berputar. Pada akhir subbab, pembaca sanggup membedakan diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Campbell Tingkat Pengantar untuk Poros Berputar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: kapasitas beban dinamis, kelas toleransi komponen, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Campbell Tingkat Pengantar untuk Poros Berputar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan data inersia dan kekakuan pabrikan secara konsisten untuk memperkirakan perubahan frekuensi alami sistem.</p>
+  <h4>Poin bahasan</h4><p>['Periksa apakah inersia katalog dinyatakan pada sisi masukan atau keluaran komponen.', 'Pastikan kekakuan torsional berlaku untuk arah beban, suhu.</p>
+  <h4>Definisi &amp; notasi</h4><p>['Inersia ekuivalen adalah inersia komponen yang dirujuk ke poros tertentu melalui rasio transmisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n²J', 'ωₙ = √(kₜ(J₁+J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Katalog roda gigi mencantumkan inersia keluaran J = 0,012 kg·m² dan rasio kecepatan n = 3 antara sisi keluaran dan sisi motor. Inersia yang dirujuk ke sisi motor adalah J_eq = 3²×0,012 = 0,108 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Rumus inersia ekuivalen mengasumsikan rasio transmisi ideal dan tidak mencakup kelenturan gigi, kelonggaran, redaman.</p>
+  <h4>Keterkaitan</h4><p>Frekuensi alami hasil estimasi dapat ditempatkan pada diagram Campbell untuk menilai apakah komponen yang dipilih mendekatkan sistem ke garis eksitasi operasi.</p>
+  <h4>Kesalahan umum</h4><p>['Merujuk inersia katalog ke poros yang keliru atau menerapkan kuadrat rasio dengan arah transformasi yang salah.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>E. Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rotor pengaduk berporos panjang, estimasi hitungan tangan berguna untuk memeriksa apakah hasil perangkat lunak berada pada orde besaran yang masuk akal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian diagram Campbell Tingkat Pengantar untuk Poros Berputar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: pembanding dua kriteria, toleransi selisih persen, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Campbell Tingkat Pengantar untuk Poros Berputar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam diagram Campbell Tingkat Pengantar untuk Poros Berputar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membangun pemeriksaan independen sederhana atas kekakuan puntir poros dan frekuensi alami torsional.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan geometri aktual pada bagian poros yang benar-benar memikul puntiran.', 'Periksa dimensi, satuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>['Pemeriksaan silang adalah perbandingan hasil dari pendekatan yang berbeda untuk menemukan kesalahan input atau asumsi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Iₚ = πd⁴/32', 'kₜ = G·Iₚ/L', 'ωₙ = √(kₜ(J₁+J₂)/(J₁J₂))', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan G = 80 GPa, d = 0,030 m, dan L = 1,20 m, Iₚ = π(0,030)⁴/32 = 7,9522 × 10⁻⁸ m⁴, sehingga kₜ = 80 × 10⁹×7,9522 × 10⁻⁸/1,20 = 5301,5 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Hitungan tangan ini menganggap poros bulat pejal, seragam, elastis, dan terwakili oleh dua inersia; hasilnya tidak menggantikan model bersegmen untuk sistem kompleks.</p>
+  <h4>Keterkaitan</h4><p>Nilai frekuensi hasil pemeriksaan silang dapat dibandingkan dengan lokasi mode pada diagram Campbell dan hasil perangkat lunak.</p>
+  <h4>Kesalahan umum</h4><p>['Memasukkan diameter dalam milimeter ke rumus SI tanpa konversi ke meter.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 9</p>
   </details>
-
   <details>
   <summary><h3>F. Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada bengkel servis kipas industri, ketidakseimbangan rotor dapat memunculkan getaran yang kemudian keliru dianggap sebagai resonansi torsional hanya karena nilainya meningkat pada putaran tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian diagram Campbell Tingkat Pengantar untuk Poros Berputar. Pada akhir subbab, pembaca sanggup membedakan diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Campbell Tingkat Pengantar untuk Poros Berputar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk diagram Campbell Tingkat Pengantar untuk Poros Berputar</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: satuan tertukar, jejak kesalahan pada angka lain, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada diagram Campbell Tingkat Pengantar untuk Poros Berputar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Campbell Tingkat Pengantar untuk Poros Berputar hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram Campbell Tingkat Pengantar untuk Poros Berputar untuk dipakai pada bab berikutnya, "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagram Campbell Tingkat Pengantar untuk Poros Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam diagram Campbell Tingkat Pengantar untuk Poros Berputar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan pemeriksaan diagram Campbell dari pengamatan bengkel yang belum mengidentifikasi arah dan jenis getaran.</p>
+  <h4>Poin bahasan</h4><p>['Catat kecepatan aktual, lokasi sensor, arah pengukuran, dan kondisi beban saat mengambil data.</p>
+  <h4>Definisi &amp; notasi</h4><p>['Kecepatan kritis lateral adalah kondisi ketika frekuensi eksitasi berdekatan dengan frekuensi alami lentur rotor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_cr = √(k/m)', 'fₙ = ωₙ/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebagai pemeriksaan lateral sederhana untuk rotor kipas, misalkan kekakuan tumpuan efektif k = 2,0 × 10⁶ N/m dan massa efektif m = 50 kg. Maka ω_cr = √(2,0 × 10⁶/50) = √40000 = 200 rad/s dan fₙ = 200/(2π) = 31,8 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Model massa dan pegas tunggal tidak mewakili seluruh dinamika rotor, tumpuan, fondasi.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan jenis getaran mencegah salah tafsir saat hasil pengukuran lapangan dibandingkan dengan garis pada diagram Campbell.</p>
+  <h4>Kesalahan umum</h4><p>['Menganggap setiap kenaikan getaran radial sebagai bukti resonansi torsional.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding; Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding; Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding; Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas pemeriksaan awal kecepatan kritis dengan aturan praktis buku 04 sebagai pembanding secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak pompa sentrifugal, angka kecepatan maksimum pada katalog kopling tidak otomatis menjamin bahwa frekuensi alami torsional poros berada di luar rentang operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: alasan kandidat gugur, alasan kandidat gugur, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Ke depan, hasilnya diteruskan ke "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menilai data katalog komponen sebagai masukan untuk pemeriksaan awal, bukan sebagai pengganti analisis torsional sistem lengkap.</p>
+  <h4>Poin bahasan</h4><p>['Catat kekakuan torsional kopling, momen inersia tiap komponen, rentang putaran, dan konfigurasi pemasangan sebagaimana dinyatakan pabrikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan kritis torsional adalah putaran ketika salah satu orde eksitasi torsi berdekatan dengan frekuensi alami torsional sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk penyaringan awal kopling pompa, ambil G = 80 × 10⁹ Pa, d = 0,020 m, L = 0,50 m, J_1 = 0,020 kg·m², dan J_2 = 0,080 kg·m². I_p = π(0,020)⁴/32 = 1,571 × 10⁻⁸ m⁴, sehingga k_t = 80 × 10⁹ × 1,571 × 10⁻⁸/0,50 ≈ 2,513 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan menyederhanakan kopling dan poros menjadi satu kekakuan tanpa redaman serta menganggap kedua inersia terkonsentrasi. Data katalog yang tidak menyatakan kekakuan dinamis perlu dikonfirmasi kepada pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Gunakan hasil sebagai penyaringan sebelum analisis model berderajat kebebasan lebih banyak dan sebelum menetapkan margin terhadap orde eksitasi pompa.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memakai batas putaran mekanis kopling sebagai bukti bahwa resonansi torsional tidak mungkin terjadi.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kipas sentrifugal dengan motor induksi, pemeriksaan silang perlu memisahkan estimasi lentur poros dari hitungan torsional agar dua jenis resonansi tidak tertukar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, data ukur lapangan, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding yang memuat pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menguji kewajaran hasil aturan praktis dengan model hitungan tangan sederhana dan memperjelas batas makna tiap hasil.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan model massa-pegas untuk estimasi lateral hanya jika kekakuan ekuivalen dan massa efektif dapat dibenarkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah perbandingan dua pendekatan yang didasarkan pada model fisik dan asumsi yang dinyatakan, bukan sekadar pencocokan dua angka.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_cr = √(k/m)', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebagai estimasi lateral sederhana kipas, misalkan kekakuan ekuivalen k = 2,0 × 10⁶ N/m dan massa efektif m = 50 kg. Diperoleh ω_cr = √(2,0 × 10⁶/50) = 200 rad/s, f_n = 200/(2π) ≈ 31,83 Hz, atau sekitar 1.</p>
+  <h4>Batas Cakupan</h4><p>Model massa-pegas tunggal mengabaikan bentuk modus, kelenturan bantalan, redaman, dan distribusi massa.</p>
+  <h4>Keterkaitan</h4><p>Jika aturan praktis Buku 04 memberikan indikasi berbeda, telusuri lebih dulu apakah aturan itu membahas mode lateral atau torsional serta apakah kondisi tumpuannya sebanding.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur ω_cr lateral dengan ω_n torsional menghasilkan pemeriksaan silang yang tidak bermakna meskipun keduanya memiliki satuan rad/s.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>C. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin penggiling dengan sabuk, perubahan tegangan sabuk dan pemasangan puli dapat mengubah kondisi dinamis sekaligus menyamarkan gejala getaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, koreksi setempat yang sah, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding yang memuat pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kekeliruan lapangan yang membuat hasil pemeriksaan awal tidak mewakili konfigurasi mesin yang benar-benar beroperasi.</p>
+  <h4>Poin bahasan</h4><p>['Verifikasi putaran aktual dengan takometer, bukan hanya mengandalkan nilai pada pelat nama motor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan adalah penggunaan data, model, atau aturan praktis yang tidak sesuai dengan keadaan mesin aktual.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['k_t = G·I_p/L', 'I_p = πd⁴/32']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada penggiling, teknisi dapat keliru memakai panjang poros total sebagai L meskipun bagian yang mengalami puntiran hanya bentang di antara puli dan sambungan.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan bengkel tidak menggantikan pengukuran bentuk modus atau analisis ketika mesin memiliki beberapa poros, puli.</p>
+  <h4>Keterkaitan</h4><p>Hasil inspeksi fisik menjadi dasar pembaruan parameter model sebelum hitungan aturan praktis dibandingkan dengan pengukuran getaran.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah tegangan sabuk untuk meredakan getaran tanpa mengidentifikasi sumbernya dapat menambah beban bantalan dan menghasilkan kondisi uji yang tidak konsisten.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>D. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor resiprokal, keputusan desain perlu memperhitungkan pulsa torsi, orde operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: alasan kandidat gugur, alasan kandidat gugur, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding yang memuat pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan keputusan desain berdasarkan risiko resonansi dan mutu data, bukan semata-mata karena hasil hitungan awal tampak jauh dari putaran nominal.</p>
+  <h4>Poin bahasan</h4><p>['Pertahankan desain bila pemisahan frekuensi memadai untuk seluruh rentang operasi dan ketidakpastian parameter telah dinilai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah pemilihan konfigurasi yang dapat diterima setelah frekuensi alami, eksitasi, ketidakpastian, batas komponen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kompresor resiprokal, hasil hitungan awal yang menunjukkan frekuensi alami berdekatan dengan salah satu orde pulsa torsi tidak cukup untuk menyetujui desain, sekalipun putaran nominal berada di bawah angka itu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak ada satu margin pemisahan universal yang berlaku untuk semua mesin.</p>
+  <h4>Keterkaitan</h4><p>Aturan praktis Buku 04 berperan sebagai pembanding awal; persetujuan akhir tetap perlu ditopang pemeriksaan yang sesuai dengan tingkat risiko mesin.</p>
+  <h4>Kesalahan umum</h4><p>Menyetujui desain hanya karena satu frekuensi alami berada di luar putaran nominal mengabaikan rentang operasi, harmonik.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>E. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada poros pengaduk tangki, pencatatan notasi yang konsisten mencegah kekakuan torsi tertukar dengan kekakuan translasi saat data desain dipindahkan antarlembar kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), gaya tangensial (N), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan makna simbol dan satuan yang diperlukan untuk membaca hasil pemeriksaan awal secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan k_t untuk kekakuan torsional dalam N·m/rad dan k untuk kekakuan translasi dalam N/m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi adalah simbol ringkas untuk besaran fisik, sedangkan satuan menyatakan dimensi pengukurannya; keduanya harus cocok dengan persamaan yang digunakan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = 2πf_n']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros pengaduk, d menyatakan diameter dalam m, L panjang efektif dalam m, G modulus geser dalam Pa atau N/m², dan I_p momen inersia polar penampang dalam m⁴.</p>
+  <h4>Batas Cakupan</h4><p>Simbol dapat berbeda antarstandar atau perangkat lunak; definisi lokal harus diperiksa sebelum menggabungkan tabel.</p>
+  <h4>Keterkaitan</h4><p>Konsistensi notasi menjadi prasyarat untuk memeriksa persamaan kerja serta menelusuri kesalahan satuan pada hitungan tangan.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan I_p seolah-olah sama dengan J adalah kekeliruan dimensi dan fisika: I_p menggambarkan geometri penampang.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
   <details>
   <summary><h3>F. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada reduktor mesin ekstrusi, persamaan kerja harus mengikuti arah refleksi inersia dan definisi rasio transmisi yang dipakai dalam model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: sifat material pada suhu kerja, kondisi tumpuan ujung, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan persamaan dasar dan asumsi yang membuat penyaringan kecepatan kritis dapat digunakan secara bertanggung jawab.</p>
+  <h4>Poin bahasan</h4><p>['Model dua inersia menganggap poros penghubung memiliki kekakuan torsional terkonsentrasi dan kedua inersia terhubung melalui elemen elastis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan kerja adalah hubungan matematis yang dipakai untuk menghitung frekuensi alami dari kekakuan dan inersia.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['k_t = G·I_p/L', 'I_p = πd⁴/32', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'J_eq = n²J', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada reduktor, jika rasio didefinisikan sebagai n = ω_acuan/ω_komponen, inersia komponen yang direfleksikan ke sisi acuan adalah J_eq = n²J.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan dasar tidak dengan sendirinya mencakup kelenturan gigi, backlash, redaman material, variasi kekakuan kopling.</p>
+  <h4>Keterkaitan</h4><p>Persamaan ini menyediakan kerangka hitungan tangan yang dapat dibandingkan dengan aturan praktis Buku 04 dan hasil model yang lebih lengkap.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus inersia refleksi tanpa mendefinisikan rasio dan sisi acuan dapat membalik faktor kuadrat dan menggeser frekuensi hasil secara besar.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>G. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak konveyor bergigi, prosedur berurutan membantu memastikan rasio transmisi dan inersia yang dipakai dalam estimasi torsional berasal dari sisi acuan yang sama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding yang memuat pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding untuk dipakai pada bab berikutnya, "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memberikan urutan hitung yang dapat diaudit untuk penyaringan awal sebelum analisis sistem yang lebih rinci.</p>
+  <h4>Poin bahasan</h4><p>['Gambarkan lintasan torsi dan tandai komponen yang terlibat.', 'Tentukan sisi acuan, rasio transmisi, serta inersia yang direfleksikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prosedur hitung langkah demi langkah adalah urutan terdokumentasi dari identifikasi model hingga penilaian hasil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'J_eq = n²J', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk penyaringan konveyor bergigi, ambil n = 2, inersia komponen pada sisi berkecepatan lebih rendah J = 0,010 kg·m², sehingga inersia yang direfleksikan ke sisi acuan adalah J_eq = 2² × 0,010 = 0,040 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Contoh memakai model dua inersia tanpa redaman dan menganggap kekakuan poros sudah diketahui.</p>
+  <h4>Keterkaitan</h4><p>Urutan tersebut menghubungkan data geometri, refleksi inersia, frekuensi alami, dan aturan praktis menjadi pemeriksaan awal yang dapat ditinjau ulang.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan f_n dalam Hz sebagai putaran per menit tanpa mengalikan frekuensi dengan 60 dan tanpa memperhitungkan orde eksitasi dapat menyesatkan keputusan.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 2</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Pengukuran Getaran Torsional dengan Strain Gauge Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui pengukuran Getaran Torsional dengan Strain Gauge Sekilas; Pengukuran Getaran Torsional dengan Strain Gauge Sekilas; Pengukuran Getaran Torsional dengan Strain Gauge Sekilas; Pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas pengukuran getaran torsional dengan strain gauge sekilas secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada poros pompa sentrifugal berdiameter 30 mm, keputusan desain akhir adalah memasang dua strain gauge pada ±45° terhadap sumbu poros, menghubungkannya sebagai jembatan penuh, lalu mengirimkan data melalui telemetri nirkabel. Susunan ±45° peka terhadap regangan geser akibat torsi, sedangkan jembatan penuh membantu menekan pengaruh suhu dan regangan lentur seragam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pengukuran Getaran Torsional dengan Strain Gauge Sekilas</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: rekaman alasan teknis, biaya dan ketersediaan, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran Getaran Torsional dengan Strain Gauge Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengukuran Getaran Torsional dengan Strain Gauge Sekilas yang memuat pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan susunan sensor dan metode akuisisi yang sesuai untuk mengukur torsi dinamis pada poros berputar tanpa mengganggu operasi pompa.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan gauge yang sesuai dengan material poros dan rentang regangan yang diperkirakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Strain gauge adalah sensor resistif yang mengubah regangan permukaan poros menjadi perubahan resistansi listrik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['γ = 2ε₄₅', 'τ = Gγ', 'T = τIₚ/r = τπd³/16', 'Iₚ = πd⁴/32']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros pompa dengan d = 0,030 m, G = 80 GPa, dan regangan gauge ε₄₅ = 100 με, diperoleh γ = 200 × 10⁻⁶, τ = 16 MPa, dan T = 16 × 10⁶ × π × 0,030³/16 = 84,82 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Hubungan di atas mengasumsikan poros pejal, material elastis linier, gauge terpasang tepat pada ±45°.</p>
+  <h4>Keterkaitan</h4><p>Keputusan pemasangan sensor menentukan mutu sinyal yang selanjutnya dipakai untuk menghitung torsi.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memasang gauge sejajar sumbu poros, memakai modulus geser yang tidak sesuai material.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>B. Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada poros penggerak konveyor, penyamaan notasi antara lembar kalibrasi, sistem akuisisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pengukuran Getaran Torsional dengan Strain Gauge Sekilas</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), jari-jari fillet (mm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran Getaran Torsional dengan Strain Gauge Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan simbol dan satuan yang digunakan saat mengolah sinyal strain gauge dari poros konveyor.</p>
+  <h4>Poin bahasan</h4><p>['ε₄₅ menyatakan regangan normal yang dibaca gauge pada orientasi ±45° dan tidak berdimensi.', 'γ menyatakan regangan geser dan tidak berdimensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Regangan adalah perubahan relatif panjang, tegangan geser adalah gaya tangensial per luas, dan torsi adalah momen puntir terhadap sumbu poros.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['γ = 2ε₄₅', 'τ = Gγ', 'T = τπd³/16', 'ω = 2πf']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros konveyor berdiameter 0,020 m, gunakan G = 80 GPa dan ε₄₅ = 75 με. Maka γ = 150 × 10⁻⁶, τ = 12 MPa, dan T = 12 × 10⁶ × π × 0,020³/16 = 18,85 N·m. Nilai GPa telah dikonversi menjadi Pa sebelum dikalikan dengan regangan.</p>
+  <h4>Batas Cakupan</h4><p>Jangan mencampur diameter dalam mm dengan modulus dalam Pa tanpa konversi satuan.</p>
+  <h4>Keterkaitan</h4><p>Notasi ini mendukung pengolahan sinyal dan perbandingan hasil pengukuran dengan model dinamika torsional konveyor.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut ε sebagai regangan geser, padahal ε₄₅ adalah regangan normal terukur yang menghasilkan γ = 2ε₄₅ pada kondisi geser murni.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>C. Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada poros kipas industri, perubahan regangan hasil strain gauge dapat diubah menjadi torsi sesaat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengukuran Getaran Torsional dengan Strain Gauge Sekilas</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: kondisi tumpuan ujung, faktor beban aplikasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran Getaran Torsional dengan Strain Gauge Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengukuran Getaran Torsional dengan Strain Gauge Sekilas diambil kasus yang memuat pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja, lalu pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengukuran Getaran Torsional dengan Strain Gauge Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan persamaan pengukuran dan asumsi yang diperlukan sebelum sinyal strain gauge ditafsirkan sebagai getaran torsional.</p>
+  <h4>Poin bahasan</h4><p>['Konversi listrik ke regangan memerlukan faktor gauge dan rangkaian jembatan yang telah dikalibrasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi sesaat T(t) adalah jumlah komponen rata-rata dan komponen berubah terhadap waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['γ(t) = 2ε₄₅(t)', 'τ(t) = Gγ(t)', 'T(t) = τ(t)πd³/16', 'T̃(t) = T(t) − T̄']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros kipas dengan d = 0,025 m, G = 79 GPa, dan ε₄₅ = 120 με, diperoleh γ = 240 × 10⁻⁶, τ = 18,96 MPa, dan T = 18,96 × 10⁶ × π × 0,025³/16 = 58,17 N·m. Hasil ini adalah torsi pada saat regangan tersebut diukur.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan mengasumsikan poros pejal berbentuk silinder, material homogen dan elastis linier.</p>
+  <h4>Keterkaitan</h4><p>Setelah T(t) dihitung, komponen T̃(t) dapat dibandingkan dengan kecepatan putar dan frekuensi harmonik untuk menilai respons torsional kipas.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan amplitudo regangan tanpa mengurangi nilai rata-rata dapat membuat torsi statik keliru dibaca sebagai amplitudo getaran.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 9</p>
   </details>
-
   <details>
   <summary><h3>D. Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada poros keluaran gearbox penggerak pengaduk, pengolahan dilakukan berurutan dari tegangan keluaran jembatan menuju regangan, lalu menuju torsi. Urutan tersebut memudahkan pemeriksaan satuan dan pelacakan sumber galat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Pada akhir subbab, pembaca sanggup membedakan pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengukuran Getaran Torsional dengan Strain Gauge Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengukuran Getaran Torsional dengan Strain Gauge Sekilas</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, margin terhadap batas izin, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran Getaran Torsional dengan Strain Gauge Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan urutan hitung yang dapat diterapkan pada satu rekaman pengukuran torsi poros gearbox.</p>
+  <h4>Poin bahasan</h4><p>['Catat diameter poros, modulus geser material, orientasi gauge, dan faktor kalibrasi jembatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prosedur hitung adalah rangkaian konversi terverifikasi yang mempertahankan konsistensi satuan dari sinyal listrik hingga torsi mekanis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['γ = 2ε₄₅', 'τ = Gγ', 'Iₚ = πd⁴/32', 'T = τIₚ/(d/2) = τπd³/16']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros gearbox pejal dengan d = 0,040 m, G = 80 GPa, dan ε₄₅ = 50 με: langkah 1, γ = 100 × 10⁻⁶; langkah 2, τ = 80 × 10⁹ × 100 × 10⁻⁶ = 8 MPa; langkah 3, T = 8 × 10⁶ × π × 0,040³/16 = 100,53 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Contoh menganggap regangan yang sudah dikompensasi suhu dan telah dikonversi dari keluaran jembatan.</p>
+  <h4>Keterkaitan</h4><p>Nilai torsi yang dihitung dapat dipasangkan dengan kecepatan putar gearbox untuk mengidentifikasi perubahan beban dan komponen periodik.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan d dalam mm ke persamaan SI atau menghitung torsi langsung dari ε tanpa faktor G dan geometri poros menghasilkan nilai yang salah.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>E. Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada bangku uji dinamometer, keluaran telemetri dibandingkan dengan tabel kalibrasi dan grafik waktu atau spektrum. Tabel membantu memeriksa konversi tegangan ke torsi, sedangkan grafik memperlihatkan perubahan torsi selama putaran berlangsung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengukuran Getaran Torsional dengan Strain Gauge Sekilas</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kolom putaran atau ukuran, baris beban terdekat, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk pengukuran Getaran Torsional dengan Strain Gauge Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengukuran Getaran Torsional dengan Strain Gauge Sekilas untuk dipakai pada bab berikutnya, "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membaca hasil strain gauge secara konsisten melalui tabel kalibrasi dan grafik standar pengukuran torsional.</p>
+  <h4>Poin bahasan</h4><p>['Periksa satuan setiap kolom tabel, rentang kalibrasi, dan titik nol sebelum menafsirkan nilai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel kalibrasi menyajikan hubungan antara keluaran listrik dan besaran torsi yang diketahui.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['T = (V − V₀)/S', 'fₙ = ωₙ/(2π)', 'ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂))']</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabel kalibrasi dinamometer mencatat sensitivitas S = 2,00 mV/(N·m) dan keluaran nol V₀ = 0,010 V. Jika keluaran terukur V = 0,160 V, maka T = (0,160 − 0,010)/0,00200 = 75,0 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan sensitivitas linear hanya berlaku dalam rentang kalibrasi yang tercatat.</p>
+  <h4>Keterkaitan</h4><p>Pembacaan tabel dan grafik menghubungkan sinyal strain gauge dengan respons dinamis poros serta model kekakuan dan inersia rotor.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tegangan nol, membaca mV sebagai V, atau menyamakan amplitudo puncak dengan nilai RMS dapat menghasilkan interpretasi torsi yang keliru.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 / API 684</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional; Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional; Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional; Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas kesalahan mengabaikan inersia kopling dan roda gigi dalam model torsional secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak pompa sentrifugal, kopling elastomer dan roda gigi reduksi ikut bergerak sehingga inersianya perlu dimasukkan ke model sebelum frekuensi alami dihitung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Mengabaikan Inersia Kopling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kesalahan Mengabaikan Inersia Kopling</li>
-    <li>Pokok roda Gigi dalam Model Torsional pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, pemeriksaan tegangan yang terjadi, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (kesalahan Mengabaikan Inersia Kopling; roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional yang memuat kesalahan Mengabaikan Inersia Kopling: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Mengabaikan Inersia Kopling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Ke depan, hasilnya diteruskan ke "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyusun model dua inersia yang tetap memperhitungkan inersia poros, kopling, dan roda gigi.</p>
+  <h4>Poin bahasan</h4><p>['Tetapkan sisi acuan dan arah positif sudut puntir.', 'Hitung kekakuan poros dari modulus geser dan momen inersia polar penampang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Inersia kopling adalah momen inersia massa bagian kopling terhadap sumbu rotasi. Kekakuan torsional poros menyatakan torsi yang diperlukan untuk menghasilkan satu radian puntiran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros baja dengan G = 80 GPa, d = 0,020 m, dan L = 0,50 m memiliki I_p = π(0,020)⁴/32 = 1,571 × 10⁻⁸ m⁴ dan k_t ≈ 2.513 N·m/rad. Inersia motor J_1 = 0,080 kg·m² dan inersia pompa beserta kopling yang dimodelkan di sisi pompa J_2 = 0.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia mengasumsikan poros sebagai pegas torsional tanpa massa dan gerak kecil.</p>
+  <h4>Keterkaitan</h4><p>Prosedur ini menjadi dasar pemeriksaan pemisahan frekuensi eksitasi pada subbab C dan pengecekan hitungan independen pada subbab F.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan inersia nominal motor dan pompa saja dapat menggeser prediksi frekuensi alami ketika kopling atau roda gigi memiliki inersia yang berarti.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada meja putar mesin perkakas dengan kotak roda gigi, data inersia katalog harus dibaca bersama definisi sumbu dan kondisi pemasangan yang menyertainya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Mengabaikan Inersia Kopling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kesalahan Mengabaikan Inersia Kopling</li>
-    <li>Pokok roda Gigi dalam Model Torsional pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kurva faktor koreksi, kurva faktor koreksi, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — kesalahan Mengabaikan Inersia Kopling; roda Gigi dalam Model Torsional: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional diambil kasus yang memuat kesalahan Mengabaikan Inersia Kopling, lalu kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mengabaikan Inersia Kopling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan data inersia dari tabel atau grafik tanpa mencampur nilai sisi motor dengan nilai sisi keluaran.</p>
+  <h4>Poin bahasan</h4><p>['Periksa satuan inersia, misalnya kg·m² atau kg·cm².', 'Pastikan sumbu ukur sesuai dengan sumbu rotasi dalam model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Inersia terpantul adalah inersia komponen yang dinyatakan terhadap kecepatan sudut sisi acuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n²J', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Grafik pabrikan meja putar menunjukkan inersia roda gigi keluaran J = 0,012 kg·m². Kecepatan roda gigi keluaran tiga kali kecepatan sisi acuan, sehingga n = 3 dan J_eq = 3² × 0,012 = 0,108 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Hubungan J_eq = n²J berlaku untuk hubungan kinematik rasio kecepatan tetap dan transmisi ideal.</p>
+  <h4>Keterkaitan</h4><p>Pembacaan data yang benar menyediakan masukan bagi pemilihan komponen pada subbab E dan mencegah ketidakcocokan antara diagram mesin dengan model hitung.</p>
+  <h4>Kesalahan umum</h4><p>Salah membaca satuan atau menganggap rasio kecepatan sebagai kebalikannya dapat mengubah inersia terpantul secara kuadrat.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>C. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor gas dengan kopling bergigi, pemeriksaan batas operasi harus membandingkan frekuensi eksitasi nyata dengan frekuensi alami model yang memuat inersia komponen transmisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Mengabaikan Inersia Kopling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Mengabaikan Inersia Kopling</li>
-    <li>Pokok roda Gigi dalam Model Torsional pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan akibat gagal, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (kesalahan Mengabaikan Inersia Kopling; roda Gigi dalam Model Torsional: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional yang memuat kesalahan Mengabaikan Inersia Kopling: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Mengabaikan Inersia Kopling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan pemeriksaan pemisahan frekuensi dan menjelaskan batas penerapan faktor keamanan.</p>
+  <h4>Poin bahasan</h4><p>['Identifikasi harmonik torsi dari putaran mesin dan pulsa proses.', 'Hitung frekuensi alami dengan seluruh inersia yang relevan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemisahan frekuensi adalah jarak relatif antara frekuensi alami dan frekuensi eksitasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['r = f_e/f_n', 'Pemisahan relatif = |f_n − f_e|/f_e × 100%']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kompresor dengan frekuensi alami hasil model 100 Hz dan harmonik eksitasi utama 70 Hz, pemisahan relatif terhadap eksitasi adalah |100 − 70|/70 × 100% ≈ 42,9%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak ada satu ambang pemisahan yang otomatis aman bagi semua mesin.</p>
+  <h4>Keterkaitan</h4><p>Hasil pemeriksaan batas menentukan apakah massa kopling perlu diubah, kekakuan poros perlu disesuaikan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap margin frekuensi sebagai faktor keamanan universal dapat menutupi tegangan dinamis tinggi ketika eksitasi memiliki amplitudo besar atau redaman rendah.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>D. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak konveyor tambang, lonjakan torsi saat mulai berjalan dapat membebani gigi reduksi dan poros meskipun tegangan puntir rata-rata tampak rendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Mengabaikan Inersia Kopling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Mengabaikan Inersia Kopling</li>
-    <li>Pokok roda Gigi dalam Model Torsional pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: perubahan warna permukaan, deformasi permanen, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (kesalahan Mengabaikan Inersia Kopling; roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional yang memuat kesalahan Mengabaikan Inersia Kopling: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Mengabaikan Inersia Kopling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kegagalan yang mungkin timbul akibat prediksi mode torsional yang keliru.</p>
+  <h4>Poin bahasan</h4><p>['Tinjau kelelahan puntir pada poros dan sambungan beralur.', 'Periksa retak gigi akibat beban berulang atau beban kejut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode gagal torsional adalah bentuk kerusakan yang dipicu atau diperparah oleh respons puntir berulang, termasuk retak lelah, patah gigi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['τ = G·r·θ/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros konveyor dengan G = 80 GPa, jari-jari r = 0,015 m, panjang L = 0,60 m, dan amplitudo puntir θ = 0,010 rad, perkiraan tegangan geser elastis adalah τ = 80 × 10⁹ × 0,015 × 0,010/0,60 = 20 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan tegangan tersebut mengasumsikan poros bulat pejal, material elastis, dan puntiran seragam.</p>
+  <h4>Keterkaitan</h4><p>Identifikasi mode gagal mengarahkan pemeriksaan lapangan dan membantu menentukan apakah model harus memasukkan kelenturan gigi, redaman, atau transien penyalaan.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan poros aman hanya dari tegangan rata-rata dapat melewatkan resonansi yang memperbesar tegangan siklik pada gigi dan kopling.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>E. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada pompa sirkulasi air pendingin, pemilihan kopling dari katalog perlu mempertimbangkan inersia selain torsi nominal, diameter poros, dan batas kecepatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Mengabaikan Inersia Kopling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Mengabaikan Inersia Kopling</li>
-    <li>Pokok roda Gigi dalam Model Torsional pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: alasan kandidat gugur, perkakas pemasangan, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Mengabaikan Inersia Kopling; roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional diambil kasus yang memuat kesalahan Mengabaikan Inersia Kopling, lalu kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mengabaikan Inersia Kopling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan data katalog untuk memilih kopling yang sesuai dengan kebutuhan mekanis dan model torsional.</p>
+  <h4>Poin bahasan</h4><p>['Ambil inersia dari konfigurasi hub dan elemen yang benar-benar akan dipasang.', 'Pastikan kapasitas torsi kontinu dan torsi puncak sesuai kondisi operasi.', 'Verifikasi kecepatan maksimum, ukuran poros, dan batas ketidakselarasan.', 'Masukkan inersia komponen terpilih ke model dan ulangi evaluasi frekuensi.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Inersia katalog adalah nilai momen inersia yang dinyatakan pabrikan untuk konfigurasi produk tertentu; nilainya dapat berubah menurut ukuran, bahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_total = J_motor + J_kopling + J_pompa', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))']</p>
+  <h4>Contoh &amp; latihan</h4><p>Katalog kopling untuk pompa mencantumkan J_kopling = 0,004 kg·m². Jika inersia motor 0,020 kg·m² dan inersia pompa 0,030 kg·m² pada sisi acuan yang sama, jumlah inersia untuk pemeriksaan inventaris adalah 0,020 + 0,004 + 0,030 = 0,054 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Data katalog tidak selalu mencakup baut, spacer, atau adaptor yang dipilih terpisah.</p>
+  <h4>Keterkaitan</h4><p>Katalog menyediakan parameter nyata untuk prosedur hitung subbab A serta menjadi masukan bagi evaluasi batas operasi subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kopling hanya berdasarkan kapasitas torsi dapat menghasilkan komponen yang memenuhi beban statis tetapi menggeser frekuensi alami sistem.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>F. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada generator diesel dengan roda gila dan kopling fleksibel, pemeriksaan silang sederhana berguna untuk menemukan salah satuan sebelum model numerik dipakai untuk keputusan desain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Pada akhir subbab, pembaca sanggup membedakan kesalahan Mengabaikan Inersia Kopling dari roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Mengabaikan Inersia Kopling</li>
-    <li>Pokok roda Gigi dalam Model Torsional pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: pembanding dua kriteria, toleransi selisih persen, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (kesalahan Mengabaikan Inersia Kopling; roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Mengabaikan Inersia Kopling dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Mengabaikan Inersia Kopling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional untuk dipakai pada bab berikutnya, "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa konsistensi dimensi, transformasi inersia, dan frekuensi hasil model dengan hitungan tangan.</p>
+  <h4>Poin bahasan</h4><p>['Hitung kekakuan poros secara mandiri dari geometri dan sifat material.', 'Pastikan seluruh inersia dinyatakan terhadap sumbu acuan yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah perhitungan independen yang digunakan untuk menguji kewajaran hasil, satuan, dan asumsi sebelum hasil analisis diterapkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros generator dengan G = 80 GPa, d = 0,030 m, dan L = 0,80 m, I_p = π(0,030)⁴/32 ≈ 7,952 × 10⁻⁸ m⁴ dan k_t ≈ 7.952 N·m/rad. Dengan J_1 = 0,20 kg·m² dan J_2 = 0,10 kg·m², diperoleh ω_n = √(7.</p>
+  <h4>Batas Cakupan</h4><p>Hitungan tangan dua inersia tidak menggantikan analisis sistem bercabang atau model dengan distribusi massa poros.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan independen ini menutup rangkaian pemodelan dari pembacaan data katalog hingga penilaian respons torsional.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan diameter dalam milimeter ke persamaan SI tanpa konversi ke meter akan membuat kekakuan poros meleset karena diameter berpangkat empat.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 13: Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui hubungan Getaran Torsional dengan Sistem Kontinu Buku 32; Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32; Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32; Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas hubungan getaran torsional dengan sistem kontinu buku 32 secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rangkaian turbin gas dan gearbox, resonansi torsional dapat memperbesar tegangan siklik pada gigi dan sambungan poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Pada akhir subbab, pembaca sanggup membedakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Getaran Torsional dengan Sistem Kontinu Buku 32.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, bunyi tidak normal, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 diambil kasus yang memuat hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah, lalu hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mode kegagalan yang dapat dipicu oleh respons torsional sistem kontinu.</p>
+  <h4>Poin bahasan</h4><p>['Periksa kemungkinan resonansi antara frekuensi eksitasi pembakaran, frekuensi jala-jala, dan frekuensi alami torsional.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode gagal torsional adalah bentuk kerusakan atau kehilangan fungsi yang dipicu oleh puntiran berulang, tegangan geser siklik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_n = √(k_t(J_1 + J_2)/(J_1 J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk model dua inersia dengan k_t = 6000 N·m/rad, J_1 = 0,8 kg·m², dan J_2 = 1,2 kg·m², diperoleh ω_n = √(6000 × 2,0/0,96) ≈ 111,80 rad/s dan f_n ≈ 17,79 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia merangkum sistem menjadi satu mode relatif dan tidak menggambarkan seluruh bentuk mode pada poros kontinu.</p>
+  <h4>Keterkaitan</h4><p>Identifikasi mode gagal menjadi masukan untuk penentuan rentang operasi dan kebutuhan analisis respons paksa.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap frekuensi alami yang berada di luar kecepatan nominal pasti aman tanpa memeriksa transien saat start, stop.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak kipas industri, pemilihan kopling elastomer perlu mempertimbangkan kekakuan torsional katalog, torsi operasi, dan rentang suhu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: alternatif merek setara, batas putaran katalog, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Getaran Torsional dengan Sistem Kontinu Buku 32, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan cara menggunakan data katalog pabrikan sebagai parameter model torsional.</p>
+  <h4>Poin bahasan</h4><p>['Cocokkan kapasitas torsi nominal dan torsi puncak komponen dengan kondisi kerja mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional katalog menyatakan hubungan antara perubahan torsi dan perubahan sudut puntir untuk kondisi pengujian atau operasi yang dijelaskan pabrikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['k_t = ΔT/Δθ', 'ω_n = √(k_t(J_1 + J_2)/(J_1 J_2))']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kipas dengan torsi kerja 420 N·m dan torsi puncak hasil analisis 760 N·m, komponen yang dipilih harus memenuhi kedua kebutuhan tersebut menurut batas katalog pada suhu dan kecepatan terkait.</p>
+  <h4>Batas Cakupan</h4><p>Data katalog hanya berlaku pada definisi kondisi uji, konfigurasi, dan rentang operasi yang dinyatakan oleh pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Parameter katalog menjadi data masukan untuk pemeriksaan frekuensi alami serta evaluasi respons torsi sistem.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kopling hanya berdasarkan diameter poros atau torsi nominal, sementara kekakuan torsional dan torsi puncak diabaikan.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>C. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada poros pengaduk kimia, hitungan tangan kekakuan poros dapat digunakan untuk memeriksa kewajaran hasil model elemen hingga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: pembanding dua kriteria, nama pemeriksa dan tanggal, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Getaran Torsional dengan Sistem Kontinu Buku 32, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem isolasi mulai efektif di atas akar 2 kali fn, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan estimasi analitis sederhana dengan hasil perangkat lunak sebelum hasil dipakai untuk keputusan desain.</p>
+  <h4>Poin bahasan</h4><p>['Pastikan panjang efektif, diameter, dan modulus geser yang dipakai sama pada kedua metode.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah pembandingan hasil model rinci dengan estimasi independen untuk menemukan kesalahan input, satuan, atau idealisasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja padat dengan G = 80 × 10⁹ Pa, d = 0,020 m, dan L = 0,50 m, I_p = π(0,020)⁴/32 ≈ 1,5708 × 10⁻⁸ m⁴. Maka k_t = 80 × 10⁹ × 1,5708 × 10⁻⁸/0,50 ≈ 2513,27 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Hitungan batang seragam tidak mencakup perubahan diameter, alur pasak, sambungan, atau distribusi massa sepanjang poros.</p>
+  <h4>Keterkaitan</h4><p>Hasil pemeriksaan silang memberi dasar untuk menilai apakah perbedaan model numerik berasal dari fisika yang lebih lengkap atau dari kesalahan pemodelan.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan kekakuan poros seragam dari hitungan tangan dengan model perangkat lunak yang memasukkan kopling dan roda gigi tanpa memisahkan kontribusi tiap komponen.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>D. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor resiprokal, perubahan kopling atau pemasangan ulang poros dapat mengubah kondisi batas dan respons torsional mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: satuan tertukar, jejak kesalahan pada angka lain, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 yang memuat hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan = jumlah koordinat bebas penentu gerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mencegah praktik bengkel yang membuat kondisi aktual mesin menyimpang dari model analisis.</p>
+  <h4>Poin bahasan</h4><p>['Catat orientasi, posisi, dan konfigurasi komponen sebelum pembongkaran.', 'Pastikan komponen pengganti mempunyai karakteristik mekanis yang sesuai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan bengkel adalah penyimpangan dalam pemasangan, penggantian, atau inspeksi yang mengubah karakteristik dinamis sistem transmisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['τ = T r/I_p', 'ω_n = √(k_t(J_1 + J_2)/(J_1 J_2))']</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika kopling kompresor diganti dengan tipe yang lebih kaku, kekakuan efektif rangkaian dapat meningkat dan menggeser frekuensi alami. Tanpa nilai katalog komponen baru.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan bengkel tidak menggantikan pengukuran getaran atau analisis torsional ketika terdapat indikasi resonansi maupun kerusakan berulang.</p>
+  <h4>Keterkaitan</h4><p>Kesesuaian kondisi bengkel dengan konfigurasi model merupakan prasyarat agar hasil analisis tetap relevan setelah perawatan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kopling pengganti setara karena ukuran poros dan pola bautnya sama, tanpa memeriksa kekakuan torsional serta kapasitas torsi.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>E. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada sistem propulsi kapal, keputusan desain perlu menimbang kecepatan operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: kemudahan pasang dan ganti, alasan kandidat gugur, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 diambil kasus yang memuat hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir, lalu hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun alasan teknis yang dapat ditelusuri untuk menerima atau merevisi rancangan transmisi.</p>
+  <h4>Poin bahasan</h4><p>['Bandingkan rentang operasi kontinu dan transien dengan hasil analisis frekuensi alami serta respons torsi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah penetapan konfigurasi komponen dan rentang operasi berdasarkan pemenuhan persyaratan kekuatan, dinamika, dan keandalan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n² J', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada evaluasi poros propulsi, tim desain membandingkan frekuensi harmonik baling-baling dengan hasil analisis torsional pada seluruh rentang kecepatan.</p>
+  <h4>Batas Cakupan</h4><p>Keputusan tidak dapat didasarkan pada frekuensi alami saja; besarnya eksitasi, redaman, respons.</p>
+  <h4>Keterkaitan</h4><p>Dokumentasi keputusan menjadi penghubung antara hasil analisis, spesifikasi komponen, dan prosedur operasi kapal.</p>
+  <h4>Kesalahan umum</h4><p>Menerima rancangan hanya karena satu frekuensi alami berada di luar kecepatan jelajah.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>F. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada pompa sentrifugal bertingkat, penggunaan notasi dan satuan yang seragam mencegah kekeliruan saat data poros, kopling, dan rotor digabungkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Pada akhir subbab, pembaca sanggup membedakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Getaran Torsional dengan Sistem Kontinu Buku 32.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), kekasaran permukaan Ra (µm), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 diambil kasus yang memuat hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, lalu hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan arti simbol serta satuan SI yang digunakan dalam analisis torsional.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan θ untuk sudut puntir dalam radian dan τ untuk tegangan geser dalam pascal.', 'Nyatakan J sebagai momen inersia massa dalam kg·m² dan I_p sebagai momen kutub luas dalam m⁴.', 'Bedakan ω dalam rad/s dari f dalam Hz serta k_t dalam N·m/rad.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi torsional adalah sistem simbol yang membedakan besaran sudut, torsi, inersia, kekakuan, dan frekuensi agar persamaan dapat ditafsirkan secara konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['k_t = T/θ', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam lembar data pompa, torsi T = 300 N·m dan sudut puntir θ = 0,015 rad menghasilkan k_t = 300/0,015 = 20 000 N·m/rad. Penulisan radian pada θ memperjelas bahwa kekakuan tersebut merupakan torsi per sudut.</p>
+  <h4>Batas Cakupan</h4><p>Satuan dan simbol dapat berbeda antarperangkat lunak atau standar; definisi yang dipakai harus dinyatakan pada laporan.</p>
+  <h4>Keterkaitan</h4><p>Notasi konsisten memungkinkan data katalog, perhitungan manual, dan hasil simulasi dibandingkan tanpa mencampur besaran yang berbeda.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan I_p, yaitu momen kutub luas, dengan J, yaitu momen inersia massa, meskipun keduanya memiliki satuan dan fungsi fisik berbeda.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
   <details>
   <summary><h3>G. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada konveyor tambang dengan poros penggerak panjang, persamaan kerja membantu menyederhanakan rangkaian sebelum pengaruh distribusi massa dan redaman dianalisis lebih lanjut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: faktor beban aplikasi, koefisien gesek permukaan kontak, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Getaran Torsional dengan Sistem Kontinu Buku 32, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk hubungan Getaran Torsional dengan Sistem Kontinu Buku 32. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Getaran Torsional dengan Sistem Kontinu Buku 32 untuk dipakai pada bab berikutnya, "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan persamaan dasar dan syarat pemakaiannya dalam model torsional.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan kekakuan batang seragam ketika material, diameter, dan panjang efektif dapat dianggap konstan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan kerja adalah hubungan analitis yang mengaitkan geometri, sifat material, inersia, kekakuan, dan respons dinamis dalam suatu model dengan asumsi tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['k_t = G·I_p/L', 'I_p = πd⁴/32', 'J_eq = n² J', 'ω_cr = √(k/m)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk model translasi ideal konveyor dengan k = 90 000 N/m dan m = 250 kg, ω_cr = √(90 000/250) = √360 ≈ 18,97 rad/s. Persamaan ini berlaku untuk model satu derajat kebebasan dan tidak dengan sendirinya menggambarkan seluruh mode torsional poros kontinu.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan batang seragam dan model satu derajat kebebasan mengabaikan variasi geometri, distribusi parameter, redaman.</p>
+  <h4>Keterkaitan</h4><p>Asumsi yang dinyatakan menentukan apakah persamaan sederhana cukup untuk penyaringan awal atau perlu diganti dengan model kontinu yang lebih rinci.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan persamaan ω_cr = √(k/m) langsung pada poros torsional tanpa membangun analogi fisik dan memeriksa definisi kekakuan serta inersia.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 2</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling; Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling; Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling; Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas studi penutup: poros penggerak kompresor dengan dua roda dan satu kopling secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor udara bengkel, roda puli motor dan roda puli kompresor dihubungkan oleh sabuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dari satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk studi Penutup: Poros Penggerak Kompresor dengan Dua Roda</li>
-    <li>Pokok satu Kopling pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, koreksi setempat yang sah, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — studi Penutup: Poros Penggerak Kompresor dengan Dua Roda; satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Poros Penggerak Kompresor dengan Dua Roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kesalahan pemasangan dan pemodelan yang dapat membuat diagnosis getaran torsional meleset.</p>
+  <h4>Poin bahasan</h4><p>['Mengukur diameter poros pada bagian yang benar, bukan pada alur pasak atau permukaan aus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan adalah penyimpangan pengukuran, perakitan, atau pemodelan yang mengubah kekakuan torsional, inersia.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk poros pejal seragam, k_t = G·I_p/L dan I_p = πd⁴/32. Untuk dua inersia yang dihubungkan poros, ω_n = √(k_t(J_1+J_2)/(J_1J_2)) dan f_n = ω_n/(2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros baja dengan G = 80 GPa, d = 0,04 m, L = 1,2 m, J_1 = 0,8 kg·m², dan J_2 = 1,2 kg·m², I_p = π(0,04)⁴/32 = 2,5133 × 10⁻⁷ m⁴. Maka k_t = 80 × 10⁹ × 2,5133 × 10⁻⁷/1,2 = 16.755 N·m/rad. Frekuensi alaminya ω_n = √(16.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia mengabaikan kelenturan sabuk, redaman, kelenturan lokal kopling.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan geometri poros dan perakitan menjadi masukan langsung bagi keputusan desain kopling serta verifikasi frekuensi alami.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap roda puli sebagai massa tanpa inersia, menggunakan panjang poros total ketika sebagian poros terkunci oleh bantalan.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada unit kompresor refrigerasi yang digerakkan motor melalui reduksi roda gigi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Poros Penggerak Kompresor dengan Dua Roda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Poros Penggerak Kompresor dengan Dua Roda</li>
-    <li>Pokok satu Kopling pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: penentu akhir suku cadang, syarat pembatal keputusan, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Poros Penggerak Kompresor dengan Dua Roda; satu Kopling: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling yang memuat studi Penutup: Poros Penggerak Kompresor dengan Dua Roda: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan pilihan desain yang menjaga kapasitas torsi sekaligus mengurangi risiko eksitasi dekat frekuensi alami.</p>
+  <h4>Poin bahasan</h4><p>['Memilih kopling berdasarkan torsi nominal, torsi transien, dan batas kecepatan yang dinyatakan produsennya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah pemilihan konfigurasi poros, roda, dan kopling setelah kekuatan, kekakuan, inersia, kondisi operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Inersia yang dirujuk melalui rasio kecepatan n adalah J_eq = n²J, dengan n = ω_bagian/J_ref. Untuk pasangan inersia terhubung poros.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam model reduksi dengan n = 1,5, inersia roda pada sisi keluaran J = 0,60 kg·m² dirujuk ke sisi acuan sebagai J_eq = 1,5² × 0,60 = 1,35 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Rasio kecepatan harus didefinisikan terhadap sisi acuan sebelum memakai J_eq.</p>
+  <h4>Keterkaitan</h4><p>Keputusan pemilihan kopling mengikuti hasil identifikasi kesalahan bengkel dan menjadi dasar prosedur hitung verifikasi akhir.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kopling hanya dari daya motor tanpa memeriksa torsi start dan harmonik beban dapat menyebabkan elemen elastis terlalu lunak atau kapasitas transien tidak memadai.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>C. Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor proses dengan dua roda inersia dan kopling cakram, konsistensi notasi diperlukan ketika data pabrikan, gambar poros, dan hasil pengukuran lapangan digabungkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Poros Penggerak Kompresor dengan Dua Roda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Poros Penggerak Kompresor dengan Dua Roda</li>
-    <li>Pokok satu Kopling pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), putaran poros (rpm), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — studi Penutup: Poros Penggerak Kompresor dengan Dua Roda; satu Kopling: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Poros Penggerak Kompresor dengan Dua Roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyamakan definisi besaran dan satuan agar perhitungan serta komunikasi desain dapat ditelusuri.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan d untuk diameter poros dalam meter dan L untuk panjang efektif dalam meter.', 'Nyatakan G dalam pascal, I_p dalam meter pangkat empat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi mekanika torsional adalah himpunan simbol yang menyatakan geometri, sifat bahan, inersia, kekakuan, gerak sudut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Torsi T dalam N·m memenuhi T = k_tθ untuk respons elastis linear. Kekakuan poros pejal seragam adalah k_t = G·I_p/L, dengan I_p = πd⁴/32.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kopling yang meneruskan torsi harmonik T = 12 N·m kepada inersia ekuivalen J = 0,30 kg·m², percepatan sudut sesaat dari persamaan T = Jα adalah α = 12/0,30 = 40 rad/s².</p>
+  <h4>Batas Cakupan</h4><p>Hubungan T = k_tθ berlaku untuk puntiran elastis linear dan sudut kecil.</p>
+  <h4>Keterkaitan</h4><p>Notasi yang seragam diperlukan agar keputusan desain dan urutan hitung dapat diperiksa oleh teknisi lain tanpa menafsirkan ulang simbol.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur rpm dengan rad/s atau memakai diameter dalam milimeter langsung pada rumus SI dapat memberi hasil yang salah beberapa orde besaran.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 1</p>
   </details>
-
   <details>
   <summary><h3>D. Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor sentrifugal yang menerima torsi melalui kopling fleksibel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Poros Penggerak Kompresor dengan Dua Roda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Poros Penggerak Kompresor dengan Dua Roda</li>
-    <li>Pokok satu Kopling pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: kondisi tumpuan ujung, beban kerja terukur, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — studi Penutup: Poros Penggerak Kompresor dengan Dua Roda; satu Kopling: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling yang memuat studi Penutup: Poros Penggerak Kompresor dengan Dua Roda: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan persamaan dasar getaran torsional dengan asumsi yang membatasi pemakaiannya.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan persamaan frekuensi alami dua inersia untuk pendekatan mode relatif puntir.', 'Tambahkan torsi eksitasi dan redaman bila respons operasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan kerja adalah model matematis yang menghubungkan torsi, sudut puntir, inersia, kekakuan, dan redaman untuk memperkirakan gerak torsional sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua inersia dan satu kekakuan penghubung, ω_n = √(k_t(J_1+J_2)/(J_1J_2)) dan f_n = ω_n/(2π). Untuk sistem satu derajat kebebasan dengan kekakuan ekuivalen k dan massa m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk J_1 = 0,50 kg·m², J_2 = 1,00 kg·m², dan k_t = 9.000 N·m/rad, ω_n = √(9.000 × 1,50/(0,50 × 1,00)) = √27.000 = 164,3 rad/s. Frekuensinya f_n = 164,3/(2π) = 26,2 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan dua inersia mengasumsikan kekakuan linear, poros tanpa massa, dan gerak kecil.</p>
+  <h4>Keterkaitan</h4><p>Asumsi model harus dicatat bersama simbol dan satuan agar hasil prosedur hitung tidak ditafsirkan sebagai prediksi yang berlaku pada semua kondisi operasi.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan frekuensi alami tak teredam sebagai jaminan bahwa respons paksa aman mengabaikan amplitudo eksitasi, redaman.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>E. Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor piston stasioner dengan roda penggerak dan roda yang digerakkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Poros Penggerak Kompresor dengan Dua Roda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Poros Penggerak Kompresor dengan Dua Roda</li>
-    <li>Pokok satu Kopling pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pembulatan ukuran ke standar, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — studi Penutup: Poros Penggerak Kompresor dengan Dua Roda; satu Kopling: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Poros Penggerak Kompresor dengan Dua Roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling untuk dipakai pada bab berikutnya, "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun alur hitung yang dapat diulang dari data geometri dan inersia menuju estimasi frekuensi alami.</p>
+  <h4>Poin bahasan</h4><p>['Tetapkan material, diameter poros, panjang efektif, dan inersia kedua roda.', 'Hitung momen inersia polar penampang poros pejal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prosedur hitung langkah demi langkah adalah urutan perhitungan yang menjaga masukan, satuan, rumus, dan hasil antara tetap dapat diverifikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil poros baja dengan G = 79 GPa, d = 0,030 m, L = 0,80 m, J_1 = 0,25 kg·m², dan J_2 = 0,45 kg·m². Langkah 1: I_p = π(0,030)⁴/32 = 7,952 × 10⁻⁸ m⁴. Langkah 2: k_t = 79 × 10⁹ × 7,952 × 10⁻⁸/0,80 = 7.853 N·m/rad. Langkah 3: ω_n = √(7.</p>
+  <h4>Batas Cakupan</h4><p>Angka tersebut merupakan estimasi model poros pejal seragam tanpa redaman dan tanpa kelenturan tambahan dari roda.</p>
+  <h4>Keterkaitan</h4><p>Hasil prosedur ini dapat dipakai untuk menyaring kemungkinan kedekatan resonansi sebelum pengukuran getaran torsional atau analisis rotor yang lebih lengkap.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan panjang keseluruhan rakitan sebagai L tanpa mengecek panjang puntir efektif dan menghilangkan inersia hub dapat menggeser hasil frekuensi alami.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui latihan Menghitung Frekuensi Torsional Sistem Dua Cakram; Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram; Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram; Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas latihan menghitung frekuensi torsional sistem dua cakram secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Kasus ini meninjau dua cakram pada poros penggerak pompa sentrifugal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: sifat material pada suhu kerja, pengaruh beban kejut, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan frekuensi alami torsional dari kekakuan poros dan inersia kedua cakram.</p>
+  <h4>Poin bahasan</h4><p>['Model dua cakram memiliki satu koordinat relatif torsional dan satu frekuensi alami nonnol.</p>
+  <h4>Definisi &amp; notasi</h4><p>G adalah modulus geser, I_p adalah momen inersia polar penampang poros, L adalah panjang efektif poros.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pompa memiliki poros baja dengan G = 80 GPa, d = 0,020 m, L = 1,20 m, J_1 = 0,12 kg·m², dan J_2 = 0,08 kg·m². I_p = π(0,020)⁴/32 = 1,5708 × 10⁻⁸ m⁴; k_t = 80 × 10⁹ · 1,5708 × 10⁻⁸/1,20 = 1.047,2 N·m/rad. Maka ω_n = √(1.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan ini sesuai untuk getaran kecil, poros elastis linear, dan cakram yang dapat dianggap kaku.</p>
+  <h4>Keterkaitan</h4><p>Hasil frekuensi alami menjadi dasar untuk membandingkan respons pompa terhadap harmonik torsi dari penggerak.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan diameter luar yang bukan diameter efektif poros atau memasukkan satuan panjang dalam milimeter tanpa konversi akan menghasilkan kekakuan yang keliru.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Contoh ini memakai rotor kompresor yang menghubungkan cakram motor dan cakram beban melalui poros pendek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pengulangan hitung bila margin tipis, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun urutan hitung yang dapat diperiksa dari data geometri hingga frekuensi dalam hertz.</p>
+  <h4>Poin bahasan</h4><p>['Samakan satuan geometri, modulus, dan inersia sebelum menghitung.', 'Hitung I_p, lalu k_t, kemudian ω_n dan f_n.</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω_n dinyatakan dalam rad/s, sedangkan frekuensi siklik f_n dinyatakan dalam Hz.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kompresor, G = 79 GPa, d = 0,016 m, L = 0,80 m, J_1 = 0,060 kg·m², dan J_2 = 0,100 kg·m². Langkah 1: I_p = π(0,016)⁴/32 = 6,434 × 10⁻⁹ m⁴. Langkah 2: k_t = 79 × 10⁹ · 6,434 × 10⁻⁹/0,80 = 635,4 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Nilai J_eq dapat dipakai untuk sistem dua cakram tanpa inersia poros yang signifikan; model perlu diperluas bila poros panjang atau kopling lentur memberi kontribusi besar.</p>
+  <h4>Keterkaitan</h4><p>Urutan ini menyediakan nilai rujukan untuk pengujian coast-down dan analisis spektrum getaran kompresor.</p>
+  <h4>Kesalahan umum</h4><p>Membagi ω_n dengan 60 secara langsung tidak mengubah rad/s menjadi Hz; konversi yang benar menggunakan 2π.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>C. Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Skenario ini menggunakan unit pengaduk industri dengan dua cakram inersia dan poros baja paduan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: skala sumbu grafik, satuan kepala kolom, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Frekuensi Torsional Sistem Dua Cakram, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Frekuensi Torsional Sistem Dua Cakram hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan perhitungan analitis dengan pembacaan kurva atau tabel frekuensi alami yang disusun untuk parameter nondimensional.</p>
+  <h4>Poin bahasan</h4><p>['Tabel standar hanya dapat diterapkan jika kondisi tumpuan dan definisi inersianya sesuai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter pembacaan tabel biasanya memuat rasio inersia dan rasio kekakuan; angka tabel bukan pengganti pemeriksaan model fisik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pengaduk memiliki G = 80 GPa, d = 0,025 m, L = 1,50 m, J_1 = 0,20 kg·m², dan J_2 = 0,30 kg·m². I_p = π(0,025)⁴/32 = 3,835 × 10⁻⁸ m⁴ dan k_t = 80 × 10⁹ · 3,835 × 10⁻⁸/1,50 = 2.045,3 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Kurva yang disusun untuk poros bertingkat atau kondisi tumpuan berbeda tidak boleh dibaca seolah-olah mewakili poros seragam dua cakram.</p>
+  <h4>Keterkaitan</h4><p>Pembacaan grafik berguna sebagai pemeriksaan independen sebelum jadwal operasi pengaduk ditetapkan.</p>
+  <h4>Kesalahan umum</h4><p>Menginterpolasi frekuensi dari sumbu yang memakai rpm tanpa mengonversi ke Hz dapat membuat perbandingan tidak konsisten.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 9</p>
   </details>
-
   <details>
   <summary><h3>D. Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Kasus ini mengevaluasi poros penggerak kipas pendingin yang menerima pulsa torsi dari mesin diesel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, syarat diterima atau ditolak, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Frekuensi Torsional Sistem Dua Cakram diambil kasus yang memuat latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman, lalu latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Frekuensi Torsional Sistem Dua Cakram hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Frekuensi Torsional Sistem Dua Cakram dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan faktor Keamanannya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menilai jarak frekuensi alami terhadap frekuensi eksitasi dan menjelaskan penggunaan margin desain.</p>
+  <h4>Poin bahasan</h4><p>['Daftar sumber eksitasi mencakup frekuensi putaran dan harmonik torsi mesin.', 'Margin pemisahan frekuensi harus mengikuti standar proyek atau persyaratan pabrikan.', 'Faktor keamanan kekuatan poros tidak menggantikan pemeriksaan resonansi.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio pemisahan frekuensi dapat dinyatakan sebagai |f_n−f_e|/f_e, dengan f_e sebagai frekuensi eksitasi yang sedang diperiksa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)', 'Margin relatif = |f_n−f_e|/f_e']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros kipas dengan G = 80 GPa, d = 0,020 m, L = 1,20 m, J_1 = 0,12 kg·m², dan J_2 = 0,08 kg·m², frekuensi alami dari perhitungan adalah 23,5 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Kriteria penerimaan harus ditentukan dari standar yang berlaku, karakteristik redaman, rentang kecepatan.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan margin membantu memilih rentang kecepatan operasi yang menghindari penguatan respons dekat resonansi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap faktor keamanan material yang tinggi otomatis menjamin jarak resonansi memadai adalah kekeliruan desain.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>E. Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Ilustrasi ini membahas penggerak konveyor yang mengalami fluktuasi torsi saat material masuk secara berkala.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Frekuensi Torsional Sistem Dua Cakram.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: perubahan warna permukaan, pola kegagalan tipikal, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Frekuensi Torsional Sistem Dua Cakram, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Frekuensi Torsional Sistem Dua Cakram yang memuat latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengaitkan resonansi torsional dengan risiko kerusakan poros, pasak, dan sambungan.</p>
+  <h4>Poin bahasan</h4><p>['Eksitasi berulang dekat frekuensi alami dapat menaikkan amplitudo puntir.', 'Tegangan siklik pada perubahan penampang dapat memicu retak lelah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode gagal yang relevan meliputi retak lelah torsional, kegagalan pasak, kerusakan kopling, dan pelonggaran sambungan akibat respons berulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada konveyor dengan G = 80 GPa, d = 0,020 m, L = 1,20 m, J_1 = 0,12 kg·m², dan J_2 = 0,08 kg·m², k_t = 1.047,2 N·m/rad dan f_n = 23,5 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Frekuensi alami saja tidak menentukan umur lelah; spektrum beban, konsentrasi tegangan, material.</p>
+  <h4>Keterkaitan</h4><p>Analisis ini mendasari inspeksi berkala pada akar pasak, alur poros, dan elemen elastomer kopling.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan harmonik beban yang lebih tinggi dapat melewatkan kondisi resonansi meskipun frekuensi putaran dasar tampak jauh.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>F. Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Contoh pemilihan ini berfokus pada kopling bergigi antara motor dan rotor blower dengan rasio transmisi tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kode seri katalog, ketersediaan suku cadang, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Frekuensi Torsional Sistem Dua Cakram yang memuat latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk latihan Menghitung Frekuensi Torsional Sistem Dua Cakram. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung Frekuensi Torsional Sistem Dua Cakram untuk dipakai pada bab berikutnya, "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memakai data katalog inersia dan kekakuan komponen untuk memperkirakan perubahan frekuensi torsional sistem.</p>
+  <h4>Poin bahasan</h4><p>['Catat rasio transmisi, inersia setiap komponen, dan kekakuan torsional kopling dari katalog.</p>
+  <h4>Definisi &amp; notasi</h4><p>J_eq = n²J adalah inersia yang direfleksikan melalui rasio kecepatan n, dengan definisi sisi acuan rasio harus dinyatakan secara konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n² J', 'I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Blower memakai rasio kecepatan n = 0,80 dan katalog motor mencantumkan J = 0,10 kg·m² pada sisi motor. Inersia refleksi pada sisi keluaran adalah J_eq = 0,80² · 0,10 = 0,064 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Konvensi rasio transmisi katalog dapat berbeda antarprodusen; pastikan J_eq dirujuk ke sisi poros yang sama dengan model.</p>
+  <h4>Keterkaitan</h4><p>Data katalog yang tervalidasi memungkinkan evaluasi awal pilihan kopling sebelum uji torsional pada unit blower.</p>
+  <h4>Kesalahan umum</h4><p>Merefleksikan inersia dengan n alih-alih n² menghasilkan nilai dinamis yang salah.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 16: Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui peredam Torsional Viskos pada Ujung Poros Engkol Sekilas; Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas; Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas; Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas peredam torsional viskos pada ujung poros engkol sekilas secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin diesel generator empat langkah yang beroperasi lama pada beban tetap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Pada akhir subbab, pembaca sanggup membedakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam peredam Torsional Viskos pada Ujung Poros Engkol Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk peredam Torsional Viskos pada Ujung Poros Engkol Sekilas</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, syarat diterima atau ditolak, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peredam Torsional Viskos pada Ujung Poros Engkol Sekilas yang memuat peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peredam Torsional Viskos pada Ujung Poros Engkol Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Ke depan, hasilnya diteruskan ke "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan pemeriksaan keselamatan awal sebelum peredam dipasang pada poros engkol.</p>
+  <h4>Poin bahasan</h4><p>['Bandingkan torsi bolak-balik hasil analisis dengan kapasitas dinamis yang dinyatakan pabrikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan adalah rasio kapasitas yang diizinkan terhadap tuntutan desain yang relevan; untuk peredam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['n_s = T_izin / T_tuntut', 'T_izin adalah kapasitas dinamis yang diizinkan, sedangkan T_tuntut adalah amplitudo torsi bolak-balik pada kondisi desain.']</p>
+  <h4>Contoh &amp; latihan</h4><p>Generator memiliki amplitudo torsi bolak-balik desain 420 N·m. Jika kapasitas dinamis peredam yang dinyatakan pabrikan adalah 600 N·m, maka n_s = 600/420 ≈ 1,43.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan kapasitas terhadap tuntutan tidak menggantikan analisis respons torsional seluruh sistem atau verifikasi umur lelah poros engkol.</p>
+  <h4>Keterkaitan</h4><p>Hasil pemeriksaan batas aman menjadi masukan untuk pemilihan komponen katalog dan keputusan desain akhir.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kapasitas torsi puncak sesaat sebagai kapasitas dinamis kontinu dapat memberi kesan aman yang keliru.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>B. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin pompa lumpur yang mengalami perubahan beban berulang, pemanasan fluida peredam dan degradasi sambungan dapat berkembang sebelum gejala terlihat pada getaran rumah mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Pada akhir subbab, pembaca sanggup membedakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peredam Torsional Viskos pada Ujung Poros Engkol Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk peredam Torsional Viskos pada Ujung Poros Engkol Sekilas</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: umur pakai tersisa, bunyi tidak normal, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peredam Torsional Viskos pada Ujung Poros Engkol Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peredam Torsional Viskos pada Ujung Poros Engkol Sekilas yang memuat peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peredam Torsional Viskos pada Ujung Poros Engkol Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mekanisme kerusakan yang dapat mengurangi kemampuan peredam menyerap energi torsional.</p>
+  <h4>Poin bahasan</h4><p>['Kebocoran atau kehilangan fluida mengurangi disipasi energi dan mengubah karakteristik peredam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode gagal adalah mekanisme fisik yang menyebabkan komponen kehilangan fungsi, kapasitas, atau integritas struktural selama operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['P_d = T_v · ω_rel', 'P_d adalah daya disipasi, T_v adalah torsi yang didisipasikan, dan ω_rel adalah kecepatan sudut relatif antara bagian inersial dan rumah peredam.']</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika peredam pada pompa lumpur mendisipasikan torsi 18 N·m pada kecepatan sudut relatif 12 rad/s, daya yang berubah menjadi panas adalah P_d = 18 × 12 = 216 W. Panas tersebut perlu dibuang sesuai rancangan termal pabrikan.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan daya disipasi tidak menentukan suhu kesetimbangan tanpa data kapasitas panas, luas pelepasan panas.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan mode gagal harus dihubungkan dengan inspeksi berkala, batas suhu, serta catatan perubahan getaran mesin.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perubahan warna, kebocoran, atau kelonggaran karena mesin masih dapat beroperasi menunda deteksi kerusakan yang berkembang.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 7</p>
   </details>
-
   <details>
   <summary><h3>C. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin kapal bantu dengan ruang pemasangan terbatas, pilihan katalog harus mencocokkan dimensi hub, putaran maksimum, amplitudo torsi, dan kondisi termal secara bersamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk peredam Torsional Viskos pada Ujung Poros Engkol Sekilas</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: perkakas pemasangan, kelas toleransi komponen, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peredam Torsional Viskos pada Ujung Poros Engkol Sekilas diambil kasus yang memuat peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peredam Torsional Viskos pada Ujung Poros Engkol Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun proses pemilihan peredam katalog yang dapat ditelusuri dan diverifikasi.</p>
+  <h4>Poin bahasan</h4><p>['Ambil nomor model, kurva kapasitas, rentang putaran, dan batas suhu dari dokumen pabrikan yang berlaku.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan katalog adalah pencocokan kebutuhan sistem terhadap batas performa dan antarmuka mekanis yang dipublikasikan pabrikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_total = J_por os + J_peredam', 'Notasi J_por os berarti momen inersia bagian poros yang dimodelkan; ejaan dengan spasi ini hanya penanda nama besaran.']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menghindari ambiguitas notasi, momen inersia gabungan dapat ditulis J_total = J_shaft + J_damper. Jika J_shaft = 0,42 kg·m² dan J_damper = 0,08 kg·m², maka J_total = 0,50 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Katalog tidak selalu menyediakan data cukup untuk menghitung respons seluruh rangkaian poros; pada kondisi tersebut diperlukan data pabrikan tambahan atau analisis khusus.</p>
+  <h4>Keterkaitan</h4><p>Data katalog terverifikasi menjadi dasar pemeriksaan silang terhadap hitungan tangan dan gambar pemasangan.</p>
+  <h4>Kesalahan umum</h4><p>Memilih komponen hanya dari diameter luar tanpa memeriksa batas putaran dan kapasitas dinamis berisiko menghasilkan komponen yang tidak sesuai.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>D. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin kompresor udara dua silinder, pemeriksaan hitungan tangan dapat membantu mendeteksi kesalahan satuan atau data inersia sebelum model numerik yang lebih rinci dibuat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk peredam Torsional Viskos pada Ujung Poros Engkol Sekilas</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: rumus perkiraan kasar, sumber selisih utama, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peredam Torsional Viskos pada Ujung Poros Engkol Sekilas yang memuat peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peredam Torsional Viskos pada Ujung Poros Engkol Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa kewajaran frekuensi alami torsional model dua inersia yang dihubungkan poros elastis.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan geometri poros dan modulus geser dengan satuan konsisten.', 'Periksa apakah momen inersia kedua sisi mengacu pada sumbu yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi alami torsional adalah frekuensi osilasi bebas yang ditentukan oleh kekakuan puntir dan momen inersia sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan d = 0,020 m, G = 80 × 10⁹ Pa, dan L = 0,50 m, I_p = π(0,020)⁴/32 ≈ 1,571 × 10⁻⁸ m⁴ dan k_t ≈ 2513 N·m/rad. Dengan J_1 = 0,12 kg·m² dan J_2 = 0,08 kg·m², ω_n = √(2513 × 0,20/0,0096) ≈ 228,8 rad/s, sehingga f_n ≈ 36,4 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia tidak mencakup seluruh distribusi massa, kekakuan, redaman, maupun eksitasi periodik mesin kompresor.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan ini memberi nilai pembanding awal bagi model analisis torsional multitingkat.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan diameter dalam milimeter sementara panjang poros dinyatakan dalam meter membuat kekakuan puntir meleset besar karena diameter berpangkat empat.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
   </details>
-
   <details>
   <summary><h3>E. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin truk yang menerima penggantian peredam di bengkel lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk peredam Torsional Viskos pada Ujung Poros Engkol Sekilas</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, satuan tertukar, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peredam Torsional Viskos pada Ujung Poros Engkol Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peredam Torsional Viskos pada Ujung Poros Engkol Sekilas yang memuat peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (isolasi mulai efektif di atas akar 2 kali fn); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kerusakan akibat praktik pemasangan dan penanganan yang tidak sesuai.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan alat penarik atau pemasang yang ditentukan agar hub tidak menerima pukulan langsung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan adalah penyimpangan dari prosedur pemasangan atau penanganan yang dapat merusak komponen maupun mengubah kondisi kerja sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['T_baut harus mengikuti nilai dan metode pengencangan yang ditetapkan pabrikan untuk sambungan terkait.']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada truk yang menggunakan baut berulir metrik, teknisi harus memakai nilai torsi dari manual untuk ukuran, kelas kekuatan, dan kondisi pelumasan yang benar; nilai generik tanpa identifikasi sambungan tidak dapat dipastikan aman.</p>
+  <h4>Batas Cakupan</h4><p>Tidak ada nilai torsi baut universal karena kapasitas sambungan dipengaruhi ukuran, kelas baut, pelumasan.</p>
+  <h4>Keterkaitan</h4><p>Catatan pemasangan perlu disimpan bersama nomor seri komponen agar inspeksi dan penelusuran kegagalan dapat dilakukan.</p>
+  <h4>Kesalahan umum</h4><p>Memukul peredam hingga masuk ke poros dapat merusak bantalan, hub, atau elemen internal tanpa tanda kerusakan langsung.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>F. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin penggerak konveyor pabrik semen, keputusan desain harus menimbang hasil analisis torsional, keterbatasan ruang, kemampuan pemasangan, dan ketersediaan komponen pengganti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Pada akhir subbab, pembaca sanggup membedakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam peredam Torsional Viskos pada Ujung Poros Engkol Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk peredam Torsional Viskos pada Ujung Poros Engkol Sekilas</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, margin keamanan terpilih, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peredam Torsional Viskos pada Ujung Poros Engkol Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peredam Torsional Viskos pada Ujung Poros Engkol Sekilas diambil kasus yang memuat peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir, lalu peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peredam Torsional Viskos pada Ujung Poros Engkol Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merekam dasar teknis keputusan menerima, mengubah, atau menolak konfigurasi peredam.</p>
+  <h4>Poin bahasan</h4><p>['Nyatakan konfigurasi poros, inersia, kekakuan, redaman, dan rentang putaran yang dianalisis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah penetapan konfigurasi yang dipilih setelah kebutuhan, hasil analisis, batas komponen, dan risiko operasi ditinjau bersama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n²J', 'n adalah rasio kecepatan yang didefinisikan sebagai kecepatan sisi acuan dibagi kecepatan sisi komponen.']</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah komponen pada sisi roda gigi memiliki J = 0,015 kg·m² dan rasio kecepatan yang dirujuk ke poros mesin adalah n = 2, maka J_eq = 2² × 0,015 = 0,060 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Refleksi inersia ideal tidak memasukkan kelonggaran gigi, kehilangan daya, fleksibilitas poros, atau redaman sambungan.</p>
+  <h4>Keterkaitan</h4><p>Alasan keputusan akhir menjadi jejak audit bagi perubahan komponen dan evaluasi setelah mesin beroperasi.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah ukuran peredam berdasarkan satu puncak respons tanpa memeriksa ulang seluruh rentang operasi dapat memindahkan masalah ke kondisi putaran lain.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>G. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin uji laboratorium dengan motor penggerak dan kopling elastis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Pada akhir subbab, pembaca sanggup membedakan peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam peredam Torsional Viskos pada Ujung Poros Engkol Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk peredam Torsional Viskos pada Ujung Poros Engkol Sekilas</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: sudut tekan (derajat), tegangan izin (MPa), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk peredam Torsional Viskos pada Ujung Poros Engkol Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peredam Torsional Viskos pada Ujung Poros Engkol Sekilas untuk dipakai pada bab berikutnya, "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan makna simbol dan satuan yang diperlukan untuk membaca analisis torsional.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan rad sebagai satuan sudut dalam persamaan, meskipun rad secara dimensional tidak berdimensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi adalah sistem simbol dan satuan yang memberi arti tidak ambigu pada besaran dalam model dan hasil pengukuran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω = 2πf', 'ω_cr = √(k/m)', 'ω_cr adalah frekuensi sudut alami translasi untuk kekakuan k dan massa m, bukan frekuensi alami torsional.']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pengujian motor laboratorium dengan frekuensi 30 Hz, ω = 2π × 30 ≈ 188,5 rad/s. Jika sensor sudut mencatat amplitudo θ = 0,01 rad, besaran tersebut setara dengan sekitar 0,573° karena 0,01 × 180/π ≈ 0,573°.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan ω_cr = √(k/m) berlaku untuk model translasi satu derajat kebebasan dan tidak boleh digunakan langsung sebagai rumus torsional.</p>
+  <h4>Keterkaitan</h4><p>Notasi yang seragam menghubungkan data eksperimen, hitungan tangan, katalog, dan laporan analisis.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur Hz dengan rad/s tanpa faktor 2π menyebabkan salah tafsir frekuensi resonansi.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 17: Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional; Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional; Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional; Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas batas aman jarak putaran kerja terhadap kecepatan kritis torsional secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada generator diesel dengan poros baja pejal, pemeriksaan silang dapat dilakukan dengan membandingkan kekakuan poros dan inersia dua massa yang terhubung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: toleransi selisih persen, data ukur lapangan, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional diambil kasus yang memuat batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan, lalu batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Ke depan, hasilnya diteruskan ke "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan estimasi kecepatan kritis torsional dari model dua inersia konsisten dengan hitungan tangan sebelum hasil dipakai untuk menilai jarak operasi.</p>
+  <h4>Poin bahasan</h4><p>['Untuk poros pejal, hitung momen inersia polar penampang dari diameternya.', 'Hitung kekakuan torsional dengan panjang poros efektif dan modulus geser bahan.', 'Gunakan inersia pada kedua sisi poros dalam persamaan frekuensi alami torsional.', 'Ubah kecepatan sudut alami menjadi putaran per menit sebelum membandingkannya dengan putaran generator.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak relatif terhadap kecepatan kritis dihitung sebagai |N_op − N_cr| ÷ N_cr × 100%, dengan N_op sebagai putaran kerja dan N_cr sebagai putaran kritis torsional.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)', 'N_cr = 60ω_n/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros generator dengan G = 80 × 10⁹ Pa, d = 0,04 m, L = 1,2 m, J_1 = 0,8 kg·m², dan J_2 = 1,2 kg·m², diperoleh I_p = π(0,04)⁴/32 = 2,513 × 10⁻⁷ m⁴ dan k_t = 80 × 10⁹ × 2,513 × 10⁻⁷/1,2 = 16.755 N·m/rad. Selanjutnya ω_n = √(16.</p>
+  <h4>Batas Cakupan</h4><p>Hasil ini berlaku sebagai estimasi model dua inersia dengan poros seragam dan tumpuan yang tidak menambahkan kekakuan torsional signifikan; jarak 15,9% bukan bukti tunggal bahwa operasi aman.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan hitungan tangan menjadi pembanding awal bagi model transfer-matrix atau model elemen hingga yang memasukkan beberapa massa dan beberapa segmen poros.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mencampur satuan diameter milimeter dengan panjang meter saat menghitung I_p dan k_t.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rangkaian motor, gearbox, dan pompa sentrifugal, kesalahan lapangan kerap muncul ketika putaran dan inersia di sisi gearbox dipindahkan ke sisi acuan yang keliru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: daftar periksa satu halaman, jejak kesalahan pada angka lain, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kekeliruan penerapan yang dapat membuat pemisahan antara putaran kerja dan kecepatan kritis terlihat lebih besar atau lebih kecil daripada keadaan sebenarnya.</p>
+  <h4>Poin bahasan</h4><p>['Tentukan dahulu sisi acuan untuk semua putaran, inersia, dan kekakuan sebelum melakukan reduksi model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan acuan terjadi ketika besaran pada dua sisi transmisi dibandingkan tanpa transformasi rasio yang konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['J_eq = n²J', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'N = 60ω/(2π)']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gearbox pompa dengan rasio kecepatan acuan n = 3 dan inersia rotor pompa J = 0,20 kg·m², inersia ekuivalen pada sisi acuan menurut konvensi tersebut adalah J_eq = 3² × 0,20 = 1,80 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Relasi reduksi inersia itu hanya tepat untuk definisi rasio n yang dinyatakan dan transmisi ideal; efisiensi.</p>
+  <h4>Keterkaitan</h4><p>Setelah acuan besaran dipastikan, hasil pengukuran tachometer dan analisis orde dapat digunakan untuk membedakan resonansi torsional dari getaran yang bersumber pada komponen lain.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang lazim ialah memakai rpm motor untuk menilai resonansi sisi pompa tanpa mengubah basis kecepatan.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>C. Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada paket turbin uap dan kompresor, keputusan akhir perlu mempertimbangkan seluruh rentang putaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, kemudahan pasang dan ganti, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional yang memuat batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun dasar keputusan desain yang mengaitkan jarak frekuensi alami dengan sumber eksitasi dan kondisi operasi aktual.</p>
+  <h4>Poin bahasan</h4><p>['Petakan putaran kontinu, rentang start-up, rentang coast-down, dan putaran trip.', 'Bandingkan frekuensi alami torsional dengan frekuensi eksitasi yang relevan beserta harmoniknya.', 'Tinjau amplitudo respons dan tegangan bolak-balik pada poros serta sambungan.', 'Jika pemisahan tidak memadai, pertimbangkan perubahan kekakuan, inersia, redaman, atau strategi pengoperasian.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah penetapan konfigurasi dan batas operasi berdasarkan pemisahan resonansi yang terverifikasi terhadap sumber eksitasi serta kriteria tegangan dan keandalan yang berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['Pemisahan relatif = |N_op − N_cr|/N_cr × 100%', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kompresor dengan kecepatan kritis torsional hasil analisis 2.400 rpm, titik operasi 1.800 rpm memiliki pemisahan relatif |1.800 − 2.400|/2.400 × 100% = 25%. Titik operasi 3.600 rpm memiliki pemisahan 50%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak ada satu persentase pemisahan yang otomatis menjamin aman untuk semua turbin dan kompresor; kriteria penerimaan harus mengikuti spesifikasi proyek, standar yang dipakai, serta hasil analisis respons.</p>
+  <h4>Keterkaitan</h4><p>Keputusan ini meneruskan hasil identifikasi mode dan sumber eksitasi menjadi persyaratan desain, pengujian.</p>
+  <h4>Kesalahan umum</h4><p>Menetapkan desain hanya dari jarak putaran kontinu dapat melewatkan resonansi yang dilalui saat akselerasi atau resonansi harmonik yang tetap berada dekat dengan frekuensi eksitasi.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>D. Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada meja rol penggilingan yang digerakkan motor dan kopling, konsistensi notasi membantu teknisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), kekasaran permukaan Ra (µm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional diambil kasus yang memuat batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, lalu batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan arti simbol dan satuan agar perhitungan kekakuan, inersia, frekuensi, serta putaran kritis tidak tercampur antarlembar kerja.</p>
+  <h4>Poin bahasan</h4><p>['Gunakan rad/s untuk kecepatan sudut ketika memasukkan nilai ke persamaan dinamis.', 'Nyatakan frekuensi dalam Hz dan putaran dalam rpm secara terpisah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi adalah pemetaan simbol ke besaran fisik beserta satuannya dan basis acuannya, sehingga setiap variabel dalam model dapat ditafsirkan secara konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['k_t: kekakuan torsional, N·m/rad', 'J: momen inersia massa, kg·m²', 'G: modulus geser, Pa', 'I_p: momen inersia polar luas, m⁴', 'ω_n: frekuensi sudut alami, rad/s'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rol yang berputar 900 rpm, kecepatan sudutnya adalah ω = 2π × 900/60 = 30π rad/s ≈ 94,25 rad/s. Menuliskan nilai itu sebagai 900 rad/s akan mencampur satuan putaran per menit dengan kecepatan sudut.</p>
+  <h4>Batas Cakupan</h4><p>Satuan rad sering diperlakukan tak berdimensi dalam analisis dimensional, tetapi pencantumannya pada besaran sudut tetap membantu mencegah kekeliruan konversi.</p>
+  <h4>Keterkaitan</h4><p>Notasi yang seragam memungkinkan hasil pengukuran sudut puntir dan torsi pada rol dicocokkan dengan parameter model dinamis.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan notasi yang umum ialah memakai simbol N untuk kecepatan putaran sekaligus gaya dalam catatan yang sama tanpa memberi indeks atau keterangan.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
   <details>
   <summary><h3>E. Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada transmisi konveyor tambang, model awal dapat memakai beberapa inersia yang terhubung oleh poros dan kopling, tetapi tiap asumsi perlu dicatat sebelum hasilnya dijadikan batas operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: kondisi tumpuan ujung, beban kerja terukur, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional yang memuat batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional untuk dipakai pada bab berikutnya, "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan persamaan kerja untuk estimasi mode torsional dan kondisi ketika persamaan tersebut perlu diganti atau dilengkapi dengan model yang lebih rinci.</p>
+  <h4>Poin bahasan</h4><p>['Model dua inersia menganggap tiap inersia terkonsentrasi pada satu simpul dan poros penghubung memiliki kekakuan torsional terwakili.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan kerja adalah hubungan analitis yang digunakan untuk memperoleh estimasi frekuensi alami torsional dengan asumsi geometri, sifat material.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['I_p = πd⁴/32', 'k_t = G·I_p/L', 'ω_n = √(k_t(J_1+J_2)/(J_1J_2))', 'f_n = ω_n/(2π)', 'J_eq = n²J']</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk satu bentang poros konveyor dengan G = 79 × 10⁹ Pa, d = 0,03 m, dan L = 0,8 m, I_p = π(0,03)⁴/32 = 7,952 × 10⁻⁸ m⁴. Kekakuannya adalah k_t = 79 × 10⁹ × 7,952 × 10⁻⁸/0,8 ≈ 7.853 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan batang seragam tidak menangkap distribusi massa kontinu, perubahan diameter, kelenturan gigi.</p>
+  <h4>Keterkaitan</h4><p>Estimasi analitis menjadi masukan awal untuk model rotor yang lebih lengkap dan untuk menentukan kebutuhan pengukuran torsi atau getaran selama pengujian.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan persamaan dua inersia pada konveyor panjang tanpa memeriksa mode tambahan dapat melewatkan resonansi yang timbul dari bentang poros dan massa antara.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas; Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas; Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas; Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas pengukuran kecepatan kritis lateral dengan uji lari naik (run-up) sekilas secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada pompa sentrifugal multitingkat, pencatatan satuan yang konsisten membantu membedakan putaran poros dari frekuensi getaran lateral.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: torsi terpasang (N·m), lebar muka (mm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas diambil kasus yang memuat pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, lalu pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Ke depan, hasilnya diteruskan ke "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali besaran dan satuan yang lazim dipakai saat menyiapkan pengukuran run-up.</p>
+  <h4>Poin bahasan</h4><p>['N menyatakan kecepatan putar dalam putaran per menit (rpm).', 'f menyatakan frekuensi getaran dalam hertz (Hz).</p>
+  <h4>Definisi &amp; notasi</h4><p>{'kecepatan_kritis_lateral': 'Kecepatan putar ketika frekuensi eksitasi terkait putaran berimpit atau mendekati frekuensi alami lateral rotor dan penyangganya.', 'run_up': 'Pengujian dengan menaikkan kecepatan mesin secara terkendali sambil merekam respons getaran dan putaran.', 'frekuensi_1X': 'Frekuensi komponen getaran yang muncul satu kali untuk setiap putaran poros.'}</p>
+  <h4>Rumus &amp; prosedur</h4><p>['f₁X = N/60', 'ω₁X = 2πN/60', 'ω_cr = 2πN_cr/60']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pompa yang berputar 1800 rpm, frekuensi 1X adalah 1800/60 = 30 Hz, sedangkan frekuensi sudutnya 2π × 30 ≈ 188,50 rad/s.</p>
+  <h4>Batas Cakupan</h4><p>Nilai putaran dari tachometer harus menggunakan basis yang sama dengan data getaran; frekuensi dalam Hz tidak boleh langsung disamakan dengan kecepatan dalam rpm.</p>
+  <h4>Keterkaitan</h4><p>Notasi ini menjadi dasar untuk menghubungkan pembacaan tachometer dengan spektrum getaran dan kurva amplitudo terhadap putaran.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur satuan rpm, Hz, dan rad/s dapat menghasilkan penentuan lokasi puncak respons yang keliru.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018</p>
   </details>
-
   <details>
   <summary><h3>B. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Untuk kipas industri dengan bantalan lentur, model satu derajat kebebasan dapat memberi perkiraan awal sebelum respons rotordinamik yang lebih lengkap digunakan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Pada akhir subbab, pembaca sanggup membedakan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: faktor beban aplikasi, pengaruh beban kejut, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan persamaan dasar yang mengaitkan kekakuan, massa, dan frekuensi alami lateral.</p>
+  <h4>Poin bahasan</h4><p>['Model sederhana menganggap rotor dan penyangga dapat diwakili oleh massa efektif m serta kekakuan lateral k.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'massa_efektif': 'Massa ekuivalen yang berpartisipasi dominan dalam mode lateral yang sedang ditinjau.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['ω_cr = √(k/m)', 'f_n = ω_n/(2π)', 'N_cr = 60f_n']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kipas, gunakan k = 1.600.000 N/m dan m = 100 kg. Maka ω_cr = √(1.600.000/100) = √16.000 ≈ 126,49 rad/s, f_n = 126,49/(2π) ≈ 20,13 Hz, dan N_cr ≈ 60 × 20,13 = 1208 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Perkiraan tersebut mengandaikan sistem linear dengan satu mode dominan; efek giroskopik, redaman, kopling antarbantalan.</p>
+  <h4>Keterkaitan</h4><p>Hasil model dapat dibandingkan dengan puncak amplitudo dan perubahan fase yang terukur selama run-up.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap puncak amplitudo selalu tepat sama dengan frekuensi alami tak teredam mengabaikan pengaruh redaman dan laju sapuan putaran.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>C. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada turbin kecil berpenggerak motor, urutan pemeriksaan dan pencatatan yang disiplin mengurangi risiko salah menafsirkan lonjakan getaran sesaat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pencatatan hasil antara, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas yang memuat pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyusun alur pengolahan data run-up dari pemeriksaan awal sampai estimasi kecepatan kritis.</p>
+  <h4>Poin bahasan</h4><p>['Periksa pemasangan sensor, arah ukur lateral, kalibrasi, dan kanal tachometer sebelum mesin dijalankan.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'puncak_respons': 'Nilai amplitudo lokal yang menonjol pada kurva getaran terhadap putaran dan perlu diperiksa terhadap data fase serta spektrum.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['f₁X = N/60', 'ω₁X = 2πN/60', 'N_cr ≈ N_puncak']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada turbin kecil, puncak respons lateral yang konsisten terukur pada 2400 rpm. Frekuensi 1X pada titik itu adalah 2400/60 = 40 Hz dan frekuensi sudutnya 2π × 40 ≈ 251,33 rad/s; estimasi awal kecepatan kritis adalah 2400 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Puncak tunggal tidak cukup untuk menetapkan mode kritis apabila gangguan proses, perubahan beban.</p>
+  <h4>Keterkaitan</h4><p>Langkah ini menerapkan notasi pada subbab A dan memakai interpretasi model sederhana yang dibahas pada subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil nilai maksimum dari satu kanal tanpa memeriksa tachometer, fase, atau pengulangan sapuan dapat menandai gangguan sebagai resonansi.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>D. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada kompresor proses, grafik bode dan peta frekuensi membantu membedakan komponen 1X dari komponen getaran lain selama kenaikan putaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, interpolasi antarbaris, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membaca tabel data run-up serta grafik standar untuk menemukan daerah respons lateral yang menonjol.</p>
+  <h4>Poin bahasan</h4><p>['Tabel run-up sebaiknya memuat waktu, putaran, amplitudo getaran, fase, dan status kondisi operasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'grafik_bode': 'Penyajian amplitudo dan fase respons sebagai fungsi frekuensi atau kecepatan putar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['f₁X = N/60', 'N = 60f₁X']</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam tabel kompresor, puncak respons tercatat pada 3600 rpm. Konversinya adalah 3600/60 = 60 Hz; pada peta frekuensi, titik tersebut perlu dicocokkan dengan garis 1X dan perubahan fase yang bersesuaian.</p>
+  <h4>Batas Cakupan</h4><p>Skala grafik, resolusi frekuensi, dan interval pencatatan putaran memengaruhi ketelitian pembacaan lokasi puncak.</p>
+  <h4>Keterkaitan</h4><p>Penyajian grafik merangkum data yang dikumpulkan melalui prosedur run-up dan membantu memeriksa konsistensi antar kanal.</p>
+  <h4>Kesalahan umum</h4><p>Membaca puncak pada grafik tanpa memeriksa skala sumbu atau jenis komponen spektrum dapat menyebabkan salah identifikasi frekuensi kritis.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>E. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rotor generator, keputusan melewati daerah kritis harus mempertimbangkan batas getaran yang berlaku, rancangan mesin, dan ketentuan operasi fasilitas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Pada akhir subbab, pembaca sanggup membedakan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, margin terhadap beban puncak, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas yang memuat pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara menilai jarak operasi terhadap kecepatan kritis tanpa mengabaikan kriteria penerimaan yang relevan.</p>
+  <h4>Poin bahasan</h4><p>['Tentukan kecepatan kritis dari data tervalidasi dan identifikasi rentang ketidakpastian pengukurannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'faktor_pemisahan': 'Ukuran jarak antara kecepatan operasi dan kecepatan kritis menurut definisi yang ditetapkan dalam standar atau spesifikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['f_n = N_cr/60', 'S = |N_op − N_cr|/N_cr']</p>
+  <h4>Contoh &amp; latihan</h4><p>Generator memiliki kecepatan kritis terukur 3000 rpm dan kecepatan operasi kontinu 3600 rpm. Faktor pemisahan menurut definisi S di atas adalah |3600 − 3000|/3000 = 0,20 atau 20 persen.</p>
+  <h4>Batas Cakupan</h4><p>Nilai faktor pemisahan pada contoh bukan batas universal; batas penerimaan bergantung pada jenis mesin.</p>
+  <h4>Keterkaitan</h4><p>Penilaian keselamatan menggunakan hasil estimasi kritis dan pembacaan grafik, lalu menerjemahkannya menjadi keputusan operasi yang terdokumentasi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap satu angka faktor pemisahan sebagai aturan umum untuk semua mesin dapat menghasilkan keputusan operasi yang tidak sesuai.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>F. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Saat menguji blower berkecepatan tinggi, perlindungan personel dan integritas rotor harus menjadi prioritas sebelum pencarian puncak respons dilakukan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: keausan berlebih, keausan berlebih, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas yang memuat pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas untuk dipakai pada bab berikutnya, "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kondisi yang dapat merusak mesin atau membuat hasil run-up tidak dapat dipercaya.</p>
+  <h4>Poin bahasan</h4><p>['Hentikan pengujian jika getaran meningkat tajam, muncul bunyi benturan, atau terjadi indikasi gesekan rotor dengan komponen diam.</p>
+  <h4>Definisi &amp; notasi</h4><p>{'sinyal_jenuh': 'Kondisi ketika keluaran sensor atau sistem akuisisi mencapai batas rentangnya sehingga amplitudo sebenarnya tidak lagi terwakili.</p>
+  <h4>Rumus &amp; prosedur</h4><p>['f₁X = N/60']</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada blower, alarm getaran aktif saat pembacaan putaran 1500 rpm. Frekuensi 1X pada saat itu adalah 1500/60 = 25 Hz. Pengujian dihentikan dan kondisi mesin diperiksa, bukan diteruskan hanya untuk mencari puncak yang lebih tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Penghentian uji harus mengikuti batas proteksi mesin dan prosedur keselamatan fasilitas; angka pada contoh bukan setelan alarm yang direkomendasikan.</p>
+  <h4>Keterkaitan</h4><p>Pencegahan mode gagal melindungi mesin sekaligus menjaga agar data run-up yang dipakai untuk menetapkan kecepatan kritis tetap sahih.</p>
+  <h4>Kesalahan umum</h4><p>Menonaktifkan proteksi atau meneruskan pengujian setelah tanda bahaya muncul dapat meningkatkan risiko kerusakan rotor dan membahayakan personel.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 19: Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Torsi yang Bergetar: Getaran Torsional Poros dan Sistem Transmisi" (rumpun Getaran Mekanik). Isi bab bergerak melalui mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat; Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat; Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat; Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan getaran torsional poros dan kecepatan kritis lateral sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas mode gagal lelah poros akibat resonansi torsional yang terlewat secara terstruktur dan terukur.</p>
   <details>
   <summary><h3>A. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada penggerak kompresor reciprocating, grafik amplitudo respons torsional harus dibaca bersama frekuensi eksitasi harmonik, bukan sebagai kurva kecepatan putar saja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Pada akhir subbab, pembaca sanggup membedakan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: skala sumbu grafik, pembulatan ke arah aman, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat diambil kasus yang memuat mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel, lalu mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Ke depan, hasilnya diteruskan ke "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan apakah puncak respons torsional berimpit dengan harmonik torsi kompresor dan mengenali kondisi yang dapat memicu retak lelah poros.</p>
+  <h4>Poin bahasan</h4><p>['Catat satuan frekuensi pada grafik, misalnya Hz, rad/s, atau siklus per menit, sebelum membandingkan nilainya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi torsional terjadi ketika frekuensi eksitasi torsi berada dekat frekuensi alami torsional sehingga respons sudut atau tegangan bolak-balik meningkat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua inersia yang dihubungkan poros elastis, k_t = G·I_p/L, I_p = πd⁴/32, ω_n = √(k_t(J_1+J_2)/(J_1J_2)), dan f_n = ω_n/(2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan G = 80 × 10⁹ Pa, d = 0,04 m, L = 0,8 m, J_1 = 0,12 kg·m², dan J_2 = 0,08 kg·m², I_p = π(0,04)⁴/32 = 2,513 × 10⁻⁷ m⁴. Maka k_t = 80 × 10⁹ × 2,513 × 10⁻⁷/0,8 = 25.133 N·m/rad, ω_n = √(25.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan dua inersia merupakan penyederhanaan; poros bertingkat, kopling fleksibel.</p>
+  <h4>Keterkaitan</h4><p>Hasil pembacaan grafik menjadi masukan untuk evaluasi batas aman tegangan bolak-balik dan penentuan rentang kecepatan terlarang.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan putaran poros dalam rpm langsung dengan frekuensi alami dalam Hz tanpa konversi dan tanpa memperhitungkan orde harmonik.</p>
+  <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
-
   <details>
   <summary><h3>B. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada transmisi roda gigi mesin pengangkat, pemeriksaan batas aman perlu memasukkan torsi transien ketika beban mulai terangkat, bukan hanya torsi rata-rata selama operasi stabil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: tegangan luluh material, syarat diterima atau ditolak, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat yang memuat mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan kriteria penerimaan yang menghubungkan tegangan geser bolak-balik, kekuatan lelah terkoreksi, dan faktor keamanan.</p>
+  <h4>Poin bahasan</h4><p>['Bedakan torsi rata-rata dari amplitudo torsi bolak-balik yang menghasilkan siklus lelah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan lelah adalah rasio kapasitas lelah yang diizinkan terhadap tegangan lelah yang dihitung untuk kondisi dan umur desain yang ditetapkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk poros pejal berdiameter d, tegangan geser nominal akibat torsi T adalah τ = 16T/(πd³). Pemeriksaan lelah harus memakai komponen tegangan bolak-balik dan batas lelah terkoreksi yang sesuai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros pejal berdiameter 0,03 m dengan amplitudo torsi 18 N·m, tegangan geser nominal bolak-balik ialah τ_a = 16 × 18/(π × 0,03³) = 3,40 × 10⁶ Pa, atau 3,40 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Nilai tegangan nominal saja tidak cukup untuk menyatakan aman; evaluasi harus memakai sifat material aktual dan geometri lokal, terutama di bahu poros serta alur pasak.</p>
+  <h4>Keterkaitan</h4><p>Kriteria batas aman mengubah hasil analisis resonansi menjadi persyaratan dimensi poros, material.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap faktor keamanan terhadap luluh statis otomatis menjamin umur lelah saat poros menerima torsi siklik dekat resonansi.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>C. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada poros penggerak kipas menara pendingin, retak dapat berawal dari alur pasak lalu berkembang akibat siklus torsi berulang yang diperkuat ketidakstabilan kecepatan motor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, panas berlebih, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat diambil kasus yang memuat mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah, lalu mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali bentuk kerusakan yang berhubungan dengan resonansi torsional agar inspeksi dan tindakan pencegahan diarahkan ke lokasi serta mekanisme yang tepat.</p>
+  <h4>Poin bahasan</h4><p>['Retak lelah torsional dapat bermula di diskontinuitas geometri dan berkembang melintang atau mengikuti bidang geser.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mode gagal lelah torsional adalah kerusakan progresif akibat tegangan geser berulang, yang pada akhirnya mengurangi luas penampang efektif sampai poros patah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tegangan geser nominal pada poros pejal dapat diperkirakan dengan τ = 16T/(πd³); tegangan lokal meningkat oleh konsentrasi tegangan dan respons dinamis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros kipas pejal berdiameter 0,05 m yang menerima amplitudo torsi 120 N·m, τ_a = 16 × 120/(π × 0,05³) = 4.889.000 Pa, atau sekitar 4,89 MPa. Angka nominal tersebut tidak mencakup penguatan tegangan di dasar alur pasak.</p>
+  <h4>Batas Cakupan</h4><p>Pola permukaan patah tidak boleh digunakan sendirian untuk memastikan penyebab; perlu dikaitkan dengan riwayat operasi.</p>
+  <h4>Keterkaitan</h4><p>Identifikasi lokasi awal retak membantu menentukan apakah mitigasi harus berupa perubahan geometri, peredaman.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti poros yang patah dengan komponen berdimensi sama tanpa menyelidiki sumber eksitasi yang menyebabkan siklus tegangan berulang.</p>
+  <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 9</p>
   </details>
-
   <details>
   <summary><h3>D. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mixer industri dengan kopling elastomer, angka torsi nominal pada katalog tidak dengan sendirinya membuktikan bahwa kopling cocok untuk spektrum torsi berdenyut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ukuran pasang dan suaian, kelas toleransi komponen, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat yang memuat mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memilih kopling berdasarkan kapasitas torsi, rentang kecepatan, kekakuan torsional, batas suhu, dan kesesuaian dengan kondisi dinamis mesin.</p>
+  <h4>Poin bahasan</h4><p>['Baca definisi kapasitas torsi katalog dan pastikan apakah nilainya kontinu, puncak, atau hanya berlaku untuk durasi singkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional komponen adalah perubahan torsi yang diperlukan untuk menghasilkan perubahan sudut puntir tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika katalog memberikan kekakuan torsional k_t dan inersia yang terhubung J_1 serta J_2, pendekatan dua inersia memberi ω_n = √(k_t(J_1+J_2)/(J_1J_2)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kopling dengan k_t = 12.000 N·m/rad yang menghubungkan rotor mixer J_1 = 0,20 kg·m² dan beban J_2 = 0,30 kg·m², ω_n = √(12.000 × 0,50/(0,20 × 0,30)) = √100.000 = 316,2 rad/s. Frekuensi alami pendekatannya adalah f_n = 316,2/(2π) = 50,3 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Data katalog hanya berlaku untuk konfigurasi, suhu, dan kondisi pemasangan yang dinyatakan pabrikan; kekakuan dapat berubah seiring suhu dan penuaan elastomer.</p>
+  <h4>Keterkaitan</h4><p>Pemilihan komponen harus diselaraskan dengan analisis sistem lengkap agar komponen pengganti tidak memindahkan resonansi ke rentang operasi.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kopling hanya karena diameter lubang dan torsi nominalnya cocok, sementara kekakuan torsional atau batas kecepatan tidak diperiksa.</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
   </details>
-
   <details>
   <summary><h3>E. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada unit pompa sentrifugal berpenggerak motor, model komputasi perlu diperiksa silang dengan estimasi sederhana agar kesalahan satuan atau inersia tidak luput dari peninjauan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, sumber selisih utama, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat yang memuat mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menguji kewajaran keluaran model dengan hitungan tangan yang transparan dan dapat diulang oleh perancang lain.</p>
+  <h4>Poin bahasan</h4><p>['Tuliskan semua inersia dalam kg·m² dan kekakuan torsional dalam N·m/rad.', 'Periksa apakah hasil frekuensi alami berubah secara masuk akal ketika diameter poros atau kekakuan sambungan diubah.', 'Bandingkan bentuk model sederhana dengan asumsi batas dan titik sambungan model numerik.']</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah verifikasi independen terhadap hasil analisis utama dengan metode sederhana yang menggunakan asumsi dan satuan yang dapat dilacak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk poros pejal seragam, k_t = G·I_p/L dan I_p = πd⁴/32; untuk dua inersia, ω_n = √(k_t(J_1+J_2)/(J_1J_2)) dan f_n = ω_n/(2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan G = 80 × 10⁹ Pa, d = 0,03 m, dan L = 0,6 m, I_p = π(0,03)⁴/32 = 7,952 × 10⁻⁸ m⁴ dan k_t = 80 × 10⁹ × 7,952 × 10⁻⁸/0,6 = 10.603 N·m/rad. Jika J_1 = 0,10 kg·m² dan J_2 = 0,15 kg·m², ω_n = √(10.</p>
+  <h4>Batas Cakupan</h4><p>Hitungan tangan mengabaikan fleksibilitas lokal, redaman, dan mode tambahan; selisih terhadap model rinci perlu ditelusuri, bukan dihapus dengan faktor koreksi tanpa dasar.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan silang memberikan dasar untuk menilai apakah keluaran perangkat lunak konsisten dengan fisika sistem sebelum keputusan desain dibuat.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan momen inersia massa dalam kg·m² sebagai momen kutub luas dalam m⁴ pada rumus kekakuan poros.</p>
+  <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
   </details>
-
   <details>
   <summary><h3>F. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada mesin penghancur di bengkel perawatan, pemasangan kopling dengan ketidakselarasan dan pengencangan baut yang tidak merata dapat menambah getaran serta memperburuk beban siklik poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: tanda tegangan terbalik, diameter dalam dan luar tertukar, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat diambil kasus yang memuat mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah praktik pemasangan dan perbaikan yang mengubah kondisi batas sistem atau menimbulkan konsentrasi tegangan baru.</p>
+  <h4>Poin bahasan</h4><p>['Jaga keselarasan poros dan ikuti urutan serta torsi pengencangan yang ditentukan pabrikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan di bengkel adalah penyimpangan proses pemasangan atau perbaikan yang mengubah geometri, kekakuan, redaman.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk estimasi torsi puntir poros pejal, τ = 16T/(πd³); perubahan diameter lokal yang kecil dapat menaikkan tegangan nominal secara nyata karena ketergantungan pada d³.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada poros pejal berdiameter 0,04 m dengan torsi 80 N·m, τ = 16 × 80/(π × 0,04³) = 6.366.000 Pa, atau 6,37 MPa. Jika diameter efektif pada bagian yang dikerjakan turun menjadi 0,038 m, tegangan nominal menjadi 16 × 80/(π × 0,038³) = 7,42 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan tersebut menganggap poros bulat pejal dan torsi seragam; takik, alur.</p>
+  <h4>Keterkaitan</h4><p>Mutu pelaksanaan menentukan apakah kondisi nyata tetap sesuai asumsi analisis dan spesifikasi komponen.</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan bekas retak dengan menggerinda tanpa memeriksa kedalaman retak, diameter akhir, radius transisi.</p>
+  <p><strong>Sumber:</strong> API 684</p>
   </details>
-
   <details>
   <summary><h3>G. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <p><strong>Catatan:</strong> Pada rangkaian turbin uap dan generator, keputusan akhir perlu mempertimbangkan perubahan kecepatan selama start-up serta kebutuhan melewati daerah resonansi dengan prosedur yang terkendali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: biaya dan ketersediaan, alasan kandidat gugur, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat diambil kasus yang memuat mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir, lalu mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat. Hal-hal di luar itu, termasuk perluasan ke prosedur balancing massa berputar (milik rumpun Kinematika dan Dinamika Mesin), teori rotor giroskopik mendalam, dan kegagalan poros (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Getaran Mekanik. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun keputusan desain yang dapat ditelusuri dari hasil analisis, batas operasi, dan konsekuensi kegagalan.</p>
+  <h4>Poin bahasan</h4><p>['Pilih perubahan desain berdasarkan penyebab dominan, seperti pemisahan frekuensi, pengurangan eksitasi, atau penambahan redaman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah pemilihan konfigurasi dan batas operasi yang memenuhi persyaratan kekuatan, umur lelah, fungsi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk poros pejal seragam, k_t = G·I_p/L dengan I_p = πd⁴/32; frekuensi alami harus dibandingkan dengan frekuensi eksitasi dan harmoniknya sepanjang rentang operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros generator dengan G = 80 × 10⁹ Pa, d = 0,06 m, dan L = 1,2 m, I_p = π(0,06)⁴/32 = 1,272 × 10⁻⁶ m⁴, sehingga k_t = 80 × 10⁹ × 1,272 × 10⁻⁶/1,2 = 84.823 N·m/rad.</p>
+  <h4>Batas Cakupan</h4><p>Keputusan akhir tidak boleh didasarkan pada frekuensi alami poros terisolasi saja; kopling, rotor, beban.</p>
+  <h4>Keterkaitan</h4><p>Dokumentasi keputusan menghubungkan analisis resonansi, kriteria lelah, pemilihan komponen.</p>
+  <h4>Kesalahan umum</h4><p>Menyetujui rancangan hanya karena frekuensi alami nominal berada di luar putaran operasi normal, tanpa memeriksa harmonik.</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 / API 684</p>
   </details>
-
 </details>
