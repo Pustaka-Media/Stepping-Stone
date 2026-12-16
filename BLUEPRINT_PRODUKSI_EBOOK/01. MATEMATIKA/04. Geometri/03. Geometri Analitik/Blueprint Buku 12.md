@@ -2048,7 +2048,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan titik kuasa dari tiga lingkaran terpisah: L1: x² + y² + x + y - 14 = 0, L2: x² + y² - 1 = 0, dan L3: x² + y² + 3x - 2y - 26 = 0. Garis kuasa I (L1 - L2 = 0): x + y = 13? Cek konstanta: -14 - (-1) = -13, jadi x + y - 13 = 0 → x + y = 13. Garis kuasa II (L2 - L3 = 0): -3x + 2y + 25 = 0 → 3x - 2y = 25. Eliminasi: dari x + y = 13 kalikan 2 → 2x + 2y = 26; jumlahkan dengan 3x - 2y = 25 menghasilkan 5x = 51 → x = 51/5 = 10,2 dan y = 13 - 10,2 = 2,8. Cek pada L1 - L3 = 0 (-2x + 3y + 12 = 0): -2(10,2) + 3(2,8) + 12 = -20,4 + 8,4 + 12 = 0, tepat! Latihan: cari titik kuasa dari x²+y²=4, (x-4)²+y²=1, dan x²+(y-6)²=9.</p>
+  <p>Tentukan titik kuasa dari tiga lingkaran terpisah: L1: x² + y² + x + y - 14 = 0, L2: x² + y² - 1 = 0, dan L3: x² + y² + 3x - 2y - 26 = 0. Garis kuasa I (L1 - L2 = 0): x + y - 13 = 0 atau x + y = 13. Garis kuasa II (L2 - L3 = 0): -3x + 2y + 25 = 0 → 3x - 2y = 25. Eliminasi: dari x + y = 13 kalikan 2 → 2x + 2y = 26; jumlahkan dengan 3x - 2y = 25 menghasilkan 5x = 51 → x = 51/5 = 10,2 dan y = 13 - 10,2 = 2,8. Cek pada L1 - L3 = 0 (-2x + 3y + 12 = 0): -2(10,2) + 3(2,8) + 12 = -20,4 + 8,4 + 12 = 0, tepat! Latihan: cari titik kuasa dari x²+y²=4, (x-4)²+y²=1, dan x²+(y-6)²=9.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konstruksi lingkaran ortogonal terhadap tiga lingkaran dari titik kuasa positif secara mendalam.</p>
@@ -2660,7 +2660,7 @@
   <p>Mengasumsikan pengukuran jarak bebas galat (ideal); kasus zona ketidakpastian akibat galat dibahas secara kualitatif pada Bab 17–18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi penerapan langsung perpotongan dua lingkaran ke dunia nyata yang dilanjutkan dengan pemodelan jaringan seluler di Bab 18. Sumber: Anton, H., &amp; Rorres, C. (2013), Elementary Linear Algebra / Analytic Geometry Applications, Bab 1.</p>
+  <p>Menjadi penerapan langsung perpotongan dua lingkaran ke dunia nyata yang dilanjutkan dengan pemodelan jaringan seluler di Bab 18. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.2 hlm. 66–67.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melaporkan salah satu titik potong saja padahal tidak ada syarat tambahan (seperti y lebih dari 0 atau stasiun ke-3) untuk menyingkirkan titik simetris satunya.</p>
@@ -3182,7 +3182,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diketahui segitiga siku-siku dengan titik sudut P(2, 1), Q(14, 1), dan R(2, 6). Panjang sisi horizontal PQ = 12, sisi vertikal PR = 5, dan hipotenusa QR = √(12² + 5²) = 13. Jari-jari dalamnya r = (12 + 5 - 13)/2 = 4/2 = 2. Karena siku-siku di P(2, 1) dengan sisi sejajar sumbu X ke kanan dan sumbu Y ke atas, pusat dalam I terletak pada jarak r = 2 dari kedua kaki siku-siku: I(2 + 2, 1 + 2) = (4, 3). Persamaan lingkaran dalamnya (x - 4)² + (y - 3)² = 4. Titik singgungnya pada PQ adalah (4, 1), pada PR adalah (2, 3), dan pada QR (garis 5x + 12y - 82 = 0) adalah perpotongan dengan garis normal 12x - 5y - 33 = 0, yaitu (796/169, 417/169). Latihan: tentukan persamaan lingkaran dalam dan titik singgung pada kaki siku-siku segitiga (-1, -2), (7, -2), dan (-1, 4).</p>
+  <p>Diketahui segitiga siku-siku dengan titik sudut P(2, 1), Q(14, 1), dan R(2, 6). Panjang sisi horizontal PQ = 12, sisi vertikal PR = 5, dan hipotenusa QR = √(12² + 5²) = 13. Jari-jari dalamnya r = (12 + 5 - 13)/2 = 4/2 = 2. Karena siku-siku di P(2, 1) dengan sisi sejajar sumbu X ke kanan dan sumbu Y ke atas, pusat dalam I terletak pada jarak r = 2 dari kedua kaki siku-siku: I(2 + 2, 1 + 2) = (4, 3). Persamaan lingkaran dalamnya (x - 4)² + (y - 3)² = 4. Titik singgungnya pada PQ adalah (4, 1), pada PR adalah (2, 3), dan pada QR (garis 5x + 12y - 82 = 0) adalah perpotongan dengan garis normal 12x - 5y - 33 = 0, yaitu (62/13, 63/13). Latihan: tentukan persamaan lingkaran dalam dan titik singgung pada kaki siku-siku segitiga (-1, -2), (7, -2), dan (-1, 4).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pintasan r = (a + b - c)/2 khusus hanya untuk segitiga siku-siku; segitiga lancip atau tumpul wajib memakai r = L/s.</p>
@@ -3312,7 +3312,7 @@
   <p>Model mengasumsikan gelombang radar merambat bebas hambatan (tanpa efek kelengkungan bumi maupun penghalang topografi) di bidang datar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan model pertidaksamaan cakram dari Bab 1E dan Bab 5 ke dalam skenario pemantauan spasial nyata. Sumber: Anton, H., &amp; Rorres, C. (2013), Elementary Linear Algebra / Analytic Geometry Applications, Bab 1.</p>
+  <p>Menerapkan model pertidaksamaan cakram dari Bab 1E dan Bab 5 ke dalam skenario pemantauan spasial nyata. Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.1 hlm. 140–141.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampuradukkan satuan fisik (km) dengan satuan grid peta (misalnya memasukkan R = 65 langsung ke persamaan padahal koordinat pusat dalam grid 5 km).</p>
