@@ -1020,7 +1020,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji dua pertanyaan: (1) Apakah $p$ menjamin $q$ ($p \to q$)? (2) Apakah tanpa $p$, $q$ mustahil ($q \to p$)? Bila keduanya ya, maka perlu dan cukup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Sudut suatu segitiga berjumlah $180^\circ$' — atau lebih tepat 'Suatu bilangan bulat habis dibagi $6$' adalah syarat perlu dan cukup bagi 'bilangan itu habis dibagi $2$ sekaligus habis dibagi $3$'. Latihan: Apakah 'bangun adalah persegi' syarat perlu dan cukup bagi 'keempat sisinya sama panjang'?</p>
+  <p>Contoh: 'Suatu bilangan bulat habis dibagi $6$' adalah syarat perlu dan cukup bagi 'bilangan itu habis dibagi $2$ sekaligus habis dibagi $3$'. Latihan: Apakah 'bangun adalah persegi' syarat perlu dan cukup bagi 'keempat sisinya sama panjang'?</p>
   <h4>Batas Cakupan</h4>
   <p>Penerapan dalam penulisan definisi resmi dibahas di Bab 9.</p>
   <h4>Keterkaitan</h4>
@@ -1704,8 +1704,7 @@
   <p>Menerjemahkan 'tidak ada sukses tanpa kerja keras' sebagai 'kerja keras $\to$ sukses' (terbalik arah panah).</p>
   </details>
   <details>
-  <summary><h3>D. Mengubah kalimat disjungsi menjadi implikasi ($
-eg p 	o q$)</h3></summary>
+  <summary><h3>D. Mengubah kalimat disjungsi menjadi implikasi ($\neg p \to q$)</h3></summary>
   <p><strong>Catatan:</strong> Memanfaatkan ekuivalensi material secara dua arah untuk mengubah 'atau' menjadi 'jika–maka'.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1980,7 +1979,7 @@ eg p 	o q$)</h3></summary>
   <h4>Rumus &amp; prosedur</h4>
   <p>Saat mengevaluasi implikasi dalam soal logika formal, abaikan apakah kedua klausa 'nyambung' secara topik; cukup tentukan nilai B/S masing-masing lalu baca baris tabel kebenaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Jika $7$ adalah bilangan genap, maka air membeku pada $0^\circ\text{C}$' bernilai B karena antesedennya S dan konsekuennya B. Latihan: Tentukan nilai kebenaran 'Jika $3 > 5$, maka segitiga memiliki empat sisi'!</p>
+  <p>Contoh: 'Jika $12$ adalah bilangan prima, maka ibu kota Jepang adalah Tokyo' bernilai B karena antesedennya S dan konsekuennya B. Latihan: Tentukan nilai kebenaran 'Jika $3 > 5$, maka segitiga memiliki empat sisi'!</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas logika relevansi atau logika kondisional non-klasik secara mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -2035,7 +2034,7 @@ eg p 	o q$)</h3></summary>
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) tulis kolom $p, q$, (2) tulis kolom negasi bila ada, (3) cari baris dengan anteseden B dan konsekuen S lalu isi S, (4) isi semua baris sisa dengan B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $\neg p \to q$, kolom $\neg p$ adalah SSBB; baris dengan $\neg p=\text{B}$ dan $q=\text{S}$ hanya baris ke-4 (SS), sehingga hasil akhirnya BBB S. Latihan: Susun tabel kebenaran lengkap untuk $p \to \neg q$ dan tentukan baris mana yang bernilai S!</p>
+  <p>Contoh: Untuk $\neg p \to q$, kolom $\neg p$ adalah SSBB; baris dengan $\neg p=\text{B}$ dan $q=\text{S}$ hanya baris ke-4 (SS), sehingga hasil akhirnya adalah (B, B, B, S). Latihan: Susun tabel kebenaran lengkap untuk $p \to \neg q$ dan tentukan baris mana yang bernilai S!</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada 2 variabel proposisi; tabel 3 variabel dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
