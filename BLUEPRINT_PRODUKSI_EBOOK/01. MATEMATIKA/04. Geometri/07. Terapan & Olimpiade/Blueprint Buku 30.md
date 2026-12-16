@@ -2,1272 +2,2407 @@
 
 <h2>Daftar Bab Buku 30</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku &quot;Geometri dan Pengukuran Lapangan&quot; (Bidang Matematika, Cabang Geometri, Rumpun 07. Terapan &amp; Olimpiade) menguraikan aplikasi geometri dan trigonometri dasar pada survei lapangan non-elektronik: alat ukur sederhana (pita ukur, tongkat ukur, busur derajat), jarak tak terjangkau, metode segitiga sebangun di lapangan, penggunaan klinometer sederhana, pengukuran tinggi dari bayangan, pengukuran lebar sungai, sudut elevasi dan depresi, pengukuran berangkai dengan pita dan tongkat, triangulasi sederhana, penentuan arah dengan kompas (azimut), skala dan peta lapangan, perhitungan luas lahan tak beraturan, pembagian lahan secara adil, pengukuran kemiringan lereng, pencatatan data dan analisis galat ukur, kajian kasus pengukuran lahan sekolah, penyusunan laporan pengukuran, serta proyek mini peta lapangan sekolah dalam 18 bab. Buku tetangga dalam rumpun yang sama, yaitu Buku 27 (&quot;Geometri dalam Kehidupan&quot;), Buku 28 (&quot;Soal Olimpiade Geometri&quot;), dan Buku 29 (&quot;Geometri dan Seni Bangunan&quot;) membahas pokok bahasannya masing-masing dan tidak diulang di sini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Geometri dan Pengukuran Lapangan" (Bidang Matematika, Cabang Geometri, Rumpun 07. Terapan &amp; Olimpiade) menguraikan prinsip dan prosedur ukur tanah sederhana berbasis geometri di lapangan terbuka dalam 18 bab: alat ukur sederhana dan fungsinya; mengukur jarak tak terjangkau; metode segitiga sebangun di lapangan; pembuatan dan penggunaan klinometer; pengukuran tinggi bangunan dari bayangan dengan kalibrasi lapangan; pengukuran lebar sungai; sudut elevasi dan depresi dari dua titik bidik; teknik pita ukur dan tongkat pelurus (yalon); triangulasi sederhana; penentuan arah dan azimut dengan kompas; skala dan penggambaran peta lapangan; perhitungan luas lahan tak beraturan (Heron, offset, dan rumus tali sepatu); pembagian lahan sama luas; pengukuran kemiringan lereng; pencatatan buku ukur dan taksiran galat; kajian kasus pengukuran lahan sekolah; penyusunan laporan pengukuran; serta proyek mini peta lapangan sekolah. Dalam rumpun yang sama, penerapan geometri harian umum dibahas pada Buku 27, soal pembuktian olimpiade pada Buku 28, serta geometri seni dan arsitektur pada Buku 29; ketiganya tidak diulang di buku ini.</p>
+
 <details>
 <summary><h2>Bab 1: Alat ukur sederhana dan fungsinya</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 mengenalkan instrumen dasar survei lapangan non-elektronik, mulai dari pita ukur, tongkat ukur (jalon), hingga busur derajat, beserta cara pembacaan skala dan kalibrasi awal di ruang terbuka.</p>
-<details>
-<summary><h3>A. Pita ukur</h3></summary>
-<p><strong>Catatan:</strong> Memahami jenis pita ukur lapangan, resolusi skala sentimeter dan milimeter, serta teknik pembacaan nol yang benar.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memilih jenis pita ukur yang sesuai kondisi lapangan dan membaca jarak datar dengan ketelitian hingga milimeter.</p>
-<h4>Poin bahasan</h4><ul><li>perbedaan pita ukur fiberglass, baja, dan meteran saku</li><li>pembacaan tanda nol (ujung cincin vs garis nol) dan skala milimeter</li><li>pengaruh tarikan, suhu, dan kelendutan pita pada pengukuran panjang</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Panjang terukur L_ukur (m), panjang nominal pita L_0 (m), dan simpangan pembacaan delta_L (mm).</p>
-<h4>Rumus &amp; prosedur</h4><p>L_benar = L_ukur + k_nol, dengan k_nol adalah koreksi titik nol pita. Untuk bentangan panjang pada tanah datar, tarik pita dengan gaya konstan sekitar 50 N agar lenturan minimum.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua patok A dan B diukur menggunakan pita fiberglass 30 m. Pembacaan pada ujung cincin adalah 24,685 m, sedangkan jarak dari tepi luar cincin ke garis nol pita adalah 0,015 m yang sudah termasuk dalam skala. Jadi jarak datar AB = 24,685 m = 2468,5 cm.<br><strong>Latihan Mandiri:</strong> Sebuah sisi lapangan diukur dua kali dengan pita baja menghasilkan 18,42 m dan 18,44 m karena pita sempat melendut pada pengukuran kedua. Tentukan hasil ukur yang lebih tepat dan selisihnya dalam milimeter! <em>Kunci:</em> 18,42 m (karena pita yang melendut menghasilkan bacaan lebih panjang); selisihnya 20 mm.</p>
-<h4>Batas Cakupan</h4><p>Membatasi pembahasan pada pita ukur manual hingga panjang 50 m di permukaan datar; koreksi suhu presisi tinggi dan EDM dibahas pada survei geodesi lanjut.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar pengukuran langsung sebelum menggunakan tongkat ukur pada Subbab 1B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 6 (Distance Measurements by Taping).</p>
-<h4>Kesalahan umum</h4><p>Membaca skala dari angka 1 cm atau membiarkan pita terpelintir sehingga angka terbaca keliru.</p>
-</details>
-<details>
-<summary><h3>B. Tongkat ukur</h3></summary>
-<p><strong>Catatan:</strong> Menggunakan tongkat ukur (jalon) sebagai penanda titik garis lurus, alat bantu pelurusan, dan pembanding tinggi di lapangan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menegakkan tongkat ukur secara vertikal dan menggunakannya untuk menandai titik bidik maupun panjang tetap.</p>
-<h4>Poin bahasan</h4><ul><li>fungsi tongkat ukur (jalon) berbelang merah-putih berukuran 1,5 m hingga 2 m</li><li>teknik menancapkan tongkat secara vertikal dengan bantuan unting-unting</li><li>pelurusan deret tongkat menggunakan bidikan mata satu garis</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tinggi tongkat H_t (m), jarak antar-patok d (m), dan penyimpangan tegak lurus e_v (cm).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika tongkat sepanjang L_t miring sebesar sudut theta terhadap garis vertikal, maka proyeksi tinggi vertikalnya adalah H_v = L_t cos(theta) dan pergeseran puncaknya adalah delta_x = L_t sin(theta).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tongkat ukur setinggi 2,00 m ditancapkan miring 5 derajat dari garis tegak lurus. Tinggi vertikal efektifnya menjadi H_v = 2,00 cos(5 derajat) = 2,00 * 0,9962 = 1,992 m, dan puncaknya bergeser 2,00 sin(5 derajat) = 0,174 m (17,4 cm).<br><strong>Latihan Mandiri:</strong> Jika sebuah tongkat sepanjang 1,80 m puncaknya bergeser 9 cm dari garis vertikal, berapakah perkiraan tinggi vertikalnya menurut teorema Pythagoras? <em>Kunci:</em> H_v = sqrt(1,80^2 - 0,09^2) = sqrt(3,24 - 0,0081) = 1,798 m.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada tongkat ukur sederhana (jalon) tanpa membahas rambu ukur optik (stadimeter) untuk waterpass.</p>
-<h4>Keterkaitan</h4><p>Melanjutkan Subbab 1A dan menjadi alat bantu utama pelurusan pita pada Bab 8. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 2 (Peralatan Sederhana Pelurusan dan Jarak).</p>
-<h4>Kesalahan umum</h4><p>Menancapkan tongkat tanpa memeriksa ketegakan dari dua arah saling tegak lurus (depan dan samping).</p>
-</details>
-<details>
-<summary><h3>C. Busur derajat</h3></summary>
-<p><strong>Catatan:</strong> Mengenal busur derajat lapangan dan piringan sudut sederhana untuk membaca sudut horizontal maupun vertikal.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menempatkan titik pusat busur tepat di atas titik sudut dan membaca besar sudut dalam derajat dengan ketelitian 0,5 derajat.</p>
-<h4>Poin bahasan</h4><ul><li>bagian busur derajat: titik pusat, garis dasar 0-180 derajat, dan dua skala berlawanan</li><li>penentuan skala dalam vs skala luar sesuai arah putar kaki sudut</li><li>modifikasi busur derajat besar dari papan atau mika untuk bidikan lapangan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut terukur alpha (derajat), sudut pelurus 180 - alpha (derajat), dan resolusi skala terkecil delta_alpha = 1 derajat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika kaki sudut pertama berimpit dengan 0 derajat pada skala luar dan kaki kedua menunjuk angka theta, maka besar sudut adalah theta. Jika kaki pertama berada pada bacaan A dan kaki kedua pada B, maka besar sudut adalah |B - A|.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada busur bidik lapangan, benang acuan pertama menunjuk angka 18 derajat dan benang kedua menunjuk 73 derajat pada skala yang sama. Besar sudut apit kedua arah bidik tersebut adalah |73 - 18| = 55 derajat.<br><strong>Latihan Mandiri:</strong> Seorang siswa membaca sudut lancip pada busur derajat dan keliru membaca skala dalam sehingga terbaca 132 derajat. Berapakah besar sudut lancip yang sebenarnya? <em>Kunci:</em> 180 - 132 = 48 derajat.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada pembacaan sudut dalam satuan derajat desimal atau setengah derajat tanpa menit dan detik busur (theodolit).</p>
-<h4>Keterkaitan</h4><p>Melengkapi Subbab 1A dan 1B sebagai dasar pembuatan klinometer pada Bab 4 serta bidikan sudut triangulasi pada Bab 9. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Trigonometri).</p>
-<h4>Kesalahan umum</h4><p>Membaca angka pada skala yang salah (tertukar antara sudut lancip dan sudut tumpul pelurusnya).</p>
-</details>
-<details>
-<summary><h3>D. Contoh penggunaan</h3></summary>
-<p><strong>Catatan:</strong> Menerapkan kombinasi pita ukur, tongkat ukur, dan busur derajat secara terpadu untuk memetakan halaman berbentuk segi empat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu melakukan urutan pengukuran panjang sisi dan sudut pojok sebuah bidang datar nyata di halaman.</p>
-<h4>Poin bahasan</h4><ul><li>penentuan titik sudut A, B, C, D menggunakan empat tongkat ukur</li><li>pengukuran panjang keliling sisi AB, BC, CD, DA memakai pita ukur</li><li>pengukuran sudut dalam pada setiap pojok memakai busur lapangan dan tali</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Panjang sisi s_1, s_2, s_3, s_4 (m) dan sudut pojok alpha_A, alpha_B, alpha_C, alpha_D (derajat).</p>
-<h4>Rumus &amp; prosedur</h4><p>Syarat kontrol sudut segiempat datar: jumlah keempat sudut dalam harus mendekati 360 derajat, yaitu |alpha_A + alpha_B + alpha_C + alpha_D - 360| <= toleransi ukur.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengukuran halaman parkir menghasilkan sisi AB = 12,0 m, BC = 8,5 m, CD = 12,1 m, DA = 8,4 m, serta sudut pojok 90, 89, 91, dan 90 derajat. Jumlah sudut = 360 derajat dan keliling = 12,0 + 8,5 + 12,1 + 8,4 = 41,0 m.<br><strong>Latihan Mandiri:</strong> Jika pengukuran empat sudut halaman menghasilkan 88, 92, 87, dan 91 derajat, berapakah selisih jumlah sudutnya terhadap 360 derajat? <em>Kunci:</em> 88 + 92 + 87 + 91 = 358 derajat, sehingga selisihnya 2 derajat kurang dari 360 derajat.</p>
-<h4>Batas Cakupan</h4><p>Hanya diterapkan pada bidang datar kecil (di bawah 50 m) tanpa hambatan bangunan di tengah lintasan.</p>
-<h4>Keterkaitan</h4><p>Mengintegrasikan Subbab 1A-1C sebagai pengantar pengukuran tidak langsung pada Bab 2. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 (Units, Significant Figures, and Field Notes).</p>
-<h4>Kesalahan umum</h4><p>Mengukur sudut dengan menempelkan pusat busur di tepi luar tongkat, bukan pada sumbu tengah tongkat.</p>
-</details>
-<details>
-<summary><h3>E. Latihan mengukur di lapangan</h3></summary>
-<p><strong>Catatan:</strong> Melaksanakan praktik terstruktur kalibrasi langkah, panjang pita, dan ketegakan tongkat pada lintasan uji 20 meter.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengevaluasi ketelitian pengukuran mandiri menggunakan pita ukur, tongkat ukur, dan busur derajat sebelum mengerjakan survei sesungguhnya.</p>
-<h4>Poin bahasan</h4><ul><li>kalibrasi panjang langkah rata-rata (pace factor) pada lintasan baku 20 m</li><li>uji ulang pengukuran panjang tali acuan dan sudut siku-siku 3-4-5</li><li>pencatatan selisih hasil ukur antar-anggota kelompok pada lembar lapangan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Faktor langkah f_L (m/langkah), panjang rata-rata L_rata (m), dan simpangan maksimum delta_maks (cm).</p>
-<h4>Rumus &amp; prosedur</h4><p>f_L = L_baku / N_langkah. Pembentukan sudut siku-siku lapangan memakai tripel Pythagoras 3 m, 4 m, dan 5 m (atau kelipatannya).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lintasan baku 20,0 m ditempuh dengan 27 langkah, 28 langkah, dan 27 langkah (rata-rata 27,33 langkah). Maka faktor langkah f_L = 20,0 / 27,33 = 0,732 m/langkah. Jika lebar taman ditempuh dalam 15 langkah, perkiraan lebarnya = 15 * 0,732 = 10,98 m.<br><strong>Latihan Mandiri:</strong> Untuk memastikan pojok taman membentuk sudut 90 derajat menggunakan pita ukur, panjang sisi tegak lurus diambil 6 m dan 8 m. Berapakah panjang diagonal yang harus dicapai? <em>Kunci:</em> sqrt(6^2 + 8^2) = sqrt(36 + 64) = 10 m.</p>
-<h4>Batas Cakupan</h4><p>Latihan difokuskan pada keterampilan dasar alat dan kalibrasi langkah; belum mencakup pengukuran objek tak terjangkau.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 1 dan menjadi prasyarat teknis untuk seluruh pengukuran pada Bab 2 hingga Bab 18. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 2 (Pengukuran Jarak Langsung dan Kalibrasi Langkah).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan panjang langkah sebagai hasil akhir presisi, padahal langkah hanya berfungsi sebagai pemeriksa kewajaran.</p>
-</details>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan peralatan dasar survei lapangan—pita ukur, tongkat ukur, patok, unting-unting, tali 3-4-5, selang waterpas, dan kalibrasi langkah—beserta teknik penggunaannya agar bebas galat nol.</p>
+  <details>
+  <summary><h3>A. Pita ukur lapangan dan teknik pembacaan titik nol</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan berbagai jenis pita ukur (kain fiberglass dan baja) beserta cara membaca skala dan menemukan titik nol sebenarnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan pita ukur lapangan secara tepat dan mengenali lokasi titik nol (ujung cincin vs garis awal skala) untuk menghindari galat sistematis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jenis pita ukur lapangan: pita kain/fiberglass ($20$–$50\text{ m}$) yang lentur dan aman dekat listrik, serta pita baja yang lebih tahan regangan untuk ketelitian tinggi.</li>
+    <li>Identifikasi titik nol: pada sebagian pita ukur titik nol berada tepat di tepi luar cincin pegangan, sedangkan pada jenis lain berada di garis tanda $10\text{ cm}$ setelah cincin.</li>
+    <li>Pembacaan skala meter, desimeter, dan sentimeter serta pencatatan langsung ke dalam buku ukur.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik nol pita ($0{,}00\text{ m}$) adalah pangkal acuan pengukuran; kesalahan membaca posisi titik nol menimbulkan galat konstan (systematic zero error).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jarak sebenarnya $d = |b_2 - b_1|$, di mana jika titik nol rusak atau aus, pengamat dapat menaruh angka $1{,}00\text{ m}$ tepat di patok awal dan mengurangkan $1{,}00\text{ m}$ dari pembacaan akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Seorang juru ukur mengukur panjang halaman menggunakan pita fiberglass $30\text{ m}$ yang cincin ujungnya bengkok. Ia menempatkan garis $1{,}00\text{ m}$ tepat pada paku patok $A$ dan membaca garis pada patok $B$ sebesar $18{,}45\text{ m}$, sehingga panjang bersih $AB = 18{,}45 - 1{,}00 = 17{,}45\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada pita ukur manual non-laser untuk jarak hingga $50\text{ m}$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat ukur jarak utama pada seluruh teknik pengukuran langsung Bab 2–18. (Sumber: KIIT Polytechnic, Land Survey I; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempelkan ujung cincin pegangan pita ke patok tanpa memeriksa apakah titik nol tercetak di cincin atau bergeser beberapa sentimeter ke dalam pita.</p>
+  </details>
+  <details>
+  <summary><h3>B. Tongkat ukur (yalon), patok kayu, dan unting-unting</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan fungsi tongkat pelurus bergaris merah-putih (ranging rod/yalon), patok penanda stasiun, serta unting-unting untuk proyeksi vertikal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memasang patok dan mendirikan tongkat ukur secara tegak lurus menggunakan unting-unting sebagai target bidik di lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tongkat ukur (yalon/ranging rod): tongkat lurus sepanjang $2\text{ m}$ berpola belang merah-putih tiap $20\text{ cm}$ atau $50\text{ cm}$ agar terlihat jelas dari jauh.</li>
+    <li>Patok kayu (pegs) berukuran $2{,}5\text{ cm} \times 2{,}5\text{ cm} \times 15\text{ cm}$ dan paku payung di atasnya untuk menandai titik stasiun pengukuran secara tetap.</li>
+    <li>Unting-unting (plumb bob) berupa bandul kerucut bertali untuk memindahkan titik dari atas ke tanah secara vertikal atau mengecek ketegakan tongkat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Stasiun ukur adalah titik simpul tetap di lapangan yang ditandai patok; garis bidik (line of sight) diarahkan ke bagian dasar tongkat ukur untuk mengurangi efek kemiringan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika tongkat setinggi $2{,}0\text{ m}$ miring sebesar $\theta = 5^\circ$, ujung atasnya melenceng horizontal sejauh $2{,}0 \sin 5^\circ \approx 0{,}174\text{ m}$ ($17{,}4\text{ cm}$), sehingga pembidikan selalu diarahkan sedekat mungkin ke pangkal tanah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pengukuran jarak $40\text{ m}$ melewati semak rendah, pengamat membidik pangkal tongkat ukur di balik patok $B$ dan menancapkan unting-unting dari alat bidik tepat di atas paku patok $A$ agar pusat pengukuran tidak bergeser.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada peralatan penandaan lapangan dasar sebelum mempelajari prosedur pelurusan berantai di Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi perlengkapan wajib bersama pita ukur pada metode rantai ukur dan triangulasi Bab 8–9. (Sumber: KIIT Polytechnic, Land Survey I).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membidik bagian puncak tongkat ukur saat tongkat berdiri miring, yang menggeser posisi garis ukur hingga puluhan sentimeter.</p>
+  </details>
+  <details>
+  <summary><h3>C. Busur derajat lapangan, siku ukur, dan metode tali 3-4-5</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan alat dan cara membentuk serta membaca sudut di lapangan terbuka tanpa teodolit mahal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membentuk sudut siku-siku ($90^\circ$) di lapangan memakai segitiga tali $3:4:5$ dan membaca sudut datar sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemanfaatan tripel Pythagoras $3:4:5$ (misalnya $3\text{ m}, 4\text{ m}, 5\text{ m}$ atau $6\text{ m}, 8\text{ m}, 10\text{ m}$) memakai pita ukur untuk membuat sudut siku-siku presisi di tanah.</li>
+    <li>Penggunaan siku ukur optik / cross-staff sederhana untuk menandai garis tegak lurus (offset) dari garis dasar.</li>
+    <li>Pembacaan busur derajat besar ($R \ge 15\text{ cm}$) atau piringan sudut yang dipasang mendatar di atas tongkat tripod.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Offset tegak lurus adalah jarak pendek dari suatu objek tepi lahan yang ditarik membentuk sudut $90^\circ$ ke garis ukur utama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi siku-siku tali: $a^2 + b^2 = c^2$; dengan skala kelipatan $k$, sisi $(3k, 4k, 5k)$ menjamin $\angle = 90^\circ$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menarik garis tegak lurus dari patok $P$ pada garis dasar $AB$, seorang petugas memegang tanda $0\text{ m}$ dan $12\text{ m}$ bersama-sama di titik $P$, petugas kedua menarik tanda $3\text{ m}$ di sepanjang garis $AB$ hingga titik $Q$, dan petugas ketiga menarik tanda $7\text{ m}$ hingga kedua segmen ($4\text{ m}$ dan $5\text{ m}$) tegang membentuk sudut siku-siku di $P$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pada pembentukan sudut siku-siku dan pembacaan sudut kasar derajat penuh ($1^\circ$); alat optik presisi tinggi (teodolit) di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi teknik dasar pembuatan sudut siku-siku pada Bab 2, 3, 6, 12, dan 16. (Sumber: VCET Surveying Notes; Linear Measurement Basics).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik tali $3\text{ m}$ dan $4\text{ m}$ dalam kondisi kendur atau melengkung sehingga sudut yang terbentuk bukan $90^\circ$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Selang waterpas sederhana dan kalibrasi garis mendatar</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara menetapkan dua titik berketinggian sama (bidang horizontal) di lapangan menggunakan hukum bejana berhubungan pada selang air transparan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan selang waterpas berisi air untuk menentukan garis datar acuan dan mengukur beda tinggi antardua patok.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip bejana berhubungan: permukaan air tenang pada kedua ujung selang transparan terbuka selalu berada pada ketinggian (elevasi) yang sama.</li>
+    <li>Persiapan selang waterpas: isi air bersih hingga penuh tanpa ada gelembung udara yang terjebak di sepanjang selang.</li>
+    <li>Pengukuran beda tinggi $\Delta h$ antara patok $A$ dan patok $B$ dari selisih tinggi permukaan air terhadap tanah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis datar (level line) adalah garis yang sejajar permukaan air tenang; $\Delta h = h_A - h_B$ adalah beda tinggi antara dua titik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika tinggi muka air di atas patok $A$ adalah $r_A$ dan di atas patok $B$ adalah $r_B$, maka patok $B$ lebih tinggi sebesar $\Delta h = r_A - r_B$ dari patok $A$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk mengecek kemiringan halaman sekolah sepanjang $15\text{ m}$, dua tongkat berskala didirikan di $A$ dan $B$. Ujung selang air menunjukkan pembacaan $r_A = 120\text{ cm}$ di $A$ dan $r_B = 75\text{ cm}$ di $B$. Maka $B$ lebih tinggi $\Delta h = 120 - 75 = 45\text{ cm}$ daripada $A$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada jarak antarpatok hingga panjang selang ($10$–$25\text{ m}$) di mana kelengkungan bumi diabaikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat utama pengukuran beda tinggi dan kemiringan lereng pada Bab 14 serta perataan alat di Bab 4. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca posisi air saat gelembung udara masih terperangkap di tengah selang, yang mengacaukan keseimbangan tekanan hidrostatik.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan kalibrasi langkah (pace factor) dan uji alat di halaman</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembaca menentukan panjang langkah rata-ratanya (pace factor) sebagai alat taksir jarak cepat di lapangan sebelum memakai pita ukur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung faktor langkah pribadi dan membandingkan hasil taksiran langkah dengan pengukuran pita ukur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kalibrasi lintasan uji: berjalan normal pulang-pergi pada lintasan datar sepanjang $30\text{ m}$ atau $50\text{ m}$ yang sudah diukur pita ukur.</li>
+    <li>Penghitungan faktor langkah: $\text{Pace Factor} = \frac{\text{Jarak Tetap}}{\text{Rata-rata Jumlah Langkah}}$.</li>
+    <li>Pemanfaatan langkah untuk pengecekan cepat (sanity check) agar salah catat pita ukur seperti $12\text{ m}$ vs $22\text{ m}$ langsung terdeteksi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pace factor ($PF$, $\text{m/langkah}$) adalah panjang rata-rata satu langkah alami pengamat di medan datar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$PF = \frac{D_{\text{uji}}}{\bar{N}}$; estimasi jarak $D_{\text{taksir}} = N_{\text{ukur}} \times PF$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Seorang siswa berjalan alami sepanjang lintasan $50\text{ m}$ dan mencatat $66$, $68$, $67$, $67$ langkah pada empat kali jalan (rata-rata $67$ langkah). Faktor langkahnya $PF = \frac{50}{67} \approx 0{,}746\text{ m/langkah}$. Saat melangkah melintasi lapangan basket sebanyak $38$ langkah, jarak taksirannya $38 \times 0{,}746 \approx 28{,}35\text{ m}$ (mendekati ukuran resmi $28\text{ m}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus di medan datar; langkah di lereng curam akan memendek dan memerlukan kalibrasi terpisah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dan membiasakan kontrol kewajaran angka pada seluruh praktik pengukuran Bab 2–18. (Sumber: Introduction to Surveying and Drawing).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa melangkah lebar tepat $1\text{ m}$ saat kalibrasi, yang membuat ritme langkah tidak alami dan cepat berubah saat berjalan jauh.</p>
+  </details>
 </details>
 <details>
 <summary><h2>Bab 2: Mengukur jarak yang tak terjangkau</h2></summary>
-<p><strong>Catatan:</strong> Bab 2 membahas strategi geometri untuk menentukan jarak antara dua titik ketika lintasan langsung terhalang bangunan, kolam, atau jurang menggunakan titik bantu dan kekongruenan/segitiga siku-siku.</p>
-<details>
-<summary><h3>A. Memilih titik acuan</h3></summary>
-<p><strong>Catatan:</strong> Menentukan posisi titik stasiun bantu di area terbuka agar garis pandang ke kedua ujung jarak target bebas hambatan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memilih titik acuan C sehingga jarak AC dan BC dapat diukur langsung dan membentuk segitiga yang baik.</p>
-<h4>Poin bahasan</h4><ul><li>syarat visibilitas garis pandang dari titik acuan ke titik A dan B</li><li>penghindaran sudut terlalu lancip (di bawah 20 derajat) atau terlalu tumpul (di atas 160 derajat)</li><li>pemasangan patok atau tongkat ukur pada titik acuan C</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Titik target A dan B, titik acuan C, panjang sisi ukur AC = b, BC = a, dan sudut apit C = gamma.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih titik C sedemikian sehingga 30 derajat <= gamma <= 150 derajat (paling ideal mendekati 60 atau 90 derajat) guna menekan perambatan galat sudut.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk mengukur panjang kolam dari A ke B, dipilih titik C di lapangan rumput sehingga garis CA dan CB bebas pohon, dengan CA = 18 m, CB = 24 m, dan sudut ACB = 90 derajat. Segitiga ABC siku-siku di C sehingga AB = sqrt(18^2 + 24^2) = sqrt(324 + 576) = 30 m.<br><strong>Latihan Mandiri:</strong> Jika pada pilihan titik C ternyata sudut ACB = 10 derajat, mengapa posisi titik C tersebut harus dipindahkan? <em>Kunci:</em> Sudut yang terlalu kecil menyebabkan kesalahan pembacaan sudut kecil berdampak besar pada hasil hitung jarak AB.</p>
-<h4>Batas Cakupan</h4><p>Hanya membahas pemilihan titik acuan di bidang datar tanpa perbedaan elevasi ekstrem.</p>
-<h4>Keterkaitan</h4><p>Memanfaatkan tongkat ukur Bab 1B dan menyiapkan pengukuran sisi bantu pada Subbab 2B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 6 (Obstacle Problems in Taping).</p>
-<h4>Kesalahan umum</h4><p>Menempatkan titik acuan terlalu dekat dengan garis AB sehingga sudut menjadi tumpul ekstrem.</p>
-</details>
-<details>
-<summary><h3>B. Mengukur sisi yang dapat dijangkau</h3></summary>
-<p><strong>Catatan:</strong> Mengukur jarak pada segmen-segmen yang dapat dilalui pita ukur serta membentuk perpanjangan garis bantu untuk metode segitiga kongruen.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengukur sisi AC, BC, atau perpanjangannya dengan kelurusan terjaga.</p>
-<h4>Poin bahasan</h4><ul><li>metode perpanjangan garis lurus melalui titik C (A-C-A' dan B-C-B')</li><li>pengukuran dua segmen yang sama panjang (CA' = CA dan CB' = CB)</li><li>alternatif metode garis siku-siku dengan teorema Pythagoras</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Segmen terukur CA = CA' = b, CB = CB' = a, dan segmen bayangan A'B'.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada metode segitiga kongruen (Sisi-Sudut-Sisi): jika CA' = CA, CB' = CB, dan sudut A'CB' bertolak belakang dengan sudut ACB, maka segitiga A'CB' kongruen dengan segitiga ACB sehingga AB = A'B'.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah gudang menghalangi garis AB. Dari titik C di luar gudang diukur CA = 14,5 m dan CB = 19,2 m. Garis AC diperpanjang ke A' dengan CA' = 14,5 m dan BC diperpanjang ke B' dengan CB' = 19,2 m. Pengukuran langsung di tanah lapang menghasilkan A'B' = 22,8 m, maka AB = 22,8 m.<br><strong>Latihan Mandiri:</strong> Jika perpanjangan CA' dibuat setengah dari CA (yaitu CA' = 0,5 CA) dan CB' = 0,5 CB, lalu terukur A'B' = 11,4 m, berapakah jarak AB? <em>Kunci:</em> Berdasarkan kesebangunan 1:2, AB = 2 * 11,4 = 22,8 m.</p>
-<h4>Batas Cakupan</h4><p>Belum menggunakan perbandingan sinus-kosinus untuk sudut sembarang yang tidak diperpanjang; fokus pada konstruksi jarak yang dapat diukur langsung.</p>
-<h4>Keterkaitan</h4><p>Mengembangkan Subbab 2A dan menjadi dasar contoh lapangan pada Subbab 2C. Sumber: Kemendikbudristek (2021), Modul Matematika SMP Kelas IX: Kesebangunan dan Kekongruenan.</p>
-<h4>Kesalahan umum</h4><p>Menganggap perpanjangan A-C-A' sudah lurus tanpa membidik tiga tongkat ukur sekaligus.</p>
-</details>
-<details>
-<summary><h3>C. Contoh lebar lapangan</h3></summary>
-<p><strong>Catatan:</strong> Menerapkan metode jarak tak terjangkau untuk mengukur panjang diagonal lapangan olahraga atau taman yang terhalang tiang/kolam tengah.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung jarak melintasi rintangan pada studi kasus lapangan menggunakan konstruksi garis bantu.</p>
-<h4>Poin bahasan</h4><ul><li>pemetaan rintangan di tengah lapangan (taman bundar atau bangunan kecil)</li><li>penggunaan metode pergeseran garis sejajar (offset tegak lurus)</li><li>perhitungan jarak total sebagai penjumlahan segmen datar</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Panjang segmen bebas x_1, x_2, lebar geseran tegak lurus h (m), dan panjang segmen miring s (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Dengan metode offset persegi panjang: geser tegak lurus sebesar h di kedua sisi rintangan, ukur panjang paralel d_offset, lalu kembalikan ke sumbu awal sehingga jarak rintangan sama dengan d_offset.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk mengukur jarak L antara gawang A dan B yang terhalang tugu bundar di tengah, dibuat garis tegak lurus AA' = 4,0 m dan BB' = 4,0 m di sisi selatan tugu. Jarak A'B' diukur lurus sepanjang 46,5 m. Karena AA'B'B berbentuk persegi panjang, maka jarak AB = 46,5 m.<br><strong>Latihan Mandiri:</strong> Apabila garis penghindar hanya dapat digeser pada satu sisi membentuk segitiga siku-siku dengan alas 30 m dan tinggi offset 4 m di titik rintangan, hitung panjang sisi miring lintasan tersebut! <em>Kunci:</em> s = sqrt(30^2 + 4^2) = sqrt(916) = 30,27 m.</p>
-<h4>Batas Cakupan</h4><p>Kasus dibatasi pada rintangan datar dengan lebar kurang dari 100 m yang masih memungkinkan pita ukur direntangkan.</p>
-<h4>Keterkaitan</h4><p>Menerapkan prosedur Subbab 2B ke konteks nyata sebelum verifikasi ketelitian di Subbab 2D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 6 (Measuring Distances Past Obstacles).</p>
-<h4>Kesalahan umum</h4><p>Membuat garis offset AA' dan BB' dengan sudut yang tidak benar-benar 90 derajat sehingga membentuk trapesium, bukan persegi panjang.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Memverifikasi keabsahan jarak tak terjangkau melalui uji ketaksamaan segitiga dan perbandingan dengan taksiran langkah.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mendeteksi kesalahan hitung atau kesalahan gambar konstruksi sebelum meninggalkan lokasi survei.</p>
-<h4>Poin bahasan</h4><ul><li>uji ketaksamaan segitiga: |a - b| kurang dari c kurang dari a + b</li><li>pengecekan kewajaran menggunakan faktor langkah pada lintasan memutar</li><li>pemeriksaan konsistensi sudut penyiku 90 derajat pada metode offset</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sisi terukur a, b (m), jarak terhitung c (m), dan batas bawah/atas ketaksamaan segitiga.</p>
-<h4>Rumus &amp; prosedur</h4><p>Syarat mutlak segitiga: |a - b| < c < a + b. Untuk segitiga siku-siku, kuadrat sisi terpanjang harus sama dengan jumlah kuadrat dua sisi lainnya.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari titik C terukur CA = 12 m dan CB = 16 m, dan seseorang mencatat jarak AB = 29 m. Uji ketaksamaan segitiga menunjukkan a + b = 12 + 16 = 28 m. Karena 29 lebih besar daripada 28, hasil 29 m dipastikan keliru dan pengukuran harus diperbaiki.<br><strong>Latihan Mandiri:</strong> Pada konstruksi kongruen, terukur CA = 15 m dan CB = 20 m. Tentukan rentang nilai yang mungkin bagi jarak AB! <em>Kunci:</em> |15 - 20| < AB < 15 + 20, yaitu antara 5 m dan 35 m.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada pemeriksaan konsistensi matematis dan kewajaran logis hasil tunggal tanpa pengulangan penuh.</p>
-<h4>Keterkaitan</h4><p>Melengkapi Subbab 2C dan disempurnakan dengan protokol pengukuran ulang pada Subbab 2E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 2 (Kontrol dan Ketelitian Pengukuran Jarak).</p>
-<h4>Kesalahan umum</h4><p>Langsung menerima angka hasil hitung tanpa memeriksa apakah nilai tersebut melampaui jumlah kedua sisi pembentuknya.</p>
-</details>
-<details>
-<summary><h3>E. Memeriksa hasil dengan pengukuran ulang</h3></summary>
-<p><strong>Catatan:</strong> Melakukan pengukuran ulang menggunakan titik acuan alternatif C2 yang posisinya berlawanan atau berbeda sudut untuk menguji konsistensi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memvalidasi jarak tak terjangkau secara independen dengan membandingkan dua metode atau dua posisi stasiun bantu.</p>
-<h4>Poin bahasan</h4><ul><li>pemilihan titik acuan kedua C2 pada sisi berlawanan dari garis AB</li><li>perbandingan selisih hasil jarak pertama d_1 dan kedua d_2</li><li>penentuan nilai rata-rata dan syarat toleransi beda ukur</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Hasil pengukuran pertama d_1 (m), hasil kedua d_2 (m), rata-rata d_rata = (d_1 + d_2) / 2, dan beda relatif |d_1 - d_2| / d_rata * 100%.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika beda relatif <= 1% (untuk survei pita sederhana), maka hasil diterima sebagai d_rata. Jika melebihi 1%, lakukan pengukuran ketiga untuk mendeteksi kesalahan kasar.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jarak kolam AB diukur dari titik C1 menghasilkan d_1 = 24,60 m, lalu diulang dari titik acuan baru C2 di seberang dengan metode siku-siku menghasilkan d_2 = 24,78 m. Rata-ratanya d_rata = (24,60 + 24,78) / 2 = 24,69 m, dan beda relatifnya = |24,60 - 24,78| / 24,69 * 100% = 0,73% (diterima).<br><strong>Latihan Mandiri:</strong> Pengukuran ulang jarak pagar menghasilkan d_1 = 32,0 m dan d_2 = 33,2 m. Hitung persentase selisih relatifnya dan nyatakan apakah memenuhi batas 1%! <em>Kunci:</em> Rata-rata 32,6 m, selisih 1,2 m, beda relatif = (1,2 / 32,6) * 100% = 3,68% (tidak memenuhi batas 1%, perlu ukur ulang).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada perbandingan dua set data mandiri di lapangan datar; analisis statistik simpangan baku dibahas pada Bab 15.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 2 dan membuka teknik yang lebih efisien menggunakan segitiga sebangun di Bab 3. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 3 (Errors in Observations).</p>
-<h4>Kesalahan umum</h4><p>Mengulang pengukuran di titik C1 yang sama persis tanpa mengubah posisi acuan sehingga kesalahan posisi patok ikut terulang.</p>
-</details>
+<p><strong>Catatan:</strong> Bab ini menguraikan strategi pengukuran jarak tak langsung ketika jalur lurus terhalang bangunan, kolam, atau pagar, melalui titik bantu dan offset pengelak.</p>
+  <details>
+  <summary><h3>A. Prinsip garis dasar dan pemilihan titik acuan di lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsep pengukuran tak langsung saat garis lurus antara dua titik terhalang gedung, kolam, rawa, atau pagar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan garis dasar (baseline) dan titik bantu $C$ di area terbuka agar jarak terhalang $AB$ dapat dihitung secara geometris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi rintangan: titik $A$ dan $B$ terlihat atau terakses di kedua ujung, tetapi pita ukur tidak dapat dibentangkan lurus di antara keduanya.</li>
+    <li>Pemilihan titik bantu $C$ di luar garis $AB$ yang memiliki jarak bebas pandang dan bebas rintangan ke $A$ maupun ke $B$.</li>
+    <li>Syarat segitiga kuat (well-conditioned triangle): sudut di titik bantu $C$ sebaiknya berada antara $30^\circ$ hingga $120^\circ$ agar kesalahan kecil di lapangan tidak membesar saat dihitung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis dasar (baseline) adalah segmen jarak yang dapat diukur langsung dengan pita ukur secara akurat sebagai acuan perhitungan jarak tak langsung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $CA$ dan $CB$ dapat diukur serta $\angle ACB = \theta$ diketahui, maka $AB = \sqrt{CA^2 + CB^2 - 2\cdot CA \cdot CB \cos\theta}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah kolam ikan menghalangi pengukuran lurus antara patok $A$ dan $B$. Petugas memilih patok bantu $C$ di tepi jalan datar yang berjarak bebas ke $A$ ($CA = 24\text{ m}$) dan ke $B$ ($CB = 18\text{ m}$) dengan sudut $90^\circ$ di $C$ (dicek dengan tali 3-4-5), sehingga $AB = \sqrt{24^2 + 18^2} = 30\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada rintangan datar di mana kedua titik ujung dapat dicapai dari sisi memutar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pengantar konseptual sebelum metode khusus segitiga sebangun (Bab 3) dan sungai (Bab 6). (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih titik bantu $C$ terlalu dekat atau hampir segaris dengan $AB$ ($\angle ACB > 150^\circ$ atau $< 20^\circ$), yang membuat hasil hitungan sangat sensitif terhadap galat ukur.</p>
+  </details>
+  <details>
+  <summary><h3>B. Mengukur sisi-sisi yang dapat dijangkau dengan metode offset siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan teknik melingkari rintangan (seperti bangunan atau semak lebat) dengan membangun persegi panjang atau segitiga siku-siku bantu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi garis sejajar atau garis tegak lurus di sekitar rintangan agar jarak $AB$ terukur tanpa menyentuh rintangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Metode persegi panjang pengelak: dari $A$ dan $B$ pada garis ukur, tarik offset tegak lurus sama panjang $AA' = BB' = d$ melewati tepi gedung, lalu ukur $A'B'$.</li>
+    <li>Metode segitiga siku-siku rantai: buat garis $AC$ menyamping bebas rintangan, lalu tentukan $C$ sehingga $CB \perp AC$ menggunakan pita 3-4-5.</li>
+    <li>Metode segmen sama sisi pada perpanjangan garis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis pengelak (bypass line) $A'B'$ sejajar dan sama panjang dengan segmen terhalang $AB$ apabila $AA' \perp AB$, $BB' \perp AB$, dan $AA' = BB'$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada metode pengelak persegi panjang: $AB = A'B'$; pada metode siku-siku di $C$: $AB = \sqrt{AC^2 + BC^2}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah gudang berdiri tepat di jalur pengukuran $PQ$. Pada titik $A$ sebelum gudang dan titik $B$ setelah gudang (segaris dengan $PQ$), juru ukur menarik offset tegak lurus ke samping sejauh $AA' = 8{,}00\text{ m}$ dan $BB' = 8{,}00\text{ m}$. Jarak $A'B'$ diukur langsung di luar gudang sebesar $14{,}60\text{ m}$, maka jarak $AB = 14{,}60\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membutuhkan ruang samping terbuka minimal selebar offset $d$ untuk membentangkan pita ukur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan konstruksi siku-siku Bab 1.C secara langsung pada kendala lapangan nyata. (Sumber: KIIT Polytechnic, Land Survey I).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik garis offset $AA'$ dan $BB'$ dengan panjang sama tetapi tidak tegak lurus atau tidak sejajar satu sama lain, sehingga $A'B' \neq AB$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Contoh lapangan: mengukur diagonal lapangan atau jarak terhalang gedung</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan studi contoh terhitung mengukur jarak antardua sudut lapangan atau jarak terhalang bangunan menggunakan kombinasi pengukuran langsung dan Pythagoras.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung jarak tak terjangkau pada kasus lapangan terbuka dengan memanfaatkan satu sudut siku-siku atau aturan kosinus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kasus 1 (Rintangan titik tengah): gedung berada di tengah garis $AB$; gunakan titik samping $C$ dengan sudut siku-siku di $C$ atau sudut $60^\circ$.</li>
+    <li>Kasus 2 (Pengukuran diagonal halaman tertutup): ukur dua sisi tepi yang saling tegak lurus ($p$ dan $l$) beserta periksa diagonalnya.</li>
+    <li>Penggunaan metode garis tengah segitiga (median): jika $M$ titik tengah $CA$ dan $N$ titik tengah $CB$, maka $AB = 2 \cdot MN$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema garis tengah segitiga menyatakan segmen penghubung dua titik tengah sisi segitiga sejajar dengan sisi ketiga dan panjangnya tepat setengah sisi ketiga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$AB = 2 \cdot MN$ (jika $M$ titik tengah $CA$, $N$ titik tengah $CB$, dan garis $MN$ bebas rintangan).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk mengukur jarak antara dua patok $A$ dan $B$ yang terpisah pagar tanaman lebat, pengamat mencari titik $C$ di sisi lain yang terlihat keduanya, mengukur $CA = 22{,}4\text{ m}$ dan menandai titik tengah $M$ ($11{,}2\text{ m}$), lalu mengukur $CB = 19{,}6\text{ m}$ dan menandai titik tengah $N$ ($9{,}8\text{ m}$). Karena celah $MN$ bersih dari pagar, diukur $MN = 13{,}75\text{ m}$, sehingga $AB = 2 \times 13{,}75 = 27{,}50\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada permukaan lapangan yang relatif datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penghubung alami menuju generalisasi rasio bebas pada metode segitiga sebangun di Bab 3. (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menandai titik $M$ dan $N$ bukan tepat di tengah segmen $CA$ dan $CB$ lalu tetap mengalikan $MN$ dengan faktor $2$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa kelurusan garis pengelak sebelum menarik kesimpulan jarak</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara memastikan bahwa titik-titik perpanjangan garis di seberang rintangan benar-benar segaris (kolinear) dengan garis ukur awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan metode empat tongkat (ranging across obstacle) atau persegi panjang pengelak ganda untuk menjaga kelurusan garis di seberang gedung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika titik $B$ di balik gedung tidak terlihat dari $A$, empat titik di garis yang sama sulit diluruskan langsung dengan mata.</li>
+    <li>Solusi geometris: buat dua pasang offset tegak lurus sebelum rintangan ($A_1, A_2 \to A_1', A_2'$), rentangkan garis lurus $A_1'A_2'$ melewati rintangan hingga $B_1', B_2'$, lalu kembalikan offset tegak lurus ke $B_1, B_2$.</li>
+    <li>Verifikasi bahwa jarak $A_1'B_1'$ sama dengan proyeksi sepanjang garis dasar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis pengembali offset ganda menjamin arah garis sesudah rintangan sejajar sempurna dan segaris dengan garis sebelum rintangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Syarat kolinearitas terjamin jika $A_1A_1' = A_2A_2' = B_1B_1' = B_2B_2' = d$ dan keempatnya membentuk sudut $90^\circ$ terhadap garis lintasan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebelum gudang, dua patok segaris $A_1, A_2$ berjarak $5\text{ m}$ dioffset ke samping $6\text{ m}$ menjadi $A_1', A_2'$. Garis bidik tongkat diteruskan lurus melalui $A_1'A_2'$ ke seberang gudang sejauh $20\text{ m}$ untuk memasang $B_1'$ dan $B_2'$ berjarak $5\text{ m}$, lalu ditarik kembali $6\text{ m}$ tegak lurus sehingga didapat segmen lurus $B_1B_2$ yang segaris sempurna dengan $A_1A_2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk rintangan yang menghalangi pandangan (blind obstacle) seperti bangunan atau bukit kecil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengamankan keakuratan jalur pengukuran lurus sebelum masuk ke teknik yalon penuh di Bab 8. (Sumber: KIIT Polytechnic, Land Survey I).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menggunakan satu titik offset sebelum rintangan dan satu titik sesudah rintangan sehingga arah garis bisa berputar miring.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memeriksa hasil jarak tak terjangkau dengan pengukuran ulang arah berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan prosedur kontrol kualitas lapangan melalui pengukuran independen dari sisi segitiga atau titik bantu kedua.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi hasil jarak tak terjangkau dengan mengulang pengukuran memakai titik bantu alternatif dan menghitung selisih relatifnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip cek silang (independent check): jangan hanya mengandalkan satu konstruksi; pilih titik bantu kedua $C_2$ di sisi lain atau gunakan rasio kesebangunan berbeda.</li>
+    <li>Menghitung rata-rata dua pengukuran independen dan selisih persen di antara keduanya.</li>
+    <li>Batas toleransi lapangan sederhana untuk pita ukur ($\le 1\%$–$2\%$ selisih antardua metode).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selisih relatif antardua metode independen = $\frac{|d_1 - d_2|}{\bar{d}} \times 100\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $|d_1 - d_2| / \bar{d} \le 2\%$, hasil diterima sebagai $\bar{d} = \frac{d_1 + d_2}{2}$; jika melebihi batas, ulangi pembidikan sudut siku-siku.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pengukuran lebar taman berkolam lewat titik bantu $C_1$ (siku-siku) menghasilkan $d_1 = 30{,}00\text{ m}$, sedangkan pengukuran ulang lewat titik tengah segitiga $C_2$ menghasilkan $d_2 = 30{,}30\text{ m}$. Selisihnya $0{,}30\text{ m}$ ($1{,}0\%$), sehingga jarak diterima sebesar $30{,}15\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada seluruh pengukuran tak langsung pita ukur sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dengan disiplin validasi ganda yang menjadi fondasi Bab 15. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang pengukuran memakai patok dan garis yang sama persis lalu menganggapnya sebagai pengecekan independen (padahal galat sudut yang sama akan terulang).</p>
+  </details>
 </details>
 <details>
 <summary><h2>Bab 3: Metode segitiga sebangun di lapangan</h2></summary>
-<p><strong>Catatan:</strong> Bab 3 memfokuskan penggunaan kesebangunan segitiga (khususnya teorema Sudut-Sudut dan garis sejajar) ketika ruang gerak di tepi lapangan terbatas sehingga tidak memungkinkan membuat segitiga kongruen penuh.</p>
-<details>
-<summary><h3>A. Memilih pasangan segitiga</h3></summary>
-<p><strong>Catatan:</strong> Merancang dua segitiga sebangun di lapangan dengan skala pengecilan 1:k agar pengukuran cukup dilakukan pada area sempit.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menentukan letak segitiga kecil yang sebangun dengan segitiga besar target berdasarkan syarat kesebangunan Sudut-Sudut.</p>
-<h4>Poin bahasan</h4><ul><li>perbedaan strategi kongruen (skala 1:1 di Bab 2) vs kesebangunan (skala 1:k di Bab 3)</li><li>konstruksi dua garis berpotongan dengan dua garis sejajar (model jam pasir atau bertumpuk)</li><li>penentuan perbandingan skala k agar cukup diukur dengan pita pendek</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Segitiga besar ABC, segitiga kecil ADE atau A'B'C, serta faktor perbandingan skala k = sisi besar / sisi kecil.</p>
-<h4>Rumus &amp; prosedur</h4><p>Dua segitiga sebangun jika minimal dua pasang sudut bersesuaiannya sama besar (aksioma AA/SdSd). Pada konstruksi bertumpuk dengan DE sejajar BC, sudut ADE = sudut ABC dan sudut A bersesuaian.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Di tepi jalan yang sempit hanya tersedia ruang 5 m. Dibentuk segitiga besar ABC dengan AC = 25 m menuju titik seberang B, lalu dipilih titik D pada AC sejauh AD = 5 m dan ditarik DE sejajar BC. Faktor skalanya k = AC / AD = 25 / 5 = 5.<br><strong>Latihan Mandiri:</strong> Pada konstruksi model jam pasir (dua segitiga bertolak belakang di titik O), jika sudut A = sudut D = 90 derajat dan sudut di O bertolak belakang, syarat kesebangunan apa yang terpenuhi? <em>Kunci:</em> Syarat Sudut-Sudut (Sd-Sd), karena dua pasang sudutnya sama besar.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada kesebangunan segitiga datar di lapangan; kesebangunan bayangan matahari dibahas khusus pada Bab 5.</p>
-<h4>Keterkaitan</h4><p>Melanjutkan metode jarak tak terjangkau dari Bab 2 dan menjadi prasyarat konstruksi lebar sungai di Bab 6. Sumber: Kemendikbudristek (2021), Modul Matematika SMP Kelas IX: Kesebangunan dan Kekongruenan.</p>
-<h4>Kesalahan umum</h4><p>Menganggap dua segitiga sudah sebangun padahal kedua garis alasnya tidak dibuat sejajar atau sudutnya tidak diuji siku-siku.</p>
-</details>
-<details>
-<summary><h3>B. Mengukur dua sisi</h3></summary>
-<p><strong>Catatan:</strong> Mengukur pasangan sisi-sisi pendek pada segitiga bantu serta segmen acuan pada segitiga besar secara cermat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengukur sisi-sisi koresponden yang terjangkau menggunakan pita ukur dan tongkat pelurus.</p>
-<h4>Poin bahasan</h4><ul><li>penentuan segmen sisi alas kecil dan sisi tegak kecil yang mudah diukur</li><li>pemasangan sudut siku-siku 90 derajat dengan metode 3-4-5 atau busur lapangan</li><li>pencatatan pasangan sisi yang bersesuaian agar tidak tertukar</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sisi segitiga kecil s_1, s_2 (m) dan satu sisi terukur segitiga besar S_1 (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pastikan letak titik sudut pada garis lurus utama tetap segaris menggunakan bidikan tiga tongkat ukur sebelum mengukur panjang s_1 dan S_1.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk mengetahui jarak A ke tiang bendera B melintasi pagar kawat, dipatok titik C segaris dengan AB sejauh AC = 12 m dari A (di luar pagar), lalu dibuat garis siku-siku dari A sejauh AD = 3 m dan dari C sejauh CE = 5 m hingga titik D, E, dan B segaris. Sisi yang diukur di area aman adalah AC = 12 m, AD = 3 m, dan CE = 5 m.<br><strong>Latihan Mandiri:</strong> Dalam suatu pengukuran kesebangunan bertumpuk, tercatat panjang sisi kecil 4,2 m dan sisi sejajar kecil 2,8 m, sedangkan perpanjangan menuju sisi besar sepanjang 12,6 m. Pasangan sisi mana yang membentuk rasio skala? <em>Kunci:</em> Sisi kecil 4,2 m dengan sisi besar 12,6 m (rasio skala 12,6 / 4,2 = 3).</p>
-<h4>Batas Cakupan</h4><p>Hanya membahas teknik pengukuran segmen pada sisi yang berada di pihak pengamat.</p>
-<h4>Keterkaitan</h4><p>Mengikuti desain segitiga Subbab 3A dan menyiapkan perhitungan pada Subbab 3C. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Perbandingan Kesebangunan).</p>
-<h4>Kesalahan umum</h4><p>Mengukur sisi dari tepi luar pita tanpa menyelaraskan garis tengah patok.</p>
-</details>
-<details>
-<summary><h3>C. Menghitung sisi tak terjangkau</h3></summary>
-<p><strong>Catatan:</strong> Menghitung panjang sisi yang tidak dapat diukur langsung menggunakan perbandingan sisi-sisi bersesuaian pada segitiga sebangun.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menyusun persamaan proporsi yang benar dan menyelesaikan perhitungan sisi target.</p>
-<h4>Poin bahasan</h4><ul><li>penyusunan rasio sisi bersesuaian: S_besar / s_kecil = S_alas / s_alas</li><li>kasus segitiga bertumpuk dengan jarak target x di dalam sisi gabungan (x + d)</li><li>pengecekan satuan dan pembulatan angka signifikan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sisi target x (m), panjang segmen pangkal d (m), sisi alas sejajar kecil a (m), dan besar b (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada model dua garis tegak lurus (A-D dan C-E sejajar menuju B): x / (x + AC) = AD / CE, sehingga x = (AC * AD) / (CE - AD). Pada model jam pasir: x / d = b / a.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Melanjutkan data Subbab 3B dengan AC = 12 m, AD = 3 m, dan CE = 5 m di mana D, E, B segaris: x / (x + 12) = 3 / 5. Maka 5x = 3x + 36, sehingga 2x = 36 dan x = 18 m. Jarak AB adalah 18 m.<br><strong>Latihan Mandiri:</strong> Pada model jam pasir, segitiga kecil di sisi pengamat memiliki alas 4 m dan tinggi 6 m, sedangkan segitiga besar di sisi seberang memiliki tinggi yang tidak diketahui tetapi alas yang segaris dapat diukur langsung dari tepi berbeda atau sebaliknya: jika sisi alas seberang 10 m dan sisi pengamat 4 m dengan jarak pengamat 6 m, hitung jarak seberang! <em>Kunci:</em> x / 6 = 10 / 4, maka x = 15 m.</p>
-<h4>Batas Cakupan</h4><p>Pembahasan terbatas pada proporsi linear dua segitiga pada bidang datar.</p>
-<h4>Keterkaitan</h4><p>Menindaklanjuti data Subbab 3B dan divalidasi pada Subbab 3D. Sumber: Kemendikbudristek (2021), Modul Matematika SMP Kelas IX: Kesebangunan dan Kekongruenan.</p>
-<h4>Kesalahan umum</h4><p>Menuliskan x / AC = AD / CE padahal sisi bersesuaian segitiga besar adalah (x + AC), bukan AC saja.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa kelayakan geometris hasil kesebangunan melalui uji perbandingan skala dan analisis sensitivitas kesalahan ukur.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menilai apakah faktor skala yang dipilih cukup aman dan apakah hasil x konsisten secara geometris.</p>
-<h4>Poin bahasan</h4><ul><li>uji rasio kesamaan k pada seluruh pasang sisi yang dapat diukur</li><li>analisis pembesaran galat jika faktor skala k terlalu besar (misalnya k lebih dari 10)</li><li>verifikasi kesegarisan tiga titik (kolinearitas) saat membidik</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Faktor skala k, galat pita delta_s (cm), dan proyeksi galat target delta_x = k * delta_s.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika skala pengecilan 1 : k, maka setiap kesalahan pengukuran 1 cm pada segitiga kecil akan membesar menjadi k cm pada jarak target.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada contoh Subbab 3C (AC = 12 m, AD = 3 m, CE = 5 m, hasil x = 18 m), jika pembacaan CE meleset +0,1 m menjadi 5,1 m, maka x menjadi (12 * 3) / (5,1 - 3) = 36 / 2,1 = 17,14 m (berubah 0,86 m atau 4,8%). Oleh karena itu, selisih (CE - AD) tidak boleh terlalu kecil.<br><strong>Latihan Mandiri:</strong> Sebuah segitiga kecil diukur dengan kesalahan pita 2 cm. Jika faktor skala kesebangunannya adalah k = 8, berapakah perkiraan pergeseran hasil jarak target? <em>Kunci:</em> delta_x = 8 * 2 cm = 16 cm = 0,16 m.</p>
-<h4>Batas Cakupan</h4><p>Tidak mencakup analisis varians regresi; terbatas pada sensitivitas proporsi sederhana.</p>
-<h4>Keterkaitan</h4><p>Memverifikasi hasil Subbab 3C sebelum dicatat secara resmi pada Subbab 3E. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 3 (Propagation of Errors).</p>
-<h4>Kesalahan umum</h4><p>Memilih ukuran segitiga kecil yang terlalu mini (misalnya alas 0,5 m untuk mengukur jarak 40 m) sehingga kesalahannya berlipat 80 kali.</p>
-</details>
-<details>
-<summary><h3>E. Menuliskan catatan lapangan</h3></summary>
-<p><strong>Catatan:</strong> Mendokumentasikan sketsa segitiga sebangun, label titik patok, angka pengukuran mentah, dan langkah perhitungan secara rapi di buku lapangan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menyusun catatan lapangan standar survei sehingga hasil kesebangunan dapat diaudit ulang oleh tim lain.</p>
-<h4>Poin bahasan</h4><ul><li>format standar sketsa lapangan tanpa skala lengkap dengan penanda sudut siku-siku</li><li>pencatatan angka mentah terukur terpisah dari kolom hasil hitungan</li><li>pencantuman tanggal, lokasi, nama alat, dan nama pengamat</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Kode titik patok (A, B, C, D, E), tabel ukuran mentah (m), dan kolom perhitungan proporsi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Aturan catatan lapangan survei: dilarang menghapus angka salah dengan tipe-x; coret satu garis tipis dan tulis angka koreksi di atasnya disertai inisial.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Format catatan proyek: Tanggal 17 Des 2026 | Lokasi: Lapangan Belakang | Metode: Segitiga Sebangun Bertumpuk | Data mentah: AC = 12,00 m; AD = 3,00 m; CE = 5,00 m; sudut A = sudut C = 90 derajat | Perhitungan: AB = (12,00 * 3,00) / (5,00 - 3,00) = 18,00 m.<br><strong>Latihan Mandiri:</strong> Mengapa angka hasil hitung (18,00 m) tidak boleh ditulis dalam satu kolom dengan angka hasil ukur langsung (12,00 m) pada buku lapangan? <em>Kunci:</em> Agar pembaca dapat membedakan data observasi langsung di lapangan dengan nilai turunan hasil perhitungan.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada format buku catatan lapangan (field book) untuk metode kesebangunan; laporan komprehensif akhir dibahas pada Bab 17.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 3 dan menjadi standar dokumentasi untuk penggunaan klinometer di Bab 4. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 (Field Notes).</p>
-<h4>Kesalahan umum</h4><p>Hanya mencatat hasil akhir jarak tanpa menggambar sketsa posisi titik bantu A, C, D, dan E.</p>
-</details>
+<p><strong>Catatan:</strong> Bab ini membahas konstruksi segitiga sebangun bertolak belakang dan bersarang di lapangan terbuka, pemilihan rasio skala aman, uji rasio ganda, serta format buku ukur.</p>
+  <details>
+  <summary><h3>A. Memilih pasangan segitiga sebangun di lapangan (bertolak belakang dan bersarang)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan dua konfigurasi segitiga sebangun yang paling praktis dibuat dengan patok dan tongkat ukur di lapangan terbuka.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membangun konfigurasi segitiga bertolak belakang (jam pasir) dan segitiga bersarang (sejajar alas) dari dua garis berpotongan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konfigurasi 1 (Bertolak belakang / X-method): dua garis berpotongan di patok $O$, dengan $DE \parallel AB$ sehingga $\triangle OAB \sim \triangle ODE$.</li>
+    <li>Konfigurasi 2 (Bersarang / A-frame): titik $D$ pada $OA$ dan $E$ pada $OB$ dengan $DE \parallel AB$ (sering dibuat $\angle OBA = \angle OED = 90^\circ$).</li>
+    <li>Keunggulan metode bertolak belakang: segitiga bantu kecil ($\triangle ODE$) dapat diletakkan di area lapang di belakang pengamat sehingga tidak terganggu rintangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua segitiga sebangun memenuhi syarat Sudut-Sudut (AA): dua pasang sudut bersesuaian sama besar menjamin rasio sisi-sisi bersesuaian konstan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada $\triangle OAB \sim \triangle ODE$: $\frac{AB}{DE} = \frac{OA}{OD} = \frac{OB}{OE} = k$ (faktor perbesaran lapangan).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk mengukur jarak pohon $A$ dan $B$ di tepi jurang, pengamat memasang patok $O$ di belakang area aman, meneruskan garis $AO$ ke $D$ dengan $OD = \frac{1}{4} OA$, dan $BO$ ke $E$ dengan $OE = \frac{1}{4} OB$. Segitiga $\triangle ODE$ pasti sebangun dengan $\triangle OAB$ dengan faktor $4$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada kesebangunan bidang datar; pengukuran tinggi pohon dari bayangan dibahas khusus pada Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggeneralisasi metode titik tengah Bab 2.C menjadi rasio skala bebas $1:k$. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat $OD$ dan $OE$ tidak berbanding sama terhadap $OA$ dan $OB$ pada metode dua garis lurus, sehingga $DE$ tidak sejajar $AB$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Mengukur sisi-sisi yang dapat diakses dan mengunci kesejajaran atau sudut siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan langkah praktis di lapangan untuk memastikan dua segitiga benar-benar sebangun tanpa alat ukur sudut canggih.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan perbandingan sisi sejajar ($S$-$Sd$-$S$) atau dua sudut siku-siku di kedua ujung untuk menjamin kesebangunan $\triangle OAB \sim \triangle ODE$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cara 1 (Siku-siku ganda): buat garis dasar $OB$ tegak lurus $AB$ ($\angle OBA = 90^\circ$), lalu buat garis bantu $DE$ tegak lurus perpanjangan $BO$ ($\angle OED = 90^\circ$); saat $A, O, D$ segaris bidik, $\triangle OAB \sim \triangle ODE$ otomatis terpenuhi!</li>
+    <li>Cara 2 (Rasio Sisi): jika $A$ dan $B$ dapat dijangkau garis pandang dan jarak $OA, OB$ dapat diukur, tetapkan $OD = \frac{1}{n} OA$ dan $OE = \frac{1}{n} OB$.</li>
+    <li>Pemilihan rasio bulat ($1:2, 1:4, 1:5, 1:10$) agar perhitungan di lapangan cepat dan minim salah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis bidik kolinear $A$-$O$-$D$ dibuat dengan mensejajarkan dua tongkat ukur ($O$ dan $D$) tepat mengarah ke target $A$ di kejauhan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada metode siku-siku ganda ($\angle B = \angle E = 90^\circ$ dan $A, O, D$ segaris): tidak perlu mengukur $OA$ maupun $OD$, cukup ukur $OB, OE,$ dan $DE$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Target $A$ di seberang parit tidak dapat dijangkau. Di tepi aman dibuat patok $B$ dan $O$ berjarak $OB = 24{,}0\text{ m}$ dengan $\angle OBA = 90^\circ$. Dari $O$ garis diteruskan lurus $6{,}0\text{ m}$ ke $E$, lalu dibuat $ED \perp OE$ hingga tongkat $D$ tampak segaris dengan $O$ dan $A$. Jika $ED = 4{,}5\text{ m}$, segitiga siap dihitung.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan permukaan tanah antara kedua segitiga cukup rata sehingga garis pandang tidak terhalang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan inti teknik yang akan langsung diterapkan untuk mengukur lebar sungai di Bab 6. (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur jarak $DE$ tidak tegak lurus garis dasar $BE$, melainkan sembarang miring mengikuti tepi jalan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghitung sisi tak terjangkau dari perbandingan kesebangunan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan jarak tak terjangkau dari data sisi terukur serta penaksiran pengaruh ketelitian pembacaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang sisi tak terjangkau $AB$ dari rasio kesebangunan dan menentukan skala perbesaran terbaik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan proporsi langsung: $AB = DE \times \frac{OB}{OE}$ (atau $AB = DE \times \frac{OA}{OD}$).</li>
+    <li>Analisis sensitivitas rasio: jika faktor pengali $k = \frac{OB}{OE}$ terlalu besar (misal $k = 20$), galat $1\text{ cm}$ pada $DE$ berlipat menjadi $20\text{ cm}$ pada $AB$.</li>
+    <li>Rekomendasi praktis: usahakan faktor pengali $k \le 5$ bila ruang di belakang garis dasar mencukupi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor pengali (multiplier) $k = \frac{OB}{OE}$ menunjukkan seberapa besar segitiga target dibanding segitiga bantu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$AB = DE \cdot k$; perambatan galat $\Delta AB = k \cdot \Delta DE$ (untuk posisi $O, B, E$ eksak).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melanjutkan contoh Subbab 3.B: diketahui $OB = 24{,}0\text{ m}$, $OE = 6{,}0\text{ m}$ ($k = 4$), dan $DE = 4{,}50\text{ m}$. Maka $AB = 4{,}50 \times \frac{24{,}0}{6{,}0} = 4{,}50 \times 4 = 18{,}00\text{ m}$. Jika pengamat keliru membaca $DE$ sebesar $2\text{ cm}$, hasil $AB$ bergeser $8\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk kesebangunan dua dimensi di bidang horizontal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan intuisi perambatan galat yang akan dibahas sistematis pada Bab 15. (Sumber: Kemendikbudristek, 2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik pecahan perbandingan menjadi $AB = DE \times \frac{OE}{OB}$ sehingga jarak jauh tampak lebih pendek dari garis bantu.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa hasil dengan mengubah posisi titik pembagi atau rasio segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan cara memverifikasi hasil metode segitiga sebangun di lapangan melalui perubahan rasio segitiga bantu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melakukan pengukuran kontrol dengan menggeser titik $E$ pada jarak $OE_2$ yang berbeda dan memeriksa konsistensi nilai $AB$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menggeser titik $E$ menjadi $E_2$ (misalnya dari $OE = 6\text{ m}$ ke $OE_2 = 8\text{ m}$) lalu membidik ulang $D_2$ segaris dengan $O$ dan $A$.</li>
+    <li>Menghitung nilai kedua $AB_2 = D_2E_2 \times \frac{OB}{OE_2}$ dan membandingkannya dengan $AB_1$.</li>
+    <li>Memeriksa kelurusan garis bidik $A$-$O$-$D$ dari dua arah mata (dari belakang $D$ dan dari $O$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengujian rasio ganda menggunakan titik bantu kedua untuk memastikan tidak ada kesalahan pembidikan sudut siku-siku maupun garis lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $AB_1$ dan $AB_2$ berselisih $\le 1{,}5\%$, nilai akhir diambil rata-rata $\frac{AB_1 + AB_2}{2}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan menggeser $OE_2 = 8{,}0\text{ m}$ pada lokasi yang sama ($OB = 24{,}0\text{ m}$, rasio $k_2 = 3$), diperoleh $D_2E_2 = 6{,}04\text{ m}$, sehingga $AB_2 = 6{,}04 \times 3 = 18{,}12\text{ m}$. Selisih terhadap $18{,}00\text{ m}$ hanya $0{,}67\%$, sehingga hasil sangat andal ($18{,}06\text{ m}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk kontrol kualitas metode kesebangunan di lapangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan keandalan data sebelum dicatat resmi pada Subbab 3.E. (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengukur ulang $DE$ di patok yang sama tanpa mengubah posisi $E$ dan $D$, sehingga kesalahan garis siku-siku tidak terdeteksi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menuliskan catatan lapangan (field book) dan sketsa segitiga ukur</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan format baku buku ukur lapangan (field book) agar setiap data ukuran mudah dibaca ulang, diaudit, dan digambar menjadi peta.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun catatan lapangan yang memuat sketsa diagram, tabel angka terukur, tanda patok, tanggal, kondisi medan, dan perhitungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip dasar buku ukur: sketsa dibuat tidak harus berskala, tetapi proporsional, jelas arah utaranya, dan seluruh huruf patok ($O, A, B, D, E$) cocok dengan tabel angka.</li>
+    <li>Kolom wajib catatan lapangan: Nama lokasi, Tanggal/Cuaca, Alat yang dipakai, Sketsa konfigurasi, Data mentah ($OB, OE, DE$), Perhitungan, dan Cek silang.</li>
+    <li>Aturan emas: JANGAN menghapus angka yang salah dicatat di lapangan; coret satu garis tipis dan tulis angka perbaikan di sampingnya agar jejak audit tetap terjaga.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku ukur (field book) adalah dokumen primer catatan lapangan dalam survei tanah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Format tabel ringkas: | Uji | $OB$ (m) | $OE$ (m) | $DE$ (m) | Rasio $k$ | $AB$ (m) |.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Catatan Lapangan #03 (17 Des 2026, Lapangan Belakang): Metode segitiga sebangun siku-siku ganda. Uji 1: $OB=24{,}00$, $OE=6{,}00$, $DE=4{,}50 \implies AB_1=18{,}00\text{ m}$. Uji 2: $OB=24{,}00$, $OE_2=8{,}00$, $D_2E_2=6{,}04 \implies AB_2=18{,}12\text{ m}$. Rata-rata $= 18{,}06\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pada format catatan lapangan sederhana untuk survei pita dan tongkat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi templat pencatatan baku yang dipakai terus hingga Bab 15 dan laporan akhir Bab 17. (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis hanya hasil akhir ($18{,}06\text{ m}$) di catatan tanpa menyimpan data mentah $OB, OE,$ dan $DE$.</p>
+  </details>
 </details>
 <details>
 <summary><h2>Bab 4: Penggunaan klinometer sederhana</h2></summary>
-<p><strong>Catatan:</strong> Bab 4 membahas perakitan, kalibrasi, pembacaan skala sudut elevasi, serta penerapan klinometer sederhana berbandul untuk menghitung tinggi objek vertikal seperti pohon, tiang bendera, dan gedung.</p>
-<details>
-<summary><h3>A. Membuat klinometer</h3></summary>
-<p><strong>Catatan:</strong> Merakit klinometer sederhana dari busur derajat, pipa/sedotan bidik, benang, dan bandul pemberat serta menguji titik nolnya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membuat klinometer yang stabil dan terkalibrasi pada posisi horizontal 0 derajat.</p>
-<h4>Poin bahasan</h4><ul><li>komponen utama: busur derajat 180 derajat, sedotan lurus di tepi lurus busur, benang halus, dan pemberat</li><li>pemasangan benang tepat pada titik pusat busur</li><li>kalibrasi titik nol (90 derajat pada skala busur = 0 derajat sudut bidik mendatar)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Bacaan skala busur theta_busur (derajat) dan sudut elevasi/kemiringan alpha = |90 - theta_busur|.</p>
-<h4>Rumus &amp; prosedur</h4><p>Saat sedotan dibidik mendatar sejajar mata ke titik yang sama tingginya, benang bandul harus menggantung bebas tepat menunjuk angka 90 derajat pada busur.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah klinometer dirakit dengan sedotan menempel di sisi lurus busur. Ketika membidik puncak menara, benang bandul berhenti di angka 58 derajat (pada sisi skala 0-90 derajat yang bergerak dari 90 menuju 0). Maka sudut elevasi bidikan adalah alpha = 90 - 58 = 32 derajat.<br><strong>Latihan Mandiri:</strong> Saat membidik garis mendatar (horizon), benang bandul klinometer ternyata menunjuk angka 92 derajat, bukan 90 derajat. Apa penyebabnya dan bagaimana memperbaikinya? <em>Kunci:</em> Sedotan bidik tidak sejajar dengan garis 0-180 derajat busur atau titik gantung benang bergeser dari pusat busur; perbaiki posisi sedotan dan tali hingga menunjuk tepat 90 derajat saat mendatar.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada klinometer mekanis manual (busur dan bandul); klinometer digital/aplikasi ponsel tidak dibahas mendalam.</p>
-<h4>Keterkaitan</h4><p>Memanfaatkan busur derajat dari Subbab 1C dan langsung digunakan untuk membaca sudut pada Subbab 4B. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Gambar 3.17 Klinometer Sederhana).</p>
-<h4>Kesalahan umum</h4><p>Mengikat benang di tepi pinggiran busur, bukan tepat di lubang pusat tengah busur derajat.</p>
-</details>
-<details>
-<summary><h3>B. Membaca sudut elevasi</h3></summary>
-<p><strong>Catatan:</strong> Mengoperasikan klinometer secara berpasangan (satu pembidik dan satu pembaca skala) untuk memperoleh sudut elevasi yang stabil.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membaca sudut elevasi secara akurat tanpa menggeser arah bidik saat menahan benang.</p>
-<h4>Poin bahasan</h4><ul><li>posisi berdiri tegak dengan mata setinggi tinggi pengamat h_m</li><li>teknik penguncian benang oleh rekan (atau jari telunjuk) tepat saat bidikan stabil di puncak objek</li><li>konversi bacaan skala busur menjadi sudut elevasi alpha</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut bacaan busur theta_busur (derajat), sudut elevasi alpha (derajat), dan tinggi mata pengamat h_m (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika busur dibalik dengan angka 90 derajat di bawah dan 0-180 derajat di tepi lurus atas, maka sudut elevasi alpha = |90 - theta_busur|. Pengukuran dilakukan minimal dua kali dari posisi yang sama.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengamat memiliki tinggi mata h_m = 1,55 m. Saat membidik puncak tiang bendera dari jarak mendatar 15 m, rekan pengamat membaca benang berhenti di angka 52 derajat pada busur. Sudut elevasi adalah alpha = 90 - 52 = 38 derajat.<br><strong>Latihan Mandiri:</strong> Pengamat membidik puncak pohon dan benang menunjuk angka 125 derajat pada skala yang sama dengan sisi lain busur (melewati 90 derajat). Berapakah sudut elevasi yang terbentuk? <em>Kunci:</em> alpha = |90 - 125| = 35 derajat.</p>
-<h4>Batas Cakupan</h4><p>Hanya membahas pembacaan sudut ke atas (elevasi); sudut ke bawah (depresi) dibahas khusus pada Bab 7.</p>
-<h4>Keterkaitan</h4><p>Menggunakan klinometer hasil rakitan Subbab 4A untuk perhitungan tinggi objek pada Subbab 4C. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Trigonometri dan Klinometer).</p>
-<h4>Kesalahan umum</h4><p>Pembidik menundukkan kepala melihat skala busur sendiri sebelum benang ditahan sehingga arah sedotan ikut turun.</p>
-</details>
-<details>
-<summary><h3>C. Menghitung tinggi</h3></summary>
-<p><strong>Catatan:</strong> Menghitung tinggi total bangunan atau pohon dengan menggabungkan jarak mendatar, nilai tangen sudut elevasi, dan tinggi mata pengamat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung tinggi total objek menggunakan rumus tangen pada segitiga siku-siku dan menambahkan tinggi mata pengamat.</p>
-<h4>Poin bahasan</h4><ul><li>pemodelan segitiga siku-siku dari garis mata mendatar menuju puncak objek</li><li>penerapan perbandingan tangen: tan(alpha) = (H - h_m) / d</li><li>penambahan tinggi mata pengamat h_m sebagai langkah wajib terakhir</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jarak mendatar d (m), sudut elevasi alpha (derajat), tinggi mata h_m (m), dan tinggi total objek H (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>H = d * tan(alpha) + h_m. Pastikan kalkulator berada dalam mode derajat (DEG), bukan radian (RAD).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari jarak datar d = 20 m, puncak gedung dibidik dengan klinometer menghasilkan sudut elevasi alpha = 35 derajat. Diketahui tinggi mata pengamat h_m = 1,60 m dan tan(35 derajat) = 0,7002. Maka tinggi di atas garis mata = 20 * 0,7002 = 14,00 m, sehingga tinggi total gedung H = 14,00 + 1,60 = 15,60 m.<br><strong>Latihan Mandiri:</strong> Seorang pengamat dengan tinggi mata 1,50 m berdiri 12 m dari kaki sebuah menara air dan mengukur sudut elevasi 45 derajat. Hitung tinggi total menara air tersebut! <em>Kunci:</em> H = 12 * tan(45 derajat) + 1,50 = 12 * 1 + 1,50 = 13,50 m.</p>
-<h4>Batas Cakupan</h4><p>Mengasumsikan permukaan tanah antara pengamat dan kaki objek datar sempurna dan pangkal objek dapat dijangkau untuk mengukur d.</p>
-<h4>Keterkaitan</h4><p>Mengolah data sudut dari Subbab 4B dan diverifikasi keandalannya pada Subbab 4D. Sumber: Abramson dkk. (2021), OpenStax Algebra and Trigonometry 2e, Bab 7.2 (Right Triangle Trigonometry).</p>
-<h4>Kesalahan umum</h4><p>Lupa menambahkan tinggi mata pengamat h_m ke hasil perkalian d * tan(alpha), atau memakai mode radian pada kalkulator.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Mengevaluasi keakuratan pengukuran tinggi menggunakan variasi jarak berdiri dan uji pengaruh sudut ekstrem.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memilih jarak berdiri optimal agar sensitivitas galat tangen rendah serta membandingkan hasil dari dua jarak berbeda.</p>
-<h4>Poin bahasan</h4><ul><li>pemilihan jarak berdiri ideal agar sudut elevasi berada di rentang 30 hingga 60 derajat</li><li>uji konsistensi tinggi H dari dua posisi jarak berbeda d_1 dan d_2</li><li>perhitungan rentang ketidakpastian akibat galat sudut 1 derajat</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tinggi terhitung dari posisi pertama H_1 (m), dari posisi kedua H_2 (m), dan selisih delta_H = |H_1 - H_2|.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada sudut mendekati 45 derajat, perubahan sudut 1 derajat memberi perubahan tangen terkecil relatif terhadap tinggi. Hindari sudut di bawah 15 derajat atau di atas 75 derajat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengamat (h_m = 1,6 m) mengukur tiang dari d_1 = 15 m dengan sudut 40 derajat (tan 40 = 0,8391), didapat H_1 = 15 * 0,8391 + 1,6 = 14,19 m. Dari d_2 = 10 m didapat sudut 51 derajat (tan 51 = 1,2349), sehingga H_2 = 10 * 1,2349 + 1,6 = 13,95 m. Rata-rata H = 14,07 m dengan selisih 0,24 m (1,7%).<br><strong>Latihan Mandiri:</strong> Mengapa mengukur gedung setinggi 20 m dari jarak hanya 2 m (sudut sekitar 84 derajat) menghasilkan perhitungan yang sangat tidak akurat? <em>Kunci:</em> Karena fungsi tan(alpha) melonjak sangat curam mendekati 90 derajat; kesalahan baca 1 derajat saja pada 84 derajat dapat mengubah tinggi hingga beberapa meter.</p>
-<h4>Batas Cakupan</h4><p>Tidak membahas kasus dua sudut elevasi saat kaki objek tidak terjangkau (kasus tersebut dibahas di Bab 7C).</p>
-<h4>Keterkaitan</h4><p>Memvalidasi Subbab 4C sebelum praktik lapangan mandiri di Subbab 4E. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 3 (Error Propagation in Trigonometric Leveling).</p>
-<h4>Kesalahan umum</h4><p>Berdiri terlalu dekat dengan gedung sehingga leher mendongak ekstrem dan benang bergeser menyentuh papan busur.</p>
-</details>
-<details>
-<summary><h3>E. Latihan mengukur di lapangan</h3></summary>
-<p><strong>Catatan:</strong> Menjalankan proyek uji pengukuran tiga objek nyata di lingkungan sekitar menggunakan klinometer dan pita ukur dengan pelaporan galat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menerapkan seluruh prosedur klinometer pada objek berbeda ketinggian dan menyimpulkan hasil akhirnya.</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran tiga target: tiang bendera, pohon rindang, dan dinding gedung bertingkat</li><li>penggunaan dua jarak berdiri pada setiap objek untuk kontrol kualitas</li><li>perbandingan tinggi klinometer terhadap estimasi tinggi lantai bangunan atau jumlah batu bata</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Daftar objek, d_1, alpha_1, H_1, d_2, alpha_2, H_2, dan H_rata.</p>
-<h4>Rumus &amp; prosedur</h4><p>H_rata = (H_1 + H_2) / 2. Untuk objek berulang seperti dinding bata, periksa kewajaran tinggi dengan mengalikan jumlah baris bata terhadap tinggi satu bata.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Hasil latihan untuk pohon mangga (h_m = 1,52 m): d_1 = 10 m dengan alpha_1 = 38 derajat (H_1 = 9,33 m) dan d_2 = 14 m dengan alpha_2 = 29 derajat (H_2 = 9,28 m). Tinggi rata-rata pohon adalah H_rata = (9,33 + 9,28) / 2 = 9,31 m dengan selisih hanya 5 cm.<br><strong>Latihan Mandiri:</strong> Pada pengukuran dinding gedung 3 lantai (h_m = 1,6 m), jarak d = 16 m menghasilkan sudut elevasi 36 derajat (tan 36 = 0,7265). Berapa tinggi terhitung dinding gedung tersebut dan apakah masuk akal untuk bangunan 3 lantai? <em>Kunci:</em> H = 16 * 0,7265 + 1,6 = 13,22 m; sangat masuk akal (sekitar 4,4 m per lantai).</p>
-<h4>Batas Cakupan</h4><p>Fokus pada aplikasi klinometer berjarak langsung; teknik tanpa klinometer (memakai bayangan) dibahas di Bab 5.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 4 dan menjadi pembanding akurasi bagi metode bayangan pada Bab 5. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Proyek Pengukuran Tinggi dengan Klinometer).</p>
-<h4>Kesalahan umum</h4><p>Mengukur tinggi pohon pada bagian daun terluar di samping, bukan tepat di atas pangkal batang utama.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 5: Mengukur tinggi bangunan dari bayangan</h2></summary>
-<p><strong>Catatan:</strong> Bab 5 menguraikan metode klasik Thales dalam mengukur tinggi bangunan atau menara menggunakan panjang bayangan matahari serta tongkat pembanding pada waktu bersamaan.</p>
-<details>
-<summary><h3>A. Mengukur bayangan bangunan</h3></summary>
-<p><strong>Catatan:</strong> Mengukur panjang bayangan bangunan dari pusat kaki bangunan ke ujung bayangan puncak secara tepat pada bidang datar.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menentukan titik awal dan titik akhir bayangan bangunan serta mengukur panjangnya saat sinar matahari cukup terik.</p>
-<h4>Poin bahasan</h4><ul><li>identifikasi ujung bayangan puncak bangunan pada permukaan datar</li><li>penambahan jarak setengah lebar atap atau jarak sumbu bangunan jika bayangan terukur dari dinding luar</li><li>pengaturan waktu pengukuran (hindari tengah hari tepat ketika bayangan terlalu pendek)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Panjang bayangan terukur dari dinding b_dinding (m), jarak dari pusat puncak ke dinding w (m), dan bayangan efektif B = b_dinding + w.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk bangunan berujung puncak di tengah atap (seperti atap limas/kerucut), panjang bayangan total dihitung dari proyeksi vertikal puncak di lantai hingga ujung bayangan di tanah.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah tugu berbentuk menara persegi lebar dasar 2,0 m memiliki puncak piramida tepat di tengah. Panjang bayangan dari dinding luar ke ujung bayangan puncak adalah 14,2 m. Karena titik pusat dasar berjarak 2,0 / 2 = 1,0 m di dalam dinding, panjang bayangan efektif adalah B = 14,2 + 1,0 = 15,2 m.<br><strong>Latihan Mandiri:</strong> Jika sebuah tiang bendera silinder berdiameter 12 cm memiliki bayangan terukur dari tepi tiang ke ujung bayangan sepanjang 8,44 m, berapakah panjang bayangan efektif dari sumbu tiang? <em>Kunci:</em> B = 8,44 + 0,06 = 8,50 m.</p>
-<h4>Batas Cakupan</h4><p>Mengasumsikan bayangan jatuh di permukaan tanah yang rata dan tidak menanjak atau menurun tajam.</p>
-<h4>Keterkaitan</h4><p>Menyiapkan data bayangan bangunan sebelum mengukur tongkat pembanding pada Subbab 5B. Sumber: Kemendikbudristek (2021), Modul Matematika SMP Kelas IX: Kesebangunan (Aplikasi Bayangan).</p>
-<h4>Kesalahan umum</h4><p>Mengukur panjang bayangan hanya dari dinding luar padahal puncak atap bangunan berada beberapa meter di belakang dinding.</p>
-</details>
-<details>
-<summary><h3>B. Mengukur tongkat dan bayangannya</h3></summary>
-<p><strong>Catatan:</strong> Menegakkan tongkat ukur secara vertikal di dekat bangunan dan mengukur bayangannya pada menit yang sama dengan pengukuran bayangan bangunan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu melakukan pengukuran tongkat dan bayangannya secara cepat dan tegak lurus untuk menjaga kesamaan sudut datang sinar matahari.</p>
-<h4>Poin bahasan</h4><ul><li>penegakan tongkat ukur (jalon) atau siswa yang berdiri tegak pada bidang datar yang sama</li><li>pengukuran panjang bayangan tongkat b_t segera setelah bayangan bangunan diukur (selisih waktu di bawah 3 menit)</li><li>pengecekan tegak lurus tongkat terhadap tanah menggunakan unting-unting</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tinggi tongkat H_t (m) dan panjang bayangan tongkat b_t (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Karena sinar matahari datang sejajar, sudut elevasi matahari beta pada saat yang sama memenuhi tan(beta) = H_t / b_t = H_b / B.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tepat setelah mengukur bayangan bangunan, tongkat ukur setinggi H_t = 1,80 m ditegakkan vertikal di lapangan dan menghasilkan bayangan sepanjang b_t = 1,20 m. Rasio tinggi terhadap bayangan pada saat itu adalah 1,80 / 1,20 = 1,50.<br><strong>Latihan Mandiri:</strong> Mengapa pengukuran bayangan tongkat tidak boleh ditunda hingga 30 menit setelah mengukur bayangan bangunan? <em>Kunci:</em> Karena posisi semu matahari bergerak terus sehingga sudut elevasi matahari berubah dan kedua segitiga tidak lagi sebangun.</p>
-<h4>Batas Cakupan</h4><p>Tidak berlaku pada cuaca mendung tanpa bayangan tegas atau di bawah cahaya lampu jarak dekat yang sinarnya menyebar (bukan sejajar).</p>
-<h4>Keterkaitan</h4><p>Melengkapi data Subbab 5A dan siap dihitung dalam persamaan proporsi pada Subbab 5C. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 1 (History of Surveying: Eratosthenes &amp; Shadow Angle).</p>
-<h4>Kesalahan umum</h4><p>Menancapkan tongkat agak miring ke depan atau ke belakang sehingga panjang bayangannya memendek atau memanjang palsu.</p>
-</details>
-<details>
-<summary><h3>C. Menghitung tinggi</h3></summary>
-<p><strong>Catatan:</strong> Menghitung tinggi bangunan menggunakan perbandingan kesebangunan segitiga antara tinggi-bayangan bangunan dan tinggi-bayangan tongkat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung tinggi bangunan secara akurat dengan rumus proporsi kesebangunan bayangan.</p>
-<h4>Poin bahasan</h4><ul><li>pembuktian kesebangunan Sudut-Sudut (sudut siku-siku tanah dan sudut elevasi sinar matahari)</li><li>penyelesaian persamaan proporsi H_b / B = H_t / b_t</li><li>penafsiran hasil dalam konteks satuan meter</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tinggi bangunan H_b (m), bayangan bangunan B (m), tinggi tongkat H_t (m), dan bayangan tongkat b_t (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>H_b = (B / b_t) * H_t.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Menggunakan data Subbab 5A dan 5B: panjang bayangan menara efektif B = 15,2 m, tinggi tongkat H_t = 1,80 m, dan bayangan tongkat b_t = 1,20 m. Tinggi menara adalah H_b = (15,2 / 1,20) * 1,80 = 15,2 * 1,50 = 22,8 m.<br><strong>Latihan Mandiri:</strong> Seorang siswa setinggi 1,60 m memiliki bayangan sepanjang 2,00 m. Pada saat yang sama, bayangan sebuah gedung sekolah terukur 13,50 m. Hitung tinggi gedung sekolah tersebut! <em>Kunci:</em> H_b = (13,50 / 2,00) * 1,60 = 6,75 * 1,60 = 10,80 m.</p>
-<h4>Batas Cakupan</h4><p>Berlaku hanya pada permukaan tanah datar; jika tanah miring, perhitungan harus memakai sudut lereng dan aturan sinus.</p>
-<h4>Keterkaitan</h4><p>Mengolah data Subbab 5A-5B dan diuji ketelitiannya pada Subbab 5D. Sumber: Kemendikbudristek (2021), Modul Matematika SMP Kelas IX: Kesebangunan (Contoh Pengukuran Tinggi Pohon).</p>
-<h4>Kesalahan umum</h4><p>Membalik pecahan proporsi menjadi H_b / B = b_t / H_t sehingga tinggi bangunan terhitung lebih kecil dari bayangannya secara terbalik.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Memverifikasi keakuratan metode bayangan dengan menganalisis ketidakpastian ujung bayangan (penumbra) dan perbandingan tinggi tongkat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengevaluasi batas kesalahan akibat bayangan kabur (penumbra) dan memilih rasio bayangan yang aman.</p>
-<h4>Poin bahasan</h4><ul><li>pengaruh kaburnya tepi bayangan matahari (penumbra sekitar 0,5 derajat sudut diameter matahari)</li><li>penghindaran pengukuran saat bayangan tongkat terlalu pendek (di bawah 0,5 m)</li><li>pengecekan kewajaran sudut elevasi matahari beta = arctan(H_t / b_t)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut matahari beta (derajat), rasio pembesaran k = B / b_t, dan ketidakpastian tepi bayangan delta_b (cm).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika ujung bayangan tongkat memiliki kekaburan delta_b, kesalahan relatif bayangan tongkat adalah delta_b / b_t yang merambat penuh ke H_b dengan faktor pengali yang sama.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada pukul 12.10 WIB, tongkat 1,50 m hanya memiliki bayangan b_t = 0,20 m, dan tepi bayangannya kabur sebesar 2 cm (0,02 m). Kesalahan relatifnya mencapai 0,02 / 0,20 = 10%, sehingga tinggi gedung 20 m bisa meleset 2 m. Pengukuran sebaiknya dilakukan pukul 08.30-10.00 atau 14.30-16.00 ketika b_t >= 0,8 H_t.<br><strong>Latihan Mandiri:</strong> Sebuah tongkat 2,0 m menghasilkan bayangan 2,5 m dengan ketidakpastian pembacaan ujung bayangan 2,5 cm (0,025 m). Berapa persen ketidakpastian relatif panjang bayangan tongkat? <em>Kunci:</em> (0,025 / 2,5) * 100% = 1,0%.</p>
-<h4>Batas Cakupan</h4><p>Tidak membahas koreksi bayangan pada bidang miring.</p>
-<h4>Keterkaitan</h4><p>Melengkapi Subbab 5C dan disempurnakan dengan uji ulang beda waktu pada Subbab 5E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 2 (Sumber Kesalahan Pengukuran Lapangan).</p>
-<h4>Kesalahan umum</h4><p>Mengukur di tengah hari terik ketika bayangan nyaris hilang di bawah kaki sehingga persentase galatnya melonjak.</p>
-</details>
-<details>
-<summary><h3>E. Memeriksa hasil dengan pengukuran ulang</h3></summary>
-<p><strong>Catatan:</strong> Melakukan pengukuran ulang metode bayangan pada jam berbeda (misalnya pagi dan sore) serta membandingkannya dengan hasil klinometer.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa nilai tinggi bangunan konstan meskipun panjang bayangan berubah sepanjang hari.</p>
-<h4>Poin bahasan</h4><ul><li>pengulangan pengukuran bayangan dua jam kemudian saat sudut matahari berbeda</li><li>perbandingan konsistensi nilai H_b sesi pagi terhadap sesi siang/sore</li><li>validasi silang terhadap hasil pengukuran klinometer Bab 4</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tinggi sesi pertama H_b1 (m), tinggi sesi kedua H_b2 (m), dan tinggi klinometer H_klin (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Walaupun B_1 != B_2 dan b_t1 != b_t2, rasio (B_1 / b_t1) * H_t harus mendekati (B_2 / b_t2) * H_t dalam batas toleransi <= 2%.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pukul 09.00 WIB, tongkat 1,80 m berbayangan 1,60 m dan bangunan berbayangan 12,0 m -> H_b1 = (12,0 / 1,60) * 1,80 = 13,50 m. Pukul 15.30 WIB, tongkat yang sama berbayangan 2,40 m dan bangunan berbayangan 17,8 m -> H_b2 = (17,8 / 2,40) * 1,80 = 13,35 m. Rata-ratanya 13,43 m (selisih 1,1%).<br><strong>Latihan Mandiri:</strong> Pada pagi hari didapat tinggi bangunan 16,2 m dari bayangan, sedangkan sore hari didapat 16,0 m, dan pengukuran klinometer menghasilkan 16,1 m. Berapakah rata-rata ketiga metode independen tersebut? <em>Kunci:</em> (16,2 + 16,0 + 16,1) / 3 = 16,1 m.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada validasi konsistensi objek statis vertikal di area terbuka yang terkena sinar matahari.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 5 dan menjadi pembanding metode trigonometri lapangan pada Bab 6 dan Bab 7. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Proyek Terpadu Kesebangunan dan Trigonometri).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan panjang bayangan pagi hari dipasangkan dengan bayangan tongkat sore hari dalam satu perhitungan.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 6: Mengukur lebar sungai</h2></summary>
-<p><strong>Catatan:</strong> Bab 6 menggabungkan metode segitiga siku-siku, kesebangunan, dan prinsip sudut istimewa 45 derajat untuk menentukan lebar sungai atau parit besar tanpa perlu menyeberanginya.</p>
-<details>
-<summary><h3>A. Memilih titik di seberang</h3></summary>
-<p><strong>Catatan:</strong> Menentukan titik acuan alami yang tegas dan mudah dibidik di tepi seberang sungai serta memasang patok tegak lurus di tepi pengamat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memilih penanda alami di seberang sungai dan memproyeksikan garis tegak lurus terhadap aliran sungai.</p>
-<h4>Poin bahasan</h4><ul><li>kriteria titik target P di tepi seberang (batang pohon tegak, tiang jembatan, atau batu besar di bibir air)</li><li>penentuan titik A di tepi pengamat tepat berhadapan dengan P (garis AP tegak lurus tepi sungai)</li><li>pemasangan tongkat A dan garis tepi sungai A-B menggunakan busur atau segitiga 3-4-5</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Titik seberang P, titik pangkal pengamat A, garis tepi sungai AB, dan sudut PAB = 90 derajat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Berdiri di tepi sungai, atur arah A-B sepanjang tepi datar sungai yang lurus, lalu pasang garis AP mengarah ke titik P sedemikian rupa sehingga sudut PAB = 90 derajat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Di tepi sungai yang lurus ditarik garis AB sepanjang tepi sungai. Dengan menempatkan busur lapangan atau metode 3-4-5 di A, ditemukan pohon kelapa P tepat tegak lurus terhadap garis tepi AB (sudut PAB = 90 derajat). Jarak AP inilah yang menyatakan lebar sungai.<br><strong>Latihan Mandiri:</strong> Mengapa memilih ujung ranting daun di seberang sungai sebagai titik target P kurang baik dibanding memilih pangkal batang pohon di bibir air? <em>Kunci:</em> Ujung ranting mudah bergoyang tertiup angin dan menjorok ke arah air sehingga jaraknya tidak mewakili lebar tepi sungai sebenarnya.</p>
-<h4>Batas Cakupan</h4><p>Mengasumsikan kedua tepi sungai di lokasi pengukuran relatif sejajar dan cukup rata untuk menarik garis dasar AB.</p>
-<h4>Keterkaitan</h4><p>Menggunakan prinsip pelurusan dan sudut siku-siku dari Bab 1 dan 3 untuk menyiapkan segitiga bantu pada Subbab 6B. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 2 (Penentuan Garis Tegak Lurus di Lapangan).</p>
-<h4>Kesalahan umum</h4><p>Memasang titik A tidak tegak lurus terhadap garis tepi sungai sehingga segmen AP menjadi miring dan melebih-lebihkan lebar sungai.</p>
-</details>
-<details>
-<summary><h3>B. Membuat segitiga bantu</h3></summary>
-<p><strong>Catatan:</strong> Membentuk segitiga siku-siku bantu di tepi sungai pihak pengamat menggunakan metode sudut 45 derajat atau metode kesebangunan dua tongkat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membangun salah satu dari dua jenis segitiga bantu di sisi pengamat: segitiga siku-siku sama kaki (45 derajat) atau segitiga bertumpuk.</p>
-<h4>Poin bahasan</h4><ul><li>metode I (sudut 45 derajat): berjalan sepanjang tepi AB hingga sudut ABP = 45 derajat</li><li>metode II (kesebangunan): memasang titik tengah C pada AB, memperpanjang BC = AC, lalu berjalan tegak lurus dari B hingga segaris dengan C dan P</li><li>pemilihan metode sesuai luas ruang datar yang tersedia di bantaran sungai</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Garis dasar tepi sungai AB = d (m), sudut bidik beta = sudut ABP, atau segmen mundur BD (m) pada metode kesebangunan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada Metode I, jika sudut PAB = 90 derajat dan sudut ABP = 45 derajat, maka segitiga PAB adalah segitiga siku-siku sama kaki. Pada Metode II, jika AC = BC dan sudut A = sudut B = 90 derajat serta D, C, P segaris, maka segitiga PAC kongruen dengan DBC.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dengan Metode I, dari titik A pengamat berjalan menyusuri tepi sungai yang lurus dan menancapkan patok B ketika bidikan ke pohon P membentuk sudut 45 derajat terhadap garis BA. Jarak AB diukur dengan pita menghasilkan 18,4 m.<br><strong>Latihan Mandiri:</strong> Jika bantaran sungai di belakang titik B cukup luas tetapi tidak tersedia busur 45 derajat, metode mana yang dapat digunakan hanya dengan pita dan tongkat? <em>Kunci:</em> Metode II (segitiga kongruen/sebangun dengan titik tengah C pada AB dan garis tegak lurus BD hingga D-C-P segaris).</p>
-<h4>Batas Cakupan</h4><p>Fokus pada konstruksi geometri di tepi sungai menggunakan pita, tongkat, dan busur; belum memakai tabel sinus/tangen untuk sudut sembarang.</p>
-<h4>Keterkaitan</h4><p>Mengikuti penetapan titik P dan A pada Subbab 6A dan langsung dipakai menghitung lebar pada Subbab 6C. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 6 (Measuring Across a River).</p>
-<h4>Kesalahan umum</h4><p>Berjalan menyusuri tepi sungai yang berkelok sehingga garis AB tidak lurus dan sudut 45 derajat tidak berada pada segitiga datar.</p>
-</details>
-<details>
-<summary><h3>C. Menghitung lebar</h3></summary>
-<p><strong>Catatan:</strong> Menghitung lebar sungai berdasarkan sifat segitiga sama kaki (AB = AP), proporsi kesebangunan, atau nilai tangen sudut sembarang.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung lebar sungai AP dari data garis dasar AB dan sudut atau segmen pengimbang.</p>
-<h4>Poin bahasan</h4><ul><li>perhitungan langsung Metode I (45 derajat): AP = AB</li><li>perhitungan Metode II (kesebangunan dengan titik bagi C): AP = BD * (AC / BC)</li><li>perhitungan umum dengan sudut sembarang beta: AP = AB * tan(beta)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Lebar sungai L_sungai = AP (m), garis tepi AB (m), dan sudut bidik beta (derajat).</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk sudut 45 derajat: L_sungai = AB. Untuk sudut beta sembarang: L_sungai = AB * tan(beta). Untuk kesebangunan rasio AC : BC = m : 1: L_sungai = m * BD.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Menggunakan Metode II dengan batas ruang sempit: dibuat garis tepi AB = 12 m, lalu titik C dipasang pada AC = 9 m dan BC = 3 m (rasio 3:1). Dari B ditarik garis tegak lurus menjauhi sungai hingga titik D segaris dengan C dan P, terukur BD = 7,5 m. Lebar sungai AP = (9 / 3) * 7,5 = 3 * 7,5 = 22,5 m.<br><strong>Latihan Mandiri:</strong> Jika garis tepi AB = 20 m dan sudut ABP terukur 50 derajat (tan 50 derajat = 1,1918), hitung lebar sungai AP! <em>Kunci:</em> AP = 20 * 1,1918 = 23,84 m.</p>
-<h4>Batas Cakupan</h4><p>Lebar sungai yang dihitung adalah jarak datar antara titik P dan titik A; koreksi lebar permukaan air pasang-surut tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Mengolah konstruksi Subbab 6B dan menyiapkan verifikasi pada Subbab 6D. Sumber: Abramson dkk. (2021), OpenStax Algebra and Trigonometry 2e, Bab 7.2 (Solving Right Triangles).</p>
-<h4>Kesalahan umum</h4><p>Salah memasang rasio AC / BC terbalik menjadi BC / AC saat menggunakan titik bagi tidak di tengah.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa ketelitian pengukuran lebar sungai dengan membandingkan metode 45 derajat terhadap metode sudut 30/60 derajat atau kesebangunan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menguji keandalan hasil lebar sungai melalui dua metode independen pada titik P yang sama.</p>
-<h4>Poin bahasan</h4><ul><li>pengujian silang antara Metode I (sudut 45 derajat) dan Metode II (kesebangunan)</li><li>evaluasi jarak dari tepi air ke pangkal titik A dan P (offset bibir sungai)</li><li>perbandingan selisih kedua metode terhadap batas toleransi 2%</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Lebar Metode I L_1 (m), lebar Metode II L_2 (m), offset tepi air o_A, o_P (m), dan lebar bersih air L_air = L_rata - o_A - o_P.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika patok A berada o_A meter di belakang bibir air agar tidak basah, kurangkan o_A (dan taksiran jarak titik P dari bibir air seberang) jika yang dicari adalah lebar aliran air bersih.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Metode sudut 45 derajat memberi jarak A ke pohon P sebesar L_1 = 22,5 m, sedangkan metode kesebangunan menghasilkan L_2 = 22,2 m. Rata-ratanya 22,35 m (beda 1,3%). Jika patok A berada 1,2 m di darat dari bibir air dan pohon P berada 0,8 m di darat seberang, lebar bersih air sungai adalah 22,35 - 1,2 - 0,8 = 20,35 m.<br><strong>Latihan Mandiri:</strong> Apabila jarak A ke P terukur 30,0 m, tetapi patok A mundur 2,5 m dari tepi air dan batu P berada tepat di tepi air seberang, berapakah lebar air sungai? <em>Kunci:</em> 30,0 - 2,5 = 27,5 m.</p>
-<h4>Batas Cakupan</h4><p>Tidak mencakup pengukuran profil kedalaman sungai (batimetri) maupun kecepatan arus.</p>
-<h4>Keterkaitan</h4><p>Menjamin ketelitian Subbab 6C sebelum didokumentasikan pada Subbab 6E. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 6 (Indirect Distance Measurement).</p>
-<h4>Kesalahan umum</h4><p>Melaporkan jarak antarpohon di darat sebagai lebar air sungai tanpa mengurangi jarak mundur patok dari tepi air.</p>
-</details>
-<details>
-<summary><h3>E. Menuliskan catatan lapangan</h3></summary>
-<p><strong>Catatan:</strong> Menyusun buku catatan survei khusus penampang lebar sungai lengkap dengan arah aliran, posisi titik seberang, dan offset bibir air.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membuat catatan lapangan pengukuran lebar sungai yang lengkap, jelas, dan dapat direproduksi oleh pengamat lain.</p>
-<h4>Poin bahasan</h4><ul><li>sketsa denah sungai: arah aliran air (panah), garis tepi A-B, titik seberang P, dan jarak offset</li><li>tabel data mentah jarak dasar AB, sudut bidik atau segmen BD, serta hasil dua metode</li><li>catatan kondisi tepi sungai (landai, tebing, atau berbatu)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Arah aliran sungai, koordinat relatif A dan B, sudut/rasio, serta hasil bersih L_air.</p>
-<h4>Rumus &amp; prosedur</h4><p>Selalu sertakan arah panah aliran sungai dan keterangan sisi kiri/kanan hilir pada sketsa agar posisi titik A, B, dan P tidak tertukar saat diplot ke peta.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ringkasan catatan lapangan: Sungai X (aliran ke Timur) | Titik P: Pangkal pohon waru (offset 0,8 m) | Patok A tegak lurus P (offset 1,2 m) | Uji 45 derajat: AB = 22,50 m | Uji Kesebangunan (9m:3m): BD = 7,40 m -> L = 22,20 m | Rata-rata A-P = 22,35 m | Lebar bersih air = 20,35 m.<br><strong>Latihan Mandiri:</strong> Mengapa sketsa survei sungai wajib mencantumkan panah arah aliran air dan garis tepi air secara terpisah dari garis ukur AB? <em>Kunci:</em> Untuk mencegah kesalahan penafsiran orientasi lokasi dan memastikan koreksi jarak offset dari garis ukur ke tepi air tercatat jelas.</p>
-<h4>Batas Cakupan</h4><p>Berfokus pada catatan lapangan pengukuran lebar sungai; penyusunan laporan formal akhir dibahas pada Bab 17.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 6 dan menjadi dasar pemetaan poligon serta arah sudut elevasi/depresi pada Bab 7 hingga Bab 9. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 (Field Note Standards).</p>
-<h4>Kesalahan umum</h4><p>Tidak mencatat jarak offset patok dari bibir sungai sehingga lebar sungai tahun berikutnya sulit dibandingkan pada titik yang sama.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 7: Sudut elevasi dan depresi</h2></summary>
-<p><strong>Catatan:</strong> Bab 7 memperluas penggunaan sudut bidik vertikal ke dua arah: ke atas (elevasi) dan ke bawah (depresi) dari posisi tinggi pengamat atau puncak gedung untuk menentukan tinggi sekaligus jarak mendatar.</p>
-<details>
-<summary><h3>A. Arah pandang ke atas</h3></summary>
-<p><strong>Catatan:</strong> Memahami definisi sudut elevasi terhadap garis horizon mata serta penerapannya pada kasus dua posisi berdiri yang segaris.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung tinggi dan jarak objek tak terjangkau kakinya dengan menggabungkan dua sudut elevasi dari dua titik pengamatan segaris.</p>
-<h4>Poin bahasan</h4><ul><li>garis pandang mendatar (horizon) sebagai acuan 0 derajat</li><li>metode dua sudut elevasi alpha dan beta dengan jarak geser d di antara dua posisi pengamat</li><li>penurunan rumus tinggi objek di atas mata: h = d / (cot(alpha) - cot(beta))</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut elevasi jauh alpha (derajat), sudut elevasi dekat beta (derajat), jarak geser d (m), dan tinggi objek H = h + h_m.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika titik A (sudut alpha) berjarak x + d dari kaki objek dan titik B (sudut beta) berjarak x, maka x = h / tan(beta) dan x + d = h / tan(alpha), sehingga h = d / (1/tan(alpha) - 1/tan(beta)).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari titik A di seberang parit, puncak menara dibidik dengan sudut elevasi alpha = 30 derajat (cot 30 = 1,732). Pengamat maju d = 10 m ke titik B dan sudut elevasi menjadi beta = 45 derajat (cot 45 = 1,000). Dengan h_m = 1,5 m, didapat h = 10 / (1,732 - 1,000) = 10 / 0,732 = 13,66 m, sehingga tinggi total H = 13,66 + 1,50 = 15,16 m.<br><strong>Latihan Mandiri:</strong> Jika dari contoh di atas jarak dari titik B ke kaki menara adalah x = h / tan(45 derajat), berapakah jarak mendatar titik B ke kaki menara? <em>Kunci:</em> x = 13,66 / 1,000 = 13,66 m.</p>
-<h4>Batas Cakupan</h4><p>Mengasumsikan kedua posisi berdiri pengamat berada pada ketinggian lantai yang sama dan segaris dengan kaki objek.</p>
-<h4>Keterkaitan</h4><p>Mengembangkan penggunaan klinometer Bab 4 untuk kasus kaki bangunan tidak terjangkau dan berpasangan dengan arah pandang ke bawah pada Subbab 7B. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Gambar 3.16 Sudut Elevasi dan Sudut Depresi).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan rumus tunggal tan(beta) langsung dengan jarak geser d seolah-olah d adalah jarak ke kaki menara.</p>
-</details>
-<details>
-<summary><h3>B. Arah pandang ke bawah</h3></summary>
-<p><strong>Catatan:</strong> Mengukur dan menafsirkan sudut depresi saat pengamat berada di atas tebing, balkon, atau menara menghadap objek di bawah.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menerapkan sifat sudut dalam berseberangan untuk mengubah sudut depresi menjadi sudut segitiga di dasar.</p>
-<h4>Poin bahasan</h4><ul><li>definisi sudut depresi sebagai sudut antara garis mendatar ke depan dan garis pandang ke bawah</li><li>kesamaan besar sudut depresi dari atas dengan sudut elevasi dari bawah (garis sejajar dipotong transversal)</li><li>penghitungan jarak datar objek di bawah dari ketinggian balkon atau tebing diketahui</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut depresi gamma (derajat), tinggi tempat pengamat H_atas (m), dan jarak mendatar d (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>tan(gamma) = H_atas / d, sehingga d = H_atas / tan(gamma). Pastikan H_atas sudah mencakup tinggi pagar atau tinggi mata pengamat dari permukaan tanah bawah.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengamat berada di balkon lantai 3 dengan tinggi mata H_atas = 12,0 m di atas halaman. Sebuah patok di halaman dibidik ke bawah membentuk sudut depresi gamma = 32 derajat (tan 32 = 0,6249). Jarak mendatar patok dari dinding gedung adalah d = 12,0 / 0,6249 = 19,20 m.<br><strong>Latihan Mandiri:</strong> Dari atas menara pengawas setinggi 18 m dari permukaan laut, sebuah perahu terlihat dengan sudut depresi 25 derajat (tan 25 = 0,4663). Hitung jarak mendatar perahu dari kaki menara! <em>Kunci:</em> d = 18 / 0,4663 = 38,60 m.</p>
-<h4>Batas Cakupan</h4><p>Membatasi sudut depresi pada pengamatan langsung tanpa koreksi kelengkungan bumi karena jarak di bawah beberapa ratus meter.</p>
-<h4>Keterkaitan</h4><p>Melengkapi Subbab 7A dan menjadi dasar perhitungan jarak mendatar gabungan pada Subbab 7C. Sumber: Abramson dkk. (2021), OpenStax Algebra and Trigonometry 2e, Bab 7.2 (Angles of Elevation and Depression).</p>
-<h4>Kesalahan umum</h4><p>Mengambil sudut antara dinding vertikal dan garis pandang (yaitu 90 - gamma) sebagai sudut depresi.</p>
-</details>
-<details>
-<summary><h3>C. Menghitung jarak mendatar</h3></summary>
-<p><strong>Catatan:</strong> Menentukan jarak mendatar antar-objek atau dari kaki tebing ke target menggunakan kombinasi sudut elevasi dan sudut depresi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung jarak mendatar dari menara ke dua titik di darat maupun tinggi objek di seberang melalui sudut elevasi dan depresi sekaligus.</p>
-<h4>Poin bahasan</h4><ul><li>perhitungan jarak dua perahu/patok dari menara tinggi H_atas: delta_d = H_atas (cot(gamma_1) - cot(gamma_2))</li><li>perhitungan tinggi gedung tinggi dari jendela gedung lain menggunakan sudut elevasi ke puncak (alpha) dan sudut depresi ke kaki (gamma)</li><li>penentuan jarak mendatar d = H_jendela / tan(gamma) lalu tinggi puncak = d * tan(alpha) + H_jendela</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tinggi posisi pengamat H_jendela (m), sudut depresi kaki gamma, sudut elevasi puncak alpha, dan jarak antar-gedung d (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>d = H_jendela / tan(gamma); H_target = d * tan(alpha) + H_jendela = H_jendela * (1 + tan(alpha) / tan(gamma)).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari jendela setinggi H_jendela = 9,0 m, pengamat membidik kaki gedung di seberang dengan sudut depresi gamma = 30 derajat (tan 30 = 0,5774) dan puncak gedung itu dengan sudut elevasi alpha = 40 derajat (tan 40 = 0,8391). Jarak mendatar antar-gedung d = 9,0 / 0,5774 = 15,59 m. Tinggi gedung seberang H_target = 15,59 * 0,8391 + 9,0 = 13,08 + 9,0 = 22,08 m.<br><strong>Latihan Mandiri:</strong> Dari mercusuar setinggi 24 m, dua pelampung segaris terlihat dengan sudut depresi 30 derajat dan 45 derajat. Hitung jarak antara kedua pelampung tersebut! (tan 30 = 0,5774; tan 45 = 1) <em>Kunci:</em> d_1 = 24 / 0,5774 = 41,57 m; d_2 = 24 / 1 = 24,00 m; jarak antar-pelampung = 41,57 - 24,00 = 17,57 m.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada pengamatan dua titik yang berada pada satu bidang vertikal yang sama.</p>
-<h4>Keterkaitan</h4><p>Mengintegrasikan Subbab 7A dan 7B ke studi kasus menara pada Subbab 7D. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Aplikasi Gabungan Elevasi dan Depresi).</p>
-<h4>Kesalahan umum</h4><p>Menjumlahkan nilai sudut alpha + gamma sebelum menghitung nilai tangennya, padahal tan(alpha + gamma) != tan(alpha) + tan(gamma).</p>
-</details>
-<details>
-<summary><h3>D. Contoh menara</h3></summary>
-<p><strong>Catatan:</strong> Menyelesaikan studi kasus survei menara telekomunikasi atau menara masjid dengan menentukan tinggi antena dan lebar halaman di sekelilingnya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memecahkan soal multi-tahap untuk mengukur tinggi bagian atas menara (misalnya antena/kubah) tanpa mengukur kaki menara langsung.</p>
-<h4>Poin bahasan</h4><ul><li>pemisahan tinggi badan menara H_badan dan tinggi ujung antena H_total</li><li>pembidikan dua sudut elevasi dari satu titik jarak mendatar d yang diketahui (alpha_1 ke dasar antena, alpha_2 ke puncak antena)</li><li>penghitungan tinggi antena: delta_h = d * (tan(alpha_2) - tan(alpha_1))</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jarak datar d (m), sudut elevasi dasar antena alpha_1, sudut elevasi puncak alpha_2, dan tinggi antena delta_h (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>delta_h = H_total - H_badan = d * (tan(alpha_2) - tan(alpha_1)). Perhatikan bahwa h_m saling meniadakan dalam selisih tinggi bagian atas.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari jarak d = 30 m dari kaki menara, dasar antena (puncak atap beton) terbidik pada alpha_1 = 42 derajat (tan 42 = 0,9004) dan ujung antena terbidik pada alpha_2 = 50 derajat (tan 50 = 1,1918). Maka panjang antena saja adalah delta_h = 30 * (1,1918 - 0,9004) = 30 * 0,2914 = 8,74 m.<br><strong>Latihan Mandiri:</strong> Jika tinggi mata pengamat pada contoh di atas adalah 1,6 m, berapakah tinggi total ujung antena dari permukaan tanah? <em>Kunci:</em> H_total = 30 * 1,1918 + 1,6 = 35,75 + 1,6 = 37,35 m.</p>
-<h4>Batas Cakupan</h4><p>Mengasumsikan antena berdiri vertikal tepat di atas titik kaki yang diukur jarak datarnya.</p>
-<h4>Keterkaitan</h4><p>Menerapkan rumus Subbab 7C pada kasus nyata sebelum praktik lapangan pada Subbab 7E. Sumber: Abramson dkk. (2021), OpenStax Algebra and Trigonometry 2e, Bab 7.2 (Applications of Right Triangle Trigonometry).</p>
-<h4>Kesalahan umum</h4><p>Mengurangkan sudutnya terlebih dahulu menjadi d * tan(alpha_2 - alpha_1), yang secara trigonometri salah.</p>
-</details>
-<details>
-<summary><h3>E. Latihan mengukur di lapangan</h3></summary>
-<p><strong>Catatan:</strong> Melakukan pengukuran sudut elevasi dan depresi dari lantai dua gedung sekolah menuju lapangan serta memverifikasi jarak mendatar hasil hitung terhadap pita ukur.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membandingkan jarak mendatar hasil trigonometri sudut depresi terhadap jarak terukur langsung dengan pita ukur.</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran tinggi lantai dua ke tanah memakai pita ukur terjulur vertikal</li><li>pembidikan sudut depresi ke tiga patok di halaman dari balkon</li><li>pengukuran jarak datar sebenarnya dari dinding ke tiga patok dan penghitungan persentase galat</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tinggi balkon H_b (m), sudut depresi gamma_i, jarak hitung d_hitung (m), jarak pita d_pita (m), dan galat relatif (%).</p>
-<h4>Rumus &amp; prosedur</h4><p>e = |d_hitung - d_pita| / d_pita * 100%.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tinggi mata dari tanah di balkon lantai dua diukur vertikal sebesar H_b = 5,40 m. Patok P1 dibidik dengan sudut depresi 28 derajat (tan 28 = 0,5317), sehingga d_hitung = 5,40 / 0,5317 = 10,16 m. Pengukuran langsung di tanah menghasilkan d_pita = 10,00 m. Galat relatif = |10,16 - 10,00| / 10,00 * 100% = 1,6%.<br><strong>Latihan Mandiri:</strong> Jika dari balkon setinggi 6,0 m patok P2 berjarak 12,0 m dari dinding, berapakah sudut depresi teoretis yang seharusnya terbaca pada klinometer? <em>Kunci:</em> tan(gamma) = 6,0 / 12,0 = 0,500, sehingga gamma = arctan(0,500) = 26,57 derajat (dibulatkan 26,6 derajat).</p>
-<h4>Batas Cakupan</h4><p>Latihan dilakukan di area aman berpagar pengaman balkon; pengamatan tidak dilakukan di tepi tebing curam tanpa pengaman.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 7 dan menyiapkan teknik pelurusan pita jarak jauh pada Bab 8. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 1.7 (Surveying Safety) &amp; Bab 4 (Trigonometric Leveling).</p>
-<h4>Kesalahan umum</h4><p>Mengukur tinggi lantai dua dari lantai dasar ke lantai balkon tanpa menambahkan tinggi mata pengamat di atas lantai balkon.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 8: Pengukuran dengan pita dan tongkat</h2></summary>
-<p><strong>Catatan:</strong> Bab 8 berfokus pada teknik survei jarak datar yang melebihi satu panjang pita ukur (misalnya 60 m hingga 150 m) menggunakan metode pelurusan berangkai (ranging) dan step-taping pada tanah miring.</p>
-<details>
-<summary><h3>A. Merentang pita lurus</h3></summary>
-<p><strong>Catatan:</strong> Mengukur jarak melebihi panjang satu rol pita (misalnya 30 m) dengan menjaga kelurusan segmen, ketegangan seragam, dan kebersihan lintasan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memecah jarak panjang menjadi segmen-segmen berangkai dengan penanda patok antara (pin ukur) yang rapi.</p>
-<h4>Poin bahasan</h4><ul><li>pembagian peran pengamat belakang (rear tapeman) dan pengamat depan (head tapeman)</li><li>prosedur rentang berangkai (taping in segments) setiap 20 m atau 30 m</li><li>teknik step-taping (pita mendatar bertahap) saat melintasi tanah miring ringan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Panjang segmen penuh n * L_pita (m), sisa segmen akhir s (m), dan jarak total D = n * L_pita + s.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada tanah miring dengan sudut alpha, usahakan pita tetap mendatar memakai waterpass tangan dan unting-unting. Bila pita mengikuti lereng sepanjang L_miring, reduksi ke jarak datar dengan D_datar = L_miring * cos(alpha).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengukuran lintasan lari memakai pita 30 m mencatat 3 bentangan penuh (3 * 30 m = 90 m) ditambah sisa segmen akhir 14,35 m, sehingga total jarak adalah 104,35 m. Pada segmen kedua tanah sedikit menurun 4 derajat, sehingga panjang datarnya menjadi 30 * cos(4 derajat) = 29,93 m, dan jarak datar total = 30 + 29,93 + 30 + 14,35 = 104,28 m.<br><strong>Latihan Mandiri:</strong> Sebuah jarak miring diukur sepanjang 40,0 m pada kemiringan seragam 6 derajat (cos 6 derajat = 0,9945). Hitung jarak mendatarnya! <em>Kunci:</em> D_datar = 40,0 * 0,9945 = 39,78 m.</p>
-<h4>Batas Cakupan</h4><p>Membatasi pembahasan pada pengukuran jarak datar dan miring ringan dengan pita manual; koreksi pemuaian termal baja presisi tinggi dibahas di rekayasa geodesi.</p>
-<h4>Keterkaitan</h4><p>Memperluas keterampilan Bab 1A-1B untuk jarak panjang dan menjadi prasyarat penandaan titik di Subbab 8B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 6 (Taping on Level and Sloping Ground).</p>
-<h4>Kesalahan umum</h4><p>Menghitung panjang miring lereng langsung sebagai jarak datar peta tanpa proyeksi cos(alpha).</p>
-</details>
-<details>
-<summary><h3>B. Menandai titik dengan tongkat</h3></summary>
-<p><strong>Catatan:</strong> Menancapkan patok antara dan tongkat ukur di garis sumbu utama agar setiap segmen pita berhenti dan mulai tepat di titik yang sama.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memasang penanda sementara (chaining pins) dan tongkat ukur untuk menghindari kehilangan hitungan bentangan pita.</p>
-<h4>Poin bahasan</h4><ul><li>penggunaan 10 pin ukur (penanda logam/kayu) untuk menghitung jumlah bentangan penuh</li><li>prosedur serah-terima pin antara pengamat depan dan belakang</li><li>penancapan tongkat penanda di titik belok atau batas segmen</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jumlah pin terkumpul di pengamat belakang k_pin dan panjang satu pita penuh L_pita (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>D_total = k_pin * L_pita + sisa_akhir. Pin yang tertancap di tanah mewakili ujung nol pita berikutnya dan hanya dicabut oleh pengamat belakang setelah segmen berikutnya selesai diukur.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengukuran pagar sekolah sepanjang pita 25 m dimulai dengan 10 pin di tangan pengamat depan. Di akhir lintasan, pengamat belakang memegang 4 pin dan jarak dari pin ke-4 ke patok akhir adalah 11,80 m. Total jarak pagar adalah 4 * 25,00 + 11,80 = 111,80 m.<br><strong>Latihan Mandiri:</strong> Jika pengukuran memakai pita 20 m menghasilkan 6 pin di tangan pengamat belakang dan sisa akhir 8,45 m, berapa jarak total lintasan tersebut? <em>Kunci:</em> (6 * 20) + 8,45 = 128,45 m.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada protokol koordinasi dua orang di lapangan datar atau landai.</p>
-<h4>Keterkaitan</h4><p>Melengkapi Subbab 8A dan dilanjutkan dengan pengujian kelurusan garis pada Subbab 8C. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 2 (Pengukuran Jarak dengan Jalon dan Pen Ukur).</p>
-<h4>Kesalahan umum</h4><p>Mencabut pin terlalu cepat sebelum bentangan berikutnya selesai dibaca atau lupa menghitung jumlah pin yang sudah terpakai.</p>
-</details>
-<details>
-<summary><h3>C. Memeriksa kelurusan</h3></summary>
-<p><strong>Catatan:</strong> Meluruskan titik-titik antara pada garis panjang (ranging in) termasuk kasus ketika dua ujung lintasan terhalang bukit kecil (reciprocal ranging).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu meluruskan deret tongkat antara dengan metode bidikan satu garis maupun metode dua pengamat di atas bukit.</p>
-<h4>Poin bahasan</h4><ul><li>pelurusan langsung (direct ranging): pengamat berdiri 2 m di belakang tongkat A membidik ke tongkat B sambil mengarahkan tongkat C</li><li>pelurusan timbal-balik (reciprocal ranging) saat ada gundukan tanah di tengah sehingga A dan B tidak saling melihat</li><li>perhitungan galat akibat penyimpangan kelurusan lateral d_geser</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jarak bentangan segmen L (m), penyimpangan samping tengah d_geser (m), dan selisih panjang c_lurus.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika pita menyimpang ke samping sejauh d_geser di tengah bentangan L, maka tambahan panjang palsu kira-kira c_lurus = d_geser^2 / (2 * L) (untuk penyimpangan di satu segmen) atau 2 * sqrt((L/2)^2 + d_geser^2) - L.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua patok berjarak 50 m diukur dalam dua segmen 25 m, tetapi patok tengah bergeser ke samping sejauh d_geser = 0,80 m dari garis lurus. Panjang tiap segmen menjadi sqrt(25^2 + 0,80^2) = 25,0128 m, sehingga totalnya 50,026 m (bertambah 2,6 cm). Jika bergeser 2,0 m, panjang bertambah 16 cm.<br><strong>Latihan Mandiri:</strong> Sebuah lintasan lurus 60 m dibagi tepat di tengah (30 m), namun titik tengahnya melenceng 1,5 m ke kanan. Berapakah total jarak dua segmen miring tersebut dibanding 60 m? <em>Kunci:</em> 2 * sqrt(30^2 + 1,5^2) = 2 * sqrt(902,25) = 2 * 30,0375 = 60,075 m (lebih panjang 7,5 cm).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada pelurusan garis lurus optis dengan mata telanjang dan tongkat ukur tanpa theodolit.</p>
-<h4>Keterkaitan</h4><p>Mengontrol kualitas Subbab 8A-8B sebelum diterapkan pada contoh lapangan di Subbab 8D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 8 (Prolonging a Straight Line &amp; Balancing-In).</p>
-<h4>Kesalahan umum</h4><p>Membidik bagian atas tongkat yang miring alih-alih membidik pangkal tongkat dekat permukaan tanah.</p>
-</details>
-<details>
-<summary><h3>D. Contoh lapangan</h3></summary>
-<p><strong>Catatan:</strong> Menerapkan pengukuran berangkai pita dan tongkat untuk mengukur panjang sisi lintasan lari atau batas pagar sekolah sepanjang lebih dari 80 meter.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu melaksanakan prosedur survei jarak panjang berurutan dengan pencatatan setiap segmen dan reduksi lereng jika ada.</p>
-<h4>Poin bahasan</h4><ul><li>penempatan tongkat induk di kedua ujung lintasan dan 2 tongkat antara</li><li>pelurusan berangkai dari titik awal hingga akhir sambil menancapkan pin tiap 20 m</li><li>penghitungan jarak pergi dan koreksi segmen miring</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tabel segmen 1 s.d. k, panjang miring L_i, sudut kemiringan alpha_i, dan jarak datar D_i.</p>
-<h4>Rumus &amp; prosedur</h4><p>D_total = sum(L_i * cos(alpha_i)). Untuk segmen datar (alpha_i = 0), cos(0) = 1 sehingga D_i = L_i.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Batas timur lapangan diukur dengan pita 20 m: Segmen 1 (datar) = 20,00 m; Segmen 2 (datar) = 20,00 m; Segmen 3 (turun 5 derajat) = 20,00 m -> datar 20 * cos(5 derajat) = 19,92 m; Segmen 4 (datar sisa) = 16,45 m. Total jarak datar = 20,00 + 20,00 + 19,92 + 16,45 = 76,37 m.<br><strong>Latihan Mandiri:</strong> Jika dalam pengukuran 4 segmen di atas, pengamat lupa mereduksi Segmen 3 yang miring 5 derajat, berapa sentimeter kelebihan jarak yang tercatat? <em>Kunci:</em> 20,00 - 19,92 = 0,08 m = 8 cm.</p>
-<h4>Batas Cakupan</h4><p>Studi kasus dibatasi pada satu garis batas lurus; pengukuran keliling tertutup dibahas pada Bab 12 dan 16.</p>
-<h4>Keterkaitan</h4><p>Menggabungkan Subbab 8A-8C dan diverifikasi dengan pengukuran bolak-balik pada Subbab 8E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 2 (Pengukuran Jarak Pulang-Pergi).</p>
-<h4>Kesalahan umum</h4><p>Menghitung panjang pita penuh hanya dari ingatan tanpa memeriksa sisa pin atau buku catatan.</p>
-</details>
-<details>
-<summary><h3>E. Memeriksa hasil dengan pengukuran ulang</h3></summary>
-<p><strong>Catatan:</strong> Melakukan pengukuran pulang (dari titik akhir kembali ke titik awal) dan menghitung presisi relatif survei pita.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memverifikasi jarak jauh melalui pengukuran pulang-pergi dan menilai apakah ketelitiannya memenuhi standar survei pita.</p>
-<h4>Poin bahasan</h4><ul><li>pelaksanaan pengukuran arah pergi D_pergi dan arah pulang D_pulang secara terpisah</li><li>perhitungan selisih d = |D_pergi - D_pulang| dan nilai rata-rata D_rata</li><li>penilaian rasio presisi relatif (1 : N = d : D_rata)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>D_pergi (m), D_pulang (m), selisih d (m), rata-rata D_rata (m), dan presisi relatif 1 : (D_rata / d).</p>
-<h4>Rumus &amp; prosedur</h4><p>Presisi relatif = d / D_rata = 1 / (D_rata / d). Untuk survei pita sederhana di halaman, standar presisi minimal adalah 1 : 1.000 (atau selisih <= 0,1%).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengukuran pergi menghasilkan D_pergi = 76,37 m, sedangkan pengukuran pulang dari ujung akhir ke awal menghasilkan D_pulang = 76,43 m. Rata-ratanya D_rata = (76,37 + 76,43) / 2 = 76,40 m, selisih d = 0,06 m. Presisi relatifnya adalah 0,06 / 76,40 = 1 / 1.273 (memenuhi standar 1 : 1.000).<br><strong>Latihan Mandiri:</strong> Pengukuran pergi-pulang sebuah lintasan menghasilkan 120,00 m dan 120,24 m. Hitung presisi relatifnya dan nyatakan apakah memenuhi standar 1 : 1.000! <em>Kunci:</em> Rata-rata 120,12 m, selisih 0,24 m, rasio = 0,24 / 120,12 = 1 / 500,5 (belum memenuhi 1 : 1.000, perlu ukur ulang).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada kontrol kualitas pengukuran jarak satu garis lurus tanpa penutupan poligon sudut.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 8 dan menyediakan garis dasar (baseline) yang presisi untuk triangulasi di Bab 9. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 6 &amp; Bab 10 (Relative Precision).</p>
-<h4>Kesalahan umum</h4><p>Menulis angka hasil pergi persis sama pada kolom pulang tanpa benar-benar mengukur ulang dari arah berlawanan.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 9: Triangulasi sederhana</h2></summary>
-<p><strong>Catatan:</strong> Bab 9 membahas teknik penentuan jarak dan posisi titik jauh yang sulit dijangkau (seperti puncak bukit, tiang jauh, atau pulau kecil) dengan mengukur satu garis dasar dan dua sudut pangkal menggunakan Hukum Sinus.</p>
-<details>
-<summary><h3>A. Memilih dua titik dasar</h3></summary>
-<p><strong>Catatan:</strong> Menetapkan garis dasar (baseline) AB yang dapat diukur sangat teliti dan memiliki sudut pandang terbuka ke titik target C.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memilih posisi dan panjang garis dasar AB agar membentuk segitiga triangulasi yang kuat (well-conditioned triangle).</p>
-<h4>Poin bahasan</h4><ul><li>syarat kelurusan, kerataan, dan aksesibilitas garis dasar AB</li><li>kriteria segitiga kuat: sudut-sudut segitiga sebaiknya antara 30 hingga 120 derajat</li><li>pemilihan panjang garis dasar minimal 1/4 hingga 1/2 dari perkiraan jarak target</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Panjang garis dasar c = AB (m), titik target C, dan sudut dalam di A (alpha), B (beta), serta C (gamma).</p>
-<h4>Rumus &amp; prosedur</h4><p>Hindari sudut gamma di titik target C kurang dari 20 derajat karena sin(gamma) menjadi kecil dan memperbesar galat hitung sisi AC maupun BC.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk memetakan posisi menara pantau C dari lapangan datar, dipilih garis dasar AB sepanjang c = 40,0 m dengan perkiraan jarak target sekitar 60 m. Posisi A dan B membuat sudut di C sekitar 40 derajat (memenuhi kriteria segitiga kuat >= 30 derajat).<br><strong>Latihan Mandiri:</strong> Mengapa garis dasar sepanjang 5 m tidak layak digunakan untuk mengukur jarak pulau kecil yang berjarak sekitar 300 m dengan metode triangulasi busur sederhana? <em>Kunci:</em> Karena sudut di titik C menjadi kurang dari 1 derajat (segitiga terlalu pipih/ill-conditioned), sehingga kesalahan sudut 0,5 derajat menghasilkan kesalahan jarak puluhan hingga ratusan meter.</p>
-<h4>Batas Cakupan</h4><p>Hanya membahas triangulasi bidang datar satu segitiga; jaringan triangulasi geodesi multi-segitiga dibahas di tingkat lanjut.</p>
-<h4>Keterkaitan</h4><p>Memanfaatkan teknik garis lurus Bab 8 dan menyiapkan pengukuran sudut pada Subbab 9B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 11 (Intersection of Two Lines / Triangulation).</p>
-<h4>Kesalahan umum</h4><p>Memilih garis dasar terlalu pendek demi menghemat waktu ukur pita padahal merusak geometri sudut segitiga.</p>
-</details>
-<details>
-<summary><h3>B. Mengukur sudut</h3></summary>
-<p><strong>Catatan:</strong> Mengukur sudut horizontal alpha di stasiun A dan sudut beta di stasiun B menggunakan busur lapangan, meja ukur (plane table), atau kompas.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membidik titik target C dari kedua ujung garis dasar dan memperoleh dua sudut dalam segitiga.</p>
-<h4>Poin bahasan</h4><ul><li>penyetelan busur horizontal atau papan bidik tepat di atas patok A dan B</li><li>pembidikan sepanjang garis dasar AB sebagai garis 0 derajat dan ke arah target C</li><li>penghitungan sudut ketiga gamma = 180 - (alpha + beta)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut pada titik A adalah alpha (derajat), sudut pada titik B adalah beta (derajat), dan sudut di C adalah gamma (derajat).</p>
-<h4>Rumus &amp; prosedur</h4><p>gamma = 180 - alpha - beta. Lakukan pembidikan minimal dua kali di setiap stasiun A dan B untuk merata-ratakan bacaan.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Di stasiun A, arah garis AB terbaca 0 derajat dan arah menara C terbaca alpha = 64 derajat. Di stasiun B, arah BA terbaca 0 derajat dan arah menara C terbaca beta = 52 derajat. Maka sudut di puncak menara C adalah gamma = 180 - (64 + 52) = 64 derajat.<br><strong>Latihan Mandiri:</strong> Jika pengukuran menghasilkan alpha = 72 derajat dan beta = 63 derajat, berapakah besar sudut gamma di titik target C dan apakah segitiga tersebut tergolong kuat? <em>Kunci:</em> gamma = 180 - (72 + 63) = 45 derajat; tergolong segitiga kuat karena semua sudut berada di rentang 30-120 derajat.</p>
-<h4>Batas Cakupan</h4><p>Mengasumsikan ketiga titik A, B, dan C berada pada bidang datar yang sama atau sudut yang dibaca adalah proyeksi horizontal.</p>
-<h4>Keterkaitan</h4><p>Menggunakan data garis dasar Subbab 9A dan diteruskan ke perhitungan jarak pada Subbab 9C. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 5 (Penentuan Titik Secara Triangulasi).</p>
-<h4>Kesalahan umum</h4><p>Membaca sudut luar pelurus (180 - alpha) saat berpindah dari stasiun A ke stasiun B.</p>
-</details>
-<details>
-<summary><h3>C. Menghitung jarak titik ketiga</h3></summary>
-<p><strong>Catatan:</strong> Menghitung jarak AC dan BC serta jarak tegak lurus target ke garis dasar AB menggunakan Aturan Sinus.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan persamaan Aturan Sinus untuk menentukan jarak ke titik target C.</p>
-<h4>Poin bahasan</h4><ul><li>penerapan Aturan Sinus: a / sin(alpha) = b / sin(beta) = c / sin(gamma)</li><li>penghitungan jarak b = AC dan a = BC dari panjang dasar c = AB</li><li>penghitungan jarak tegak lurus t dari C ke garis AB: t = b * sin(alpha)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sisi a = BC (m), sisi b = AC (m), garis dasar c = AB (m), dan tinggi tegak lurus t (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>b = c * sin(beta) / sin(gamma) dan a = c * sin(alpha) / sin(gamma). Jarak tegak lurus ke AB adalah t = b * sin(alpha).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dengan data Subbab 9A-9B: c = 40,0 m, alpha = 64 derajat (sin 64 = 0,8988), beta = 52 derajat (sin 52 = 0,7880), dan gamma = 64 derajat (sin 64 = 0,8988). Maka b = AC = 40,0 * 0,7880 / 0,8988 = 35,07 m, dan a = BC = 40,0 * 0,8988 / 0,8988 = 40,00 m. Jarak tegak lurus C ke AB adalah t = 35,07 * 0,8988 = 31,52 m.<br><strong>Latihan Mandiri:</strong> Sebuah garis dasar AB = 50 m memiliki sudut alpha = 45 derajat (sin 45 = 0,7071) dan beta = 75 derajat (sin 75 = 0,9659). Hitung jarak AC (sisi b)! <em>Kunci:</em> gamma = 180 - 45 - 75 = 60 derajat (sin 60 = 0,8660); AC = 50 * 0,9659 / 0,8660 = 55,77 m.</p>
-<h4>Batas Cakupan</h4><p>Berlaku pada segitiga bidang datar (plane trigonometry); koreksi kelengkungan sferis tidak diperlukan pada jarak di bawah beberapa kilometer.</p>
-<h4>Keterkaitan</h4><p>Mengolah data sudut Subbab 9B dan diuji ketelitiannya pada Subbab 9D. Sumber: Abramson dkk. (2021), OpenStax Algebra and Trigonometry 2e, Bab 10.1 (Non-right Triangles: Law of Sines).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan cosinus atau tangen secara keliru pada segitiga non-siku-siku seolah-olah terdapat sudut 90 derajat.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa hasil triangulasi melalui uji Aturan Kosinus dan verifikasi dengan titik dasar ketiga D di perpanjangan garis dasar.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menguji konsistensi jarak AC dan BC secara geometris dan mendeteksi kesalahan ukur sudut.</p>
-<h4>Poin bahasan</h4><ul><li>uji konsistensi dengan Aturan Kosinus: c^2 = a^2 + b^2 - 2ab cos(gamma)</li><li>pengecekan sifat sisi-sudut (sisi terpanjang harus berhadapan dengan sudut terbesar)</li><li>pengukuran cek dari stasiun perpanjangan D untuk membandingkan jarak BC</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sisi hitung a, b (m), sisi dasar terukur c (m), dan selisih kontrol delta_c = |c_hitung - c|.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung c_cek = sqrt(a^2 + b^2 - 2ab cos(gamma)); nilainya harus sama dengan c garis dasar. Selain itu pastikan alpha > beta <=> a > b.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari hasil Subbab 9C (a = 40,00 m, b = 35,07 m, gamma = 64 derajat, cos 64 = 0,4384), uji Aturan Kosinus memberi c_cek = sqrt(40,00^2 + 35,07^2 - 2 * 40,00 * 35,07 * 0,4384) = sqrt(1600 + 1229,90 - 1229,97) = sqrt(1599,93) = 40,00 m. Juga terlihat alpha = gamma = 64 derajat > beta = 52 derajat sesuai dengan a = c = 40 m > b = 35,07 m.<br><strong>Latihan Mandiri:</strong> Jika seseorang menghitung segitiga dengan alpha = 50 derajat, beta = 70 derajat, dan gamma = 60 derajat lalu memperoleh a = 45 m dan b = 38 m, mengapa hasil tersebut pasti keliru? <em>Kunci:</em> Karena sudut beta (70 derajat) lebih besar daripada alpha (50 derajat), maka sisi b harus lebih panjang daripada sisi a, bukan lebih pendek.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada verifikasi matematis dan cek tambahan satu titik dasar; perataan kuadrat terkecil tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Memvalidasi Subbab 9C sebelum didokumentasikan pada Subbab 9E. Sumber: Abramson dkk. (2021), OpenStax Algebra and Trigonometry 2e, Bab 10.2 (Law of Cosines).</p>
-<h4>Kesalahan umum</h4><p>Mengabaikan pemeriksaan urutan besar sudut terhadap panjang sisi sehingga kesalahan penukaran sin(alpha) dan sin(beta) lolos.</p>
-</details>
-<details>
-<summary><h3>E. Menuliskan catatan lapangan</h3></summary>
-<p><strong>Catatan:</strong> Mendokumentasikan seluruh data triangulasi (garis dasar, bacaan sudut di A dan B, sketsa segitiga, serta hasil cek Aturan Kosinus) dalam tabel survei.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membuat catatan survei triangulasi yang rapi dan siap diplot ke peta lapangan.</p>
-<h4>Poin bahasan</h4><ul><li>sketsa posisi relatif A, B, dan C dengan penanda sudut alpha, beta, gamma</li><li>pencatatan garis dasar AB, dua kali bacaan sudut di A dan B, serta nilai rata-rata sudut</li><li>kolom hasil jarak AC, BC, jarak tegak lurus t, dan hasil uji Aturan Kosinus</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Data mentah garis dasar dan sudut, nilai rata-rata sudut, serta tabel jarak terhitung.</p>
-<h4>Rumus &amp; prosedur</h4><p>Cantumkan arah putar sudut (searah atau berlawanan jarum jam dari garis dasar AB) pada sketsa agar posisi titik C (di kiri atau kanan garis AB) tidak tertukar.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ringkasan catatan triangulasi: Stasiun Dasar A-B = 40,00 m | Target: Menara C (di sebelah utara garis AB) | Bacaan sudut A: 64,0 derajat; 64,0 derajat (rata 64,0) | Bacaan sudut B: 52,0 derajat; 52,0 derajat (rata 52,0) | gamma = 64,0 derajat | Hasil: AC = 35,07 m, BC = 40,00 m, t = 31,52 m | Cek Kosinus: 40,00 m (Valid).<br><strong>Latihan Mandiri:</strong> Informasi arah apa yang wajib ditulis pada sketsa triangulasi jika Anda ingin memindahkan titik C ke kertas gambar peta? <em>Kunci:</em> Keterangan di sisi mana (kiri/kanan atau arah mata angin) titik C berada relatif terhadap garis berarah AB.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada dokumentasi triangulasi satu segitiga; pencatatan orientasi utara dengan kompas dibahas di Bab 10.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 9 dan menghubungkan penentuan jarak sudut ke orientasi arah kompas pada Bab 10. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 &amp; Bab 11 (Triangulation Field Notes).</p>
-<h4>Kesalahan umum</h4><p>Tidak menuliskan di sisi mana target C berada relatif terhadap garis AB sehingga saat digambar di peta posisinya bisa terbalik cermin.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 10: Penentuan arah dengan kompas</h2></summary>
-<p><strong>Catatan:</strong> Bab 10 mengenalkan penggunaan kompas bidik untuk menentukan arah utara magnetik, membaca azimut searah jarum jam (0-360 derajat), mengonversi ke azimut balik, serta mengonversi jarak-azimut menjadi koordinat denah.</p>
-<details>
-<summary><h3>A. Membaca arah utara</h3></summary>
-<p><strong>Catatan:</strong> Mengoperasikan kompas bidik secara datar jauh dari gangguan logam serta memahami perbedaan utara magnetik dan utara geografis (deklinasi).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menstabilkan jarum kompas dan menetapkan garis acuan arah utara di lokasi survei.</p>
-<h4>Poin bahasan</h4><ul><li>cara memegang kompas mendatar pada ketinggian dada atau di atas penyangga kayu</li><li>penjauhan gangguan magnet lokal (pagar besi, ponsel, jam logam, kabel listrik)</li><li>konsep deklinasi magnetik sebagai selisih sudut antara utara kompas dan utara peta</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Utara Magnetik (UM), Utara Sebenarnya/Geografis (US), dan sudut deklinasi magnetik delta_dek (derajat).</p>
-<h4>Rumus &amp; prosedur</h4><p>Azimut sebenarnya = Azimut magnetik + delta_dek (jika deklinasi ke Timur) atau - delta_dek (jika deklinasi ke Barat).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Di suatu wilayah tercatat deklinasi magnetik 1,5 derajat Timur. Pembacaan kompas menuju tiang bendera menunjukkan 78,0 derajat terhadap Utara Magnetik. Maka arah azimut terhadap Utara Sebenarnya adalah 78,0 + 1,5 = 79,5 derajat.<br><strong>Latihan Mandiri:</strong> Mengapa membaca kompas tepat di sebelah tiang pagar besi atau sambil memegang ponsel di tangan yang sama dapat menghasilkan penyimpangan puluhan derajat? <em>Kunci:</em> Karena benda feromagnetik dan medan elektromagnetik ponsel menarik jarum magnet kompas keluar dari arah medan magnet bumi yang sebenarnya.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada pengenalan utara kompas magnetik dasar; penentuan utara sejati secara astronomis (matahari/bintang) tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Menjadi landasan orientasi arah sebelum membaca sudut azimut lintasan pada Subbab 10B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 7 (Directions, Azimuths, and Magnetic Declination).</p>
-<h4>Kesalahan umum</h4><p>Memegang kompas miring sehingga jarum tersangkut kaca atau berdiri terlalu dekat dengan pagar logam saat membidik.</p>
-</details>
-<details>
-<summary><h3>B. Menentukan azimut</h3></summary>
-<p><strong>Catatan:</strong> Membaca azimut depan (forward azimuth) dari 0 hingga 360 derajat searah jarum jam dari Utara dan memeriksa ketelitiannya memakai azimut balik (back azimuth).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menentukan azimut garis dan melakukan pengecekan dua arah menggunakan aturan tambah-kurang 180 derajat.</p>
-<h4>Poin bahasan</h4><ul><li>konvensi azimut penuh 0-360 derajat searah jarum jam (Utara = 0/360, Timur = 90, Selatan = 180, Barat = 270)</li><li>pembacaan azimut balik dari titik ujung kembali ke titik pangkal</li><li>konversi kuadran kompas (bearing, misalnya N 30 E) ke azimut penuh</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Azimut depan alpha_AB (derajat) dan azimut balik alpha_BA (derajat).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika alpha_AB < 180 derajat, maka alpha_BA = alpha_AB + 180 derajat. Jika alpha_AB >= 180 derajat, maka alpha_BA = alpha_AB - 180 derajat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari patok A menuju patok B terbaca azimut alpha_AB = 125 derajat. Saat pengamat berdiri di B membidik kembali ke A, azimut balik teoretis adalah 125 + 180 = 305 derajat. Pembacaan di lapangan menunjukkan 304 derajat (selisih 1 derajat, masih dalam toleransi kompas tangan +-2 derajat).<br><strong>Latihan Mandiri:</strong> Jika arah dari pos C ke pos D memiliki azimut 245 derajat, berapakah azimut balik yang seharusnya terbaca dari D ke C? <em>Kunci:</em> 245 - 180 = 65 derajat.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada pembacaan azimut kompas dengan ketelitian 1-2 derajat; sudut jurusan poligon presisi theodolit dibahas di teknik geodesi.</p>
-<h4>Keterkaitan</h4><p>Melanjutkan Subbab 10A dan diterapkan untuk mencatat rangkaian titik lintasan pada Subbab 10C. Sumber: POLIMDO (2020), Modul Lab Ukur Tanah 2 (Sudut Jurusan / Azimut).</p>
-<h4>Kesalahan umum</h4><p>Membaca sudut berlawanan arah jarum jam atau salah mengonversi azimut balik dengan menambah 180 pada sudut yang sudah di atas 180 derajat.</p>
-</details>
-<details>
-<summary><h3>C. Mencatat arah lintasan</h3></summary>
-<p><strong>Catatan:</strong> Mencatat rangkaian lintasan poligon terbuka atau tertutup menggunakan tabel jarak dan azimut serta menghitung komponen koordinat datar (dx, dy).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mencatat urutan stasiun, jarak segmen, azimut depan-balik, dan menghitung proyeksi sumbu Timur-Utara.</p>
-<h4>Poin bahasan</h4><ul><li>pencatatan berurutan stasiun 1 -> 2 -> 3 -> ... dalam tabel survei kompas</li><li>proyeksi jarak pada sumbu Timur-Barat (delta_x = d * sin(alpha)) dan Utara-Selatan (delta_y = d * cos(alpha))</li><li>penghitungan kesalahan penutup koordinat pada lintasan tertutup</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jarak segmen d_i (m), azimut alpha_i (derajat), pergeseran Timur delta_x (m), dan pergeseran Utara delta_y (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>delta_x = d * sin(alpha) dan delta_y = d * cos(alpha), dengan sumbu y positif ke Utara (0 derajat) dan sumbu x positif ke Timur (90 derajat).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segmen A-B sepanjang d = 20,0 m memiliki azimut alpha = 60 derajat (sin 60 = 0,8660; cos 60 = 0,5000). Pergeseran Timur delta_x = 20,0 * 0,8660 = +17,32 m dan pergeseran Utara delta_y = 20,0 * 0,5000 = +10,00 m. Jika koordinat A = (0, 0), maka B = (17,32; 10,00).<br><strong>Latihan Mandiri:</strong> Suatu lintasan berjalan sejauh 30 m pada azimut 150 derajat (sin 150 = 0,5; cos 150 = -0,866). Tentukan nilai delta_x dan delta_y! <em>Kunci:</em> delta_x = 30 * 0,5 = +15,0 m (ke Timur); delta_y = 30 * (-0,866) = -25,98 m (ke Selatan).</p>
-<h4>Batas Cakupan</h4><p>Menggunakan koordinat lokal bidang datar tanpa transformasi proyeksi peta UTM.</p>
-<h4>Keterkaitan</h4><p>Mengolah bacaan azimut Subbab 10B dan langsung diplot menjadi denah pada Subbab 10D. Sumber: POLIMDO (2020), Modul Lab Ukur Tanah 2 (Perhitungan Koordinat Poligon).</p>
-<h4>Kesalahan umum</h4><p>Menukar rumus sin dan cos (memakai cos untuk x dan sin untuk y) yang berlaku pada sudut matematika standar dari sumbu x positif, bukan azimut survei dari Utara.</p>
-</details>
-<details>
-<summary><h3>D. Contoh denah lapangan</h3></summary>
-<p><strong>Catatan:</strong> Menyusun denah poligon tertutup sebuah taman atau halaman berbentuk segi empat tidak beraturan dari data jarak dan azimut kompas.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menggambar denah lapangan bersudut azimut serta mengoreksi selisih penutup poligon sederhana.</p>
-<h4>Poin bahasan</h4><ul><li>plotting segmen demi segmen menggunakan arah Utara di bagian atas kertas</li><li>pemeriksaan selisih penutup linier e_L = sqrt((sum delta_x)^2 + (sum delta_y)^2)</li><li>penyesuaian grafis atau metode Bowditch sederhana untuk menutup poligon</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jumlah pergeseran sum(delta_x), sum(delta_y), kesalahan penutup linier e_L (m), dan keliling total P (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada lintasan tertutup ideal, sum(delta_x) = 0 dan sum(delta_y) = 0. Kesalahan penutup linier e_L = sqrt((sum delta_x)^2 + (sum delta_y)^2).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lintasan segi empat dengan keliling P = 100 m menghasilkan jumlah delta_x = +0,60 m dan jumlah delta_y = -0,80 m. Kesalahan penutup liniernya e_L = sqrt(0,60^2 + (-0,80)^2) = sqrt(0,36 + 0,64) = 1,00 m, sehingga presisi relatifnya 1 : 100 (wajar untuk survei kompas tangan). Koreksi dibagi rata ke setiap titik atau proporsional panjang segmen.<br><strong>Latihan Mandiri:</strong> Jika sebuah lintasan tertutup sepanjang keliling 80 m menghasilkan sum(delta_x) = -0,30 m dan sum(delta_y) = +0,40 m, hitung kesalahan penutup liniernya! <em>Kunci:</em> e_L = sqrt((-0,30)^2 + 0,40^2) = sqrt(0,09 + 0,16) = 0,50 m.</p>
-<h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada denah sederhana dengan kompas tangan; perataan kuadrat terkecil tidak digunakan.</p>
-<h4>Keterkaitan</h4><p>Menerapkan hasil Subbab 10C dan menyiapkan latihan praktik lapangan pada Subbab 10E. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 10 (Traverse Linear Misclosure).</p>
-<h4>Kesalahan umum</h4><p>Membiarkan ujung garis poligon terakhir tidak menutup tanpa menghitung atau mencatat besar kesenjangan penutupnya.</p>
-</details>
-<details>
-<summary><h3>E. Latihan mengukur di lapangan</h3></summary>
-<p><strong>Catatan:</strong> Melaksanakan survei lintasan kompas mengelilingi taman sekolah (4-5 titik patok) beserta verifikasi azimut depan-balik dan plot sketsa.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu melakukan pengukuran kompas berantai di lapangan nyata, menguji azimut balik, dan mengevaluasi ketepatan penutupan.</p>
-<h4>Poin bahasan</h4><ul><li>pemasangan 4 patok mengelilingi halaman dan pengukuran jarak tiap sisi dengan pita</li><li>pengukuran azimut depan dan azimut balik pada setiap sisi oleh dua pengamat</li><li>perhitungan koordinat lokal dan evaluasi kesenjangan penutup poligon</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Daftar stasiun, jarak d_i, azimut depan/balik, rata-rata azimut terkoreksi, delta_x, delta_y, dan e_L.</p>
-<h4>Rumus &amp; prosedur</h4><p>Azimut rata-rata sisi A-B = (alpha_AB + (alpha_BA +- 180)) / 2 (jika selisihnya <= 2 derajat).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sisi 1-2 sepanjang 25,0 m terbaca azimut depan 42 derajat dan azimut balik 224 derajat (balik terkoreksi = 224 - 180 = 44 derajat). Rata-rata azimut sisi 1-2 adalah (42 + 44) / 2 = 43 derajat. Komponennya: delta_x = 25 * sin(43) = 17,05 m; delta_y = 25 * cos(43) = 18,28 m.<br><strong>Latihan Mandiri:</strong> Pada pengukuran sisi 2-3, azimut depan terbaca 160 derajat sedangkan azimut balik terbaca 336 derajat. Berapakah azimut rata-ratanya dan berapakah selisih antar-dua pembacaan tersebut? <em>Kunci:</em> Balik terkoreksi = 336 - 180 = 156 derajat; selisih = |160 - 156| = 4 derajat (di atas batas 2 derajat, cek gangguan logam lokal); rata-rata sementara = 158 derajat.</p>
-<h4>Batas Cakupan</h4><p>Latihan terbatas pada jalur datar dan terbuka yang bebas atap logam besar.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 10 dan menyiapkan data orientasi untuk pembuatan peta berskala pada Bab 11. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 7 &amp; Bab 10 (Compass Traverse Practice).</p>
-<h4>Kesalahan umum</h4><p>Mengabaikan pemeriksaan azimut balik ketika terdapat selisih besar akibat tiang besi di dekat salah satu patok.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 11: Skala dan peta lapangan</h2></summary>
-<p><strong>Catatan:</strong> Bab 11 menguraikan cara menerjemahkan ukuran lapangan ke dalam peta kertas dengan pemilihan skala numerik maupun grafis (skala batang), pemetaan detail bangunan, dan uji ketepatan gambar.</p>
-<details>
-<summary><h3>A. Memilih skala</h3></summary>
-<p><strong>Catatan:</strong> Menentukan skala peta yang optimal (misalnya 1:100, 1:200, 1:500) berdasarkan ukuran terpanjang lahan lapangan dan ruang gambar efektif kertas.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung skala maksimum yang muat pada kertas A4 atau A3 serta menyertakan skala batang.</p>
-<h4>Poin bahasan</h4><ul><li>pengertian skala numerik 1 : S (1 cm di peta mewakili S cm di lapangan)</li><li>penghitungan batas ruang gambar setelah dikurangi margin dan kolom legenda</li><li>pemilihan angka skala standar yang mudah dibaca (kelipatan 1, 2, atau 5 x 10^n)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Panjang lapangan terbesar L_lap (cm), lebar ruang gambar bersih L_kertas (cm), dan faktor skala S.</p>
-<h4>Rumus &amp; prosedur</h4><p>S_minimal = L_lap / L_kertas. Bulatkan S ke atas menuju angka standar terdekat (misalnya 100, 200, 250, 500, 1000) agar pembacaan penggaris mudah.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lahan lapangan berukuran panjang 85 m (8.500 cm) dan lebar 52 m (5.200 cm) akan digambar pada kertas A4 (29,7 x 21,0 cm). Setelah dikurangi margin dan kotak judul, ruang gambar bersih berukuran 22 cm x 15 cm. S_panjang = 8.500 / 22 = 386,4 dan S_lebar = 5.200 / 15 = 346,7. Dipilih skala standar 1 : 500, sehingga lahan tergambar menjadi 17,0 cm x 10,4 cm.<br><strong>Latihan Mandiri:</strong> Sebuah kebun berukuran 45 m x 30 m ingin digambar pada ruang kertas bersih 20 cm x 15 cm. Tentukan skala standar terbaik (pilih antara 1:100, 1:200, 1:250, atau 1:500)! <em>Kunci:</em> S_min = 4.500 / 20 = 225, sehingga skala standar terdekat yang muat adalah 1 : 250 (hasil gambar 18 cm x 12 cm).</p>
-<h4>Batas Cakupan</h4><p>Fokus pada peta datar skala besar (1:50 hingga 1:2.500); proyeksi kartografi peta wilayah luas tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Memanfaatkan data koordinat atau ukuran sisi Bab 10 untuk memulai penggambaran peta pada Subbab 11B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 17 (Map Scale &amp; Mapping Surveys).</p>
-<h4>Kesalahan umum</h4><p>Memilih skala aneh seperti 1 : 387 agar memenuhi kertas, yang membuat pembaca peta kesulitan mengonversi ukuran dengan penggaris biasa.</p>
-</details>
-<details>
-<summary><h3>B. Menggambar hasil ukur</h3></summary>
-<p><strong>Catatan:</strong> Memindahkan data poligon, jarak, sudut, atau koordinat lapangan ke kertas milimeter atau kertas gambar secara presisi.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengeplot titik batas dan menghubungkannya menjadi kerangka peta lapangan yang akurat.</p>
-<h4>Poin bahasan</h4><ul><li>persiapan sumbu grid koordinat atau garis dasar acuan di kertas gambar</li><li>pengeplotan titik sudut menggunakan mistar skala (atau busur dan jangka) untuk segitiga</li><li>penggambaran arah Utara peta, judul, dan skala garis (scale bar)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ukuran lapangan D_lap (m), faktor skala S, dan panjang gambar d_peta (cm).</p>
-<h4>Rumus &amp; prosedur</h4><p>d_peta (cm) = (D_lap (m) * 100) / S. Pada metode skala 1 : 500, setiap 5 m di lapangan digambar tepat 1 cm di peta.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada skala 1 : 250, suatu poligon memiliki koordinat lokal B = (17,32 m; 10,00 m) dari titik A = (0; 0). Posisi di kertas adalah x_peta = (17,32 * 100) / 250 = 6,93 cm ke kanan dan y_peta = (10,00 * 100) / 250 = 4,00 cm ke atas dari A. Panjang garis AB pada kertas = sqrt(6,93^2 + 4,00^2) = 8,00 cm (sesuai 20 m / 2,5 = 8,0 cm).<br><strong>Latihan Mandiri:</strong> Jika suatu jalan setapak di lapangan sepanjang 37,5 m digambar pada peta berskala 1 : 500, berapa sentimeter panjang garisnya di peta? <em>Kunci:</em> d_peta = (37,5 * 100) / 500 = 7,5 cm.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada penggambaran manual di atas kertas dengan alat gambar standar (penggaris, busur, jangka).</p>
-<h4>Keterkaitan</h4><p>Menerapkan skala Subbab 11A dan dilanjutkan dengan penambahan objek detail bangunan pada Subbab 11C. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 6 (Penggambaran Peta Situasi dan Poligon).</p>
-<h4>Kesalahan umum</h4><p>Menggambar skala hanya dalam bentuk angka (1:250) tanpa skala batang, padahal fotokopi atau pemindaian bisa mengubah ukuran kertas.</p>
-</details>
-<details>
-<summary><h3>C. Menandai bangunan</h3></summary>
-<p><strong>Catatan:</strong> Memetakan posisi detail bangunan, pohon, tiang, dan jalan di dalam lahan ke dalam kerangka peta menggunakan metode offset tegak lurus dan pengikatan sudut.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menempatkan objek interior lahan dengan presisi relatif terhadap garis ukur utama.</p>
-<h4>Poin bahasan</h4><ul><li>metode offset tegak lurus (jarak sepanjang garis ukur x_jarak dan jarak tegak lurus y_offset)</li><li>metode trilaterasi pengikatan dua titik (mengukur jarak dari dua patok utama ke pojok bangunan)</li><li>penggunaan simbol kartografi sederhana dan legenda peta</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jarak rantai dari patok asal x_rantai (m), jarak tegak lurus offset y_off (m), atau dua jarak ikat r_1, r_2 (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk memetakan pojok gedung dengan metode trilaterasi ikat dari patok A dan B di peta, buat busur jangka berjari-jari r_1/S dari A dan r_2/S dari B; titik potongnya adalah lokasi pojok gedung.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sepanjang garis batas AB (skala 1:200), pada jarak x = 14,0 m dari A ditarik garis tegak lurus ke dalam lahan sejauh y = 6,0 m menuju pojok pos satpam. Pada peta, titik pos satpam digambar 1.400 / 200 = 7,0 cm dari A sepanjang AB, lalu 600 / 200 = 3,0 cm tegak lurus ke dalam.<br><strong>Latihan Mandiri:</strong> Sebuah sumur terletak sejauh 8,0 m dari patok A dan 10,0 m dari patok B pada peta berskala 1 : 200. Berapa sentimeter jari-jari jangka yang harus disetel dari titik A dan B di kertas? <em>Kunci:</em> Dari A = 800 / 200 = 4,0 cm; dari B = 1.000 / 200 = 5,0 cm.</p>
-<h4>Batas Cakupan</h4><p>Membatasi pemetaan detail pada tampak atas (denah 2D) tanpa kontur ketinggian.</p>
-<h4>Keterkaitan</h4><p>Melengkapi kerangka Subbab 11B sebelum menguji ketepatan peta pada Subbab 11D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 17 (Locating Details by Ties and Offsets).</p>
-<h4>Kesalahan umum</h4><p>Menaksir letak bangunan secara visual kira-kira di dalam gambar tanpa mengikatkannya dengan ukuran nyata ke garis dasar poligon.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa ketepatan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa kesesuaian peta hasil gambar terhadap ukuran nyata di lapangan melalui pengecekan diagonal silang (check-tie) yang tidak ikut diukur saat menggambar.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengukur garis diagonal uji pada kertas dan membandingkannya dengan hasil ukur lapangan untuk memastikan skala dan sudut akurat.</p>
-<h4>Poin bahasan</h4><ul><li>pemilihan dua titik berjauhan di peta (misalnya sudut A ke sudut C atau pojok bangunan ke patok jauh)</li><li>pengukuran jarak diagonal di peta lalu konversi ke meter lapangan</li><li>perbandingan dengan toleransi kesalahan plot grafis (sekitar 0,5 mm hingga 1 mm pada kertas)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jarak peta d_uji (cm), jarak prediksi D_pred = d_uji * S / 100 (m), dan jarak ukur langsung D_nyata (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Syarat akurasi plot manual: selisih |d_uji - (D_nyata * 100 / S)| <= 0,1 cm (1 mm).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada peta skala 1 : 500, diagonal A-C yang belum pernah diplot langsung diukur dengan penggaris sepanjang d_uji = 14,2 cm, sehingga jarak prediksi D_pred = 14,2 * 500 / 100 = 71,0 m. Pengukuran langsung di lapangan menghasilkan D_nyata = 71,3 m. Selisihnya di kertas = |14,2 - 14,26| = 0,06 cm (0,6 mm), memenuhi batas toleransi 1 mm.<br><strong>Latihan Mandiri:</strong> Pada peta skala 1 : 200, garis cek antara pojok kantin dan tiang bendera diukur di kertas sepanjang 11,5 cm, sedangkan jarak nyata di lapangan 24,0 m. Berapa milimeter selisih plot tersebut di kertas dan apakah lolos batas 1 mm? <em>Kunci:</em> Panjang seharusnya = 2.400 / 200 = 12,0 cm; selisih = |11,5 - 12,0| = 0,5 cm = 5 mm (tidak lolos batas 1 mm, cek ulang sudut atau plot).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada verifikasi geometris peta cetak datar.</p>
-<h4>Keterkaitan</h4><p>Menjamin kualitas peta Subbab 11C sebelum pengecekan ulang dan arsip di Subbab 11E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 6 (Uji Ketelitian Peta Situasi).</p>
-<h4>Kesalahan umum</h4><p>Hanya memeriksa panjang sisi-sisi tepi yang memang dipakai saat menggambar tanpa menguji panjang diagonal silang.</p>
-</details>
-<details>
-<summary><h3>E. Memeriksa hasil dengan pengukuran ulang</h3></summary>
-<p><strong>Catatan:</strong> Melakukan verifikasi ulang lapangan terhadap segmen yang menyimpang pada uji ketepatan peta dan memperbarui gambar hingga konsisten.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menelusuri sumber kesalahan (apakah salah ukur lapangan atau salah plot gambar) dan memperbaiki peta secara tuntas.</p>
-<h4>Poin bahasan</h4><ul><li>pemeriksaan ulang ukuran di kertas menggunakan penggaris presisi milimeter</li><li>pengukuran ulang satu garis diagonal atau sisi yang dicurigai di lapangan</li><li>pembaruan catatan revisi pada blok judul peta</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Galat plot sebelum koreksi e_1 (mm), data ukur ulang D_revisi (m), dan galat setelah koreksi e_2 (mm).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika kesalahan terjadi di kertas (salah baca busur/mistar), cukup gambar ulang peta tanpa turun ke lapangan. Jika hasil ukur diagonal di peta konsisten dengan gambar tetapi berbeda di lapangan, ukur ulang poligonnya.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kasus latihan Subbab 11D (selisih 5 mm), pengecekan di kertas menunjukkan sudut A tergambar 87 derajat padahal di catatan lapangan tertulis 90 derajat. Setelah sudut A digambar ulang tepat 90 derajat, panjang diagonal di peta berubah menjadi 11,95 cm (jarak prediksi 23,9 m; selisih hanya 0,5 mm dari 24,0 m).<br><strong>Latihan Mandiri:</strong> Langkah apa yang harus dilakukan pertama kali sebelum turun kembali ke lapangan jika uji diagonal peta meleset 4 mm? <em>Kunci:</em> Periksa terlebih dahulu kebenaran konversi skala, penjumlahan koordinat, dan sudut/panjang yang diplot di atas kertas terhadap catatan lapangan mentah.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada siklus perbaikan peta; perhitungan luas dari peta dan poligon dibahas pada Bab 12.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 11 dan menyediakan peta akurat untuk perhitungan luas lahan di Bab 12. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 17 (Map Checking and Revision).</p>
-<h4>Kesalahan umum</h4><p>Langsung menghapus seluruh gambar peta tanpa melacak sisi mana yang sebenarnya keliru.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 12: Menghitung luas lahan tak beraturan</h2></summary>
-<p><strong>Catatan:</strong> Bab 12 menyajikan tiga metode geometris dan analitis untuk menghitung luas bidang tanah berbentuk sembarang: pemecahan menjadi segitiga (Heron), metode koordinat (Gauss/Sarrus), serta aturan trapesium untuk batas melengkung.</p>
-<details>
-<summary><h3>A. Memecah lahan menjadi segitiga</h3></summary>
-<p><strong>Catatan:</strong> Membagi poligon tak beraturan menjadi rangkaian segitiga yang tidak saling tumpang tindih dengan menarik diagonal dari satu titik sudut acuan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menyusun skema triangulasi internal pada lahan segi banyak tanpa menyisakan celah atau tumpang tindih.</p>
-<h4>Poin bahasan</h4><ul><li>aturan jumlah segitiga pada segi-n: selalu terbentuk (n - 2) segitiga dari satu titik sudut</li><li>pemilihan diagonal terpendek dan bebas rintangan bangunan agar mudah diukur di lapangan</li><li>perluasan ke metode trapesium atau offset untuk batas tepi yang melengkung</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jumlah sisi poligon n, jumlah segitiga pembentuk k = n - 2, dan daftar panjang diagonal d_1, d_2, ...</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk poligon segi-n konveks atau sederhana, tarik (n - 3) diagonal non-berpotongan untuk memecah area menjadi (n - 2) segitiga.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebidang kebun berbentuk segi lima tak beraturan ABCDE (n = 5) dipecah dari titik A menjadi n - 2 = 3 segitiga: segitiga ABC, segitiga ACD, dan segitiga ADE. Diperlukan 2 diagonal internal yang bebas pohon yaitu AC dan AD.<br><strong>Latihan Mandiri:</strong> Jika sebuah lahan berbentuk segi tujuh tak beraturan (n = 7) dipecah menjadi segitiga-segitiga dari satu titik sudut tanpa perpotongan diagonal, berapa jumlah segitiga dan berapa jumlah diagonal yang harus diukur? <em>Kunci:</em> Jumlah segitiga = 7 - 2 = 5 segitiga; jumlah diagonal = 7 - 3 = 4 diagonal.</p>
-<h4>Batas Cakupan</h4><p>Membatasi pembahasan pada strategi partisi bidang datar; pengukuran sisi tiap bagian dibahas di Subbab 12B.</p>
-<h4>Keterkaitan</h4><p>Menggunakan peta berskala dari Bab 11 untuk merancang garis potong segitiga sebelum pengukuran sisi pada Subbab 12B. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 7 (Penentuan Luas Metode Segitiga).</p>
-<h4>Kesalahan umum</h4><p>Menarik diagonal yang saling menyilang di tengah lahan sehingga bagian tengahnya terhitung dua kali.</p>
-</details>
-<details>
-<summary><h3>B. Mengukur sisi tiap bagian</h3></summary>
-<p><strong>Catatan:</strong> Mengukur panjang keliling dan diagonal pembagi tiap segitiga di lapangan serta menguji kelayakan tiap segitiga dengan ketaksamaan segitiga.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu melengkapi seluruh panjang sisi (a_i, b_i, c_i) setiap segitiga maupun koordinat (x_i, y_i) jika memakai metode koordinat.</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran seluruh sisi luar dan diagonal pembagi menggunakan pita ukur</li><li>opsi alternatif: pengukuran offset tegak lurus tiap interval tetap h untuk batas sungai melengkung</li><li>verifikasi syarat segitiga (jumlah dua sisi terpendek harus melebihi sisi terpanjang)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tiga sisi segitiga ke-i yaitu a_i, b_i, c_i (m), atau koordinat titik sudut (x_i, y_i) (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pastikan untuk setiap segitiga ke-i berlaku a_i + b_i > c_i. Pada metode koordinat (Sarrus/Gauss), urutkan titik sudut secara berurutan mengelilingi poligon (searah atau berlawanan jarum jam).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kebun segi empat ABCD yang dipecah menjadi segitiga ABC dan ACD melalui diagonal AC: terukur AB = 15,0 m, BC = 20,0 m, AC = 25,0 m, CD = 18,0 m, dan DA = 17,0 m. Cek segitiga ABC: 15 + 20 = 35 > 25 (valid). Cek segitiga ACD: 17 + 18 = 35 > 25 (valid).<br><strong>Latihan Mandiri:</strong> Jika suatu catatan lapangan untuk satu segitiga tertulis sisi 10 m, 12 m, dan 23 m, apakah segitiga itu mungkin ada secara fisik? <em>Kunci:</em> Tidak mungkin, karena 10 + 12 = 22 kurang dari 23 (melanggar ketaksamaan segitiga).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada pengukuran sisi di permukaan tanah datar; lahan miring ekstrem direduksi terlebih dahulu ke bidang datar.</p>
-<h4>Keterkaitan</h4><p>Melaksanakan rencana partisi Subbab 12A dan menyiapkan penghitungan luas pada Subbab 12C. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 12 (Area Calculations).</p>
-<h4>Kesalahan umum</h4><p>Lupa mengukur panjang diagonal pembagi saat di lapangan sehingga luas segiempat tak beraturan tidak dapat dihitung hanya dari keempat sisi luarnya.</p>
-</details>
-<details>
-<summary><h3>C. Menjumlah luas</h3></summary>
-<p><strong>Catatan:</strong> Menghitung luas tiap bagian menggunakan Rumus Heron (atau rumus alas-tinggi/sinus) serta memverifikasinya dengan metode koordinat Gauss (Sarrus) dan aturan trapesium.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung total luas lahan tak beraturan secara akurat dengan rumus Heron maupun determinan koordinat.</p>
-<h4>Poin bahasan</h4><ul><li>Rumus Heron untuk segitiga bersisi a, b, c: s = (a + b + c)/2 dan L = sqrt(s(s-a)(s-b)(s-c))</li><li>Rumus koordinat (Shoelace/Gauss/Sarrus): L = 0,5 * |sum(x_i y_{i+1} - x_{i+1} y_i)|</li><li>Aturan trapesium untuk tepi melengkung: L = h * ((y_0 + y_n)/2 + y_1 + ... + y_{n-1})</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Setengah keliling s (m), luas tiap bagian L_i (m^2), dan luas total L_total (m^2 atau hektare).</p>
-<h4>Rumus &amp; prosedur</h4><p>L_total = sum(L_i). Untuk konversi satuan: 1 hektare (ha) = 10.000 m^2; 1 are = 100 m^2.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Menggunakan data Subbab 12B: Segitiga ABC (15, 20, 25 m) memiliki s_1 = (15+20+25)/2 = 30 m, sehingga L_1 = sqrt(30 * 15 * 10 * 5) = sqrt(22.500) = 150,00 m^2. Segitiga ACD (25, 18, 17 m) memiliki s_2 = (25+18+17)/2 = 30 m, sehingga L_2 = sqrt(30 * 5 * 12 * 13) = sqrt(23.400) = 152,97 m^2. Luas total lahan ABCD = 150,00 + 152,97 = 302,97 m^2.<br><strong>Latihan Mandiri:</strong> Hitung luas lahan berbentuk segi empat yang titik koordinat sudutnya adalah A(0, 0), B(20, 0), C(14, 15), dan D(0, 12) dalam meter memakai metode koordinat (Shoelace)! <em>Kunci:</em> Sisi atas-bawah: 0*0 - 20*0 + 20*15 - 14*0 + 14*12 - 0*15 + 0*0 - 0*12 = 0 + 300 + 168 + 0 = 468; L = 0,5 * 468 = 234 m^2.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada luas proyeksi horizontal (planimetris) yang menjadi standar sertifikat tanah dan peta situasi.</p>
-<h4>Keterkaitan</h4><p>Mengolah data ukuran Subbab 12B dan diuji ketelitiannya pada Subbab 12D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 12 (Area by Coordinates &amp; Triangles).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan rumus luas segiempat sebagai perkalian rata-rata sisi berhadapan ((a+c)/2 * (b+d)/2), yang selalu melebih-lebihkan luas lahan miring/trapesium sembarang.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa keabsahan luas terhitung dengan membandingkan hasil partisi diagonal pertama AC terhadap partisi diagonal kedua BD (atau metode koordinat).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memvalidasi total luas lahan melalui dua cara pembagian yang berbeda.</p>
-<h4>Poin bahasan</h4><ul><li>perbandingan luas dari partisi diagonal AC (L_1 + L_2) terhadap partisi diagonal BD (L_3 + L_4)</li><li>pengecekan kewajaran terhadap luas persegi panjang pembatas luar (bounding box)</li><li>penilaian selisih relatif antara dua metode perhitungan luas</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Luas metode pertama L_met1 (m^2), luas metode kedua L_met2 (m^2), dan beda relatif (%).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada bidang segi empat, pengukuran kedua diagonal AC dan BD membagi lahan dengan dua cara terpisah. Selisih kedua total luas harus <= 1%.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lahan ABCD pada Subbab 12C memberi L_AC = 302,97 m^2. Jika diagonal kedua BD diukur menghasilkan 23,60 m, maka segitiga ABD (15, 17, 23,60) memberi s = 27,80 dan L_ABD = sqrt(27,8 * 12,8 * 10,8 * 4,2) = 127,05 m^2, serta segitiga BCD (20, 18, 23,60) memberi s = 30,80 dan L_BCD = sqrt(30,8 * 10,8 * 12,8 * 7,2) = 175,09 m^2. Total L_BD = 302,14 m^2. Selisihnya hanya 0,83 m^2 (0,27%), sehingga luas rata-rata 302,56 m^2 sangat andal.<br><strong>Latihan Mandiri:</strong> Jika luas persegi panjang pembatas terluar sebuah lahan adalah 40 m x 25 m = 1.000 m^2, tetapi hasil hitungan luas lahan di dalamnya tertulis 1.080 m^2, apa kesimpulan Anda? <em>Kunci:</em> Hasil 1.080 m^2 pasti salah karena luas bagian dalam tidak mungkin melebihi luas persegi panjang pembatasnya (1.000 m^2).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada uji konsistensi luas bidang datar.</p>
-<h4>Keterkaitan</h4><p>Memvalidasi Subbab 12C sebelum dicatat secara resmi pada Subbab 12E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 7 (Kontrol Perhitungan Luas).</p>
-<h4>Kesalahan umum</h4><p>Tidak menguji ulang hasil perhitungan luas sehingga kesalahan angka kuadrat atau akar dalam rumus Heron tidak terdeteksi.</p>
-</details>
-<details>
-<summary><h3>E. Menuliskan catatan lapangan</h3></summary>
-<p><strong>Catatan:</strong> Menyusun tabel perhitungan luas lahan yang memisahkan data ukuran sisi/koordinat, langkah perhitungan tiap segitiga/trapesium, serta hasil luas dalam meter persegi dan are/hektare.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mendokumentasikan riwayat perhitungan luas lahan secara transparan sehingga dapat diperiksa oleh pihak lain (misalnya komite sekolah atau pemilik lahan).</p>
-<h4>Poin bahasan</h4><ul><li>sketsa poligon berlabel huruf sudut dan garis putus-putus untuk diagonal pembantu</li><li>tabel rincian tiap segitiga (sisi a, b, c, setengah keliling s, dan luas L_i)</li><li>ringkasan luas total beserta metode pembanding (diagonal alternatif atau koordinat)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tabel segitiga 1 s.d. k, kolom kontrol diagonal kedua, dan luas final L_final (m^2).</p>
-<h4>Rumus &amp; prosedur</h4><p>Sertakan konversi ke satuan lokal bila relevan (1 are = 100 m^2; 1 ha = 10.000 m^2) dengan tetap menjadikan meter persegi (m^2) sebagai satuan utama.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ringkasan catatan luas: Lahan Kebun Sekolah ABCD | Metode 1 (Diagonal AC = 25,00 m): L_ABC = 150,00 m^2 + L_ACD = 152,97 m^2 = 302,97 m^2 | Metode 2 (Diagonal BD = 23,60 m): L_ABD = 127,05 m^2 + L_BCD = 175,09 m^2 = 302,14 m^2 | Luas Final Rata-rata: 302,56 m^2 (3,03 are).<br><strong>Latihan Mandiri:</strong> Sebuah lapangan olahraga tercatat memiliki luas 4.250 m^2. Nyatakan luas tersebut dalam satuan are dan hektare! <em>Kunci:</em> 42,50 are atau 0,425 hektare.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada dokumentasi perhitungan luas; pembagian lahan secara adil dibahas pada Bab 13.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi dasar langsung bagi teknik pembagian luas lahan pada Bab 13. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 12 (Area Tabulation and Reporting).</p>
-<h4>Kesalahan umum</h4><p>Hanya menulis angka luas total akhir tanpa mencantumkan panjang diagonal mana yang dipakai sebagai pembagi segitiga.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 13: Membagi lahan secara adil</h2></summary>
-<p><strong>Catatan:</strong> Bab 13 membahas metode geometri lapangan untuk membagi sebidang lahan (segitiga, trapesium, atau poligon tak beraturan) menjadi dua atau beberapa bagian sama luas atau berbanding tertentu dengan garis batas lurus.</p>
-<details>
-<summary><h3>A. Menentukan bagian sama luas</h3></summary>
-<p><strong>Catatan:</strong> Menghitung target luas masing-masing kavling serta menentukan titik pangkal garis pembagi pada sisi yang mudah diakses (misalnya pinggir jalan).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menentukan luas target tiap bagian L_k dan posisi titik awal batas pada tepi lahan.</p>
-<h4>Poin bahasan</h4><ul><li>pembagian total luas L_total menjadi N bagian sama besar (L_bagian = L_total / N) atau sesuai rasio m : n</li><li>pemilihan arah garis batas agar setiap kavling memiliki akses ke jalan atau saluran irigasi</li><li>konsep garis bagi segitiga dari titik puncak ke sisi alas (membandingkan panjang alas)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Luas total L_total (m^2), jumlah bagian N, luas target per bagian L_target (m^2), dan rasio pembagian p : q.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk segitiga ABC yang dibagi dari titik sudut C menuju titik D pada sisi AB agar luas ACD : BCD = p : q, maka panjang segmen AD : DB harus sama dengan p : q (karena tingginya sama).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebidang tanah segitiga seluas 600 m^2 dengan sisi tepi jalan AB = 30 m ingin dibagi menjadi dua kavling sama luas (masing-masing L_target = 300 m^2) yang sama-sama menghadap jalan AB dari titik puncak belakang C. Maka titik batas D dipasang tepat di tengah AB sehingga AD = DB = 15 m.<br><strong>Latihan Mandiri:</strong> Jika tanah segitiga pada contoh di atas harus dibagi dengan rasio 1 : 2 (kavling pertama 200 m^2 dan kedua 400 m^2), di jarak berapa meter dari A pada sisi AB = 30 m patok pembagi D harus dipasang? <em>Kunci:</em> AD = (1 / 3) * 30 = 10 m, sehingga DB = 20 m.</p>
-<h4>Batas Cakupan</h4><p>Membatasi pembahasan pada pembagian luas datar (2D) tanpa memperhitungkan perbedaan harga tanah per zona atau kesuburan tanah.</p>
-<h4>Keterkaitan</h4><p>Menggunakan hasil luas lahan dari Bab 12 untuk menentukan target pembagian sebelum menggambar garis batas pada Subbab 13B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 12 (Partitioning of Land).</p>
-<h4>Kesalahan umum</h4><p>Membagi sisi tepi jalan sama panjang pada lahan berbentuk trapesium miring dengan menganggap kedua kavling otomatis sama luas.</p>
-</details>
-<details>
-<summary><h3>B. Menggambar garis pembagi</h3></summary>
-<p><strong>Catatan:</strong> Menentukan letak ujung garis pembagi pada sisi seberang menggunakan rumus luas trapesium, rumus segitiga sejajar alas, atau metode koordinat/trial-and-error.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung posisi pasti ujung garis batas pada sisi seberang dan memasang patok lurus di lapangan.</p>
-<h4>Poin bahasan</h4><ul><li>pembagian trapesium dengan garis pembagi sejajar sisi sejajar atau tegak lurus alas</li><li>pembagian poligon tak beraturan menggunakan garis batas percobaan (trial line) dan koreksi geser x = delta_L / panjang_garis</li><li>pemasangan patok batas dan rentangan tali lurus antar-patok pembagi</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Luas garis percobaan L_coba (m^2), selisih luas delta_L = L_target - L_coba (m^2), panjang garis batas b (m), dan pergeseran tegak lurus delta_h (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika garis percobaan sepanjang b menghasilkan selisih luas delta_L, geser garis secara sejajar sejauh delta_h = delta_L / b (atau koreksi segitiga ujung dengan rumus alas).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lahan berbentuk trapesium siku-siku dengan tinggi t = 20 m, sisi atas a = 14 m, dan sisi bawah c = 26 m memiliki luas total = 0,5 * (14 + 26) * 20 = 400 m^2. Untuk membagi tepat dua sama luas (200 m^2) dengan garis batas sejajar tinggi t (berjarak x dari sisi kiri), panjang garis batas pada jarak x tidak seragam; namun jika dibagi dengan garis sejajar sisi sejajar (a dan c) dari atas ke bawah: lebar pada jarak y adalah w(y) = 14 + (12/20)y = 14 + 0,6y. Luas atas = 0,5 * (14 + 14 + 0,6y) * y = 200 -> 0,3y^2 + 14y - 200 = 0 -> y = (-14 + sqrt(196 + 240)) / 0,6 = (-14 + 20,88) / 0,6 = 11,47 m dari sisi atas.<br><strong>Latihan Mandiri:</strong> Sebuah lahan persegi panjang berukuran 24 m x 15 m (luas 360 m^2) ingin dibagi menjadi tiga bagian sama luas dengan dua garis sejajar sisi 15 m. Di jarak berapa meter dari tepi kiri kedua patok pembagi dipasang? <em>Kunci:</em> Setiap bagian selebar 24 / 3 = 8 m, sehingga patok pembagi dipasang pada jarak 8 m dan 16 m dari tepi kiri.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada pembagian satu atau dua garis lurus sederhana pada lahan poligon datar.</p>
-<h4>Keterkaitan</h4><p>Melaksanakan rancangan Subbab 13A dan memverifikasi hasilnya pada Subbab 13C. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 7 (Membagi Luas Bidang Tanah).</p>
-<h4>Kesalahan umum</h4><p>Membagi garis keliling trapesium tepat di titik tengah kedua sisi miringnya (rata-rata lebar) yang selalu menghasilkan bagian atas lebih sempit daripada bagian bawah.</p>
-</details>
-<details>
-<summary><h3>C. Memeriksa luas tiap bagian</h3></summary>
-<p><strong>Catatan:</strong> Mengukur ulang seluruh sisi kavling hasil pembagian di lapangan (termasuk panjang garis pembagi baru) dan menghitung luas masing-masing kavling secara independen.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memastikan bahwa setiap bagian benar-benar memenuhi target luas dan jumlah luas bagian sama dengan luas awal.</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran panjang garis batas baru yang telah dipatok di lapangan</li><li>perhitungan ulang luas tiap kavling memakai Rumus Heron atau metode koordinat</li><li>pengecekan syarat kekekalan luas: |sum(L_bagian) - L_total| <= toleransi</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Luas bagian terukur L_1, L_2, ..., L_k (m^2) dan selisih kontrol terhadap L_total (%).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika terjadi selisih antara L_bagian dan L_target di atas 0,5%, geser patok ujung sebesar delta_s sesuai rumus koreksi segitiga 0,5 * b * delta_h = delta_L.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari hasil Subbab 13B pada trapesium (a = 14 m, c = 26 m, t = 20 m, garis bagi pada y = 11,47 m dari atas): panjang garis bagi terukur w = 14 + 0,6 * 11,47 = 20,88 m. Luas bagian atas = 0,5 * (14 + 20,88) * 11,47 = 200,04 m^2. Luas bagian bawah (tinggi sisa 8,53 m) = 0,5 * (20,88 + 26) * 8,53 = 199,94 m^2. Jumlahnya 399,98 m^2 (selisih hanya 0,005% dari 400 m^2).<br><strong>Latihan Mandiri:</strong> Setelah garis pembagi dipasang, kavling A terukur 297 m^2 dan kavling B terukur 303 m^2 (target masing-masing 300 m^2) dengan panjang garis batas bersama 20 m. Berapa meter garis batas harus digeser secara sejajar ke arah kavling B agar adil? <em>Kunci:</em> Kekurangan A = 3 m^2; delta_h = 3 / 20 = 0,15 m (15 cm) digeser sejajar ke arah B.</p>
-<h4>Batas Cakupan</h4><p>Tidak membahas aspek hukum pertanahan atau penerbitan sertifikat pemecahan bidang BPN.</p>
-<h4>Keterkaitan</h4><p>Menguji Subbab 13B sebelum diterapkan pada studi kasus lahan sekolah pada Subbab 13D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 12 (Verification of Partitioned Areas).</p>
-<h4>Kesalahan umum</h4><p>Hanya menghitung luas satu kavling saja lalu mengasumsikan sisa kavling lainnya otomatis sama tanpa mengukurnya langsung.</p>
-</details>
-<details>
-<summary><h3>D. Contoh lahan sekolah</h3></summary>
-<p><strong>Catatan:</strong> Menyelesaikan studi kasus pembagian lahan kebun praktik sekolah berbentuk segi empat tidak beraturan untuk dua kelompok kelas dengan luas sama persis.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menuntaskan simulasi pembagian lahan sekolah lengkap dari pengukuran awal, penentuan titik batas, hingga verifikasi luas.</p>
-<h4>Poin bahasan</h4><ul><li>sketsa lahan kebun sekolah ABCD dengan ukuran sisi dan satu diagonal terukur</li><li>penghitungan luas total L_total dan target tiap kelompok L_total / 2</li><li>penentuan titik E pada sisi terpanjang sehingga garis CE atau garis lurus tengah membagi dua sama luas</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Koordinat/sisi kebun sekolah, titik pangkal batas C, dan posisi titik seberang E pada sisi AB.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika diagonal AC membagi ABCD menjadi segitiga ABC (luas L_1) dan ACD (luas L_2) dengan L_1 > L_2, maka garis pembagi dari C memotong AB di titik E sehingga luas BCE = L_total / 2, yaitu rasio BE : BA = (L_total / 2) : L_1.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kebun ABCD memiliki L_ABC = 180 m^2 dan L_ACD = 120 m^2 (luas total 300 m^2; target masing-masing 150 m^2). Sisi AB = 24 m. Garis pembagi ditarik dari C memotong AB di titik E agar luas segitiga BCE = 150 m^2. Karena segitiga BCE dan BCA berbagi tinggi dari C ke garis AB, maka BE / BA = 150 / 180 = 5 / 6, sehingga BE = (5/6) * 24 = 20 m dari B (atau AE = 4 m dari A).<br><strong>Latihan Mandiri:</strong> Pada contoh di atas, berapa luas segi empat AECD yang tersisa untuk kelompok kedua, dan dengan cara apa luasnya dibuktikan? <em>Kunci:</em> L_AECD = L_ACD + L_ACE = 120 + (1/6) * 180 = 120 + 30 = 150 m^2 (terbukti sama luas).</p>
-<h4>Batas Cakupan</h4><p>Studi kasus fokus pada pembagian menjadi dua zona; pembagian multi-zona kompleks diselesaikan berulang dari satu sisi.</p>
-<h4>Keterkaitan</h4><p>Menerapkan Subbab 13A-13C ke konteks sekolah sebelum praktik lapangan pada Subbab 13E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 7 (Pemecahan Bidang Segi Banyak).</p>
-<h4>Kesalahan umum</h4><p>Menarik garis pembagi dari titik tengah sisi satu ke titik tengah sisi seberang pada segi empat tidak beraturan tanpa mengecek perbandingan luas dua segitiganya.</p>
-</details>
-<details>
-<summary><h3>E. Latihan mengukur di lapangan</h3></summary>
-<p><strong>Catatan:</strong> Melaksanakan praktik lapangan membagi taman atau lapangan kecil menjadi dua bagian sama luas menggunakan patok kayu, tali rafia, dan pita ukur.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mematok garis batas pembagian di tanah lapang dan membuktikan kedua bagian memiliki luas setara dalam toleransi 1%.</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran awal luas bidang uji berbentuk segi empat sembarang di halaman</li><li>perhitungan dan pemancangan patok garis pembagi lurus dengan tali</li><li>pengukuran ulang luas kedua bidang hasil bagi menggunakan diagonal pembantu</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Luas awal L_awal (m^2), luas bidang 1 L_1 (m^2), luas bidang 2 L_2 (m^2), dan selisih persentase |L_1 - L_2| / L_target * 100%.</p>
-<h4>Rumus &amp; prosedur</h4><p>Latihan dinyatakan berhasil apabila |L_1 - L_2| / L_target * 100% <= 1,5%.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lahan halaman uji seluas 120,0 m^2 dibagi dua menggunakan patok dan tali menjadi Bidang 1 dan Bidang 2. Pengukuran ulang sisi dan diagonal masing-masing menghasilkan L_1 = 59,6 m^2 dan L_2 = 60,2 m^2. Selisih antar-bagian = 0,6 m^2 atau 1,0% dari target 60,0 m^2 (berhasil memenuhi batas <= 1,5%).<br><strong>Latihan Mandiri:</strong> Jika dalam latihan membagi lahan 200 m^2 menjadi dua kavling diperoleh L_1 = 96 m^2 dan L_2 = 104 m^2, berapakah persentase selisihnya terhadap target 100 m^2 dan apakah sudah memenuhi batas 1,5%? <em>Kunci:</em> Selisih |96 - 104| = 8 m^2, atau 8 / 100 * 100% = 8,0% (belum memenuhi batas 1,5%, patok pembagi harus digeser).</p>
-<h4>Batas Cakupan</h4><p>Latihan terbatas pada area datar tanpa perbedaan elevasi curam; pengukuran kemiringan lereng dibahas pada Bab 14.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 13 dan mengawali teknik pengukuran beda tinggi dan kemiringan lereng pada Bab 14. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 12 (Field Exercise in Land Partitioning).</p>
-<h4>Kesalahan umum</h4><p>Mengukur panjang sisi dengan tali yang melengkung tertiup angin atau melintasi semak tanpa meluruskan lintasan.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 14: Pengukuran kemiringan lereng</h2></summary>
-<p><strong>Catatan:</strong> Bab 14 membahas pengukuran profil vertikal lapangan secara sederhana: menentukan beda tinggi menggunakan selang air (waterpass sederhana) dan tongkat, mengukur jarak datar, serta menghitung sudut dan persen kemiringan lereng.</p>
-<details>
-<summary><h3>A. Mengukur beda tinggi</h3></summary>
-<p><strong>Catatan:</strong> Mengukur selisih ketinggian vertikal antara dua titik di lereng menggunakan prinsip bejana berhubungan pada selang air transparan (waterpass selang) dan dua tongkat ukur.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menentukan beda tinggi (delta_h) antara titik atas dan titik bawah lereng dengan ketelitian sentimeter.</p>
-<h4>Poin bahasan</h4><ul><li>perakitan waterpass selang air bening tanpa gelembung udara di dalamnya</li><li>pembacaan tinggi muka air pada tongkat belakang (h_belakang) dan tongkat depan (h_depan)</li><li>penghitungan beda tinggi delta_h = h_belakang - h_depan (positif berarti naik, negatif berarti turun)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Bacaan tongkat di titik awal h_A (m), bacaan di titik kedua h_B (m), dan beda tinggi delta_h (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>delta_h = h_A - h_B (jika bergerak dari A ke B). Untuk lereng panjang yang melebihi panjang selang atau tinggi tongkat, lakukan secara bertahap (stasiun berangkai) lalu jumlahkan seluruh delta_h.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua tongkat ukur ditegakkan di titik A (bawah) dan titik B (atas) sejauh 8 m. Selang air bening dibentangkan; permukaan air pada tongkat A berada di angka 1,65 m dan pada tongkat B di angka 0,45 m. Beda tinggi dari A ke B adalah delta_h = 1,65 - 0,45 = +1,20 m (titik B lebih tinggi 1,20 m dari A).<br><strong>Latihan Mandiri:</strong> Pengukuran dua tahap menuruni bukit mencatat Tahap 1 (h_belakang = 0,30 m, h_depan = 1,75 m) dan Tahap 2 (h_belakang = 0,40 m, h_depan = 1,55 m). Hitung total beda tinggi dari titik awal ke akhir! <em>Kunci:</em> delta_h1 = 0,30 - 1,75 = -1,45 m; delta_h2 = 0,40 - 1,55 = -1,15 m; total = -2,60 m (turun 2,60 m).</p>
-<h4>Batas Cakupan</h4><p>Membatasi metode beda tinggi pada selang air dan tongkat ukur; penggunaan alat optik sipat datar (automatic level) tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Menyiapkan data beda tinggi vertikal sebelum mengukur komponen jarak datar pada Subbab 14B. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 3 (Pengukuran Beda Tinggi Sederhana).</p>
-<h4>Kesalahan umum</h4><p>Membiarkan gelembung udara terperangkap di dalam selang air sehingga kedua permukaan air tidak berada pada elevasi yang sama.</p>
-</details>
-<details>
-<summary><h3>B. Mengukur jarak datar</h3></summary>
-<p><strong>Catatan:</strong> Menentukan jarak horizontal sebenarnya antara dua titik di lereng dengan merentangkan pita ukur mendatar bertahap (step-taping) atau mereduksi jarak miring.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membedakan jarak miring permukaan tanah (L_miring) dengan jarak datar proyeksi (d_datar) pada perhitungan lereng.</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran jarak miring L_miring langsung mengikuti permukaan tanah yang rata</li><li>penghitungan jarak datar dari teorema Pythagoras bila delta_h diketahui: d_datar = sqrt(L_miring^2 - delta_h^2)</li><li>metode pita mendatar bertahap memakai unting-unting bila permukaan tanah bergelombang</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jarak miring permukaan tanah L_miring (m), beda tinggi delta_h (m), dan jarak datar horizontal d_datar (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>d_datar = sqrt(L_miring^2 - delta_h^2) untuk lereng bersudut seragam.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Panjang lintasan miring di permukaan jalan tanjakan dari titik P ke Q terukur L_miring = 25,00 m, sementara beda tinggi dari selang air adalah delta_h = 3,50 m. Jarak datarnya adalah d_datar = sqrt(25,00^2 - 3,50^2) = sqrt(625,00 - 12,25) = sqrt(612,75) = 24,75 m.<br><strong>Latihan Mandiri:</strong> Jika sebuah tangga luar memiliki panjang miring 10,0 m dan beda tinggi total 2,8 m, berapakah jarak datar proyeksi horizontal tangga tersebut? <em>Kunci:</em> d_datar = sqrt(10,0^2 - 2,8^2) = sqrt(100 - 7,84) = sqrt(92,16) = 9,60 m.</p>
-<h4>Batas Cakupan</h4><p>Mengasumsikan kemiringan lereng di antara dua titik relatif seragam; lereng berlekuk dipecah menjadi segmen-segmen pendek.</p>
-<h4>Keterkaitan</h4><p>Melengkapi Subbab 14A sebagai dua sisi siku-siku untuk menghitung sudut lereng pada Subbab 14C. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 6 (Slope Measurements).</p>
-<h4>Kesalahan umum</h4><p>Menggunakan jarak miring L_miring langsung sebagai penyebut dalam rumus tangen (delta_h / L_miring), padahal delta_h / L_miring adalah nilai sinus, bukan tangen.</p>
-</details>
-<details>
-<summary><h3>C. Menghitung sudut lereng</h3></summary>
-<p><strong>Catatan:</strong> Menghitung kemiringan lereng dalam tiga format standar lapangan: sudut derajat (theta), persentase kemiringan (% grade), dan perbandingan rasio (1 : N).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengonversi data beda tinggi dan jarak datar menjadi derajat sudut lereng serta persentase grade jalan/saluran.</p>
-<h4>Poin bahasan</h4><ul><li>sudut kemiringan dalam derajat: theta = arctan(delta_h / d_datar)</li><li>persen kemiringan (slope grade): G (%) = (delta_h / d_datar) * 100%</li><li>rasio kemiringan 1 : N di mana N = d_datar / delta_h</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut lereng theta (derajat), persen kemiringan G (%), dan rasio 1 : N.</p>
-<h4>Rumus &amp; prosedur</h4><p>tan(theta) = delta_h / d_datar; G (%) = tan(theta) * 100%. Contoh acuan: kemiringan 45 derajat setara dengan grade 100%, bukan 50%.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Menggunakan data Subbab 14B (delta_h = 3,50 m, d_datar = 24,75 m): tan(theta) = 3,50 / 24,75 = 0,1414. Sudut lereng theta = arctan(0,1414) = 8,05 derajat. Persen kemiringannya G = 0,1414 * 100% = 14,14%, dan rasionya 1 : (24,75 / 3,50) = 1 : 7,07.<br><strong>Latihan Mandiri:</strong> Sebuah jalur landai kursi roda memiliki batas maksimal kemiringan 1 : 12. Nyatakan kemiringan tersebut dalam persen (%) dan perkiraan sudut derajat! <em>Kunci:</em> G = (1 / 12) * 100% = 8,33%; theta = arctan(1/12) = 4,76 derajat.</p>
-<h4>Batas Cakupan</h4><p>Pembahasan fokus pada kemiringan satu arah profil memanjang tanpa analisis stabilitas geoteknik tanah.</p>
-<h4>Keterkaitan</h4><p>Mengolah data Subbab 14A-14B dan divalidasi dengan klinometer pada Subbab 14D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 4 &amp; Bab 6 (Grade and Slope Conversions).</p>
-<h4>Kesalahan umum</h4><p>Mengira sudut 45 derajat adalah kemiringan 50%, padahal tan(45 derajat) = 1 sehingga kemiringannya 100%.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa hasil sudut lereng dengan membandingkan perhitungan selang air (delta_h / d_datar) terhadap pengukuran langsung memakai klinometer pada ketinggian mata yang sama.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memvalidasi kemiringan lereng dengan dua metode berbeda (selang air vs klinometer) dan memeriksa konsistensi satuan.</p>
-<h4>Poin bahasan</h4><ul><li>pembidikan klinometer dari ujung bawah lereng menuju tanda tinggi mata pengamat yang sama pada tongkat di ujung atas</li><li>perbandingan sudut klinometer theta_klin terhadap sudut hasil waterpass selang theta_selang</li><li>pengecekan hubungan delta_h = L_miring * sin(theta_klin)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Sudut hasil selang air theta_selang (derajat), sudut klinometer theta_klin (derajat), dan selisih sudut (derajat).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pastikan tinggi sasaran bidik di titik atas tepat sama dengan tinggi mata pengamat di titik bawah (h_sasaran = h_mata) agar garis pandang sejajar dengan permukaan lereng.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengukuran selang air pada jalan miring menghasilkan theta_selang = 8,05 derajat. Sebagai cek, pengamat (tinggi mata 1,55 m) membidik pita merah yang diikat tepat 1,55 m pada tongkat di ujung atas; klinometer terbaca sudut elevasi 8,0 derajat. Selisih hanya 0,05 derajat sehingga hasil sangat valid.<br><strong>Latihan Mandiri:</strong> Jika pengamat bertinggi mata 1,60 m membidik pangkal tongkat di permukaan tanah ujung atas lereng (bukan ketinggian 1,60 m), apakah sudut klinometer akan terbaca lebih kecil atau lebih besar dari kemiringan lereng sebenarnya? <em>Kunci:</em> Lebih kecil dari kemiringan sebenarnya (garis pandang menjadi lebih landai).</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada uji konsistensi sudut satu segmen lereng.</p>
-<h4>Keterkaitan</h4><p>Memvalidasi Subbab 14C sebelum dilakukan cek ulang bolak-balik pada Subbab 14E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 3 (Kontrol Pengukuran Beda Tinggi).</p>
-<h4>Kesalahan umum</h4><p>Membidik puncak tongkat (2 m) dari ketinggian mata 1,5 m tanpa mengoreksi selisih tinggi 0,5 m tersebut.</p>
-</details>
-<details>
-<summary><h3>E. Memeriksa hasil dengan pengukuran ulang</h3></summary>
-<p><strong>Catatan:</strong> Melakukan pengukuran ulang beda tinggi dari arah berlawanan (dari atas ke bawah lereng) untuk memastikan jumlah beda tinggi pergi-pulang mendekati nol.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mendeteksi kesalahan sistematis pembacaan tongkat atau selang air melalui teknik pengukuran tertutup (loop pergi-pulang).</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran beda tinggi pergi (naik: A ke B) dan pulang (turun: B ke A)</li><li>pengecekan salah penutup beda tinggi: e_h = delta_h_pergi + delta_h_pulang</li><li>perataan nilai beda tinggi rata-rata = (|delta_h_pergi| + |delta_h_pulang|) / 2</li></ul>
-<h4>Definisi &amp; notasi</h4><p>delta_h_pergi (m), delta_h_pulang (m), salah penutup e_h (cm), dan beda tinggi rata-rata (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada pengukuran tertutup yang kembali ke titik awal, jumlah aljabar beda tinggi teoretis harus 0. Nilai rata-rata |delta_h| = (|delta_h_pergi| + |delta_h_pulang|) / 2.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengukuran selang air naik dari A ke B mencatat delta_h_pergi = +3,50 m. Pengukuran ulang turun dari B kembali ke A mencatat delta_h_pulang = -3,46 m. Salah penutupnya e_h = +3,50 + (-3,46) = +0,04 m (4 cm). Beda tinggi rata-rata adalah (3,50 + 3,46) / 2 = 3,48 m.<br><strong>Latihan Mandiri:</strong> Jika naik dari patok P ke Q tercatat +2,15 m dan turun dari Q ke P tercatat -2,19 m, berapakah salah penutup dan beda tinggi rata-rata antara P dan Q? <em>Kunci:</em> Salah penutup = +2,15 - 2,19 = -0,04 m (4 cm); beda tinggi rata-rata = (2,15 + 2,19) / 2 = 2,17 m.</p>
-<h4>Batas Cakupan</h4><p>Menutup rangkaian pengukuran lereng; pengolahan statistik data berulang dibahas lengkap pada Bab 15.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 14 dan menyediakan data berulang untuk analisis galat ukur pada Bab 15. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 5 (Adjustments of Simple Level Circuits).</p>
-<h4>Kesalahan umum</h4><p>Mengabaikan tanda positif (naik) dan negatif (turun) sehingga salah penutup dihitung keliru.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 15: Pencatatan data dan galat ukur</h2></summary>
-<p><strong>Catatan:</strong> Bab 15 membahas pengolahan data hasil pengukuran berulang di lapangan: membedakan kesalahan kasar (blunder), galat sistematik, dan galat acak; menghitung rata-rata, simpangan baku, serta taksiran ketidakpastian.</p>
-<details>
-<summary><h3>A. Mencatat hasil beberapa kali</h3></summary>
-<p><strong>Catatan:</strong> Merancang lembar pengamatan terstruktur untuk mencatat pengukuran berulang (minimal 5 kali pengulangan) dan memisahkan kesalahan kasar (outlier).</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membedakan kesalahan kasar (blunder), galat sistematik, dan galat acak pada rangkaian data ukur lapangan.</p>
-<h4>Poin bahasan</h4><ul><li>klasifikasi tiga sumber penyimpangan: blunder (salah baca angka), sistematik (pita memuai/miring), dan acak (fluktuasi bacaan mata)</li><li>penghapusan data blunder yang menyimpang ekstrem sebelum menghitung rata-rata</li><li>penggunaan angka penting yang seragam sesuai resolusi alat ukur</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Himpunan data ukur x_1, x_2, ..., x_n, jumlah pengamatan n, dan batas deteksi blunder.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika satu data menyimpang lebih dari 3 kali simpangan rata-rata wajar (misalnya salah baca 10 m menjadi 11 m akibat salah hitung pin), tandai sebagai blunder dan keluarkan dari perhitungan.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lima kali pengukuran jarak satu sisi taman menghasilkan: 24,52 m; 24,54 m; 25,53 m; 24,51 m; dan 24,53 m. Angka 25,53 m terpaut 1,00 m dari empat data lainnya (kesalahan kasar pembacaan angka meteran), sehingga dikeluarkan. Data valid yang diproses adalah n = 4: {24,52; 24,54; 24,51; 24,53}.<br><strong>Latihan Mandiri:</strong> Sebuah pita ukur 20 m ternyata putus dan disambung kurang 5 cm di ujungnya, lalu dipakai mengukur sisi lapangan 5 kali. Jenis kesalahan apa yang terjadi dan apakah pengulangan pengukuran saja dapat menghilangkannya? <em>Kunci:</em> Kesalahan sistematik; pengulangan dengan pita yang sama tidak menghilangkannya, harus dikoreksi atau dikalibrasi.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada data pengamatan tunggal berulang satu dimensi; analisis multivariat tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Mengumpulkan data mentah yang bersih sebelum menghitung rata-rata pada Subbab 15B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 3 (Mistakes, Systematic Errors, and Random Errors).</p>
-<h4>Kesalahan umum</h4><p>Langsung merata-ratakan seluruh angka mentah termasuk angka salah baca (blunder) sehingga hasil akhir tertarik jauh.</p>
-</details>
-<details>
-<summary><h3>B. Menghitung rata-rata</h3></summary>
-<p><strong>Catatan:</strong> Menghitung nilai rata-rata hitung (mean) dan residu setiap pengukuran terhadap rata-rata sebagai nilai taksiran terbaik.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung nilai rata-rata dan memeriksa apakah jumlah aljabar residu bernilai nol.</p>
-<h4>Poin bahasan</h4><ul><li>perhitungan rata-rata aritmetika x_rata = sum(x_i) / n</li><li>perhitungan residu tiap data v_i = x_i - x_rata</li><li>sifat kontrol hitungan: sum(v_i) = 0</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Nilai rata-rata x_rata, residu individu v_i, dan jumlah residu sum(v_i).</p>
-<h4>Rumus &amp; prosedur</h4><p>x_rata = (x_1 + x_2 + ... + x_n) / n; v_i = x_i - x_rata.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari empat data valid Subbab 15A (24,52; 24,54; 24,51; 24,53 m): x_rata = (24,52 + 24,54 + 24,51 + 24,53) / 4 = 98,10 / 4 = 24,525 m. Residunya: v_1 = -0,005; v_2 = +0,015; v_3 = -0,015; v_4 = +0,005. Jumlah residu = -0,005 + 0,015 - 0,015 + 0,005 = 0,000 m (valid).<br><strong>Latihan Mandiri:</strong> Lima pembacaan sudut klinometer menghasilkan 34,0; 34,5; 33,5; 34,0; dan 34,0 derajat. Hitung rata-ratanya dan residu pada bacaan kedua (34,5 derajat)! <em>Kunci:</em> x_rata = 170,0 / 5 = 34,0 derajat; residu v_2 = 34,5 - 34,0 = +0,5 derajat.</p>
-<h4>Batas Cakupan</h4><p>Menggunakan rata-rata tanpa bobot (unweighted mean) karena seluruh pengulangan dilakukan dengan alat dan kondisi yang sama.</p>
-<h4>Keterkaitan</h4><p>Mengolah data Subbab 15A dan menyiapkan perhitungan sebaran galat pada Subbab 15C. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 3 (Most Probable Value &amp; Residuals).</p>
-<h4>Kesalahan umum</h4><p>Membulatkan angka terlalu agresif di tengah perhitungan (misalnya membulatkan 24,525 menjadi 24,5) sebelum menghitung residu.</p>
-</details>
-<details>
-<summary><h3>C. Menaksir galat</h3></summary>
-<p><strong>Catatan:</strong> Menghitung simpangan baku sampel (s) dan kesalahan baku rata-rata (standard error of the mean) untuk menyatakan ketidakpastian hasil ukur.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung rentang ketidakpastian hasil ukur dalam format x_rata +- s_rata.</p>
-<h4>Poin bahasan</h4><ul><li>perhitungan jumlah kuadrat residu sum(v_i^2)</li><li>simpangan baku sampel satu pengukuran: s = sqrt(sum(v_i^2) / (n - 1))</li><li>kesalahan baku rata-rata: s_rata = s / sqrt(n)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Simpangan baku s, kesalahan baku rata-rata s_rata, dan ketidakpastian relatif (%).</p>
-<h4>Rumus &amp; prosedur</h4><p>s = sqrt(sum(v_i^2) / (n - 1)); s_rata = s / sqrt(n). Penulisan hasil akhir: x = x_rata +- s_rata.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari data Subbab 15B (n = 4, v = -0,005; +0,015; -0,015; +0,005 m): sum(v_i^2) = 0,000025 + 0,000225 + 0,000225 + 0,000025 = 0,000500 m^2. Simpangan baku s = sqrt(0,000500 / 3) = sqrt(0,0001667) = 0,0129 m (1,3 cm). Kesalahan baku rata-rata s_rata = 0,0129 / sqrt(4) = 0,0065 m. Hasil dilaporkan sebagai 24,525 +- 0,007 m.<br><strong>Latihan Mandiri:</strong> Jika 9 pengukuran ulang sebuah sudut menghasilkan simpangan baku s = 0,60 derajat, berapakah kesalahan baku rata-rata (s_rata)-nya? <em>Kunci:</em> s_rata = 0,60 / sqrt(9) = 0,60 / 3 = 0,20 derajat.</p>
-<h4>Batas Cakupan</h4><p>Membatasi analisis ketidakpastian pada galat acak pengukuran langsung; perambatan galat fungsi non-linear tidak dibahas mendalam.</p>
-<h4>Keterkaitan</h4><p>Melengkapi nilai rata-rata Subbab 15B dan menguji standar ketelitian pada Subbab 15D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 3 (Standard Deviation &amp; Standard Error of the Mean).</p>
-<h4>Kesalahan umum</h4><p>Membagi dengan n alih-alih (n - 1) saat menghitung simpangan baku sampel data lapangan kecil.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa ketelitian</h3></summary>
-<p><strong>Catatan:</strong> Membedakan istilah akurasi (ketepatan terhadap nilai benar) dan presisi (konsistensi antar-ulangan) serta membandingkan hasil dengan batas toleransi survei.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menilai apakah hasil pengukuran sudah cukup presisi dan akurat atau memerlukan kalibrasi alat.</p>
-<h4>Poin bahasan</h4><ul><li>perbedaan presisi (s kecil, sebaran rapat) vs akurasi (dekat nilai sebenarnya, bebas bias sistematik)</li><li>perhitungan presisi relatif = s_rata / x_rata</li><li>penilaian kelayakan data berdasarkan batas toleransi kelas survei sekolah</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Presisi relatif s_rata / x_rata, rasio 1 : N, dan status kelayakan (Memenuhi / Ukur Ulang).</p>
-<h4>Rumus &amp; prosedur</h4><p>Semakin kecil s_rata, semakin tinggi presisi; namun bila alat belum dikalibrasi (misalnya ujung pita terpotong), data yang presisi tetap tidak akurat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada hasil Subbab 15C (24,525 +- 0,007 m), presisi relatif rata-ratanya adalah 0,0065 / 24,525 = 1 / 3.773 (0,026%), jauh melampaui standar survei pita 1 : 1.000. Namun jika pita yang dipakai ternyata mulur 5 cm sepanjang 25 m, seluruh angka harus dikoreksi +0,05 m menjadi 24,575 +- 0,007 m agar akurat.<br><strong>Latihan Mandiri:</strong> Pengukuran panjang meja dengan penggaris rusak (angka 0 sampai 1 cm terpotong) dilakukan 5 kali menghasilkan: 121,0; 121,1; 121,0; 121,0; 121,1 cm. Apakah pengukuran ini presisi? Apakah akurat? <em>Kunci:</em> Sangat presisi (sebarannya sangat rapat, s sekitar 0,05 cm), tetapi tidak akurat karena seluruh bacaan lebih besar 1 cm dari panjang asli (120,0 cm).</p>
-<h4>Batas Cakupan</h4><p>Fokus pada evaluasi ketelitian data survei lapangan dasar.</p>
-<h4>Keterkaitan</h4><p>Memvalidasi Subbab 15C sebelum standar penulisan tabel diterapkan pada Subbab 15E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 1 &amp; Bab 2 (Akurasi, Presisi, dan Kalibrasi).</p>
-<h4>Kesalahan umum</h4><p>Menganggap data yang hasilnya sama persis berulang kali pasti benar tanpa memeriksa kalibrasi nol alat ukurnya.</p>
-</details>
-<details>
-<summary><h3>E. Menuliskan catatan lapangan</h3></summary>
-<p><strong>Catatan:</strong> Menyusun format tabel statistik lapangan yang memuat data mentah, penandaan blunder, residu, rata-rata, dan simpangan baku rata-rata secara transparan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mendokumentasikan catatan lapangan lengkap dengan analisis galat ukur yang siap dimasukkan ke dalam laporan survei.</p>
-<h4>Poin bahasan</h4><ul><li>kolom data mentah, status validitas (Valid / Blunder), nilai terkoreksi, residu v_i, dan v_i^2</li><li>penulisan catatan kaki alasan penolakan suatu data blunder</li><li>ringkasan hasil akhir dalam format x_rata +- s_rata dan presisi relatif</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tabel observasi n baris, catatan koreksi alat, dan ringkasan statistik.</p>
-<h4>Rumus &amp; prosedur</h4><p>Setiap penolakan data (blunder) wajib disertai alasan tertulis di kolom keterangan, bukan dihapus tanpa jejak.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Format catatan statistik: Target: Sisi Timur Taman | Alat: Pita Fiberglass 30 m (Koreksi nol: 0,000 m) | Data: 24,52; 24,54; [25,53 - ditolak, salah baca 1 m]; 24,51; 24,53 m | n = 4 | Rata-rata = 24,525 m | s = 0,013 m | s_rata = 0,007 m | Hasil Final: 24,525 +- 0,007 m (Presisi 1 : 3.773).<br><strong>Latihan Mandiri:</strong> Mengapa angka yang ditolak sebagai blunder tetap harus dicoret tipis dengan keterangan dan tidak boleh dihapus total dari buku lapangan? <em>Kunci:</em> Untuk menjaga integritas dan keterlacakan data asli lapangan sehingga pengaudit tahu persis mengapa pengamatan tersebut tidak diikutkan.</p>
-<h4>Batas Cakupan</h4><p>Menyiapkan format pencatatan statistik yang akan dipakai langsung pada kajian kasus lahan sekolah di Bab 16.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 15 dan menjadi standar pengolahan data pada Bab 16 hingga Bab 18. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 &amp; Bab 3 (Recording and Auditing Field Data).</p>
-<h4>Kesalahan umum</h4><p>Memilih dan mencatat hanya angka-angka yang terlihat bagus saja sambil membuang data pengulangan lain tanpa dokumentasi.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 16: Kajian kasus pengukuran lahan sekolah</h2></summary>
-<p><strong>Catatan:</strong> Bab 16 mengintegrasikan seluruh teknik pada bab sebelumnya dalam satu kajian kasus terpadu: memetakan halaman dan bangunan sekolah dari pemasangan patok, pengukuran poligon, perhitungan luas total, hingga kontrol hasil.</p>
-<details>
-<summary><h3>A. Memilih titik patok</h3></summary>
-<p><strong>Catatan:</strong> Melakukan survei pendahuluan (reconnaissance) di area sekolah untuk menetapkan jaringan titik patok utama yang saling terlihat dan aman.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menentukan jumlah dan posisi titik patok poligon utama mengelilingi lahan sekolah dengan garis pandang bebas.</p>
-<h4>Poin bahasan</h4><ul><li>survei pendahuluan mengelilingi batas halaman sekolah untuk mengenali rintangan pohon dan bangunan</li><li>penentuan 5 hingga 6 titik patok poligon utama (P1 sampai P5) yang saling terlihat antar-titik berdekatan</li><li>pemasangan patok sementara (kapur/stiker di aspal atau pasak kayu di tanah) dan sketsa kasar orientasi</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Daftar stasiun patok P1, P2, ..., Pk, deskripsi lokasi tiap patok, dan jarak pandang antar-patok.</p>
-<h4>Rumus &amp; prosedur</h4><p>Syarat titik patok yang baik: (1) titik P_i terlihat jelas dari P_{i-1} dan P_{i+1}, (2) jarak antar-patok relatif seimbang, (3) bebas gangguan besi/listrik jika memakai kompas.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Survei pendahuluan halaman sekolah seluas ~1.500 m^2 menetapkan 5 patok utama: P1 (pojok gerbang depan), P2 (sudut pagar timur), P3 (pojok belakang kantin), P4 (sudut lapangan barat), dan P5 (sisi ruang guru). Seluruh sisi P1-P2, P2-P3, P3-P4, P4-P5, dan P5-P1 bebas penghalang sehingga siap diukur dengan pita dan kompas.<br><strong>Latihan Mandiri:</strong> Jika antara patok P2 dan P3 terhalang tembok gudang sehingga pita tidak bisa ditarik lurus dan kompas tidak bisa membidik langsung, solusi penempatan patok apa yang paling praktis? <em>Kunci:</em> Tambahkan satu patok antara (misalnya P2a) di sudut luar gudang yang terlihat baik dari P2 maupun P3.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada perancangan jaringan patok tingkat sekolah (skala lokal) tanpa titik ikat koordinat geodetik nasional.</p>
-<h4>Keterkaitan</h4><p>Mengawali kajian kasus terpadu sebelum pengukuran jarak dan sudut pada Subbab 16B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 10 (Traverse Reconnaissance).</p>
-<h4>Kesalahan umum</h4><p>Menempatkan patok tepat di jalur lalu lintas padat siswa atau tepat di sebelah tiang besi pagar yang mengganggu jarum kompas.</p>
-</details>
-<details>
-<summary><h3>B. Mengukur sisi</h3></summary>
-<p><strong>Catatan:</strong> Melaksanakan pengukuran jarak seluruh sisi keliling poligon (pergi-pulang), azimut kompas depan-balik, serta diagonal dan offset bangunan utama sekolah.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengumpulkan himpunan data lengkap jarak keliling, azimut, diagonal pembantu, dan posisi gedung sekolah.</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran jarak sisi P1-P2 s.d. P5-P1 pergi dan pulang dengan pita ukur dan tongkat pelurus</li><li>pengukuran azimut depan-balik atau sudut dalam pada setiap patok</li><li>pengukuran dua diagonal (misalnya P1-P3 dan P1-P4) serta offset pojok gedung kelas</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jarak sisi keliling d_i (m), azimut alpha_i (derajat), diagonal P1-P3, P1-P4 (m), dan ukuran offset gedung.</p>
-<h4>Rumus &amp; prosedur</h4><p>Setiap sisi diukur minimal pergi-pulang dengan selisih <= 1 : 1.000, sedangkan azimut depan dan balik harus berselisih 180 +- 2 derajat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Data jarak rata-rata poligon 5 patok halaman sekolah: P1-P2 = 42,00 m (azimut 90 derajat); P2-P3 = 35,00 m (azimut 180 derajat); P3-P4 = 30,00 m (azimut 250 derajat); P4-P5 = 24,00 m (azimut 320 derajat); P5-P1 = 28,20 m (azimut 4,5 derajat). Diagonal lapangan terbuka yang dapat diukur langsung adalah P1-P3 = 54,67 m dan P1-P4 = 38,50 m.<br><strong>Latihan Mandiri:</strong> Jika sisi P1-P2 terukur pergi 42,02 m dan pulang 41,98 m, hitung nilai rata-rata dan presisi relatifnya! <em>Kunci:</em> Rata-rata = 42,00 m, selisih = 0,04 m, presisi relatif = 0,04 / 42,00 = 1 / 1.050 (memenuhi batas 1 : 1.000).</p>
-<h4>Batas Cakupan</h4><p>Membatasi pengukuran pada area datar halaman sekolah; ketinggian gedung jika diperlukan diukur terpisah dengan klinometer.</p>
-<h4>Keterkaitan</h4><p>Menjalankan rencana Subbab 16A dengan metode Bab 8 dan Bab 10 untuk dihitung luasnya pada Subbab 16C. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 4 (Pengukuran Poligon Tertutup).</p>
-<h4>Kesalahan umum</h4><p>Mengukur keliling luar saja tanpa mengukur satu pun diagonal pembantu atau sudut dalam ketika ruang dalam lapangan sebenarnya terbuka.</p>
-</details>
-<details>
-<summary><h3>C. Menghitung luas</h3></summary>
-<p><strong>Catatan:</strong> Menghitung luas total lahan sekolah menggunakan pemecahan tiga segitiga (Rumus Heron) sekaligus membandingkannya dengan metode koordinat poligon.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghitung luas total lahan sekolah dan luas area terbangun vs area terbuka hijau.</p>
-<h4>Poin bahasan</h4><ul><li>pembagian segi lima P1-P2-P3-P4-P5 menjadi tiga segitiga (P1P2P3, P1P3P4, P1P4P5) memakai diagonal P1-P3 dan P1-P4</li><li>penghitungan luas tiap segitiga dengan Rumus Heron</li><li>pengurangan luas bangunan terukur (misalnya ruang kelas dan kantin) untuk memperoleh luas halaman terbuka</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Luas tiap segitiga L_1, L_2, L_3 (m^2), luas total lahan L_lahan (m^2), luas bangunan L_bangunan (m^2), dan luas ruang terbuka L_terbuka.</p>
-<h4>Rumus &amp; prosedur</h4><p>L_lahan = L_1 + L_2 + L_3; L_terbuka = L_lahan - L_bangunan.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dengan data Subbab 16B: Segitiga P1P2P3 (42,00; 35,00; 54,67 m) memiliki s_1 = 65,835 dan L_1 = sqrt(65,835 * 23,835 * 30,835 * 11,165) = 735,00 m^2. Segitiga P1P3P4 (54,67; 30,00; 38,50 m) memiliki s_2 = 61,585 dan L_2 = 557,24 m^2. Segitiga P1P4P5 (38,50; 24,00; 28,20 m) memiliki s_3 = 45,35 dan L_3 = 337,26 m^2. Luas total lahan = 735,00 + 557,24 + 337,26 = 1.629,50 m^2. Jika gedung berukuran 480,00 m^2, maka halaman terbuka seluas 1.149,50 m^2.<br><strong>Latihan Mandiri:</strong> Suatu lahan sekolah berluas total 2.400 m^2 memiliki bangunan kelas seluas 850 m^2 dan lapangan upacara beraspal 620 m^2. Hitung luas area taman/tanah tersisa dan persentasenya terhadap luas total! <em>Kunci:</em> Sisa = 2.400 - 850 - 620 = 930 m^2; persentase = (930 / 2.400) * 100% = 38,75%.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada perhitungan luas total planimetris dan proporsi tutupan lahan sekolah.</p>
-<h4>Keterkaitan</h4><p>Mengolah data Subbab 16B menggunakan metode Bab 12 dan divalidasi pada Subbab 16D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 12 (Case Study Area Computation).</p>
-<h4>Kesalahan umum</h4><p>Lupa memeriksa ketaksamaan segitiga pada tiap potongan segitiga sebelum memasukkan angka ke akar Rumus Heron.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Catatan:</strong> Memvalidasi hasil kajian kasus lahan sekolah dengan menghitung luas alternatif melalui metode koordinat dari data kompas dan membandingkan selisihnya.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengevaluasi keselarasan antara metode segitiga (Heron) dan metode poligon koordinat (Gauss) pada satu kasus nyata.</p>
-<h4>Poin bahasan</h4><ul><li>perhitungan koordinat (x_i, y_i) dari jarak dan azimut serta koreksi penutup Bowditch sederhana</li><li>perhitungan luas dengan rumus determinan koordinat (Shoelace/Gauss)</li><li>perbandingan hasil luas Heron vs koordinat serta cek rasio luas bangunan di atas denah resmi sekolah</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Luas Heron L_Heron (m^2), luas koordinat L_koord (m^2), selisih persen (%), dan kesalahan penutup linier e_L (m).</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika kedua metode independen (Heron dari sisi-diagonal dan Gauss dari jarak-azimut) berselisih <= 2%, maka peta dan luas lahan dinyatakan konsisten dan andal.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Hasil metode segitiga Heron memberi L_Heron = 1.629,50 m^2. Perhitungan koordinat poligon dari jarak-azimut yang telah dikoreksi penutupnya memberi L_koord = 1.638,40 m^2. Selisihnya = |1.629,50 - 1.638,40| / 1.629,50 * 100% = 0,55%. Karena jauh di bawah batas 2%, hasil survei lahan sekolah dinyatakan valid (nilai metode Heron lebih dipercaya karena tidak terpengaruh galat kompas).<br><strong>Latihan Mandiri:</strong> Mengapa pada kajian kasus lahan sekolah, hasil luas dari pengukuran sisi-diagonal (Heron) biasanya lebih teliti daripada hasil luas dari bacaan kompas tangan? <em>Kunci:</em> Karena pita ukur baja/fiberglass memiliki presisi sekitar 1 : 1.000, sedangkan kompas tangan memiliki resolusi hanya 1-2 derajat dan rentan gangguan logam di lingkungan sekolah.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada kontrol silang internal antar-dua metode survei sederhana.</p>
-<h4>Keterkaitan</h4><p>Memverifikasi hasil Subbab 16C sebelum dilakukan praktik latihan mandiri di Subbab 16E. Sumber: POLIMDO (2020), Modul Lab Ukur Tanah 2 (Koreksi Bowditch dan Kontrol Luas).</p>
-<h4>Kesalahan umum</h4><p>Menganggap hasil kompas yang belum dikoreksi penutup poligonnya sebagai acuan mutlak tanpa memeriksa ketepatan sisi langsung.</p>
-</details>
-<details>
-<summary><h3>E. Latihan mengukur di lapangan</h3></summary>
-<p><strong>Catatan:</strong> Melaksanakan simulasi mini pengukuran satu blok bangunan sekolah (misalnya kantin atau taman kelas) secara berkelompok dan membandingkan hasilnya dengan ukuran denah arsitek.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mempraktikkan alur survei kajian kasus dari patok hingga hitung luas secara mandiri dalam satu sesi praktik.</p>
-<h4>Poin bahasan</h4><ul><li>pembagian tugas tim: pemegang pita depan/belakang, pembidik kompas/sudut, dan pencatat data</li><li>pengukuran lengkap satu zona sekolah berbatas jelas (minimal 4 sisi dan 1 diagonal)</li><li>penghitungan luas, persentase kesalahan penutup, dan perbandingan terhadap data ukuran bangunan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Waktu survei, jumlah patok, data jarak-sudut, luas hitung, dan evaluasi kerja tim.</p>
-<h4>Rumus &amp; prosedur</h4><p>Setiap kelompok menyerahkan satu lembar data mentah asli dan satu lembar perhitungan bersih yang ditandatangani seluruh anggota.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tim mengukur blok taman perpustakaan (4 patok): sisi terukur 12,40 m; 8,20 m; 12,35 m; 8,25 m; serta diagonal 14,88 m. Rumus Heron pada dua segitiga memberi luas 50,84 + 50,94 = 101,78 m^2. Dibandingkan dengan peta master sekolah yang mencatat 102,0 m^2, selisihnya hanya 0,22%.<br><strong>Latihan Mandiri:</strong> Jika sebuah blok taman persegi panjang diukur panjangnya 15,0 m dan lebarnya 10,0 m, tetapi diagonalnya terukur 18,50 m (seharusnya sqrt(15^2 + 10^2) = 18,03 m), apa arti geometris dari angka diagonal tersebut? <em>Kunci:</em> Taman tersebut tidak siku-siku sempurna (berbentuk jajar genjang atau segi empat miring), sehingga luasnya tidak boleh dihitung dengan 15 x 10, melainkan dengan Rumus Heron dari dua segitiga.</p>
-<h4>Batas Cakupan</h4><p>Latihan dilaksanakan pada satu blok kecil sekolah sebagai pemanasan menuju laporan formal Bab 17 dan proyek akhir Bab 18.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 16 dan menyiapkan bahan data lapangan nyata untuk disusun menjadi laporan pada Bab 17. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 &amp; Bab 12 (Team Field Practice).</p>
-<h4>Kesalahan umum</h4><p>Menghitung luas blok segi empat langsung dengan panjang x lebar tanpa mengukur diagonal untuk memastikan sudutnya benar-benar 90 derajat.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 17: Penyusunan laporan pengukuran</h2></summary>
-<p><strong>Catatan:</strong> Bab 17 membimbing penyusunan laporan teknis pengukuran lapangan yang sistematis, mencakup pembuatan tabel data standar, gambar sketsa situasi dengan simbol kartografi, perumusan kesimpulan kuantitatif, dan audit kelengkapan.</p>
-<details>
-<summary><h3>A. Menyusun tabel data</h3></summary>
-<p><strong>Catatan:</strong> Mengorganisasikan seluruh data mentah, koreksi, perhitungan koordinat/luas, dan estimasi galat ke dalam tabel survei yang terstruktur dan mudah diaudit.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu merancang dan mengisi tabel data pengukuran lapangan yang memisahkan kolom pengamatan, koreksi, dan hasil hitung.</p>
-<h4>Poin bahasan</h4><ul><li>struktur kolom tabel jarak dan sudut (Dari-Ke, Jarak Pergi, Jarak Pulang, Rata-rata, Azimut Depan/Balik)</li><li>tabel terpisah untuk perhitungan koordinat (delta_x, delta_y, koreksi, X, Y) dan luas segitiga</li><li>penyeragaman satuan (meter, derajat, meter persegi) dan angka di belakang koma (dua desimal untuk meter)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tabel I (Data Lapangan Mentah), Tabel II (Pengolahan Koordinat &amp; Galat), dan Tabel III (Rekapitulasi Luas &amp; Tinggi).</p>
-<h4>Rumus &amp; prosedur</h4><p>Setiap kolom wajib memuat nama besaran dan satuan di header (misalnya 'Jarak Rata-rata (m)'). Jangan menulis satuan berulang di dalam sel angka agar tabel siap diolah di perangkat lunak pengolah angka.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Baris contoh Tabel I untuk sisi P1-P2: Kolom Segmen = P1-P2 | Pergi = 42,02 | Pulang = 41,98 | Rata-rata (m) = 42,00 | Presisi = 1:1050 | Azimut Depan (deg) = 90,0 | Azimut Balik (deg) = 270,5 | Azimut Rata-rata (deg) = 90,25.<br><strong>Latihan Mandiri:</strong> Mengapa angka '42 m' pada survei pita berskala milimeter sebaiknya ditulis '42,00' dalam tabel laporan jika pengukuran lainnya ditulis dua desimal? <em>Kunci:</em> Untuk menjaga konsistensi angka penting dan menunjukkan ketelitian pengukuran hingga sentimeter.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada penyusunan tabel teks/spreadsheet laporan survei; belum mencakup pembuatan grafik GIS digital.</p>
-<h4>Keterkaitan</h4><p>Mengolah data hasil Bab 16 menjadi tabel formal sebelum digambar sketsanya pada Subbab 17B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 (Tabulating Survey Data).</p>
-<h4>Kesalahan umum</h4><p>Menggabungkan data mentah lapangan dan hasil koreksi matematis tanpa memberi keterangan kolom mana yang sudah dikoreksi.</p>
-</details>
-<details>
-<summary><h3>B. Menggambar sketsa lahan</h3></summary>
-<p><strong>Catatan:</strong> Menyajikan gambar sketsa situasi lahan dan peta kerja lengkap dengan komponen kartografi wajib: judul, arah utara, skala batang, legenda, dan tabel koordinat.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu membuat ilustrasi sketsa maupun denah laporan yang informatif dan dapat dibaca mandiri tanpa teks panjang.</p>
-<h4>Poin bahasan</h4><ul><li>penempatan tujuh elemen peta standar: judul, panah Utara, skala angka &amp; skala batang, legenda simbol, grid/batas, sumber data, dan pembuat/tanggal</li><li>penggunaan ketebalan garis berbeda (tebal untuk batas lahan, sedang untuk bangunan, putus-putus untuk garis ukur diagonal)</li><li>pemberian label huruf patok dan angka ukuran sisi langsung di sepanjang garis batas</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Tata letak gambar peta laporan, skala numerik 1 : S, panjang skala batang (cm), dan daftar simbol legenda.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pastikan panjang skala batang di kertas sesuai persis dengan skala numerik (misalnya pada skala 1 : 500, segmen 2 cm di skala batang harus diberi label 10 m).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada gambar denah laporan skala 1 : 500, dibuat skala batang sepanjang 6 cm yang dibagi menjadi 3 ruas masing-masing 2 cm. Label di bawah garis skala batang berturut-turut adalah 0, 10, 20, dan 30 meter. Jika peta diperkecil 50% saat dicetak, pembaca tetap dapat mengukur jarak akurat memakai skala batang yang ikut mengecil.<br><strong>Latihan Mandiri:</strong> Pada peta skala 1 : 250, jika Anda menggambar skala batang sepanjang 8 cm dengan 4 ruas sama panjang, angka label meter apa saja yang harus ditulis pada tiap ujung ruasnya? <em>Kunci:</em> Setiap 2 cm mewakili 2 * 2,5 = 5 m, sehingga label ruasnya adalah 0, 5, 10, 15, dan 20 meter.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada penyajian gambar sketsa dan denah 2D di dalam dokumen laporan cetak/PDF.</p>
-<h4>Keterkaitan</h4><p>Melengkapi tabel data Subbab 17A dan menjadi bahan rujukan kesimpulan pada Subbab 17C. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 6 (Kelengkapan Kartografi Peta Situasi).</p>
-<h4>Kesalahan umum</h4><p>Menggambar sketsa lahan tanpa arah panah Utara dan tanpa legenda simbol sehingga pembaca tidak tahu mana bangunan dan mana taman.</p>
-</details>
-<details>
-<summary><h3>C. Menulis kesimpulan</h3></summary>
-<p><strong>Catatan:</strong> Merumuskan kesimpulan laporan pengukuran yang ringkas, objektif, berbasis angka hasil ukur, serta mencantumkan batas ketidakpastian dan rekomendasi teknis.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menulis kesimpulan survei yang menjawab tujuan pengukuran dengan angka pasti dan pernyataan tingkat ketelitian.</p>
-<h4>Poin bahasan</h4><ul><li>struktur kesimpulan kuantitatif: hasil utama (luas/tinggi/jarak), rentang galat/presisi, dan perbandingan metode</li><li>ringkasan kendala lapangan yang memengaruhi pembacaan (cuaca, angin, rintangan logam)</li><li>rekomendasi tindak lanjut (misalnya batas aman pemanfaatan lahan atau perlunya patok permanen)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Nilai hasil utama (m^2 atau m), tingkat ketidakpastian (+- atau %), dan presisi relatif (1 : N).</p>
-<h4>Rumus &amp; prosedur</h4><p>Setiap pernyataan kesimpulan wajib merujuk pada angka di tabel hasil dan menyebutkan metode yang digunakan (misalnya metode Heron vs koordinat).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Contoh paragraf kesimpulan: 'Berdasarkan pengukuran poligon 5 patok menggunakan pita ukur 30 m dan kompas bidik pada 17 Desember 2026, luas total halaman sekolah adalah 1.629,50 m^2 (metode segitiga Heron) dengan luas area terbuka 1.149,50 m^2. Hasil tersebut tervalidasi oleh metode koordinat kompas sebesar 1.638,40 m^2 (selisih 0,55%) dan presisi jarak rata-rata 1 : 1.050.'<br><strong>Latihan Mandiri:</strong> Bandingkan dua kalimat kesimpulan berikut: (A) 'Lahan sekolah cukup luas dan pengukurannya sudah bagus.' vs (B) 'Luas lahan kebun sekolah terukur 302,56 +- 1,50 m^2 dengan selisih uji diagonal 0,28%.' Mengapa kalimat (B) memenuhi standar laporan ilmiah? <em>Kunci:</em> Karena kalimat (B) menyajikan angka terukur spesifik, batas ketidakpastian, dan bukti uji validasi.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada penulisan kesimpulan laporan survei teknis; penulisan artikel jurnal ilmiah tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Menyintesis Subbab 17A-17B sebelum pemeriksaan kelengkapan pada Subbab 17D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 (Survey Reporting Standards).</p>
-<h4>Kesalahan umum</h4><p>Menulis kesimpulan yang bersifat opini umum tanpa menyertakan angka luas, jarak, atau persentase galat sama sekali.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa kelengkapan</h3></summary>
-<p><strong>Catatan:</strong> Melakukan audit mandiri terhadap draf laporan menggunakan daftar periksa (checklist) kelengkapan struktur, konsistensi angka antar-bagian, dan kejelasan lampiran.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menemukan dan memperbaiki ketidakkonsistenan angka antara tabel, gambar sketsa, dan teks kesimpulan sebelum laporan diserahkan.</p>
-<h4>Poin bahasan</h4><ul><li>daftar periksa struktur laporan: halaman judul, tujuan &amp; alat, metode, tabel data mentah, pengolahan, peta/sketsa, kesimpulan, dan lampiran catatan asli</li><li>uji konsistensi silang: angka di teks kesimpulan harus identik dengan angka di tabel dan label peta</li><li>pemeriksaan satuan dan angka penting di seluruh dokumen</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Daftar periksa kelengkapan (jumlah item terpenuhi / total item) dan catatan ketidakkonsistenan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Lakukan pemeriksaan berpasangan (peer check): minta rekan membaca kesimpulan lalu mencocokkannya dengan tabel data mentah dan skala peta.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada uji kelengkapan draf laporan: (1) Halaman judul &amp; tanggal ada; (2) Daftar alat lengkap dengan ketelitiannya; (3) Tabel data mentah terlampir; (4) Ditemukan ketidakkonsistenan pada peta tertulis skala 1:500 tetapi skala batang 2 cm diberi label 5 m (seharusnya 10 m). Kesalahan skala batang diperbaiki sebelum pencetakan final.<br><strong>Latihan Mandiri:</strong> Jika di Tabel Rekapitulasi tertulis luas lahan 1.629,50 m^2, tetapi di teks kesimpulan tertulis 1.629,05 m^2, jenis kesalahan apa itu dan bagaimana cara mencegahnya? <em>Kunci:</em> Kesalahan transkripsi angka (transposition error); dicegah dengan membacakan angka antar-bagian secara berpasangan saat audit akhir.</p>
-<h4>Batas Cakupan</h4><p>Terbatas pada pemeriksaan kelengkapan dan konsistensi internal dokumen laporan.</p>
-<h4>Keterkaitan</h4><p>Memeriksa Subbab 17C-17D sebelum verifikasi ulang terhadap catatan lapangan asli pada Subbab 17E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 6 (Verifikasi Dokumen Peta dan Laporan).</p>
-<h4>Kesalahan umum</h4><p>Menyerahkan laporan langsung setelah selesai mengetik tanpa memeriksa apakah skala gambar cocok dengan angka di tabel.</p>
-</details>
-<details>
-<summary><h3>E. Memeriksa hasil dengan pengukuran ulang</h3></summary>
-<p><strong>Catatan:</strong> Melakukan audit akhir kesesuaian laporan terhadap catatan lapangan asli dan melaksanakan uji petik satu pengukuran lapangan jika ditemukan keraguan data.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memastikan tidak ada data lapangan yang salah salin ke laporan serta memverifikasi satu titik krusial di lapangan bila diperlukan.</p>
-<h4>Poin bahasan</h4><ul><li>pencocokan angka-angka pada tabel laporan terhadap buku catatan lapangan mentah (field book)</li><li>penandaan bagian yang meragukan (misalnya selisih azimut lebih dari 2 derajat) untuk uji petik ulang di lapangan</li><li>pengesahan laporan final lengkap dengan tanggal revisi dan tanda tangan tim</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Jumlah baris data terverifikasi, jumlah temuan salah salin, dan hasil uji petik lapangan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Setiap angka di laporan harus dapat ditelusuri balik (traceable) hingga ke baris halaman tertentu di buku catatan lapangan asli.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Audit silang laporan terhadap catatan lapangan menemukan pada sisi P4-P5 tertulis 24,00 m di laporan padahal di catatan lapangan tertulis 24,40 m. Setelah dilakukan uji petik ulang langsung di lapangan antara patok P4 dan P5, terukur 24,38 m. Laporan diperbarui menggunakan 24,39 m (rata-rata catatan asli dan uji petik) dan luas diperbarui otomatis.<br><strong>Latihan Mandiri:</strong> Mengapa buku catatan lapangan mentah wajib dilampirkan atau diarsipkan bersama laporan final, bukan dibuang setelah angka diketik? <em>Kunci:</em> Karena buku catatan lapangan adalah bukti primer pengamatan yang memungkinkan audit ulang jika suatu saat muncul sengketa atau ketidaksesuaian angka.</p>
-<h4>Batas Cakupan</h4><p>Menutup tahap penyusunan laporan tertulis dan menyiapkan proyek puncak terpadu pada Bab 18.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 17 dan menjadi standar pelaporan akhir pada proyek mini Bab 18. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 (Auditing and Archiving Field Notes).</p>
-<h4>Kesalahan umum</h4><p>Membuang atau menimpa catatan lapangan asli setelah mengetik laporan sehingga sumber kesalahan transkripsi tidak bisa dilacak lagi.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 18: Proyek mini peta lapangan sekolah</h2></summary>
-<p><strong>Catatan:</strong> Bab 18 adalah proyek puncak buku ini yang memandu pembaca merancang, mengukur, memverifikasi, menggambar peta berskala lengkap (termasuk tinggi bangunan dan luas), serta mempresentasikan peta lapangan sekolah.</p>
-<details>
-<summary><h3>A. Menentukan batas lahan</h3></summary>
-<p><strong>Catatan:</strong> Menyusun rencana proyek pemetaan lapangan sekolah secara menyeluruh: menetapkan batas wilayah proyek, patok acuan, alat yang dibutuhkan, dan pembagian peran tim.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menyusun proposal kerja singkat proyek pemetaan beserta peta skema batas dan daftar patok proyek.</p>
-<h4>Poin bahasan</h4><ul><li>penentuan batas fisik zona proyek (misalnya seluruh kompleks halaman depan-tengah sekolah)</li><li>penetapan 6 hingga 8 titik patok keliling dan titik bantu pengukuran tinggi bangunan utama</li><li>pembagian peran tim (ketua/pembidik, dua pemegang pita, pemegang tongkat, pencatat) serta jadwal pelaksanaan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Batas zona proyek, jumlah stasiun patok N_patok, daftar instrumen (pita, jalon, klinometer, kompas, selang air), dan target presisi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tetapkan kriteria keberhasilan proyek di awal: presisi jarak pergi-pulang >= 1 : 1.000, salah penutup sudut kompas <= 2 derajat per stasiun, dan galat luas antar-metode <= 2%.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rencana Proyek Tim A: Zona = Halaman Utama &amp; Gedung A-B (~2.000 m^2) | Jumlah Patok = 6 titik keliling + 2 titik bantu tinggi gedung | Alat = Pita 30 m, 4 tongkat ukur, klinometer rakitan, kompas bidik, selang air 10 m | Target waktu = 2 sesi x 90 menit.<br><strong>Latihan Mandiri:</strong> Dalam tim beranggotakan 4 orang, mengapa satu orang sebaiknya ditetapkan khusus sebagai pencatat data dan pengawas buku lapangan tanpa merangkap memegang ujung pita? <em>Kunci:</em> Agar pencatatan tetap bersih, teratur, tidak mudah salah dengar/tulis, dan pencatat bisa mengawasi kelurusan serta kontrol kualitas bacaan rekan lainnya.</p>
-<h4>Batas Cakupan</h4><p>Proyek dibatasi pada lingkungan sekolah yang aman dan dapat diselesaikan dengan instrumen sederhana Bab 1-14.</p>
-<h4>Keterkaitan</h4><p>Mengawali proyek puncak Bab 18 dengan mengacu pada pengalaman kajian kasus Bab 16 sebelum pengambilan data pada Subbab 18B. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 1 &amp; Bab 17 (Planning a Mapping Survey).</p>
-<h4>Kesalahan umum</h4><p>Langsung turun ke lapangan membawa alat tanpa kesepakatan batas wilayah proyek dan pembagian tugas tim.</p>
-</details>
-<details>
-<summary><h3>B. Mengukur dan mencatat</h3></summary>
-<p><strong>Catatan:</strong> Melaksanakan pengambilan data lapangan lengkap di seluruh patok proyek: jarak keliling, azimut, diagonal, offset gedung, serta tinggi bangunan dengan klinometer/bayangan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mengumpulkan seluruh data pengukuran horizontal dan vertikal proyek secara sistematis dalam satu buku catatan lapangan.</p>
-<h4>Poin bahasan</h4><ul><li>pengukuran jarak pergi-pulang seluruh sisi poligon keliling proyek</li><li>pengukuran azimut depan-balik dan diagonal pembagi poligon</li><li>pengukuran offset bangunan/fasilitas (tiang bendera, taman, lapangan) dan tinggi gedung utama memakai klinometer serta uji bayangan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Buku catatan lapangan berisi jarak d_i, azimut alpha_i, diagonal D_j, offset (x, y), serta sudut elevasi alpha_elev untuk tinggi gedung.</p>
-<h4>Rumus &amp; prosedur</h4><p>Catat langsung setiap bacaan ke buku lapangan saat masih di lokasi; lakukan pengukuran ulang seketika bila selisih pergi-pulang melebihi 1 : 1.000 atau azimut balik melenceng lebih dari 2 derajat.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sesi lapangan proyek mencatat: 6 sisi poligon (total keliling 184,60 m), 3 diagonal pembantu (P1-P3 = 52,10 m; P1-P4 = 61,40 m; P1-P5 = 39,80 m), 12 titik offset sudut bangunan, serta tinggi Gedung Utama dari dua jarak berdiri klinometer menghasilkan 9,42 m dan 9,38 m (rata-rata 9,40 m).<br><strong>Latihan Mandiri:</strong> Saat mengukur tinggi tiang bendera di tengah proyek menggunakan klinometer dari jarak 15 m, sudut elevasi terbaca 34 derajat (tan 34 = 0,6745) dan tinggi mata pengamat 1,55 m. Berapa tinggi tiang bendera yang dicatat pada data proyek? <em>Kunci:</em> H = 15 * 0,6745 + 1,55 = 10,12 + 1,55 = 11,67 m.</p>
-<h4>Batas Cakupan</h4><p>Pengambilan data lapangan dilakukan dalam kondisi cuaca cerah dan aman dari lalu lintas kendaraan.</p>
-<h4>Keterkaitan</h4><p>Melaksanakan rencana Subbab 18A dan menyerahkan buku data mentah untuk diolah pada Subbab 18C. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 &amp; Basuki (2018), Ilmu Ukur Tanah, Bab 4.</p>
-<h4>Kesalahan umum</h4><p>Menulis data di kertas sobekan terpisah atau mengandalkan ingatan hingga kembali ke kelas.</p>
-</details>
-<details>
-<summary><h3>C. Mengolah dan memverifikasi data ukur</h3></summary>
-<p><strong>Catatan:</strong> Mengolah seluruh data mentah proyek menjadi tabel bersih, menghitung koordinat terkoreksi, menghitung luas total dan luas fasilitas, serta memeriksa galat ukur.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memverifikasi kelayakan matematis seluruh data proyek sebelum proses penggambaran peta dimulai.</p>
-<h4>Poin bahasan</h4><ul><li>penyaringan blunder dan penghitungan nilai rata-rata beserta kesalahan baku data berulang</li><li>penghitungan luas total lahan proyek dengan Rumus Heron (dari diagonal) dan metode koordinat (Gauss)</li><li>verifikasi salah penutup linier poligon dan pengecekan konsistensi diagonal bangunan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Luas Heron L_H (m^2), luas koordinat L_K (m^2), kesalahan penutup e_L (m), presisi relatif, dan tinggi objek terverifikasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pastikan selisih antara L_H dan L_K berada di bawah 2% dan seluruh segitiga pembentuk memenuhi ketaksamaan segitiga sebelum menggambar peta.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengolahan 4 segitiga (dari 6 patok, n - 2 = 4 segitiga) menghasilkan L_H = 2.045,80 m^2. Perhitungan koordinat poligon setelah koreksi penutup Bowditch memberi kesalahan penutup linier e_L = 1,45 m (presisi relatif 1,45 / 184,60 = 1 : 127 untuk kompas) dan luas L_K = 2.024,10 m^2. Beda luas kedua metode = 1,06% (valid, lolos batas <= 2%).<br><strong>Latihan Mandiri:</strong> Dari 6 patok keliling poligon proyek, berapa jumlah segitiga pembentuk dan berapa jumlah diagonal yang diperlukan untuk menghitung luas total dengan Rumus Heron? <em>Kunci:</em> Jumlah segitiga = 6 - 2 = 4 segitiga; jumlah diagonal = 6 - 3 = 3 diagonal.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada pengolahan angka dan audit kualitas data sebelum masuk ke tahap visualisasi kartografi.</p>
-<h4>Keterkaitan</h4><p>Memproses data Subbab 18B menggunakan teknik Bab 12 dan Bab 15 untuk digambar pada Subbab 18D. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 10 &amp; Bab 12 (Data Reduction and Area Verification).</p>
-<h4>Kesalahan umum</h4><p>Langsung menggambar peta di kertas dari data mentah yang belum diperiksa kesalahan penutup poligonnya.</p>
-</details>
-<details>
-<summary><h3>D. Menggambar peta berskala</h3></summary>
-<p><strong>Catatan:</strong> Menggambar peta situasi lapangan sekolah secara penuh di atas kertas A3 dengan skala optimal, detail bangunan, legenda, skala batang, dan catatan ketinggian objek.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menghasilkan peta lapangan sekolah berskala yang akurat, informatif, dan teruji uji diagonal silang di kertas.</p>
-<h4>Poin bahasan</h4><ul><li>pemilihan skala standar untuk kertas A3 (misalnya 1 : 250 atau 1 : 200)</li><li>pengeplotan kerangka poligon, batas lahan, seluruh gedung, lapangan, pohon utama, serta keterangan tinggi bangunan penting</li><li>uji ketepatan peta di kertas dengan mengukur dua garis diagonal cek (toleransi <= 1 mm)</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Ukuran kertas A3 (42,0 x 29,7 cm), skala peta 1 : S, dan hasil uji ketepatan diagonal peta (mm).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada kertas A3 (ruang gambar efektif ~36 x 24 cm), untuk lahan terpanjang 75 m, skala 1 : 250 menghasilkan gambar 30 cm x lebar proporsional (cukup ideal dan jelas untuk detail bangunan).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lahan proyek berdimensi terpanjang 72 m digambar di kertas A3 dengan skala 1 : 250 menjadi 28,8 cm. Seluruh bangunan kelas, kantin, tiang bendera (H = 11,67 m), dan gedung utama (H = 9,40 m) diberi simbol dan label keterangan. Uji diagonal silang P2-P5 di kertas terukur 23,15 cm (prediksi 57,88 m), dibanding jarak lapangan 58,00 m selisihnya di kertas hanya 0,5 mm (lolos).<br><strong>Latihan Mandiri:</strong> Sebuah lapangan berpanjang 60 m digambar pada kertas A3 dengan skala 1 : 200. Berapa sentimeter panjang gambarnya dan apakah masih menyisakan ruang margin cukup pada kertas A3 lebar 42,0 cm? <em>Kunci:</em> 6.000 / 200 = 30,0 cm; sisa panjang kertas 42,0 - 30,0 = 12,0 cm (sangat cukup untuk margin dan blok legenda).</p>
-<h4>Batas Cakupan</h4><p>Fokus pada produksi peta fisik manual yang rapi di atas kertas gambar standar.</p>
-<h4>Keterkaitan</h4><p>Menerapkan prinsip Bab 11 dan Bab 17 pada data Subbab 18C sebelum tahap presentasi pada Subbab 18E. Sumber: Basuki (2018), Ilmu Ukur Tanah, Bab 6 (Pembuatan Peta Situasi Skala Besar).</p>
-<h4>Kesalahan umum</h4><p>Menggambar bangunan terlalu kecil atau tanpa skala batang sehingga ukuran gedung tidak proporsional terhadap halaman.</p>
-</details>
-<details>
-<summary><h3>E. Memamerkan hasil</h3></summary>
-<p><strong>Catatan:</strong> Mempresentasikan peta lapangan sekolah beserta laporan ringkasnya dalam pameran kelas atau paparan di hadapan guru dan rekan siswa, lengkap dengan tanya jawab teknis.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu menjelaskan metode ukur, perhitungan luas dan tinggi, analisis galat, serta menjawab pertanyaan kritis audiens secara meyakinkan.</p>
-<h4>Poin bahasan</h4><ul><li>penyiapan poster/papan pameran berisi peta A3, foto/sketsa alat rakitan, dan ringkasan angka kunci</li><li>alur presentasi 5 menit: tujuan -> metode &amp; alat -> hasil luas/tinggi -> uji ketelitian &amp; galat</li><li>tanggapan terhadap pertanyaan audiens mengenai cara mengatasi rintangan dan keterbatasan alat sederhana</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Komponen tampilan pameran, ringkasan metrik kunci proyek, dan rubrik penilaian presentasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Cantumkan secara menonjol tiga angka kunci proyek pada papan pameran: Luas Total Lahan, Tinggi Bangunan Tertinggi, dan Tingkat Ketelitian (Presisi Relatif).</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ringkasan papan pameran Proyek Tim A: 'Peta Situasi Kompleks Sekolah Skala 1:250 | Luas Total: 2.045,80 m^2 (20,46 are) | Area Terbuka: 1.380,40 m^2 | Gedung Utama: 9,40 m | Tiang Bendera: 11,67 m | Presisi Jarak: 1 : 1.120 | Selisih Uji Luas: 1,06% | Galat Plot Peta: 0,5 mm.'<br><strong>Latihan Mandiri:</strong> Jika seorang pengunjung pameran bertanya mengapa hasil luas dari Rumus Heron sedikit berbeda (1,06%) dari hasil koordinat kompas, penjelasan ilmiah singkat apa yang tepat disampaikan? <em>Kunci:</em> Karena kompas tangan memiliki ketelitian sudut sekitar 1-2 derajat dan dipengaruhi logam sekitar, sedangkan pengukuran sisi-diagonal pita ukur memiliki ketelitian lebih tinggi (di atas 1 : 1.000).</p>
-<h4>Batas Cakupan</h4><p>Membatasi bahasan pada komunikasi teknis dan penyajian visual hasil proyek kelas.</p>
-<h4>Keterkaitan</h4><p>Menampilkan karya Subbab 18D dan diakhiri refleksi tertulis akhir pada Subbab 18F. Sumber: Susanto dkk. (2021), Matematika untuk SMA/SMK Kelas X, Bab 3 (Presentasi Proyek Lapangan).</p>
-<h4>Kesalahan umum</h4><p>Hanya memajang gambar peta warna-warni tanpa menampilkan data perhitungan galat dan cara memperoleh ukuran objek tak terjangkau.</p>
-</details>
-<details>
-<summary><h3>F. Menuliskan catatan lapangan</h3></summary>
-<p><strong>Catatan:</strong> Menyusun arsip catatan lapangan akhir dan refleksi proyek yang merangkum kendala teknis selama survei, perbandingan akurasi antar-metode, serta saran perbaikan.</p>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu mendokumentasikan arsip akhir proyek mini secara utuh sebagai portofolio keterampilan pengukuran lapangan.</p>
-<h4>Poin bahasan</h4><ul><li>pengarsipan seluruh buku catatan lapangan mentah berurutan berdasarkan tanggal sesi</li><li>tabel perbandingan akurasi antar-metode (klinometer vs bayangan; Heron vs koordinat)</li><li>refleksi kendala teknis lapangan dan rekomendasi alat atau teknik untuk proyek lanjutan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Indeks arsip catatan lapangan, tabel evaluasi metode, dan ringkasan pembelajaran proyek.</p>
-<h4>Rumus &amp; prosedur</h4><p>Arsip catatan proyek ditutup dengan daftar seluruh berkas yang tersimpan: buku lapangan, lembar hitung, tabel statistik galat, laporan tertulis, dan peta A3.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Catatan penutup proyek: 'Seluruh 6 sesi catatan lapangan terarsip rapi. Perbandingan metode menunjukkan deviasi tinggi klinometer vs bayangan sebesar 1,4% dan deviasi luas Heron vs koordinat sebesar 1,06%. Kendala angin kencang saat merentang pita diatasi dengan membagi segmen setiap 15 m. Proyek dinyatakan tuntas.'<br><strong>Latihan Mandiri:</strong> Sebutkan tiga komponen wajib yang harus ada dalam folder arsip akhir proyek pemetaan lapangan sekolah agar pekerjaan ini dapat dilanjutkan atau diaudit ulang tahun depan! <em>Kunci:</em> (1) Buku catatan lapangan data mentah asli beserta sketsa patok, (2) lembar perhitungan luas, koordinat, dan statistik galat, serta (3) peta berskala final lengkap dengan skala batang dan laporan kesimpulan.</p>
-<h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian proyek mini Buku 30 dan menjadi jembatan menuju bidang Logika Matematika maupun aplikasi rekayasa survei.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 18 dan seluruh Buku 30 (Geometri dan Pengukuran Lapangan) serta merangkum keterampilan dari Bab 1 hingga Bab 17. Sumber: Ghilani &amp; Wolf (2022), Elementary Surveying, Bab 2 (Complete Project Archiving).</p>
-<h4>Kesalahan umum</h4><p>Menganggap proyek selesai setelah peta dipajang tanpa mengarsipkan buku catatan mentah dan evaluasi galatnya.</p>
-</details>
+<p><strong>Catatan:</strong> Bab ini memandu pembuatan, kalibrasi, pembacaan berpasangan, dan perhitungan tinggi objek memakai klinometer tangan serta verifikasi dua stasiun.</p>
+  <details>
+  <summary><h3>A. Membuat klinometer sederhana dari busur derajat, sedotan, dan bandul</h3></summary>
+  <p><strong>Catatan:</strong> Membimbing pembuatan klinometer tangan yang akurat dan mudah dikalibrasi menggunakan bahan sederhana yang tersedia di sekolah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merakit klinometer sederhana dengan posisi skala $0^\circ$ yang benar serta mengkalibrasinya pada permukaan datar atau tiang tegak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Komponen utama: busur derajat setengah lingkaran ($0^\circ$–$180^\circ$), sedotan atau tabung bidik lurus yang ditempel di tepi datar busur, benang tipis, dan bandul pemberat.</li>
+    <li>Penempatan titik gantung benang tepat di pusat busur derajat agar benang memotong angka $90^\circ$ saat sedotan bidik mendatar sempurna ($0^\circ$ elevasi).</li>
+    <li>Kalibrasi nol (index error check): bidik satu titik di ketinggian mata sendiri pada dinding berjarak $10\text{ m}$ (atau sejajar permukaan air selang waterpas); pastikan pembacaan tepat $90^\circ$ (sudut elevasi $0^\circ$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut klinometer terbaca ($\beta$) adalah angka pada busur yang ditunjuk benang bandul; sudut elevasi $\theta = |90^\circ - \beta|$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konversi pembacaan busur standar ($0^\circ$–$180^\circ$ dengan $90^\circ$ di bawah): jika sedotan mendatar menunjuk $90^\circ$ dan saat membidik ke atas benang bergeser ke $55^\circ$ (atau $125^\circ$), maka $\theta = |90^\circ - 55^\circ| = 35^\circ$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah klinometer dirakit memakai busur berjari-jari $10\text{ cm}$. Saat diuji membidik tanda setinggi mata ($1{,}55\text{ m}$) di dinding berjarak $10\text{ m}$, benang menunjuk angka $91^\circ$ (bukan $90^\circ$). Artinya alat memiliki galat nol $+1^\circ$ yang harus dikurangkan pada setiap pembacaan berikutnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada klinometer bandul gravitasi sederhana; tidak membahas klinometer optik Abney level atau total station.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan instrumen utama untuk Bab 4, Bab 7, dan Bab 14. (Sumber: Scribd, Trigonometric Building Height Measurement).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap angka yang ditunjuk langsung oleh benang (misalnya $60^\circ$) sebagai sudut elevasi $\theta$, padahal sudut elevasinya adalah komplemennya ($90^\circ - 60^\circ = 30^\circ$).</p>
+  </details>
+  <details>
+  <summary><h3>B. Membaca sudut elevasi dengan dua pengamat (pembidik dan pembaca skala)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan prosedur operasional di lapangan menggunakan dua orang agar posisi benang bandul tidak bergeser saat pengamat menoleh membaca angka.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melaksanakan prosedur bidik-dan-jepit berpasangan untuk membaca sudut elevasi secara konsisten dengan pengulangan 3 kali.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian peran: Pengamat 1 membidik puncak objek lewat lubang sedotan dengan posisi berdiri stabil; Pengamat 2 menunggu benang tenang lalu membaca angka pada busur (atau menjepit benang dengan jari sebelum diturunkan).</li>
+    <li>Pengukuran tinggi mata pengamat ($h_{\text{mata}}$) dari tanah ke pusat lubang mata saat berdiri tegak dengan pita ukur.</li>
+    <li>Pengambilan $3$ kali pembacaan terpisah dan perhitungan nilai rata-rata sudut $\bar{\theta}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tinggi instrumen/mata ($h_{\text{mata}}$) adalah jarak vertikal dari permukaan tanah tempat pengamat berdiri hingga posisi mata/klinometer.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\bar{\theta} = \frac{\theta_1 + \theta_2 + \theta_3}{3}$; jarak mendatar $d$ diukur dari kaki tegak lurus objek ke posisi ujung kaki pengamat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pengamat 1 bertinggi mata $h_{\text{mata}} = 1{,}58\text{ m}$ berdiri di jarak $d = 20{,}0\text{ m}$ dari tiang bendera. Tiga kali pembacaan benang menghasilkan $52^\circ, 53^\circ, 52^\circ$ dari skala $90^\circ$, sehingga sudut elevasinya $38^\circ, 37^\circ, 38^\circ$ dengan rata-rata $\bar{\theta} = 37{,}67^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada kondisi angin tenang (bila berangin, gunakan pelindung karton atau klinometer berbobot lebih berat).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin ketelitian input sudut sebelum menghitung tinggi bangunan pada Subbab 4.C. (Sumber: Scribd, Trigonometric Building Height Measurement).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menolehkan kepala untuk membaca sendiri angka busur sambil masih memegang klinometer, yang otomatis mengubah sudut kemiringan sedotan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghitung tinggi objek dari jarak datar, sudut elevasi, dan tinggi mata</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus trigonometri tangen untuk menghitung tinggi pohon, tiang, atau gedung serta membahas pemilihan jarak berdiri yang optimal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung tinggi total objek memakai rumus $H = h_{\text{mata}} + d \tan\theta$ dan memilih jarak berdiri agar $\theta$ berada di rentang akurat ($30^\circ$–$60^\circ$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembentukan segitiga siku-siku imajiner horizontal dari mata pengamat ke dinding objek ($d$) dan vertikal ke puncak objek ($\Delta h$).</li>
+    <li>Rumus tinggi total: $H = h_{\text{mata}} + d \tan\theta$.</li>
+    <li>Mengapa sudut bidik terbaik adalah $30^\circ \le \theta \le 60^\circ$ (terutama dekat $45^\circ$): pada sudut sangat curam ($> 75^\circ$), galat $1^\circ$ menggelembungkan hasil $\tan\theta$ sangat drastis!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\Delta h = d \tan\theta$ adalah selisih tinggi puncak objek di atas ketinggian mata pengamat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$H = h_{\text{mata}} + d \tan\theta$; pada $\theta \approx 45^\circ$, galat sudut $1^\circ$ ($\approx 0{,}0175\text{ rad}$) memberi galat tinggi sekitar $3{,}5\%$, sedangkan pada $\theta = 80^\circ$ galat $1^\circ$ bisa meleset $> 10\%$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melanjutkan data Subbab 4.B ($h_{\text{mata}} = 1{,}58\text{ m}$, $d = 20{,}0\text{ m}$, $\bar{\theta} = 37{,}67^\circ$, $\tan 37{,}67^\circ \approx 0{,}772$): tinggi di atas mata adalah $\Delta h = 20{,}0 \times 0{,}772 = 15{,}44\text{ m}$, sehingga tinggi total tiang bendera $H = 1{,}58 + 15{,}44 = 17{,}02\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan tanah antara kaki pengamat dan dasar objek mendatar; jika miring, berlaku koreksi beda tinggi Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan trigonometri tangen dengan alat ukur buatan sendiri sebelum masuk ke variasi bayangan di Bab 5. (Sumber: Quora/Surveying Leveling; Scribd).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan tinggi mata pengamat ($h_{\text{mata}}$) ke hasil $d \tan\theta$ atau berdiri terlalu dekat gedung sehingga $\theta > 75^\circ$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa hasil klinometer dari dua jarak berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan metode verifikasi silang dengan mengukur sudut elevasi dari dua posisi jarak yang berbeda ($d_1$ dan $d_2$) pada garis lurus yang sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji konsistensi tinggi objek hasil klinometer dari dua stasiun jarak dan menggunakannya saat dasar gedung tidak bisa didekati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prosedur cek dua jarak: ukur pada $d_1$ (misal $\theta_1 \approx 50^\circ$), mundur $10\text{ m}$ ke $d_2 = d_1 + 10\text{ m}$ (misal $\theta_2 \approx 35^\circ$), lalu bandingkan $H_1$ dan $H_2$.</li>
+    <li>Bonus teknik dua titik (saat kaki gedung terhalang pagar sehingga $d_1$ tak diketahui): cukup ukur jarak mundur $\Delta d = d_2 - d_1$, lalu $\Delta h = \frac{\Delta d}{\cot\theta_2 - \cot\theta_1} = \frac{\Delta d \tan\theta_1 \tan\theta_2}{\tan\theta_1 - \tan\theta_2}$.</li>
+    <li>Kriteria penerimaan: $|H_1 - H_2| / \bar{H} \le 3\%$ untuk klinometer bandul sederhana.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode dua stasiun (two-station trigonometric leveling) membebaskan pengamat dari keharusan menyentuh dasar bangunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$H_1 = h_{\text{mata}} + d_1 \tan\theta_1$, $H_2 = h_{\text{mata}} + d_2 \tan\theta_2$; bila $d_1$ tak diketahui, $\Delta h = \frac{\Delta d \cdot \sin\theta_1 \sin\theta_2}{\sin(\theta_1 - \theta_2)}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengukur menara air dari $d_1 = 15\text{ m}$ memberi $\theta_1 = 51^\circ$ ($H_1 = 1{,}60 + 15 \cdot 1{,}235 = 20{,}12\text{ m}$), lalu mundur $10\text{ m}$ ke $d_2 = 25\text{ m}$ memberi $\theta_2 = 36^\circ$ ($H_2 = 1{,}60 + 25 \cdot 0{,}727 = 19{,}78\text{ m}$). Selisih $0{,}34\text{ m}$ ($1{,}7\%$), rata-rata tinggi $19{,}95\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan kedua stasiun berdiri pada elevasi tanah yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan teknik sudut elevasi ganda yang akan diperluas dengan sudut depresi di Bab 7. (Sumber: USACE Structural Deformation Surveying; Quora).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira membaca sudut dua kali di titik jarak yang sama sudah memeriksa kesalahan jarak $d$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan lapangan mengukur objek bertingkat (tiang, atap, dan puncak pohon)</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan panduan praktikum lapangan terstruktur untuk mengukur objek nyata dengan tantangan garis pandang berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merancang dan menjalankan pengukuran lapangan terhadap objek vertikal dan miring menggunakan klinometer dan pita ukur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Proyek latihan 1: mengukur tiang bendera tegak lurus (dasar dapat disentuh).</li>
+    <li>Proyek latihan 2: mengukur bubungan atap miring gedung sekolah (titik puncak berada di tengah atap, sehingga $d$ harus ditambah setengah lebar gedung!).</li>
+    <li>Pembuatan tabel rekapitulasi lapangan berisi $d, \theta_1, \theta_2, \theta_3, \bar{\theta}, h_{\text{mata}}, H$, dan catatan cek silang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koreksi posisi puncak (offset puncak) adalah tambahan jarak horizontal dari dinding depan menuju pusat atap atau pusat mahkota pohon.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk bubungan atap berjarak horizontal $w/2$ di belakang dinding depan: $d_{\text{total}} = d_{\text{ke dinding}} + \frac{w}{2}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk mengukur tinggi puncak atap limas gedung selebar $12\text{ m}$, pengamat berdiri $18\text{ m}$ di depan dinding ($d_{\text{total}} = 18 + 6 = 24\text{ m}$). Dengan $\bar{\theta} = 26{,}6^\circ$ ($	an \approx 0{,}50$) dan $h_{\text{mata}} = 1{,}55\text{ m}$, tinggi puncak atap adalah $1{,}55 + 24(0{,}50) = 13{,}55\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada ketepatan identifikasi titik proyeksi puncak ke tanah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 dan menjadi pembanding langsung terhadap metode bayangan pada Bab 5. (Sumber: Scribd, Trigonometric Building Height Measurement).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur jarak $d$ hanya sampai tembok luar gedung saat membidik puncak bubungan atap yang menjorok ke tengah gedung.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Daftar Pustaka Utama</h2></summary>
-<p><strong>Catatan:</strong> Rujukan buku teks resmi Kemendikbudristek, buku ajar ilmu ukur tanah, dan referensi internasional berikut digunakan untuk memverifikasi definisi, rumus trigonometri, prosedur survei lapangan, analisis galat, serta contoh terhitung pada Bab 1 hingga Bab 18.</p>
-<ul>
-  <li>Susanto, D., Kurniawan, T., Sihombing, S. K., Salim, E., Radjawane, M. M., Salmah, U., &amp; Wardani, A. K. (2021). <em>Matematika untuk SMA/SMK Kelas X</em> (Kurikulum Merdeka, Bab 3: Trigonometri). Jakarta: Pusat Kurikulum dan Perbukuan, Kemendikbudristek. ISBN 978-602-244-526-5. <a href="https://sman20-jkt.sch.id/E-Learning/siswa_merdeka/MATEMATIKA-BS-KLS_X_Rev.pdf">https://sman20-jkt.sch.id/E-Learning/siswa_merdeka/MATEMATIKA-BS-KLS_X_Rev.pdf</a></li>
-  <li>Kemendikbudristek. (2021). <em>Modul Pembelajaran Matematika SMP Kelas IX: Kesebangunan dan Kekongruenan</em>. Jakarta: Direktorat SMP, Kemendikbudristek. <a href="https://repositori.kemendikdasmen.go.id/21416/1/MATEMATIKA_IX_20210203.pdf">https://repositori.kemendikdasmen.go.id/21416/1/MATEMATIKA_IX_20210203.pdf</a></li>
-  <li>Basuki, S. (2018). <em>Ilmu Ukur Tanah</em> (Edisi Revisi). Yogyakarta: Gadjah Mada University Press. ISBN 978-979-420-742-0. <a href="https://deepublishstore.com/produk/buku-ilmu-ukur-tanah/">https://deepublishstore.com/produk/buku-ilmu-ukur-tanah/</a></li>
-  <li>Ghilani, C. D., &amp; Wolf, P. R. (2022). <em>Elementary Surveying: An Introduction to Geomatics</em> (16th ed.). Hoboken, NJ: Pearson. ISBN 978-0-13-745374-0. <a href="https://www.pearson.com/en-us/subject-catalog/p/elementary-surveying-an-introduction-to-geomatics/P200000003148/9780137453740">https://www.pearson.com/en-us/subject-catalog/p/elementary-surveying-an-introduction-to-geomatics/P200000003148/9780137453740</a></li>
-  <li>Abramson, J., dkk. (2021). <em>Algebra and Trigonometry 2e</em> (Bab 7.2 Right Triangle Trigonometry &amp; Bab 10.1-10.2 Law of Sines and Cosines). Houston, TX: OpenStax, Rice University. <a href="https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-2-right-triangle-trigonometry">https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-2-right-triangle-trigonometry</a></li>
-  <li>Politeknik Negeri Manado (POLIMDO). (2020). <em>Modul Laboratorium Ilmu Ukur Tanah 2: Poligon, Sudut Jurusan (Azimut), dan Koordinat</em>. Manado: Jurusan Teknik Sipil POLIMDO. <a href="https://sipil.polimdo.ac.id/wp-content/uploads/2020/07/09.-MODUL-Lab-Ukur-Tanah-2.pdf">https://sipil.polimdo.ac.id/wp-content/uploads/2020/07/09.-MODUL-Lab-Ukur-Tanah-2.pdf</a></li>
-</ul>
+<summary><h2>Bab 5: Mengukur tinggi bangunan dari bayangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengukuran tinggi bangunan lewat bayangan matahari dengan kontrol keserempakan waktu, kalibrasi tongkat tegak, efek penumbra, serta metode cermin datar sebagai pembanding.</p>
+  <details>
+  <summary><h3>A. Mengukur bayangan bangunan dan syarat keserempakan waktu</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan syarat lapangan agar bayangan bangunan dapat dipakai sebagai wakil segitiga siku-siku sinar matahari secara akurat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengukur panjang bayangan bangunan di lapangan dengan mengidentifikasi batas bayangan puncak yang sebenarnya serta mengendalikan faktor waktu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat utama metode bayangan: sudut elevasi matahari berubah sekitar $15^\circ$ per jam ($0{,}25^\circ$ per menit), sehingga pengukuran bayangan gedung dan tongkat acuan harus dilakukan hampir serempak (selisih $< 3$ menit).</li>
+    <li>Identifikasi ujung bayangan puncak: pada gedung berkanopi atau atap miring, pastikan ujung bayangan yang ditandai berasal dari titik puncak tertinggi, lalu tambahkan jarak dari dinding ke proyeksi puncak.</li>
+    <li>Penentuan kondisi tanah datar di sepanjang garis bayangan (bila tanah miring, hasil pengukuran perlu koreksi kemiringan).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bayangan efektif ($b_{\text{gedung}}$) adalah jarak datar dari proyeksi titik puncak gedung di tanah hingga ujung bayangan titik puncak tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika puncak gedung menjorok $w_{\text{dalam}}$ ke dalam dari tepi dinding luar, maka $b_{\text{gedung}} = b_{\text{terukur dari dinding}} + w_{\text{dalam}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pukul 09.15 WIB, bayangan ujung atap gedung terukur $14{,}20\text{ m}$ dari dinding luar, sedangkan bubungan atap berada $3{,}00\text{ m}$ di dalam dinding. Maka panjang bayangan efektifnya $b_{\text{gedung}} = 14{,}20 + 3{,}00 = 17{,}20\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada prosedur pengukuran bayangan lapangan yang terkontrol; konsep kesebangunan bayangan umum dibahas di Buku 27.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 4 dengan metode alternatif non-klinometer saat matahari bersinar terik. (Sumber: Quora/Surveying Leveling; Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur panjang bayangan gedung di pagi hari lalu membandingkannya dengan bayangan tongkat yang diukur 30 menit kemudian.</p>
+  </details>
+  <details>
+  <summary><h3>B. Mendirikan tongkat acuan tegak lurus dan mengukur bayangannya</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara mendirikan tongkat pembanding (yalon) agar benar-benar tegak $90^\circ$ terhadap tanah datar untuk kalibrasi sudut matahari.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mendirikan tongkat acuan secara vertikal menggunakan unting-unting dan mengukur panjang bayangannya secara teliti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan tinggi tongkat acuan ($h_{\text{tongkat}}$): gunakan tongkat $2{,}00\text{ m}$ atau $1{,}50\text{ m}$ yang cukup panjang agar kesalahan baca $\pm 1\text{ cm}$ berdampak kecil secara persentase.</li>
+    <li>Pengecekan ketegakan tongkat dengan unting-unting dari dua arah saling tegak lurus (depan dan samping).</li>
+    <li>Penandaan ujung bayangan tongkat pada lantai datar menggunakan paku atau kapur tipis sebelum diukur dari pangkal tongkat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$h_{\text{tongkat}}$ adalah tinggi vertikal tongkat dari permukaan tanah datar; $b_{\text{tongkat}}$ adalah panjang bayangannya pada saat yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika tongkat sepanjang $L$ berdiri miring $\delta$ menjauhi matahari, bayangannya memanjang menjadi $L(\cos\delta \cot\alpha + \sin\delta)$, menimbulkan galat signifikan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tongkat yalon sepanjang $h_{\text{tongkat}} = 2{,}00\text{ m}$ ditegakkan memakai unting-unting di pelataran beton datar dekat gedung pada pukul 09.16 WIB. Bayangannya ditandai kapur dan diukur tepat $b_{\text{tongkat}} = 1{,}60\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membutuhkan permukaan datar kecil ($2\text{ m} \times 2\text{ m}$) untuk mendirikan tongkat acuan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan rasio kalibrasi sinar matahari $\frac{h_{\text{tongkat}}}{b_{\text{tongkat}}}$ yang dipakai di Subbab 5.C. (Sumber: KIIT Polytechnic, Land Survey I).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memegang tongkat hanya dengan perkiraan mata tanpa unting-unting atau meletakkan pangkal tongkat di atas rumput yang tidak rata.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghitung tinggi bangunan dari perbandingan bayangan dan sudut matahari</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan dan menghitung tinggi bangunan melalui proporsi kesebangunan maupun sudut elevasi matahari $\alpha$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung tinggi bangunan $H$ dan menentukan sudut elevasi matahari $\alpha$ dari pasangan data bayangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan kesebangunan langsung: $\frac{H}{b_{\text{gedung}}} = \frac{h_{\text{tongkat}}}{b_{\text{tongkat}}} \implies H = b_{\text{gedung}} \cdot \frac{h_{\text{tongkat}}}{b_{\text{tongkat}}}$.</li>
+    <li>Tafsiran trigonometri: rasio $\frac{h_{\text{tongkat}}}{b_{\text{tongkat}}} = \tan\alpha$, dengan $\alpha$ sudut elevasi matahari saat pengukuran.</li>
+    <li>Pemilihan jam pengukuran ideal: antara pukul 08.30–10.30 atau 14.30–16.30 saat panjang bayangan sebanding dengan tinggi benda ($0{,}5 \le \tan\alpha \le 2{,}0$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\tan\alpha = \frac{h_{\text{tongkat}}}{b_{\text{tongkat}}}$ adalah tangen sudut elevasi sinar matahari serempak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$H = h_{\text{tongkat}} \cdot \frac{b_{\text{gedung}}}{b_{\text{tongkat}}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menggunakan data Subbab 5.A dan 5.B ($b_{\text{gedung}} = 17{,}20\text{ m}$, $h_{\text{tongkat}} = 2{,}00\text{ m}$, $b_{\text{tongkat}} = 1{,}60\text{ m}$): rasio $\tan\alpha = \frac{2{,}00}{1{,}60} = 1{,}25$ ($\alpha \approx 51{,}3^\circ$), sehingga tinggi puncak gedung $H = 17{,}20 \times 1{,}25 = 21{,}50\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan sinar matahari sejajar dan tanah di area gedung serta tongkat sebidang datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan prinsip sinar sejajar dengan praktik pengukuran tinggi lapangan. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur bayangan tepat pada tengah hari saat $\alpha \approx 85^\circ$–$90^\circ$, ketika bayangan tongkat hanya beberapa sentimeter sehingga galat relatif melonjak.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa hasil dengan metode cermin datar (ketika cuaca mendung)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan metode cermin datar sebagai pengganti sekaligus pembanding metode bayangan saat langit berawan atau di tempat teduh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengukur tinggi gedung menggunakan cermin datar berdasar hukum pemantulan ($\theta_i = \theta_r$) dan membandingkannya dengan hasil bayangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Meletakkan cermin datar kecil secara mendatar (dicek dengan waterpas kecil) di tanah berjarak $d_{\text{cermin}}$ dari kaki gedung.</li>
+    <li>Pengamat berjalan mundur menjauhi cermin sejauh $d_{\text{pengamat}}$ hingga bayangan puncak gedung tampak tepat di tanda silang tengah cermin.</li>
+    <li>Karena sudut datang sama dengan sudut pantul, kedua segitiga siku-siku sebangun sehingga $H = h_{\text{mata}} \cdot \frac{d_{\text{cermin}}}{d_{\text{pengamat}}}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik bidik cermin adalah tanda silang tipis di tengah cermin datar tempat pengamat melihat pantulan puncak bangunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$H_{\text{cermin}} = h_{\text{mata}} \cdot \frac{d_{\text{cermin}}}{d_{\text{pengamat}}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cermin diletakkan mendatar sejauh $d_{\text{cermin}} = 24{,}00\text{ m}$ dari dinding gedung (ditambah $3{,}00\text{ m}$ jarak ke bubungan menjadi $27{,}00\text{ m}$). Pengamat bertinggi mata $1{,}60\text{ m}$ mundur $d_{\text{pengamat}} = 2{,}00\text{ m}$ hingga melihat puncak atap di tengah cermin. Maka $H = 1{,}60 \times \frac{27{,}00}{2{,}00} = 21{,}60\text{ m}$ (berselisih hanya $0{,}10\text{ m}$ atau $0{,}46\%$ dari metode bayangan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada permukaan tanah datar antara kaki gedung, cermin, dan posisi pengamat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan uji validasi independen antar-metode (bayangan vs cermin vs klinometer). (Sumber: Kemendikbudristek, 2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan cermin di atas tanah miring tanpa meratakannya, yang memiringkan garis normal pemantulan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memeriksa hasil dengan pengukuran ulang dan komparasi tiga metode</h3></summary>
+  <p><strong>Catatan:</strong> Melakukan rekapitulasi dan uji silang antara hasil klinometer (Bab 4), metode bayangan, dan metode cermin datar pada objek yang sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan ketiga hasil pengukuran tinggi bangunan serta mengidentifikasi sumber selisih antar-metode.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan tabel perbandingan tiga metode (Klinometer, Bayangan, Cermin) pada satu gedung yang sama.</li>
+    <li>Penghitungan nilai tengah dan rentang sebaran hasil.</li>
+    <li>Identifikasi penyebab deviasi: kemiringan tanah, kekaburan batas bayangan (penumbra), atau pembulatan sudut klinometer.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efek penumbra adalah kekaburan tepi bayangan akibat ukuran sudut matahari ($\approx 0{,}53^\circ$) yang melebar pada bayangan jauh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada jarak bayangan $20\text{ m}$, lebar daerah penumbra sekitar $20 \times \tan 0{,}53^\circ \approx 18{,}5\text{ cm}$; ambil titik tengah zona transisi terang-gelap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pengukuran menara sekolah menghasilkan: Klinometer $= 21{,}35\text{ m}$, Bayangan $= 21{,}50\text{ m}$, Cermin $= 21{,}60\text{ m}$. Rata-rata gabungan $= 21{,}48\text{ m}$ dengan sebaran maksimum $\pm 0{,}13\text{ m}$ ($0{,}6\%$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 5 dengan validasi silang instrumen sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan metode pemetaan jarak horizontal melintasi rintangan air di Bab 6. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap salah satu metode (misalnya bayangan) pasti $100\%$ lebih akurat daripada metode lain tanpa mengecek kondisi tanah dan penumbra.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 6: Mengukur lebar sungai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara mengukur lebar sungai dari satu sisi tepi melalui metode sudut 45 derajat, segitiga sebangun, koreksi jarak setback tanggul, dan uji simetri dua arah.</p>
+  <details>
+  <summary><h3>A. Memilih titik penanda alami di seberang sungai dan garis dasar sejajar tepi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan persiapan pengukuran lebar sungai dari satu sisi tepi sungai tanpa perlu menyeberang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menetapkan titik target $P$ di tepi seberang sungai dan merentangkan garis dasar $AB$ di tepi pengamat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memilih penanda alami yang tajam dan kontras di tepi seberang tepat di pinggir air (pohon, batu besar, atau tiang dermaga sebagai titik $P$).</li>
+    <li>Menentukan titik pangkal $A$ di tepi pengamat yang berhadapan langsung dengan $P$ sehingga $AP$ tegak lurus arah aliran sungai.</li>
+    <li>Merentangkan garis dasar lurus $AB$ sepanjang tepi pengamat dengan tali $3$-$4$-$5$ agar $\angle PAB = 90^\circ$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lebar sungai ($W = AP$) adalah jarak tegak lurus terdekat dari garis tepi pengamat menuju titik $P$ di tepi seberang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Garis dasar $AB$ dipilih sepanjang $15$–$40\text{ m}$ agar membentuk segitiga siku-siku yang proporsional dengan perkiraan lebar sungai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Di tepi selatan sungai, petugas memilih batu besar di pinggir air seberang sebagai $P$, menancapkan patok $A$ berhadapan dengan $P$, lalu membidik tegak lurus memakai tali $3$-$4$-$5$ ke arah timur untuk memasang patok $B$ sejauh $AB = 30{,}0\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan kedua tepi sungai di lokasi pengukuran relatif sejajar dan datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan langsung prinsip garis dasar (Bab 2) dan tali 3-4-5 (Bab 1) pada rintangan air. (Sumber: VCET Surveying Notes; KIIT Polytechnic).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih pohon di seberang yang berdiri $5\text{ m}$ di belakang garis air sebagai titik $P$, sehingga hasil hitungan melebihi lebar sungai sebenarnya.</p>
+  </details>
+  <details>
+  <summary><h3>B. Membuat segitiga bantu (metode sudut 45 derajat, rasio sebangun, dan metode Napoleon)</h3></summary>
+  <p><strong>Catatan:</strong> Memaparkan tiga metode geometris lapangan untuk mengukur lebar sungai tanpa tabel trigonometri rumit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan metode sudut $45^\circ$, metode segitiga sebangun bertolak belakang, dan metode topi/busur siku-siku (metode Napoleon) untuk menentukan lebar sungai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Metode 1 (Sudut $45^\circ$): berjalan sepanjang garis tegak lurus $AB$ hingga sudut bidik $\angle ABP = 45^\circ$; otomatis lebar sungai $W = AB$!</li>
+    <li>Metode 2 (Segitiga Sebangun): pasang patok $C$ di tengah/perbandingan $AB$ ($AC = k \cdot CB$), tarik garis tegak lurus ke belakang dari $B$ hingga titik $D$ segaris dengan $P$ dan $C$, lalu $W = k \cdot BD$.</li>
+    <li>Metode 3 (Pembagian sudut / kompas): ukur sudut $\angle ABP = \theta$ dengan kompas/busur lapangan lalu hitung $W = AB \tan\theta$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode $45^\circ$ memanfaatkan sifat segitiga siku-siku sama kaki ($	an 45^\circ = 1$), sedangkan Metode 2 hanya memerlukan pita ukur dan yalon tanpa busur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Metode 1: $W = AB$; Metode 2: $W = BD \cdot \frac{AC}{CB}$; Metode 3: $W = AB \tan\theta$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menggunakan Metode 2 di sungai bertebing curam: dari $A$ ditarik garis tepi sepanjang $24{,}0\text{ m}$ ke $B$ dengan patok pembagi $C$ di $AC = 18{,}0\text{ m}$ dan $CB = 6{,}0\text{ m}$ ($k = 3$). Dari $B$ ditarik garis tegak lurus $AB$ menjauhi sungai hingga titik $D$ segaris dengan $C$ dan $P$, terukur $BD = 11{,}40\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pilih metode sesuai ruang terbuka di belakang pengamat (jika di belakang sungai ada jalan sempit, gunakan Metode 1 atau Metode 3).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan metode segitiga sebangun Bab 3 pada skenario nyata tepi sungai. (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti di titik $B$ sebelum sudut $\angle ABP$ benar-benar $45^\circ$ atau berjalan di tepi sungai yang melengkung bukan lurus.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghitung lebar sungai termasuk koreksi sempadan tepi air</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan lebar bersih permukaan air dengan memperhitungkan jarak patok $A$ ke bibir air serta kemiringan arah pandang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung lebar sungai bersih dari data lapangan dan mengoreksi posisi patok pengaman yang agak mundur dari bibir tebing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Karena tebing sungai licin atau curam, patok $A$ dan $B$ sering diletakkan mundur sejauh $c$ meter dari garis air.</li>
+    <li>Lebar air bersih diperoleh dengan mengurangkan jarak mundur $c$: $W_{\text{air}} = AP - c$.</li>
+    <li>Jika sudut di $A$ tidak tepat $90^\circ$ (melainkan $\alpha$) dan sudut di $B$ adalah $\beta$, gunakan aturan sinus: $AP = AB \cdot \frac{\sin\beta}{\sin(\alpha + \beta)}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$c$ adalah jarak setback (mundur) garis ukur $AB$ dari tepi air di sisi pengamat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$W_{\text{air}} = W_{\text{hitung}} - c$; untuk sudut umum $(\alpha, \beta)$: $AP = \frac{AB \sin\beta}{\sin(180^\circ - \alpha - \beta)}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari contoh Subbab 6.B ($BD = 11{,}40\text{ m}$, $k = 3$), jarak $AP = 3 \times 11{,}40 = 34{,}20\text{ m}$. Karena patok $A$ dipasang di atas tanggul berjarak $c = 2{,}70\text{ m}$ dari permukaan air tepi selatan, lebar bersih aliran sungai adalah $34{,}20 - 2{,}70 = 31{,}50\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan garis tepi air di seberang sejajar tanggul; bila ada sudut serong besar, gunakan aturan sinus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan peralihan dari segitiga siku-siku ke triangulasi sudut umum pada Bab 9. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengurangkan jarak setback tanggul $c$ sehingga jarak dari tanggul ke seberang diklaim sebagai lebar air sungai.</p>
+  </details>
+  <details>
+  <summary><h3>D. Memeriksa hasil lebar sungai dengan titik bidik dari sisi berlawanan</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan prosedur verifikasi lebar sungai dengan membidik target $P$ yang sama dari arah berlawanan (kiri dan kanan patok $A$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melakukan uji simetri dari sisi kiri dan kanan patok $A$ untuk memverifikasi ketegaklurusan garis $AP$ dan akurasi lebar sungai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji simetri: setelah mengukur ke kanan ($B_1$ di timur $A$), buat garis lurus terus ke kiri ($B_2$ di barat $A$) dengan jarak sama atau berbeda.</li>
+    <li>Hitung ulang $W_2$ dari sisi kiri; jika garis $AP$ benar-benar tegak lurus $B_1AB_2$ dan pembacaan sudut akurat, maka $W_1 \approx W_2$.</li>
+    <li>Analisis mengapa pengukuran ke kiri dan kanan otomatis mendeteksi jika $\angle PAB_1$ ternyata miring (misal $87^\circ$ alih-alih $90^\circ$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan sudut pangkal $\Delta\alpha$ menyebabkan $W_1$ mengecil di satu sisi dan $W_2$ membesar di sisi lain, sehingga rata-rata keduanya saling meniadakan galat orde pertama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$W_{\text{terbaik}} = \frac{W_{\text{kiri}} + W_{\text{kanan}}}{2}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pengukuran sudut $45^\circ$ di sebelah timur patok $A$ menghasilkan jarak $AB_1 = 31{,}8\text{ m}$, sedangkan pengukuran ke sebelah barat patok $A$ menghasilkan $AB_2 = 31{,}2\text{ m}$. Selisih $0{,}6\text{ m}$ menunjukkan sedikit kemiringan pada sudut $90^\circ$ di $A$; nilai terbaiknya $\frac{31{,}8 + 31{,}2}{2} = 31{,}5\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk sungai yang memiliki ruang tepi cukup di kiri dan kanan patok $A$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penerapan langsung konsep rata-rata peniadaan galat sistematis yang dibahas di Bab 15. (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hasil $31{,}8\text{ m}$ dan $31{,}2\text{ m}$ gagal total tanpa menyadari bahwa rata-ratanya mengoreksi kemiringan garis pangkal.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menuliskan catatan lapangan dan peta sketsa lintasan sungai</h3></summary>
+  <p><strong>Catatan:</strong> Melatih dokumentasi khusus pengukuran lebar sungai lengkap dengan arah aliran, posisi tanggul, dan tabel cek silang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun halaman buku ukur untuk survei lebar sungai yang siap digunakan dalam peta topografi lokal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menggambar sketsa sungai dengan tanda panah arah aliran air, garis tanggul, posisi titik target $P$ di seberang, dan patok $A, B_1, B_2$.</li>
+    <li>Mencatat nilai setback $c$, hasil pengukuran kiri dan kanan, serta lebar bersih sungai.</li>
+    <li>Menambahkan catatan kondisi lapangan (kecepatan arus, jarak pandang, dan tinggi tebing).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panah aliran sungai dan arah utara pada sketsa membedakan tepi hulu, hilir, kiri, dan kanan sungai secara konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kelengkapan catatan: Data Mentah ($AB, BC, BD, c$) $\to$ Perhitungan $W_1, W_2$ $\to$ Rata-rata $W_{\text{bersih}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Catatan Lapangan #06 (Sungai Ciliwung Segmen Sekolah): Target $P$ batu besar di tepi utara; setback tanggul $c = 2{,}70\text{ m}$. Uji timur (segitiga sebangun $k=3$): $BD=11{,}40\text{ m} \implies W_1 = 31{,}50\text{ m}$. Uji barat (sudut $45^\circ$): $AB_2 = 34{,}10\text{ m} \implies W_2 = 31{,}40\text{ m}$. Kesimpulan lebar air $= 31{,}45\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pada satu titik penampang sungai; pemetaan alur sungai berliku dibahas dengan metode offset di Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 dan mempersiapkan pembahasan sudut pandang vertikal (elevasi dan depresi) di Bab 7. (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menandai arah aliran air dan posisi patok terhadap bibir air pada sketsa lapangan.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 7: Sudut elevasi dan depresi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggabungkan pengukuran sudut pandang ke atas (elevasi) dan ke bawah (depresi) dari tempat tinggi untuk menentukan jarak mendatar, tinggi gedung seberang, serta beda elevasi dua bangunan.</p>
+  <details>
+  <summary><h3>A. Sudut elevasi (arah pandang ke atas) dan garis horizontal mata</h3></summary>
+  <p><strong>Catatan:</strong> Memperjelas definisi sudut elevasi sebagai sudut yang dibentuk garis pandang ke atas terhadap garis mendatar sejajar tanah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi garis horizontal acuan dan sudut elevasi pada berbagai posisi pengamat di medan datar maupun bertingkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Garis horizontal mata adalah garis datar sejajar permukaan air tenang yang melewati mata pengamat (dapat dicek dengan klinometer di angka $90^\circ$).</li>
+    <li>Sudut elevasi $\alpha > 0^\circ$ diukur naik dari garis horizontal mata menuju objek yang lebih tinggi (puncak menara, bukit, atau balon udara).</li>
+    <li>Relasi sudut pada dua posisi sejajar horizontal: sudut elevasi dari pengamat ke puncak sama dengan sudut depresi dari puncak ke pengamat (sudut dalam berseberangan).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut elevasi ($\alpha$) adalah sudut antara garis horizontal mata dan sinar pandang yang mengarah ke atas ($0^\circ < \alpha < 90^\circ$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika objek berada pada jarak mendatar $d$ dan tinggi relatif $\Delta h$ di atas mata, maka $\tan\alpha = \frac{\Delta h}{d}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Seorang pengamat di lapangan melihat puncak menara seluler dengan sudut elevasi $\alpha = 32^\circ$. Jika ia berdiri di tanah yang $1{,}8\text{ m}$ lebih tinggi daripada fondasi menara dengan tinggi mata $1{,}6\text{ m}$, posisi garis horizontal matanya berada $3{,}4\text{ m}$ di atas fondasi menara.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada geometri vertikal di satu bidang tegak lurus; koreksi lengkung bumi diabaikan untuk jarak $< 1\text{ km}$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam konsep klinometer Bab 4 untuk situasi beda ketinggian lokasi pengamat. (Sumber: USACE Structural Deformation Surveying).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur sudut elevasi terhadap permukaan tanah miring tempat pengamat berdiri, bukan terhadap garis horizontal sejati.</p>
+  </details>
+  <details>
+  <summary><h3>B. Sudut depresi (arah pandang ke bawah) dari gedung, menara, atau tebing</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan sudut depresi ketika pengamat berada di tempat tinggi dan membidik objek di lembah, dasar parit, atau kapal di laut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membaca sudut depresi dengan klinometer dan menghitung jarak mendatar atau kedalaman objek di bawah pengamat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sudut depresi $\beta > 0^\circ$ adalah sudut turun dari garis horizontal mata ke objek di bawahnya.</li>
+    <li>Pembacaan pada klinometer: jika garis mendatar menunjuk $90^\circ$ dan sedotan dimiringkan ke bawah menunjuk $115^\circ$ (atau $65^\circ$), maka sudut depresi $\beta = |115^\circ - 90^\circ| = 25^\circ$.</li>
+    <li>Rumus jarak mendatar ke objek di dasar: $d = \frac{H_{\text{total}}}{\tan\beta} = H_{\text{total}} \cot\beta$, di mana $H_{\text{total}}$ adalah tinggi mata di atas dasar objek.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut depresi ($\beta$) adalah sudut antara garis horizontal mata dan sinar pandang yang mengarah ke bawah ($0^\circ < \beta < 90^\circ$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jarak mendatar $d = \frac{H_{\text{lantai}} + h_{\text{mata}}}{\tan\beta}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari balkon lantai 3 setinggi $10{,}4\text{ m}$ di atas halaman, pengamat bertinggi mata $1{,}6\text{ m}$ ($H_{\text{total}} = 12{,}0\text{ m}$) membidik sebuah patok di halaman dengan sudut depresi $\beta = 30^\circ$. Jarak mendatar patok dari dinding gedung adalah $d = \frac{12{,}0}{\tan 30^\circ} = 12{,}0\sqrt{3} \approx 20{,}78\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Memastikan jarak $d$ diukur mendatar hingga garis vertikal di bawah posisi mata pengamat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pasangan sudut elevasi Subbab 7.A untuk pengamatan dari puncak atau tebing. (Sumber: Kemendikbudristek, 2021).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil sudut antara dinding vertikal gedung dan sinar pandang (sudut komplemen $90^\circ - \beta$) sebagai sudut depresi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghitung jarak mendatar dan tinggi sekaligus dengan kombinasi elevasi dan depresi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan metode pengamatan dua sudut (elevasi ke puncak dan depresi ke kaki objek) dari posisi pengamat di balkon atau bukit seberang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung jarak mendatar $d$ dan tinggi total sebuah bangunan di seberang jurang/jalan memakai sudut elevasi $\alpha$ dan sudut depresi $\beta$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skenario khas: pengamat berdiri di jendela gedung A pada ketinggian $h_0$ yang diketahui di atas tanah datar, lalu membidik puncak gedung B ($\alpha$) dan dasar gedung B ($\beta$).</li>
+    <li>Langkah 1 (Cari jarak antar-gedung): dari sudut depresi ke dasar gedung B, $d = \frac{h_0}{\tan\beta}$.</li>
+    <li>Langkah 2 (Cari tinggi gedung B): bagian bawah gedung setinggi $h_0$ ditambah bagian atas $d \tan\alpha$, sehingga $H_B = h_0\left(1 + \frac{\tan\alpha}{\tan\beta}\right)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode elevasi-depresi dari ketinggian acuan $h_0$ membagi tinggi target menjadi dua bagian di atas dan di bawah garis horizontal mata.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$d = h_0 \cot\beta$; $H_B = h_0 + d \tan\alpha = h_0\left(1 + \frac{\tan\alpha}{\tan\beta}\right)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari jendela laboratorium lantai 2 (tinggi mata $h_0 = 6{,}0\text{ m}$ di atas tanah datar), pengamat membidik kaki menara seberang jalan dengan sudut depresi $\beta = 20^\circ$ dan puncaknya dengan sudut elevasi $\alpha = 40^\circ$. Jarak mendatar menara $d = \frac{6{,}0}{\tan 20^\circ} \approx 16{,}48\text{ m}$, sehingga tinggi total menara $H = 6{,}0 + 16{,}48 \cdot \tan 40^\circ \approx 6{,}0 + 13{,}83 = 19{,}83\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan dasar kedua bangunan berada pada elevasi yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan cara efisien mengukur tinggi gedung di seberang jalan ramai tanpa pernah menyeberangi jalan. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan $h_0$ dengan $\tan\alpha$ langsung tanpa menghitung jarak mendatar $d$ terlebih dahulu.</p>
+  </details>
+  <details>
+  <summary><h3>D. Contoh terapan: menara pantau, puncak gunung, dan dua objek segaris</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan kasus klasik dua objek di dasar lembah (misal dua patok atau dua perahu) yang dibidik dengan dua sudut depresi berbeda dari puncak menara.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung jarak antardua titik di lapangan datar dari satu stasiun pengamatan tinggi menggunakan selisih kotangen sudut depresi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dari puncak menara setinggi $H$, dua titik segaris $A$ dan $B$ di tanah memiliki sudut depresi $\beta_A > \beta_B$ ($A$ lebih dekat dari $B$).</li>
+    <li>Jarak masing-masing ke kaki menara: $d_A = H \cot\beta_A$ dan $d_B = H \cot\beta_B$.</li>
+    <li>Jarak antarkedua titik: $AB = d_B - d_A = H(\cot\beta_B - \cot\beta_A)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\beta_A$ adalah sudut depresi objek lebih dekat (lebih besar nilainya) dan $\beta_B$ sudut depresi objek lebih jauh (lebih kecil nilainya).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$AB = H(\cot\beta_B - \cot\beta_A) = \frac{H \sin(\beta_A - \beta_B)}{\sin\beta_A \sin\beta_B}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari gardu pandang setinggi $H = 30\text{ m}$ di tepi pantai, pengamat mencatat sudut depresi pelampung pertama $\beta_1 = 45^\circ$ dan pelampung kedua yang segaris di belakangnya $\beta_2 = 30^\circ$. Jarak pelampung pertama $30 \cot 45^\circ = 30{,}0\text{ m}$, kedua $30 \cot 30^\circ \approx 51{,}96\text{ m}$, sehingga jarak antarpelampung adalah $21{,}96\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku jika kedua target berada segaris pada bidang vertikal yang sama dengan menara.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar penghitungan jarak tak terjangkau vertikal yang melengkapi metode horizontal Bab 6. (Sumber: Quora/Great Trigonometrical Survey).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sudut depresi objek yang lebih jauh lebih besar daripada objek yang lebih dekat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan mengukur beda tinggi antara dua gedung dari halaman</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan latihan lapangan terintegrasi menggunakan klinometer untuk menentukan selisih ketinggian dua bangunan atau dua titik pengamatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan beda tinggi puncak dua gedung yang berdiri di elevasi berbeda memakai kombinasi sudut elevasi dan pita ukur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memilih satu titik pengamatan bersama di halaman tengah di antara Gedung A (jarak $d_A$) dan Gedung B (jarak $d_B$).</li>
+    <li>Membidik puncak A ($\alpha_A$) dan puncak B ($\alpha_B$) dari titik mata yang sama ($h_{\text{mata}}$ saling meniadakan dalam selisih!).</li>
+    <li>Menghitung selisih ketinggian kedua puncak: $\Delta H = d_B \tan\alpha_B - d_A \tan\alpha_A$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Beda elevasi puncak adalah selisih ketinggian absolut antara puncak gedung B dan puncak gedung A.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\Delta H = H_B - H_A = d_B \tan\alpha_B - d_A \tan\alpha_A$ (jika kedua jarak diukur dari stasiun yang sama dan elevasi mata konstan).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari satu titik stasiun di lapangan upacara, jarak ke dinding Gedung A adalah $20\text{ m}$ ($\alpha_A = 25^\circ$) dan ke Gedung B adalah $25\text{ m}$ ($\alpha_B = 34^\circ$). Tinggi di atas mata masing-masing $20 \tan 25^\circ \approx 9{,}33\text{ m}$ dan $25 \tan 34^\circ \approx 16{,}86\text{ m}$, sehingga puncak Gedung B lebih tinggi $7{,}53\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup kajian sudut vertikal klinometer sebelum kembali ke teknik pengukuran garis panjang di Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan analisis profil ketinggian dan beda elevasi pada Bab 14. (Sumber: Kemendikdasmen, 2025).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira selisih sudut $\alpha_B - \alpha_A$ dapat langsung dimasukkan ke $d \tan(\alpha_B - \alpha_A)$ untuk mencari selisih tinggi.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 8: Pengukuran dengan pita dan tongkat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan teknik lapangan survei rantai untuk lintasan panjang, meliputi pengendalian lendutan pita, pelurusan tiga yalon, metode bertangga di lereng, pencatatan chainage-offset, dan garis cek.</p>
+  <details>
+  <summary><h3>A. Merentang pita ukur lurus, menjaga tegangan, dan mengoreksi lengkungan (sag)</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan teknik lapangan merentangkan pita ukur panjang ($20$–$50\text{ m}$) agar tidak melengkung ke samping atau melendut ke bawah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan prosedur perentangan pita ukur yang tegang, rata, dan terkoreksi terhadap lengkungan maupun rintangan pendek.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengendalian tegangan (pull): tarik pita cukup kuat dan konsisten tanpa meregangkan bahan fiberglass secara berlebihan.</li>
+    <li>Pengendalian lendutan (sag): bila pita harus direntangkan di atas parit atau semak tanpa ditopang tanah, lendutan membuat pembacaan lebih panjang daripada jarak lurus sebenarnya; kurangi jarak bentang bebas atau topang di titik tengah.</li>
+    <li>Pengukuran bersegmen (chaining in stages): untuk jarak $> 30\text{ m}$, bagi jalur dengan tusuk ukur (arrows) di setiap kelipatan $20\text{ m}$ atau $30\text{ m}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tusuk ukur (chaining arrows) adalah kawat penanda sepanjang $40\text{ cm}$ yang ditancapkan tepat di ujung setiap bentangan pita untuk menghitung jumlah bentangan tanpa salah hitung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika panjang total diukur dalam $n$ bentangan penuh sepanjang $L_0$ ditambah sisa $r$, maka $D = n L_0 + r$; lendutan melengkung $s$ menambah panjang semu sekitar $\Delta L_{\text{sag}} \approx \frac{8 s^2}{3 L}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pengukuran lintasan lurus sepanjang $74{,}65\text{ m}$ memakai pita $30\text{ m}$ dilakukan dengan 2 bentangan penuh ($2 \times 30 = 60\text{ m}$ ditandai 2 tusuk ukur) ditambah sisa bentangan ketiga $14{,}65\text{ m}$. Jika di bentangan kedua pita sempat melendut $0{,}30\text{ m}$ di tengah pada bentang $30\text{ m}$, galat semunya hanya $\frac{8(0{,}09)}{90} = 0{,}008\text{ m}$ ($8\text{ mm}$), namun jika melendut $1{,}0\text{ m}$, galatnya membesar menjadi $8{,}9\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pengukuran jarak di medan terbuka hingga beberapa ratus meter.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi keterampilan alat Bab 1 menjadi prosedur survei lintasan panjang (chain surveying). (Sumber: KIIT Polytechnic, Land Survey I).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca pita ukur dalam keadaan melengkung mengitari semak atau melendut bebas di udara lalu mencatatnya sebagai jarak lurus.</p>
+  </details>
+  <details>
+  <summary><h3>B. Meluruskan garis panjang memakai tiga tongkat yalon (ranging)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan metode pelurusan mata (ranging by eye) untuk menyisipkan patok-patok antara pada garis lurus yang sangat panjang atau terhalang gundukan kecil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melakukan teknik pelurusan (ranging) langsung maupun tak langsung (reciprocal ranging) menggunakan tongkat yalon.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ranging langsung (antara dua stasiun saling terlihat): Pengamat berdiri $1$–$2\text{ m}$ di belakang yalon $A$, membidik yalon $B$ di kejauhan, lalu memberi aba-aba tangan kepada asisten yang memegang yalon antara $C$ hingga ketiga yalon tampak berimpit menjadi satu garis vertikal.</li>
+    <li>Ranging tak langsung (reciprocal ranging) saat ada gundukan kecil di tengah sehingga $A$ tak terlihat dari $B$: dua pemegang yalon antara $C_1$ dan $C_2$ di puncak gundukan saling meluruskan bergantian terhadap $B$ dan $A$ hingga konvergen ke satu garis lurus.</li>
+    <li>Pengecekan hasil pelurusan dari ujung sebaliknya ($B$ ke $A$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ranging adalah proses menempatkan titik-titik antara agar terletak tepat pada garis lurus penghubung dua stasiun utama $A$ dan $B$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutan aba-aba tangan: telapak digeser kiri/kanan untuk mengarahkan yalon, kedua tangan dirapatkan ke bawah saat ketiganya sudah berimpit sempurna.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk merentangkan garis lurus sepanjang $120\text{ m}$ melintasi gundukan tanah, petugas menempatkan $C_1$ dan $C_2$ di atas gundukan sehingga $C_1$ melihat $C_2$ dan $B$, sedangkan $C_2$ melihat $C_1$ dan $A$. Setelah 3 kali geser bergantian, $A$-$C_1$-$C_2$-$B$ berada pada satu garis lurus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk pelurusan garis datar di permukaan tanah; pelurusan melampaui gedung sudah dibahas di Bab 2.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin jalur pita ukur tidak berbelok-belok (zig-zag) pada survei lapangan luas di Bab 16 dan 18. (Sumber: VCET Surveying Notes; KIIT Polytechnic).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meluruskan yalon dari posisi berdiri terlalu mepet ($< 30\text{ cm}$) di belakang yalon $A$, yang membuat mata sulit memfokuskan ketiganya sekaligus.</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengukur jarak mendatar pada tanah miring dengan teknik bertangga (stepping)</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan cara mendapatkan jarak horizontal sejati (bukan jarak miring tanah) saat mengukur lereng memakai pita ukur dan unting-unting.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melaksanakan pengukuran bertangga (stepping method) dari puncak lereng ke bawah untuk memperoleh jarak mendatar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa peta hanya mencatat jarak mendatar ($d_{\text{datar}}$), bukan jarak miring tanah ($d_{\text{miring}}$): karena $d_{\text{datar}} = d_{\text{miring}} \cos\theta$.</li>
+    <li>Teknik bertangga (stepping): pegang titik nol pita tepat di tanah pada patok atas, rentangkan segmen pendek ($3$–$5\text{ m}$) secara mendatar ke arah bawah lereng, lalu jatuhkan unting-unting dari ujung pita untuk menandai titik patok sementara di tanah.</li>
+    <li>Pengukuran selalu dilakukan dari atas ke bawah lereng karena lebih mudah menahan pita tetap mendatar dan menjatuhkan unting-unting dengan stabil.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jarak horizontal sejati adalah proyeksi ortogonal lintasan ukur ke bidang datar acuan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Penjumlahan segmen mendatar: $D_{\text{datar}} = \sum_{i=1}^n d_i$; jika sudut lereng seragam $\theta$ diukur, alternatifnya $D_{\text{datar}} = D_{\text{miring}} \cos\theta$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah lereng taman panjang permukaannya $25{,}0\text{ m}$. Dengan metode bertangga $5$ segmen mendatar masing-masing $4{,}80\text{ m}$ ($4$ kali) dan $4{,}50\text{ m}$ ($1$ kali), total jarak mendatarnya adalah $4(4{,}80) + 4{,}50 = 23{,}70\text{ m}$ (lebih pendek $1{,}30\text{ m}$ dari jarak permukaan miring).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi panjang segmen bertangga $\le 5\text{ m}$ agar pita tidak melendut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan proyeksi ortogonal (Bab 9) dengan praktik pengukuran tanah miring sebelum analisis lereng penuh di Bab 14. (Sumber: KIIT Polytechnic, Land Survey I).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggelar pita ukur menempel permukaan tanah miring lalu memakainya langsung sebagai panjang peta datar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Contoh lapangan: pengukuran garis dasar lengkap dengan offset tepi jalan</h3></summary>
+  <p><strong>Catatan:</strong> Mempraktikkan pencatatan rantai ukur (chainage) dan jarak offset tegak lurus di sepanjang satu garis lurus utama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengukur posisi fitur tepi jalan atau bangunan di kanan dan kiri garis dasar menggunakan metode chainage dan offset.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konsep chainage (stasioning): jarak kumulatif di sepanjang garis ukur utama dari titik $0{,}00\text{ m}$ (misal $0+00, 0+10, 0+20, 0+35{,}5$).</li>
+    <li>Pengukuran offset tegak lurus ke kanan dan kiri garis ukur utama menuju sudut bangunan, tiang listrik, atau tepi selokan.</li>
+    <li>Penggunaan buku ukur satu-garis atau dua-garis (single/double-line field book) yang dibaca dari bawah ke atas mengikuti arah jalan petugas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Chainage adalah jarak sepanjang garis dasar dari pangkal $A$; offset adalah jarak tegak lurus dari titik chainage tersebut ke detail objek di samping garis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batas akurasi panjang offset siku-siku dengan mata saja dibatasi $\le 15\text{ m}$; untuk offset $> 15\text{ m}$, wajib pakai segitiga $3$-$4$-$5$ atau dua jarak miring (tie).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sepanjang garis dasar $AB = 55{,}5\text{ m}$ di tepi halaman, dicatat offset ke kanan menuju tepi jalan pada chainage $0\text{ m}, 20\text{ m}, 40\text{ m}, 55{,}5\text{ m}$ masing-masing sebesar $2{,}00\text{ m}, 2{,}10\text{ m}, 2{,}20\text{ m}, 2{,}15\text{ m}$, serta offset ke kiri menuju sudut kantin pada chainage $25\text{ m}$ sebesar $6{,}40\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada satu garis dasar lurus; jaringan poligon tertutup dibahas pada Bab 9, 10, dan 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi teknik pemetaan detail pinggiran yang langsung dipakai pada kasus lahan sekolah Bab 16 dan proyek mini Bab 18. (Sumber: VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencatat buku ukur dari atas ke bawah sementara sketsa digambar menghadap maju, sehingga arah kanan dan kiri objek sering tertukar saat digambar di kertas.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memeriksa kelurusan dan mengulang ukur dengan garis ikat (tie line)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsep garis ikat (tie line) dan garis cek (check line) dalam survei rantai untuk membuktikan bahwa seluruh pengukuran dan penggambaran bebas dari kesalahan besar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan garis cek (check line) dan pengukuran dua arah (pergi-pulang) untuk memverifikasi keakuratan garis ukur pita dan tongkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengukuran pergi-pulang: mengukur garis utama dari $A$ ke $B$, lalu mengulang pengukuran dari $B$ ke $A$ untuk membandingkan selisihnya.</li>
+    <li>Penambahan garis cek (check line) dari titik stasiun tengah garis dasar ke salah satu sudut segitiga ukur agar jarak hasil gambar dan hasil ukur langsung dapat dicocokkan.</li>
+    <li>Batas selisih wajar pengukuran pergi-pulang pada pita fiberglass ($\le 1 : 500$ atau sekitar $2\text{ cm}$ tiap $10\text{ m}$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis cek (check line) adalah garis ukur tambahan di dalam segitiga atau poligon yang tidak dibutuhkan untuk menggambar, tetapi wajib ada untuk menguji kebenaran gambar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Toleransi pergi-pulang sederhana: $|D_{\text{pergi}} - D_{\text{pulang}}| \le \frac{D}{500}$ (atau $\le 0{,}2\%$ di medan datar).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pengukuran garis dasar pergi menghasilkan $55{,}52\text{ m}$ dan pengukuran pulang menghasilkan $55{,}46\text{ m}$. Selisihnya $0{,}06\text{ m}$ pada jarak $55{,}5\text{ m}$ ($0{,}11\% < 0{,}2\%$), sehingga dinyatakan lolos dan diambil rata-rata $55{,}49\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 8 sebelum memasuki teknik jaringan segitiga (triangulasi) pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan prosedur pengendalian kesalahan pita ukur dengan analisis galat sistematis di Bab 15. (Sumber: VCET Surveying Notes; KIIT Polytechnic).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pembuatan garis cek sehingga kesalahan baca $10\text{ m}$ (misal $24\text{ m}$ tertulis $14\text{ m}$) baru ketahuan setelah proyek selesai.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Triangulasi sederhana</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode triangulasi sederhana sebagai kerangka dasar pemetaan lahan dengan membagi area survei menjadi rangkaian segitiga terhubung yang kaku secara geometris, memilih garis dasar (baseline) dan segitiga berkondisi baik, menghitung sisi tak terukur dengan aturan sinus, serta memverifikasi penutupan sudut di lapangan.</p>
+  <details>
+  <summary><h3>A. Konsep Jaringan Segitiga Terhubung dan Kekakuan Geometris Segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan alasan segitiga menjadi bangun utama kerangka survei lahan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami mengapa rangkaian segitiga bersifat kaku secara geometris sehingga mampu mengunci bentuk peta lahan secara tunggal tanpa pengukur sudut mahal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat kekakuan segitiga (SSS) dibanding kelenturan segiempat.</li>
+    <li>Konsep kerangka segitiga primer dan sekunder dalam survei rantai.</li>
+    <li>Peran garis cek (check line) untuk memverifikasi ketepatan plot segitiga.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Triangulasi adalah metode pemetaan yang membagi wilayah ukur menjadi jaringan segitiga berdekatan. Garis dasar (<em>baseline</em>) adalah satu sisi acuan utama yang diukur langsung secara teliti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk menentukan segitiga tunggal, cukup diketahui 3 sisi (SSS), 2 sisi dan 1 sudut apit (SAS), atau 1 sisi dan 2 sudut (ASA/AAS). Pada poligon $n$ sisi, jumlah diagonal minimum pengunci bentuk adalah $n - 3$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lahan segiempat $ABCD$ dengan sisi $20\text{ m}, 15\text{ m}, 20\text{ m}, 25\text{ m}$ tidak dapat digambar tunggal sebelum diagonal $AC = 24,5\text{ m}$ diukur. Latihan: Tentukan berapa diagonal minimum agar segilima $ABCDE$ menjadi kaku.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada triangulasi datar skala lokal tanpa koreksi kelengkungan Bumi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan prinsip segitiga sebangun (Bab 3) dan pengukuran pita-tongkat (Bab 8) sebagai dasar peta lapangan (Bab 11). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur keempat sisi segiempat tanpa diagonal lalu memaksa menggambarnya dengan perkiraan sudut.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pemilihan Titik Stasiun, Garis Dasar, dan Syarat Segitiga Berkondisi Baik</h3></summary>
+  <p><strong>Catatan:</strong> Kriteria penempatan patok stasiun dan pengendalian kualitas bentuk segitiga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih garis dasar yang datar serta menyaring segitiga berkondisi baik agar galat posisi tidak membesar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat lokasi dan panjang garis dasar (baseline) pada medan terbuka.</li>
+    <li>Kriteria segitiga berkondisi baik (well-conditioned triangle) pada rentang sudut 30° hingga 120°.</li>
+    <li>Dampak perpotongan tumpul (ill-conditioned) terhadap pergeseran titik stasiun.</li>
+    <li>Syarat intervisibilitas antarstasiun dari titik bidik.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Well-conditioned triangle</em> adalah segitiga yang seluruh sudut dalamnya berada pada rentang $30^\circ \le \theta \le 120^\circ$. <em>Intervisibilitas</em> berarti dua stasiun saling terlihat jelas tanpa halangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih garis dasar sepanjang $1/5$ hingga $1/2$ bentang utama lahan di tanah datar. Ukur garis dasar dua kali (pergi-pulang), lalu periksa sudut stasiun agar tidak ada yang $< 30^\circ$ atau $> 120^\circ$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika $AB = 40\text{ m}$ dan titik $C$ menghasilkan $\angle A = 18^\circ, \angle B = 20^\circ, \angle C = 142^\circ$, segitiga ditolak. Geser $C$ mendekati tengah sehingga $\angle A = 58^\circ, \angle B = 64^\circ, \angle C = 58^\circ$. Latihan: Evaluasi segitiga bersudut $25^\circ, 75^\circ, 80^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pemilihan stasiun visual dengan tongkat bidik tanpa teodolit presisi tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menentukan kualitas data sudut yang akan dipakai pada perhitungan Aturan Sinus (Subbab 9.C). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih garis dasar di tanah miring atau menempatkan stasiun terlalu dekat garis dasar sehingga sudut puncak $> 130^\circ$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghitung Sisi Tak Terukur Menggunakan Aturan Sinus pada Jaringan Berantai</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan panjang sisi segitiga lanjutan dari satu garis dasar dan sudut ukur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menghitung panjang sisi tak terjangkau melalui Aturan Sinus dan memindahkannya ke segitiga berikutnya lewat sisi bersama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan dan penerapan Aturan Sinus pada segitiga survei.</li>
+    <li>Pemilihan sisi bersama (common side) untuk meredam perambatan galat.</li>
+    <li>Perhitungan berantai dari segitiga ke-1 ke segitiga ke-2.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi standar: pada $\triangle ABC$, panjang sisi $a = BC$ berhadapan dengan $\angle A$, $b = AC$ dengan $\angle B$, dan $c = AB$ (garis dasar) dengan $\angle C$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan Sinus: $$\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$$ Jika $\angle A$ dan $\angle B$ diukur, maka $\angle C = 180^\circ - (A + B)$, lalu $a = c \cdot \frac{\sin A}{\sin C}$ dan $b = c \cdot \frac{\sin B}{\sin C}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Garis dasar $c = AB = 50,00\text{ m}$, $\angle A = 62^\circ$, $\angle B = 54^\circ$, maka $\angle C = 64^\circ$. Diperoleh $a = 50 \times \frac{\sin 62^\circ}{\sin 64^\circ} \approx 49,12\text{ m}$ dan $b = 50 \times \frac{\sin 54^\circ}{\sin 64^\circ} \approx 45,00\text{ m}$. Latihan: Hitung sisi jika $c = 30\text{ m}$, $\angle A = 50^\circ, \angle B = 70^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan sudut horizontal datar tanpa koreksi ketinggian stasiun.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan geometri sudut elevasi/jarak (Bab 7) dengan pembuatan kerangka peta (Bab 11). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar memasangkan sisi dengan sinus sudut yang bersebelahan alih-alih sudut di hadapannya.</p>
+  </details>
+  <details>
+  <summary><h3>D. Verifikasi Penutupan Sudut dan Penyesuaian Sudut Sederhana di Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menguji konsistensi jumlah sudut segitiga dan mendistribusikan koreksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengecek kesalahan penutupan sudut terhadap $180^\circ$ serta menyeimbangkan sudut sebelum menghitung sisi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengertian galat penutupan sudut (angular misclosure).</li>
+    <li>Batas toleransi pembacaan sudut untuk alat sederhana.</li>
+    <li>Metode distribusi koreksi merata pada ketiga sudut.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan penutupan sudut $e_\theta = (\angle A + \angle B + \angle C) - 180^\circ$ adalah selisih jumlah ketiga sudut terukur terhadap jumlah teoretis segitiga datar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $|e_\theta|$ berada dalam batas toleransi alat sederhana ($\le 1,5^\circ$), terapkan koreksi $k = -e_\theta / 3$ pada setiap sudut sehingga $\angle A' + \angle B' + \angle C' = 180^\circ$. Jika melebihi toleransi, ukur ulang di lapangan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Terukur $\angle P = 55,5^\circ$, $\angle Q = 67,0^\circ$, $\angle R = 59,0^\circ$ (jumlah $181,5^\circ$, $e_\theta = +1,5^\circ$). Koreksi $-0,5^\circ$ per sudut menghasilkan $55,0^\circ, 66,5^\circ, 58,5^\circ$. Latihan: Koreksi sudut $42,4^\circ, 78,2^\circ, 58,5^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas koreksi merata sederhana, bukan metode kuadrat terkecil geodesi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prasyarat sebelum memasukkan data sudut ke perhitungan Aturan Sinus (Subbab 9.C) dan pencatatan galat (Bab 15). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan jumlah sudut yang melenceng $4^\circ$ lalu langsung menghitung sisi sehingga menghasilkan peta meleset.</p>
+  </details>
+  <details>
+  <summary><h3>E. Praktik Pemetaan Kerangka Segitiga di Halaman Terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Panduan langkah demi langkah survei triangulasi tim di lingkungan sekolah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melaksanakan survei triangulasi lengkap mulai dari pemasangan patok hingga uji validitas garis cek.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemasangan 4 patok membentuk dua segitiga bersekutu.</li>
+    <li>Pengukuran pergi-pulang garis dasar dengan pita ukur.</li>
+    <li>Pengukuran garis cek independen (diagonal kedua) untuk uji kualitas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis cek (<em>check line</em>) adalah garis diagonal atau penghubung independen yang tidak dipakai dalam konstruksi gambar, melainkan khusus untuk menguji ketepatan hasil survei.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Tetapkan patok A, B, C, D ($30^\circ\text{--}120^\circ$). 2) Ukur $AB$ pergi-pulang (selisih $< 2\text{ cm}/20\text{ m}$). 3) Ukur keliling dan diagonal $AC$. 4) Hitung atau gambar $BD$, lalu bandingkan dengan $BD$ ukur langsung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari hitungan $\triangle ABC$ dan $\triangle ACD$ diperoleh $BD_{\text{hitung}} = 28,15\text{ m}$. Pengukuran langsung menghasilkan $BD_{\text{ukur}} = 28,22\text{ m}$ (selisih $7\text{ cm}$ atau $0,25\%$), menandakan survei akurat. Latihan: Rancang sketsa 4 patok di lapangan basket.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Praktik dilakukan pada area terbuka maksimal $50\text{ m} \times 50\text{ m}$ dengan halangan minimal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian inti dari proyek akhir pemetaan halaman sekolah (Bab 16 dan Bab 18). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengukur garis cek sebelum membongkar patok stasiun di lapangan.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 10: Penentuan arah dengan kompas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan kompas bidik untuk menentukan arah garis ukur terhadap meridian, mengonversi sistem azimut dan bearing kuadran, mendeteksi tarikan lokal melalui fore bearing dan back bearing, serta melakukan koreksi poligon tertutup menggunakan aturan Bowditch.</p>
+  <details>
+  <summary><h3>A. Prinsip Kerja Kompas Bidik, Utara Magnetis, dan Deklinasi Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Memahami acuan arah utara dan perbedaan antara utara sejati dan magnetis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami cara kerja jarum kompas serta mampu mengoreksi pembacaan magnetis terhadap deklinasi magnetik setempat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Komponen utama kompas bidik (jarum magnet, skala derajat, celah bidik).</li>
+    <li>Perbedaan Utara Sejati (geografis) dan Utara Magnetis.</li>
+    <li>Konsep deklinasi magnetik timur dan barat serta rumusnya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Utara Sejati adalah arah menuju kutub utara geografis, sedangkan Utara Magnetis adalah arah yang ditunjuk jarum kompas. Deklinasi magnetik ($\delta$) adalah sudut horizontal antara keduanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk deklinasi Timur: $\text{Azimut Sejati} = \text{Azimut Magnetis} + \delta$. Untuk deklinasi Barat: $\text{Azimut Sejati} = \text{Azimut Magnetis} - \delta$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Deklinasi setempat $1,5^\circ$ Timur dan azimut magnetis pagar terbaca $118,0^\circ$, maka azimut sejatinya adalah $118,0^\circ + 1,5^\circ = 119,5^\circ$. Latihan: Hitung azimut sejati jika deklinasi $2^\circ$ Barat dan bacaan kompas $205^\circ$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan nilai deklinasi konstan selama periode survei harian pada satu wilayah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar orientasi arah Utara saat menggambar peta lapangan (Bab 11). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap Utara Magnetis pada kompas selalu identik dengan Utara peta topografi tanpa mengecek deklinasi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Membaca Azimut (Whole Circle Bearing) dan Bearing Kuadran (Reduced Bearing)</h3></summary>
+  <p><strong>Catatan:</strong> Menguasai dua sistem penulisan arah survei dan konversinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca skala azimut $0^\circ\text{--}360^\circ$ dan mengonversinya secara cepat ke format bearing kuadran $0^\circ\text{--}90^\circ$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi Azimut (WCB) yang diukur searah jarum jam dari Utara.</li>
+    <li>Definisi Bearing Kuadran (RB) yang diukur dari Utara atau Selatan ke Timur atau Barat.</li>
+    <li>Tabel konversi WCB ke RB pada empat kuadran.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Azimut ($\alpha$) bernilai $0^\circ \le \alpha < 360^\circ$ dihitung searah jarum jam dari Utara. Bearing Kuadran dinyatakan dalam format $\text{N/S } \beta \text{ E/W}$ dengan $0^\circ \le \beta \le 90^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kuadran I ($0^\circ\text{--}90^\circ$): $\text{N } \alpha \text{ E}$; Kuadran II ($90^\circ\text{--}180^\circ$): $\text{S } (180^\circ - \alpha) \text{ E}$; Kuadran III ($180^\circ\text{--}270^\circ$): $\text{S } (\alpha - 180^\circ) \text{ W}$; Kuadran IV ($270^\circ\text{--}360^\circ$): $\text{N } (360^\circ - \alpha) \text{ W}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Azimut $215^\circ$ berada di Kuadran III, sehingga bearing kuadrannya $\text{S } (215^\circ - 180^\circ) \text{ W} = \text{S } 35^\circ \text{ W}$. Latihan: Konversikan azimut $142^\circ$ dan $318^\circ$ ke bearing kuadran.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada arah horizontal datar tanpa inklinasi magnetik vertikal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai langsung dalam perhitungan proyeksi lintang-bujur poligon (Subbab 10.D). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik huruf arah E/W atau mengukur sudut dari Timur/Barat alih-alih dari Utara/Selatan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Konsep Fore Bearing, Back Bearing, dan Deteksi Tarikan Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi gangguan medan magnet lokal dengan pembidikan dua arah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi kelurusan arah bolak-balik serta mengisolasi stasiun yang terkena tarikan lokal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengertian Fore Bearing (arah maju) dan Back Bearing (arah balik).</li>
+    <li>Aturan selisih teoretis tepat 180° antara FB dan BB.</li>
+    <li>Cara mengidentifikasi stasiun bebas gangguan dan mengoreksi stasiun terdampak.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Fore Bearing</em> (FB) adalah azimut dari titik awal ke titik tujuan ($A \to B$). <em>Back Bearing</em> (BB) adalah azimut sebaliknya ($B \to A$). <em>Local attraction</em> adalah penyimpangan jarum kompas akibat benda logam atau arus listrik lokal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada stasiun bebas gangguan: $\text{BB} = \text{FB} + 180^\circ$ (jika $\text{FB} < 180^\circ$) atau $\text{BB} = \text{FB} - 180^\circ$ (jika $\text{FB} \ge 180^\circ$). Jika $|\text{FB} - \text{BB}| \ne 180^\circ$, cari garis dengan selisih $180^\circ$ sebagai acuan lalu perbaiki arah melalui sudut dalam antar-garis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\text{FB}_{AB} = 72^\circ, \text{BB}_{AB} = 252^\circ$ (selisih $180^\circ$, bersih). Pada $BC$, $\text{FB}_{BC} = 140^\circ$ dan $\text{BB}_{BC} = 324^\circ$. Karena B bersih, $\text{BB}_{BC}$ seharusnya $140^\circ + 180^\circ = 320^\circ$, sehingga stasiun C terkena tarikan lokal $-4^\circ$. Latihan: Jika $\text{FB}_{PQ} = 285^\circ$, tentukan $\text{BB}_{PQ}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penyesuaian jika seluruh stasiun terkena gangguan tanpa satu pun segmen bersih (harus pindah metode sudut dalam penuh).</p>
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan erat dengan pengendalian galat instrumen pada Bab 15. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membidik arah maju (FB) saja untuk menghemat waktu sehingga gangguan logam tidak pernah terdeteksi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Poligon Terbuka vs Poligon Tertutup dan Aturan Bowditch</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung koordinat poligon serta menutup kesalahan linear secara proporsional.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan poligon terbuka dan tertutup serta menerapkan Aturan Bowditch untuk menyeimbangkan galat penutupan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan fungsi poligon terbuka (jalan/saluran) dan poligon tertutup (batas lahan).</li>
+    <li>Perhitungan komponen lintang (ΔN = d cos α) dan bujur (ΔE = d sin α).</li>
+    <li>Distribusi koreksi proporsional panjang sisi memakai Aturan Bowditch.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Komponen lintang $\Delta N_i = d_i \cos\alpha_i$ (positif ke Utara) dan komponen bujur $\Delta E_i = d_i \sin\alpha_i$ (positif ke Timur). Galat penutupan adalah $e_N = \sum \Delta N_i$ dan $e_E = \sum \Delta E_i$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Galat linear $e_L = \sqrt{e_N^2 + e_E^2}$. Menurut Aturan Bowditch, koreksi segmen ke-$i$ sepanjang $d_i$ dari total keliling $D$ adalah:<br>$$K_{N,i} = -e_N \cdot \frac{d_i}{D}, \qquad K_{E,i} = -e_E \cdot \frac{d_i}{D}$$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Poligon keliling $D = 200\text{ m}$ memiliki $e_N = +0,40\text{ m}$ dan $e_E = -0,20\text{ m}$. Untuk segmen $AB = 50\text{ m}$, $K_{N,AB} = -0,40 \times \frac{50}{200} = -0,10\text{ m}$ dan $K_{E,AB} = -(-0,20) \times \frac{50}{200} = +0,05\text{ m}$. Latihan: Hitung $K_N$ jika $e_N = -0,30\text{ m}$, $D = 150\text{ m}$, dan $d = 30\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aturan Bowditch mengasumsikan ketelitian sudut dan jarak seimbang; tidak membahas Metode Transit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghasilkan koordinat bersih $(E, N)$ untuk digambar pada kertas milimeter blok (Bab 11) dan dihitung luasnya (Bab 12). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik tanda negatif saat menerapkan koreksi ($K = -e \cdot d/D$) sehingga galat justru menjadi dua kali lipat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Prosedur Pengukuran Arah Berantai Bebas Gangguan Logam</h3></summary>
+  <p><strong>Catatan:</strong> Standar operasional keselamatan data magnetik saat survei kompas di lapangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan prosedur sterilisasi logam dan stasiun bantu saat membidik di sekitar pagar besi atau bangunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sterilisasi operator dari ponsel, kunci, dan benda feromagnetik.</li>
+    <li>Penentuan jarak aman dari pagar kawat, tiang besi, dan kabel listrik.</li>
+    <li>Teknik stasiun bantu dengan offset tegak lurus jika batas berimpit pagar besi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Stasiun bantu (*auxiliary station*) adalah titik sementara di area bebas logam yang posisinya dihubungkan ke titik batas asli dengan jarak offset tegak lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Jauhkan ponsel/logam minimal $1,5\text{ m}$ dari kompas. 2) Pegang kompas datar dan tunggu jarum stabil. 3) Baca FB & BB di tiap segmen. 4) Jika selisih $\ne 180^\circ$, geser stasiun menjauh dari pagar logam dan catat offsetnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Batas taman tepat di sebelah pagar besi memicu selisih FB–BB sebesar $192^\circ$. Tim menggeser stasiun $3,0\text{ m}$ ke tengah rumput hingga selisih FB–BB kembali $180,5^\circ$, lalu memplot pagar sejajar $3,0\text{ m}$ dari garis ukur. Latihan: Sebutkan 3 benda di saku siswa yang wajib dilepas saat membidik kompas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur berlaku untuk kompas magnetik manual, bukan kompas digital ponsel yang terpengaruh kalibrasi giroskop.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi teknik garis offset siku yang telah dipelajari pada Bab 8. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membidik kompas sambil memegang ponsel di tangan sebelahnya untuk mencatat data.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 11: Skala dan peta lapangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas konversi data ukur lapangan menjadi peta lapangan yang proporsional, meliputi pemilihan skala numerik dan grafis, pengaruh faktor skala terhadap panjang dan luas, teknik plotting koordinat kutub vs Kartesius, kelengkapan kartografis, serta validasi gambar dengan garis cek.</p>
+  <details>
+  <summary><h3>A. Pengertian Skala Numerik, Skala Grafis, dan Pemilihan Skala Kertas</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan skala gambar paling efisien sesuai ukuran lahan dan ukuran kertas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami perbedaan skala numerik dan grafis serta mampu memilih skala standar yang pas pada kertas gambar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi skala numerik (1:N) dan skala grafis (batang).</li>
+    <li>Keunggulan skala grafis saat dokumen diperbesar atau diperkecil.</li>
+    <li>Rumus penentuan penyebut skala minimum berdasarkan ruang efektif kertas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skala peta $1:N$ menyatakan $1$ satuan panjang di peta mewakili $N$ satuan panjang yang sama di lapangan. Skala grafis adalah garis bersegmen yang panjangnya mewakili jarak lapangan tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $N_{\text{min}} = \max\left(\frac{L_{\text{lap}}}{L_{\text{kertas}}}, \frac{W_{\text{lap}}}{W_{\text{kertas}}}\right)$ dalam satuan cm, lalu bulatkan ke atas ke skala standar ($1:100, 1:200, 1:250, 1:500, 1:1000$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lahan $80\text{ m} \times 50\text{ m}$ digambar pada ruang efektif A3 ($35\text{ cm} \times 24\text{ cm}$). Rasio panjang $8000/35 = 228,6$ dan lebar $5000/24 = 208,3$. Dipilih skala standar $1:250$ sehingga ukuran gambar $32\text{ cm} \times 20\text{ cm}$. Latihan: Tentukan skala untuk lahan $120\text{ m} \times 60\text{ m}$ pada ruang $30\text{ cm} \times 20\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada peta rencana (*plan*) skala besar ($1:50$ hingga $1:2500$) tanpa proyeksi peta geografis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan antara pengumpulan data (Bab 8–10) dan penyajian peta proyek (Bab 18). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih skala ganjil seperti $1:230$ yang menyulitkan pembacaan, atau lupa menyisakan margin untuk legenda dan judul.</p>
+  </details>
+  <details>
+  <summary><h3>B. Transformasi Jarak dan Pengaruh Skala terhadap Luas</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kesalahan fatal konversi luas pada peta berskala.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung panjang lapangan dan luas sebenarnya dari gambar peta menggunakan faktor kuadrat skala.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi jarak peta ke jarak lapangan dan sebaliknya.</li>
+    <li>Pembuktian geometris mengapa faktor skala luas adalah N².</li>
+    <li>Latihan soal konversi luas lahan dari cm² di peta ke m² di lapangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada skala $1:N$, setiap dimensi linear (panjang dan lebar) mengecil sebesar faktor $N$, sehingga hasil kali dua dimensi (luas) mengecil sebesar faktor $N^2$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panjang: $d_{\text{lap}} = N \times d_{\text{peta}}$. Luas: $L_{\text{lap}} = N^2 \times L_{\text{peta}}$. Untuk mengonversi $\text{cm}^2$ ke $\text{m}^2$, bagi hasil dengan $10.000$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kolam pada peta berskala $1:500$ berukuran $4\text{ cm} \times 3\text{ cm}$ ($L_{\text{peta}} = 12\text{ cm}^2$). Luas sebenarnya $L_{\text{lap}} = 12 \times 500^2 = 3.000.000\text{ cm}^2 = 300\text{ m}^2$. Latihan: Jika luas taman pada peta $1:200$ adalah $25\text{ cm}^2$, berapa $\text{m}^2$ luas aslinya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada peta bidang datar dengan skala seragam di sumbu X dan Y.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung perhitungan dan pengecekan ulang luas lahan tak beraturan pada Bab 12. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan luas di peta hanya dengan $N$ (bukan $N^2$) sehingga menghasilkan luas ratusan kali lebih kecil dari kenyataan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Teknik Plot Koordinat Kutub dan Kartesius pada Kertas Milimeter Blok</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua teknik penggambaran titik stasiun di atas kertas kerja.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memplot data poligon menggunakan metode koordinat Kartesius pada kertas milimeter blok agar bebas dari akumulasi galat gambar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prosedur plotting metode kutub (busur derajat dan penggaris) dan risikonya.</li>
+    <li>Prosedur plotting metode koordinat Kartesius (X, Y) dari data E dan N.</li>
+    <li>Alasan koordinat Kartesius mencegah perambatan kesalahan antar-stasiun.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode kutub memplot setiap titik dari titik sebelumnya memakai sudut dan jarak. Metode Kartesius memplot setiap titik langsung terhadap sumbu acuan tetap $(0,0)$ menggunakan pasangan koordinat $(E, N)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah koordinat lapangan $(E_k, N_k)$ ke posisi milimeter blok: $X_k = (E_k - E_{\text{min}})/S$ dan $Y_k = (N_k - N_{\text{min}})/S$, dengan $S = N/100$ meter per cm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada skala $1:250$ ($1\text{ cm} = 2,5\text{ m}$), stasiun $A(10,0\text{ m}; 10,0\text{ m})$ dan $B(42,5\text{ m}; 28,0\text{ m})$ diplot pada $(4,0\text{ cm}; 4,0\text{ cm})$ dan $(17,0\text{ cm}; 11,2\text{ cm})$ di milimeter blok. Latihan: Tentukan posisi cm untuk titik $C(25\text{ m}; 35\text{ m})$ pada skala $1:500$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teknik menggambar manual menggunakan pensil keras (2H/HB) dan kertas milimeter blok.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan langsung hasil koordinat bersih Aturan Bowditch dari Subbab 10.D. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar poligon terbuka/tertutup dengan busur derajat berantai sehingga selisih 1° di awal membuat ujung akhir gagal bertemu.</p>
+  </details>
+  <details>
+  <summary><h3>D. Penyusunan Legenda, Arah Utara, Judul, Garis Tepi, dan Grid Referensi</h3></summary>
+  <p><strong>Catatan:</strong> Melengkapi peta lapangan dengan elemen kartografis standar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tata letak peta lapangan yang rapi, terbaca, dan memenuhi kaidah komunikasi teknis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Enam elemen wajib peta lapangan (judul, panah utara, skala ganda, legenda, grid, identitas).</li>
+    <li>Simbol standar untuk patok stasiun, pagar, bangunan, pohon, dan saluran air.</li>
+    <li>Penempatan blok judul (title block) agar tidak menimpa area survei.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Title block</em> adalah kotak informasi di sudut atau tepi peta yang memuat judul, skala numerik dan grafis, arah utara, legenda simbol, nama tim, serta tanggal pengukuran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sisakan garis tepi minimal $1,5\text{ cm}$ di sekeliling kertas. Gambar grid koordinat setiap $5\text{ cm}$ dengan tanda silang tipis, lalu tempatkan panah Utara dan batang skala di area kosong atau blok judul.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Blok judul peta A3 di pojok kanan bawah mencantumkan: <em>Peta Situasi Halaman Belakang Sekolah</em>, Skala $1:250$ + batang skala $0\text{--}10\text{ m}$, simbol segitiga merah (patok), garis biru putus-putus (selokan), dan tanggal survei 17 Desember 2026. Latihan: Buat daftar 5 simbol legenda untuk peta taman sekolah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Standar kartografi dasar tingkat sekolah menengah tanpa aturan simbolisasi GIS lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar penilaian produk visual pada laporan pengukuran (Bab 17) dan proyek akhir (Bab 18). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar peta tanpa panah arah Utara dan tanpa keterangan apakah batas garis merupakan tepi luar tembok atau garis as pagar.</p>
+  </details>
+  <details>
+  <summary><h3>E. Validasi Ketelitian Gambar Peta terhadap Panjang Garis Cek di Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kesesuaian peta jadi terhadap kenyataan di lapangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melakukan audit grafis peta menggunakan pengukuran diagonal independen (garis cek).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cara memilih garis cek pada peta yang sudah digambar.</li>
+    <li>Mengukur jarak di kertas hingga ketelitian 0,5 mm dan mengonversinya.</li>
+    <li>Kriteria lulus validasi peta lapangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Validasi grafis adalah pemeriksaan silang antara jarak terukur di atas kertas peta ($d_{\text{peta}} \times N$) dengan panjang garis cek yang diukur langsung di lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung selisih $|(d_{\text{peta}} \times N) - d_{\text{cek}}|$. Batas toleransi kesalahan plot manual adalah $\pm 0,5\text{ mm}$ di kertas (setara $\pm 12,5\text{ cm}$ pada skala $1:250$, atau $\pm 25\text{ cm}$ pada skala $1:500$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Panjang garis cek $BD_{\text{ukur}} = 37,60\text{ m}$. Pada peta skala $1:250$, jarak $BD$ terbaca $15,05\text{ cm}$, setara $15,05 \times 2,5 = 37,625\text{ m}$. Selisih $2,5\text{ cm}$ ($0,1\text{ mm}$ di kertas) berarti peta valid. Latihan: Pada skala $1:200$, garis cek lapangan $24,00\text{ m}$ terukur $11,7\text{ cm}$ di peta; apakah lolos batas $0,5\text{ mm}$?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Validasi mengecek kesalahan penggambaran dan kesalahan besar survei, bukan memperbaiki galat sistematis pita ukur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tahapan kendali mutu sebelum menghitung luas dan menyusun laporan (Bab 12 dan 17). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap peta sudah benar hanya karena garis poligonnya tampak menutup di kertas tanpa menguji jarak diagonalnya.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 12: Menghitung luas lahan tak beraturan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas strategi menghitung luas lahan berbatas poligonal maupun lengkung menggunakan metode dekomposisi bangun datar, rumus Heron dan trigonometri segitiga, aturan Trapesium, aturan Sepertiga Simpson, metode koordinat (Shoelace Formula), serta perbandingan akurasinya.</p>
+  <details>
+  <summary><h3>A. Strategi Dekomposisi Lahan Tak Beraturan Menjadi Bangun Datar Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Memecah poligon lahan menjadi segitiga dan trapesium yang mudah dihitung.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih strategi pemecahan bidang (diagonal atau garis dasar-offset) yang paling efisien untuk bentuk lahan tertentu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemecahan poligon dengan diagonal menjadi (n - 2) segitiga.</li>
+    <li>Pemecahan dengan satu garis ukur utama dan offset tegak lurus.</li>
+    <li>Pencegahan tumpang tindih atau bagian terlewat saat menjumlahkan luas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dekomposisi luas adalah teknik membagi poligon kompleks menjadi himpunan bagian bangun datar elementer (segitiga, persegi panjang, trapesium siku-siku) yang saling lepas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada metode garis dasar-offset, dua offset berdekatan $h_1, h_2$ yang berjarak $\Delta x$ membentuk trapesium siku-siku seluas $L = \frac{1}{2}(h_1 + h_2)\Delta x$, sedangkan ujung awal/akhir ke garis dasar membentuk segitiga $L = \frac{1}{2} h \cdot \Delta x$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Segilima $ABCDE$ dibagi garis dasar $AD = 40\text{ m}$. Sisi atas memiliki offset $h_B = 12\text{ m}$ (di $x = 10\text{ m}$) dan $h_C = 16\text{ m}$ (di $x = 28\text{ m}$), sedangkan sisi bawah memiliki $h_E = 14\text{ m}$ (di $x = 20\text{ m}$). Total luas $= \frac{1}{2}(10)(12) + \frac{1}{2}(12+16)(18) + \frac{1}{2}(12)(16) + \frac{1}{2}(40)(14) = 60 + 252 + 96 + 280 = 688\text{ m}^2$. Latihan: Hitung luas jika $h_B$ naik menjadi $14\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku eksak untuk batas lahan yang terdiri dari segmen garis lurus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan langsung teknik rantai dan offset dari Bab 8. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mengurangkan atau menjumlahkan kembali luas segitiga yang saling bertumpuk saat menarik diagonal sembarangan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Rumus Heron dan Rumus Trigonometri untuk Segitiga Lahan Tanpa Garis Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas segitiga langsung dari sisi-sisi atau sudut apit hasil ukur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung luas segitiga survei memakai Rumus Heron maupun rumus trigonometri tanpa harus mengukur tinggi segitiga di lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan Rumus Heron saat ketiga panjang sisi (a, b, c) diketahui.</li>
+    <li>Penerapan rumus L = 0,5 a b sin C saat dua sisi dan sudut apit diketahui.</li>
+    <li>Strategi pemilihan rumus berdasarkan data instrumen yang tersedia.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setengah keliling segitiga adalah $s = \frac{a + b + c}{2}$. Sudut apit $C$ adalah sudut yang terbentuk di antara sisi $a$ dan sisi $b$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rumus Heron: $$L = \sqrt{s(s - a)(s - b)(s - c)}$$ Rumus Trigonometri: $$L = \frac{1}{2} a b \sin C$$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Segitiga lapangan memiliki sisi $a = 26\text{ m}, b = 30\text{ m}, c = 28\text{ m}$. Maka $s = (26+30+28)/2 = 42\text{ m}$, dan $L = \sqrt{42(16)(12)(14)} = \sqrt{112.896} = 336\text{ m}^2$. Latihan: Hitung luas segitiga bersisi $13\text{ m}, 14\text{ m}, 15\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk segitiga bidang datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi perhitungan sisi pada segitiga triangulasi Bab 9. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi dua keliling saat menghitung $s$, atau memasukkan panjang sisi yang tidak memenuhi ketaksamaan segitiga ($a + b > c$).</p>
+  </details>
+  <details>
+  <summary><h3>C. Aturan Trapesium untuk Garis Batas Lengkung dengan Interval Offset Seragam</h3></summary>
+  <p><strong>Catatan:</strong> Menghampiri luas area berbatas lengkung dengan deretan trapesium.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan Aturan Trapesium untuk menghitung luas lahan di antara garis ukur lurus dan batas alami yang melengkung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengambilan ordinat/offset tegak lurus pada interval seragam d.</li>
+    <li>Penurunan rumus Aturan Trapesium dari penjumlahan segmen trapesium.</li>
+    <li>Karakteristik galat estimasi pada lengkungan cembung vs cekung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ordinat ($O_1, O_2, \dots, O_n$) adalah panjang offset tegak lurus dari garis dasar menuju batas lengkung yang diukur setiap jarak tetap $d$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan Trapesium (berlaku untuk $n$ ganjil maupun genap): $$L_{\text{Trap}} = \frac{d}{2} \left[ (O_1 + O_n) + 2(O_2 + O_3 + \dots + O_{n-1}) \right]$$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sepanjang $40\text{ m}$ dengan interval $d = 10\text{ m}$ terukur 5 ordinat: $2,0; 3,4; 4,2; 3,6; 1,8\text{ m}$. Maka $L_{\text{Trap}} = \frac{10}{2}[(2,0 + 1,8) + 2(3,4 + 4,2 + 3,6)] = 5[3,8 + 22,4] = 131,0\text{ m}^2$. Latihan: Hitung luas jika $d = 5\text{ m}$ dan ordinatnya $1,0; 2,5; 3,0; 1,5\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan jarak antar-ordinat $d$ seragam; jika tidak seragam, hitung tiap segmen secara terpisah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pembanding langsung bagi Aturan Sepertiga Simpson (Subbab 12.D). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan ordinat pertama dan terakhir dengan faktor 2, atau memakai jumlah panjang garis dasar sebagai pengganti $d$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Aturan Sepertiga Simpson dan Syarat Jumlah Ordinat Ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Meningkatkan akurasi luas batas lengkung memakai hampiran kurva parabolik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami syarat mutlak jumlah ordinat ganjil pada Aturan Simpson serta mampu menangani data berjumlah ordinat genap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konsep hampiran busur parabola melalui tiga titik ordinat berturutan.</li>
+    <li>Syarat wajib jumlah ordinat n ganjil (jumlah interval genap).</li>
+    <li>Teknik hibrida: Simpson untuk (n - 1) ordinat ditambah satu trapesium di ujung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan Sepertiga Simpson menghubungkan setiap pasang interval (3 ordinat berurutan) dengan kurva kuadratik (parabola) untuk meminimalkan kesalahan kelengkungan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk $n$ ganjil: $$L_{\text{Simp}} = \frac{d}{3} \left[ (O_1 + O_n) + 4(O_2 + O_4 + \dots + O_{n-1}) + 2(O_3 + O_5 + \dots + O_{n-2}) \right]$$ Jika $n$ genap, hitung $O_1 \dots O_{n-1}$ dengan Simpson lalu tambah $\frac{d}{2}(O_{n-1} + O_n)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan data pada Subbab 12.C ($n = 5$ ganjil, $d = 10\text{ m}$): $L_{\text{Simp}} = \frac{10}{3}[(2,0 + 1,8) + 4(3,4 + 3,6) + 2(4,2)] = \frac{10}{3}[3,8 + 28,0 + 8,4] = 134,0\text{ m}^2$. Latihan: Hitung luas untuk 5 ordinat ($d = 5\text{ m}$): $1,2; 2,8; 3,6; 2,4; 1,0\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Memerlukan interval $d$ yang benar-benar seragam dan kurva batas yang relatif halus tanpa patah tajam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan untuk menghitung tepi selokan atau jalan melengkung pada kajian kasus Bab 16. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan rumus Simpson pada 4 atau 6 ordinat tanpa memisahkan segmen terakhir sebagai trapesium.</p>
+  </details>
+  <details>
+  <summary><h3>E. Metode Koordinat (Shoelace Formula) dari Titik Sudut Poligon Tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas eksak poligon bersegi banyak dari koordinat Kartesius.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung luas lahan poligonal berbentuk apa pun (cembung maupun cekung) secara eksak menggunakan daftar koordinat titik sudut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip perkalian silang berantai (Shoelace / tali sepatu).</li>
+    <li>Pentingnya urutan titik sudut berurutan sepanjang keliling poligon.</li>
+    <li>Implementasi cepat pada tabel manual maupun lembar kerja digital.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Shoelace Formula</em> adalah algoritma determinan untuk menghitung luas poligon datar sederhana dari koordinat $(x_i, y_i)$ titik-titik sudutnya yang diurutkan searah atau berlawanan jarum jam.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dengan $(x_{n+1}, y_{n+1}) = (x_1, y_1)$: $$L = \frac{1}{2} \left| \sum_{i=1}^{n} (x_i y_{i+1} - x_{i+1} y_i) \right|$$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Titik sudut berurutan $A(0,0), B(20,0), C(24,15), D(4,12)$. Jumlah silang turun: $0(0)+20(15)+24(12)+4(0) = 588$. Jumlah silang naik: $20(0)+24(0)+4(15)+0(12) = 60$. Luas $= \frac{1}{2}|588 - 60| = 264\text{ m}^2$. Latihan: Hitung luas segitiga $(0,0), (10,2), (4,8)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Poligon tidak boleh berpotongan sendiri (*self-intersecting*) dan urutan titik harus mengikuti keliling.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengolah langsung koordinat hasil penyesuaian Bowditch (Bab 10) serta menjadi dasar pembagian lahan (Bab 13). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengacak urutan titik sudut sehingga sisi-sisi saling menyilang dan menghasilkan luas jauh lebih kecil dari sebenarnya.</p>
+  </details>
+  <details>
+  <summary><h3>F. Perbandingan Akurasi Keempat Metode pada Kasus Lahan Berbatas Saluran Irigasi</h3></summary>
+  <p><strong>Catatan:</strong> Memilih metode hitung luas paling tepat sesuai kondisi batas lapangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan ketelitian serta memilih kombinasi metode hitung luas untuk lahan gabungan lurus dan lengkung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Matriks perbandingan batas ideal, syarat data, dan kelebihan tiap metode.</li>
+    <li>Studi kasus gabungan lahan persegi panjang ditambah jalur lengkung saluran.</li>
+    <li>Analisis selisih persentase antara Trapesium dan Simpson.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode hibrida adalah penggabungan metode eksak (dekomposisi/koordinat) untuk inti poligon dengan metode hampiran (Trapesium/Simpson) untuk jalur tepi lengkung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $L_{\text{total}} = L_{\text{inti poligon}} + L_{\text{jalur lengkung}}$. Bandingkan selisih relatif: $\frac{|L_{\text{Trap}} - L_{\text{Simp}}|}{L_{\text{Simp}}} \times 100\%$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Inti lahan $40\text{ m} \times 25\text{ m} = 1000\text{ m}^2$ ditambah jalur tepi saluran irigasi hasil Simpson $134,0\text{ m}^2$ menghasilkan $1134,0\text{ m}^2$ (Trapesium memberi $1131,0\text{ m}^2$, selisih $0,26\%$). Latihan: Kapan Aturan Trapesium lebih disarankan daripada Simpson?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan berfokus pada ketelitian praktis survei tingkat menengah, bukan integrasi numerik lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bekal langsung untuk menyusun neraca luas pada Bab 16 dan laporan resmi Bab 17. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5; Mod-2 Surveying Irregular Areas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan Aturan Simpson untuk batas tanah yang berbentuk garis lurus patah-patah tajam sehingga justru menimbulkan galat parabola semu.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Membagi lahan secara adil</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode geometris untuk membagi bidang tanah berbentuk segitiga, trapesium, dan segiempat sembarang menjadi dua atau beberapa bagian dengan luas yang sama atau perbandingan tertentu, lengkap dengan penentuan titik patok pemisah di lapangan.</p>
+  <details>
+  <summary><h3>A. Konsep Pembagian Luas Sama vs Pembagian Akses Jalan yang Setara</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan keadilan matematis luas dengan keadilan aksesibilitas lahan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami bahwa pembagian lahan di lapangan tidak hanya menuntut luas yang sama, tetapi juga harus mempertimbangkan panjang muka jalan (*frontage*) dan bentuk petak yang layak pakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat luas sama ($L_1 = L_2$) pada pembagian tanah.</li>
+    <li>Pertimbangan akses jalan atau saluran air pada batas depan.</li>
+    <li>Pencegahan terbentuknya petak sempit memanjang yang tidak fungsional.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis bagi lahan (*partition line*) adalah segmen garis lurus yang memisahkan satu poligon induk menjadi dua sub-poligon berluas $L_1$ dan $L_2$ dengan rasio yang ditetapkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada pembagian rasio $m:n$, bagian pertama memperoleh luas $L_1 = \frac{m}{m+n} L_{\text{total}}$ dan bagian kedua $L_2 = \frac{n}{m+n} L_{\text{total}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lahan seluas $600\text{ m}^2$ dibagi dua bagian sama besar ($300\text{ m}^2$ masing-masing) dengan garis potong dari tengah sisi depan menuju sisi belakang agar kedua petak memiliki lebar muka jalan yang sama. Latihan: Mengapa memotong lahan memanjang sejajar jalan sering dianggap tidak adil?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas pembagian bidang datar berdasarkan luas geometris tanpa pembobotan nilai ekonomi tanah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan hasil perhitungan luas lahan tak beraturan pada Bab 12. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi lahan hanya berdasarkan setengah panjang keliling, padahal keliling sama belum tentu menghasilkan luas yang sama.</p>
+  </details>
+  <details>
+  <summary><h3>B. Membagi Segitiga Melalui Titik Sudut dan Garis Sejajar Sisi</h3></summary>
+  <p><strong>Catatan:</strong> Dua teknik klasik membagi bidang segitiga secara eksak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membagi lahan berbentuk segitiga dengan tepat melalui titik sudut maupun sejajar salah satu sisi alas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian melalui titik puncak dengan membagi sisi alas sesuai rasio luas.</li>
+    <li>Pembagian sejajar alas menggunakan sifat kesebangunan ($L_1/L = k^2$).</li>
+    <li>Penentuan jarak titik potong pada sisi miring untuk pemancangan patok.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika dua segitiga memiliki tinggi yang sama, perbandingan luasnya sama dengan perbandingan panjang alasnya. Jika sebangun dengan rasio sisi $k$, perbandingan luasnya adalah $k^2$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Melalui puncak $C$: titik $P$ pada alas $AB$ berjarak $AP = \frac{m}{m+n} AB$. Sejajar alas $AB$: garis potong $DE$ berjarak dari puncak $C$ sebesar $CD = \sqrt{\frac{m}{m+n}} \cdot CA$ dan $CE = \sqrt{\frac{m}{m+n}} \cdot CB$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Segitiga $ABC$ ($CA = 40\text{ m}, CB = 50\text{ m}$) dibagi dua sama luas ($m:n = 1:1$) dengan garis sejajar $AB$. Jarak titik potong dari $C$ adalah $CD = \sqrt{0,5} \times 40 \approx 28,28\text{ m}$ dan $CE = \sqrt{0,5} \times 50 \approx 35,36\text{ m}$. Latihan: Jika dibagi melalui titik $C$ pada alas $AB = 60\text{ m}$ dengan rasio $1:2$, di mana letak patok $P$?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk bidang segitiga datar dengan batas sisi lurus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan konsep kesebangunan segitiga yang telah dibahas pada Bab 3. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira garis sejajar alas di tengah-tengah tinggi ($k = 0,5$) membagi luas segitiga menjadi dua bagian sama besar, padahal luas puncaknya hanya $1/4$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Membagi Trapesium dan Segiempat Sembarang Menjadi Dua Bagian Sama Luas</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung posisi garis potong pada lahan berbentuk trapesium dan segiempat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menentukan letak patok pemisah pada sisi-sisi trapesium baik secara tegak lurus maupun sejajar sisi sejajar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian trapesium dengan garis potong sejajar sisi sejajar.</li>
+    <li>Rumus panjang garis pemisah $x$ pada trapesium dengan sisi sejajar $a$ dan $b$.</li>
+    <li>Strategi coba-cek iteratif atau koordinat untuk segiempat sembarang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada trapesium dengan dua sisi sejajar $a$ (atas) dan $b$ (bawah) serta tinggi $h$, garis sejajar sepanjang $x$ membagi trapesium menjadi dua bagian berluas sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panjang garis bagi sejajar sisi trapesium: $$x = \sqrt{\frac{a^2 + b^2}{2}}$$ Jarak garis bagi dari sisi $a$ adalah $h_1 = h \cdot \frac{x - a}{b - a}$ (untuk $b > a$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Trapesium dengan $a = 20\text{ m}, b = 40\text{ m}, h = 30\text{ m}$ (luas $900\text{ m}^2$) dibagi dua sama luas ($450\text{ m}^2$) sejajar sisi $a$ dan $b$. Diperoleh $x = \sqrt{(400 + 1600)/2} = \sqrt{1000} \approx 31,62\text{ m}$, pada jarak $h_1 = 30 \times \frac{31,62 - 20}{40 - 20} \approx 17,43\text{ m}$ dari sisi $a$. Latihan: Verifikasi luas trapesium atas dengan $a=20, x=31,62, h_1=17,43$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus eksak berlaku untuk trapesium sejajar; segiempat tak beraturan diselesaikan dengan metode koordinat atau dekomposisi segitiga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kelanjutan langsung dari rumus luas trapesium pada Bab 12. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil garis tengah trapesium $\frac{a+b}{2}$ sebagai garis pembagi sama luas, padahal bagian sisi yang lebih lebar selalu mendapat luas lebih besar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menentukan Titik Patok Pemisah di Lapangan dengan Pita Ukur</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan koordinat hasil hitungan menjadi patok fisik di tanah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memindahkan garis pembagi hasil perhitungan ke permukaan tanah menggunakan metode garis lurus dan perpotongan pita ukur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengukuran jarak titik potong pada kedua sisi batas yang berseberangan.</li>
+    <li>Pemasangan patok dan penarikan tali batas pemisah.</li>
+    <li>Pengecekan kelurusan garis bagi dengan tiga tongkat bidik.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemancangan (*staking out*) adalah proses memindahkan posisi titik atau garis rencana dari peta/hitungan ke lokasi nyata di lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Ukur jarak $d_1$ dari sudut acuan pada sisi batas pertama, tancapkan patok $P$. 2) Ukur jarak $d_2$ pada sisi seberang, tancapkan patok $Q$. 3) Rentangkan tali dari $P$ ke $Q$ dan ukur panjang $PQ$ sebagai cek silang terhadap nilai teoretis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari hitungan trapesium pada Subbab 13.C, sisi miring diukur proporsional sehingga kedua patok $P$ dan $Q$ terpasang, lalu jarak $PQ$ diukur langsung dan terbaca $31,60\text{ m}$ (mendekati nilai teoretis $31,62\text{ m}$). Latihan: Mengapa panjang tali $PQ$ wajib diukur ulang setelah patok dipasang?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dilakukan pada medan datar atau dengan pita ukur direntangkan mendatar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan teknik pelurusan garis dengan tongkat bidik dari Bab 8. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur jarak $h_1$ tegak lurus di udara lalu menancapkan patok di sisi miring tanpa mempertimbangkan kemiringan sisi batas.</p>
+  </details>
+  <details>
+  <summary><h3>E. Studi Kasus Pembagian Kebun Sekolah untuk Tiga Kelompok Kelas</h3></summary>
+  <p><strong>Catatan:</strong> Simulasi lengkap pembagian satu lahan utuh menjadi tiga petak setara.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat merancang dan memverifikasi pembagian satu lahan sekolah menjadi tiga bagian berluas sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengukuran luas total lahan induk berbentuk poligon.</li>
+    <li>Penentuan target luas per kelompok ($L_{\text{total}}/3$).</li>
+    <li>Penentuan letak dua garis batas pemisah serta verifikasi total luas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Neraca luas pembagian mengharuskan $\sum_{i=1}^{k} L_i = L_{\text{total}}$ tanpa sisa atau celah di antara petak-petak bersebelahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $L_{\text{petak}} = L_{\text{total}}/3$. Tetapkan batas petak-1 dari sisi kiri dengan mencari titik pada sisi atas/bawah sehingga luasnya $L_{\text{petak}}$, lalu ulangi untuk petak-2; petak-3 otomatis bernilai sisa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kebun sekolah persegi panjang berbatas miring di satu sisi seluas $450\text{ m}^2$ dibagi untuk 3 kelas ($150\text{ m}^2$ per kelas). Petak-1 dan petak-2 dibentuk persegi panjang $10\text{ m} \times 15\text{ m}$ dari sisi rata, menyisakan petak-3 berbentuk trapesium di ujung kanan seluas tepat $150\text{ m}^2$. Latihan: Rancang pembagian jika 1 kelas hanya mendapat setengah porsi kelas lainnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Studi kasus bersifat simulasi desain proyek lapangan tingkat sekolah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan perhitungan luas (Bab 12) ke dalam proyek pemetaan sekolah (Bab 16 dan 18). (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak mengecek luas petak terakhir (sisa) sehingga kesalahan pembulatan menumpuk pada kelompok terakhir.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 14: Pengukuran kemiringan lereng</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas konsep kemiringan lereng dalam satuan derajat dan persentase gradien, pengukuran sudut lereng memakai klinometer dan papan selang air (*waterpass* sederhana), reduksi jarak miring menjadi jarak datar, serta penerapan aturan keselamatan lereng di lapangan.</p>
+  <details>
+  <summary><h3>A. Pengertian Kemiringan Lereng dalam Derajat, Rasio, dan Persentase (%)</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan tingkat kecuraman tanah dalam tiga format standar teknik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami dan mampu mengonversi kemiringan lereng antara satuan sudut derajat ($\theta$), persentase gradien ($\%$), dan rasio ($1:n$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi beda tinggi (Δh / rise) dan jarak datar (d / run).</li>
+    <li>Konversi sudut derajat ke persentase gradien: tan θ x 100%.</li>
+    <li>Konversi ke rasio kemiringan 1:n (misalnya 1:10).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemiringan lereng (*slope/gradient*) adalah perbandingan antara perubahan ketinggian vertikal ($\Delta h$) terhadap jarak mendatar ($d$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$$\text{Persentase Lereng} = \frac{\Delta h}{d} \times 100\% = \tan\theta \times 100\%$$ $$\text{Rasio } (1:n) \Rightarrow n = \frac{d}{\Delta h} = \frac{1}{\tan\theta}$$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lereng memiliki beda tinggi $\Delta h = 3\text{ m}$ pada jarak datar $d = 25\text{ m}$. Gradiennya adalah $(3/25)\times 100\% = 12\%$, sudutnya $\theta = \arctan(0,12) \approx 6,84^\circ$, dan rasionya $1 : 8,33$. Latihan: Konversikan sudut lereng $15^\circ$ ke dalam persen!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Persentase lereng dihitung terhadap jarak datar, bukan jarak miring (kecuali untuk sudut sangat kecil di mana $\sin\theta \approx \tan\theta$).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas penggunaan fungsi tangen dan sudut elevasi dari Bab 4 dan Bab 7. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kemiringan $100\%$ berarti sudut $90^\circ$ (tegak lurus), padahal $100\%$ berarti $\tan\theta = 1$ atau $\theta = 45^\circ$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Mengukur Kemiringan Lereng dengan Klinometer dan Tongkat Sejajar Mata</h3></summary>
+  <p><strong>Catatan:</strong> Teknik cepat mengukur sudut lereng tanpa kesalahan tinggi mata pengamat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengukur sudut kemiringan tanah dengan klinometer menggunakan target bertanda setinggi mata pengamat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penandaan pita warna pada tongkat ukur tepat setinggi mata pengamat.</li>
+    <li>Prosedur pembidikan sejajar permukaan lereng dari kaki ke puncak lereng.</li>
+    <li>Pembacaan ganda (naik dan turun) untuk meniadakan galat indeks alat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis bidik sejajar lereng terjadi apabila tinggi alat bidik di titik awal sama persis dengan tinggi target bidik di titik tujuan ($h_{\text{mata}} = h_{\text{target}}$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandai tongkat dengan pita tepat pada tinggi mata pengamat ($h_m$). Pengamat berdiri di titik $A$, asisten memegang tongkat di titik $B$, lalu bidik tanda pita pada tongkat dan baca sudut $\theta_{\text{naik}}$. Ulangi dari $B$ ke $A$ untuk $\theta_{\text{turun}}$, lalu rata-ratakan $\theta = (|\theta_{\text{naik}}| + |\theta_{\text{turun}}|)/2$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tinggi mata pengamat $155\text{ cm}$. Pita target dipasang di $155\text{ cm}$ pada tongkat di atas bukit kecil. Bacaan naik $+8,5^\circ$, bacaan turun $-8,1^\circ$, sehingga kemiringan rata-rata lereng adalah $8,3^\circ$. Latihan: Mengapa tinggi target harus sama dengan tinggi mata pengamat?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ketelitian klinometer busur berkisar $\pm 0,5^\circ$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan langsung kalibrasi dan teknik bidik klinometer dari Bab 4. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membidik langsung ujung kaki asisten atau puncak tongkat tanpa menyamakan tinggi target dengan tinggi mata pengamat.</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengukur Beda Tinggi Memakai Selang Air Transparan (Waterpass Sederhana)</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan hukum bejana berhubungan untuk mengukur beda tinggi secara presisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merakit dan menggunakan selang air transparan (*hose level*) untuk mengukur beda elevasi di lereng atau saluran air.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip permukaan air datar pada dua ujung selang terbuka.</li>
+    <li>Cara mengisi selang hingga bebas gelembung udara.</li>
+    <li>Perhitungan beda tinggi $\Delta h = h_{\text{depan}} - h_{\text{belakang}}$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Waterpass</em> selang air bekerja berdasarkan hukum hidrostatika bahwa permukaan air pada kedua ujung selang transparan yang terhubung selalu berada pada bidang ketinggian (elevasi) yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pegang kedua ujung selang di dua mistar tegak pada titik $A$ dan $B$. Setelah permukaan air tenang, baca ketinggian muka air $h_A$ dan $h_B$ dari permukaan tanah: $$\Delta h_{AB} = h_A - h_B$$ Nilai positif berarti titik $B$ lebih tinggi daripada titik $A$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di titik $A$ tinggi air pada mistar $h_A = 1,45\text{ m}$ dan di titik $B$ terbaca $h_B = 0,82\text{ m}$ pada jarak datar $10\text{ m}$. Beda tinggi $\Delta h = 1,45 - 0,82 = +0,63\text{ m}$ (naik $6,3\%$). Latihan: Apa dampak gelembung udara besar di tengah selang terhadap pembacaan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jangkauan satu kali ukur dibatasi panjang selang (umumnya $10\text{--}20\text{ m}$) dan beda tinggi tidak melebihi tinggi mistar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghasilkan data $\Delta h$ yang jauh lebih teliti daripada klinometer untuk saluran drainase pada Bab 16. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan gelembung udara terjebak di dalam selang atau salah satu ujung selang tertutup rapat sehingga tekanan udara tidak seimbang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Reduksi Jarak Miring Menjadi Jarak Datar untuk Pemetaan Peta</h3></summary>
+  <p><strong>Catatan:</strong> Mengoreksi panjang pita ukur yang ditarik sepanjang permukaan tanah miring.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi jarak miring ($L_m$) menjadi jarak datar ($d$) agar peta lapangan tetap memiliki skala horizontal yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan seluruh peta lapangan menggunakan proyeksi jarak horizontal datar.</li>
+    <li>Rumus reduksi jarak dengan sudut lereng: d = L_m cos θ.</li>
+    <li>Rumus reduksi jarak dengan beda tinggi: d = sqrt(L_m^2 - Δh^2).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jarak miring ($L_m$) adalah jarak sepanjang permukaan lereng yang miring bersudut $\theta$, sedangkan jarak datar ($d$) adalah proyeksi horizontalnya pada bidang peta.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika sudut lereng $\theta$ diketahui: $$d = L_m \cos\theta$$ Jika beda tinggi $\Delta h$ diketahui: $$d = \sqrt{L_m^2 - \Delta h^2}$$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pita ukur ditarik di sepanjang lereng bersudut $18^\circ$ dan terbaca $L_m = 30,00\text{ m}$. Jarak datar untuk digambar di peta adalah $d = 30,00 \times \cos 18^\circ \approx 30,00 \times 0,9511 = 28,53\text{ m}$ (koreksi $-1,47\text{ m}$!). Latihan: Hitung jarak datar jika $L_m = 25\text{ m}$ dan $\Delta h = 7\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koreksi lereng wajib dilakukan jika sudut lereng $> 3^\circ$ (selisih $> 0,14\%$).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan akurasi pengukuran jarak pita ukur (Bab 8) sebelum plotting peta (Bab 11). (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menggambar jarak miring ke atas kertas peta sehingga panjang poligon lebih besar daripada proyeksi horisontalnya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Klasifikasi Kemiringan Lereng dan Keselamatan Kerja di Lahan Miring</h3></summary>
+  <p><strong>Catatan:</strong> Menilai tingkat kelandaian lahan dan menjaga keselamatan tim survei.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenal klasifikasi umum kemiringan lereng serta langkah pengamanan saat mengukur di tanah curam atau licin.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Klasifikasi lereng datar (0-3%), landai (3-8%), miring (8-15%), curam (>15%).</li>
+    <li>Prosedur teknik step-chaining (pita berjenjang) pada lereng curam.</li>
+    <li>Aturan keselamatan alas kaki, pijakan, dan jarak aman dari tebing.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Step-chaining</em> adalah metode mengukur jarak datar langsung pada lereng curam dengan membagi garis ukur menjadi segmen pendek mendatar menggunakan unting-unting (*plumb bob*).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tahan ujung pita di atas tanah datar di sisi menurun sambil menjatuhkan unting-unting tepat ke patok/jarum di bawahnya (panjang segmen $5\text{--}10\text{ m}$ agar pita tidak melendut), lalu jumlahkan seluruh segmen datar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Halaman belakang sekolah memiliki kemiringan $12\%$ (kategori miring/agak curam) sepanjang $24\text{ m}$. Siswa menggunakan step-chaining 3 segmen masing-masing $8\text{ m}$ datar memakai unting-unting, menghindari terpeleset di rumput basah. Latihan: Mengapa segmen step-chaining sebaiknya tidak lebih dari $10\text{ m}$?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Survei sekolah dibatasi pada lereng aman tanpa peralatan panjat tebing.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi prosedur lapangan yang aman untuk kajian kasus sekolah pada Bab 16. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan pengukuran pita panjang $30\text{ m}$ sekaligus di udara pada lereng curam sehingga kendur akibat gravitasi (*sag error*).</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 15: Pencatatan data dan galat ukur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas standar pencatatan buku lapangan (*field book*), klasifikasi tiga jenis galat ukur (kasar, sistematis, dan acak), perhitungan rata-rata, selisih relatif, serta cara mengomunikasikan ketidakpastian pengukuran secara jujur dalam laporan ilmiah.</p>
+  <details>
+  <summary><h3>A. Format Buku Lapangan (Field Book) Standar dan Sketsa Kerja</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun catatan lapangan yang rapi, terbaca, dan dapat diaudit ulang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencatat data mentah survei pada format buku lapangan bergaris tunggal maupun tabel stasiun tanpa menghapus angka awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip buku lapangan: dicatat langsung di lokasi dengan pulpen/pensil permanen, dilarang menghapus.</li>
+    <li>Format kolom garis rantai tunggal (single-line field book) dan offset kanan-kiri.</li>
+    <li>Sketsa situasi kasar dengan panah utara dan tanda patok.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Field book</em> adalah catatan resmi primer di lapangan yang mencatat jarak kumulatif (*chainage*) dari bawah ke atas mengikuti arah jalan surveyor, beserta offset kiri-kanan dan sketsa objek.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika terjadi kesalahan tulis di lapangan, jangan dihapus atau ditimpa (*tipp-ex*); coret dengan satu garis tipis agar angka lama tetap terbaca lalu tulis angka baru di sampingnya disertai paraf.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada baris bawah kolom tengah tertulis $0,00$ (Patok A), naik ke $12,50$ dengan offset kanan $3,20$ (Pojok Ruang Guru), lalu $28,40$ dengan offset kiri $4,10$ (Tiang Bendera), hingga $45,00$ (Patok B). Latihan: Mengapa buku lapangan dibaca dari bawah ke atas?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan pencatatan manual tahan air/kertas grafik tanpa perangkat pencatat digital.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dokumen sumber utama bagi penyusunan laporan pengukuran di Bab 17. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencatat angka di sobekan kertas terpisah lalu menyalin ulang di kelas sehingga berisiko salah salin (*transcription error*).</p>
+  </details>
+  <details>
+  <summary><h3>B. Klasifikasi Galat Ukur: Blunder (Kasar), Sistematis, dan Acak</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan penyebab kesalahan ukur agar penanganannya tepat sasaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi sumber kesalahan apakah berasal dari kelalaian manusia (*blunder*), cacat alat/fisika (*sistematis*), atau fluktuasi alami (*acak*).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Galat Kasar (Blunder): salah baca angka 6/9, salah catat, lupa menambah panjang pita.</li>
+    <li>Galat Sistematis: pita ukur memuai/melar, klinometer bergeser indeks nolnya, pita kendur.</li>
+    <li>Galat Acak (Random): keterbatasan resolusi skala dan getaran tangan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Blunder</em> adalah kekeliruan besar akibat kelalaian yang harus dibuang dan diukur ulang. Galat sistematis mengikuti pola tetap dan dapat dikoreksi secara matematis. Galat acak bersifat fluktuatif positif-negatif dan dikurangi dengan pengulangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Total hasil ukur $X_{\text{ukur}} = X_{\text{benar}} + \epsilon_{\text{sistematis}} + \epsilon_{\text{acak}}$ (setelah seluruh *blunder* disingkirkan).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pita ukur $30\text{ m}$ yang ternyata memanjang $3\text{ cm}$ akibat sering tertarik menyebabkan kesalahan sistematis $-1\text{ mm/m}$ di setiap pengukuran. Sebaliknya, membaca $14,6\text{ m}$ menjadi $16,4\text{ m}$ adalah *blunder*. Latihan: Kelompokkan tarikan lokal kompas yang tidak dicek ke dalam jenis galat yang sesuai!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi menggunakan pendekatan statistik dasar tingkat sekolah menengah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendasari prosedur verifikasi pergi-pulang dan cek silang di seluruh bab sebelumnya. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba merata-ratakan data yang mengandung *blunder* sehingga rata-rata ikut rusak parah.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengulangan Pengukuran, Nilai Rata-Rata, dan Simpangan</h3></summary>
+  <p><strong>Catatan:</strong> Meningkatkan keandalan data dengan pengulangan dan statistik deskriptif sederhana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung nilai rata-rata aritmetika dan rentang simpangan dari beberapa kali pengukuran berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan pengukuran wajib dilakukan minimal 2–3 kali (pergi-pulang).</li>
+    <li>Rumus nilai rata-rata sampel ($\bar{x}$) sebagai estimasi terbaik.</li>
+    <li>Menghitung deviasi dari rata-rata ($d_i = x_i - \bar{x}$) dan rentang (*range*).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai rata-rata $\bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i$ adalah taksiran terbaik nilai sejati apabila galat sistematis dan *blunder* telah dihilangkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $\bar{x} = \frac{x_1 + x_2 + \dots + x_n}{n}$, deviasi maksimum $|x_i - \bar{x}|_{\text{maks}}$, atau rentang $R = x_{\text{maks}} - x_{\text{min}}$. Jika terdapat satu data terpaut jauh (pencilan/*blunder*), buang dan ulangi pengukuran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pengukuran jarak garis dasar 4 kali menghasilkan $40,02\text{ m}; 40,05\text{ m}; 39,99\text{ m}; 40,02\text{ m}$. Rata-ratanya $\bar{x} = 40,02\text{ m}$ dengan simpangan maksimum $\pm 0,03\text{ m}$. Latihan: Jika ada satu data ke-5 terbaca $41,02\text{ m}$, tindakan apa yang harus diambil?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas uji statistik lanjut seperti Chi-Square atau standar deviasi berbobot.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diterapkan pada uji ketelitian pita ukur (Bab 8) dan penutupan triangulasi (Bab 9). (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil angka yang paling disukai atau paling bulat tanpa menghitung rata-rata seluruh ulangan yang sah.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghitung Galat Mutlak, Galat Relatif, dan Persentase Kesalahan</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur seberapa baik tingkat ketelitian suatu survei secara kuantitatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menghitung rasio presisi (*relative precision*) seperti $1:1000$ untuk menilai kelayakan hasil survei.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan galat mutlak ($e$) dan galat relatif ($e_r$).</li>
+    <li>Penulisan rasio ketelitian survei dalam format $1 : M$.</li>
+    <li>Perhitungan persentase kesalahan terhadap nilai acuan atau penutupan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat mutlak adalah selisih nilai terukur terhadap acuan ($e = |x - x_{\text{acuan}}|$). Galat relatif adalah perbandingan galat mutlak terhadap panjang total yang diukur ($e_r = e / D$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$$\text{Rasio Ketelitian} = 1 : \frac{D}{e}, \qquad \text{Persen Galat} = \frac{e}{D} \times 100\%$$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Poligon berkeliling $D = 250\text{ m}$ memiliki kesalahan penutupan linear $e_L = 0,25\text{ m}$. Galat relatifnya $0,25 / 250 = 1/1000$ (rasio ketelitian $1:1000$ atau $0,10\%$). Latihan: Hitung rasio ketelitian jika $D = 180\text{ m}$ dan $e_L = 0,30\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Untuk survei pita dan kompas sekolah, ketelitian $1:200$ hingga $1:500$ sudah tergolong baik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi indikator mutu utama pada ringkasan eksekutif laporan pengukuran (Bab 17). (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai mutu survei hanya dari kecilnya angka mutlak (misal $0,5\text{ m}$) tanpa membandingkannya dengan total panjang jarak ukur.</p>
+  </details>
+  <details>
+  <summary><h3>E. Aturan Angka Penting dan Pembulatan yang Konsisten dalam Perhitungan</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kejujuran presisi alat agar tidak memunculkan angka semu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membulatkan hasil hitungan sesuai resolusi alat ukur yang digunakan di lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kaitan ketelitian alat (cm/mm atau 0,5°) dengan jumlah desimal pelaporan.</li>
+    <li>Larangan melaporkan hasil pembagian kalkulator hingga 6 angka di belakang koma.</li>
+    <li>Menjaga angka ekstra selama perhitungan antara agar tidak terjadi galat pembulatan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Angka penting (*significant figures*) mencerminkan tingkat keyakinan pengukuran alat; hasil akhir tidak boleh lebih presisi daripada data lapangan terkasar yang masuk ke dalam rumus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Simpan minimal 2 angka desimal ekstra selama proses perhitungan antara (misalnya sinus/cosinus atau Bowditch), lalu bulatkan hasil akhir ke ketelitian alat: jarak ke $0,01\text{ m}$ (cm) atau $0,1\text{ m}$, sudut ke $0,1^\circ$ atau $0,5^\circ$, dan luas ke $0,1\text{ m}^2$ atau $1\text{ m}^2$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tinggi tiang dihitung $12,4 \times \tan 38^\circ = 9,6879413\text{ m}$. Karena jarak diukur hingga $0,1\text{ m}$ dan klinometer berketelitian $1^\circ$, hasil akhir dilaporkan secara jujur sebagai $9,7\text{ m}$ (atau $9,69\text{ m} \pm 0,3\text{ m}$). Latihan: Mengapa membulatkan terlalu dini di tengah perhitungan berbahaya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembulatan disesuaikan dengan praktik survei sekolah, bukan aturan metrologi laboratorium fisika tingkat tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga konsistensi seluruh tabel data pada Bab 16 dan Bab 17. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis luas lahan hasil perkalian pita ukur dan klinometer sebagai $1.234,56789\text{ m}^2$ seolah-olah diukur hingga mikrometer.</p>
+  </details>
+  <details>
+  <summary><h3>F. Pelaporan Ketidakpastian dan Uji Kewajaran Data Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan rentang ketidakpastian dan menguji akal sehat hasil pengukuran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan hasil ukur dalam bentuk $\bar{x} \pm \Delta x$ serta melakukan uji kewajaran (*sanity check*) terhadap estimasi kasar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Format penulisan hasil lengkap: nilai terbaik ± ketidakpastian dan satuan.</li>
+    <li>Uji kewajaran (sanity check) menggunakan langkah kaki atau perbandingan tinggi manusia.</li>
+    <li>Transparansi melaporkan kendala cuaca atau medan dalam catatan akhir.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketidakpastian pengukuran ($\Delta x$) menunjukkan selang nilai wajar di sekitar hasil terbaik di mana nilai sebenarnya diyakini berada.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Laporkan hasil utama dalam format $\text{Hasil} = \bar{x} \pm \Delta x\text{ (satuan)}$. Lakukan uji kewajaran dengan membandingkan hasil terhadap taksiran langkah kaki (Bab 2) atau tinggi referensi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tinggi menara masjid sekolah dari 3 posisi klinometer tercatat $18,4\text{ m} \pm 0,4\text{ m}$, cocok dengan perkiraan 6 lantai bangunan sekitar $18\text{ m}$. Jika hitungan keliru menghasilkan $184\text{ m}$, uji kewajaran langsung mendeteksi kesalahan sudut/rumus. Latihan: Buat uji kewajaran untuk hasil lebar lapangan sepak bola sebesar $650\text{ m}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ketidakpastian dihitung secara sederhana dari setengah rentang atau perambatan galat dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup aspek teknis pengambilan data sebelum masuk ke kajian kasus utuh di Bab 16. (Sumber: KIIT Polytechnic, Land Survey I; USACE EM 1110-2-1009; VCET Surveying Notes).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima mentah-mentah angka keluaran kalkulator tanpa mempertanyakan apakah masuk akal di dunia nyata.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Kajian kasus pengukuran lahan sekolah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh teknik pengukuran lapangan dalam satu kajian kasus terpadu pada area sekolah yang memiliki bangunan, lapangan terbuka, lereng miring, dan tepi saluran air melengkung, mulai dari perencanaan titik stasiun hingga verifikasi neraca luas.</p>
+  <details>
+  <summary><h3>A. Pemilihan Area Kajian dan Pembuatan Sketsa Awal di Lingkungan Sekolah</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan batas survei dan menyusun sketsa kerja sebelum pita ukur digelar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melakukan survei pendahuluan (*reconnaissance*) untuk memetakan batas lahan, mengidentifikasi halangan, dan merencanakan jaringan titik stasiun.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tujuan survei pendahuluan (reconnaissance) sebelum pengukuran.</li>
+    <li>Identifikasi objek tetap (gedung, tiang bendera, pohon, saluran air).</li>
+    <li>Penentuan posisi stasiun poligon dan garis cek pada sketsa awal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Reconnaissance</em> adalah peninjauan awal lokasi untuk memahami bentuk lahan, kondisi kemiringan, dan gangguan visual/magnetik sebelum menetapkan stasiun ukur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Jalan kelilingi area sekolah dan gambar sketsa bebas tanpa skala. 2) Tandai titik sudut $A, B, C, D, E$ dengan syarat saling terlihat. 3) Tentukan satu garis dasar datar dan minimal satu garis cek diagonal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tim memilih halaman belakang sekolah berukuran sekitar $60\text{ m} \times 40\text{ m}$ yang dibatasi gedung kelas di Utara, lapangan basket di Tengah, lereng rumput di Timur, dan saluran air melengkung di Selatan. Sketsa awal menandai 5 patok utama ($A\text{--}E$) dan diagonal cek $AC$. Latihan: Objek apa yang wajib ditandai sebagai potensi tarikan lokal pada sketsa sekolah?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kajian kasus dibatasi pada satu blok halaman sekolah seluas sekitar $1.500\text{--}3.000\text{ m}^2$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan rencana kerja triangulasi (Bab 9) dan survei bebas logam (Bab 10). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengukur dengan pita ukur tanpa meninjau lokasi terlebih dahulu sehingga terhalang tembok atau parit di tengah jalur.</p>
+  </details>
+  <details>
+  <summary><h3>B. Eksekusi Pengukuran Kerangka Poligon, Offset Detail, dan Elevasi Gedung</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan data jarak, arah, offset, dan tinggi bangunan secara terorganisasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membagi peran tim untuk mengukur kerangka utama, detail tepi lengkung, dan tinggi objek vertikal dalam satu sesi lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian tugas tim: pencatat, pemegang pita depan-belakang, pembidik kompas/klinometer.</li>
+    <li>Pengukuran poligon utama dengan kompas (FB/BB) dan pita ukur (pergi-pulang).</li>
+    <li>Pengukuran offset setiap 5 m sepanjang sisi saluran air dan tinggi tiang/gedung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Survei detail (*detailing*) adalah pengambilan posisi objek-objek penting di dalam maupun di tepi lahan relatif terhadap garis kerangka poligon utama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur panjang segmen $AB, BC, CD, DE, EA$ dan diagonal cek $AC$ dua kali. Pada segmen $DE$ yang sejajar saluran air, ambil offset tegak lurus setiap $d = 5\text{ m}$. Ukur tinggi atap gedung dengan klinometer dari dua jarak berbeda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada sisi $DE = 30\text{ m}$, diambil 7 ordinat ($d = 5\text{ m}$): $1,4; 2,1; 2,8; 3,0; 2,5; 1,9; 1,2\text{ m}$. Sementara itu, klinometer mencatat sudut elevasi atap gedung $32^\circ$ dari jarak $15\text{ m}$ (tinggi mata $1,55\text{ m}$), memberi tinggi gedung $15 \tan 32^\circ + 1,55 \approx 10,92\text{ m}$. Latihan: Mengapa jumlah 7 ordinat memudahkan hitungan Simpson?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan instrumen sederhana sekolah (pita 50 m, kompas bidik, klinometer, dan tongkat).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan metode klinometer (Bab 4), offset (Bab 8), dan pencatatan *field book* (Bab 15). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi anggota tim tanpa pencatat khusus sehingga data kompas dan pita ukur tercecer atau tertukar urutan stasiunnya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Koreksi Data Lapangan: Reduksi Lereng, Tarikan Lokal, dan Bowditch</h3></summary>
+  <p><strong>Catatan:</strong> Membersihkan data mentah sebelum diolah menjadi koordinat dan peta.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan seluruh langkah koreksi berurutan terhadap data mentah kajian kasus lahan sekolah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan koreksi yang benar: buang blunder -> reduksi lereng -> koreksi arah -> Bowditch.</li>
+    <li>Contoh pengolahan tabel data 5 stasiun poligon sekolah.</li>
+    <li>Pengecekan rasio ketelitian penutupan poligon.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alur pengolahan data (*data reduction pipeline*) adalah rangkaian transformasi matematis dari angka bacaan mentah di *field book* menjadi koordinat datar terkoreksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Reduksi sisi miring pada lereng Timur: $d = L_m \cos\theta$. 2) Cek $|\text{FB} - \text{BB}| = 180^\circ$ dan perbaiki stasiun terganggu. 3) Hitung $\Delta N, \Delta E$ dan galat $e_N, e_E$. 4) Terapkan koreksi Bowditch $K_i = -e \cdot (d_i/D)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sisi $BC$ melewati lereng $10^\circ$ sepanjang $35,00\text{ m}$, direduksi menjadi $35 \cos 10^\circ = 34,47\text{ m}$. Setelah koreksi Bowditch untuk keliling $D = 185,40\text{ m}$ dengan $e_L = 0,42\text{ m}$, diperoleh rasio ketelitian $1 : 441$ yang sangat baik untuk survei kompas sekolah. Latihan: Mengapa reduksi lereng harus dilakukan *sebelum* koreksi Bowditch?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan dilakukan secara manual atau menggunakan kalkulator/lembar kerja sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan aturan Bowditch (Bab 10), reduksi lereng (Bab 14), dan kontrol galat (Bab 15). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan penyesuaian Bowditch menggunakan jarak miring mentah sehingga komponen datar di sisi lereng menjadi keliru.</p>
+  </details>
+  <details>
+  <summary><h3>D. Integrasi Perhitungan Luas Poligon Inti dan Jalur Saluran Lengkung</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas bersih area sekolah dari gabungan metode koordinat dan Simpson.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung luas keseluruhan lahan kajian kasus dengan menggabungkan Shoelace Formula dan Aturan Sepertiga Simpson.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perhitungan luas poligon inti ABCDE memakai koordinat terkoreksi.</li>
+    <li>Perhitungan luas jalur tambahan tepi saluran air memakai Aturan Simpson.</li>
+    <li>Validasi silang luas total terhadap dekomposisi segitiga dari diagonal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Luas total area kajian merupakan penjumlahan (atau pengurangan, jika saluran masuk ke dalam batas) antara luas poligon kerangka dan luas jalur tepi lengkung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $L_{\text{inti}} = \frac{1}{2}|\sum (x_i y_{i+1} - x_{i+1} y_i)|$, lalu hitung $L_{\text{saluran}} = \frac{d}{3}[(O_1+O_7)+4(O_2+O_4+O_6)+2(O_3+O_5)]$, dan jumlahkan $L_{\text{total}} = L_{\text{inti}} + L_{\text{saluran}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari koordinat terkoreksi diperoleh $L_{\text{inti}} = 1.942,5\text{ m}^2$. Dari 7 ordinat saluran ($d = 5\text{ m}$): $L_{\text{saluran}} = \frac{5}{3}[(1,4+1,2) + 4(2,1+3,0+1,9) + 2(2,8+2,5)] = \frac{5}{3}[2,6 + 28,0 + 10,6] = 68,7\text{ m}^2$. Total luas lahan adalah $2.011,2\text{ m}^2$. Latihan: Hitung selisihnya jika jalur saluran dihitung dengan Aturan Trapesium!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan segmen poligon batas lainnya berbentuk lurus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan metode koordinat dan aturan luas Bab 12 dalam satu masalah nyata. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa apakah area offset di luar poligon harus ditambahkan atau dikurangkan jika tepi lengkung menjorok masuk ke dalam poligon.</p>
+  </details>
+  <details>
+  <summary><h3>E. Evaluasi Hasil, Analisis Deviasi Garis Cek, dan Rekomendasi Teknis</h3></summary>
+  <p><strong>Catatan:</strong> Menilai mutu hasil survei dan merumuskan saran pemanfaatan lahan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi akurasi kajian kasus menggunakan garis cek independen serta menyusun rekomendasi teknis berbasis data geometri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan panjang diagonal cek ukur vs hasil koordinat.</li>
+    <li>Identifikasi sumber galat terbesar selama pengukuran di sekolah.</li>
+    <li>Rekomendasi pemanfaatan ruang berdasarkan luas dan kemiringan lereng.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi pascasurvei adalah telaah kritis atas kesesuaian angka lapangan, peta jadi, dan kondisi fisik untuk memastikan data layak dijadikan dasar pengambilan keputusan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan jarak $AC_{\text{koordinat}} = \sqrt{(E_C - E_A)^2 + (N_C - N_A)^2}$ dengan $AC_{\text{ukur}}$. Hitung selisih persen dan catat faktor medan penyebab deviasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jarak diagonal cek $AC$ dari koordinat adalah $52,18\text{ m}$, sedangkan ukur pita langsung $52,30\text{ m}$ (selisih $12\text{ cm}$ atau $0,23\%$). Tim menyimpulkan area datar seluas $1.400\text{ m}^2$ layak untuk lapangan multifungsi, sedangkan lereng $10^\circ$ di sisi Timur direkomendasikan menjadi taman terasering. Latihan: Sebutkan dua cara menurunkan deviasi $12\text{ cm}$ pada survei ulang!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rekomendasi dibatasi pada aspek tata ruang geometris, bukan analisis struktur sipil atau geoteknik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bahan utama bab pembahasan dan kesimpulan pada laporan pengukuran (Bab 17). (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan angka hasil ukur tanpa menjelaskan penyebab selisih atau implikasi praktisnya bagi pengelola sekolah.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 17: Penyusunan laporan pengukuran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas struktur standar laporan teknis survei lapangan, penyajian tabel data mentah dan terkoreksi, pembuatan diagram alur serta grafik pendukung, penulisan analisis galat yang objektif, dan tata cara sitasi serta lampiran buku lapangan.</p>
+  <details>
+  <summary><h3>A. Struktur Standar Laporan Teknis Survei Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kerangka laporan pengukuran yang sistematis dan mudah diaudit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami susunan bab baku laporan survei mulai dari ringkasan eksekutif hingga lampiran data mentah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bagian pembuka: Judul, Tim Surveyor, Tanggal, Lokasi, dan Ringkasan Eksekutif.</li>
+    <li>Bagian isi: Tujuan, Daftar Alat, Metodologi, Data & Perhitungan, Peta Hasil, Analisis Galat.</li>
+    <li>Bagian penutup: Kesimpulan, Rekomendasi, dan Lampiran Field Book.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan teknis survei adalah dokumen tertulis resmi yang memaparkan prosedur, data terukur, langkah koreksi, peta hasil, dan tingkat ketelitian suatu pekerjaan pemetaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan struktur 6 bagian: 1) Pendahuluan & Lokasi, 2) Peralatan & Metode, 3) Data Mentah & Koreksi, 4) Hasil Luas/Tinggi & Peta, 5) Pembahasan Galat, 6) Kesimpulan & Lampiran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada halaman pertama Ringkasan Eksekutif tertulis langsung hasil utama: <em>Luas total halaman belakang sekolah: $2.011,2\text{ m}^2 \pm 4,5\text{ m}^2$; rasio ketelitian penutupan poligon $1:441$; skala peta A3 $1:250$.</em> Latihan: Mengapa Ringkasan Eksekutif ditempatkan di awal laporan padahal ditulis paling akhir?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Format laporan ditujukan untuk tugas akademik/proyek sekolah dan dokumentasi teknis internal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengorganisasi seluruh temuan dari kajian kasus Bab 16 menjadi dokumen siap serah. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis laporan seperti cerita harian kronologis tanpa memisahkan bagian metodologi, hasil hitungan, dan analisis.</p>
+  </details>
+  <details>
+  <summary><h3>B. Penyajian Tabel Data Mentah, Tabel Koreksi Bowditch, dan Neraca Luas</h3></summary>
+  <p><strong>Catatan:</strong> Merancang tabel teknis yang jelas dengan satuan dan pembulatan seragam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyajikan data lapangan mentah, proses penyesuaian, dan rekapitulasi luas dalam format tabel yang rapi dan bebas ambiguitas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan penulisan judul tabel, kepala kolom, dan satuan di header.</li>
+    <li>Pemisahan tegas antara kolom data ukur mentah dan kolom hasil koreksi.</li>
+    <li>Format tabel perhitungan koordinat dan neraca luas total.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel teknis yang baik mencantumkan satuan ukuran di baris kepala kolom (misalnya `Jarak (m)` atau `Azimut (°)`) serta menjaga jumlah angka desimal yang konsisten pada setiap kolom.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel Bowditch berurutan: `Segmen | Jarak Datar (m) | Azimut (°) | ΔN (m) | ΔE (m) | K_N | K_E | ΔN Terkoreksi | ΔE Terkoreksi | N | E`. Sertakan baris `Jumlah (Σ)` di bagian paling bawah untuk membuktikan $\sum \Delta N' = 0$ dan $\sum \Delta E' = 0$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Baris jumlah pada tabel koreksi menampilkan total keliling $185,40\text{ m}$, galat awal $e_N = +0,34\text{ m}, e_E = -0,25\text{ m}$, total koreksi $-0,34\text{ m}$ dan $+0,25\text{ m}$, serta jumlah akhir tepat $0,00\text{ m}$. Latihan: Mengapa satuan sebaiknya ditulis di header kolom bukan di setiap sel angka?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyajian tabel menggunakan format teks/spreadsheet standar tanpa perangkat lunak CAD berbayar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menampilkan hasil perhitungan dari Bab 10, 12, dan 15 secara transparan. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampurkan satuan meter dan sentimeter di dalam satu kolom tabel yang sama tanpa konversi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Integrasi Sketsa, Diagram Segitiga, dan Peta Skala ke dalam Laporan</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan informasi visual agar laporan mudah dipahami pembaca nonteknis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyisipkan gambar sketsa kerja, diagram perhitungan tinggi/lebar, dan peta lapangan berskala sebagai pendukung narasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penomoran dan pemberian keterangan gambar (caption) yang informatif.</li>
+    <li>Membedakan sketsa kerja konseptual dengan peta hasil berskala.</li>
+    <li>Penyertaan foto dokumentasi lokasi patok stasiun utama.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Caption</em> gambar adalah teks keterangan singkat di bawah gambar yang menjelaskan nomor urut, isi visual, skala atau kondisi pengambilan data.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap gambar atau peta yang dimuat wajib dirujuk di dalam teks narasi (misalnya: <em>"Sebagaimana ditunjukkan pada Gambar 2, saluran air berada di sisi selatan..."</em>) dan diberi keterangan jelas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Gambar 1 menampilkan sketsa poligon 5 stasiun tanpa skala dengan keterangan lokasi tarikan lokal dekat pagar besi; Gambar 2 menyajikan hasil pindai/foto peta milimeter blok skala $1:250$ lengkap dengan batang skala. Latihan: Apa perbedaan fungsi Gambar 1 dan Gambar 2 dalam laporan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan dokumentasi foto/pindai kertas milimeter blok atau diagram sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan produk peta Bab 11 ke dalam dokumen laporan resmi. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempelkan gambar peta ke dalam laporan tanpa merujuknya di paragraf dan tanpa mencantumkan skala grafis.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menulis Analisis Galat dan Evaluasi Ketelitian Secara Objektif</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan selisih pengukuran secara ilmiah tanpa menutup-nutupi kekurangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun paragraf pembahasan yang mengaitkan nilai galat terhitung dengan kondisi nyata instrumen dan medan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa mengakui adanya galat terukur justru meningkatkan kredibilitas laporan.</li>
+    <li>Mengelompokkan penyebab deviasi ke dalam faktor alat, medan, dan pengamat.</li>
+    <li>Membandingkan rasio ketelitian yang dicapai terhadap target toleransi awal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Analisis galat objektif adalah penelusuran hubungan sebab-akibat antara keterbatasan fisik di lapangan (angin, lereng, logam, resolusi alat) dengan besaran penyimpangan angka.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis analisis dengan pola: 1) Nyatakan nilai galat ($e_L$, rasio presisi, deviasi garis cek), 2) Bandingkan dengan batas toleransi, 3) Identifikasi penyebab dominan di lapangan, 4) Berikan saran perbaikan konkret.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: <em>"Rasio ketelitian $1:441$ melampaui target minimum survei sekolah ($1:250$). Deviasi garis cek sebesar $12\text{ cm}$ terutama dipicu oleh pembacaan klinometer pada lereng berumput tebal ($\pm 0,5^\circ$) serta lenturan pita pada bentangan $35\text{ m}$ saat angin kencang."</em> Latihan: Perbaiki kalimat laporan yang berbunyi "Hasil kami 100% akurat tanpa kesalahan".</p>
+  <h4>Batas Cakupan</h4>
+  <p>Evaluasi difokuskan pada perbaikan metode kerja tim, bukan menyalahkan anggota kelompok.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan seluruh konsep teori galat dari Bab 15 dalam bentuk tulisan ilmiah. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan alat secara umum ("kompas rusak") tanpa menyebutkan data bukti seperti selisih FB–BB atau deviasi garis cek.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar Pustaka, Lampiran Buku Lapangan, dan Daftar Periksa Akhir Laporan</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin ketertelusuran dokumen dan kelengkapan berkas sebelum pengumpulan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun lampiran berkas asli serta memeriksa kelengkapan laporan menggunakan daftar periksa audit mandiri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kewajiban melampirkan salinan halaman asli Field Book.</li>
+    <li>Pencantuman daftar rumus acuan atau literatur survei yang dirujuk.</li>
+    <li>Daftar periksa (checklist) akhir sebelum laporan diserahkan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketertelusuran (*traceability*) berarti pembaca atau penilai dapat menelusuri setiap angka akhir di laporan kembali ke catatan mentah di buku lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan 5 item terpenuhi sebelum jilid/kirim: [1] Satuan dan angka penting konsisten; [2] Baris jumlah tabel Bowditch nol; [3] Peta memiliki skala grafis dan arah Utara; [4] Rasio presisi dan deviasi garis cek tertulis; [5] Lampiran foto/salinan *field book* disertakan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lampiran A berisi pindaian 3 halaman *field book* asli lengkap dengan coretan koreksi berparaf, sedangkan Lampiran B memuat rincian langkah hitung Rumus Heron dan Simpson. Latihan: Mengapa salinan *field book* asli lebih bernilai daripada tabel ketikan ulang semata?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Format sitasi mengikuti gaya ilmiah sederhana yang konsisten.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar kelengkapan dokumen pada proyek penutup Bab 18. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang catatan kertas lapangan yang kotor setelah selesai mengetik laporan sehingga data primer hilang.</p>
+  </details>
+</details>
+<details>
+<summary><h2>Bab 18: Proyek mini peta lapangan sekolah</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini memandu pelaksanaan proyek puncak (*capstone project*) pembuatan peta lapangan sekolah secara utuh oleh tim siswa, mulai dari penyusunan proposal kerja, survei lintas metode di lapangan, pengolahan dan validasi data, pembuatan peta final dan infografis hasil, hingga presentasi serta refleksi proyek.</p>
+  <details>
+  <summary><h3>A. Perencanaan Proyek Tim, Pembagian Peran, dan Jadwal Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengorganisasi proyek pemetaan skala penuh agar selesai tepat waktu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun rencana kerja tim 4–5 orang dengan pembagian peran jelas, daftar alat, dan linimasa pelaksanaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian 4 peran inti: Koordinator/Navigator, Pembidik Instrumen, Pemegang Pita/Tongkat, Pencatat & Sketsa.</li>
+    <li>Penyiapan daftar perlengkapan dan kalibrasi alat sebelum turun ke lapangan.</li>
+    <li>Penyusunan jadwal 3 fase: Persiapan & Ukur (Hari 1–2), Olah & Plot (Hari 3), Finalisasi & Presentasi (Hari 4).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Piagam proyek mini (*project charter*) adalah dokumen ringkas satu halaman yang memuat batas lokasi target, anggota tim, peran, alat, dan target ketelitian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan target mutu sebelum memulai: ketelitian penutupan poligon minimal $1:250$, deviasi garis cek maksimal $0,5\%$, dan batas kesalahan plot peta maksimal $\pm 0,5\text{ mm}$ di kertas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tim beranggotakan 4 siswa membagi tugas: Siswa A (Navigator & Kompas), Siswa B (Pita Ukur Depan & Klinometer), Siswa C (Pita Ukur Belakang & Tongkat Bidik), Siswa D (Pencatat *Field Book* & Fotografer). Cek alat dilakukan H-1 termasuk uji indeks nol klinometer dan cek panjang pita ukur. Latihan: Buat tabel jadwal 4 hari untuk tim Anda!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dirancang untuk proyek kelompok siswa selama 1 minggu pembelajaran atau blok praktikum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengorkestrasi seluruh keterampilan dari Bab 1 hingga Bab 17. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan seluruh anggota tim tanpa pembagian peran sehingga semua berebut memegang pita atau lupa ada yang mencatat.</p>
+  </details>
+  <details>
+  <summary><h3>B. Survei Terpadu Lintas Metode di Area Target Sekolah</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan minimal tiga teknik ukur berbeda dalam satu proyek lapangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengeksekusi pengambilan data terpadu menggunakan poligon kompas/triangulasi, klinometer, dan metode offset.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kombinasi wajib: kerangka poligon/triangulasi + tinggi bangunan (klinometer) + tepi lengkung (offset).</li>
+    <li>Pengambilan minimal dua titik cek independen selama survei berlangsung.</li>
+    <li>Prosedur verifikasi data di tempat sebelum membongkar patok.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Survei terpadu adalah penggabungan metode penentuan posisi horizontal (poligon/triangulasi), detail bentuk tepi (offset), dan dimensi vertikal (klinometer/waterpass) pada satu sistem koordinat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jangan pernah mencabut patok stasiun sebelum seluruh pengecekan lapangan lulus: selisih jarak pergi-pulang $< 2\text{ cm}/20\text{ m}$, selisih FB–BB $= 180^\circ \pm 1^\circ$, dan garis cek sudah diukur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tim memetakan zona tengah sekolah yang mencakup taman berbentuk trapesium, jalan setapak melengkung (diukur dengan 7 offset tiap $3\text{ m}$), serta mengukur tinggi menara air ($14,2\text{ m}$) memakai klinometer dari dua jarak berbeda ($12\text{ m}$ dan $18\text{ m}$). Latihan: Mengapa patok tidak boleh dicabut sebelum hitungan awal cek selisih FB–BB selesai?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lokasi proyek harus aman, datar hingga miring sedang, dan mendapat izin pengelola sekolah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempraktikkan langsung integrasi metode seperti pada kajian kasus Bab 16. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membongkar patok terlalu cepat lalu menyadari di kelas bahwa satu sudut atau sisi belum tercatat.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengolahan Data, Penyeimbangan Poligon, dan Perhitungan Luas Terverifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengolah data proyek menjadi koordinat bersih dan neraca luas final.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memproses seluruh data proyek melalui tahapan koreksi standar dan memvalidasi hasilnya dengan metode pembanding.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan reduksi lereng dan koreksi Bowditch pada seluruh sisi poligon proyek.</li>
+    <li>Perhitungan luas menggunakan Shoelace Formula dan Simpson 1/3.</li>
+    <li>Verifikasi silang hasil perhitungan oleh minimal dua anggota tim secara terpisah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Verifikasi independen (*double-checking*) adalah pengerjaan ulang hitungan oleh dua orang secara terpisah untuk menghilangkan kesalahan pencet kalkulator atau rumus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan hasil hitungan manual/kalkulator Siswa D dengan lembar kerja Siswa A. Pastikan $\sum \Delta N' = 0$, $\sum \Delta E' = 0$, dan hitung rasio presisi $1 : (D/e_L)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Data poligon 6 sisi dengan keliling $240,60\text{ m}$ memiliki galat linear $0,38\text{ m}$ (rasio presisi $1:633$). Setelah koreksi Bowditch, luas inti dihitung dengan Shoelace Formula menghasilkan $2.845,4\text{ m}^2$, sedangkan jalan setapak melengkung dihitung dengan Simpson memberi $112,6\text{ m}^2$. Latihan: Bagaimana cara mengecek cepat apakah rumus Shoelace Anda tidak terbalik urutan titiknya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengolahan data dapat dibantu kalkulator ilmiah atau aplikasi lembar kerja dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan standar perhitungan Bab 10, 12, 14, dan 15 secara penuh. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan satu orang saja untuk menghitung seluruh angka tanpa ada rekan yang memeriksa ulang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Produksi Peta Final Berskala, Profil Ketinggian, dan Paket Laporan</h3></summary>
+  <p><strong>Catatan:</strong> Menghasilkan produk fisik peta lapangan dan laporan teknis yang siap dipamerkan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambar peta final berkualitas tinggi pada kertas A3 milimeter blok beserta profil tinggi objek utama dan laporan lengkap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembuatan peta final di A3 dengan koordinat Kartesius, warna legenda rapi, dan title block.</li>
+    <li>Penambahan sisipan (inset) profil tinggi bangunan/tiang utama hasil klinometer.</li>
+    <li>Pengemasan laporan akhir sesuai daftar periksa Bab 17.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta final komposit adalah peta situasi horizontal berskala yang dilengkapi sisipan (*inset*) diagram profil vertikal objek-objek penting di dalam area survei.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Plot seluruh patok dengan metode koordinat Kartesius pada kertas milimeter blok A3, gambar garis batas dengan tinta hitam, beri arsiran warna lembut untuk taman/saluran air, serta tempelkan kotak *inset* profil tinggi gedung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Peta final skala $1:250$ menampilkan seluruh halaman tengah sekolah, lengkap dengan legenda 7 simbol, skala batang $0\text{--}15\text{ m}$, panah Utara Sejati (sudah dikoreksi deklinasi $1^\circ$ Timur), serta inset grafik tinggi tiang bendera ($11,8\text{ m}$) dan gedung ($10,9\text{ m}$). Latihan: Mengapa tinta permanen sebaiknya baru digoreskan setelah validasi garis cek dengan pensil lulus?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Produk akhir berupa peta fisik A3 dan laporan cetak/PDF tanpa kewajiban digitasi GIS profesional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan seluruh kaidah kartografi Bab 11 dan standar laporan Bab 17. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menebalkan garis dengan spidol permanen sebelum menguji kesesuaian diagonal garis cek di atas gambar pensil.</p>
+  </details>
+  <details>
+  <summary><h3>E. Presentasi Teknis, Tanya Jawab Audit, dan Uji Silang Antar-Kelompok</h3></summary>
+  <p><strong>Catatan:</strong> Mempertanggungjawabkan hasil survei dan peta di hadapan penguji atau kelompok lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mempresentasikan metodologi, bukti ketelitian, dan temuan proyek secara ringkas serta menjawab pertanyaan audit teknis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur presentasi 7 menit: Tujuan & Sketsa -> Metode & Tantangan -> Hasil & Ketelitian -> Peta.</li>
+    <li>Teknik menjawab pertanyaan kritis tentang sumber galat dan validasi garis cek.</li>
+    <li>Uji silang antar-kelompok: membandingkan luas objek bersama yang diukur dua tim berbeda.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji silang antar-kelompok (*inter-team cross-check*) adalah pembandingan hasil ukur dari dua tim independen pada area atau objek yang sama untuk menilai konsistensi lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Siapkan 4 poin utama presentasi: 1) Lokasi & keliling survei, 2) Rasio ketelitian penutupan dan deviasi garis cek, 3) Luas total serta tinggi bangunan utama, 4) Satu temuan kendala lapangan dan cara tim mengatasinya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kelompok 1 dan Kelompok 2 sama-sama mengukur tinggi tiang bendera sekolah dari sisi berlawanan; Kelompok 1 memperoleh $11,8\text{ m} \pm 0,3\text{ m}$ dan Kelompok 2 memperoleh $11,6\text{ m} \pm 0,4\text{ m}$. Karena kedua rentang ketidakpastian saling beririsan, hasil dinyatakan konsisten dan sah. Latihan: Siapkan jawaban 2 kalimat jika penguji bertanya mengapa hasil luas tim Anda berbeda $1\%$ dari tim lain!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Presentasi bersifat edukatif dan berfokus pada penalaran geometris serta kejujuran data.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji kematangan pemahaman seluruh konsep pengukuran lapangan dari Bab 1–17. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal angka tanpa memahami bagaimana rumus bekerja atau tidak bisa menunjukkan lokasi patok di atas peta sendiri.</p>
+  </details>
+  <details>
+  <summary><h3>F. Refleksi Proyek, Rencana Pengembangan Lanjutan, dan Etika Data Survei</h3></summary>
+  <p><strong>Catatan:</strong> Menutup perjalanan belajar dengan refleksi kritis dan komitmen integritas data.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merefleksikan keterampilan yang dikuasai, mengenal jembatan menuju survei modern (total station, GPS/GNSS, drone), dan menjunjung etika kejujuran data.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Refleksi keterampilan: dari langkah kaki dan tali 3-4-5 hingga peta berskala penuh.</li>
+    <li>Pengenalan singkat jembatan teknologi modern: Total Station, GNSS/GPS geodetik, dan fotogrametri drone.</li>
+    <li>Etika surveyor: larangan memanipulasi angka field book agar poligon tampak menutup sempurna.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integritas data survei adalah prinsip etika mutlak bahwa setiap angka di *field book* mencerminkan pembacaan alat yang sesungguhnya dan tidak boleh direkayasa demi menutupi galat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat refleksi pribadi tim mencakup: 1) Metode paling efektif yang dipelajari, 2) Kesalahan teknis yang paling banyak memberi pelajaran, dan 3) Penerapan prinsip geometri lapangan dalam profesi teknik sipil, arsitektur, kehutanan, atau kartografi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tim mencatat bahwa meskipun survei dilakukan hanya dengan pita ukur, kompas, dan klinometer buatan sendiri, prinsip kekakuan segitiga, deteksi tarikan lokal, dan koreksi Bowditch yang mereka pelajari persis sama dengan logika algoritma di balik perangkat Total Station dan perangkat lunak GIS modern. Latihan: Mengapa memalsukan satu sudut agar segitiga berjumlah tepat $180,0^\circ$ di buku lapangan melanggar etika survei?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup buku bersifat reflektif dan orientatif, bukan pelatihan pengoperasian alat survei digital lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penutup utuh bagi keseluruhan seri *Geometri dan Pengukuran Lapangan* dari Bab 1 hingga Bab 18. (Sumber: VCET Surveying Notes; KIIT Polytechnic, Land Survey I; JECRC Foundation, Surveying Unit-5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap alat sederhana tidak lagi relevan di era GPS, padahal pemahaman geometri dasar tetap menjadi kunci untuk mendeteksi kesalahan perangkat digital.</p>
+  </details>
 </details>
