@@ -2,4234 +2,655 @@
 
 <h2>Daftar Bab Buku 27</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Geometri dalam Kehidupan" menguraikan rangkaian bab berikut: geometri pada denah rumah; sudut pada perabot dan tangga; kesebangunan pada bayangan; mengukur tinggi pohon tanpa memanjat; jarak aman tangga dan atap; pola lantai dan pemasangan keramik; kemasan dan efisiensi bahan; geometri pada roda dan rantai — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 07. Terapan &amp; Olimpiade yang sama — Buku 28 ("Soal Olimpiade Geometri"); Buku 29 ("Geometri dan Seni Bangunan") — membahas pokoknya masing-masing dan tidak diulang di sini. Ruang lingkup selebihnya tidak dibahas dalam buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku &quot;Geometri dalam Kehidupan&quot; (Bidang Matematika, Cabang Geometri, Rumpun 07. Terapan &amp; Olimpiade) membahas penerapan langsung geometri Euklides, kesebangunan, trigonometri dasar, luas, volume, dan pemantulan pada persoalan praktis sehari-hari dalam 18 bab: geometri pada denah rumah; sudut pada perabot dan tangga; kesebangunan pada bayangan; mengukur tinggi pohon tanpa memanjat; jarak aman tangga dan atap; pola lantai dan pemasangan keramik; kemasan dan efisiensi bahan; geometri pada roda dan rantai; sudut kemiringan jalan; geometri pada layang-layang; pola jahitan dan potongan kain; geometri pada lapangan olahraga; tata letak taman dan kolam; refleksi pada cermin spion; geometri pada papan rambu lalu lintas; kajian kasus renovasi kamar; perhitungan kebutuhan bahan; serta proyek mini desain taman sekolah. Buku tetangga dalam rumpun yang sama, yaitu Buku 28 (&quot;Soal Olimpiade Geometri&quot;) yang berfokus pada pembuktian teoretis kompetisi, serta buku-buku Rumpun 05 (&quot;Transformasi, Inversi &amp; Proyeksi&quot;) dan Rumpun 06 (&quot;Geometri Lanjut &amp; Pengantar Non-Euklides&quot;), tidak diulang di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Geometri pada denah rumah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui menggambar denah sederhana; Ukuran ruang; Skala denah; Contoh rumah sendiri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan geometri pada denah rumah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menggambar denah sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar denah sederhana secara tepat dalam rangkaian geometri pada denah rumah. Pada akhir subbab, pembaca sanggup membedakan menggambar denah sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam geometri pada denah rumah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar denah sederhana dalam geometri pada denah rumah</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar denah sederhana dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (menggambar denah sederhana) diurai lebih dulu, sebab kekeliruan pada geometri pada denah rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar denah sederhana bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar denah sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada denah rumah diambil kasus yang memuat menggambar denah sederhana, lalu menggambar denah sederhana dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar denah sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar denah sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada denah rumah. Ruang subbab berikutnya ("Ukuran ruang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menggambar denah sederhana meletakkan bekal bagi seluruh rangkaian geometri pada denah rumah. Ke depan, hasilnya diteruskan ke "Ukuran ruang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada denah rumah dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menggambar denah sederhana, kekeliruan khas pembaca adalah tertukar antara menggambar denah sederhana dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Ukuran ruang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ukuran ruang secara tepat dalam rangkaian geometri pada denah rumah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ukuran ruang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ukuran ruang dalam geometri pada denah rumah</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ukuran ruang sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (ukuran ruang) diurai lebih dulu, sebab kekeliruan pada geometri pada denah rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ukuran ruang diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ukuran ruang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ukuran ruang dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada ukuran ruang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ukuran ruang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ukuran ruang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada denah rumah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menggambar denah sederhana") dan subbab berikutnya ("Skala denah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar denah sederhana" sebagai bekal masuk; tanpa bekal itu, ukuran ruang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Skala denah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ukuran ruang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ukuran ruang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam geometri pada denah rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Skala denah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala denah secara tepat dalam rangkaian geometri pada denah rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala denah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok skala denah dalam geometri pada denah rumah</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala denah dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (skala denah) diurai lebih dulu, sebab kekeliruan pada geometri pada denah rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala denah bertumpu pada pakem cabang ini: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala denah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada denah rumah diambil kasus yang memuat skala denah, lalu skala denah dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala denah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala denah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada denah rumah. Ruang subbab sebelumnya ("Ukuran ruang") dan subbab berikutnya ("Contoh rumah sendiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ukuran ruang" sebagai bekal masuk; tanpa bekal itu, skala denah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh rumah sendiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada denah rumah dengan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada skala denah, kekeliruan khas pembaca adalah tertukar antara skala denah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh rumah sendiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rumah sendiri secara tepat dalam rangkaian geometri pada denah rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh rumah sendiri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rumah sendiri dalam geometri pada denah rumah</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh rumah sendiri sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — contoh rumah sendiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di geometri pada denah rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh rumah sendiri diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh rumah sendiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh rumah sendiri dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada contoh rumah sendiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh rumah sendiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh rumah sendiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada denah rumah. Ruang subbab sebelumnya ("Skala denah") dan subbab berikutnya ("Latihan mengukur di rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Skala denah" sebagai bekal masuk; tanpa bekal itu, contoh rumah sendiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengukur di rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh rumah sendiri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rumah sendiri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam geometri pada denah rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengukur di rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengukur di rumah secara tepat dalam rangkaian geometri pada denah rumah. Pada akhir subbab, pembaca sanggup membedakan latihan mengukur di rumah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam geometri pada denah rumah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengukur di rumah dalam geometri pada denah rumah</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan mengukur di rumah dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — latihan mengukur di rumah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di geometri pada denah rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan mengukur di rumah bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan mengukur di rumah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada denah rumah diambil kasus yang memuat latihan mengukur di rumah, lalu latihan mengukur di rumah dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan mengukur di rumah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan mengukur di rumah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada denah rumah. Ruang subbab sebelumnya ("Contoh rumah sendiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rumah sendiri" sebagai bekal masuk; tanpa bekal itu, latihan mengukur di rumah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal geometri pada denah rumah untuk dipakai pada bab berikutnya, "Sudut pada perabot dan tangga". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada denah rumah dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan mengukur di rumah, kekeliruan khas pembaca adalah tertukar antara latihan mengukur di rumah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas penerapan persegi panjang, perbandingan skala, serta konversi satuan panjang dan luas saat membaca dan menggambar denah rumah tinggal.</p>
+<details>
+<summary><h3>A. Menggambar denah sederhana</h3></summary>
+<p><strong>Catatan:</strong> representasi tampak atas bangunan menggunakan persegi panjang dan garis batas dinding.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan ruangan nyata berbentuk persegi panjang atau gabungan persegi panjang ke bidang gambar dua dimensi dengan orientasi sejajar.</p><h4>Poin bahasan</h4><ul><li>representasi tampak atas bangunan menggunakan persegi panjang dan garis batas dinding</li><li>Integrasi langkah ukur menuju Subbab 1B tentang ukuran ruang serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Denah adalah proyeksi ortogonal tampak atas pada ketinggian potong sekitar 1 m. Ruangan berdimensi panjang p dan lebar l digambar sebagai persegi panjang dengan sudut siku-siku 90 derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur panjang dan lebar dalam ruangan menggunakan meteran.</li><li>Tetapkan sumbu sejajar dinding utama agar sudut tetap 90 derajat.</li><li>Gambarkan batas dinding, bukaan pintu (busur seperempat lingkaran), dan jendela.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kamar tidur berukuran 4 m x 3 m dan kamar mandi 2 m x 1,5 m yang menempel di sisi timur digambar sebagai dua persegi panjang bersebelahan dengan total panjang sisi gabungan 4 + 2 = 6 m pada satu sisi dan lebar 3 m.</p><p><strong>Latihan Mandiri:</strong> Ruang tamu berbentuk L dibentuk dari persegi panjang utama 5 m x 4 m dan ceruk 2 m x 2 m. Hitung total luas lantai ruang tamu tersebut! Kunci: (5 * 4) + (2 * 2) = 20 + 4 = 24 m^2.</p><h4>Batas Cakupan</h4><p>Terbatas pada denah tampak atas datar berbidang siku-siku; elevasi atap dan struktur 3D dibahas pada Bab 5.</p><h4>Keterkaitan</h4><p>Dari: Pengantar Buku 27 Geometri dalam Kehidupan; ke: Subbab 1B tentang ukuran ruang. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 3.4 & 8.7; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggambar bukaan pintu tanpa menyertakan ruang ayun busur 90 derajat sehingga perabot bertabrakan saat dipasang.</p>
+</details>
+<details>
+<summary><h3>B. Ukuran ruang</h3></summary>
+<p><strong>Catatan:</strong> perhitungan keliling, luas bersih lantai, dan kelonggaran sirkulasi gerak di dalam ruangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas bersih dan keliling ruang serta memverifikasi kecukupan ruang gerak di antara perabot.</p><h4>Poin bahasan</h4><ul><li>perhitungan keliling, luas bersih lantai, dan kelonggaran sirkulasi gerak di dalam ruangan</li><li>Integrasi langkah ukur menuju Subbab 1C tentang skala denah serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Keliling ruang persegi panjang K = 2*(p + l) dipakai untuk kebutuhan lis dinding (plint), sedangkan luas L = p * l menentukan kapasitas lantai. Jalur sirkulasi minimal antarperabot adalah 60 cm hingga 90 cm.</p><h4>Rumus &amp; prosedur</h4><ol><li>Catat p dan l dalam satuan meter dengan ketelitian dua angka desimal.</li><li>Hitung keliling K = 2*(p + l) dan kurangi lebar bukaan pintu untuk panjang lis.</li><li>Hitung luas L = p * l dan bandingkan dengan total luas tapak perabot.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kamar berukuran 3,5 m x 3,0 m memiliki luas L = 10,5 m^2 dan keliling 2*(3,5 + 3,0) = 13,0 m. Jika ada satu pintu selebar 0,9 m, panjang lis dinding yang dibutuhkan adalah 13,0 - 0,9 = 12,1 m.</p><p><strong>Latihan Mandiri:</strong> Ruang makan 4,2 m x 3,2 m dipasangi meja 1,6 m x 0,9 m di tengah. Berapa sisa lebar gerak di kiri-kanan meja bila diletakkan simetris memanjang? Kunci: (3,2 - 0,9) / 2 = 1,15 m di tiap sisi.</p><h4>Batas Cakupan</h4><p>Fokus pada ruang berbidang datar; perhitungan ketebalan acian dan keramik dibahas khusus pada Bab 6 dan Bab 17.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1A tentang menggambar denah; ke: Subbab 1C tentang skala denah. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 3.4 & 8.7; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa mengurangi lebar pintu saat menghitung kebutuhan lis dinding sehingga bahan terbeli berlebih.</p>
+</details>
+<details>
+<summary><h3>C. Skala denah</h3></summary>
+<p><strong>Catatan:</strong> konversi dimensi nyata ke ukuran gambar melalui rasio skala 1 : N.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengonversi ukuran ruangan nyata menjadi ukuran pada kertas gambar dan sebaliknya menggunakan skala 1 : N.</p><h4>Poin bahasan</h4><ul><li>konversi dimensi nyata ke ukuran gambar melalui rasio skala 1 : N</li><li>Integrasi langkah ukur menuju Subbab 1D tentang contoh denah rumah sendiri serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Skala 1 : N berarti 1 cm pada denah mewakili N cm pada bangunan nyata. Rumus konversi: ukuran_gambar = ukuran_nyata / N, dengan kedua ukuran berada pada satuan yang sama (biasanya cm).</p><h4>Rumus &amp; prosedur</h4><ol><li>Ubah ukuran nyata dari meter ke sentimeter (kali 100).</li><li>Bagi ukuran nyata (cm) dengan penyebut skala N (misal 50 atau 100).</li><li>Pastikan seluruh ruang muat di kertas setelah menyisakan margin 2 cm tiap sisi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada skala 1 : 100, dinding sepanjang 6,5 m = 650 cm digambar sepanjang 650 / 100 = 6,5 cm. Sebaliknya, jarak 4,2 cm pada denah berskala 1 : 50 mewakili 4,2 * 50 = 210 cm = 2,1 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah rumah tapak 12 m x 8 m akan digambar di kertas A4 (area efektif 25 cm x 17 cm). Tentukan apakah skala 1 : 50 muat dan tentukan ukuran gambarnya! Kunci: 1200/50 = 24 cm (muat &lt;= 25 cm) dan 800/50 = 16 cm (muat &lt;= 17 cm), jadi muat dengan ukuran 24 cm x 16 cm.</p><h4>Batas Cakupan</h4><p>Membahas skala linier panjang; perubahan skala terhadap luas (kuadrat skala) dibahas lebih lanjut saat renovasi di Bab 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1B tentang ukuran ruang; ke: Subbab 1D tentang contoh denah rumah sendiri. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 3.4 & 8.7; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengonversi luas secara langsung dengan membagi N alih-alih N^2, atau mencampur satuan meter dan sentimeter.</p>
+</details>
+<details>
+<summary><h3>D. Contoh rumah sendiri</h3></summary>
+<p><strong>Catatan:</strong> penyusunan denah utuh rumah tipe sederhana dengan pembagian zona dan verifikasi jumlah dimensi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun denah satu lantai yang konsisten antara dimensi total luar dan jumlah dimensi ruang-ruang di dalamnya.</p><h4>Poin bahasan</h4><ul><li>penyusunan denah utuh rumah tipe sederhana dengan pembagian zona dan verifikasi jumlah dimensi</li><li>Integrasi langkah ukur menuju Subbab 1E tentang audit ukuran denah rumah serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada denah yang valid, jumlah panjang ruang berurutan pada satu sumbu ditambah tebal dinding pemisah harus tepat sama dengan panjang total kavling bangunan pada sumbu tersebut.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan dimensi luar bangunan (misal 6 m x 9 m).</li><li>Bagi ke dalam zona (teras, ruang tamu, dua kamar, dapur, kamar mandi).</li><li>Jumlahkan panjang setiap kolom ruang untuk memverifikasi kesesuaian dengan panjang luar.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rumah 6 m x 8 m dibagi dua lajur selebar 3 m: lajur kiri terdiri dari teras (1,5 m), kamar 1 (3,25 m), dan kamar 2 (3,25 m) sehingga total 1,5 + 3,25 + 3,25 = 8,0 m; lajur kanan terdiri dari ruang tamu (4,5 m), dapur (2,0 m), dan kamar mandi (1,5 m) sehingga total 8,0 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah denah selebar 7 m memiliki ruang tamu selebar 3,8 m dan koridor selebar 1,1 m di sampingnya. Berapa lebar sisa yang tersedia untuk kamar tidur di sisi paling kanan? Kunci: 7 - (3,8 + 1,1) = 2,1 m.</p><h4>Batas Cakupan</h4><p>Mengasumsikan dinding tipis ideal (garis pusat/centerline) pada tahap sketsa awal.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1C tentang skala denah; ke: Subbab 1E tentang audit ukuran denah rumah. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 3.4 & 8.7; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Jumlah panjang ruang di sisi kiri dan sisi kanan denah tidak sama sehingga bentuk luar rumah menjadi miring atau meleset.</p>
+</details>
+<details>
+<summary><h3>E. Audit ukuran denah rumah</h3></summary>
+<p><strong>Catatan:</strong> pemeriksaan silang hasil pengukuran lapangan dengan diagonal ruang untuk memastikan kesikuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa apakah sudut pertemuan dua dinding rumah benar-benar siku-siku 90 derajat menggunakan tripel Pythagoras 3-4-5.</p><h4>Poin bahasan</h4><ul><li>pemeriksaan silang hasil pengukuran lapangan dengan diagonal ruang untuk memastikan kesikuan</li><li>Integrasi langkah ukur menuju Bab 2 tentang sudut pada perabot dan tangga serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Berdasarkan kebalikan Teorema Pythagoras, suatu sudut pertemuan dua dinding tepat 90 derajat jika titik berjarak 3 satuan di dinding pertama dan 4 satuan di dinding kedua memiliki jarak miring tepat 5 satuan (misal 1,5 m, 2,0 m, dan 2,5 m).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tandai titik 1,5 m dari sudut pada dinding A dan 2,0 m pada dinding B.</li><li>Ukur jarak langsung (diagonal) antara kedua tanda tersebut.</li><li>Jika jarak miring tepat 2,5 m, sudutnya siku-siku; jika berbeda, hitung selisih kelengkungannya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengukuran di ruang tamu 4 m x 3 m menghasilkan panjang diagonal nyata 5,00 m. Karena sqrt(4^2 + 3^2) = 5,00 m, keempat sudut ruangan dipastikan tegak lurus 90 derajat.</p><p><strong>Latihan Mandiri:</strong> Sebuah ruangan berukuran 6 m x 8 m diukur diagonalnya sepanjang 10,08 m. Apakah sudut ruangan tersebut siku-siku sempurna, tumpul, atau lancip? Kunci: diagonal siku-siku seharusnya sqrt(6^2 + 8^2) = 10,00 m; karena 10,08 &gt; 10,00 m, sudut yang diukur sedikit tumpul (&gt; 90 derajat).</p><h4>Batas Cakupan</h4><p>Menutup Bab 1; beralih ke sudut perabot dan ergonomika tangga pada Bab 2.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1D tentang contoh rumah sendiri; ke: Bab 2 tentang sudut pada perabot dan tangga. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 3.4 & 8.7; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Hanya mengukur panjang dan lebar dinding tanpa memeriksa diagonal sehingga ruangan berbentuk jajar genjang terbaca sebagai persegi panjang.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Sudut pada perabot dan tangga</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui sudut meja dan kursi; Kemiringan tangga; Sudut aman pemakaian; Contoh tangga rumah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut pada perabot dan tangga sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Sudut meja dan kursi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut meja dan kursi secara tepat dalam rangkaian sudut pada perabot dan tangga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut meja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut meja dalam sudut pada perabot dan tangga</li>
-    <li>Pokok kursi pada subbab ini</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sudut meja dan kursi dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (sudut meja; kursi) diurai lebih dulu, sebab kekeliruan pada sudut pada perabot dan tangga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sudut meja dan kursi bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sudut meja dan kursi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut pada perabot dan tangga diambil kasus yang memuat sudut meja, lalu sudut meja dan kursi dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut meja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut meja dan kursi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut pada perabot dan tangga. Ruang subbab berikutnya ("Kemiringan tangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut meja dan kursi meletakkan bekal bagi seluruh rangkaian sudut pada perabot dan tangga. Ke depan, hasilnya diteruskan ke "Kemiringan tangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan sudut pada perabot dan tangga dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kemiringan tangga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kemiringan tangga secara tepat dalam rangkaian sudut pada perabot dan tangga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kemiringan tangga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kemiringan tangga dalam sudut pada perabot dan tangga</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kemiringan tangga sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Unsur istilah yang menyusunnya (kemiringan tangga) diurai lebih dulu, sebab kekeliruan pada sudut pada perabot dan tangga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kemiringan tangga diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kemiringan tangga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kemiringan tangga dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada kemiringan tangga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kemiringan tangga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kemiringan tangga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut pada perabot dan tangga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut meja dan kursi") dan subbab berikutnya ("Sudut aman pemakaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut meja dan kursi" sebagai bekal masuk; tanpa bekal itu, kemiringan tangga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut aman pemakaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kemiringan tangga sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kemiringan tangga rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut pada perabot dan tangga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sudut aman pemakaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut aman pemakaian secara tepat dalam rangkaian sudut pada perabot dan tangga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut aman pemakaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut aman pemakaian dalam sudut pada perabot dan tangga</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut aman pemakaian sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (sudut aman pemakaian) diurai lebih dulu, sebab kekeliruan pada sudut pada perabot dan tangga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut aman pemakaian diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut aman pemakaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut aman pemakaian dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada sudut aman pemakaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut aman pemakaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut aman pemakaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut pada perabot dan tangga. Ruang subbab sebelumnya ("Kemiringan tangga") dan subbab berikutnya ("Contoh tangga rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kemiringan tangga" sebagai bekal masuk; tanpa bekal itu, sudut aman pemakaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh tangga rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut aman pemakaian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sudut aman pemakaian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut pada perabot dan tangga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh tangga rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tangga rumah secara tepat dalam rangkaian sudut pada perabot dan tangga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh tangga rumah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tangga rumah dalam sudut pada perabot dan tangga</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh tangga rumah sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — contoh tangga rumah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut pada perabot dan tangga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh tangga rumah diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh tangga rumah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh tangga rumah dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada contoh tangga rumah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh tangga rumah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh tangga rumah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut pada perabot dan tangga. Ruang subbab sebelumnya ("Sudut aman pemakaian") dan subbab berikutnya ("Memeriksa hasil dengan alat ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut aman pemakaian" sebagai bekal masuk; tanpa bekal itu, contoh tangga rumah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan alat ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh tangga rumah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh tangga rumah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut pada perabot dan tangga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan alat ukur secara tepat dalam rangkaian sudut pada perabot dan tangga. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dengan alat ukur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut pada perabot dan tangga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan alat ukur dalam sudut pada perabot dan tangga</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil dengan alat ukur, dibaca persis dalam pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Istilah penyusunnya — memeriksa hasil dengan alat ukur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut pada perabot dan tangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil dengan alat ukur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil dengan alat ukur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut pada perabot dan tangga yang memuat memeriksa hasil dengan alat ukur: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada memeriksa hasil dengan alat ukur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil dengan alat ukur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil dengan alat ukur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut pada perabot dan tangga. Ruang subbab sebelumnya ("Contoh tangga rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tangga rumah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan alat ukur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut pada perabot dan tangga untuk dipakai pada bab berikutnya, "Kesebangunan pada bayangan". Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil dengan alat ukur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas analisis sudut sambungan pada meja dan kursi, geometri kemiringan anak tangga (riser dan tread), rumus kenyamanan Blondel (2R + T), serta verifikasi sudut menggunakan busur dan waterpas.</p>
+<details>
+<summary><h3>A. Sudut meja dan kursi</h3></summary>
+<p><strong>Catatan:</strong> sudut ergonomis sandaran kursi dan sambungan kaki meja terhadap bidang lantai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi sudut lancip, siku-siku, dan tumpul pada konstruksi meja dan kursi serta menghitung sudut pelengkapnya.</p><h4>Poin bahasan</h4><ul><li>sudut ergonomis sandaran kursi dan sambungan kaki meja terhadap bidang lantai</li><li>Integrasi langkah ukur menuju Subbab 2B tentang kemiringan tangga serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Meja kerja standar memiliki sudut 90 derajat antara kaki tegak dan daun meja. Kursi ergonomis umumnya memiringkan sandaran membentuk sudut tumpul 100 hingga 110 derajat terhadap dudukan (atau 10 hingga 20 derajat dari garis vertikal).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan garis horizontal dudukan kursi sebagai acuan 0 derajat.</li><li>Ukur sudut antara sandaran dan dudukan menggunakan busur derajat.</li><li>Hitung kemiringan sandaran dari garis vertikal: theta_vertikal = sudut_sandaran - 90 derajat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika sudut antara dudukan datar dan sandaran kursi adalah 105 derajat, maka sudut kemiringan sandaran terhadap garis tegak lurus (vertikal) adalah 105 - 90 = 15 derajat, dan sudut pelurus di belakang kaki kursi adalah 180 - 105 = 75 derajat.</p><p><strong>Latihan Mandiri:</strong> Sebuah rangka meja lipat membentuk segitiga sama kaki dengan sudut puncak di sambungan tengah sebesar 70 derajat. Berapa besar sudut kaki meja terhadap lantai datar? Kunci: (180 - 70) / 2 = 55 derajat.</p><h4>Batas Cakupan</h4><p>Fokus pada geometri sudut bidang datar tampak samping perabot; kekuatan bahan dan momen gaya tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1E tentang audit kesikuan ruang; ke: Subbab 2B tentang kemiringan tangga. Sumber: StairCalculators.net (2026), Blondel Comfort Rule (2R+T); OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Membaca skala luar dan skala dalam busur derajat secara terbalik sehingga sudut tumpul 105 derajat terbaca 75 derajat.</p>
+</details>
+<details>
+<summary><h3>B. Kemiringan tangga</h3></summary>
+<p><strong>Catatan:</strong> hubungan tinggi tanjakan (riser R), lebar pijakan (tread T), sudut elevasi, dan rumus Blondel 2R + T.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah anak tangga, tinggi R, lebar T, sudut kemiringan tangga, serta memeriksa kenyamanan langkah berdasarkan rumus Blondel.</p><h4>Poin bahasan</h4><ul><li>hubungan tinggi tanjakan (riser R), lebar pijakan (tread T), sudut elevasi, dan rumus Blondel 2R + T</li><li>Integrasi langkah ukur menuju Subbab 2C tentang sudut aman pemakaian serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap anak tangga memiliki tinggi vertikal R (riser) dan lebar horizontal T (tread). Rumus kenyamanan langkah Blondel menyatakan 2R + T berada pada rentang 61 cm hingga 65 cm (ideal sekitar 63 cm). Sudut tangga memenuhi tan(alpha) = R / T.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur tinggi total lantai-ke-lantai H dan bagi dengan target R (16-18 cm) untuk menentukan jumlah tanjakan bulat N.</li><li>Hitung tinggi seragam R = H / N, lalu hitung lebar pijakan T = 63 - 2R (cm).</li><li>Hitung panjang total mendatar L = (N - 1) * T dan sudut tangga alpha = arctan(R / T).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk tinggi lantai H = 280 cm dengan target R sekitar 17,5 cm, dipilih N = 280 / 17,5 = 16 tanjakan. Dengan R = 17,5 cm dan konstanta Blondel 63 cm, diperoleh T = 63 - 2*(17,5) = 28 cm. Sudut kemiringan tangga adalah arctan(17,5 / 28) = arctan(0,625) = 32,0 derajat.</p><p><strong>Latihan Mandiri:</strong> Sebuah tangga memiliki tinggi tiap tanjakan R = 18 cm dan lebar pijakan T = 26 cm. Periksa apakah tangga memenuhi rentang Blondel (61-65 cm) dan hitung panjang miring satu langkah! Kunci: 2R + T = 36 + 26 = 62 cm (memenuhi); panjang miring per langkah = sqrt(18^2 + 26^2) = sqrt(1000) sekitar 31,62 cm.</p><h4>Batas Cakupan</h4><p>Khusus tangga lurus satu arah; tangga putar atau tangga berbelok (winder) berada di luar cakupan bab ini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2A tentang sudut meja dan kursi; ke: Subbab 2C tentang sudut aman pemakaian. Sumber: StairCalculators.net (2026), Blondel Comfort Rule (2R+T); OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Menghitung jumlah pijakan T sama dengan jumlah tanjakan R padahal lantai atas sudah berfungsi sebagai pijakan terakhir (jumlah T = N - 1).</p>
+</details>
+<details>
+<summary><h3>C. Sudut aman pemakaian</h3></summary>
+<p><strong>Catatan:</strong> batas sudut nyaman tangga rumah tinggal (30 hingga 38 derajat) versus batas curam atau landai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengevaluasi apakah sudut kemiringan tangga maupun ramp aman dipakai berdasarkan batas sudut ergonomis.</p><h4>Poin bahasan</h4><ul><li>batas sudut nyaman tangga rumah tinggal (30 hingga 38 derajat) versus batas curam atau landai</li><li>Integrasi langkah ukur menuju Subbab 2D tentang contoh tangga rumah serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Tangga rumah tinggal yang nyaman memiliki sudut kemiringan 30 hingga 38 derajat (maksimum sekitar 42 derajat untuk tangga dalam ruangan privat). Di atas 45 derajat tangga terasa terlalu curam menyerupai tangga panjat, sedangkan di bawah 20 derajat lebih cocok dibuat bidang miring (ramp).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung rasio kemiringan total H_eff / L atau R / T.</li><li>Tentukan sudut alpha = arctan(R / T).</li><li>Bandingkan alpha dengan zona aman 30-38 derajat; bila di luar zona, sesuaikan jumlah N atau lebar T.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika ruang mendatar hanya tersedia L = 240 cm untuk mencapai tinggi H = 280 cm (14 langkah, T = 240/13 = 18,46 cm, R = 20 cm), sudutnya menjadi arctan(20 / 18,46) = 47,3 derajat. Karena melebihi 42 derajat, tangga ini terlalu curam dan tidak aman untuk lansia atau anak-anak.</p><p><strong>Latihan Mandiri:</strong> Sebuah tangga memiliki sudut 35 derajat dengan tinggi tanjakan R = 17,5 cm. Hitung perkiraan lebar pijakan T menggunakan nilai tan(35 derajat) = 0,70! Kunci: T = R / tan(35) = 17,5 / 0,70 = 25,0 cm.</p><h4>Batas Cakupan</h4><p>Membedakan tangga permanen rumah (Bab 2) dengan tangga sandar/portabel 75,5 derajat (Bab 5).</p><h4>Keterkaitan</h4><p>Dari: Subbab 2B tentang kemiringan tangga; ke: Subbab 2D tentang contoh tangga rumah. Sumber: StairCalculators.net (2026), Blondel Comfort Rule (2R+T); OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Mencampuradukkan batas sudut tangga permanen (30-38 derajat) dengan sudut tangga sandar portabel (75,5 derajat).</p>
+</details>
+<details>
+<summary><h3>D. Contoh tangga rumah</h3></summary>
+<p><strong>Catatan:</strong> studi perancangan utuh tangga rumah dua lantai termasuk panjang papan miring (stringer).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merancang dimensi lengkap tangga lurus dua lantai dari tinggi lantai hingga panjang balok miring penyangga (stringer).</p><h4>Poin bahasan</h4><ul><li>studi perancangan utuh tangga rumah dua lantai termasuk panjang papan miring (stringer)</li><li>Integrasi langkah ukur menuju Subbab 2E tentang verifikasi sudut alat ukur serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Panjang balok miring penyangga (stringer) antara tanjakan pertama dan puncak mengikuti Teorema Pythagoras: C = sqrt(H_langkah^2 + L^2), dengan L = (N - 1)*T dan H_langkah = (N - 1)*R jika lantai atas sejajar anak tangga teratas.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan H lantai-ke-lantai dan pilih N agar R antara 16-18 cm.</li><li>Hitung T memakai aturan Blondel 2R + T = 63-64 cm.</li><li>Hitung total panjang mendatar L = (N - 1)*T dan panjang miring C.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tinggi lantai-ke-lantai H = 306 cm dibagi N = 18 tanjakan menghasilkan R = 17 cm. Memakai 2R + T = 64 cm diperoleh T = 64 - 34 = 30 cm. Jumlah pijakan adalah 17, sehingga panjang ruang mendatar L = 17 * 30 = 510 cm = 5,1 m. Panjang garis miring antarujung anak tangga adalah 17 * sqrt(17^2 + 30^2) = 17 * 34,48 = 586,2 cm.</p><p><strong>Latihan Mandiri:</strong> Jika tersedia panjang ruang L = 360 cm dan akan dibuat 13 pijakan (14 tanjakan) untuk tinggi total 252 cm, tentukan R, T, dan nilai 2R + T! Kunci: R = 252/14 = 18 cm; T = 360/13 = 27,69 cm; 2R + T = 36 + 27,69 = 63,69 cm (nyaman).</p><h4>Batas Cakupan</h4><p>Menutup perhitungan desain tangga lurus; variasi konstruksi beton dan tulangan tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2C tentang sudut aman pemakaian; ke: Subbab 2E tentang verifikasi sudut alat ukur. Sumber: StairCalculators.net (2026), Blondel Comfort Rule (2R+T); OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Mengukur panjang miring stringer memakai tinggi total H penuh tanpa memperhatikan posisi bibir anak tangga teratas.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa sudut dengan alat ukur</h3></summary>
+<p><strong>Catatan:</strong> penggunaan waterpas, meteran saku, dan klinometer untuk memverifikasi kemiringan di lapangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi sudut perabot dan tangga yang sudah terpasang menggunakan waterpas, meteran, atau aplikasi klinometer ponsel.</p><h4>Poin bahasan</h4><ul><li>penggunaan waterpas, meteran saku, dan klinometer untuk memverifikasi kemiringan di lapangan</li><li>Integrasi langkah ukur menuju Bab 3 tentang kesebangunan pada bayangan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Bila busur besar tidak tersedia, sudut kemiringan suatu bidang miring diukur dengan meletakkan mistar sepanjang 100 cm secara horizontal (dipastikan datar memakai waterpas), lalu mengukur jarak vertikal d dari ujung mistar ke bidang miring: tan(alpha) = d / 100.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tempelkan ujung mistar 100 cm pada papan miring dan sejajarkan secara horizontal memakai waterpas.</li><li>Ukur tinggi celah vertikal d dari ujung lain mistar ke papan.</li><li>Hitung tan(alpha) = d / 100 dan periksa apakah konsisten dengan desain.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Saat memeriksa kemiringan tangga memakai mistar datar 100 cm dan waterpas, celah vertikal di ujung mistar terbaca d = 62,5 cm. Maka tan(alpha) = 62,5 / 100 = 0,625, sehingga sudut terukur adalah arctan(0,625) = 32,0 derajat.</p><p><strong>Latihan Mandiri:</strong> Sebuah ramp kursi roda diuji dengan mistar datar 100 cm dan menghasilkan tinggi vertikal d = 8 cm. Berapa persen kemiringan ramp tersebut dan berapa sudutnya (untuk sudut kecil, tan alpha sekitar alpha dalam radian)? Kunci: kemiringan = 8/100 = 8%; alpha = arctan(0,08) sekitar 4,57 derajat.</p><h4>Batas Cakupan</h4><p>Menutup Bab 2; beralih ke kesebangunan bayangan pada Bab 3.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2D tentang contoh tangga rumah; ke: Bab 3 tentang kesebangunan pada bayangan. Sumber: StairCalculators.net (2026), Blondel Comfort Rule (2R+T); OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Meletakkan mistar miring mengikuti permukaan tangga alih-alih horizontal rata waterpas sehingga nilai yang diukur menjadi sinus bukan tangen.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Kesebangunan pada bayangan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui bayangan tiang; Perbandingan tinggi dan bayangan; Contoh tongkat dan pohon; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesebangunan pada bayangan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bayangan tiang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bayangan tiang secara tepat dalam rangkaian kesebangunan pada bayangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bayangan tiang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bayangan tiang dalam kesebangunan pada bayangan</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bayangan tiang, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (bayangan tiang) diurai lebih dulu, sebab kekeliruan pada kesebangunan pada bayangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bayangan tiang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bayangan tiang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesebangunan pada bayangan yang memuat bayangan tiang: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada bayangan tiang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bayangan tiang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bayangan tiang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesebangunan pada bayangan. Ruang subbab berikutnya ("Perbandingan tinggi dan bayangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bayangan tiang meletakkan bekal bagi seluruh rangkaian kesebangunan pada bayangan. Ke depan, hasilnya diteruskan ke "Perbandingan tinggi dan bayangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bayangan tiang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbandingan tinggi dan bayangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan tinggi dan bayangan secara tepat dalam rangkaian kesebangunan pada bayangan. Pada akhir subbab, pembaca sanggup membedakan perbandingan tinggi dari bayangan dan memilih pendekatan yang tepat untuk masing-masing di dalam kesebangunan pada bayangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan tinggi dalam kesebangunan pada bayangan</li>
-    <li>Pokok bayangan pada subbab ini</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan tinggi dan bayangan dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — perbandingan tinggi; bayangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesebangunan pada bayangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan tinggi dan bayangan bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan tinggi dan bayangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesebangunan pada bayangan diambil kasus yang memuat perbandingan tinggi, lalu perbandingan tinggi dan bayangan dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan tinggi dan bayangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesebangunan pada bayangan. Ruang subbab sebelumnya ("Bayangan tiang") dan subbab berikutnya ("Contoh tongkat dan pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bayangan tiang" sebagai bekal masuk; tanpa bekal itu, perbandingan tinggi dan bayangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh tongkat dan pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kesebangunan pada bayangan dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh tongkat dan pohon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tongkat dan pohon secara tepat dalam rangkaian kesebangunan pada bayangan. Pada akhir subbab, pembaca sanggup membedakan contoh tongkat dari pohon dan memilih pendekatan yang tepat untuk masing-masing di dalam kesebangunan pada bayangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tongkat dalam kesebangunan pada bayangan</li>
-    <li>Pokok pohon pada subbab ini</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tongkat dan pohon dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — contoh tongkat; pohon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesebangunan pada bayangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tongkat dan pohon bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tongkat dan pohon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesebangunan pada bayangan diambil kasus yang memuat contoh tongkat, lalu contoh tongkat dan pohon dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tongkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tongkat dan pohon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesebangunan pada bayangan. Ruang subbab sebelumnya ("Perbandingan tinggi dan bayangan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan tinggi dan bayangan" sebagai bekal masuk; tanpa bekal itu, contoh tongkat dan pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kesebangunan pada bayangan dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh tongkat dan pohon, kekeliruan khas pembaca adalah tertukar antara contoh tongkat dan pohon, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kesebangunan pada bayangan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesebangunan pada bayangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kesebangunan pada bayangan</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesebangunan pada bayangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesebangunan pada bayangan. Ruang subbab sebelumnya ("Contoh tongkat dan pohon") dan subbab berikutnya ("Menaksir kebutuhan bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tongkat dan pohon" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir kebutuhan bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesebangunan pada bayangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir kebutuhan bahan secara tepat dalam rangkaian kesebangunan pada bayangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir kebutuhan bahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir kebutuhan bahan dalam kesebangunan pada bayangan</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir kebutuhan bahan sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — menaksir kebutuhan bahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesebangunan pada bayangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir kebutuhan bahan diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir kebutuhan bahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir kebutuhan bahan dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada menaksir kebutuhan bahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir kebutuhan bahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir kebutuhan bahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesebangunan pada bayangan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menaksir kebutuhan bahan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesebangunan pada bayangan untuk dipakai pada bab berikutnya, "Mengukur tinggi pohon tanpa memanjat". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir kebutuhan bahan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir kebutuhan bahan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesebangunan pada bayangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas model segitiga siku-siku sebangun yang dibentuk oleh benda tegak dan bayangannya di bawah sinar matahari sejajar, perbandingan tinggi dan bayangan, serta taksiran panjang bahan peneduh.</p>
+<details>
+<summary><h3>A. Bayangan tiang</h3></summary>
+<p><strong>Catatan:</strong> pembentukan segitiga siku-siku oleh tiang tegak lurus tanah dan bayangan mendatarnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memodelkan tiang tegak, panjang bayangannya di tanah datar, dan berkas sinar matahari sebagai sebuah segitiga siku-siku.</p><h4>Poin bahasan</h4><ul><li>pembentukan segitiga siku-siku oleh tiang tegak lurus tanah dan bayangan mendatarnya</li><li>Integrasi langkah ukur menuju Subbab 3B tentang perbandingan tinggi dan bayangan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Sinar matahari yang datang dari jarak sangat jauh dianggap sejajar sehingga sudut elevasi matahari (alpha) sama bagi semua benda di lokasi dan waktu yang sama. Tiang setinggi h yang tegak lurus tanah datar membentuk segitiga siku-siku dengan panjang bayangan b dan garis sinar miring.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pastikan tiang berdiri tegak lurus (90 derajat) terhadap permukaan tanah yang rata.</li><li>Tandai ujung bayangan tiang dan ukur panjang b dari pangkal tiang ke ujung bayangan.</li><li>Hubungkan puncak tiang ke ujung bayangan sebagai sisi miring segitiga siku-siku.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tiang bendera setinggi 6 m berdiri di lapangan datar dan membentuk bayangan sepanjang 4 m. Garis sinar matahari membentuk sudut elevasi tan(alpha) = 6 / 4 = 1,5, atau alpha = arctan(1,5) sekitar 56,3 derajat.</p><p><strong>Latihan Mandiri:</strong> Sebuah tongkat sepanjang 1,2 m ditancapkan tegak lurus dan menghasilkan bayangan 0,9 m. Hitung panjang jarak lurus dari puncak tongkat ke ujung bayangannya! Kunci: sqrt(1,2^2 + 0,9^2) = sqrt(2,25) = 1,5 m.</p><h4>Batas Cakupan</h4><p>Mengasumsikan permukaan tanah horizontal datar dan sinar matahari sejajar (bukan lampu jarak dekat).</p><h4>Keterkaitan</h4><p>Dari: Subbab 2E tentang verifikasi sudut; ke: Subbab 3B tentang perbandingan tinggi dan bayangan. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Menggunakan panjang bayangan dari sumber lampu jalan jarak dekat seolah-olah sinar datangnya sejajar seperti matahari.</p>
+</details>
+<details>
+<summary><h3>B. Perbandingan tinggi dan bayangan</h3></summary>
+<p><strong>Catatan:</strong> persamaan proporsi h1 / b1 = h2 / b2 berdasarkan syarat kesebangunan sudut-sudut (AA).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan kesebangunan dua segitiga bayangan dengan kriteria AA dan menyusun persamaan perbandingan untuk mencari nilai yang belum diketahui.</p><h4>Poin bahasan</h4><ul><li>persamaan proporsi h1 / b1 = h2 / b2 berdasarkan syarat kesebangunan sudut-sudut (AA)</li><li>Integrasi langkah ukur menuju Subbab 3C tentang contoh tongkat dan pohon serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Dua benda tegak pada tanah datar memiliki sudut siku-siku (90 derajat) dan sudut elevasi matahari yang sama (alpha), sehingga memenuhi syarat kesebangunan Sudut-Sudut (AA). Akibatnya berlaku proporsi: h_1 / b_1 = h_2 / b_2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Verifikasi kesamaan waktu pengukuran untuk kedua benda.</li><li>Susun rasio dengan satuan seragam: (tinggi_1 / bayangan_1) = (tinggi_2 / bayangan_2).</li><li>Selesaikan persamaan perkalian silang untuk mendapatkan variabel yang dicari.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rambu jalan setinggi 2,4 m memiliki bayangan 3,0 m. Pada saat yang sama, tiang lampu di dekatnya memiliki bayangan 10,0 m. Maka h_tiang / 10,0 = 2,4 / 3,0, sehingga h_tiang = 0,8 * 10,0 = 8,0 m.</p><p><strong>Latihan Mandiri:</strong> Seorang siswa setinggi 160 cm berdiri di samping menara yang bayangannya 18 m. Jika bayangan siswa saat itu 2,4 m, berapa tinggi menara? Kunci: 1,6 / 2,4 = h / 18 -> h = (1,6 * 18) / 2,4 = 12 m.</p><h4>Batas Cakupan</h4><p>Terbatas pada objek yang pangkalnya dapat diakses dan tanahnya rata; teknik khusus pohon berkanopi lebar dibahas pada Bab 4.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3A tentang bayangan tiang; ke: Subbab 3C tentang contoh tongkat dan pohon. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Menukar posisi pembilang dan penyebut pada salah satu sisi proporsi (h_1 / b_1 = b_2 / h_2) sehingga hasil menjadi kebalikan yang keliru.</p>
+</details>
+<details>
+<summary><h3>C. Contoh tongkat dan pohon</h3></summary>
+<p><strong>Catatan:</strong> penerapan langsung tongkat ukur standar untuk menaksir tinggi pohon atau bangunan di halaman.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan tongkat acuan di lapangan untuk menghitung tinggi objek tinggi tanpa alat ukur panjang khusus.</p><h4>Poin bahasan</h4><ul><li>penerapan langsung tongkat ukur standar untuk menaksir tinggi pohon atau bangunan di halaman</li><li>Integrasi langkah ukur menuju Subbab 3D tentang pemeriksaan hasil bayangan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Metode Thales menggunakan tongkat acuan dengan panjang diketahui (misalnya 1,5 m atau 2,0 m) yang dipegang vertikal tepat di samping area bayangan objek tinggi pada jam yang sama.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tegakkan tongkat ukur (misal h_t = 1,5 m) dengan bantuan unting-unting atau waterpas.</li><li>Ukur panjang bayangan tongkat b_t dan bayangan objek b_o secara berurutan dalam selisih waktu di bawah 5 menit.</li><li>Hitung tinggi objek h_o = h_t * (b_o / b_t).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tongkat setinggi 1,5 m menghasilkan bayangan 2,0 m, sementara pohon cemara di dekatnya menghasilkan bayangan 12,0 m. Maka tinggi pohon cemara adalah h = 1,5 * (12,0 / 2,0) = 1,5 * 6 = 9,0 m.</p><p><strong>Latihan Mandiri:</strong> Tongkat sepanjang 2,0 m menghasilkan bayangan 1,6 m, sedangkan gedung sekolah menghasilkan bayangan 8,8 m. Hitung tinggi gedung sekolah! Kunci: h = 2,0 * (8,8 / 1,6) = 2,0 * 5,5 = 11,0 m.</p><h4>Batas Cakupan</h4><p>Menekankan teknik pengukuran tongkat sederhana pada permukaan rata.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3B tentang perbandingan tinggi dan bayangan; ke: Subbab 3D tentang pemeriksaan hasil bayangan. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Menunggu terlalu lama (misal 1 jam) antara pengukuran bayangan tongkat dan pohon sehingga sudut matahari sudah berubah drastis.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> uji kewajaran hasil melalui batas sudut elevasi matahari dan pengukuran ulang dua waktu berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek akurasi taksiran tinggi menggunakan rasio dua kali pengukuran atau memeriksa kewajaran sudut elevasi.</p><h4>Poin bahasan</h4><ul><li>uji kewajaran hasil melalui batas sudut elevasi matahari dan pengukuran ulang dua waktu berbeda</li><li>Integrasi langkah ukur menuju Subbab 3E tentang perkiraan bahan peneduh serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika pengukuran dilakukan pada pagi dan siang hari pada objek yang sama, hasil perhitungan tinggi objek harus konsisten meskipun panjang bayangan memendek. Selisih rasio di bawah 5 persen menandakan pengukuran akurat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung rasio k = b_o / b_t pada pengukuran pertama dan kedua di jam berbeda.</li><li>Bandingkan kedua nilai h_o yang dihasilkan.</li><li>Periksa apakah panjang bayangan lebih pendek atau lebih panjang dari tinggi benda sesuai jam pengamatan (sekitar pukul 09.00 atau 15.00 biasanya b mendekati h).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengukuran pukul 09.00 memberi h = 1,5 * (10,0 / 1,8) = 8,33 m, dan pengukuran ulang pukul 10.30 memberi h = 1,5 * (5,6 / 1,0) = 8,40 m. Selisihnya hanya 0,07 m (0,8 persen), sehingga taksiran tinggi 8,4 m sangat andal.</p><p><strong>Latihan Mandiri:</strong> Jika tongkat 2 m memiliki bayangan 1 m pada pukul 11.00 dan pohon menghasilkan bayangan 4,5 m, taksiran tingginya 9 m. Jika pada pukul 15.00 bayangan tongkat menjadi 3 m dan bayangan pohon 13,8 m, berapa taksiran kedua dan selisihnya? Kunci: 2 * (13,8 / 3) = 9,2 m; selisih 0,2 m (sekitar 2,2 persen).</p><h4>Batas Cakupan</h4><p>Fokus pada validasi konsistensi nilai ukur lapangan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3C tentang contoh tongkat dan pohon; ke: Subbab 3E tentang perkiraan bahan peneduh. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Menganggap hasil pengukuran tunggal selalu mutlak tepat tanpa memeriksa apakah tongkat benar-benar tegak 90 derajat.</p>
+</details>
+<details>
+<summary><h3>E. Menaksir panjang atap peneduh</h3></summary>
+<p><strong>Catatan:</strong> aplikasi proyeksi bayangan untuk menentukan lebar kanopi atau atap teras agar menahan sinar matahari.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung lebar kanopi datar yang dibutuhkan untuk menaungi jendela atau teras pada sudut elevasi matahari tertentu.</p><h4>Poin bahasan</h4><ul><li>aplikasi proyeksi bayangan untuk menentukan lebar kanopi atau atap teras agar menahan sinar matahari</li><li>Integrasi langkah ukur menuju Bab 4 tentang mengukur tinggi pohon tanpa memanjat serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika dinding setinggi h_jendela ingin dilindungi dari sinar matahari yang bersudut elevasi alpha (dengan rasio tan(alpha) = h_tongkat / b_tongkat), maka lebar kanopi menjorok ke depan minimal w = h_jendela / tan(alpha) = h_jendela * (b_tongkat / h_tongkat).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan tinggi bidang dinding/jendela h_jendela yang harus tetap teduh.</li><li>Ukur rasio bayangan saat jam terpanas (misal b_tongkat / h_tongkat pada pukul 13.00 atau 14.00).</li><li>Hitung lebar minimal kanopi w = h_jendela * (b_tongkat / h_tongkat).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jendela ruang tamu setinggi 1,8 m dari lantai teras ingin tetap teduh saat sudut matahari menghasilkan bayangan 0,8 m untuk tongkat 2,0 m. Lebar kanopi yang diperlukan adalah w = 1,8 * (0,8 / 2,0) = 0,72 m (dibulatkan aman menjadi 0,8 m atau 80 cm).</p><p><strong>Latihan Mandiri:</strong> Teras rumah memiliki bukaan setinggi 2,5 m yang ingin ternaungi saat rasio bayangan terhadap tinggi benda adalah 2 : 5. Berapa lebar minimal kanopi yang harus dipasang? Kunci: w = 2,5 * (2 / 5) = 1,0 m.</p><h4>Batas Cakupan</h4><p>Menutup Bab 3; pendalaman teknik khusus mengukur pohon berkanopi dan medan tak rata dibahas di Bab 4.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3D tentang pemeriksaan hasil; ke: Bab 4 tentang mengukur tinggi pohon tanpa memanjat. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Memasang kanopi hanya selebar bingkai jendela tanpa memperhitungkan sudut datang sinar matahari sore.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Mengukur tinggi pohon tanpa memanjat</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui memilih waktu pengukuran; Mengukur panjang bayangan; Menghitung dengan perbandingan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengukur tinggi pohon tanpa memanjat sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih waktu pengukuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih waktu pengukuran secara tepat dalam rangkaian mengukur tinggi pohon tanpa memanjat. Pada akhir subbab, pembaca sanggup membedakan memilih waktu pengukuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengukur tinggi pohon tanpa memanjat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih waktu pengukuran dalam mengukur tinggi pohon tanpa memanjat</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih waktu pengukuran sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (memilih waktu pengukuran) diurai lebih dulu, sebab kekeliruan pada mengukur tinggi pohon tanpa memanjat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih waktu pengukuran diringkas oleh pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih waktu pengukuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih waktu pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada memilih waktu pengukuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih waktu pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih waktu pengukuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mengukur tinggi pohon tanpa memanjat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mengukur panjang bayangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih waktu pengukuran meletakkan bekal bagi seluruh rangkaian mengukur tinggi pohon tanpa memanjat. Ke depan, hasilnya diteruskan ke "Mengukur panjang bayangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih waktu pengukuran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mengukur panjang bayangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur panjang bayangan secara tepat dalam rangkaian mengukur tinggi pohon tanpa memanjat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengukur panjang bayangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur panjang bayangan dalam mengukur tinggi pohon tanpa memanjat</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengukur panjang bayangan dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — mengukur panjang bayangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengukur tinggi pohon tanpa memanjat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur panjang bayangan bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengukur panjang bayangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengukur tinggi pohon tanpa memanjat diambil kasus yang memuat mengukur panjang bayangan, lalu mengukur panjang bayangan dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengukur panjang bayangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengukur panjang bayangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mengukur tinggi pohon tanpa memanjat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih waktu pengukuran") dan subbab berikutnya ("Menghitung dengan perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih waktu pengukuran" sebagai bekal masuk; tanpa bekal itu, mengukur panjang bayangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung dengan perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan mengukur tinggi pohon tanpa memanjat dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengukur panjang bayangan, kekeliruan khas pembaca adalah tertukar antara mengukur panjang bayangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung dengan perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung dengan perbandingan secara tepat dalam rangkaian mengukur tinggi pohon tanpa memanjat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung dengan perbandingan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dengan perbandingan dalam mengukur tinggi pohon tanpa memanjat</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dengan perbandingan dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — menghitung dengan perbandingan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengukur tinggi pohon tanpa memanjat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung dengan perbandingan bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengukur tinggi pohon tanpa memanjat diambil kasus yang memuat menghitung dengan perbandingan, lalu menghitung dengan perbandingan dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dengan perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung dengan perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengukur tinggi pohon tanpa memanjat. Ruang subbab sebelumnya ("Mengukur panjang bayangan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur panjang bayangan" sebagai bekal masuk; tanpa bekal itu, menghitung dengan perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan mengukur tinggi pohon tanpa memanjat dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung dengan perbandingan, kekeliruan khas pembaca adalah tertukar antara menghitung dengan perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian mengukur tinggi pohon tanpa memanjat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam mengukur tinggi pohon tanpa memanjat</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengukur tinggi pohon tanpa memanjat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengukur tinggi pohon tanpa memanjat diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mengukur tinggi pohon tanpa memanjat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung dengan perbandingan") dan subbab berikutnya ("Latihan mengukur di rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung dengan perbandingan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengukur di rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan mengukur tinggi pohon tanpa memanjat dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengukur di rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengukur di rumah secara tepat dalam rangkaian mengukur tinggi pohon tanpa memanjat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan mengukur di rumah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengukur di rumah dalam mengukur tinggi pohon tanpa memanjat</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan mengukur di rumah, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (latihan mengukur di rumah) diurai lebih dulu, sebab kekeliruan pada mengukur tinggi pohon tanpa memanjat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan mengukur di rumah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan mengukur di rumah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengukur tinggi pohon tanpa memanjat yang memuat latihan mengukur di rumah: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada latihan mengukur di rumah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan mengukur di rumah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan mengukur di rumah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mengukur tinggi pohon tanpa memanjat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan mengukur di rumah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengukur tinggi pohon tanpa memanjat untuk dipakai pada bab berikutnya, "Jarak aman tangga dan atap". Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan mengukur di rumah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memperdalam prosedur lapangan mengukur tinggi pohon yang sulit dijangkau pangkal atau bayangannya, termasuk metode tongkat bayangan berkanopi, metode cermin datar (pemantulan), serta perbandingan beberapa metode.</p>
+<details>
+<summary><h3>A. Memilih waktu pengukuran</h3></summary>
+<p><strong>Catatan:</strong> penentuan jam pengamatan optimal (sudut matahari 35-55 derajat) agar rasio bayangan paling akurat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan rentang waktu terbaik untuk mengukur bayangan pohon agar galat pembacaan ujung bayangan dapat diminimalkan.</p><h4>Poin bahasan</h4><ul><li>penentuan jam pengamatan optimal (sudut matahari 35-55 derajat) agar rasio bayangan paling akurat</li><li>Integrasi langkah ukur menuju Subbab 4B tentang mengukur panjang bayangan berkanopi serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada tengah hari (sudut matahari mendekati 90 derajat), bayangan sangat pendek sehingga galat ukur beberapa sentimeter memicu kesalahan besar pada tinggi pohon. Pada pagi terlalu dini atau sore terlalu rendah, bayangan terlalu panjang dan kabur. Sudut ideal 35-55 derajat memberi rasio b/h antara 0,7 hingga 1,4.</p><h4>Rumus &amp; prosedur</h4><ol><li>Amati panjang bayangan tubuh sendiri terhadap tinggi badan.</li><li>Pilih waktu saat panjang bayangan sekitar 0,7 hingga 1,4 kali tinggi badan (biasanya pukul 08.30-10.00 atau 14.30-16.00).</li><li>Hindari kondisi mendung tebal yang membuat tepi bayangan buram.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk pohon setinggi 10 m, jika pengukuran dilakukan pukul 12.15 saat bayangan hanya 0,5 m (rasio h/b = 20), kesalahan ukur bayangan 5 cm (0,05 m) menyebabkan kesalahan tinggi pohon sebesar 20 * 0,05 = 1,0 m. Pada pukul 09.30 saat bayangan 10 m (rasio 1), kesalahan 5 cm hanya berdampak 5 cm.</p><p><strong>Latihan Mandiri:</strong> Jika tongkat 1,6 m menghasilkan bayangan 0,2 m pada siang terik, seberapa besar kesalahan taksiran tinggi jika pembacaan bayangan pohon meleset 10 cm? Kunci: rasio h/b = 1,6 / 0,2 = 8; kesalahan tinggi = 8 * 0,10 m = 0,80 m.</p><h4>Batas Cakupan</h4><p>Fokus pada sensitivitas galat waktu pengamatan bayangan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3E tentang perkiraan kanopi; ke: Subbab 4B tentang mengukur panjang bayangan berkanopi. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Melakukan pengukuran tepat di tengah hari ketika bayangan hampir hilang di bawah tajuk daun.</p>
+</details>
+<details>
+<summary><h3>B. Mengukur panjang bayangan berkanopi</h3></summary>
+<p><strong>Catatan:</strong> penentuan proyeksi titik puncak pohon yang tidak berada tepat di atas tepi bayangan tajuk daun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan titik pangkal dan ujung bayangan puncak pohon yang sebenarnya di bawah tajuk yang lebar.</p><h4>Poin bahasan</h4><ul><li>penentuan proyeksi titik puncak pohon yang tidak berada tepat di atas tepi bayangan tajuk daun</li><li>Integrasi langkah ukur menuju Subbab 4C tentang metode cermin datar serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pohon berkanopi lebar sering menjatuhkan bayangan dahan samping lebih jauh daripada bayangan pucuk tertinggi. Pengamat harus menandai bayangan pucuk tertinggi (apex) dan mengukur jarak dari tengah batang pohon ke bayangan pucuk tersebut.</p><h4>Rumus &amp; prosedur</h4><ol><li>Berdiri membelakangi matahari hingga melihat bayangan pucuk tertinggi di tanah dan beri patok tanda.</li><li>Ukur jarak mendatar dari patok tanda ke pusat batang pohon (bukan kulit batang luar).</li><li>Jika batang miring, proyeksikan titik di bawah pucuk memakai unting-unting sebelum mengukur.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah pohon mangga berbatang diameter 60 cm (jari-jari 0,3 m) memiliki jarak dari kulit luar batang ke bayangan pucuk tertinggi sejauh 11,7 m. Panjang bayangan efektif dari pusat batang adalah 11,7 + 0,3 = 12,0 m.</p><p><strong>Latihan Mandiri:</strong> Pohon beringin berdiameter batang 1,2 m memiliki jarak dari tepi batang ke ujung bayangan pucuk sejauh 14,4 m. Jika tongkat 1,5 m berbayangan 1,8 m, hitung tinggi pohon! Kunci: b_efektif = 14,4 + 0,6 = 15,0 m; h = 1,5 * (15,0 / 1,8) = 12,5 m.</p><h4>Batas Cakupan</h4><p>Membahas koreksi jari-jari batang dan identifikasi puncak pohon.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4A tentang memilih waktu pengukuran; ke: Subbab 4C tentang metode cermin datar. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Mengukur bayangan hanya sampai tepi dahan terluar padahal dahan tersebut jauh lebih rendah dari puncak pohon.</p>
+</details>
+<details>
+<summary><h3>C. Menghitung dengan perbandingan dan cermin</h3></summary>
+<p><strong>Catatan:</strong> metode alternatif menggunakan cermin datar di tanah saat cuaca mendung berdasarkan hukum pemantulan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung tinggi pohon tanpa sinar matahari menggunakan cermin datar di tanah dan prinsip kesebangunan sudut datang sama dengan sudut pantul.</p><h4>Poin bahasan</h4><ul><li>metode alternatif menggunakan cermin datar di tanah saat cuaca mendung berdasarkan hukum pemantulan</li><li>Integrasi langkah ukur menuju Subbab 4D tentang membandingkan hasil dua metode serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Berdasarkan Hukum Pemantulan cahaya (OpenStax, sudut pantul = sudut datang), ketika pengamat melihat puncak pohon tepat di tengah cermin datar di tanah, terbentuk dua segitiga siku-siku sebangun (syarat AA). Berlaku h_pohon / d_pohon = h_mata / d_pengamat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Letakkan cermin datar secara horizontal di permukaan tanah datar.</li><li>Mundurlah sambil melihat cermin hingga puncak pohon terlihat tepat di titik tengah cermin.</li><li>Ukur jarak dari cermin ke pangkal pohon (d_pohon), jarak cermin ke kaki pengamat (d_pengamat), serta tinggi mata pengamat (h_mata), lalu hitung h_pohon = h_mata * (d_pohon / d_pengamat).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Seorang siswa dengan tinggi mata h_mata = 1,5 m berdiri sejauh d_pengamat = 2,0 m dari cermin datar dan melihat puncak pohon yang berjarak d_pohon = 14,0 m dari cermin. Tinggi pohon adalah h_pohon = 1,5 * (14,0 / 2,0) = 10,5 m.</p><p><strong>Latihan Mandiri:</strong> Pada cuaca mendung, cermin datar diletakkan 12 m dari batang pohon. Pengamat dengan tinggi mata 1,6 m mundur sejauh 2,4 m dari cermin hingga puncak pohon tampak di cermin. Hitung tinggi pohon! Kunci: h = 1,6 * (12 / 2,4) = 8,0 m.</p><h4>Batas Cakupan</h4><p>Memerlukan tanah datar antara pangkal pohon dan pengamat agar sudut pantul akurat.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4B tentang bayangan berkanopi; ke: Subbab 4D tentang membandingkan hasil dua metode. Sumber: OpenStax (2022), University Physics Vol. 3 Sec. 1.2 Law of Reflection.</p><h4>Kesalahan umum</h4><p>Mengukur tinggi total badan pengamat hingga ujung rambut alih-alih tinggi mata dari permukaan tanah.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil dua metode</h3></summary>
+<p><strong>Catatan:</strong> validasi silang antara metode bayangan tongkat dan metode cermin datar atau sudut 45 derajat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa keandalan taksiran tinggi pohon dengan membandingkan metode bayangan dan metode cermin atau penggaris pengamat.</p><h4>Poin bahasan</h4><ul><li>validasi silang antara metode bayangan tongkat dan metode cermin datar atau sudut 45 derajat</li><li>Integrasi langkah ukur menuju Subbab 4E tentang proyek ukur pohon di halaman serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Selain metode cermin, tersedia metode penggaris 45 derajat (memegang tongkat vertikal sepanjang jarak mata-ke-tangan sehingga tinggi sejajar jarak datar ke pohon). Perbandingan dua metode independen meminimalkan kesalahan sistematis.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung taksiran tinggi h_1 memakai metode bayangan tongkat.</li><li>Hitung taksiran tinggi h_2 memakai metode cermin datar.</li><li>Hitung rata-rata (h_1 + h_2)/2 dan pastikan selisih relatifnya di bawah 5 persen.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Metode bayangan menghasilkan tinggi pohon 10,6 m, sedangkan metode cermin menghasilkan 10,4 m. Rata-rata kedua pengukuran adalah (10,6 + 10,4) / 2 = 10,5 m dengan selisih relatif 0,2 / 10,5 = 1,9 persen (sangat konsisten).</p><p><strong>Latihan Mandiri:</strong> Pengukuran bayangan menghasilkan 14,8 m dan metode cermin menghasilkan 15,2 m. Hitung nilai rata-rata dan selisih persentasenya terhadap rata-rata! Kunci: rata-rata = 15,0 m; selisih = 0,4 / 15,0 = 2,67 persen.</p><h4>Batas Cakupan</h4><p>Fokus pada kontrol kualitas hasil ukur non-kontak.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4C tentang metode cermin datar; ke: Subbab 4E tentang proyek ukur pohon di halaman. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Mengabaikan perbedaan hasil yang jauh (&gt; 15 persen) akibat salah satu permukaan tanah miring.</p>
+</details>
+<details>
+<summary><h3>E. Proyek ukur pohon di halaman</h3></summary>
+<p><strong>Catatan:</strong> pelaksanaan pengukuran mandiri pohon atau tiang di lingkungan rumah dengan pencatatan terstruktur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merancang lembar pengamatan lapangan, mengeksekusi pengukuran tanpa memanjat, dan melaporkan hasil akhir beserta batas kesalahannya.</p><h4>Poin bahasan</h4><ul><li>pelaksanaan pengukuran mandiri pohon atau tiang di lingkungan rumah dengan pencatatan terstruktur</li><li>Integrasi langkah ukur menuju Bab 5 tentang jarak aman tangga dan atap serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Laporan pengukuran mandiri harus memuat dimensi tongkat/tinggi mata, panjang bayangan atau jarak ke cermin, jam pengukuran, kondisi permukaan tanah, serta hasil perhitungan lengkap.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih satu objek tinggi di lingkungan sekitar (pohon, tiang listrik, atau atap rumah).</li><li>Catat seluruh parameter ukur pada dua metode atau dua waktu berbeda.</li><li>Hitung tinggi objek beserta rentang toleransi kesalahannya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada pengukuran tiang lampu kompleks: tinggi mata 1,55 m, jarak mata ke cermin 1,80 m, jarak cermin ke tiang 9,00 m menghasilkan h = 1,55 * (9,00 / 1,80) = 7,75 m. Cek ulang dengan jarak cermin 2,70 m dan jarak tiang 13,50 m memberi 1,55 * 5 = 7,75 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah pohon kelapa diukur memakai dua jarak cermin: pada d_pengamat = 1,5 m diperoleh d_pohon = 10,5 m; dengan h_mata = 1,65 m, berapa tinggi pohon tersebut? Kunci: 1,65 * (10,5 / 1,5) = 1,65 * 7 = 11,55 m.</p><h4>Batas Cakupan</h4><p>Menutup Bab 4; beralih ke analisis jarak aman tangga sandar dan atap pada Bab 5.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4D tentang pemeriksaan dua metode; ke: Bab 5 tentang jarak aman tangga dan atap. Sumber: OpenStax (2020a), Elementary Algebra 2e Sec. 8.7; Kemendikbudristek (2022), Kesebangunan.</p><h4>Kesalahan umum</h4><p>Mengukur jarak cermin ke pohon secara miring mengikuti lereng parit alih-alih jarak mendatar lurus.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Jarak aman tangga dan atap</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui kemiringan aman tangga; Panjang tangga; Jarak ke dinding; Contoh tangga darurat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jarak aman tangga dan atap sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kemiringan aman tangga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kemiringan aman tangga secara tepat dalam rangkaian jarak aman tangga dan atap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kemiringan aman tangga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kemiringan aman tangga dalam jarak aman tangga dan atap</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kemiringan aman tangga, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — kemiringan aman tangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jarak aman tangga dan atap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kemiringan aman tangga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kemiringan aman tangga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak aman tangga dan atap yang memuat kemiringan aman tangga: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada kemiringan aman tangga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kemiringan aman tangga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kemiringan aman tangga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak aman tangga dan atap. Ruang subbab berikutnya ("Panjang tangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kemiringan aman tangga meletakkan bekal bagi seluruh rangkaian jarak aman tangga dan atap. Ke depan, hasilnya diteruskan ke "Panjang tangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Panjang tangga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang tangga secara tepat dalam rangkaian jarak aman tangga dan atap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok panjang tangga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panjang tangga dalam jarak aman tangga dan atap</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: panjang tangga dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — panjang tangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jarak aman tangga dan atap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada panjang tangga bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal panjang tangga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jarak aman tangga dan atap diambil kasus yang memuat panjang tangga, lalu panjang tangga dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data panjang tangga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga panjang tangga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak aman tangga dan atap. Ruang subbab sebelumnya ("Kemiringan aman tangga") dan subbab berikutnya ("Jarak ke dinding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kemiringan aman tangga" sebagai bekal masuk; tanpa bekal itu, panjang tangga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jarak ke dinding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan jarak aman tangga dan atap dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Jarak ke dinding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak ke dinding secara tepat dalam rangkaian jarak aman tangga dan atap. Pada akhir subbab, pembaca sanggup membedakan jarak ke dinding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jarak aman tangga dan atap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jarak ke dinding dalam jarak aman tangga dan atap</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jarak ke dinding, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (jarak ke dinding) diurai lebih dulu, sebab kekeliruan pada jarak aman tangga dan atap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jarak ke dinding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jarak ke dinding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak aman tangga dan atap yang memuat jarak ke dinding: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada jarak ke dinding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jarak ke dinding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jarak ke dinding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jarak aman tangga dan atap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Panjang tangga") dan subbab berikutnya ("Contoh tangga darurat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang tangga" sebagai bekal masuk; tanpa bekal itu, jarak ke dinding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh tangga darurat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jarak ke dinding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh tangga darurat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tangga darurat secara tepat dalam rangkaian jarak aman tangga dan atap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh tangga darurat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tangga darurat dalam jarak aman tangga dan atap</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh tangga darurat, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh tangga darurat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jarak aman tangga dan atap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh tangga darurat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh tangga darurat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak aman tangga dan atap yang memuat contoh tangga darurat: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada contoh tangga darurat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh tangga darurat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh tangga darurat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jarak aman tangga dan atap. Ruang subbab sebelumnya ("Jarak ke dinding") dan subbab berikutnya ("Memeriksa hasil dengan alat ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak ke dinding" sebagai bekal masuk; tanpa bekal itu, contoh tangga darurat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan alat ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan alat ukur secara tepat dalam rangkaian jarak aman tangga dan atap. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dengan alat ukur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jarak aman tangga dan atap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan alat ukur dalam jarak aman tangga dan atap</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil dengan alat ukur, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — memeriksa hasil dengan alat ukur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jarak aman tangga dan atap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil dengan alat ukur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil dengan alat ukur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak aman tangga dan atap yang memuat memeriksa hasil dengan alat ukur: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada memeriksa hasil dengan alat ukur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil dengan alat ukur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil dengan alat ukur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak aman tangga dan atap. Ruang subbab sebelumnya ("Contoh tangga darurat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tangga darurat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan alat ukur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jarak aman tangga dan atap untuk dipakai pada bab berikutnya, "Pola lantai dan pemasangan keramik". Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil dengan alat ukur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas aturan keselamatan tangga sandar 4 banding 1 (OSHA 1926.1053), penentuan panjang tangga memakai Teorema Pythagoras, jarak dasar ke dinding, contoh tangga darurat, serta verifikasi posisi di lapangan.</p>
+<details>
+<summary><h3>A. Kemiringan aman tangga</h3></summary>
+<p><strong>Catatan:</strong> aturan perbandingan 4 : 1 (jarak dasar 1 satuan tiap 4 satuan tinggi tumpuan, sudut sekitar 75,5 hingga 76 derajat).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan mekanis dan geometris di balik aturan keselamatan tangga sandar 4 : 1.</p><h4>Poin bahasan</h4><ul><li>aturan perbandingan 4 : 1 (jarak dasar 1 satuan tiap 4 satuan tinggi tumpuan, sudut sekitar 75,5 hingga 76 derajat)</li><li>Integrasi langkah ukur menuju Subbab 5B tentang panjang tangga minimum serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Standar OSHA 1926.1053(b)(4) menetapkan kemiringan tangga sandar pada rasio tinggi-ke-jarak 4 : 1 (atau jarak dasar seperempat panjang kerja tangga). Dalam segitiga siku-siku, rasio 4 : 1 membentuk sudut arctan(4) = 75,96 derajat (atau arccos(1/4) = 75,52 derajat terhadap lantai).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan tinggi titik sandar tangga di dinding (h).</li><li>Terapkan rasio 4 : 1 sehingga jarak dasar tangga ke dinding d = h / 4.</li><li>Pastikan sudutnya berada di sekitar 75 hingga 76 derajat agar kaki tangga tidak tergelincir keluar dan tidak terjungkal ke belakang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk menopang tangga pada bibir atap setinggi h = 4,0 m, jarak dasar kaki tangga dari dinding harus d = 4,0 / 4 = 1,0 m. Sudut kemiringannya terhadap tanah adalah arctan(4,0 / 1,0) = 75,96 derajat.</p><p><strong>Latihan Mandiri:</strong> Jika titik tumpuan tangga berada pada ketinggian 6,0 m di dinding, berapakah jarak aman kaki tangga dari dasar dinding menurut aturan 4 : 1? Kunci: d = 6,0 / 4 = 1,5 m.</p><h4>Batas Cakupan</h4><p>Khusus tangga sandar portabel; tangga tetap dalam rumah sudah dibahas pada Bab 2.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4E tentang proyek ukur pohon; ke: Subbab 5B tentang panjang tangga minimum. Sumber: OSHA 1926.1053(b)(4) / DailySafetyMoment (2025), 4-to-1 Rule; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Menempatkan kaki tangga terlalu jauh dari dinding (sudut &lt; 65 derajat) sehingga kaki tangga mudah tergelincir.</p>
+</details>
+<details>
+<summary><h3>B. Panjang tangga</h3></summary>
+<p><strong>Catatan:</strong> perhitungan panjang kerja tangga menggunakan Teorema Pythagoras ditambah perpanjangan ujung atap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang tangga minimum yang dibutuhkan untuk mencapai atap atau jendela tertentu.</p><h4>Poin bahasan</h4><ul><li>perhitungan panjang kerja tangga menggunakan Teorema Pythagoras ditambah perpanjangan ujung atap</li><li>Integrasi langkah ukur menuju Subbab 5C tentang jarak ke dinding serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Dengan tinggi tumpuan h dan jarak dasar d = h / 4, panjang kerja tangga miring hingga bibir atap adalah L_kerja = sqrt(h^2 + d^2) sekitar 1,031 * h. Untuk akses naik ke atas atap dengan aman, standar OSHA mensyaratkan tangga menjulur minimal 0,9 m (3 kaki) di atas bibir atap.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung d = h / 4 dari tinggi tumpuan h.</li><li>Hitung panjang miring L_kerja = sqrt(h^2 + d^2).</li><li>Tambahkan 0,9 m (atau 1,0 m praktis) bila pengguna akan melangkah naik ke atas atap.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Atap rumah setinggi h = 4,0 m membutuhkan jarak dasar d = 1,0 m dan panjang kerja L_kerja = sqrt(4,0^2 + 1,0^2) = sqrt(17) = 4,12 m. Dengan tambahan juluran atas 0,9 m, panjang total tangga minimal adalah 4,12 + 0,9 = 5,02 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah talang air berada pada ketinggian 4,8 m dan diletakkan tangga dengan jarak dasar 1,2 m. Hitung panjang kerja tangga hingga talang tersebut! Kunci: sqrt(4,8^2 + 1,2^2) = sqrt(23,04 + 1,44) = sqrt(24,48) sekitar 4,95 m.</p><h4>Batas Cakupan</h4><p>Mengabaikan panjang sambungan tumpang tindih (overlap) pada tangga teleskopik atau tangga ekstensi dua bagian.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5A tentang kemiringan aman; ke: Subbab 5C tentang jarak ke dinding. Sumber: OSHA 1926.1053(b)(4) / DailySafetyMoment (2025), 4-to-1 Rule; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Membeli tangga dengan panjang tepat sama dengan tinggi dinding (misal 4 m untuk dinding 4 m) sehingga tangga terlalu tegak atau tidak sampai bibir atap.</p>
+</details>
+<details>
+<summary><h3>C. Jarak ke dinding</h3></summary>
+<p><strong>Catatan:</strong> penentuan ruang kosong di depan dinding dan kompensasi apabila dasar terhalang taman atau selokan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa ketersediaan ruang datar di depan dinding untuk menempatkan kaki tangga pada jarak aman.</p><h4>Poin bahasan</h4><ul><li>penentuan ruang kosong di depan dinding dan kompensasi apabila dasar terhalang taman atau selokan</li><li>Integrasi langkah ukur menuju Subbab 5D tentang contoh tangga darurat serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika panjang tangga L sudah tetap (misal 5,0 m), penempatan aman mensyaratkan jarak dasar d = L / 4 = 1,25 m dari dinding. Tinggi tumpuan vertikal yang dicapai menjadi h = sqrt(L^2 - d^2) sekitar 0,968 * L.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa panjang tangga yang tersedia (L).</li><li>Hitung jarak dasar aman d = L / 4.</li><li>Verifikasi bahwa di lantai tidak ada rintangan selokan atau taman pada jarak d dari dinding.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tangga sepanjang L = 4,0 m diletakkan dengan jarak kaki tangga d = 4,0 / 4 = 1,0 m dari dinding. Ketinggian tumpuan yang tercapai di dinding adalah h = sqrt(4,0^2 - 1,0^2) = sqrt(15) = 3,87 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah tangga sepanjang 6,0 m hendak dipakai untuk mengecat dinding. Jika kaki tangga ditempatkan 1,5 m dari dinding, berapa tinggi maksimum yang dicapai ujung atas tangga? Kunci: sqrt(6,0^2 - 1,5^2) = sqrt(36 - 2,25) = sqrt(33,75) sekitar 5,81 m.</p><h4>Batas Cakupan</h4><p>Fokus pada jarak bebas horizontal dan kestabilan alas tumpu datar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5B tentang panjang tangga; ke: Subbab 5D tentang contoh tangga darurat. Sumber: OSHA 1926.1053(b)(4) / DailySafetyMoment (2025), 4-to-1 Rule; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Menempatkan kaki tangga di atas permukaan miring atau tanah gembur tanpa alas perata.</p>
+</details>
+<details>
+<summary><h3>D. Contoh tangga darurat</h3></summary>
+<p><strong>Catatan:</strong> analisis geometris jalur tangga evakuasi luar dan jarak aman dari bukaan jendela lantai atas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merencanakan penempatan tangga darurat atau tangga lipat penyelamatan untuk jendela lantai dua.</p><h4>Poin bahasan</h4><ul><li>analisis geometris jalur tangga evakuasi luar dan jarak aman dari bukaan jendela lantai atas</li><li>Integrasi langkah ukur menuju Subbab 5E tentang uji posisi tangga di lapangan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada simulasi evakuasi jendela lantai dua setinggi h dari tanah, tangga harus bersandar di bawah ambang jendela dengan sudut 75 derajat dan panjang cukup agar pelarian tetap aman tanpa celah lompatan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur tinggi ambang jendela h dari permukaan tanah luar.</li><li>Tentukan jarak aman alas tangga d = h / 4 dan periksa apakah halaman cukup luas.</li><li>Hitung panjang tangga minimum L = sqrt(h^2 + d^2) + 0,9 m bila perlu pegangan keluar.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ambang jendela kamar lantai dua berada di ketinggian h = 4,4 m di atas halaman berumput datar. Jarak alas tangga aman adalah d = 4,4 / 4 = 1,1 m, dan panjang kerja hingga ambang jendela adalah sqrt(4,4^2 + 1,1^2) = sqrt(20,57) = 4,54 m.</p><p><strong>Latihan Mandiri:</strong> Halaman di bawah jendela darurat setinggi 3,6 m hanya memiliki lebar datar 1,0 m sebelum pagar tembok. Apakah jarak dasar aman 4 : 1 terpenuhi, dan berapa panjang kerja tangganya? Kunci: jarak perlu 3,6/4 = 0,9 m (&lt;= 1,0 m, terpenuhi); panjang kerja = sqrt(3,6^2 + 0,9^2) = sqrt(13,77) sekitar 3,71 m.</p><h4>Batas Cakupan</h4><p>Membahas aspek geometris penempatan; spesifikasi beban maksimal bahan tangga tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5C tentang jarak ke dinding; ke: Subbab 5E tentang uji posisi tangga di lapangan. Sumber: OSHA 1926.1053(b)(4) / DailySafetyMoment (2025), 4-to-1 Rule; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Menyandarkan tangga tepat di kaca jendela alih-alih di dinding kokoh atau kusen sampingnya.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa posisi tangga di lapangan</h3></summary>
+<p><strong>Catatan:</strong> uji cepat tanpa meteran (metode berdiri tegak tangan lurus) dan verifikasi rasio 4 : 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi sudut 75,5 derajat secara cepat di lapangan menggunakan tes antropometri atau klinometer.</p><h4>Poin bahasan</h4><ul><li>uji cepat tanpa meteran (metode berdiri tegak tangan lurus) dan verifikasi rasio 4 : 1</li><li>Integrasi langkah ukur menuju Bab 6 tentang pola lantai dan pemasangan keramik serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Uji berdiri praktis: berdiri tegak dengan ujung jari kaki menyentuh kaki tangga, lalu julurkan kedua lengan lurus ke depan (90 derajat dari tubuh). Jika telapak tangan tepat menggenggam anak tangga setinggi bahu, sudut tangga mendekati 75 derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tempelkan ujung sepatu di dasar kaki tangga dalam posisi berdiri tegak.</li><li>Julurkan lengan lurus ke depan sejajar bahu.</li><li>Jika lengan terlalu menekuk, tangga terlalu curam (geser kaki tangga menjauh); jika tubuh harus condong ke depan untuk meraih tangga, tangga terlalu landai.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Seseorang dengan tinggi bahu 140 cm dan panjang jangkauan lengan 36 cm berdiri di dasar tangga. Rasio tinggi bahu terhadap panjang lengan adalah 140 / 36 = 3,89, yang menghasilkan sudut tangga arctan(3,89) = 75,6 derajat (sangat mendekati standar 75,5 derajat).</p><p><strong>Latihan Mandiri:</strong> Jika seseorang memiliki tinggi bahu 144 cm dan panjang lengan 40 cm, sudut tangga berapakah yang terbentuk saat telapak tangannya tepat menyentuh anak tangga? Kunci: arctan(144 / 40) = arctan(3,6) sekitar 74,47 derajat (aman mendekati 75 derajat).</p><h4>Batas Cakupan</h4><p>Menutup Bab 5; beralih ke pemasangan lantai dan keramik pada Bab 6.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5D tentang contoh tangga darurat; ke: Bab 6 tentang pola lantai dan pemasangan keramik. Sumber: OSHA 1926.1053(b)(4) / DailySafetyMoment (2025), 4-to-1 Rule; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Mengabaikan penguncian pengait (lock) pada tangga ekstensi sebelum memanjat.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Pola lantai dan pemasangan keramik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui menghitung luas lantai; Menghitung kebutuhan keramik; Pola pemasangan; Menaksir sisa bahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola lantai dan pemasangan keramik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menghitung luas lantai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung luas lantai secara tepat dalam rangkaian pola lantai dan pemasangan keramik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung luas lantai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung luas lantai dalam pola lantai dan pemasangan keramik</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung luas lantai sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — menghitung luas lantai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola lantai dan pemasangan keramik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung luas lantai diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung luas lantai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung luas lantai dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada menghitung luas lantai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung luas lantai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung luas lantai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola lantai dan pemasangan keramik. Ruang subbab berikutnya ("Menghitung kebutuhan keramik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung luas lantai meletakkan bekal bagi seluruh rangkaian pola lantai dan pemasangan keramik. Ke depan, hasilnya diteruskan ke "Menghitung kebutuhan keramik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung luas lantai sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung luas lantai rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pola lantai dan pemasangan keramik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung kebutuhan keramik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung kebutuhan keramik secara tepat dalam rangkaian pola lantai dan pemasangan keramik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung kebutuhan keramik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung kebutuhan keramik dalam pola lantai dan pemasangan keramik</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung kebutuhan keramik, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — menghitung kebutuhan keramik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pola lantai dan pemasangan keramik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung kebutuhan keramik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung kebutuhan keramik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola lantai dan pemasangan keramik yang memuat menghitung kebutuhan keramik: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada menghitung kebutuhan keramik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung kebutuhan keramik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung kebutuhan keramik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola lantai dan pemasangan keramik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung luas lantai") dan subbab berikutnya ("Pola pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung luas lantai" sebagai bekal masuk; tanpa bekal itu, menghitung kebutuhan keramik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pola pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung kebutuhan keramik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pola pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola pemasangan secara tepat dalam rangkaian pola lantai dan pemasangan keramik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pola pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pola pemasangan dalam pola lantai dan pemasangan keramik</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pola pemasangan, dibaca persis dalam pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Istilah penyusunnya — pola pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pola lantai dan pemasangan keramik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pola pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pola pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola lantai dan pemasangan keramik yang memuat pola pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada pola pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pola pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pola pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola lantai dan pemasangan keramik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung kebutuhan keramik") dan subbab berikutnya ("Menaksir sisa bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung kebutuhan keramik" sebagai bekal masuk; tanpa bekal itu, pola pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir sisa bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menaksir sisa bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir sisa bahan secara tepat dalam rangkaian pola lantai dan pemasangan keramik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menaksir sisa bahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir sisa bahan dalam pola lantai dan pemasangan keramik</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir sisa bahan, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — menaksir sisa bahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola lantai dan pemasangan keramik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir sisa bahan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir sisa bahan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola lantai dan pemasangan keramik yang memuat menaksir sisa bahan: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada menaksir sisa bahan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir sisa bahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir sisa bahan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola lantai dan pemasangan keramik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pola pemasangan") dan subbab berikutnya ("Menaksir kebutuhan bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola pemasangan" sebagai bekal masuk; tanpa bekal itu, menaksir sisa bahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir kebutuhan bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir sisa bahan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir kebutuhan bahan secara tepat dalam rangkaian pola lantai dan pemasangan keramik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menaksir kebutuhan bahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir kebutuhan bahan dalam pola lantai dan pemasangan keramik</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir kebutuhan bahan dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — menaksir kebutuhan bahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola lantai dan pemasangan keramik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir kebutuhan bahan bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir kebutuhan bahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola lantai dan pemasangan keramik diambil kasus yang memuat menaksir kebutuhan bahan, lalu menaksir kebutuhan bahan dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir kebutuhan bahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir kebutuhan bahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola lantai dan pemasangan keramik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menaksir sisa bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir sisa bahan" sebagai bekal masuk; tanpa bekal itu, menaksir kebutuhan bahan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pola lantai dan pemasangan keramik untuk dipakai pada bab berikutnya, "Kemasan dan efisiensi bahan". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pola lantai dan pemasangan keramik dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menaksir kebutuhan bahan, kekeliruan khas pembaca adalah tertukar antara menaksir kebutuhan bahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas perhitungan luas lantai bersih, konversi ke jumlah dus keramik, teori teselasi (pengubinan) poligon beraturan, serta penaksiran sisa potongan dan cadangan bahan.</p>
+<details>
+<summary><h3>A. Menghitung luas lantai</h3></summary>
+<p><strong>Catatan:</strong> dekomposisi bentuk lantai menjadi persegi panjang dan segitiga untuk memperoleh luas total.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memecah lantai ruangan berbentuk tidak beraturan menjadi sub-bidang sederhana dan menghitung luas totalnya secara tepat.</p><h4>Poin bahasan</h4><ul><li>dekomposisi bentuk lantai menjadi persegi panjang dan segitiga untuk memperoleh luas total</li><li>Integrasi langkah ukur menuju Subbab 6B tentang menghitung kebutuhan keramik serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Lantai yang memiliki ceruk, tiang kolom, atau sudut miring dipecah menjadi gabungan persegi panjang (L = p * l), segitiga siku-siku (L = 0,5 * a * t), atau trapesium (L = 0,5 * (a + b) * t), lalu dikurangi luas bagian yang tidak dikeramik (seperti kolom struktural).</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar sketsa lantai beserta seluruh dimensi tepi.</li><li>Bagi bidang menjadi persegi panjang dan segitiga tanpa tumpang tindih.</li><li>Jumlahkan luas seluruh bagian positif dan kurangi luas lubang atau pilar.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lantai ruang keluarga berukuran utama 6 m x 4 m memiliki ceruk dapur 2 m x 1,5 m dan sebuah pilar persegi 0,4 m x 0,4 m di tengah. Luas bersih lantai adalah (6 * 4) + (2 * 1,5) - (0,4 * 0,4) = 24 + 3 - 0,16 = 26,84 m^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah teras berbentuk trapesium siku-siku dengan sisi sejajar 5 m dan 3 m serta tinggi (lebar teras) 2,5 m akan dipasang keramik. Hitung luas lantai teras tersebut! Kunci: 0,5 * (5 + 3) * 2,5 = 10,0 m^2.</p><h4>Batas Cakupan</h4><p>Khusus permukaan lantai datar; perhitungan cat dinding dibahas pada Bab 16 dan 17.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5E tentang uji posisi tangga; ke: Subbab 6B tentang menghitung kebutuhan keramik. Sumber: K12 LibreTexts (2020), Sec. 8.19 Tessellations; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Menghitung bagian sudut potongan dua kali saat membagi denah berbentuk huruf L.</p>
+</details>
+<details>
+<summary><h3>B. Menghitung kebutuhan keramik</h3></summary>
+<p><strong>Catatan:</strong> pembagian luas lantai dengan luas satu keping keramik dan pembulatan ke atas menurut isi per dus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah keping dan jumlah dus keramik yang harus dibeli berdasarkan ukuran keping dan kapasitas kemasan.</p><h4>Poin bahasan</h4><ul><li>pembagian luas lantai dengan luas satu keping keramik dan pembulatan ke atas menurut isi per dus</li><li>Integrasi langkah ukur menuju Subbab 6C tentang pola pemasangan dan teselasi serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jumlah keping dasar n_dasar = ceil(L_lantai / L_keping), dengan satuan luas disamakan (misal cm^2 ke m^2: 1 m^2 = 10.000 cm^2). Jumlah dus adalah ceil(n_total / isi_per_dus).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas satu keping keramik dalam m^2 (misal 40 cm x 40 cm = 0,16 m^2).</li><li>Bagi luas lantai dengan luas keping, atau langsung bagi luas lantai dengan luas cakupan per dus (umumnya 1 m^2).</li><li>Bulatkan selalu ke atas ke bilangan bulat dus berikutnya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kamar berukuran 4,0 m x 3,5 m memiliki luas 14,0 m^2. Jika memakai keramik 50 cm x 50 cm (luas 0,25 m^2 per keping, isi 4 keping = 1 m^2 per dus), kebutuhan dasar adalah 14,0 / 0,25 = 56 keping = 14 dus.</p><p><strong>Latihan Mandiri:</strong> Sebuah ruangan seluas 18,5 m^2 akan dipasangi keramik ukuran 60 cm x 60 cm (isi 4 keping per dus, luas 1,44 m^2 per dus). Berapa jumlah minimal dus yang harus dibeli sebelum cadangan? Kunci: 18,5 / 1,44 = 12,85 -> dibulatkan ke atas menjadi 13 dus (52 keping).</p><h4>Batas Cakupan</h4><p>Menghitung kebutuhan dasar bersih sebelum faktor pemotongan dan pola miring (Subbab 6C-6D).</p><h4>Keterkaitan</h4><p>Dari: Subbab 6A tentang menghitung luas lantai; ke: Subbab 6C tentang pola pemasangan dan teselasi. Sumber: K12 LibreTexts (2020), Sec. 8.19 Tessellations; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Membulatkan ke bawah jumlah dus keramik sehingga di akhir pemasangan kurang beberapa keping dari seri warna (batch) yang sama.</p>
+</details>
+<details>
+<summary><h3>C. Pola pemasangan dan teselasi</h3></summary>
+<p><strong>Catatan:</strong> syarat sudut pengubinan poligon beraturan (jumlah sudut di satu titik sudut = 360 derajat) dan pola diagonal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan poligon beraturan mana yang dapat mengubin lantai tanpa celah serta membedakan pola pasang lurus dan diagonal.</p><h4>Poin bahasan</h4><ul><li>syarat sudut pengubinan poligon beraturan (jumlah sudut di satu titik sudut = 360 derajat) dan pola diagonal</li><li>Integrasi langkah ukur menuju Subbab 6D tentang menaksir sisa bahan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Berdasarkan syarat teselasi (K12 LibreTexts, 8.19), poligon beraturan n-sisi dapat menutup bidang tanpa celah jika sudut dalamnya alpha = 180*(n - 2)/n membagi habis 360 derajat. Hanya ada 3 poligon beraturan yang memenuhi: segitiga sama sisi (60 derajat, 6 buah), persegi (90 derajat, 4 buah), dan segi enam beraturan (120 derajat, 3 buah).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung sudut dalam poligon beraturan: alpha = 180*(n - 2)/n.</li><li>Periksa apakah 360 / alpha menghasilkan bilangan bulat.</li><li>Untuk pola persegi diagonal 45 derajat, perhitungkan kebutuhan pemotongan segitiga di sepanjang keempat tepi dinding.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segi enam beraturan (heksagon) memiliki sudut dalam 180*(6 - 2)/6 = 120 derajat. Karena 360 / 120 = 3 (bilangan bulat), tiga ubin heksagon bertemu rapat di satu titik sudut. Sebaliknya, segi lima beraturan bersudut 108 derajat tidak dapat mengubin sendiri karena 360 / 108 = 3,33 (bukan bulat).</p><p><strong>Latihan Mandiri:</strong> Periksalah apakah ubin berbentuk segi delapan beraturan (oktagon, n = 8) dapat menutup lantai seluruhnya sendirian tanpa ubin sisipan berbentuk lain! Kunci: sudut dalam oktagon = 180*(8 - 2)/8 = 135 derajat; 360 / 135 = 2,67 (bukan bulat), sehingga tidak dapat mengubin sendirian (harus dipadu dengan ubin persegi kecil bersudut 90 derajat karena 135 + 135 + 90 = 360).</p><h4>Batas Cakupan</h4><p>Fokus pada geometri pengubinan bidang datar; teknik adukan semen dan nat tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6B tentang kebutuhan keramik; ke: Subbab 6D tentang menaksir sisa bahan. Sumber: K12 LibreTexts (2020), Sec. 8.19 Tessellations; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Memesan ubin segi delapan beraturan saja tanpa memesan ubin persegi sisipan pengisi celah sudut 90 derajat.</p>
+</details>
+<details>
+<summary><h3>D. Menaksir sisa bahan</h3></summary>
+<p><strong>Catatan:</strong> perhitungan limbah potongan (waste factor) pada pola lurus (5-10 persen) dan pola diagonal (15 persen).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menaksir persentase tambahan bahan akibat pemotongan ubin di tepi dinding dan sudut ruangan.</p><h4>Poin bahasan</h4><ul><li>perhitungan limbah potongan (waste factor) pada pola lurus (5-10 persen) dan pola diagonal (15 persen)</li><li>Integrasi langkah ukur menuju Subbab 6E tentang optimasi susunan dan pembelian akhir serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika panjang ruangan tidak habis dibagi panjang keping ubin, keping terakhir harus dipotong. Pada pola lurus sejajar dinding, cadangan potongan lazimnya 5 hingga 10 persen; pada pola miring 45 derajat (diagonal), banyak segitiga tepi terbuang sehingga cadangan berkisar 12 hingga 15 persen.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bagi panjang dan lebar ruangan dengan sisi ubin untuk mengetahui baris utuh dan sisa lebar potongan.</li><li>Tentukan apakah potongan sisa dapat dipakai ulang di sisi berlawanan (jika ukuran sisa cukup lebar dan pola tidak berarah).</li><li>Tambahkan 5-10 persen (pola lurus) atau 15 persen (pola diagonal) pada total luas.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ruang 3,8 m x 3,0 m memakai keramik 40 cm x 40 cm pola lurus. Di sisi 3,8 m muat 380 / 40 = 9,5 ubin (9 utuh + 1 potongan 20 cm); di sisi 3,0 m muat 300 / 40 = 7,5 ubin (7 utuh + 1 potongan 20 cm). Karena potongan 20 cm bisa dipakai berpasangan, waste dapat ditekan ke sekitar 8 persen: 11,4 m^2 * 1,08 = 12,31 m^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah aula berukuran 6,0 m x 5,0 m (30 m^2) akan dipasang keramik 50 cm x 50 cm dengan pola diagonal 45 derajat yang membutuhkan cadangan potongan 15 persen. Berapa total luas keramik yang harus dipesan? Kunci: 30 * 1,15 = 34,5 m^2 (35 dus isi 1 m^2).</p><h4>Batas Cakupan</h4><p>Menekankan estimasi sisa potong berbasis tata letak nyata.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6C tentang pola pemasangan; ke: Subbab 6E tentang optimasi susunan dan pembelian akhir. Sumber: K12 LibreTexts (2020), Sec. 8.19 Tessellations; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Tidak memperhitungkan arah urat motif marmer sehingga potongan terbalik tidak bisa dipakai di sisi seberang.</p>
+</details>
+<details>
+<summary><h3>E. Optimasi susunan dan pembelian akhir</h3></summary>
+<p><strong>Catatan:</strong> memilih ukuran ubin dan titik awal pemasangan agar potongan tepi simetris dan hemat bahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan ukuran ubin yang paling efisien untuk suatu ruangan dan menyusun daftar pembelian akhir.</p><h4>Poin bahasan</h4><ul><li>memilih ukuran ubin dan titik awal pemasangan agar potongan tepi simetris dan hemat bahan</li><li>Integrasi langkah ukur menuju Bab 7 tentang kemasan dan efisiensi bahan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pemasangan dari garis tengah ruangan menjaga agar lebar potongan di dinding kiri dan kanan simetris (tidak menyisakan irisan sempit &lt; 1/3 lebar ubin yang mudah pecah). Memilih ubin yang membagi habis dimensi ruang secara langsung menekan limbah mendekati nol.</p><h4>Rumus &amp; prosedur</h4><ol><li>Uji dua alternatif ukuran ubin (misal 40x40 cm vs 50x50 cm) terhadap dimensi ruangan.</li><li>Hitung jumlah ubin utuh, jumlah potongan, dan total dus termasuk cadangan.</li><li>Pilih opsi dengan limbah paling kecil dan potongan tepi lebih dari setengah lebar ubin.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk ruang 4,0 m x 3,2 m (12,8 m^2): ubin 40x40 cm menghasilkan tepat 10 x 8 = 80 keping utuh tanpa potongan sama sekali! Sedangkan ubin 50x50 cm menyisakan celah 20 cm di sisi 3,2 m (perlu 8 x 7 = 56 keping = 14 m^2). Jadi ukuran 40x40 cm jauh lebih hemat.</p><p><strong>Latihan Mandiri:</strong> Lorong berukuran 6,0 m x 1,2 m akan dipasangi keramik. Bandingkan efisiensi antara ukuran 30 cm x 30 cm dan 50 cm x 50 cm jika potongan tidak dipakai ulang! Kunci: 30x30 cm membutuhkan tepat 20 x 4 = 80 keping (7,2 m^2, 0 limbah); 50x50 cm membutuhkan 12 x 3 = 36 keping (9,0 m^2, limbah 1,8 m^2). Jadi 30x30 cm lebih efisien.</p><h4>Batas Cakupan</h4><p>Menutup Bab 6; beralih ke efisiensi luas permukaan dan volume kemasan pada Bab 7.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6D tentang menaksir sisa bahan; ke: Bab 7 tentang kemasan dan efisiensi bahan. Sumber: K12 LibreTexts (2020), Sec. 8.19 Tessellations; OpenStax (2020a), Sec. 3.4.</p><h4>Kesalahan umum</h4><p>Memulai pemasangan dari sudut ruangan yang miring sehingga di dinding seberang muncul irisan keramik tipis selebar 3 cm yang rapuh.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Kemasan dan efisiensi bahan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui bentuk kemasan umum; Luas bahan kemasan; Membandingkan dua bentuk; Menilai efisiensi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kemasan dan efisiensi bahan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bentuk kemasan umum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk kemasan umum secara tepat dalam rangkaian kemasan dan efisiensi bahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bentuk kemasan umum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk kemasan umum dalam kemasan dan efisiensi bahan</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bentuk kemasan umum, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (bentuk kemasan umum) diurai lebih dulu, sebab kekeliruan pada kemasan dan efisiensi bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bentuk kemasan umum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bentuk kemasan umum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kemasan dan efisiensi bahan yang memuat bentuk kemasan umum: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada bentuk kemasan umum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bentuk kemasan umum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bentuk kemasan umum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kemasan dan efisiensi bahan. Ruang subbab berikutnya ("Luas bahan kemasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk kemasan umum meletakkan bekal bagi seluruh rangkaian kemasan dan efisiensi bahan. Ke depan, hasilnya diteruskan ke "Luas bahan kemasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bentuk kemasan umum ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Luas bahan kemasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas bahan kemasan secara tepat dalam rangkaian kemasan dan efisiensi bahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok luas bahan kemasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok luas bahan kemasan dalam kemasan dan efisiensi bahan</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah luas bahan kemasan, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (luas bahan kemasan) diurai lebih dulu, sebab kekeliruan pada kemasan dan efisiensi bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks luas bahan kemasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada luas bahan kemasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kemasan dan efisiensi bahan yang memuat luas bahan kemasan: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada luas bahan kemasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada luas bahan kemasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada luas bahan kemasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kemasan dan efisiensi bahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bentuk kemasan umum") dan subbab berikutnya ("Membandingkan dua bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk kemasan umum" sebagai bekal masuk; tanpa bekal itu, luas bahan kemasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada luas bahan kemasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Membandingkan dua bentuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua bentuk secara tepat dalam rangkaian kemasan dan efisiensi bahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan dua bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan dua bentuk dalam kemasan dan efisiensi bahan</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan dua bentuk, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — membandingkan dua bentuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kemasan dan efisiensi bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan dua bentuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan dua bentuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kemasan dan efisiensi bahan yang memuat membandingkan dua bentuk: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada membandingkan dua bentuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan dua bentuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan dua bentuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kemasan dan efisiensi bahan. Ruang subbab sebelumnya ("Luas bahan kemasan") dan subbab berikutnya ("Menilai efisiensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Luas bahan kemasan" sebagai bekal masuk; tanpa bekal itu, membandingkan dua bentuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai efisiensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dua bentuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menilai efisiensi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai efisiensi secara tepat dalam rangkaian kemasan dan efisiensi bahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai efisiensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai efisiensi dalam kemasan dan efisiensi bahan</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menilai efisiensi dipahami mengikuti pakem cabang Geometri — syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — menilai efisiensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kemasan dan efisiensi bahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menilai efisiensi bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menilai efisiensi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kemasan dan efisiensi bahan diambil kasus yang memuat menilai efisiensi, lalu menilai efisiensi dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menilai efisiensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menilai efisiensi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kemasan dan efisiensi bahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan dua bentuk") dan subbab berikutnya ("Latihan mengukur di rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua bentuk" sebagai bekal masuk; tanpa bekal itu, menilai efisiensi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengukur di rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kemasan dan efisiensi bahan dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menilai efisiensi, kekeliruan khas pembaca adalah tertukar antara menilai efisiensi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengukur di rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengukur di rumah secara tepat dalam rangkaian kemasan dan efisiensi bahan. Pada akhir subbab, pembaca sanggup membedakan latihan mengukur di rumah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kemasan dan efisiensi bahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengukur di rumah dalam kemasan dan efisiensi bahan</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan mengukur di rumah dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — latihan mengukur di rumah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kemasan dan efisiensi bahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan mengukur di rumah bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan mengukur di rumah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kemasan dan efisiensi bahan diambil kasus yang memuat latihan mengukur di rumah, lalu latihan mengukur di rumah dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan mengukur di rumah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan mengukur di rumah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kemasan dan efisiensi bahan. Ruang subbab sebelumnya ("Menilai efisiensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai efisiensi" sebagai bekal masuk; tanpa bekal itu, latihan mengukur di rumah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kemasan dan efisiensi bahan untuk dipakai pada bab berikutnya, "Geometri pada roda dan rantai". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kemasan dan efisiensi bahan dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan mengukur di rumah, kekeliruan khas pembaca adalah tertukar antara latihan mengukur di rumah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas bentuk bangun ruang kemasan (balok, kubus, tabung, prisma), perhitungan luas permukaan sebagai takaran bahan karton/kaleng, serta perbandingan rasio volume terhadap luas permukaan untuk menilai efisiensi bahan.</p>
+<details>
+<summary><h3>A. Bentuk kemasan umum</h3></summary>
+<p><strong>Catatan:</strong> identifikasi balok, kubus, dan tabung beserta elemen panjang, lebar, tinggi, dan jari-jari.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali bangun ruang pembentuk kemasan produk sehari-hari dan menghitung volumenya.</p><h4>Poin bahasan</h4><ul><li>identifikasi balok, kubus, dan tabung beserta elemen panjang, lebar, tinggi, dan jari-jari</li><li>Integrasi langkah ukur menuju Subbab 7B tentang luas bahan kemasan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Kemasan industri umumnya berbentuk balok (V = p * l * t), kubus (V = s^3), atau tabung (V = pi * r^2 * t). Pengukuran dimensi dalam menentukan kapasitas isi (1 liter = 1.000 cm^3).</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi bangun ruang kemasan (balok atau tabung).</li><li>Ukur dimensi dalam (p, l, t atau diameter d dan tinggi t) dalam cm.</li><li>Hitung volume V dan konversikan ke liter atau mililiter (1 cm^3 = 1 mL).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kotak susu UHT berbentuk balok berukuran 9 cm x 6 cm x 18,5 cm memiliki volume V = 9 * 6 * 18,5 = 999 cm^3 (sekitar 1 liter). Kaleng minuman berjari-jari r = 3,3 cm dan tinggi 11,5 cm memiliki volume V = 3,1416 * 3,3^2 * 11,5 = 393,4 cm^3 (330 mL isi bersih + ruang udara).</p><p><strong>Latihan Mandiri:</strong> Sebuah kaleng cat berbentuk tabung berdiameter 14 cm dan tinggi 20 cm. Hitung volume maksimalnya dalam liter (gunakan pi = 22/7)! Kunci: r = 7 cm; V = (22/7) * 7^2 * 20 = 3.080 cm^3 = 3,08 liter.</p><h4>Batas Cakupan</h4><p>Terbatas pada bangun ruang berpenampang seragam (prisma dan tabung); bentuk kerucut atau botol melengkung tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6E tentang optimasi ubin; ke: Subbab 7B tentang luas bahan kemasan. Sumber: OpenStax (2020b), Prealgebra 2e Sec. 9.6 Volume & Surface Area; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggunakan diameter d alih-alih jari-jari r = d/2 ke dalam rumus V = pi * r^2 * t.</p>
+</details>
+<details>
+<summary><h3>B. Luas bahan kemasan</h3></summary>
+<p><strong>Catatan:</strong> perhitungan luas permukaan bangun ruang (jaring-jaring) sebagai estimasi luas bahan pembungkus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas permukaan balok, kubus, dan tabung untuk menaksir kebutuhan kertas karton, plastik, atau pelat kaleng.</p><h4>Poin bahasan</h4><ul><li>perhitungan luas permukaan bangun ruang (jaring-jaring) sebagai estimasi luas bahan pembungkus</li><li>Integrasi langkah ukur menuju Subbab 7C tentang membandingkan dua bentuk serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Luas permukaan balok L_balok = 2*(p*l + p*t + l*t); luas permukaan kubus L_kubus = 6*s^2; luas permukaan tabung tertutup L_tabung = 2*pi*r^2 + 2*pi*r*t = 2*pi*r*(r + t).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan apakah kemasan tertutup penuh atau tanpa tutup.</li><li>Hitung luas setiap sisi pada jaring-jaring kemasan.</li><li>Jumlahkan seluruh luas sisi dan tambahkan kelonggaran lipatan lem (biasanya 5-10 persen).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kotak kardus berukuran 20 cm x 15 cm x 10 cm memiliki luas permukaan L = 2*(20*15 + 20*10 + 15*10) = 2*(300 + 200 + 150) = 2 * 650 = 1.300 cm^2 (0,13 m^2).</p><p><strong>Latihan Mandiri:</strong> Sebuah kaleng biskuit berbentuk tabung tertutup berjari-jari 10 cm dan tinggi 12 cm. Hitung luas pelat kaleng yang dibutuhkan (pi = 3,14)! Kunci: L = 2 * 3,14 * 10 * (10 + 12) = 62,8 * 22 = 1.381,6 cm^2.</p><h4>Batas Cakupan</h4><p>Fokus pada luas permukaan bersih jaring-jaring kemasan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7A tentang bentuk kemasan; ke: Subbab 7C tentang membandingkan dua bentuk. Sumber: OpenStax (2020b), Prealgebra 2e Sec. 9.6 Volume & Surface Area; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa mengalikan 2 pada luas alas dan tutup tabung atau sisi berhadapan balok.</p>
+</details>
+<details>
+<summary><h3>C. Membandingkan dua bentuk</h3></summary>
+<p><strong>Catatan:</strong> perbandingan kebutuhan bahan (luas permukaan) antara dua desain kemasan bervolume sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan dua desain kemasan berbeda ukuran atau bentuk yang menampung volume isi identik.</p><h4>Poin bahasan</h4><ul><li>perbandingan kebutuhan bahan (luas permukaan) antara dua desain kemasan bervolume sama</li><li>Integrasi langkah ukur menuju Subbab 7D tentang menilai efisiensi bahan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk volume tetap V = 1.000 cm^3, bentuk balok memanjang membutuhkan luas permukaan jauh lebih besar dibandingkan bentuk kubus 10 x 10 x 10 cm atau tabung dengan tinggi sama dengan diameter (t = 2r).</p><h4>Rumus &amp; prosedur</h4><ol><li>Pastikan kedua desain memiliki volume V yang sama.</li><li>Hitung luas permukaan masing-masing desain (L_1 dan L_2).</li><li>Hitung selisih persentase bahan: ((L_besar - L_kecil) / L_besar) * 100 persen.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk volume V = 1.000 cm^3: Desain A (kubus 10 x 10 x 10 cm) memiliki L_A = 6 * 10^2 = 600 cm^2. Desain B (balok pipih 25 x 20 x 2 cm) memiliki L_B = 2*(500 + 50 + 40) = 1.180 cm^2. Desain A menghemat bahan sebesar (1180 - 600) / 1180 = 49,2 persen.</p><p><strong>Latihan Mandiri:</strong> Dua kotak bervolume sama 512 cm^3: Kotak X berbentuk kubus 8 x 8 x 8 cm dan Kotak Y berbentuk balok 16 x 8 x 4 cm. Hitung selisih luas permukaan keduanya! Kunci: L_X = 6*64 = 384 cm^2; L_Y = 2*(128 + 64 + 32) = 448 cm^2; selisih 64 cm^2 (Kotak X lebih hemat 14,3 persen).</p><h4>Batas Cakupan</h4><p>Perbandingan berfokus pada luas permukaan bahan; aspek tumpuk palet (palletization) dibahas sebagai catatan tambahan pada Subbab 7D.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7B tentang luas bahan kemasan; ke: Subbab 7D tentang menilai efisiensi bahan. Sumber: OpenStax (2020b), Prealgebra 2e Sec. 9.6 Volume & Surface Area; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membandingkan luas permukaan dua kemasan yang volumenya berbeda tanpa menormalkannya terlebih dahulu.</p>
+</details>
+<details>
+<summary><h3>D. Menilai efisiensi</h3></summary>
+<p><strong>Catatan:</strong> rasio volume terhadap luas permukaan (V / L) sebagai indikator matematis kehematan kemasan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengevaluasi efisiensi kemasan menggunakan rasio V / L dan memahami mengapa benda bulat atau mendekati kubus paling hemat bahan.</p><h4>Poin bahasan</h4><ul><li>rasio volume terhadap luas permukaan (V / L) sebagai indikator matematis kehematan kemasan</li><li>Integrasi langkah ukur menuju Subbab 7E tentang uji kemasan di rumah serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Efisiensi bahan kemasan diukur dari rasio V / L (semakin besar V / L, semakin banyak isi yang ditampung per satuan luas bahan pembungkus). Untuk balok bervolume tetap, nilai L minimum tercapai saat p = l = t (kubus). Untuk tabung bervolume tetap, L minimum tercapai saat tinggi t = 2r (diameter).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung volume V dan luas permukaan L tiap kandidat kemasan.</li><li>Hitung rasio efisiensi E = V / L (satuan cm).</li><li>Bandingkan nilai E dan pertimbangkan kendala praktis (pegangan tangan, ruang rak).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kaleng optimal t = 2r untuk volume 1.000 cm^3 memiliki r = (1000 / (2*pi))^(1/3) = 5,42 cm dan t = 10,84 cm, dengan luas permukaan L = 2*pi*5,42*(5,42 + 10,84) = 553,6 cm^2 (rasio V/L = 1,81 cm), lebih hemat daripada kubus (600 cm^2, V/L = 1,67 cm).</p><p><strong>Latihan Mandiri:</strong> Hitunglah rasio V / L dari kotak berukuran 12 cm x 10 cm x 5 cm! Kunci: V = 600 cm^3; L = 2*(120 + 60 + 50) = 460 cm^2; rasio V/L = 600 / 460 = 1,30 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada efisiensi matematis luas permukaan vs volume.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7C tentang membandingkan dua bentuk; ke: Subbab 7E tentang uji kemasan di rumah. Sumber: OpenStax (2020b), Prealgebra 2e Sec. 9.6 Volume & Surface Area; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira kemasan tinggi ramping selalu lebih hemat bahan dibandingkan bentuk proporsional yang mendekati kubus atau silinder t = d.</p>
+</details>
+<details>
+<summary><h3>E. Audit kemasan produk di rumah</h3></summary>
+<p><strong>Catatan:</strong> pengukuran nyata dua kemasan produk rumah tangga dan usulan desain ulang yang lebih hemat bahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengukur kemasan nyata di rumah, menghitung pemborosan bahan akibat ruang kosong (headspace) berlebih, dan merancang ukuran alternatif.</p><h4>Poin bahasan</h4><ul><li>pengukuran nyata dua kemasan produk rumah tangga dan usulan desain ulang yang lebih hemat bahan</li><li>Integrasi langkah ukur menuju Bab 8 tentang geometri pada roda dan rantai serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Audit kemasan membandingkan volume kemasan luar terhadap volume isi produk nyata, lalu menghitung penghematan luas karton jika dimensi disusun lebih mendekati kubus.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih dua kemasan balok atau tabung di dapur (misal kotak sereal atau botol silinder).</li><li>Ukur dimensi dan hitung V, L, serta rasio V/L.</li><li>Rancang ukuran balok baru bervolume sama yang lebih mendekati kubus dan hitung persen penghematan kartonnya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kotak sereal 20 cm x 6 cm x 30 cm bervolume 3.600 cm^3 memakai karton seluas 2*(120 + 600 + 180) = 1.800 cm^2. Jika diubah menjadi kotak lebih tebal 20 cm x 12 cm x 15 cm (tetap 3.600 cm^3), luasnya turun menjadi 2*(240 + 300 + 180) = 1.440 cm^2, hemat 20 persen karton.</p><p><strong>Latihan Mandiri:</strong> Sebuah dus cokelat berukuran 24 cm x 10 cm x 5 cm (V = 1.200 cm^3) akan diubah menjadi 15 cm x 10 cm x 8 cm. Berapa cm^2 karton yang dihemat tiap kotaknya? Kunci: L_awal = 2*(240+120+50) = 820 cm^2; L_baru = 2*(150+120+80) = 700 cm^2; hemat 120 cm^2 (14,6 persen).</p><h4>Batas Cakupan</h4><p>Menutup Bab 7; beralih ke geometri roda dan rantai pada Bab 8.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7D tentang menilai efisiensi; ke: Bab 8 tentang geometri pada roda dan rantai. Sumber: OpenStax (2020b), Prealgebra 2e Sec. 9.6 Volume & Surface Area; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengabaikan faktor kestabilan berdiri dan kemudahan digenggam saat merancang ulang kemasan menjadi kubus murni.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Geometri pada roda dan rantai</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui jari-jari roda; Keliling roda; Panjang rantai; Contoh sepeda. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan geometri pada roda dan rantai sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Jari-jari roda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari roda secara tepat dalam rangkaian geometri pada roda dan rantai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jari-jari roda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jari-jari roda dalam geometri pada roda dan rantai</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jari-jari roda sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (jari-jari roda) diurai lebih dulu, sebab kekeliruan pada geometri pada roda dan rantai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jari-jari roda diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jari-jari roda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jari-jari roda dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada jari-jari roda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jari-jari roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jari-jari roda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada roda dan rantai dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Keliling roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jari-jari roda meletakkan bekal bagi seluruh rangkaian geometri pada roda dan rantai. Ke depan, hasilnya diteruskan ke "Keliling roda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jari-jari roda sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Keliling roda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keliling roda secara tepat dalam rangkaian geometri pada roda dan rantai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keliling roda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok keliling roda dalam geometri pada roda dan rantai</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keliling roda sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (keliling roda) diurai lebih dulu, sebab kekeliruan pada geometri pada roda dan rantai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keliling roda diringkas oleh pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keliling roda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keliling roda dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada keliling roda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keliling roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keliling roda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada roda dan rantai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jari-jari roda") dan subbab berikutnya ("Panjang rantai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari roda" sebagai bekal masuk; tanpa bekal itu, keliling roda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Panjang rantai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keliling roda sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Panjang rantai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang rantai secara tepat dalam rangkaian geometri pada roda dan rantai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil panjang rantai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panjang rantai dalam geometri pada roda dan rantai</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: panjang rantai dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (panjang rantai) diurai lebih dulu, sebab kekeliruan pada geometri pada roda dan rantai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada panjang rantai bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal panjang rantai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada roda dan rantai diambil kasus yang memuat panjang rantai, lalu panjang rantai dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data panjang rantai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga panjang rantai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada roda dan rantai. Ruang subbab sebelumnya ("Keliling roda") dan subbab berikutnya ("Contoh sepeda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keliling roda" sebagai bekal masuk; tanpa bekal itu, panjang rantai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh sepeda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada roda dan rantai dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh sepeda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepeda secara tepat dalam rangkaian geometri pada roda dan rantai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sepeda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepeda dalam geometri pada roda dan rantai</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sepeda dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — contoh sepeda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam geometri pada roda dan rantai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sepeda bertumpu pada pakem cabang ini: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sepeda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada roda dan rantai diambil kasus yang memuat contoh sepeda, lalu contoh sepeda dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sepeda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sepeda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada roda dan rantai. Ruang subbab sebelumnya ("Panjang rantai") dan subbab berikutnya ("Memeriksa hasil dengan alat ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang rantai" sebagai bekal masuk; tanpa bekal itu, contoh sepeda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan alat ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada roda dan rantai dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh sepeda, kekeliruan khas pembaca adalah tertukar antara contoh sepeda dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan alat ukur secara tepat dalam rangkaian geometri pada roda dan rantai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil dengan alat ukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan alat ukur dalam geometri pada roda dan rantai</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil dengan alat ukur sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (memeriksa hasil dengan alat ukur) diurai lebih dulu, sebab kekeliruan pada geometri pada roda dan rantai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil dengan alat ukur diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil dengan alat ukur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dengan alat ukur dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada memeriksa hasil dengan alat ukur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil dengan alat ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dengan alat ukur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada roda dan rantai. Ruang subbab sebelumnya ("Contoh sepeda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepeda" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan alat ukur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal geometri pada roda dan rantai untuk dipakai pada bab berikutnya, "Sudut kemiringan jalan". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil dengan alat ukur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil dengan alat ukur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam geometri pada roda dan rantai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas jari-jari dan diameter roda, hubungan keliling roda dengan jarak tempuh satu putaran, aproksimasi panjang rantai penghubung dua gir lingkaran, studi kasus sepeda, serta pemeriksaan ukuran roda di lapangan.</p>
+<details>
+<summary><h3>A. Jari-jari roda</h3></summary>
+<p><strong>Catatan:</strong> hubungan diameter luar ban, jari-jari efektif r, dan pengaruh tebal ban terhadap ukuran pelek.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan ukuran diameter pelek (velg) dengan jari-jari total roda luar beserta ban.</p><h4>Poin bahasan</h4><ul><li>hubungan diameter luar ban, jari-jari efektif r, dan pengaruh tebal ban terhadap ukuran pelek</li><li>Integrasi langkah ukur menuju Subbab 8B tentang keliling roda serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Roda adalah lingkaran dengan jari-jari r = d / 2. Pada kendaraan atau sepeda, diameter efektif roda adalah diameter pelek ditambah dua kali tinggi profil ban: d_total = d_pelek + 2 * t_ban.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur diameter luar roda (dari ujung tapak ban atas ke bawah melalui pusat as).</li><li>Bagi dua untuk memperoleh jari-jari total r = d_total / 2.</li><li>Jangan hanya memakai angka ukuran pelek tanpa menghitung ketebalan ban.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pelek sepeda berdiameter 62,2 cm (standar 700c) dipasangi ban setebal 2,8 cm. Diameter luar total menjadi 62,2 + 2*(2,8) = 67,8 cm, sehingga jari-jari efektifnya r = 67,8 / 2 = 33,9 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah roda gerobak berdiameter pelek 30 cm menggunakan ban karet setebal 4 cm. Hitung jari-jari total roda tersebut! Kunci: d_total = 30 + 2*4 = 38 cm; r = 19 cm.</p><h4>Batas Cakupan</h4><p>Mengasumsikan roda tidak terkompresi beban; defleksi ban karet berada di luar cakupan geometri dasar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7E tentang audit kemasan; ke: Subbab 8B tentang keliling roda. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Menambahkan ketebalan ban hanya satu kali (d_pelek + t_ban) alih-alih dua kali (atas dan bawah) saat mencari diameter total.</p>
+</details>
+<details>
+<summary><h3>B. Keliling roda</h3></summary>
+<p><strong>Catatan:</strong> jarak tempuh linier satu putaran penuh K = 2*pi*r = pi*d dan perhitungan jumlah putaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jarak tempuh satu putaran roda serta jumlah putaran roda untuk menempuh lintasan tertentu.</p><h4>Poin bahasan</h4><ul><li>jarak tempuh linier satu putaran penuh K = 2*pi*r = pi*d dan perhitungan jumlah putaran</li><li>Integrasi langkah ukur menuju Subbab 8C tentang panjang rantai dua gir serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Satu putaran penuh roda tanpa selip menempuh jarak tepat sepanjang kelilingnya: K = pi * d = 2 * pi * r. Untuk jarak tempuh S, jumlah putaran roda adalah n = S / K.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung keliling roda K = pi * d dalam satuan meter atau sentimeter.</li><li>Samakan satuan jarak lintasan S dengan satuan keliling K.</li><li>Hitung jarak S = n * K atau banyak putaran n = S / K.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Roda sepeda berdiameter luar 70 cm (0,70 m) memiliki keliling K = (22/7) * 0,70 = 2,20 m. Untuk menempuh jarak 1,1 km = 1.100 m, roda berputar sebanyak 1.100 / 2,20 = 500 putaran.</p><p><strong>Latihan Mandiri:</strong> Sebuah roda ukur (measuring wheel) berjari-jari 14 cm berputar sebanyak 150 kali di halaman sekolah. Berapa meter panjang lintasan yang diukur (pi = 22/7)? Kunci: K = 2 * (22/7) * 14 = 88 cm = 0,88 m; S = 150 * 0,88 = 132 m.</p><h4>Batas Cakupan</h4><p>Berlaku pada gerak menggelinding murni tanpa selip.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8A tentang jari-jari roda; ke: Subbab 8C tentang panjang rantai dua gir. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Memakai luas lingkaran pi * r^2 alih-alih keliling pi * d untuk menghitung jarak tempuh roda.</p>
+</details>
+<details>
+<summary><h3>C. Panjang rantai</h3></summary>
+<p><strong>Catatan:</strong> penghitungan panjang rantai atau sabuk (belt) yang melingkari dua gir berjarak pusat C.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menaksir panjang rantai atau sabuk penggerak yang menghubungkan dua roda gigi berjari-jari R dan r dengan jarak pusat C.</p><h4>Poin bahasan</h4><ul><li>penghitungan panjang rantai atau sabuk (belt) yang melingkari dua gir berjarak pusat C</li><li>Integrasi langkah ukur menuju Subbab 8D tentang contoh sepeda dan rasio gir serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk dua lingkaran berjari-jari R (gir besar) dan r (gir kecil) dengan jarak antarporos C, panjang rantai terbuka didekati oleh L = 2*C + pi*(R + r) + ((R - r)^2) / C. Suku pertama mewakili dua ruas lurus, suku kedua setengah keliling masing-masing gir, dan suku ketiga koreksi kemiringan garis singgung.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur jari-jari gir depan R, jari-jari gir belakang r, dan jarak antarporos C.</li><li>Hitung ruas lurus 2*C dan lengkung rata-rata pi*(R + r).</li><li>Tambahkan suku koreksi (R - r)^2 / C bila R jauh lebih besar dari r.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sepeda memiliki gir depan R = 10 cm, gir belakang r = 4 cm, dan jarak poros C = 42 cm. Panjang rantai adalah L = 2*(42) + 3,14*(10 + 4) + ((10 - 4)^2) / 42 = 84 + 43,96 + 36/42 = 84 + 43,96 + 0,86 = 128,82 cm.</p><p><strong>Latihan Mandiri:</strong> Dua katrol mesin berjari-jari R = 15 cm dan r = 5 cm dipasang dengan jarak pusat C = 50 cm. Taksirlah panjang sabuk penghubungnya (pi = 3,14)! Kunci: 2*(50) + 3,14*(20) + (10^2)/50 = 100 + 62,8 + 2 = 164,8 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada rantai/sabuk terbuka (open belt) searah; sabuk menyilang (crossed belt) tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8B tentang keliling roda; ke: Subbab 8D tentang contoh sepeda dan rasio gir. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Hanya menghitung 2*C + keliling salah satu gir sehingga panjang rantai jauh lebih pendek dari kebutuhan nyata.</p>
+</details>
+<details>
+<summary><h3>D. Contoh sepeda</h3></summary>
+<p><strong>Catatan:</strong> rasio putaran gir depan terhadap gir belakang (gain ratio) dan jarak per satu kayuhan pedal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jarak tempuh sepeda dalam satu putaran penuh pedal berdasarkan rasio jumlah gigi gir depan dan belakang.</p><h4>Poin bahasan</h4><ul><li>rasio putaran gir depan terhadap gir belakang (gain ratio) dan jarak per satu kayuhan pedal</li><li>Integrasi langkah ukur menuju Subbab 8E tentang uji kalibrasi roda di lapangan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika gir depan bergigi N_depan memutar gir belakang bergigi N_belakang, maka satu putaran pedal memutar roda belakang sebanyak rasio R_gir = N_depan / N_belakang kali. Jarak tempuh per satu kayuhan penuh (rollout) adalah S_kayuh = (N_depan / N_belakang) * K_roda.</p><h4>Rumus &amp; prosedur</h4><ol><li>Catat jumlah mata gigi gir depan (N_depan) dan gir belakang (N_belakang).</li><li>Hitung rasio gir N_depan / N_belakang.</li><li>Kalikan rasio gir dengan keliling roda belakang K_roda untuk memperoleh jarak per kayuhan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sepeda balap memakai gir depan 50 gigi, gir belakang 20 gigi, dan roda berkeliling 2,10 m. Rasio gir adalah 50 / 20 = 2,5. Dalam satu kayuhan pedal penuh, sepeda melaju sejauh 2,5 * 2,10 = 5,25 m.</p><p><strong>Latihan Mandiri:</strong> Sepeda lipat beroda keliling 1,60 m memakai gir depan 48 gigi dan gir belakang 16 gigi. Berapa putaran pedal yang dibutuhkan untuk menempuh jarak 240 m? Kunci: jarak per kayuhan = (48/16) * 1,60 = 4,80 m; banyak kayuhan = 240 / 4,80 = 50 putaran pedal.</p><h4>Batas Cakupan</h4><p>Menghubungkan rasio lingkaran sepusat dan transmisi rantai pada sepeda.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8C tentang panjang rantai; ke: Subbab 8E tentang uji kalibrasi roda di lapangan. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Membalik rasio menjadi N_belakang / N_depan sehingga gir depan besar justru terbaca memperpendek jarak tempuh.</p>
+</details>
+<details>
+<summary><h3>E. Uji kalibrasi keliling roda di lapangan</h3></summary>
+<p><strong>Catatan:</strong> pengukuran empiris jarak satu putaran roda di aspal untuk kalibrasi odometer sepeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengukur keliling nyata roda bermuatan di lapangan dan membandingkannya dengan rumus teoritis pi * d.</p><h4>Poin bahasan</h4><ul><li>pengukuran empiris jarak satu putaran roda di aspal untuk kalibrasi odometer sepeda</li><li>Integrasi langkah ukur menuju Bab 9 tentang sudut kemiringan jalan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Tekanan udara ban dan berat pengendara sedikit memipihkan ban di titik kontak sehingga jari-jari efektif berkurang beberapa milimeter. Kalibrasi dilakukan dengan menandai posisi pentil ban di lantai, mendorong sepeda satu putaran penuh lurus, lalu mengukur jaraknya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Posisikan pentil roda tepat di titik paling bawah dan beri tanda kapur di lantai.</li><li>Dorong sepeda lurus sambil diberi beban normal hingga pentil kembali tepat di bawah.</li><li>Bandingkan jarak ukur lapangan dengan pi * d teoritis untuk menyetel odometer.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Secara teoritis roda berdiameter 68,0 cm berkeliling 3,1416 * 68,0 = 213,6 cm. Saat diuji dorong bermuatan satu putaran penuh, jarak terukur di lantai adalah 211,5 cm (selisih 2,1 cm atau sekitar 1 persen akibat kompresi ban).</p><p><strong>Latihan Mandiri:</strong> Jika odometer sepeda disetel memakai keliling teoritis 215 cm padahal keliling nyata bermuatan adalah 210 cm, berapa jarak yang ditampilkan odometer saat pengendara menempuh jarak nyata 10,5 km? Kunci: banyak putaran = 1.050.000 / 210 = 5.000 putaran; tampilan odometer = 5.000 * 215 cm = 1.075.000 cm = 10,75 km (kelebihan 250 m).</p><h4>Batas Cakupan</h4><p>Menutup Bab 8; beralih ke sudut kemiringan jalan pada Bab 9.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8D tentang contoh sepeda; ke: Bab 9 tentang sudut kemiringan jalan. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Menyetel keliling roda pada speedometer sepeda memakai ukuran nominal pabrikan tanpa uji dorong bermuatan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Sudut kemiringan jalan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui mengukur kemiringan; Menghitung sudut; Menilai kelayakan kendaraan; Contoh jalan menanjak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut kemiringan jalan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengukur kemiringan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur kemiringan secara tepat dalam rangkaian sudut kemiringan jalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengukur kemiringan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur kemiringan dalam sudut kemiringan jalan</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengukur kemiringan dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (mengukur kemiringan) diurai lebih dulu, sebab kekeliruan pada sudut kemiringan jalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur kemiringan bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengukur kemiringan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut kemiringan jalan diambil kasus yang memuat mengukur kemiringan, lalu mengukur kemiringan dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengukur kemiringan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengukur kemiringan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut kemiringan jalan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengukur kemiringan meletakkan bekal bagi seluruh rangkaian sudut kemiringan jalan. Ke depan, hasilnya diteruskan ke "Menghitung sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan sudut kemiringan jalan dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengukur kemiringan, kekeliruan khas pembaca adalah tertukar antara mengukur kemiringan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sudut secara tepat dalam rangkaian sudut kemiringan jalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung sudut dalam sudut kemiringan jalan</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung sudut dipahami mengikuti pakem cabang Geometri — postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Pembaca dikenalkan pada kosakata pokoknya — menghitung sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut kemiringan jalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung sudut bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut kemiringan jalan diambil kasus yang memuat menghitung sudut, lalu menghitung sudut dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut kemiringan jalan. Ruang subbab sebelumnya ("Mengukur kemiringan") dan subbab berikutnya ("Menilai kelayakan kendaraan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur kemiringan" sebagai bekal masuk; tanpa bekal itu, menghitung sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai kelayakan kendaraan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan sudut kemiringan jalan dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung sudut, kekeliruan khas pembaca adalah tertukar antara menghitung sudut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menilai kelayakan kendaraan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai kelayakan kendaraan secara tepat dalam rangkaian sudut kemiringan jalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai kelayakan kendaraan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai kelayakan kendaraan dalam sudut kemiringan jalan</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai kelayakan kendaraan sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — menilai kelayakan kendaraan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut kemiringan jalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai kelayakan kendaraan diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai kelayakan kendaraan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai kelayakan kendaraan dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada menilai kelayakan kendaraan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai kelayakan kendaraan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai kelayakan kendaraan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut kemiringan jalan. Ruang subbab sebelumnya ("Menghitung sudut") dan subbab berikutnya ("Contoh jalan menanjak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sudut" sebagai bekal masuk; tanpa bekal itu, menilai kelayakan kendaraan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh jalan menanjak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai kelayakan kendaraan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menilai kelayakan kendaraan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut kemiringan jalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh jalan menanjak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jalan menanjak secara tepat dalam rangkaian sudut kemiringan jalan. Pada akhir subbab, pembaca sanggup membedakan contoh jalan menanjak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut kemiringan jalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh jalan menanjak dalam sudut kemiringan jalan</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh jalan menanjak sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — contoh jalan menanjak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut kemiringan jalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh jalan menanjak diringkas oleh pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh jalan menanjak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh jalan menanjak dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada contoh jalan menanjak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh jalan menanjak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh jalan menanjak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut kemiringan jalan. Ruang subbab sebelumnya ("Menilai kelayakan kendaraan") dan subbab berikutnya ("Menaksir kebutuhan bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai kelayakan kendaraan" sebagai bekal masuk; tanpa bekal itu, contoh jalan menanjak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir kebutuhan bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh jalan menanjak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir kebutuhan bahan secara tepat dalam rangkaian sudut kemiringan jalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir kebutuhan bahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir kebutuhan bahan dalam sudut kemiringan jalan</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir kebutuhan bahan, dibaca persis dalam pakem cabang Geometri: fraktal Sierpinski dan Koch serta isometri determinan. Pembaca dikenalkan pada kosakata pokoknya — menaksir kebutuhan bahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut kemiringan jalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir kebutuhan bahan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir kebutuhan bahan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut kemiringan jalan yang memuat menaksir kebutuhan bahan: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada menaksir kebutuhan bahan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir kebutuhan bahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir kebutuhan bahan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut kemiringan jalan. Ruang subbab sebelumnya ("Contoh jalan menanjak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jalan menanjak" sebagai bekal masuk; tanpa bekal itu, menaksir kebutuhan bahan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut kemiringan jalan untuk dipakai pada bab berikutnya, "Geometri pada layang-layang". Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir kebutuhan bahan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas cara mengukur kemiringan jalan sebagai persentase tanjakan (grade), konversi ke sudut derajat lewat fungsi tangen, penilaian kelayakan kendaraan, contoh jalan menanjak, serta estimasi panjang perkerasan jalan.</p>
+<details>
+<summary><h3>A. Mengukur kemiringan</h3></summary>
+<p><strong>Catatan:</strong> definisi grade jalan dalam persen sebagai rasio kenaikan vertikal terhadap jarak mendatar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan kemiringan jalan dalam satuan persen (grade) dengan jarak tempuh miring sepanjang permukaan aspal.</p><h4>Poin bahasan</h4><ul><li>definisi grade jalan dalam persen sebagai rasio kenaikan vertikal terhadap jarak mendatar</li><li>Integrasi langkah ukur menuju Subbab 9B tentang menghitung sudut tanjakan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Kemiringan jalan (grade) dinyatakan dalam persen: Grade(%) = (delta_h / L_datar) * 100%, dengan delta_h adalah kenaikan elevasi vertikal dan L_datar adalah jarak horizontal (proyeksi peta). Jalan dengan grade 10% naik 10 m setiap 100 m jarak mendatar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur beda tinggi vertikal delta_h dan jarak mendatar L_datar.</li><li>Bagi delta_h dengan L_datar, lalu kalikan 100 persen.</li><li>Untuk pengukuran dari jarak miring aspal S_miring, hitung L_datar = sqrt(S_miring^2 - delta_h^2) terlebih dahulu.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah tanjakan naik setinggi delta_h = 12 m sepanjang jarak mendatar L_datar = 150 m. Persentase kemiringannya adalah (12 / 150) * 100% = 8%. Panjang lintasan aspal miringnya adalah sqrt(150^2 + 12^2) = 150,48 m.</p><p><strong>Latihan Mandiri:</strong> Jalan perumahan sepanjang jarak mendatar 80 m memiliki kenaikan tinggi 9,6 m. Hitung persentase kemiringan (grade) jalan tersebut! Kunci: (9,6 / 80) * 100% = 12%.</p><h4>Batas Cakupan</h4><p>Berlaku pada segmen jalan lurus bergradien seragam.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8E tentang uji kalibrasi roda; ke: Subbab 9B tentang menghitung sudut tanjakan. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Mengira kemiringan 100% berarti jalan tegak lurus 90 derajat, padahal grade 100% berarti delta_h = L_datar yaitu sudut 45 derajat.</p>
+</details>
+<details>
+<summary><h3>B. Menghitung sudut</h3></summary>
+<p><strong>Catatan:</strong> konversi grade persen ke sudut derajat melalui fungsi invers tangen alpha = arctan(grade / 100).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengonversi rambu persentase kemiringan jalan menjadi besar sudut kemiringan dalam satuan derajat.</p><h4>Poin bahasan</h4><ul><li>konversi grade persen ke sudut derajat melalui fungsi invers tangen alpha = arctan(grade / 100)</li><li>Integrasi langkah ukur menuju Subbab 9C tentang menilai kelayakan kendaraan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Karena grade = tan(alpha) * 100%, maka sudut kemiringan jalan adalah alpha = arctan(grade / 100). Untuk sudut kecil di bawah 15 derajat, nilai tan(alpha) sangat dekat dengan alpha dalam radian (1 derajat sekitar 1,745% grade).</p><h4>Rumus &amp; prosedur</h4><ol><li>Ubah persentase grade menjadi bilangan desimal g = Grade / 100.</li><li>Hitung alpha = arctan(g) dalam derajat.</li><li>Catat bahwa grade 10% hanya sekitar 5,71 derajat, bukan 10 derajat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rambu jalan bertuliskan tanjakan 15% berarti tan(alpha) = 0,15. Besar sudut kemiringan aspal terhadap bidang datar adalah alpha = arctan(0,15) = 8,53 derajat.</p><p><strong>Latihan Mandiri:</strong> Sebuah jalur parkir bertingkat memiliki sudut kemiringan 11,31 derajat (dengan tan 11,31 derajat = 0,20). Berapa persentase grade tanjakan tersebut? Kunci: 0,20 * 100% = 20%.</p><h4>Batas Cakupan</h4><p>Menghindari kerancuan antara skala derajat dan skala persen pada rambu jalan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9A tentang mengukur kemiringan; ke: Subbab 9C tentang menilai kelayakan kendaraan. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Menyamakan angka persen pada rambu lalu lintas (misal 12%) sebagai sudut 12 derajat, padahal arctan(0,12) = 6,84 derajat.</p>
+</details>
+<details>
+<summary><h3>C. Menilai kelayakan kendaraan</h3></summary>
+<p><strong>Catatan:</strong> evaluasi batas tanjakan aman (maksimum 10-12 persen untuk jalan umum dan 15-20 persen untuk garasi).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menilai apakah suatu kemiringan tanjakan atau ramp layak dilalui kendaraan biasa tanpa menyangkut bagian bawah bodi.</p><h4>Poin bahasan</h4><ul><li>evaluasi batas tanjakan aman (maksimum 10-12 persen untuk jalan umum dan 15-20 persen untuk garasi)</li><li>Integrasi langkah ukur menuju Subbab 9D tentang contoh jalan menanjak serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jalan raya arteri umumnya dibatasi maksimal 8-10% (4,6-5,7 derajat), jalan lokal perbukitan 12-15%, dan ramp garasi maksimal 15-20%. Selain traksi, sudut tanjakan harus lebih kecil dari sudut datang (approach angle) bumper depan mobil agar tidak menggesek aspal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bandingkan grade jalan dengan batas jenis jalan (arteri &lt;= 10%, lokal &lt;= 15%, ramp &lt;= 20%).</li><li>Periksa celah kolong bumper depan mobil: sudut maksimal agar bumper tidak menyangkut memenuhi tan(theta_max) = tinggi_bumper / jarak_sumbu_ke_bumper.</li><li>Jika sudut ramp melebihi batas, buat bidang transisi (bevel) di awal dan akhir tanjakan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah mobil memiliki tinggi bumper depan 16 cm dan jarak horizontal dari ban depan ke ujung bumper 80 cm. Sudut datang maksimalnya adalah arctan(16 / 80) = arctan(0,20) = 11,31 derajat (grade 20%). Maka ramp garasi bergradien 15% (8,53 derajat) masih aman dilalui tanpa menggesek bumper.</p><p><strong>Latihan Mandiri:</strong> Sebuah sedan berjarak ban-ke-bumper 90 cm memiliki tinggi kolong bumper 13,5 cm. Apakah mobil ini aman langsung menaiki ramp curam bergradien 18% tanpa bidang transisi? Kunci: batas grade mobil = (13,5 / 90) * 100% = 15%; karena 18% &gt; 15%, bumper akan menyangkut.</p><h4>Batas Cakupan</h4><p>Fokus pada batasan geometri ruang bebas kolong dan grade jalan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9B tentang menghitung sudut; ke: Subbab 9D tentang contoh jalan menanjak. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Membuat ramp garasi langsung menyudut tajam ke jalan datar tanpa memperhitungkan jarak sumbu roda (wheelbase) dan bumper.</p>
+</details>
+<details>
+<summary><h3>D. Contoh jalan menanjak</h3></summary>
+<p><strong>Catatan:</strong> perancangan jalur kelokan (switchback) atau perpanjangan lintasan untuk menurunkan kemiringan curam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang lintasan jalan yang diperlukan agar beda tinggi ekstrem dapat ditempuh dengan grade yang aman.</p><h4>Poin bahasan</h4><ul><li>perancangan jalur kelokan (switchback) atau perpanjangan lintasan untuk menurunkan kemiringan curam</li><li>Integrasi langkah ukur menuju Subbab 9E tentang menaksir bahan perkerasan jalan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika beda tinggi delta_h tetap sedangkan jarak lurus terlalu curam, jalan diperpanjang dengan berkelok sehingga L_datar minimal = delta_h / g_maks.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan beda tinggi total delta_h yang harus didaki.</li><li>Tetapkan batas grade maksimal g_maks (misal 0,10 untuk 10%).</li><li>Hitung panjang mendatar minimal L_datar = delta_h / g_maks dan rancang kelokannya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah bukit setinggi delta_h = 30 m hanya memiliki jarak mendatar lurus 150 m (grade 20%, terlalu curam untuk truk). Untuk menurunkan grade menjadi maksimal 8% (0,08), panjang jalan mendatar harus diperpanjang menjadi L_datar = 30 / 0,08 = 375 m menggunakan jalur berkelok.</p><p><strong>Latihan Mandiri:</strong> Ramp akses kursi roda harus naik setinggi 0,9 m dengan batas kemiringan maksimal 1 : 12 (grade 8,33%). Berapa panjang mendatar minimal ramp tersebut? Kunci: L_datar = 0,9 * 12 = 10,8 m.</p><h4>Batas Cakupan</h4><p>Studi kasus geometris perpanjangan lintasan untuk reduksi gradien.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9C tentang kelayakan kendaraan; ke: Subbab 9E tentang menaksir bahan perkerasan jalan. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Mengurangi tinggi tanjakan di gambar tanpa mengubah elevasi awal dan akhir yang nyata.</p>
+</details>
+<details>
+<summary><h3>E. Menaksir bahan perkerasan jalan</h3></summary>
+<p><strong>Catatan:</strong> penghitungan luas permukaan miring jalan dan volume lapisan aspal atau beton.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang permukaan miring jalan serta volume beton/aspal untuk jalan menanjak.</p><h4>Poin bahasan</h4><ul><li>penghitungan luas permukaan miring jalan dan volume lapisan aspal atau beton</li><li>Integrasi langkah ukur menuju Bab 10 tentang geometri pada layang-layang serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Luas permukaan perkerasan jalan menanjak dihitung dari panjang miring S_miring = sqrt(L_datar^2 + delta_h^2) dikali lebar jalan w, bukan dari L_datar. Volume perkerasan V = S_miring * w * tebal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung panjang miring jalan S_miring = sqrt(L_datar^2 + delta_h^2).</li><li>Hitung luas permukaan miring A = S_miring * lebar.</li><li>Kalikan dengan ketebalan cor beton untuk memperoleh volume kubikasi (m^3).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jalan masuk selebar 4 m mendaki ketinggian 6 m sepanjang jarak mendatar 45 m. Panjang miring jalan adalah sqrt(45^2 + 6^2) = sqrt(2061) = 45,40 m. Dengan tebal cor beton 0,15 m, volume beton yang dibutuhkan adalah 45,40 * 4 * 0,15 = 27,24 m^3.</p><p><strong>Latihan Mandiri:</strong> Sebuah ramp parkir selebar 3,5 m memiliki panjang mendatar 24 m dan kenaikan tinggi 3,6 m. Hitung panjang miring ramp dan luas permukaannya! Kunci: S_miring = sqrt(24^2 + 3,6^2) = sqrt(588,96) = 24,27 m; luas = 24,27 * 3,5 = 84,94 m^2.</p><h4>Batas Cakupan</h4><p>Menutup Bab 9; beralih ke geometri layang-layang pada Bab 10.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9D tentang contoh jalan menanjak; ke: Bab 10 tentang geometri pada layang-layang. Sumber: OpenStax (2020a), Sec. 3.4; StairCalculators.net (2026), Pitch & Grade Trigonometry.</p><h4>Kesalahan umum</h4><p>Memakai panjang datar dari peta sebagai panjang jalan miring saat memesan aspal untuk tanjakan curam.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Geometri pada layang-layang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui diagonal layang-layang; Luas layang-layang; Keseimbangan bentuk; Contoh membuat layang-layang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan geometri pada layang-layang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Diagonal layang-layang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagonal layang-layang secara tepat dalam rangkaian geometri pada layang-layang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagonal layang-layang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok diagonal layang-layang dalam geometri pada layang-layang</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagonal layang-layang dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — diagonal layang-layang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam geometri pada layang-layang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagonal layang-layang bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagonal layang-layang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada layang-layang diambil kasus yang memuat diagonal layang-layang, lalu diagonal layang-layang dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagonal layang-layang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagonal layang-layang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada layang-layang. Ruang subbab berikutnya ("Luas layang-layang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagonal layang-layang meletakkan bekal bagi seluruh rangkaian geometri pada layang-layang. Ke depan, hasilnya diteruskan ke "Luas layang-layang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada layang-layang dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Luas layang-layang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas layang-layang secara tepat dalam rangkaian geometri pada layang-layang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok luas layang-layang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok luas layang-layang dalam geometri pada layang-layang</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti luas layang-layang sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — luas layang-layang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam geometri pada layang-layang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur luas layang-layang diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi luas layang-layang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus luas layang-layang dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada luas layang-layang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data luas layang-layang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang luas layang-layang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada layang-layang. Ruang subbab sebelumnya ("Diagonal layang-layang") dan subbab berikutnya ("Keseimbangan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagonal layang-layang" sebagai bekal masuk; tanpa bekal itu, luas layang-layang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keseimbangan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil luas layang-layang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Keseimbangan bentuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keseimbangan bentuk secara tepat dalam rangkaian geometri pada layang-layang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keseimbangan bentuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok keseimbangan bentuk dalam geometri pada layang-layang</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keseimbangan bentuk dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (keseimbangan bentuk) diurai lebih dulu, sebab kekeliruan pada geometri pada layang-layang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keseimbangan bentuk bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keseimbangan bentuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada layang-layang diambil kasus yang memuat keseimbangan bentuk, lalu keseimbangan bentuk dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keseimbangan bentuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keseimbangan bentuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada layang-layang. Ruang subbab sebelumnya ("Luas layang-layang") dan subbab berikutnya ("Contoh membuat layang-layang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Luas layang-layang" sebagai bekal masuk; tanpa bekal itu, keseimbangan bentuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh membuat layang-layang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada layang-layang dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keseimbangan bentuk, kekeliruan khas pembaca adalah tertukar antara keseimbangan bentuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh membuat layang-layang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh membuat layang-layang secara tepat dalam rangkaian geometri pada layang-layang. Pada akhir subbab, pembaca sanggup membedakan contoh membuat layang-layang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam geometri pada layang-layang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh membuat layang-layang dalam geometri pada layang-layang</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh membuat layang-layang sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (contoh membuat layang-layang) diurai lebih dulu, sebab kekeliruan pada geometri pada layang-layang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh membuat layang-layang diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh membuat layang-layang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh membuat layang-layang dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada contoh membuat layang-layang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh membuat layang-layang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh membuat layang-layang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam geometri pada layang-layang. Ruang subbab sebelumnya ("Keseimbangan bentuk") dan subbab berikutnya ("Latihan mengukur di rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keseimbangan bentuk" sebagai bekal masuk; tanpa bekal itu, contoh membuat layang-layang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengukur di rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh membuat layang-layang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh membuat layang-layang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam geometri pada layang-layang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengukur di rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengukur di rumah secara tepat dalam rangkaian geometri pada layang-layang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan mengukur di rumah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengukur di rumah dalam geometri pada layang-layang</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan mengukur di rumah dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (latihan mengukur di rumah) diurai lebih dulu, sebab kekeliruan pada geometri pada layang-layang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan mengukur di rumah bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan mengukur di rumah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada layang-layang diambil kasus yang memuat latihan mengukur di rumah, lalu latihan mengukur di rumah dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan mengukur di rumah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan mengukur di rumah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam geometri pada layang-layang. Ruang subbab sebelumnya ("Contoh membuat layang-layang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh membuat layang-layang" sebagai bekal masuk; tanpa bekal itu, latihan mengukur di rumah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal geometri pada layang-layang untuk dipakai pada bab berikutnya, "Pola jahitan dan potongan kain". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada layang-layang dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan mengukur di rumah, kekeliruan khas pembaca adalah tertukar antara latihan mengukur di rumah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas sifat dua diagonal yang saling tegak lurus pada layang-layang, perhitungan luas, syarat kesimetrian agar terbang seimbang, pembuatan rangka layang-layang, serta uji ukur simetri.</p>
+<details>
+<summary><h3>A. Diagonal layang-layang</h3></summary>
+<p><strong>Catatan:</strong> sifat dua diagonal yang saling berpotongan tegak lurus 90 derajat dengan satu diagonal terbagi dua sama panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan panjang sisi miring bingkai layang-layang dari panjang kedua diagonal dan titik potongnya.</p><h4>Poin bahasan</h4><ul><li>sifat dua diagonal yang saling berpotongan tegak lurus 90 derajat dengan satu diagonal terbagi dua sama panjang</li><li>Integrasi langkah ukur menuju Subbab 10B tentang luas layang-layang serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada layang-layang dengan diagonal vertikal d_1 (terbagi menjadi bagian atas a dan bagian bawah b, sehingga d_1 = a + b) dan diagonal horizontal d_2 (terbagi simetris menjadi d_2/2 di kiri dan kanan), berlaku Teorema Pythagoras untuk sisi atas s_1 = sqrt(a^2 + (d_2/2)^2) dan sisi bawah s_2 = sqrt(b^2 + (d_2/2)^2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan panjang tulang tegak d_1 dan posisi titik ikat (a dari atas, b dari bawah).</li><li>Tentukan panjang sayap horizontal d_2 sehingga setengah sayapnya d_2 / 2.</li><li>Hitung panjang benang tepi s_1 dan s_2 serta keliling total K = 2*(s_1 + s_2).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rangka layang-layang memakai tulang tegak d_1 = 80 cm yang diikat pada titik a = 25 cm dari puncak (sehingga b = 55 cm) dan sayap horizontal d_2 = 60 cm (setengahnya 30 cm). Sisi atas s_1 = sqrt(25^2 + 30^2) = sqrt(1525) = 39,05 cm, dan sisi bawah s_2 = sqrt(55^2 + 30^2) = sqrt(3925) = 62,65 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah layang-layang memiliki setengah sayap horizontal 24 cm, jarak puncak ke titik ikat 18 cm, dan jarak titik ikat ke ekor 45 cm. Hitung panjang sisi atas s_1 dan keliling layang-layang (gunakan sqrt(2601) = 51)! Kunci: s_1 = sqrt(18^2 + 24^2) = 30 cm; s_2 = sqrt(45^2 + 24^2) = sqrt(2601) = 51 cm; keliling = 2*(30 + 51) = 162 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada geometri bangun datar layang-layang klasik (satu sumbu simetri).</p><h4>Keterkaitan</h4><p>Dari: Subbab 9E tentang perkerasan jalan; ke: Subbab 10B tentang luas layang-layang. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap kedua diagonal layang-layang saling membagi dua sama panjang seperti belah ketupat.</p>
+</details>
+<details>
+<summary><h3>B. Luas layang-layang</h3></summary>
+<p><strong>Catatan:</strong> rumus luas L = 0,5 * d_1 * d_2 untuk menghitung kebutuhan kertas minyak atau kain parasut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas bidang layang-layang dan luas persegi panjang pembungkus yang dibutuhkan untuk memotong kertas.</p><h4>Poin bahasan</h4><ul><li>rumus luas L = 0,5 * d_1 * d_2 untuk menghitung kebutuhan kertas minyak atau kain parasut</li><li>Integrasi langkah ukur menuju Subbab 10C tentang keseimbangan bentuk serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Luas layang-layang adalah setengah hasil kali kedua diagonalnya: L = 0,5 * d_1 * d_2. Jika dipotong dari lembaran persegi panjang, lembaran minimal berukuran d_1 x d_2 sehingga tepat separuh luas lembaran menjadi layang-layang dan separuh lainnya menjadi sisa potongan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur panjang diagonal d_1 dan d_2 dalam cm.</li><li>Hitung luas bersih L = 0,5 * d_1 * d_2.</li><li>Tambahkan kelonggaran lipatan tepi 1,5-2 cm di sekeliling sisi untuk pengeleman benang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Layang-layang berdiagonal d_1 = 80 cm dan d_2 = 60 cm memiliki luas bersih L = 0,5 * 80 * 60 = 2.400 cm^2 = 0,24 m^2. Lembaran kertas persegi panjang minimalnya berukuran 80 cm x 60 cm = 4.800 cm^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah layang-layang hias berluas 1.800 cm^2 memiliki tulang tegak sepanjang 75 cm. Berapa panjang tulang sayap mendatarnya? Kunci: d_2 = (2 * 1.800) / 75 = 3.600 / 75 = 48 cm.</p><h4>Batas Cakupan</h4><p>Khusus perhitungan luas permukaan layar tanpa mempertimbangkan kelengkungan sayap akibat angin.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10A tentang diagonal layang-layang; ke: Subbab 10C tentang keseimbangan bentuk. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa mengalikan 1/2 pada hasil kali diagonal d_1 * d_2 sehingga membeli kertas dua kali lipat.</p>
+</details>
+<details>
+<summary><h3>C. Keseimbangan bentuk</h3></summary>
+<p><strong>Catatan:</strong> peran sumbu simetri lipat dan kesamaan panjang lengan sayap kiri-kanan terhadap kestabilan terbang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa kesimetrian rangka layang-layang menggunakan kesamaan panjang sisi dan sudut kanan-kiri.</p><h4>Poin bahasan</h4><ul><li>peran sumbu simetri lipat dan kesamaan panjang lengan sayap kiri-kanan terhadap kestabilan terbang</li><li>Integrasi langkah ukur menuju Subbab 10D tentang contoh membuat layang-layang serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Layang-layang seimbang apabila sumbu tulang tegak merupakan sumbu simetri sempurna: panjang lengan sayap kiri sama dengan kanan (d_2/2) dan sudut perpotongan tepat 90 derajat. Jika salah satu lengan lebih panjang atau sudut miring, sisi atas kiri dan kanan tidak kongruen sehingga layang-layang berputar miring di udara.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur jarak dari puncak atas ke ujung sayap kiri (s_1_kiri) dan ke ujung sayap kanan (s_1_kanan).</li><li>Ukur pula jarak dari ujung ekor ke ujung sayap kiri (s_2_kiri) dan kanan (s_2_kanan).</li><li>Geser titik ikat sayap hingga s_1_kiri = s_1_kanan dan s_2_kiri = s_2_kanan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika sayap horizontal 60 cm tergeser 2 cm sehingga sisi kiri 28 cm dan kanan 32 cm pada a = 25 cm, maka sisi atas kiri menjadi sqrt(25^2 + 28^2) = 37,54 cm sedangkan sisi atas kanan 40,61 cm. Selisih 3,07 cm ini memicu putaran tak seimbang.</p><p><strong>Latihan Mandiri:</strong> Bagaimana membuktikan bahwa dua segitiga pembentuk sayap kiri dan kanan kongruen bila hanya diketahui panjang sisi tepinya sama (s_1_kiri = s_1_kanan, s_2_kiri = s_2_kanan) dan tulang tengah berimpit? Kunci: menggunakan syarat kekongruenan Sisi-Sisi-Sisi (SSS) dengan tulang tengah sebagai sisi sekutu.</p><h4>Batas Cakupan</h4><p>Membahas kesimetrian geometris rangka; teknik pemasangan tali timba (bridle) di udara tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10B tentang luas layang-layang; ke: Subbab 10D tentang contoh membuat layang-layang. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Hanya mengukur panjang lengan sayap tanpa mengecek kesikuan sudut perpotongan menggunakan tali tepi puncak ke ujung sayap.</p>
+</details>
+<details>
+<summary><h3>D. Contoh membuat layang-layang</h3></summary>
+<p><strong>Catatan:</strong> rancangan langkah demi langkah pembuatan layang-layang standar dengan rincian ukuran bilah bambu dan benang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merangkai spesifikasi lengkap ukuran bambu, tali keliling, dan luas kertas untuk satu layang-layang siap rakit.</p><h4>Poin bahasan</h4><ul><li>rancangan langkah demi langkah pembuatan layang-layang standar dengan rincian ukuran bilah bambu dan benang</li><li>Integrasi langkah ukur menuju Subbab 10E tentang audit simetri layang-layang serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Perancangan utuh menggabungkan panjang kedua bilah bambu, posisi titik ikat (umumnya a berkisar 25-33 persen dari d_1), panjang benang rangka luar, dan dimensi potongan kertas termasuk kampuh lipatan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan d_1, d_2, dan rasio a = 0,3 * d_1.</li><li>Hitung s_1, s_2, dan panjang total benang tepi = 2*(s_1 + s_2) + 20 cm simpul.</li><li>Hitung luas layar L = 0,5 * d_1 * d_2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Desain layang-layang aduan: d_1 = 60 cm, a = 18 cm (b = 42 cm), d_2 = 50 cm (setengahnya 25 cm). Diperoleh s_1 = sqrt(18^2 + 25^2) = 30,81 cm dan s_2 = sqrt(42^2 + 25^2) = 48,88 cm. Keliling benang = 2*(30,81 + 48,88) = 159,4 cm; luas kertas = 0,5 * 60 * 50 = 1.500 cm^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah layang-layang dibuat dengan d_1 = 100 cm, d_2 = 80 cm, dan titik ikat a = 30 cm dari puncak. Hitung luasnya dan panjang sisi atas s_1! Kunci: L = 0,5 * 100 * 80 = 4.000 cm^2; s_1 = sqrt(30^2 + 40^2) = 50 cm.</p><h4>Batas Cakupan</h4><p>Studi kasus perakitan geometri rangka layang-layang.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10C tentang keseimbangan bentuk; ke: Subbab 10E tentang audit simetri layang-layang. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memotong kertas tepat pada garis benang rangka tanpa menyisakan lipatan lem 1,5 cm.</p>
+</details>
+<details>
+<summary><h3>E. Audit simetri layang-layang di rumah</h3></summary>
+<p><strong>Catatan:</strong> pengujian praktis keseimbangan titik berat dan simetri diagonal menggunakan benang pengukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji layang-layang buatan sendiri dengan memeriksa kesamaan panjang sisi kembar dan titik keseimbangan melintang.</p><h4>Poin bahasan</h4><ul><li>pengujian praktis keseimbangan titik berat dan simetri diagonal menggunakan benang pengukur</li><li>Integrasi langkah ukur menuju Bab 11 tentang pola jahitan dan potongan kain serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Selain kesamaan sisi kiri-kanan, uji keseimbangan gantung dilakukan dengan menahan ujung atas dan bawah tulang tengah di atas jari: jika rangka miring ke satu sisi, sisi tersebut lebih berat atau lebih lebar dan perlu dikikis/diseimbangkan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur keempat sisi luar memakai pita ukur dan catat selisih kiri vs kanan.</li><li>Pastikan selisih sisi kiri dan kanan kurang dari 3 mm.</li><li>Lakukan uji gantung pada sumbu tulang tengah untuk memastikan titik berat tepat di garis tengah.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Hasil audit rangka: s_1_kiri = 30,8 cm, s_1_kanan = 30,9 cm (selisih 1 mm, lolos toleransi &lt; 3 mm), dan s_2_kiri = 48,9 cm, s_2_kanan = 48,8 cm (selisih 1 mm).</p><p><strong>Latihan Mandiri:</strong> Jika s_1_kiri terbaca 31,5 cm dan s_1_kanan 30,0 cm dengan tulang sayap tetap 50 cm, apakah perpotongan diagonalnya tegak lurus 90 derajat? Kunci: tidak tegak lurus karena segitiga kanan dan kiri tidak kongruen (sayap miring ke kanan).</p><h4>Batas Cakupan</h4><p>Menutup Bab 10; beralih ke pola jahitan dan potongan kain pada Bab 11.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10D tentang contoh membuat layang-layang; ke: Bab 11 tentang pola jahitan dan potongan kain. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira kertas yang ditempel kencang di satu sisi tidak memengaruhi kelurusan bambu.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Pola jahitan dan potongan kain</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui memotong pola sesuai ukuran; Sudut potongan; Luas kain terpakai; Contoh seragam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola jahitan dan potongan kain sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memotong pola sesuai ukuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memotong pola sesuai ukuran secara tepat dalam rangkaian pola jahitan dan potongan kain. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memotong pola sesuai ukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memotong pola sesuai ukuran dalam pola jahitan dan potongan kain</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memotong pola sesuai ukuran, dibaca persis dalam pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (memotong pola sesuai ukuran) diurai lebih dulu, sebab kekeliruan pada pola jahitan dan potongan kain umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memotong pola sesuai ukuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memotong pola sesuai ukuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola jahitan dan potongan kain yang memuat memotong pola sesuai ukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada memotong pola sesuai ukuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memotong pola sesuai ukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memotong pola sesuai ukuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola jahitan dan potongan kain. Ruang subbab berikutnya ("Sudut potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memotong pola sesuai ukuran meletakkan bekal bagi seluruh rangkaian pola jahitan dan potongan kain. Ke depan, hasilnya diteruskan ke "Sudut potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memotong pola sesuai ukuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat berpenyiku 90 derajat dan berpelurus 180 derajat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sudut potongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut potongan secara tepat dalam rangkaian pola jahitan dan potongan kain. Pada akhir subbab, pembaca sanggup membedakan sudut potongan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola jahitan dan potongan kain.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut potongan dalam pola jahitan dan potongan kain</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut potongan sebagaimana dirumuskan pakem cabang Geometri: fraktal Sierpinski dan Koch serta isometri determinan. Unsur istilah yang menyusunnya (sudut potongan) diurai lebih dulu, sebab kekeliruan pada pola jahitan dan potongan kain umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut potongan diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut potongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut potongan dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada sudut potongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut potongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut potongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola jahitan dan potongan kain. Ruang subbab sebelumnya ("Memotong pola sesuai ukuran") dan subbab berikutnya ("Luas kain terpakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memotong pola sesuai ukuran" sebagai bekal masuk; tanpa bekal itu, sudut potongan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Luas kain terpakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut potongan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Luas kain terpakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas kain terpakai secara tepat dalam rangkaian pola jahitan dan potongan kain. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil luas kain terpakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok luas kain terpakai dalam pola jahitan dan potongan kain</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: luas kain terpakai dipahami mengikuti pakem cabang Geometri — unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — luas kain terpakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola jahitan dan potongan kain, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada luas kain terpakai bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal luas kain terpakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola jahitan dan potongan kain diambil kasus yang memuat luas kain terpakai, lalu luas kain terpakai dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data luas kain terpakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga luas kain terpakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola jahitan dan potongan kain. Ruang subbab sebelumnya ("Sudut potongan") dan subbab berikutnya ("Contoh seragam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut potongan" sebagai bekal masuk; tanpa bekal itu, luas kain terpakai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh seragam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pola jahitan dan potongan kain dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh seragam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh seragam secara tepat dalam rangkaian pola jahitan dan potongan kain. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh seragam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh seragam dalam pola jahitan dan potongan kain</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh seragam sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — contoh seragam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pola jahitan dan potongan kain. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh seragam diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh seragam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh seragam dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada contoh seragam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh seragam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh seragam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pola jahitan dan potongan kain dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Luas kain terpakai") dan subbab berikutnya ("Memeriksa hasil dengan alat ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Luas kain terpakai" sebagai bekal masuk; tanpa bekal itu, contoh seragam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan alat ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh seragam sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan alat ukur secara tepat dalam rangkaian pola jahitan dan potongan kain. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dengan alat ukur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan alat ukur dalam pola jahitan dan potongan kain</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil dengan alat ukur sebagaimana dirumuskan pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (memeriksa hasil dengan alat ukur) diurai lebih dulu, sebab kekeliruan pada pola jahitan dan potongan kain umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil dengan alat ukur diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil dengan alat ukur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dengan alat ukur dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada memeriksa hasil dengan alat ukur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil dengan alat ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dengan alat ukur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pola jahitan dan potongan kain. Ruang subbab sebelumnya ("Contoh seragam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh seragam" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan alat ukur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pola jahitan dan potongan kain untuk dipakai pada bab berikutnya, "Geometri pada lapangan olahraga". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil dengan alat ukur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil dengan alat ukur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pola jahitan dan potongan kain. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas geometri pola busana dua dimensi, penambahan kampuh jahitan, pengaturan arah serat dan sudut potongan, perhitungan luas kain efektif dan sisa potongan, studi kasus pola seragam, serta verifikasi ukuran.</p>
+<details>
+<summary><h3>A. Memotong pola sesuai ukuran</h3></summary>
+<p><strong>Catatan:</strong> penambahan kampuh jahitan (seam allowance) pada pola dasar persegi panjang, trapesium, dan kerung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung dimensi potong kain bersih setelah menambahkan batas kampuh jahitan secara merata di sekeliling pola.</p><h4>Poin bahasan</h4><ul><li>penambahan kampuh jahitan (seam allowance) pada pola dasar persegi panjang, trapesium, dan kerung</li><li>Integrasi langkah ukur menuju Subbab 11B tentang sudut potongan dan arah serat serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pola jadi (net pattern) berbentuk persegi panjang berukuran p x l atau trapesium harus ditambah kampuh selebar c (lazimnya 1,5 cm di sisi jahitan dan 3-4 cm di keliman bawah) pada setiap tepi sebelum kain digunting: p_potong = p + c_atas + c_bawah dan l_potong = l + 2*c_samping.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar pola ukuran badan jadi beserta ukuran kelonggaran.</li><li>Tambahkan kampuh c pada setiap tepi luar pola.</li><li>Hitung luas kotor potongan kain sebagai dasar tata letak di atas lebar kain standar (115 cm atau 150 cm).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pola rok persegi panjang lipit memiliki tinggi jadi 60 cm dan lebar bentang 120 cm. Dengan kampuh atas 2 cm, keliman bawah 4 cm, dan kampuh samping kiri-kanan masing-masing 1,5 cm, ukuran kain potongnya adalah tinggi 60 + 2 + 4 = 66 cm dan lebar 120 + 2*(1,5) = 123 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah pola saku tempel berbentuk persegi ukuran jadi 14 cm x 12 cm memerlukan kampuh lipat atas 2,5 cm serta kampuh kiri, kanan, dan bawah masing-masing 1,0 cm. Berapa ukuran kain yang harus digunting? Kunci: tinggi = 12 + 2,5 + 1,0 = 15,5 cm; lebar = 14 + 2*(1,0) = 16,0 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada geometri potongan pola datar; teknik menjahit mesin dan obras tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10E tentang audit simetri layang-layang; ke: Subbab 11B tentang sudut potongan dan arah serat. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggunting kain tepat di garis ukuran badan tanpa menambahkan kampuh sehingga pakaian menjadi sempit sebesar 3 cm.</p>
+</details>
+<details>
+<summary><h3>B. Sudut potongan</h3></summary>
+<p><strong>Catatan:</strong> pengaruh sudut potongan terhadap arah serat kain (lurus 0/90 derajat vs serong bias 45 derajat) dan sudut lipatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang potongan serong 45 derajat (bias tape) dan menjaga kesikuan arah serat kain.</p><h4>Poin bahasan</h4><ul><li>pengaruh sudut potongan terhadap arah serat kain (lurus 0/90 derajat vs serong bias 45 derajat) dan sudut lipatan</li><li>Integrasi langkah ukur menuju Subbab 11C tentang luas kain terpakai serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Kain tenun memiliki benang lusi (0 derajat) dan pakan (90 derajat). Pemotongan miring 45 derajat (potongan bias) menghasilkan pita yang lentur karena benang membentuk diagonal persegi: panjang garis potong pada bujur sangkar bersisi s adalah s * sqrt(2) sekitar 1,414 * s.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan arah serat lurus (grainline) sejajar tepi kain (selvedge).</li><li>Untuk pita bisban (bias tape), ukur garis bersudut 45 derajat terhadap tepi kain.</li><li>Hitung panjang potongan diagonal d = s * sqrt(2) atau sesuaikan lebar kain tersedia.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari selembar kain persegi 50 cm x 50 cm, potongan diagonal bersudut 45 derajat menghasilkan panjang pita sepanjang 50 * sqrt(2) = 50 * 1,414 = 70,7 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah sapu tangan persegi bersisi 40 cm akan dipasangi pita keliling, dan di dalamnya dijahit pita diagonal dari satu sudut ke sudut seberangnya. Berapa total panjang pita yang dibutuhkan? Kunci: keliling = 4 * 40 = 160 cm; diagonal = 40 * 1,414 = 56,57 cm; total = 216,57 cm.</p><h4>Batas Cakupan</h4><p>Menyoroti sudut potong geometris 45 dan 90 derajat pada kain datar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11A tentang memotong pola; ke: Subbab 11C tentang luas kain terpakai. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memotong pola celana panjang miring terhadap arah serat sehingga hasil jahitan melintir saat dipakai.</p>
+</details>
+<details>
+<summary><h3>C. Luas kain terpakai</h3></summary>
+<p><strong>Catatan:</strong> efisiensi penyusunan pola (marker efficiency) pada kain gulungan lebar 150 cm.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas kain terpakai, persentase efisiensi penataan pola, dan panjang kain gulungan yang harus dibeli.</p><h4>Poin bahasan</h4><ul><li>efisiensi penyusunan pola (marker efficiency) pada kain gulungan lebar 150 cm</li><li>Integrasi langkah ukur menuju Subbab 11D tentang contoh seragam serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Kain di toko dijual menurut panjang L (meter) dengan lebar gulungan tetap W (umumnya 1,15 m atau 1,50 m). Efisiensi pemakaian kain (marker efficiency) = (Total Luas Pola / (L * W)) * 100%. Penataan berselang-seling (nesting) menekan kain terbuang.</p><h4>Rumus &amp; prosedur</h4><ol><li>Susun komponen pola di dalam kotak selebar W (misal 150 cm).</li><li>Ukur panjang total bentangan yang dibutuhkan L.</li><li>Hitung efisiensi = (Luas_pola / (L * W)) * 100%.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah celemek membutuhkan badan utama 50 cm x 70 cm (3.500 cm^2) dan dua tali 8 cm x 60 cm (960 cm^2), total luas pola 4.460 cm^2. Pada kain lebar W = 150 cm, ketiganya muat sejajar dalam panjang L = 70 cm (luas beli 70 * 150 = 10.500 cm^2 -> 1 celemek hanya 42,5%, tetapi 2 celemek muat dalam panjang 86 cm -> efisiensi naik menjadi 69,1%).</p><p><strong>Latihan Mandiri:</strong> Kain lebar 150 cm sepanjang 2 m (200 cm) dipakai untuk memotong 6 buah panel persegi panjang berukuran 60 cm x 45 cm. Hitung persentase kain yang terpakai dan luas sisa kain! Kunci: luas terpakai = 6 * 60 * 45 = 16.200 cm^2; luas total = 200 * 150 = 30.000 cm^2; efisiensi = 54%; sisa = 13.800 cm^2.</p><h4>Batas Cakupan</h4><p>Fokus pada optimasi penataan pola 2D pada lebar kain baku.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11B tentang sudut potongan; ke: Subbab 11D tentang contoh seragam. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membeli kain hanya berdasarkan luas total pola (m^2) tanpa mengecek apakah lebar pola muat pada lebar gulungan kain.</p>
+</details>
+<details>
+<summary><h3>D. Contoh seragam</h3></summary>
+<p><strong>Catatan:</strong> perhitungan kebutuhan kain total untuk pemesanan seragam sekolah banyak potong sekaligus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menaksir panjang total kain gulungan untuk membuat satu setel atau satu kelas seragam dengan susunan bertumpuk.</p><h4>Poin bahasan</h4><ul><li>perhitungan kebutuhan kain total untuk pemesanan seragam sekolah banyak potong sekaligus</li><li>Integrasi langkah ukur menuju Subbab 11E tentang verifikasi pola dan potongan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Menata pola untuk banyak potong sekaligus (misal 30 siswa) memungkinkan komponen kecil seperti kerah dan saku diisi ke celah kosong di antara badan kemeja dan lengan, sehingga konsumsi rata-rata per setel turun 10-15 persen dibanding memotong satu per satu.</p><h4>Rumus &amp; prosedur</h4><ol><li>Rinci ukuran komponen per setel (badan depan, belakang, lengan, kerah, saku).</li><li>Susun tata letak per 1 setel dan per 2 setel berlawanan arah pada lebar 150 cm.</li><li>Kalikan kebutuhan rata-rata per setel dengan jumlah pemesan dan tambahkan 5 persen cadangan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk satu kemeja lengan pendek ukuran M pada kain lebar 150 cm: 1 potong butuh panjang 1,35 m, tetapi penataan 2 kemeja berselang-seling hanya butuh 2,40 m (1,20 m per kemeja). Untuk 30 siswa, kebutuhan kain adalah 30 * 1,20 = 36,0 m (ditambah cadangan 5% menjadi 38 m).</p><p><strong>Latihan Mandiri:</strong> Jika 1 celana seragam membutuhkan panjang kain 1,25 m pada lebar 150 cm, tetapi menata 4 celana sekaligus menghemat 12 persen panjang kain, berapa meter kain yang dibutuhkan untuk 40 celana? Kunci: 40 * 1,25 * 0,88 = 44,0 m.</p><h4>Batas Cakupan</h4><p>Studi kasus perencanaan pengadaan kain seragam berbasis geometri penataan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11C tentang luas kain terpakai; ke: Subbab 11E tentang verifikasi pola dan potongan. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membalik arah pola berlawanan pada kain beludru atau motif searah (satu arah) untuk menghemat kain sehingga warna pantulan terlihat berbeda.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa ukuran pola dengan alat ukur</h3></summary>
+<p><strong>Catatan:</strong> verifikasi simetri sisi kanan-kiri dan kecocokan panjang lengkung sambungan sebelum menggunting.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek kecocokan panjang dua tepi pola yang akan dijahit bersama menggunakan pita ukur berdiri (truing).</p><h4>Poin bahasan</h4><ul><li>verifikasi simetri sisi kanan-kiri dan kecocokan panjang lengkung sambungan sebelum menggunting</li><li>Integrasi langkah ukur menuju Bab 12 tentang geometri pada lapangan olahraga serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Dua tepi pola yang akan dipertemukan (misalnya sisi depan dan sisi belakang baju, atau lingkar kerung lengan dan kepala lengan) harus memiliki panjang busur yang sepadan (selisih maksimal kelonggaran 1-2 cm untuk lengan) dan sudut sambungan di bahu harus mulus membentuk 180 derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tempelkan tepi sisi depan dan belakang pada pola kertas untuk mengecek kesamaan panjang.</li><li>Ukur panjang garis lengkung memakai pita ukur yang diberdirikan tegak mengikuti kurva.</li><li>Pastikan sudut temu di bahu dan ketiak tidak patah menyudut tajam.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Panjang sisi badan depan dari ketiak ke pinggang adalah 42,0 cm dan sisi badan belakang 42,0 cm (cocok). Panjang lengkung kerung lengan total terbaca 46,0 cm sedangkan kepala lengan 48,0 cm (kelonggaran jahit +2,0 cm sesuai standar).</p><p><strong>Latihan Mandiri:</strong> Jika panjang keliling kerah baju adalah 42 cm dan panjang potongan kain kerah (termasuk kampuh 1,5 cm di kedua ujung) adalah 44 cm, apakah kain kerah cukup? Kunci: panjang jadi kerah = 44 - 2*(1,5) = 41 cm (&lt; 42 cm), jadi kurang 1 cm dan harus ditambah menjadi 45 cm.</p><h4>Batas Cakupan</h4><p>Menutup Bab 11; beralih ke geometri lapangan olahraga pada Bab 12.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11D tentang contoh seragam; ke: Bab 12 tentang geometri pada lapangan olahraga. Sumber: OpenStax (2020a), Sec. 3.4 Triangles & Rectangles; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengukur garis lengkung kerung lengan memakai penggaris lurus alih-alih pita ukur fleksibel.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Geometri pada lapangan olahraga</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui ukuran lapangan; Garis dan lingkaran tengah; Lingkaran tengah; Luas daerah permainan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan geometri pada lapangan olahraga sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Ukuran lapangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ukuran lapangan secara tepat dalam rangkaian geometri pada lapangan olahraga. Pada akhir subbab, pembaca sanggup membedakan ukuran lapangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam geometri pada lapangan olahraga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ukuran lapangan dalam geometri pada lapangan olahraga</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ukuran lapangan, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (ukuran lapangan) diurai lebih dulu, sebab kekeliruan pada geometri pada lapangan olahraga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ukuran lapangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ukuran lapangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang geometri pada lapangan olahraga yang memuat ukuran lapangan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada ukuran lapangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ukuran lapangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ukuran lapangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam geometri pada lapangan olahraga. Ruang subbab berikutnya ("Garis dan lingkaran tengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ukuran lapangan meletakkan bekal bagi seluruh rangkaian geometri pada lapangan olahraga. Ke depan, hasilnya diteruskan ke "Garis dan lingkaran tengah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Garis dan lingkaran tengah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis dan lingkaran tengah secara tepat dalam rangkaian geometri pada lapangan olahraga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil garis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok garis dalam geometri pada lapangan olahraga</li>
-    <li>Pokok lingkaran tengah pada subbab ini</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis dan lingkaran tengah, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — garis; lingkaran tengah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di geometri pada lapangan olahraga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis dan lingkaran tengah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis dan lingkaran tengah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang geometri pada lapangan olahraga yang memuat garis: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada garis dan lingkaran tengah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis dan lingkaran tengah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada lapangan olahraga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ukuran lapangan") dan subbab berikutnya ("Lingkaran tengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ukuran lapangan" sebagai bekal masuk; tanpa bekal itu, garis dan lingkaran tengah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lingkaran tengah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada garis dan lingkaran tengah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Lingkaran tengah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lingkaran tengah secara tepat dalam rangkaian geometri pada lapangan olahraga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lingkaran tengah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lingkaran tengah dalam geometri pada lapangan olahraga</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lingkaran tengah dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — lingkaran tengah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam geometri pada lapangan olahraga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lingkaran tengah bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lingkaran tengah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada lapangan olahraga diambil kasus yang memuat lingkaran tengah, lalu lingkaran tengah dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lingkaran tengah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lingkaran tengah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada lapangan olahraga. Ruang subbab sebelumnya ("Garis dan lingkaran tengah") dan subbab berikutnya ("Luas daerah permainan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis dan lingkaran tengah" sebagai bekal masuk; tanpa bekal itu, lingkaran tengah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Luas daerah permainan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada lapangan olahraga dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Luas daerah permainan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas daerah permainan secara tepat dalam rangkaian geometri pada lapangan olahraga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok luas daerah permainan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok luas daerah permainan dalam geometri pada lapangan olahraga</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: luas daerah permainan dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — luas daerah permainan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam geometri pada lapangan olahraga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada luas daerah permainan bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal luas daerah permainan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada lapangan olahraga diambil kasus yang memuat luas daerah permainan, lalu luas daerah permainan dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data luas daerah permainan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga luas daerah permainan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada lapangan olahraga. Ruang subbab sebelumnya ("Lingkaran tengah") dan subbab berikutnya ("Contoh lapangan futsal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lingkaran tengah" sebagai bekal masuk; tanpa bekal itu, luas daerah permainan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh lapangan futsal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada lapangan olahraga dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh lapangan futsal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lapangan futsal secara tepat dalam rangkaian geometri pada lapangan olahraga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh lapangan futsal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh lapangan futsal dalam geometri pada lapangan olahraga</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh lapangan futsal dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (contoh lapangan futsal) diurai lebih dulu, sebab kekeliruan pada geometri pada lapangan olahraga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh lapangan futsal bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh lapangan futsal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada lapangan olahraga diambil kasus yang memuat contoh lapangan futsal, lalu contoh lapangan futsal dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh lapangan futsal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh lapangan futsal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada lapangan olahraga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Luas daerah permainan") dan subbab berikutnya ("Menaksir kebutuhan bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Luas daerah permainan" sebagai bekal masuk; tanpa bekal itu, contoh lapangan futsal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir kebutuhan bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada lapangan olahraga dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh lapangan futsal, kekeliruan khas pembaca adalah tertukar antara contoh lapangan futsal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menaksir kebutuhan bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir kebutuhan bahan secara tepat dalam rangkaian geometri pada lapangan olahraga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menaksir kebutuhan bahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir kebutuhan bahan dalam geometri pada lapangan olahraga</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir kebutuhan bahan dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (menaksir kebutuhan bahan) diurai lebih dulu, sebab kekeliruan pada geometri pada lapangan olahraga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir kebutuhan bahan bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir kebutuhan bahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada lapangan olahraga diambil kasus yang memuat menaksir kebutuhan bahan, lalu menaksir kebutuhan bahan dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir kebutuhan bahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir kebutuhan bahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri pada lapangan olahraga. Ruang subbab sebelumnya ("Contoh lapangan futsal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh lapangan futsal" sebagai bekal masuk; tanpa bekal itu, menaksir kebutuhan bahan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal geometri pada lapangan olahraga untuk dipakai pada bab berikutnya, "Tata letak taman dan kolam". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada lapangan olahraga dengan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menaksir kebutuhan bahan, kekeliruan khas pembaca adalah tertukar antara menaksir kebutuhan bahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas dimensi baku lapangan olahraga (futsal, basket, bulu tangkis), garis batas dan simetri, lingkaran tengah dan busur area penalti, luas total daerah permainan, contoh perhitungan lapangan futsal, serta taksiran cat garis dan rumput sintetis.</p>
+<details>
+<summary><h3>A. Ukuran lapangan</h3></summary>
+<p><strong>Catatan:</strong> proporsi panjang, lebar, dan area aman di luar garis batas (run-off) pada berbagai lapangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan ukuran arena bermain bersih (playing court) dengan ukuran lahan total termasuk batas aman tepi.</p><h4>Poin bahasan</h4><ul><li>proporsi panjang, lebar, dan area aman di luar garis batas (run-off) pada berbagai lapangan</li><li>Integrasi langkah ukur menuju Subbab 12B tentang garis batas dan daerah simetri serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Lapangan olahraga berbentuk persegi panjang simetris terhadap garis tengah (sumbu x) dan garis memanjang (sumbu y). Total kebutuhan lahan adalah (P + 2*m_ujung) x (L + 2*m_samping) dengan m adalah jarak bebas aman di luar garis.</p><h4>Rumus &amp; prosedur</h4><ol><li>Catat panjang P dan lebar L garis batas resmi cabang olahraga.</li><li>Tambahkan ruang bebas minimal 1-2 m di setiap sisi luar garis.</li><li>Verifikasi kelurusan persegi panjang dengan mengukur kedua diagonal D = sqrt(P^2 + L^2).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lapangan bulu tangkis ganda berukuran garis resmi 13,40 m x 6,10 m (luas 81,74 m^2). Dengan jarak bebas 1,5 m di setiap sisi, total lahan yang dibutuhkan adalah (13,40 + 3,0) x (6,10 + 3,0) = 16,40 m x 9,10 m = 149,24 m^2.</p><p><strong>Latihan Mandiri:</strong> Lapangan bola voli berukuran resmi 18 m x 9 m. Hitung panjang diagonal lapangan voli tersebut dan tentukan toleransi jika hasil ukur kedua diagonal berselisih 4 cm! Kunci: diagonal = sqrt(18^2 + 9^2) = sqrt(405) sekitar 20,12 m; kedua diagonal harus sama panjang (selisih 4 cm menandakan sudut belum siku-siku).</p><h4>Batas Cakupan</h4><p>Fokus pada dimensi datar lapangan persegi panjang standar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11E tentang verifikasi pola kain; ke: Subbab 12B tentang garis batas dan daerah simetri. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Merancang pagar lapangan tepat menempel di garis out tanpa menyisakan ruang aman lari pemain.</p>
+</details>
+<details>
+<summary><h3>B. Garis batas dan pembagian zona</h3></summary>
+<p><strong>Catatan:</strong> penandaan garis tengah, kotak area serang, dan total panjang garis cat yang harus dibuat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjumlahkan panjang seluruh garis lurus pada suatu lapangan olahraga untuk merencanakan pengecatan.</p><h4>Poin bahasan</h4><ul><li>penandaan garis tengah, kotak area serang, dan total panjang garis cat yang harus dibuat</li><li>Integrasi langkah ukur menuju Subbab 12C tentang lingkaran tengah dan busur penalti serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Total panjang garis lurus adalah jumlah keliling luar 2*(P + L) ditambah garis tengah L dan seluruh garis zona dalam (misalnya kotak serang atau servis) dengan memperhitungkan lebar garis standar (biasanya 5 cm atau 8 cm).</p><h4>Rumus &amp; prosedur</h4><ol><li>Petakan setiap ruas garis horizontal dan vertikal pada denah lapangan.</li><li>Jumlahkan panjang seluruh garis lurus terpisah agar tidak ada ruas yang terhitung ganda.</li><li>Kalikan total panjang garis dengan lebar garis (misal 0,05 m) untuk luas cat garis.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lapangan voli 18 m x 9 m memiliki garis keliling 2*(18 + 9) = 54 m, satu garis tengah 9 m, dan dua garis serang masing-masing 9 m. Total panjang garis lurus = 54 + 9 + 18 = 81 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah lapangan bulu tangkis 13,4 m x 6,1 m memiliki garis luar (keliling), 2 garis samping tunggal (masing-masing 13,4 m), 2 garis servis pendek (masing-masing 6,1 m), 2 garis servis panjang ganda (masing-masing 6,1 m), dan 2 garis tengah servis (masing-masing 3,96 m). Hitung total panjang garisnya! Kunci: 2*(13,4+6,1) + 2*13,4 + 4*6,1 + 2*3,96 = 39 + 26,8 + 24,4 + 7,92 = 98,12 m.</p><h4>Batas Cakupan</h4><p>Khusus ruas garis lurus; garis lengkung lingkaran dan busur dihitung pada Subbab 12C.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12A tentang ukuran lapangan; ke: Subbab 12C tentang lingkaran tengah dan busur penalti. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengabaikan lebar garis (5 cm) apakah termasuk ke dalam ukuran bersih atau berada di luar garis lapangan.</p>
+</details>
+<details>
+<summary><h3>C. Lingkaran tengah dan busur penalti</h3></summary>
+<p><strong>Catatan:</strong> geometri lingkaran penuh, setengah lingkaran, dan seperempat lingkaran pada titik tengah dan area kiper.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang garis lengkung (keliling lingkaran dan busur) serta luas daerah penalti gabungan.</p><h4>Poin bahasan</h4><ul><li>geometri lingkaran penuh, setengah lingkaran, dan seperempat lingkaran pada titik tengah dan area kiper</li><li>Integrasi langkah ukur menuju Subbab 12D tentang luas daerah permainan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Lingkaran tengah berjari-jari r memiliki keliling 2*pi*r dan luas pi*r^2. Area penalti futsal (berbentuk gabungan dua seperempat lingkaran berjari-jari R = 6 m yang dihubungkan garis lurus sepanjang jarak tiang gawang 3 m) memiliki panjang garis busur total = pi*R dan luas = 0,5*pi*R^2 + (3 * R).</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi jari-jari lingkaran tengah r dan jari-jari busur penalti R.</li><li>Hitung panjang garis lengkung dari pecahan sudut pusat (misal 180 derajat = 0,5 * 2*pi*R).</li><li>Gunakan tali sepanjang R dari titik patok tiang gawang untuk melukis busur akurat di lapangan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lingkaran tengah lapangan futsal berjari-jari r = 3 m memiliki panjang garis keliling 2 * 3,14 * 3 = 18,84 m. Kedua busur penalti (masing-masing terdiri dari dua seperempat lingkaran berjari-jari 6 m) memiliki panjang busur per gawang 0,5 * 2 * 3,14 * 6 = 18,84 m dan dua garis lurus 3 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah lingkaran tengah lapangan basket berjari-jari 1,80 m hendak dicat penuh di dalamnya. Hitung luas bidang lingkaran tersebut (pi = 3,14)! Kunci: L = 3,14 * 1,80^2 = 3,14 * 3,24 = 10,17 m^2.</p><h4>Batas Cakupan</h4><p>Fokus pada komponen lingkaran dan busur pada lapangan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12B tentang garis batas; ke: Subbab 12D tentang luas daerah permainan. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Melukis area penalti futsal sebagai satu setengah lingkaran dari tengah gawang berjari-jari 6 m sehingga bagian depan gawang menjadi terlalu sempit.</p>
+</details>
+<details>
+<summary><h3>D. Luas daerah permainan</h3></summary>
+<p><strong>Catatan:</strong> perbandingan luas zona inti (seperti daerah 3 poin basket atau area penalti) terhadap total luas lapangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas zona-zona khusus pada lapangan olahraga dan rasio persentasenya terhadap luas lapangan total.</p><h4>Poin bahasan</h4><ul><li>perbandingan luas zona inti (seperti daerah 3 poin basket atau area penalti) terhadap total luas lapangan</li><li>Integrasi langkah ukur menuju Subbab 12E tentang contoh lapangan futsal serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Menghitung luas zona khusus memerlukan penggabungan persegi panjang dan tembereng/setengah lingkaran. Perbandingan L_zona / L_total membantu menentukan pembagian warna cat lapangan (misal warna berbeda di dalam area penalti atau key area).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas total lapangan L_total = P * L.</li><li>Hitung luas zona berwarna kontras (misal area penalti kiri dan kanan).</li><li>Kurangkan untuk memperoleh luas bidang warna utama.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lapangan basket FIBA berukuran 28 m x 15 m (luas total 420 m^2). Dua area larangan (key area) masing-masing berbentuk persegi panjang 5,8 m x 4,9 m (luas 28,42 m^2). Total luas kedua area tersebut adalah 56,84 m^2, atau 13,5 persen dari total luas lapangan.</p><p><strong>Latihan Mandiri:</strong> Lapangan futsal berukuran 38 m x 18 m memiliki dua area penalti masing-masing seluas 74,55 m^2. Hitung luas lapangan di luar kedua area penalti tersebut! Kunci: L_total = 38 * 18 = 684 m^2; luas luar penalti = 684 - 2*(74,55) = 684 - 149,1 = 534,9 m^2.</p><h4>Batas Cakupan</h4><p>Membahas perhitungan luas zona untuk pembagian warna permukaan lapangan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12C tentang lingkaran tengah dan busur; ke: Subbab 12E tentang contoh lapangan futsal. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menghitung luas lingkaran tengah sebagai area terpisah tanpa menguranginya dari luas total saat memesan cat warna dasar.</p>
+</details>
+<details>
+<summary><h3>E. Contoh lapangan futsal</h3></summary>
+<p><strong>Catatan:</strong> perhitungan terpadu ukuran, panjang seluruh garis, dan luas zona pada satu lapangan futsal standar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun rekapitulasi lengkap dimensi geometris sebuah lapangan futsal komersial dari nol.</p><h4>Poin bahasan</h4><ul><li>perhitungan terpadu ukuran, panjang seluruh garis, dan luas zona pada satu lapangan futsal standar</li><li>Integrasi langkah ukur menuju Subbab 12F tentang menaksir bahan lapangan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Lapangan futsal ukuran standar nasional/internasional non-turnamen besar umumnya memakai 38 m x 18 m (atau 40 m x 20 m). Rekapitulasi mencakup luas lantai rumput/interlock, total panjang seluruh garis putih, serta posisi titik penalti (6 m) dan titik penalti kedua (10 m).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan ukuran lapangan futsal (misal 38 m x 18 m).</li><li>Hitung luas total lantai dan koordinat titik tengah (19 m, 9 m) serta titik penalti (6 m dan 10 m dari garis gawang).</li><li>Jumlahkan seluruh panjang garis lurus dan garis lengkung.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada lapangan futsal 38 m x 18 m: luas bersih = 684 m^2; garis lurus (keliling 112 m + garis tengah 18 m + dua garis 3 m di penalti 6 m) = 136 m; garis lengkung (lingkaran tengah r=3 m yaitu 18,84 m + 2 busur penalti r=6 m yaitu 37,68 m) = 56,52 m; total panjang garis = 192,52 m.</p><p><strong>Latihan Mandiri:</strong> Jika titik penalti pertama berjarak 6 m dari titik tengah garis gawang dan titik sudut berada di pojok lapangan (jarak 9 m dari tengah gawang pada lebar 18 m), hitung jarak lurus dari titik penalti ke titik sudut lapangan! Kunci: sqrt(6^2 + 9^2) = sqrt(36 + 81) = sqrt(117) sekitar 10,82 m.</p><h4>Batas Cakupan</h4><p>Studi kasus menyeluruh satu jenis lapangan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12D tentang luas daerah permainan; ke: Subbab 12F tentang menaksir bahan lapangan. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa memasukkan panjang garis lengkung busur penalti ke dalam total panjang garis saat membeli cat.</p>
+</details>
+<details>
+<summary><h3>F. Menaksir bahan penutup dan cat lapangan</h3></summary>
+<p><strong>Catatan:</strong> konversi luas lapangan ke jumlah karpet interlock/rumput sintetis dan volume cat garis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah gulungan rumput sintetis atau ubin interlock beserta jumlah kaleng cat garis yang diperlukan.</p><h4>Poin bahasan</h4><ul><li>konversi luas lapangan ke jumlah karpet interlock/rumput sintetis dan volume cat garis</li><li>Integrasi langkah ukur menuju Bab 13 tentang tata letak taman dan kolam serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Rumput sintetis umumnya dijual dalam gulungan lebar 2 m atau 4 m, sedangkan ubin interlock berukuran 25 cm x 25 cm (16 keping/m^2). Cat garis dihitung dari luas garis (total_panjang * lebar_garis) dibagi daya sebar cat (sekitar 8-10 m^2 per liter per lapis).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas total lapangan termasuk area aman luar garis (misal +1 m keliling).</li><li>Bagi luas total dengan luas per keping interlock atau lebar gulungan rumput.</li><li>Hitung luas total garis = panjang_total * lebar_garis (0,05 m), kalikan jumlah lapis (2 lapis), lalu bagi daya sebar cat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lapangan futsal 38 m x 18 m dengan margin aman 1 m di semua sisi menjadi 40 m x 20 m = 800 m^2. Memakai ubin interlock 25 cm x 25 cm (16 keping/m^2) dibutuhkan 800 * 16 = 12.800 keping. Untuk garis 192,52 m selebar 0,05 m (luas 9,63 m^2), pengecatan 2 lapis (19,26 m^2) dengan daya sebar 8 m^2/liter butuh 19,26 / 8 = 2,41 liter (beli 3 liter).</p><p><strong>Latihan Mandiri:</strong> Sebuah lapangan bulu tangkis indoor (area karpet 16 m x 9 m) akan dilapisi matras gulungan selebar 1,8 m dengan panjang tiap gulung 16 m. Berapa gulungan matras yang dibutuhkan? Kunci: 9 / 1,8 = 5 gulungan tepat sejajar arah memanjang 16 m.</p><h4>Batas Cakupan</h4><p>Menutup Bab 12; beralih ke tata letak taman dan kolam pada Bab 13.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12E tentang contoh lapangan futsal; ke: Bab 13 tentang tata letak taman dan kolam. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membeli karpet rumput sintetis tepat seluas garis permainan tanpa menyisakan area aman di luar garis.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Tata letak taman dan kolam</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui menentukan posisi kolam; Jarak antar tanaman; Luas taman; Contoh taman sekolah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tata letak taman dan kolam sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menentukan posisi kolam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan posisi kolam secara tepat dalam rangkaian tata letak taman dan kolam. Pada akhir subbab, pembaca sanggup membedakan menentukan posisi kolam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tata letak taman dan kolam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menentukan posisi kolam dalam tata letak taman dan kolam</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menentukan posisi kolam sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — menentukan posisi kolam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tata letak taman dan kolam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menentukan posisi kolam diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menentukan posisi kolam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menentukan posisi kolam dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada menentukan posisi kolam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menentukan posisi kolam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menentukan posisi kolam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tata letak taman dan kolam. Ruang subbab berikutnya ("Jarak antar tanaman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menentukan posisi kolam meletakkan bekal bagi seluruh rangkaian tata letak taman dan kolam. Ke depan, hasilnya diteruskan ke "Jarak antar tanaman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menentukan posisi kolam sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menentukan posisi kolam rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tata letak taman dan kolam. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Jarak antar tanaman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak antar tanaman secara tepat dalam rangkaian tata letak taman dan kolam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jarak antar tanaman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jarak antar tanaman dalam tata letak taman dan kolam</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jarak antar tanaman sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (jarak antar tanaman) diurai lebih dulu, sebab kekeliruan pada tata letak taman dan kolam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jarak antar tanaman diringkas oleh pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jarak antar tanaman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jarak antar tanaman dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada jarak antar tanaman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jarak antar tanaman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jarak antar tanaman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tata letak taman dan kolam. Ruang subbab sebelumnya ("Menentukan posisi kolam") dan subbab berikutnya ("Luas taman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan posisi kolam" sebagai bekal masuk; tanpa bekal itu, jarak antar tanaman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Luas taman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jarak antar tanaman sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Luas taman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas taman secara tepat dalam rangkaian tata letak taman dan kolam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai luas taman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok luas taman dalam tata letak taman dan kolam</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: luas taman dipahami mengikuti pakem cabang Geometri — postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Istilah penyusunnya — luas taman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tata letak taman dan kolam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada luas taman bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal luas taman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tata letak taman dan kolam diambil kasus yang memuat luas taman, lalu luas taman dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data luas taman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga luas taman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tata letak taman dan kolam. Ruang subbab sebelumnya ("Jarak antar tanaman") dan subbab berikutnya ("Contoh taman sekolah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak antar tanaman" sebagai bekal masuk; tanpa bekal itu, luas taman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh taman sekolah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan tata letak taman dan kolam dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada luas taman, kekeliruan khas pembaca adalah tertukar antara luas taman dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh taman sekolah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh taman sekolah secara tepat dalam rangkaian tata letak taman dan kolam. Pada akhir subbab, pembaca sanggup membedakan contoh taman sekolah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tata letak taman dan kolam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh taman sekolah dalam tata letak taman dan kolam</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh taman sekolah dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — contoh taman sekolah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tata letak taman dan kolam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh taman sekolah bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh taman sekolah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tata letak taman dan kolam diambil kasus yang memuat contoh taman sekolah, lalu contoh taman sekolah dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh taman sekolah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh taman sekolah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tata letak taman dan kolam. Ruang subbab sebelumnya ("Luas taman") dan subbab berikutnya ("Latihan mengukur di rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Luas taman" sebagai bekal masuk; tanpa bekal itu, contoh taman sekolah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengukur di rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan tata letak taman dan kolam dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh taman sekolah, kekeliruan khas pembaca adalah tertukar antara contoh taman sekolah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengukur di rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengukur di rumah secara tepat dalam rangkaian tata letak taman dan kolam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan mengukur di rumah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengukur di rumah dalam tata letak taman dan kolam</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan mengukur di rumah, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — latihan mengukur di rumah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tata letak taman dan kolam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan mengukur di rumah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan mengukur di rumah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tata letak taman dan kolam yang memuat latihan mengukur di rumah: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada latihan mengukur di rumah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan mengukur di rumah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan mengukur di rumah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tata letak taman dan kolam. Ruang subbab sebelumnya ("Contoh taman sekolah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh taman sekolah" sebagai bekal masuk; tanpa bekal itu, latihan mengukur di rumah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tata letak taman dan kolam untuk dipakai pada bab berikutnya, "Refleksi pada cermin spion". Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan mengukur di rumah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konstruksi berjangka-penggaris serta GPS trilaterasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas penentuan posisi kolam ikan berbentuk persegi panjang atau lingkaran, jarak tanam pola grid dan segitiga sama sisi, perhitungan luas taman bersih, contoh taman sekolah, serta latihan tata letak halaman rumah.</p>
+<details>
+<summary><h3>A. Menentukan posisi kolam</h3></summary>
+<p><strong>Catatan:</strong> penempatan kolam terhadap batas pagar dan jalur jalan setapak menggunakan sistem koordinat denah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan posisi kolam ikan secara presisi dengan menyisakan jarak aman dari pondasi bangunan dan jalur jalan.</p><h4>Poin bahasan</h4><ul><li>penempatan kolam terhadap batas pagar dan jalur jalan setapak menggunakan sistem koordinat denah</li><li>Integrasi langkah ukur menuju Subbab 13B tentang jarak antar tanaman serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada denah lahan berbentuk persegi panjang, posisi kolam ditentukan oleh jarak tepi kiri-kanan dan jarak tepi atas-bawah. Kolam harus berjarak minimal 0,8-1,0 m dari dinding rumah untuk mencegah rembesan dan menyisakan jalur jalan minimal 0,8 m.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar batas lahan taman dalam koordinat (x, y) dari pojok kiri bawah (0, 0).</li><li>Tetapkan zona bebas 1 m dari dinding bangunan dan lebar jalan setapak 0,8 m.</li><li>Tempatkan kolam persegi panjang atau lingkaran di dalam zona tersisa dan verifikasi jarak bebasnya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Halaman belakang berukuran 8 m x 5 m. Jika sisi bawah menempel dinding rumah (sisakan jarak aman 1 m) dan di kiri dibuat jalan setapak 1 m, maka area tersedia untuk kolam dan tanaman adalah 7 m x 4 m. Kolam berukuran 3 m x 2 m dapat diletakkan pada posisi x dari 1,5 m hingga 4,5 m dan y dari 1,5 m hingga 3,5 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah taman berukuran 6 m x 4 m akan dipasangi kolam bundar berdiameter 2,4 m tepat di tengah taman. Berapa jarak terpendek dari tepi kolam ke tepi taman paling dekat? Kunci: lebar taman 4 m; jari-jari kolam 1,2 m; jarak dari pusat ke tepi = 2,0 m; jarak sisa = 2,0 - 1,2 = 0,8 m.</p><h4>Batas Cakupan</h4><p>Terbatas pada tata letak 2D di permukaan lahan; kedalaman galian dan pemipaan kolam tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12F tentang bahan lapangan; ke: Subbab 13B tentang jarak antar tanaman. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menempelkan dinding kolam tepat ke pondasi rumah tanpa jarak pemisah sehingga berisiko merembes.</p>
+</details>
+<details>
+<summary><h3>B. Jarak antar tanaman</h3></summary>
+<p><strong>Catatan:</strong> perbandingan pola tanam persegi (grid) dengan pola segitiga sama sisi (heksagonal) untuk kepadatan tanaman.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah bibit tanaman pada suatu petak menggunakan pola grid persegi maupun pola segitiga sama sisi.</p><h4>Poin bahasan</h4><ul><li>perbandingan pola tanam persegi (grid) dengan pola segitiga sama sisi (heksagonal) untuk kepadatan tanaman</li><li>Integrasi langkah ukur menuju Subbab 13C tentang luas taman bersih serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada pola persegi berjarak tanam s, tiap tanaman menempati luas efektif s^2. Pada pola segitiga sama sisi berjarak s, jarak antarbaris lebih rapat yaitu h = s * (sqrt(3)/2) sekitar 0,866 * s, sehingga tiap tanaman menempati luas 0,866 * s^2 (menampung sekitar 15,4 persen lebih banyak tanaman dengan jarak antarbatang tetap s).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan jarak tanam ideal s (misal 0,5 m untuk tanaman semak).</li><li>Untuk pola persegi di petak P x L, hitung n = (floor(P/s) + 1) * (floor(L/s) + 1) bila ditanam mulai tepi, atau floor(P/s)*floor(L/s) bila ada jarak tepi.</li><li>Untuk pola segitiga, jarak antarbaris memakai 0,866 * s dengan pergeseran setengah jarak (0,5*s) di baris genap.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Petak taman ukuran 4,0 m x 3,0 m ditanami semak hias berjarak s = 0,5 m dengan jarak tepi 0,25 m. Pola persegi menampung 8 x 6 = 48 tanaman. Pada pola segitiga sama sisi (jarak baris 0,866 * 0,5 = 0,433 m), dapat dimuat 7 baris (alternatif 8 dan 7 tanaman) sehingga menampung 4*8 + 3*7 = 53 tanaman.</p><p><strong>Latihan Mandiri:</strong> Sebuah bedengan berukuran 5,0 m x 2,0 m akan ditanami bunga berjarak tanam grid persegi 0,5 m x 0,5 m (dengan jarak ke tepi bedengan 0,25 m). Berapa jumlah bibit bunga yang dibutuhkan? Kunci: memanjang 5,0 / 0,5 = 10 kolom; melebar 2,0 / 0,5 = 4 baris; total = 10 * 4 = 40 bibit.</p><h4>Batas Cakupan</h4><p>Fokus pada geometri penjarakan tanam teratur.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13A tentang posisi kolam; ke: Subbab 13C tentang luas taman bersih. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira pola zig-zag segitiga mengurangi jarak antar-tanaman, padahal jarak ke tetangga terdekatnya tetap sama yaitu s.</p>
+</details>
+<details>
+<summary><h3>C. Luas taman</h3></summary>
+<p><strong>Catatan:</strong> perhitungan luas area rumput bersih dengan mengurangkan luas kolam, jalan setapak, dan bak bunga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas bersih area hijau yang harus ditanami rumput atau ditutup batu koral.</p><h4>Poin bahasan</h4><ul><li>perhitungan luas area rumput bersih dengan mengurangkan luas kolam, jalan setapak, dan bak bunga</li><li>Integrasi langkah ukur menuju Subbab 13D tentang contoh taman sekolah serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Luas taman bersih L_rumput = L_lahan_total - (L_kolam + L_jalan_setapak + L_teras). Jalan setapak batu pijakan dihitung sebagai gabungan persegi panjang kecil.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas total lahan taman.</li><li>Hitung luas setiap elemen perkerasan (kolam lingkaran pi*r^2, jalan setapak p*l, bangku taman).</li><li>Kurangkan elemen perkerasan dari luas total untuk mendapatkan luas area rumput.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Taman berukuran 10 m x 6 m (60 m^2) memiliki kolam lingkaran berjari-jari 1,5 m (L = 3,14 * 2,25 = 7,07 m^2) dan jalan setapak lebar 0,8 m sepanjang 10 m (L = 8,0 m^2). Luas area rumput bersih adalah 60 - (7,07 + 8,0) = 44,93 m^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah halaman 7 m x 5 m memiliki kolam persegi panjang 2,5 m x 1,5 m dan 10 buah batu pijakan masing-masing berukuran 0,4 m x 0,4 m. Berapa luas area rumput yang tersisa? Kunci: 35 - (3,75 + 10*0,16) = 35 - 5,35 = 29,65 m^2.</p><h4>Batas Cakupan</h4><p>Membahas pengurangan luas elemen taman datar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13B tentang jarak antar tanaman; ke: Subbab 13D tentang contoh taman sekolah. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengurangkan luas jalan setapak yang melintasi kolam atau tumpang tindih dua kali.</p>
+</details>
+<details>
+<summary><h3>D. Contoh taman sekolah</h3></summary>
+<p><strong>Catatan:</strong> rancangan tata letak taman baca sekolah berukuran sedang lengkap dengan bangku, kolam, dan jalur akses.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun tata letak taman baca sekolah yang proporsional antara area hijau, jalur jalan, dan zona duduk.</p><h4>Poin bahasan</h4><ul><li>rancangan tata letak taman baca sekolah berukuran sedang lengkap dengan bangku, kolam, dan jalur akses</li><li>Integrasi langkah ukur menuju Subbab 13E tentang rancangan taman halaman rumah serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada taman publik/sekolah, minimal 60 persen lahan dipertahankan sebagai area resapan hijau (rumput dan tanaman), sementara maksimal 40 persen digunakan untuk perkerasan (jalur jalan setapak dan kolam).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas lahan sekolah yang tersedia.</li><li>Alokasikan maksimal 40 persen untuk jalur pejalan kaki dan kolam pusat.</li><li>Tempatkan titik lampu taman secara simetris agar pencahayaan merata.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lahan taman sekolah 12 m x 8 m (96 m^2) dirancang dengan jalur setapak silang selebar 1,2 m: luas jalur = (12*1,2) + (8*1,2) - (1,2*1,2) = 14,4 + 9,6 - 1,44 = 22,56 m^2 (23,5%). Ditambah kolam tengah r = 1,5 m (7,07 m^2), total perkerasan = 29,63 m^2 (30,9%, memenuhi batas &lt;= 40%) dan luas hijau = 66,37 m^2 (69,1%).</p><p><strong>Latihan Mandiri:</strong> Pada contoh jalur silang di atas (12 m x 8 m, lebar jalur 1,2 m), mengapa dikurangi 1,2 * 1,2 = 1,44 m^2 saat menghitung luas jalur? Kunci: karena bagian persimpangan tengah berukuran 1,2 m x 1,2 m terhitung dua kali (pada jalur memanjang dan jalur melintang).</p><h4>Batas Cakupan</h4><p>Studi kasus desain tata letak taman publik skala sekolah.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13C tentang luas taman; ke: Subbab 13E tentang rancangan taman halaman rumah. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menjumlahkan luas dua jalur jalan berpotongan tanpa mengurangi luas kotak persimpangan di tengahnya.</p>
+</details>
+<details>
+<summary><h3>E. Rancangan taman halaman rumah</h3></summary>
+<p><strong>Catatan:</strong> penerapan skala denah, posisi kolam, dan jarak tanaman pada halaman rumah pribadi pembaca.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendokumentasikan sketsa berskala 1 : 50 untuk halaman rumah sendiri beserta daftar kebutuhan rumput dan tanaman.</p><h4>Poin bahasan</h4><ul><li>penerapan skala denah, posisi kolam, dan jarak tanaman pada halaman rumah pribadi pembaca</li><li>Integrasi langkah ukur menuju Bab 14 tentang refleksi pada cermin spion serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Rancangan lengkap menggabungkan skala denah (Bab 1), posisi kolam (13A), jarak tanam (13B), dan luas bersih rumput (13C) dalam satu lembar kerja terpadu.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur dimensi aktual halaman rumah dan gambar pada skala 1 : 50.</li><li>Tentukan ukuran kolam/jalur batu dan hitung luas bersih rumput.</li><li>Hitung jumlah lempeng rumput gajah (misal 1 m^2 = 4 lempeng 50x50 cm) dan jumlah semak tepi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Halaman depan 5 m x 4 m (20 m^2) pada skala 1 : 50 digambar 10 cm x 8 cm. Setelah dikurangi jalur batu 4 m x 1 m (4 m^2), tersisa 16 m^2 rumput (butuh 16 * 4 = 64 lempeng rumput 50x50 cm) dan 10 pot semak berjarak 0,5 m di sepanjang sisi 5 m.</p><p><strong>Latihan Mandiri:</strong> Jika halaman 6 m x 3 m dikurangi kolam sudut 2 m x 1,5 m dan ditanami rumput dengan harga pemasangan Rp35.000 per m^2, berapa biaya rumput yang diperlukan? Kunci: luas rumput = 18 - 3 = 15 m^2; biaya = 15 * 35.000 = Rp525.000.</p><h4>Batas Cakupan</h4><p>Menutup Bab 13; beralih ke refleksi pada cermin spion di Bab 14.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13D tentang contoh taman sekolah; ke: Bab 14 tentang refleksi pada cermin spion. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membeli rumput lempengan tepat 100 persen sesuai luas tanpa menyisakan 5 persen cadangan potongan sudut.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Refleksi pada cermin spion</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui sudut pandang cermin; Bayangan benda di belakang; Cermin cembung; Contoh spion motor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan refleksi pada cermin spion sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Sudut pandang cermin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pandang cermin secara tepat dalam rangkaian refleksi pada cermin spion. Pada akhir subbab, pembaca sanggup membedakan sudut pandang cermin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam refleksi pada cermin spion.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pandang cermin dalam refleksi pada cermin spion</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut pandang cermin, dibaca persis dalam pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Unsur istilah yang menyusunnya (sudut pandang cermin) diurai lebih dulu, sebab kekeliruan pada refleksi pada cermin spion umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut pandang cermin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut pandang cermin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang refleksi pada cermin spion yang memuat sudut pandang cermin: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada sudut pandang cermin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut pandang cermin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut pandang cermin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam refleksi pada cermin spion. Ruang subbab berikutnya ("Bayangan benda di belakang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut pandang cermin meletakkan bekal bagi seluruh rangkaian refleksi pada cermin spion. Ke depan, hasilnya diteruskan ke "Bayangan benda di belakang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bayangan benda di belakang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bayangan benda di belakang secara tepat dalam rangkaian refleksi pada cermin spion. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bayangan benda di belakang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bayangan benda di belakang dalam refleksi pada cermin spion</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bayangan benda di belakang sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — bayangan benda di belakang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di refleksi pada cermin spion, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bayangan benda di belakang diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bayangan benda di belakang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bayangan benda di belakang dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada bayangan benda di belakang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bayangan benda di belakang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bayangan benda di belakang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini refleksi pada cermin spion dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut pandang cermin") dan subbab berikutnya ("Cermin cembung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pandang cermin" sebagai bekal masuk; tanpa bekal itu, bayangan benda di belakang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cermin cembung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bayangan benda di belakang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bayangan benda di belakang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam refleksi pada cermin spion. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Cermin cembung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cermin cembung secara tepat dalam rangkaian refleksi pada cermin spion. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cermin cembung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cermin cembung dalam refleksi pada cermin spion</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cermin cembung sebagaimana dirumuskan pakem cabang Geometri: fraktal Sierpinski dan Koch serta isometri determinan. Unsur istilah yang menyusunnya (cermin cembung) diurai lebih dulu, sebab kekeliruan pada refleksi pada cermin spion umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cermin cembung diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cermin cembung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cermin cembung dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada cermin cembung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cermin cembung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cermin cembung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam refleksi pada cermin spion. Ruang subbab sebelumnya ("Bayangan benda di belakang") dan subbab berikutnya ("Contoh spion motor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bayangan benda di belakang" sebagai bekal masuk; tanpa bekal itu, cermin cembung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh spion motor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cermin cembung sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh spion motor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh spion motor secara tepat dalam rangkaian refleksi pada cermin spion. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh spion motor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh spion motor dalam refleksi pada cermin spion</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh spion motor sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh spion motor) diurai lebih dulu, sebab kekeliruan pada refleksi pada cermin spion umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh spion motor diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh spion motor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh spion motor dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada contoh spion motor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh spion motor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh spion motor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam refleksi pada cermin spion. Ruang subbab sebelumnya ("Cermin cembung") dan subbab berikutnya ("Memeriksa hasil dengan alat ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cermin cembung" sebagai bekal masuk; tanpa bekal itu, contoh spion motor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan alat ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh spion motor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh spion motor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam refleksi pada cermin spion. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan alat ukur secara tepat dalam rangkaian refleksi pada cermin spion. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil dengan alat ukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan alat ukur dalam refleksi pada cermin spion</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil dengan alat ukur sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil dengan alat ukur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di refleksi pada cermin spion, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil dengan alat ukur diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil dengan alat ukur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dengan alat ukur dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada memeriksa hasil dengan alat ukur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil dengan alat ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dengan alat ukur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam refleksi pada cermin spion. Ruang subbab sebelumnya ("Contoh spion motor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh spion motor" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan alat ukur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal refleksi pada cermin spion untuk dipakai pada bab berikutnya, "Geometri pada papan rambu lalu lintas". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil dengan alat ukur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil dengan alat ukur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam refleksi pada cermin spion. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas hukum pemantulan cahaya (sudut datang = sudut pantul) pada cermin datar, daerah pandang pengemudi, sifat cermin cembung memperluas sudut pandang namun mengecilkan bayangan, studi kasus spion motor, serta verifikasi posisi spion.</p>
+<details>
+<summary><h3>A. Sudut pandang cermin</h3></summary>
+<p><strong>Catatan:</strong> hukum pemantulan theta_pantul = theta_datang dan pengaruh rotasi cermin sebesar alpha terhadap berkas pantul.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan arah berkas pandang pengemudi pada cermin spion datar dan dampak memutar sudut cermin.</p><h4>Poin bahasan</h4><ul><li>hukum pemantulan theta_pantul = theta_datang dan pengaruh rotasi cermin sebesar alpha terhadap berkas pantul</li><li>Integrasi langkah ukur menuju Subbab 14B tentang bayangan benda di belakang serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Berdasarkan Hukum Pemantulan (OpenStax, University Physics Vol. 3 Sec. 1.2), sudut datang theta_i sama dengan sudut pantul theta_r (keduanya diukur terhadap garis normal yang tegak lurus permukaan cermin). Jika cermin diputar sebesar sudut alpha, garis normal ikut berputar alpha sehingga sinar pantul bergeser sebesar 2*alpha.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tarik garis normal tegak lurus permukaan cermin di titik pantul.</li><li>Ukur sudut datang theta_i antara garis mata-ke-cermin dengan garis normal.</li><li>Salin sudut yang sama theta_r = theta_i di sisi seberang garis normal untuk menemukan bidang pandang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika sinar dari mata mengenai cermin datar dengan sudut datang 30 derajat terhadap garis normal, sinar pantul menuju belakang membentuk sudut 30 derajat pula (sudut antara sinar datang dan pantul adalah 60 derajat). Jika cermin diputar 5 derajat ke luar, arah pandang ke belakang bergeser sejauh 2 * 5 = 10 derajat.</p><p><strong>Latihan Mandiri:</strong> Sebuah cermin spion datar menghadap sedemikian rupa sehingga sudut antara garis pandang mata dan permukaan cermin adalah 55 derajat. Berapa besar sudut datangnya terhadap garis normal, dan berapa sudut antara sinar datang dan sinar pantul? Kunci: theta_i = 90 - 55 = 35 derajat; sudut antar-sinar = 35 + 35 = 70 derajat.</p><h4>Batas Cakupan</h4><p>Terbatas pada geometri sinar 2D bidang horizontal; aberasi optik kaca tebal tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13E tentang rancangan taman; ke: Subbab 14B tentang bayangan benda di belakang. Sumber: OpenStax (2022), University Physics Vol. 3 Sec. 1.2 Law of Reflection.</p><h4>Kesalahan umum</h4><p>Mengukur sudut datang dari permukaan cermin alih-alih dari garis normal yang tegak lurus cermin.</p>
+</details>
+<details>
+<summary><h3>B. Bayangan benda di belakang</h3></summary>
+<p><strong>Catatan:</strong> pembentukan bayangan maya di belakang cermin datar dan cara menentukan lebar area terpantau lewat segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung lebar bidang belakang yang terlihat oleh mata melalui cermin spion datar berlebar tertentu.</p><h4>Poin bahasan</h4><ul><li>pembentukan bayangan maya di belakang cermin datar dan cara menentukan lebar area terpantau lewat segitiga sebangun</li><li>Integrasi langkah ukur menuju Subbab 14C tentang cermin cembung serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada cermin datar berlebar W yang berjarak d_m di depan mata, bayangan mata maya berada di jarak d_m di belakang cermin. Pada jarak D di belakang cermin, lebar area yang terlihat memenuhi perbandingan kesebangunan: L_area / W = (d_m + D) / d_m.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan lebar cermin W dan jarak horizontal mata ke cermin d_m.</li><li>Tentukan jarak kendaraan di belakang dari posisi cermin (D).</li><li>Hitung lebar pandangan di belakang L_area = W * (1 + D / d_m).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kaca spion dalam mobil berlebar W = 20 cm berjarak d_m = 50 cm dari mata pengemudi. Pada jarak D = 10 m (1.000 cm) di belakang cermin, lebar jalan yang terlihat melalui cermin datar adalah L_area = 0,20 * (1 + 1000 / 50) = 0,20 * 21 = 4,2 m.</p><p><strong>Latihan Mandiri:</strong> Cermin spion datar berlebar 12 cm berada 60 cm di depan mata pengendara. Berapa lebar bidang yang terlihat pada jarak 6 m (600 cm) di belakang cermin? Kunci: L_area = 0,12 * (1 + 600 / 60) = 0,12 * 11 = 1,32 m.</p><h4>Batas Cakupan</h4><p>Menjelaskan keterbatasan sudut pandang cermin datar dibanding cermin cembung (Subbab 14C).</p><h4>Keterkaitan</h4><p>Dari: Subbab 14A tentang sudut pandang cermin; ke: Subbab 14C tentang cermin cembung. Sumber: OpenStax (2022), University Physics Vol. 3 Sec. 1.2 Law of Reflection.</p><h4>Kesalahan umum</h4><p>Menganggap lebar benda yang terlihat di spion datar selalu sama dengan lebar fisik kaca cermin.</p>
+</details>
+<details>
+<summary><h3>C. Cermin cembung</h3></summary>
+<p><strong>Catatan:</strong> pelebaran medan pandang (field of view) oleh permukaan lengkung cembung dan efek pengecilan ukuran bayangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan secara geometris mengapa spion samping menggunakan cermin cembung dan mengapa objek tampak lebih jauh dari aslinya.</p><h4>Poin bahasan</h4><ul><li>pelebaran medan pandang (field of view) oleh permukaan lengkung cembung dan efek pengecilan ukuran bayangan</li><li>Integrasi langkah ukur menuju Subbab 14D tentang contoh spion motor serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada cermin cembung (konveks), permukaan melengkung keluar sehingga garis normal di tepi kiri dan tepi kanan miring saling menjauh. Akibatnya berkas sinar dari sudut lebih lebar tetap terpantul ke mata (medan pandang lebih luas dibanding cermin datar berlebar sama), tetapi ukuran bayangan mengecil sehingga objek terlihat lebih jauh.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bandingkan arah garis normal di tepi cermin datar (sejajar) dengan cermin cembung (menyebar).</li><li>Amati pelebaran sudut pandang delta_theta = 2 * sudut_kelengkungan_tepi.</li><li>Ingat peringatan keselamatan: ukuran bayangan lebih kecil berarti jarak sebenarnya lebih dekat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika kelengkungan cermin cembung membuat garis normal di tepi luar miring 10 derajat relatif terhadap garis normal pusat, maka arah sinar pantul tepi bertambah lebar sebesar 2 * 10 = 20 derajat dibandingkan cermin datar berukuran sama.</p><p><strong>Latihan Mandiri:</strong> Sebuah cermin cembung jalan (convex mirror) di tikungan gang memperlebar sudut pandang sebesar 24 derajat pada sisi kiri dan 24 derajat pada sisi kanan dibanding cermin datar. Berapa total tambahan sudut pandang yang diperoleh? Kunci: 24 + 24 = 48 derajat.</p><h4>Batas Cakupan</h4><p>Fokus pada geometri garis normal permukaan melengkung; rumus fokus lengkung optik lanjutan tidak dibahas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14B tentang bayangan di belakang; ke: Subbab 14D tentang contoh spion motor. Sumber: OpenStax (2022), University Physics Vol. 3 Sec. 1.2 Law of Reflection.</p><h4>Kesalahan umum</h4><p>Mengandalkan sepenuhnya persepsi jarak di spion cembung saat berpindah jalur tanpa menoleh sekilas untuk mengecek titik buta (blind spot).</p>
+</details>
+<details>
+<summary><h3>D. Contoh spion motor</h3></summary>
+<p><strong>Catatan:</strong> penyetelan sudut spion kanan-kiri sepeda motor untuk meminimalkan zona titik buta (blind spot).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyetel sudut spion motor sehingga tidak terlalu banyak memantulkan bahu sendiri dan menutup titik buta samping.</p><h4>Poin bahasan</h4><ul><li>penyetelan sudut spion kanan-kiri sepeda motor untuk meminimalkan zona titik buta (blind spot)</li><li>Integrasi langkah ukur menuju Subbab 14E tentang uji titik buta spion serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika spion disetel terlalu ke dalam, sebagian besar lebar cermin terpakai memantulkan lengan dan bahu pengendara. Penyetelan ideal menempatkan bayangan tepi bahu hanya di 1/5 bagian dalam cermin sehingga 4/5 sisanya memantau jalur belakang dan samping.</p><h4>Rumus &amp; prosedur</h4><ol><li>Duduk dalam posisi berkendara normal di atas motor.</li><li>Atur sudut cermin hingga tepi luar bahu/jaket hanya terlihat sedikit di sisi paling dalam spion.</li><li>Pastikan garis horizon jalan berada kira-kira di tengah tinggi kaca spion.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Spion motor selebar 10 cm dengan jarak mata 65 cm: jika 2 cm (20%) menampilkan bahu, tersisa 8 cm efektif untuk jalur jalan. Pada jarak 13 m (1.300 cm) di belakang, lebar efektif spion datar setara 0,08 * (1 + 1300/65) = 1,68 m (dan lebih lebar lagi karena cembung, mencapai di atas 3,5 m sehingga mencakup satu lajur penuh).</p><p><strong>Latihan Mandiri:</strong> Jika spion selebar 12 cm disetel keliru sehingga 50 persen lebarnya memantulkan badan sendiri, berapa cm lebar efektif kaca yang tersisa untuk melihat jalan di belakang? Kunci: 50% * 12 cm = 6 cm.</p><h4>Batas Cakupan</h4><p>Studi kasus geometris penyetelan bidang pandang spion motor.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14C tentang cermin cembung; ke: Subbab 14E tentang uji titik buta spion. Sumber: OpenStax (2022), University Physics Vol. 3 Sec. 1.2 Law of Reflection.</p><h4>Kesalahan umum</h4><p>Menyetel spion dalam posisi membungkuk atau berdiri di samping motor alih-alih posisi duduk berkendara normal.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa titik buta dengan uji lapangan</h3></summary>
+<p><strong>Catatan:</strong> pemetaan zona terlihat dan zona titik buta di sekitar kendaraan diam menggunakan patok tanda di lantai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan sudut zona titik buta kendaraan yang terparkir dan menghitung jarak aman pengamatan.</p><h4>Poin bahasan</h4><ul><li>pemetaan zona terlihat dan zona titik buta di sekitar kendaraan diam menggunakan patok tanda di lantai</li><li>Integrasi langkah ukur menuju Bab 15 tentang geometri pada papan rambu lalu lintas serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Uji titik buta dilakukan saat kendaraan berhenti di halaman: seseorang berjalan melingkar di belakang dan samping kendaraan sambil pengendara mencatat posisi di mana orang tersebut hilang dari ketiga spion (kiri, kanan, tengah).</p><h4>Rumus &amp; prosedur</h4><ol><li>Parkir kendaraan di tempat datar dan posisikan pengendara di jok normal.</li><li>Minta rekan berdiri di berbagai sudut belakang (0, 15, 30, 45 derajat) pada jarak 3 m dan 6 m.</li><li>Tandai area yang tidak terlihat di cermin mana pun sebagai zona titik buta.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada uji jarak 4 m di belakang motor, spion kanan mencakup sudut 10 hingga 42 derajat dari sumbu tengah ke kanan, sedangkan spion kiri mencakup 10 hingga 42 derajat ke kiri. Area tepat di belakang punggung (antara -10 hingga +10 derajat pada jarak dekat) dan di samping kanan (&gt; 42 derajat) merupakan titik buta.</p><p><strong>Latihan Mandiri:</strong> Jika spion kiri mencakup sudut pandang dari 8 derajat hingga 45 derajat terhadap garis tengah belakang, berapa besar sudut jangkauan efektif spion tersebut? Kunci: 45 - 8 = 37 derajat.</p><h4>Batas Cakupan</h4><p>Menutup Bab 14; beralih ke geometri papan rambu lalu lintas pada Bab 15.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14D tentang contoh spion motor; ke: Bab 15 tentang geometri pada papan rambu lalu lintas. Sumber: OpenStax (2022), University Physics Vol. 3 Sec. 1.2 Law of Reflection.</p><h4>Kesalahan umum</h4><p>Menganggap titik buta hanya ada di belakang jauh, padahal zona paling berbahaya justru berada tepat di samping belakang (sudut 45-75 derajat).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Geometri pada papan rambu lalu lintas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui bentuk rambu; Ukuran sisi; Sudut pandang pengemudi; Contoh rambu sekolah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan geometri pada papan rambu lalu lintas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bentuk rambu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk rambu secara tepat dalam rangkaian geometri pada papan rambu lalu lintas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bentuk rambu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk rambu dalam geometri pada papan rambu lalu lintas</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bentuk rambu dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (bentuk rambu) diurai lebih dulu, sebab kekeliruan pada geometri pada papan rambu lalu lintas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bentuk rambu bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bentuk rambu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada papan rambu lalu lintas diambil kasus yang memuat bentuk rambu, lalu bentuk rambu dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bentuk rambu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bentuk rambu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada papan rambu lalu lintas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Ukuran sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk rambu meletakkan bekal bagi seluruh rangkaian geometri pada papan rambu lalu lintas. Ke depan, hasilnya diteruskan ke "Ukuran sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada papan rambu lalu lintas dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Ukuran sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ukuran sisi secara tepat dalam rangkaian geometri pada papan rambu lalu lintas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ukuran sisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ukuran sisi dalam geometri pada papan rambu lalu lintas</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ukuran sisi, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — ukuran sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di geometri pada papan rambu lalu lintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ukuran sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ukuran sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang geometri pada papan rambu lalu lintas yang memuat ukuran sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada ukuran sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ukuran sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ukuran sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada papan rambu lalu lintas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bentuk rambu") dan subbab berikutnya ("Sudut pandang pengemudi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk rambu" sebagai bekal masuk; tanpa bekal itu, ukuran sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut pandang pengemudi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ukuran sisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sudut pandang pengemudi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pandang pengemudi secara tepat dalam rangkaian geometri pada papan rambu lalu lintas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut pandang pengemudi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pandang pengemudi dalam geometri pada papan rambu lalu lintas</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut pandang pengemudi, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — sudut pandang pengemudi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di geometri pada papan rambu lalu lintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut pandang pengemudi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut pandang pengemudi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang geometri pada papan rambu lalu lintas yang memuat sudut pandang pengemudi: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada sudut pandang pengemudi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut pandang pengemudi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut pandang pengemudi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam geometri pada papan rambu lalu lintas. Ruang subbab sebelumnya ("Ukuran sisi") dan subbab berikutnya ("Contoh rambu sekolah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ukuran sisi" sebagai bekal masuk; tanpa bekal itu, sudut pandang pengemudi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh rambu sekolah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh rambu sekolah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rambu sekolah secara tepat dalam rangkaian geometri pada papan rambu lalu lintas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh rambu sekolah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rambu sekolah dalam geometri pada papan rambu lalu lintas</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh rambu sekolah sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — contoh rambu sekolah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam geometri pada papan rambu lalu lintas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh rambu sekolah diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh rambu sekolah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh rambu sekolah dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada contoh rambu sekolah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh rambu sekolah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh rambu sekolah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada papan rambu lalu lintas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut pandang pengemudi") dan subbab berikutnya ("Menaksir kebutuhan bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pandang pengemudi" sebagai bekal masuk; tanpa bekal itu, contoh rambu sekolah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir kebutuhan bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh rambu sekolah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rambu sekolah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam geometri pada papan rambu lalu lintas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir kebutuhan bahan secara tepat dalam rangkaian geometri pada papan rambu lalu lintas. Pada akhir subbab, pembaca sanggup membedakan menaksir kebutuhan bahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam geometri pada papan rambu lalu lintas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir kebutuhan bahan dalam geometri pada papan rambu lalu lintas</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir kebutuhan bahan dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — menaksir kebutuhan bahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam geometri pada papan rambu lalu lintas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir kebutuhan bahan bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir kebutuhan bahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri pada papan rambu lalu lintas diambil kasus yang memuat menaksir kebutuhan bahan, lalu menaksir kebutuhan bahan dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir kebutuhan bahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir kebutuhan bahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini geometri pada papan rambu lalu lintas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rambu sekolah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rambu sekolah" sebagai bekal masuk; tanpa bekal itu, menaksir kebutuhan bahan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal geometri pada papan rambu lalu lintas untuk dipakai pada bab berikutnya, "Kajian kasus renovasi kamar". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan geometri pada papan rambu lalu lintas dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menaksir kebutuhan bahan, kekeliruan khas pembaca adalah tertukar antara menaksir kebutuhan bahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas makna bentuk poligon rambu lalu lintas (oktagon, belah ketupat/persegi miring, segitiga sama sisi, lingkaran), perhitungan ukuran sisi dan luas pelat, sudut pandang keterbacaan pengemudi, studi kasus rambu zona sekolah, serta penaksiran bahan pelat dan stiker reflektor.</p>
+<details>
+<summary><h3>A. Bentuk rambu</h3></summary>
+<p><strong>Catatan:</strong> klasifikasi bentuk poligon standar rambu (lingkaran, segitiga, belah ketupat/diamond, segi delapan beraturan).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali jenis fungsi rambu lalu lintas dari bentuk geometris poligonnya meskipun dari jarak jauh.</p><h4>Poin bahasan</h4><ul><li>klasifikasi bentuk poligon standar rambu (lingkaran, segitiga, belah ketupat/diamond, segi delapan beraturan)</li><li>Integrasi langkah ukur menuju Subbab 15B tentang ukuran sisi dan luas pelat rambu serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Berdasarkan standar internasional (FHWA MUTCD & konvensi rambu): segi delapan beraturan (oktagon, 8 sisi) khusus untuk rambu STOP agar langsung dikenali bahkan dari belakang atau saat tertutup salju/debu; belah ketupat (diamond / persegi diputar 45 derajat) untuk rambu peringatan; segitiga sama sisi puncak ke bawah untuk beri jalan (yield) atau puncak ke atas untuk peringatan; lingkaran untuk larangan dan perintah.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi jumlah sisi dan orientasi sudut puncak rambu.</li><li>Hubungkan bentuk poligon dengan kategori pesan (peringatan, larangan, perintah, STOP).</li><li>Hitung sudut dalam dan sudut luar masing-masing bentuk poligon.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rambu STOP berbentuk segi delapan beraturan memiliki 8 sisi sama panjang dan sudut dalam tiap pojok sebesar 180*(8 - 2)/8 = 135 derajat. Rambu peringatan berbentuk belah ketupat memiliki 4 sisi sama panjang dan 4 sudut 90 derajat (persegi yang dirotasi 45 derajat).</p><p><strong>Latihan Mandiri:</strong> Hitung besar sudut dalam sebuah rambu berbentuk segitiga sama sisi dan rambu berbentuk segi lima beraturan (pentagon, rambu zona penyeberangan sekolah di beberapa negara)! Kunci: segitiga sama sisi = 180*(3-2)/3 = 60 derajat; pentagon = 180*(5-2)/5 = 108 derajat.</p><h4>Batas Cakupan</h4><p>Fokus pada identifikasi bentuk geometris poligon rambu standar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14E tentang uji titik buta; ke: Subbab 15B tentang ukuran sisi dan luas pelat rambu. Sumber: Manual of Traffic Signs / FHWA MUTCD (2019); K12 LibreTexts (2020), Polygons.</p><h4>Kesalahan umum</h4><p>Mengira bentuk belah ketupat (diamond) memiliki sudut lancip dan tumpul, padahal pada rambu peringatan standar keempat sudutnya siku-siku 90 derajat.</p>
+</details>
+<details>
+<summary><h3>B. Ukuran sisi</h3></summary>
+<p><strong>Catatan:</strong> perhitungan tinggi efektif, lebar diagonal, dan luas permukaan pelat rambu segitiga, persegi miring, dan oktagon.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran sisi, tinggi, diagonal, dan luas pelat aluminium berbagai bentuk rambu lalu lintas.</p><h4>Poin bahasan</h4><ul><li>perhitungan tinggi efektif, lebar diagonal, dan luas permukaan pelat rambu segitiga, persegi miring, dan oktagon</li><li>Integrasi langkah ukur menuju Subbab 15C tentang sudut pandang pengemudi serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk persegi miring (diamond) bersisi s, tinggi dan lebar diagonalnya adalah d = s * sqrt(2) dan luasnya L = s^2. Untuk segitiga sama sisi bersisi s, tingginya t = 0,5 * s * sqrt(3) sekitar 0,866 * s dan luasnya L = (sqrt(3)/4) * s^2 sekitar 0,433 * s^2. Untuk oktagon beraturan bersisi a, lebar total dari sisi ke sisi sejajar adalah w = a * (1 + sqrt(2)) sekitar 2,414 * a dan luasnya L = 2*(1 + sqrt(2))*a^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan ukuran lebar standar rambu w (misal 60 cm atau 75 cm).</li><li>Hitung panjang sisi s atau a dari rumus proporsi bentuk rambu.</li><li>Hitung luas bersih pelat rambu dalam cm^2 atau m^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rambu peringatan berbentuk persegi miring bersisi s = 60 cm memiliki lebar diagonal dari ujung kiri ke ujung kanan sebesar 60 * 1,414 = 84,85 cm dan luas pelat L = 60^2 = 3.600 cm^2 = 0,36 m^2. Sedangkan rambu segitiga sama sisi bersisi 70 cm memiliki tinggi 0,866 * 70 = 60,6 cm dan luas 0,433 * 4.900 = 2.121,7 cm^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah rambu STOP berbentuk oktagon beraturan memiliki lebar total dari sisi datar atas ke sisi datar bawah w = 75 cm. Gunakan w = a * 2,414 untuk menghitung panjang satu sisi oktagon a! Kunci: a = 75 / 2,414 = 31,07 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada perhitungan dimensi dan luas pelat 2D.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15A tentang bentuk rambu; ke: Subbab 15C tentang sudut pandang pengemudi. Sumber: Manual of Traffic Signs / FHWA MUTCD (2019); K12 LibreTexts (2020), Polygons.</p><h4>Kesalahan umum</h4><p>Memotong pelat oktagon dari persegi 75x75 cm dengan memotong sudut segitiga sama kaki sembarangan tanpa rumus a = w / 2,414.</p>
+</details>
+<details>
+<summary><h3>C. Sudut pandang pengemudi</h3></summary>
+<p><strong>Catatan:</strong> jarak baca rambu dan sudut visual minimum yang dibentuk tinggi simbol rambu terhadap mata pengemudi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung sudut pandang visual rambu pada jarak tertentu serta ketinggian pemasangan agar bebas halangan.</p><h4>Poin bahasan</h4><ul><li>jarak baca rambu dan sudut visual minimum yang dibentuk tinggi simbol rambu terhadap mata pengemudi</li><li>Integrasi langkah ukur menuju Subbab 15D tentang contoh rambu zona sekolah serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada jarak pandang D, rambu berdiameter/tinggi H membentuk sudut visual theta = 2 * arctan((H/2) / D) atau untuk sudut kecil theta sekitar H / D radian (dalam derajat: (H / D) * 57,3 derajat). Pemasangan sisi bawah rambu minimal 2,0 m dari trotoar agar tidak terhalang pejalan kaki atau kendaraan parkir.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan tinggi huruf atau ukuran rambu H dan jarak pengamatan D.</li><li>Hitung sudut visual dalam derajat: theta sekitar (H / D) * 57,3.</li><li>Periksa jarak miring pandang mata ke puncak rambu jika dipasang pada ketinggian tertentu.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rambu selebar H = 0,75 m yang dilihat dari jarak D = 50 m membentuk sudut visual sekitar (0,75 / 50) * 57,3 = 0,86 derajat. Jika dilihat dari jarak 100 m, sudut visualnya menyusut separuh menjadi 0,43 derajat sehingga huruf harus cukup besar (tinggi huruf minimal 15 cm untuk kecepatan jalan menengah).</p><p><strong>Latihan Mandiri:</strong> Sebuah rambu segitiga memiliki sisi bawah setinggi 2,1 m dari permukaan jalan dan jarak datar pengemudi ke tiang adalah 20 m. Jika tinggi mata pengemudi 1,2 m, berapa beda tinggi antara mata dan sisi bawah rambu? Kunci: 2,1 - 1,2 = 0,9 m (sudut naik arctan(0,9 / 20) sekitar 2,58 derajat).</p><h4>Batas Cakupan</h4><p>Fokus pada geometri sudut visual dan ketinggian pemasangan rambu.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15B tentang ukuran sisi; ke: Subbab 15D tentang contoh rambu zona sekolah. Sumber: Manual of Traffic Signs / FHWA MUTCD (2019); K12 LibreTexts (2020), Polygons.</p><h4>Kesalahan umum</h4><p>Memasang papan rambu terlalu rendah (&lt; 1,5 m) di trotoar sehingga tertutup atap mobil parkir dan membahayakan pejalan kaki.</p>
+</details>
+<details>
+<summary><h3>D. Contoh rambu sekolah</h3></summary>
+<p><strong>Catatan:</strong> perancangan ukuran, jarak penempatan pra-peringatan, dan posisi rambu zona selamat sekolah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merencanakan ukuran dan titik pemasangan rambu peringatan zona sekolah berdasarkan jarak henti kendaraan.</p><h4>Poin bahasan</h4><ul><li>perancangan ukuran, jarak penempatan pra-peringatan, dan posisi rambu zona selamat sekolah</li><li>Integrasi langkah ukur menuju Subbab 15E tentang menaksir bahan pelat dan stiker rambu serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Rambu peringatan zona sekolah harus dipasang cukup jauh sebelum gerbang sekolah (misalnya pada jarak pra-peringatan 50-100 m) agar pengemudi memiliki waktu reaksi dan jarak pengereman aman sebelum melintasi zebra cross.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan kecepatan batas jalan di depan sekolah (misal 30 km/jam atau 8,33 m/s).</li><li>Hitung jarak tempuh selama waktu reaksi 2 detik ditambah jarak pengereman aman (sekitar 20-30 m total).</li><li>Pasang rambu peringatan minimal 50 m sebelum batas zona penyeberangan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Di jalan sekolah selebar 7 m, dipasang 2 buah rambu peringatan persegi miring bersisi 60 cm (luas masing-masing 0,36 m^2) pada jarak 60 m sebelum gerbang sekolah dari kedua arah, serta 2 buah rambu larangan kecepatan 30 km/jam berbentuk lingkaran berdiameter 60 cm (luas 3,14 * 0,30^2 = 0,2826 m^2) tepat di batas zona.</p><p><strong>Latihan Mandiri:</strong> Jika rambu zona sekolah berbentuk lingkaran berdiameter 60 cm dipasang di atas tiang besi setinggi 2,2 m (diukur ke tepi bawah rambu), berapa tinggi total ujung paling atas rambu dari permukaan tanah? Kunci: 2,2 + 0,6 = 2,8 m.</p><h4>Batas Cakupan</h4><p>Studi kasus geometris penempatan dan dimensi rambu zona sekolah.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15C tentang sudut pandang pengemudi; ke: Subbab 15E tentang menaksir bahan pelat dan stiker rambu. Sumber: Manual of Traffic Signs / FHWA MUTCD (2019); K12 LibreTexts (2020), Polygons.</p><h4>Kesalahan umum</h4><p>Memasang rambu peringatan tepat di sebelah zebra cross tanpa jarak pra-peringatan sebelumnya.</p>
+</details>
+<details>
+<summary><h3>E. Menaksir bahan pelat dan stiker rambu</h3></summary>
+<p><strong>Catatan:</strong> penghitungan luas pelat aluminium, limbah pemotongan sudut oktagon/lingkaran, dan panjang tiang besi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung kebutuhan bahan pelat logam persegi induk dan stiker reflektif untuk memproduksi satu paket rambu.</p><h4>Poin bahasan</h4><ul><li>penghitungan luas pelat aluminium, limbah pemotongan sudut oktagon/lingkaran, dan panjang tiang besi</li><li>Integrasi langkah ukur menuju Bab 16 tentang kajian kasus renovasi kamar serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk membuat rambu lingkaran berdiameter d dari pelat persegi d x d, luas bahan terpakai hanya pi/4 = 78,54% (limbah 21,46%). Untuk membuat oktagon beraturan selebar w dari pelat persegi w x w, empat pojok segitiga siku-siku sama kaki bersisi miring a dipotong dengan luas limbah 2 * (a / sqrt(2))^2 = a^2 = w^2 / (1 + sqrt(2))^2 sekitar 17,16%.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas pelat persegi induk (w x w) yang harus dibeli.</li><li>Hitung luas bersih rambu dan persentase limbah pemotongan sudut.</li><li>Hitung panjang total tiang pipa besi (tinggi di atas tanah + panjang tanam pondasi 0,5 m).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Membuat 4 buah rambu STOP oktagon lebar w = 75 cm (0,75 m) membutuhkan 4 pelat persegi 0,75 x 0,75 m = 2,25 m^2. Luas bersih satu oktagon = 0,75^2 * (1 - 0,1716) = 0,466 m^2, sehingga 4 rambu memiliki luas stiker bersih 1,864 m^2. Empat tiang tinggi atas 2,2 m + tanam 0,5 m butuh pipa sepanjang 4 * 2,7 = 10,8 m.</p><p><strong>Latihan Mandiri:</strong> Satu pelat aluminium persegi ukuran 60 cm x 60 cm dipotong menjadi rambu bundar berdiameter 60 cm. Hitung luas bersih rambu bundar dan luas sisa aluminium yang terbuang (pi = 3,14)! Kunci: L_persegi = 3.600 cm^2; L_lingkaran = 3,14 * 30^2 = 2.826 cm^2; sisa terbuang = 3.600 - 2.826 = 774 cm^2.</p><h4>Batas Cakupan</h4><p>Menutup Bab 15; beralih ke kajian kasus terpadu renovasi kamar pada Bab 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15D tentang contoh rambu sekolah; ke: Bab 16 tentang kajian kasus renovasi kamar. Sumber: Manual of Traffic Signs / FHWA MUTCD (2019); K12 LibreTexts (2020), Polygons.</p><h4>Kesalahan umum</h4><p>Membeli bahan pelat hanya seluas lingkaran bersih tanpa menghitung ukuran persegi induk pemotongnya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Kajian kasus renovasi kamar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui mengukur kamar; Menghitung kebutuhan bahan; Menaksir biaya; Memeriksa hasil rencana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus renovasi kamar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengukur kamar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur kamar secara tepat dalam rangkaian kajian kasus renovasi kamar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengukur kamar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur kamar dalam kajian kasus renovasi kamar</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengukur kamar, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — mengukur kamar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus renovasi kamar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengukur kamar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengukur kamar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus renovasi kamar yang memuat mengukur kamar: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada mengukur kamar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengukur kamar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengukur kamar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus renovasi kamar. Ruang subbab berikutnya ("Menghitung kebutuhan bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengukur kamar meletakkan bekal bagi seluruh rangkaian kajian kasus renovasi kamar. Ke depan, hasilnya diteruskan ke "Menghitung kebutuhan bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur kamar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung kebutuhan bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung kebutuhan bahan secara tepat dalam rangkaian kajian kasus renovasi kamar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung kebutuhan bahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung kebutuhan bahan dalam kajian kasus renovasi kamar</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung kebutuhan bahan, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — menghitung kebutuhan bahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus renovasi kamar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung kebutuhan bahan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung kebutuhan bahan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus renovasi kamar yang memuat menghitung kebutuhan bahan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada menghitung kebutuhan bahan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung kebutuhan bahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung kebutuhan bahan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus renovasi kamar. Ruang subbab sebelumnya ("Mengukur kamar") dan subbab berikutnya ("Menaksir biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur kamar" sebagai bekal masuk; tanpa bekal itu, menghitung kebutuhan bahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung kebutuhan bahan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (geometri bola Riemann dan sajian proyektif dua-titik-hilang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menaksir biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir biaya secara tepat dalam rangkaian kajian kasus renovasi kamar. Pada akhir subbab, pembaca sanggup membedakan menaksir biaya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus renovasi kamar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir biaya dalam kajian kasus renovasi kamar</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir biaya sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (menaksir biaya) diurai lebih dulu, sebab kekeliruan pada kajian kasus renovasi kamar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir biaya diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir biaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir biaya dari awal sampai akhir: rumusan soal, penerapan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat pada menaksir biaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir biaya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir biaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus renovasi kamar. Ruang subbab sebelumnya ("Menghitung kebutuhan bahan") dan subbab berikutnya ("Memeriksa hasil rencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung kebutuhan bahan" sebagai bekal masuk; tanpa bekal itu, menaksir biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil rencana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir biaya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir biaya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus renovasi kamar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil rencana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil rencana secara tepat dalam rangkaian kajian kasus renovasi kamar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil rencana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil rencana dalam kajian kasus renovasi kamar</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil rencana sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — memeriksa hasil rencana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus renovasi kamar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil rencana diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil rencana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil rencana dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada memeriksa hasil rencana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil rencana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil rencana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus renovasi kamar. Ruang subbab sebelumnya ("Menaksir biaya") dan subbab berikutnya ("Latihan mengukur di rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir biaya" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil rencana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengukur di rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil rencana sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengukur di rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengukur di rumah secara tepat dalam rangkaian kajian kasus renovasi kamar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan mengukur di rumah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengukur di rumah dalam kajian kasus renovasi kamar</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan mengukur di rumah dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — latihan mengukur di rumah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus renovasi kamar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan mengukur di rumah bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan mengukur di rumah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus renovasi kamar diambil kasus yang memuat latihan mengukur di rumah, lalu latihan mengukur di rumah dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan mengukur di rumah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan mengukur di rumah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus renovasi kamar. Ruang subbab sebelumnya ("Memeriksa hasil rencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil rencana" sebagai bekal masuk; tanpa bekal itu, latihan mengukur di rumah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kajian kasus renovasi kamar untuk dipakai pada bab berikutnya, "Perhitungan kebutuhan bahan". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kajian kasus renovasi kamar dengan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan mengukur di rumah, kekeliruan khas pembaca adalah tertukar antara latihan mengukur di rumah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan pengukuran geometri ruangan tiga dimensi (lantai, empat dinding, plafon, pintu, jendela), perhitungan kebutuhan bahan cat dan lantai, taksiran anggaran, verifikasi kelayakan rencana, serta praktik ukur kamar pribadi.</p>
+<details>
+<summary><h3>A. Mengukur kamar</h3></summary>
+<p><strong>Catatan:</strong> pencatatan dimensi 3D ruangan (panjang p, lebar l, tinggi t) serta luas bukaan pintu dan jendela.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengukur seluruh bidang permukaan kamar secara lengkap dan memisahkan luas bukaan yang tidak dicat.</p><h4>Poin bahasan</h4><ul><li>pencatatan dimensi 3D ruangan (panjang p, lebar l, tinggi t) serta luas bukaan pintu dan jendela</li><li>Integrasi langkah ukur menuju Subbab 16B tentang menghitung kebutuhan bahan renovasi serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Luas kotor keempat dinding adalah keliling dikali tinggi: L_dinding_kotor = 2*(p + l) * t. Luas bersih dinding yang dicat adalah L_dinding_bersih = L_dinding_kotor - (L_pintu + L_jendela). Luas plafon dan luas lantai masing-masing L = p * l.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur panjang p, lebar l, dan tinggi t dari lantai ke plafon.</li><li>Ukur lebar dan tinggi setiap daun pintu serta bingkai jendela.</li><li>Hitung L_lantai, L_plafon, dan L_dinding_bersih secara terpisah.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kamar berukuran p = 4,0 m, l = 3,0 m, dan tinggi t = 3,2 m memiliki satu pintu 0,9 m x 2,1 m (1,89 m^2) dan satu jendela 1,2 m x 1,5 m (1,80 m^2). Luas dinding kotor = 2*(4 + 3) * 3,2 = 44,8 m^2. Luas dinding bersih = 44,8 - (1,89 + 1,80) = 41,11 m^2. Luas plafon = 12,0 m^2.</p><p><strong>Latihan Mandiri:</strong> Sebuah kamar 3,5 m x 3,0 m dengan tinggi 3,0 m memiliki satu pintu 0,8 m x 2,0 m dan satu jendela 1,0 m x 1,2 m. Hitung luas dinding bersih yang akan dicat! Kunci: 2*(3,5 + 3,0)*3,0 - (1,6 + 1,2) = 39,0 - 2,8 = 36,2 m^2.</p><h4>Batas Cakupan</h4><p>Fokus pada pengukuran permukaan ruang berbentuk balok.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15E tentang bahan pelat rambu; ke: Subbab 16B tentang menghitung kebutuhan bahan renovasi. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menghitung luas dinding dengan p * l alih-alih keliling * tinggi, atau lupa mengurangi luas pintu dan jendela.</p>
+</details>
+<details>
+<summary><h3>B. Menghitung kebutuhan bahan</h3></summary>
+<p><strong>Catatan:</strong> konversi luas bersih dinding, plafon, dan lantai ke liter cat, jumlah dus keramik, serta panjang lis plafon.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerjemahkan seluruh hasil pengukuran kamar menjadi daftar belanja bahan bangunan yang akurat.</p><h4>Poin bahasan</h4><ul><li>konversi luas bersih dinding, plafon, dan lantai ke liter cat, jumlah dus keramik, serta panjang lis plafon</li><li>Integrasi langkah ukur menuju Subbab 16C tentang menaksir biaya renovasi serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Kebutuhan cat (liter) = (Luas_bidang * jumlah_lapis) / daya_sebar_cat (lazimnya 10 m^2/liter per lapis). Panjang lis plafon = keliling kamar 2*(p + l). Kebutuhan keramik memakai rumus Bab 6 ditambah 8% cadangan potongan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung kebutuhan cat dinding (misal 2 lapis) dan cat plafon (warna putih, terpisah).</li><li>Hitung jumlah dus keramik atau vinil lantai beserta cadangan 8-10 persen.</li><li>Hitung panjang batang lis plafon (umumnya dijual per batang panjang 4 m).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk kamar 41,11 m^2 dinding (2 lapis -> 82,22 m^2) dengan daya sebar cat 10 m^2/liter, dibutuhkan 8,22 liter cat dinding (2 galon ukuran 5 kg/3,5 L atau 1 pail 10 L). Plafon 12 m^2 (2 lapis -> 24 m^2) butuh 2,4 liter cat putih. Lis plafon keliling 14 m butuh ceil(14 / 4) = 4 batang lis panjang 4 m.</p><p><strong>Latihan Mandiri:</strong> Jika dinding bersih kamar seluas 36 m^2 akan dicat 2 lapis dengan cat berdaya sebar 12 m^2 per liter, berapa liter cat yang dibutuhkan? Kunci: (36 * 2) / 12 = 72 / 12 = 6 liter.</p><h4>Batas Cakupan</h4><p>Integrasi kebutuhan cat, lis, dan penutup lantai untuk satu ruang.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16A tentang mengukur kamar; ke: Subbab 16C tentang menaksir biaya renovasi. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Membeli cat berdasarkan luas satu lapis saja padahal pengecatan selalu memerlukan minimal 2 lapis agar warna merata.</p>
+</details>
+<details>
+<summary><h3>C. Menaksir biaya</h3></summary>
+<p><strong>Catatan:</strong> penyusunan Rencana Anggaran Biaya (RAB) sederhana dari volume bahan dan harga satuan di toko.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun tabel anggaran biaya bahan renovasi kamar beserta pos cadangan tak terduga.</p><h4>Poin bahasan</h4><ul><li>penyusunan Rencana Anggaran Biaya (RAB) sederhana dari volume bahan dan harga satuan di toko</li><li>Integrasi langkah ukur menuju Subbab 16D tentang memeriksa hasil rencana serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Total biaya material adalah jumlah hasil kali kuantitas pembulatan beli dengan harga satuan tiap item: Total = Sum(Qty_beli_i * Harga_i), ditambah biaya bahan pendukung (kuas, rol, lakban kertas, nat, lem) dan cadangan 10 persen.</p><h4>Rumus &amp; prosedur</h4><ol><li>Daftar seluruh item hasil hitungan kuantitas bulat dari Subbab 16B.</li><li>Kalikan kuantitas dengan harga satuan per dus/liter/batang.</li><li>Tambahkan estimasi perlengkapan kerja dan cadangan 10 persen.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Contoh RAB bahan: 10 L cat dinding (Rp450.000) + 3 L cat plafon (Rp150.000) + 13 dus keramik 12 m^2 + 8% @Rp85.000 (Rp1.105.000) + 4 batang lis @Rp25.000 (Rp100.000) + perlengkapan kuas/nat (Rp150.000) = Rp1.955.000 (dengan cadangan 10% menjadi Rp2.150.500).</p><p><strong>Latihan Mandiri:</strong> Jika lantai kamar 4 m x 3,5 m dipasang lantai vinil seharga Rp135.000 per m^2 dengan tambahan cadangan potongan 10 persen, berapa total biaya vinilnya? Kunci: luas beli = 14 * 1,10 = 15,4 m^2; biaya = 15,4 * 135.000 = Rp2.079.000.</p><h4>Batas Cakupan</h4><p>Menyoroti perhitungan anggaran bahan berbasis geometri volume/luas; upah tukang dapat ditambahkan sebagai item terpisah.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16B tentang menghitung kebutuhan bahan; ke: Subbab 16D tentang memeriksa hasil rencana. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menghitung biaya berdasarkan luas pecahan desimal (misal 12,4 m^2) tanpa membulatkan ke satuan kemasan jual (dus/kaleng) terlebih dahulu.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil rencana</h3></summary>
+<p><strong>Catatan:</strong> audit kelayakan rencana tata letak perabot setelah renovasi dan pemeriksaan ulang satuan ukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa apakah rencana renovasi bebas dari kesalahan satuan dan benturan bukaan pintu terhadap perabot.</p><h4>Poin bahasan</h4><ul><li>audit kelayakan rencana tata letak perabot setelah renovasi dan pemeriksaan ulang satuan ukur</li><li>Integrasi langkah ukur menuju Subbab 16E tentang praktik audit ukuran kamar sendiri serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Daftar periksa rencana mencakup: (1) konsistensi satuan m^2 dan liter; (2) jarak ayun pintu tidak menabrak lemari atau kasur; (3) kecukupan jalur jalan minimal 60 cm; (4) kesesuaian daya sebar cat pada label kaleng.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa kembali apakah ada satuan cm yang masih tercampur dengan meter.</li><li>Gambar tata letak kasur, meja, dan lemari pada skala 1 : 50 di denah kamar.</li><li>Pastikan pintu dapat terbuka penuh minimal 90 derajat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada kamar 4 m x 3 m dengan kasur 2,0 m x 1,6 m di sudut, masih tersisa ruang memanjang 2,0 m untuk lemari 1,2 m x 0,6 m dan meja belajar 1,0 m x 0,6 m dengan jalur sirkulasi 1,4 m di depan kasur, serta radius ayun pintu 0,9 m bebas hambatan.</p><p><strong>Latihan Mandiri:</strong> Sebuah kamar lebar 2,8 m ditempati kasur sepanjang 2,0 m menempel di dinding kiri. Jika di seberangnya tepat di depan pintu diletakkan lemari sedalam 0,6 m, berapa sisa lebar jalan dan cukupkah untuk pintu selebar 0,8 m terbuka ke dalam? Kunci: sisa lebar = 2,8 - 2,0 - 0,6 = 0,2 m (tidak cukup, pintu 0,8 m tidak bisa terbuka).</p><h4>Batas Cakupan</h4><p>Validasi fungsionalitas dan konsistensi matematis rencana renovasi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16C tentang menaksir biaya; ke: Subbab 16E tentang praktik audit ukuran kamar sendiri. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memasang lemari atau rak dinding di belakang pintu tanpa mengecek radius bukaan pintu 90 derajat.</p>
+</details>
+<details>
+<summary><h3>E. Praktik audit ukuran kamar sendiri</h3></summary>
+<p><strong>Catatan:</strong> tugas lapangan mengukur kamar tidur pribadi dan menyusun estimasi cat dinding secara mandiri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan seluruh alur Bab 16 pada kamar tidurnya sendiri dan membandingkan hasil hitung dengan ukuran standar.</p><h4>Poin bahasan</h4><ul><li>tugas lapangan mengukur kamar tidur pribadi dan menyusun estimasi cat dinding secara mandiri</li><li>Integrasi langkah ukur menuju Bab 17 tentang perhitungan kebutuhan bahan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Audit mandiri menghasilkan tabel dimensi dinding 1-4, luas kotor, luas bukaan, luas bersih, serta rekomendasi jumlah kaleng cat kemasan 2,5 liter atau 5 kg.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur keempat dinding kamar sendiri beserta pintu dan jendela.</li><li>Hitung luas bersih dinding dan kebutuhan cat untuk 2 kali pelapisan.</li><li>Cek ulang hasil menggunakan rumus cek cepat: L_kotor = 2*(p+l)*t.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Audit kamar 3,2 m x 2,8 m tinggi 3,0 m: L_kotor = 2*(6,0)*3,0 = 36,0 m^2. Dikurangi pintu 1,7 m^2 dan jendela 1,5 m^2 menjadi 32,8 m^2. Untuk 2 lapis (65,6 m^2) dengan daya sebar 10 m^2/L butuh 6,56 liter.</p><p><strong>Latihan Mandiri:</strong> Jika hasil audit kamar membutuhkan 6,56 liter cat dan di toko tersedia kaleng 2,5 liter seharga Rp140.000 serta galon 5 liter seharga Rp260.000, kombinasi pembelian mana yang paling hemat untuk memenuhi minimal 6,56 liter? Kunci: 1 galon (5 L) + 1 kaleng (2,5 L) = 7,5 L seharga Rp400.000 (lebih hemat daripada 3 kaleng 2,5 L = Rp420.000).</p><h4>Batas Cakupan</h4><p>Menutup Bab 16; beralih ke metode umum perhitungan kebutuhan bahan dan cadangan pada Bab 17.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16D tentang memeriksa hasil rencana; ke: Bab 17 tentang perhitungan kebutuhan bahan. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menghitung empat dinding dengan rumus 4 * p * t padahal kamar berbentuk persegi panjang (p tidak sama dengan l).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Perhitungan kebutuhan bahan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui menaksir bahan dari luas; Menambah cadangan; Contoh kebutuhan cat dan keramik; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perhitungan kebutuhan bahan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menaksir bahan dari luas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir bahan dari luas secara tepat dalam rangkaian perhitungan kebutuhan bahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir bahan dari luas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir bahan dari luas dalam perhitungan kebutuhan bahan</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir bahan dari luas sebagaimana dirumuskan pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (menaksir bahan dari luas) diurai lebih dulu, sebab kekeliruan pada perhitungan kebutuhan bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir bahan dari luas diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir bahan dari luas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir bahan dari luas dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada menaksir bahan dari luas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir bahan dari luas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir bahan dari luas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perhitungan kebutuhan bahan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menambah cadangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menaksir bahan dari luas meletakkan bekal bagi seluruh rangkaian perhitungan kebutuhan bahan. Ke depan, hasilnya diteruskan ke "Menambah cadangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir bahan dari luas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir bahan dari luas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perhitungan kebutuhan bahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menambah cadangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah cadangan secara tepat dalam rangkaian perhitungan kebutuhan bahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menambah cadangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menambah cadangan dalam perhitungan kebutuhan bahan</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menambah cadangan sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — menambah cadangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perhitungan kebutuhan bahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menambah cadangan diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menambah cadangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menambah cadangan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada menambah cadangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menambah cadangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menambah cadangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perhitungan kebutuhan bahan. Ruang subbab sebelumnya ("Menaksir bahan dari luas") dan subbab berikutnya ("Contoh kebutuhan cat dan keramik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir bahan dari luas" sebagai bekal masuk; tanpa bekal itu, menambah cadangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kebutuhan cat dan keramik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menambah cadangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menambah cadangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perhitungan kebutuhan bahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kebutuhan cat dan keramik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kebutuhan cat dan keramik secara tepat dalam rangkaian perhitungan kebutuhan bahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kebutuhan cat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kebutuhan cat dalam perhitungan kebutuhan bahan</li>
-    <li>Pokok keramik pada subbab ini</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kebutuhan cat dan keramik, dibaca persis dalam pakem cabang Geometri: fraktal Sierpinski dan Koch serta isometri determinan. Pembaca dikenalkan pada kosakata pokoknya — contoh kebutuhan cat; keramik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perhitungan kebutuhan bahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kebutuhan cat dan keramik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kebutuhan cat dan keramik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perhitungan kebutuhan bahan yang memuat contoh kebutuhan cat: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada contoh kebutuhan cat dan keramik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kebutuhan cat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kebutuhan cat dan keramik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perhitungan kebutuhan bahan. Ruang subbab sebelumnya ("Menambah cadangan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah cadangan" sebagai bekal masuk; tanpa bekal itu, contoh kebutuhan cat dan keramik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perhitungan kebutuhan bahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam perhitungan kebutuhan bahan</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perhitungan kebutuhan bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perhitungan kebutuhan bahan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perhitungan kebutuhan bahan. Ruang subbab sebelumnya ("Contoh kebutuhan cat dan keramik") dan subbab berikutnya ("Memeriksa hasil dengan alat ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kebutuhan cat dan keramik" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan alat ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan alat ukur secara tepat dalam rangkaian perhitungan kebutuhan bahan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dengan alat ukur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perhitungan kebutuhan bahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan alat ukur dalam perhitungan kebutuhan bahan</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil dengan alat ukur, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil dengan alat ukur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perhitungan kebutuhan bahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil dengan alat ukur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil dengan alat ukur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perhitungan kebutuhan bahan yang memuat memeriksa hasil dengan alat ukur: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada memeriksa hasil dengan alat ukur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil dengan alat ukur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil dengan alat ukur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perhitungan kebutuhan bahan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan alat ukur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perhitungan kebutuhan bahan untuk dipakai pada bab berikutnya, "Proyek mini desain taman sekolah". Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini merumuskan prinsip umum menaksir bahan dari luas atau volume, aturan penambahan faktor cadangan (waste factor), contoh terhitung cat dan keramik, verifikasi ulang hitung, serta kalibrasi konsumsi di lapangan.</p>
+<details>
+<summary><h3>A. Menaksir bahan dari luas</h3></summary>
+<p><strong>Catatan:</strong> rumus universal konversi besaran geometri (panjang, luas, volume) menjadi satuan kemasan produk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep rasio cakupan produk (coverage rate) untuk menaksir kebutuhan berbagai bahan konstruksi.</p><h4>Poin bahasan</h4><ul><li>rumus universal konversi besaran geometri (panjang, luas, volume) menjadi satuan kemasan produk</li><li>Integrasi langkah ukur menuju Subbab 17B tentang menambah cadangan bahan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Kebutuhan dasar bahan mengikuti rumus: N_dasar = (Ukuran_Geometris * Jumlah_Lapis) / Cakupan_Per_Unit. Untuk cat, ukuran adalah luas (m^2) dan cakupan m^2/L; untuk semen lantai/plester, ukuran adalah volume (m^3) atau luas ketebalan tertentu.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi besaran geometris pekerjaan (m, m^2, atau m^3).</li><li>Baca data daya sebar resmi pada label kemasan produk.</li><li>Hitung kebutuhan dasar N_dasar sebelum faktor cadangan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengecatan pagar besi seluas total 18 m^2 sebanyak 2 lapis dengan cat besi berdaya sebar 9 m^2/liter membutuhkan N_dasar = (18 * 2) / 9 = 4 liter. Sedangkan dinding semen seluas 50 m^2 untuk plesteran tebal 1,5 cm (0,015 m) bervolume 50 * 0,015 = 0,75 m^3.</p><p><strong>Latihan Mandiri:</strong> Sebuah lem kayu memiliki daya rekat 4 m^2 per kg. Berapa kg lem yang dibutuhkan untuk melapisi 12 lembar papan masing-masing berukuran 1,2 m x 0,8 m pada satu sisi? Kunci: luas total = 12 * 0,96 = 11,52 m^2; butuh 11,52 / 4 = 2,88 kg (beli kemasan 3 kg).</p><h4>Batas Cakupan</h4><p>Menekankan metode umum konversi geometri ke satuan beli.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16E tentang audit kamar sendiri; ke: Subbab 17B tentang menambah cadangan bahan. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengabaikan jumlah lapisan (coat) atau ketebalan lapisan saat membaca angka daya sebar di kemasan.</p>
+</details>
+<details>
+<summary><h3>B. Menambah cadangan</h3></summary>
+<p><strong>Catatan:</strong> penentuan persentase cadangan (5-15 persen) menurut jenis bahan, risiko pecah, dan sisa potongan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih persentase cadangan yang tepat dan membuktikan dampaknya terhadap pembulatan jumlah kemasan.</p><h4>Poin bahasan</h4><ul><li>penentuan persentase cadangan (5-15 persen) menurut jenis bahan, risiko pecah, dan sisa potongan</li><li>Integrasi langkah ukur menuju Subbab 17C tentang contoh kebutuhan cat dan keramik serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Faktor cadangan f mengompensasi pemotongan, tumpahan, daya serap permukaan kasar, serta stok perbaikan masa depan: N_beli = ceil(N_dasar * (1 + f)). Acuan praktis: cat dinding halus f = 5-10%, dinding acian kasar 15%, keramik lurus 8-10%, keramik diagonal 15%.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan tingkat kehilangan f sesuai jenis bahan dan bentuk bidang.</li><li>Kalikan kebutuhan bersih dengan (1 + f).</li><li>Bulatkan selalu ke atas ke kelipatan ukuran kemasan yang dijual.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kebutuhan bersih wallpaper dinding adalah 42,0 m^2. Karena pola motif harus sejajar (pattern repeat), faktor cadangan ditetapkan f = 15%. Total luas yang dibeli = 42,0 * 1,15 = 48,3 m^2. Jika 1 rol wallpaper seluas 5 m^2, maka dibutuhkan ceil(48,3 / 5) = 10 rol.</p><p><strong>Latihan Mandiri:</strong> Pemasangan batu alam dinding seluas 22 m^2 memerlukan cadangan potongan 12 persen. Jika 1 dus berisi 1 m^2, berapa dus yang harus dibeli? Kunci: 22 * 1,12 = 24,64 -> dibulatkan ke atas menjadi 25 dus.</p><h4>Batas Cakupan</h4><p>Fokus pada kalkulasi faktor cadangan dan pembulatan kemasan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17A tentang menaksir bahan dari luas; ke: Subbab 17C tentang contoh kebutuhan cat dan keramik. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menambahkan cadangan 15 persen secara membabi buta pada semua item atau justru tidak menambahkan cadangan sama sekali pada bahan pecah belah.</p>
+</details>
+<details>
+<summary><h3>C. Contoh kebutuhan cat dan keramik</h3></summary>
+<p><strong>Catatan:</strong> perbandingan langsung alur hitung cat (lapisan cair) dan keramik (modul keping padat) pada satu proyek.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan logika perhitungan bahan cair (cat) dan bahan modular kaku (keramik/papan).</p><h4>Poin bahasan</h4><ul><li>perbandingan langsung alur hitung cat (lapisan cair) dan keramik (modul keping padat) pada satu proyek</li><li>Integrasi langkah ukur menuju Subbab 17D tentang verifikasi ulang hitungan bahan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Bahan cair (cat) menyebar kontinu mengikuti luas dikali jumlah lapis, sedangkan bahan modular (keramik, batu bata, papan gypsum) dipengaruhi kecocokan dimensi panjang dan lebar sehingga sisa potongan kecil tidak selalu bisa digabung menjadi satu keping utuh.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung kebutuhan cat menggunakan luas * lapis / daya sebar.</li><li>Hitung kebutuhan keramik menggunakan baris x kolom keping atau luas + faktor potong.</li><li>Bandingkan hasil kedua metode pada satu ruangan yang sama.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada teras 4,5 m x 2,0 m (9 m^2) dengan dinding samping 12 m^2: cat dinding 2 lapis (daya sebar 10 m^2/L, cadangan 5%) butuh (12*2/10)*1,05 = 2,52 L (beli 3 L). Lantai memakai keramik 50x50 cm (9 ubin x 4 ubin = tepat 36 keping = 9 dus) ditambah 1 dus cadangan pecah = 10 dus.</p><p><strong>Latihan Mandiri:</strong> Sebuah kamar mandi berukuran 2,0 m x 1,5 m akan dipasang keramik lantai 25x25 cm (16 keping/dus) dan keramik dinding setinggi 1,6 m di keempat sisi (dikurangi pintu 0,7 m x 1,6 m). Hitung total luas bidang yang dikeramik! Kunci: lantai = 3,0 m^2; dinding = 2*(2,0+1,5)*1,6 - (0,7*1,6) = 11,2 - 1,12 = 10,08 m^2; total = 13,08 m^2.</p><h4>Batas Cakupan</h4><p>Membandingkan logika bahan cair dan bahan modular pada contoh nyata.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17B tentang menambah cadangan; ke: Subbab 17D tentang verifikasi ulang hitungan bahan. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggabungkan potongan keramik sisa selebar 5 cm di tiga tempat untuk menutupi satu area 15 cm yang seharusnya pakai keping utuh.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil hitungan bahan</h3></summary>
+<p><strong>Catatan:</strong> uji kewajaran (sanity check) order besaran dan perbandingan konsumsi aktual per meter persegi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendeteksi kesalahan hitung bahan bernilai ekstrem (seperti kekurangan atau kelebihan 10 kali lipat) sebelum memesan.</p><h4>Poin bahasan</h4><ul><li>uji kewajaran (sanity check) order besaran dan perbandingan konsumsi aktual per meter persegi</li><li>Integrasi langkah ukur menuju Subbab 17E tentang kalibrasi lapangan pemakaian bahan serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Uji kewajaran memeriksa rasio akhir: misal cat interior 2 lapis normalnya sekitar 0,20-0,25 liter per m^2 bidang dinding; keramik selalu sedikit lebih banyak dari luas m^2 lantai. Jika angka menyimpang jauh, periksa ulang konversi cm ke m.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bandingkan jumlah kemasan beli dengan luas ruangan sebagai cek cepat.</li><li>Periksa titik koma desimal pada setiap perkalian.</li><li>Pastikan tidak ada duplikasi perhitungan luas sudut atau pengurangan bukaan yang terlewat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Seorang pemula menghitung kebutuhan cat untuk kamar 4x3 m (dinding 40 m^2, 2 lapis) sebanyak 80 liter karena lupa membagi daya sebar 10 m^2/L. Uji kewajaran 0,22 L/m^2 memberi estimasi cepat 40 * 0,22 = 8,8 liter, sehingga kesalahan 80 liter langsung terdeteksi.</p><p><strong>Latihan Mandiri:</strong> Untuk lantai berukuran 5 m x 4 m = 20 m^2, hasil hitung keramik menunjukkan kebutuhan sebanyak 220 dus (isi 1 m^2/dus). Kesalahan konversi satuan apa yang kemungkinan terjadi? Kunci: salah mengonversi cm^2 ke m^2 (menggunakan 1.000 cm^2/m^2 alih-alih 10.000 cm^2/m^2 sehingga hasil membesar 10 kali lipat dari 22 dus).</p><h4>Batas Cakupan</h4><p>Fokus pada kontrol galat aritmetika dan konversi satuan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17C tentang contoh cat dan keramik; ke: Subbab 17E tentang kalibrasi lapangan pemakaian bahan. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Langsung membayarkan tagihan toko bangunan tanpa melakukan cek kewajaran angka order terhadap luas ruangan.</p>
+</details>
+<details>
+<summary><h3>E. Kalibrasi pemakaian bahan di lapangan</h3></summary>
+<p><strong>Catatan:</strong> pencatatan selisih antara taksiran awal dan pemakaian aktual setelah satu segmen kerja selesai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengukur daya sebar nyata suatu bahan setelah menyelesaikan 20-30 persen pekerjaan untuk mengoreksi sisa pesanan.</p><h4>Poin bahasan</h4><ul><li>pencatatan selisih antara taksiran awal dan pemakaian aktual setelah satu segmen kerja selesai</li><li>Integrasi langkah ukur menuju Bab 18 tentang proyek mini desain taman sekolah serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Permukaan tembok yang sangat berpori atau teknik kuas yang tebal dapat menurunkan daya sebar cat hingga 20 persen. Mengukur luas bidang yang berhasil ditutup oleh 1 kaleng pertama memberi angka daya sebar aktual yang presisi.</p><h4>Rumus &amp; prosedur</h4><ol><li>Catat luas bidang yang sudah selesai dikerjakan oleh 1 unit kemasan pertama (misal 1 kaleng cat 2,5 L).</li><li>Hitung daya sebar aktual = Luas_tercat / Volume_terpakai.</li><li>Perbarui estimasi sisa pembelian menggunakan angka daya sebar aktual tersebut.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rencana awal memakai daya sebar 10 m^2/L, tetapi setelah memakai 2,5 liter cat untuk 2 lapis pada dinding seluas 10 m^2 (luas sapuan 20 m^2), ternyata daya sebar aktual hanya 20 / 2,5 = 8 m^2/L. Untuk sisa dinding 30 m^2 (2 lapis = 60 m^2), pemesanan berikutnya harus 60 / 8 = 7,5 liter, bukan 6 liter.</p><p><strong>Latihan Mandiri:</strong> Satu sak semen perekat keramik (40 kg) menurut kemasan cukup untuk 8 m^2. Pada pemasangan aktual di lantai agak miring, 1 sak pertama hanya cukup untuk 6,4 m^2. Berapa sak total yang diperlukan untuk menyelesaikan seluruh lantai seluas 32 m^2? Kunci: 32 / 6,4 = 5 sak (bukan 4 sak).</p><h4>Batas Cakupan</h4><p>Menutup Bab 17; beralih ke proyek mini puncak desain taman sekolah pada Bab 18.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17D tentang memeriksa hasil hitungan; ke: Bab 18 tentang proyek mini desain taman sekolah. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menunggu hingga seluruh bahan habis di tengah jalan baru menyadari daya sebar aktual di tembok bata lebih boros daripada brosur.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Proyek mini desain taman sekolah</h2></summary>
+<p><strong>Catatan:</strong> Bab puncak ini menyatukan seluruh keterampilan geometri terapan dalam satu proyek mini nyata: mengukur lahan taman sekolah, menyusun tata letak berskala dan zonasi, menghitung kebutuhan bahan lengkap, memamerkan desain, serta menyusun rekap akhir pengadaan bahan.</p>
+<details>
+<summary><h3>A. Mengukur lahan</h3></summary>
+<p><strong>Catatan:</strong> survei lapangan batas lahan taman sekolah, pengecekan kesikuan sudut, serta pemetaan objek tetap (pohon/tiang).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melakukan survei ukur lahan terbuka dan memetakan posisi objek eksisting secara akurat.</p><h4>Poin bahasan</h4><ul><li>survei lapangan batas lahan taman sekolah, pengecekan kesikuan sudut, serta pemetaan objek tetap (pohon/tiang)</li><li>Integrasi langkah ukur menuju Subbab 18B tentang menyusun tata letak taman serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Pengukuran lahan terbuka memakai metode garis dasar (baseline) dan triangulasi diagonal: ukur seluruh sisi tepi, ukur kedua diagonal untuk menguji kesikuan sudut atau sudut miring, serta catat koordinat (x, y) pohon atau tiang lampu yang sudah ada.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tancapkan patok di keempat sudut lahan taman.</li><li>Ukur keempat sisi batas dan kedua diagonal lahan.</li><li>Catat posisi benda tetap (pohon besar, bak sampah, kran air) relatif terhadap dua sisi tegak lurus.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lahan sudut sekolah terukur sisi utara 10,0 m, selatan 10,0 m, barat 6,0 m, timur 6,0 m, dan kedua diagonalnya 11,66 m (tepat sama dengan sqrt(10^2 + 6^2) = 11,66 m -> lahan siku-siku sempurna). Terdapat satu pohon peneduh di koordinat (2,5 m; 4,0 m) berdiameter batang 0,4 m.</p><p><strong>Latihan Mandiri:</strong> Sebuah lahan taman segitiga memiliki sisi alas 8 m, sisi kiri 6 m, dan sisi kanan 10 m. Apakah sudut di antara sisi 8 m dan 6 m membentuk sudut siku-siku 90 derajat, dan berapa luas lahannya? Kunci: karena 8^2 + 6^2 = 64 + 36 = 100 = 10^2, sudutnya tepat 90 derajat; luas = 0,5 * 8 * 6 = 24 m^2.</p><h4>Batas Cakupan</h4><p>Tahap survei awal proyek mini; desain tata letak dibahas pada Subbab 18B.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17E tentang kalibrasi lapangan; ke: Subbab 18B tentang menyusun tata letak taman. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengukur lahan yang berbentuk trapesium atau jajar genjang tanpa mengukur diagonal sehingga gambar denah tidak bisa ditutup.</p>
+</details>
+<details>
+<summary><h3>B. Menyusun tata letak</h3></summary>
+<p><strong>Catatan:</strong> pembuatan denah desain taman skala 1 : 50 dengan pembagian zona jalur setapak, kolam, bangku, dan area tanam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuangkan hasil ukur lahan ke denah skala 1 : 50 yang fungsional, simetris, dan nyaman dilalui.</p><h4>Poin bahasan</h4><ul><li>pembuatan denah desain taman skala 1 : 50 dengan pembagian zona jalur setapak, kolam, bangku, dan area tanam</li><li>Integrasi langkah ukur menuju Subbab 18C tentang menghitung bahan proyek serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Tata letak taman sekolah memadukan jalur pejalan kaki selebar minimal 1,2 m, zona duduk teduh di dekat pohon eksisting, kolam edukasi atau bak tanaman, serta menjaga rasio area hijau minimal 60 persen dari total luas lahan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar batas lahan 10 m x 6 m pada skala 1 : 50 (20 cm x 12 cm di kertas A3/A4).</li><li>Tandai zona pohon eksisting berjarak aman 1 m di sekitarnya.</li><li>Gambar jalur jalan setapak, kolam kecil, bangku, dan petak tanaman hias beserta ukuran aslinya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada lahan 10 m x 6 m (60 m^2): dibuat jalur batu alam selebar 1,2 m memanjang 10 m di sisi selatan (12 m^2), area duduk teras bata di bawah pohon 3 m x 2 m (6 m^2), dan kolam persegi panjang 2,5 m x 1,6 m (4 m^2). Total perkerasan = 22 m^2 (36,7%), menyisakan area hijau 38 m^2 (63,3%).</p><p><strong>Latihan Mandiri:</strong> Pada denah skala 1 : 50 untuk lahan 10 m x 6 m, berapakah ukuran panjang dan lebar gambar di kertas (cm), serta panjang gambar jalan setapak selebar 1,2 m? Kunci: lahan di kertas = 20 cm x 12 cm; lebar jalan setapak di kertas = 120 / 50 = 2,4 cm.</p><h4>Batas Cakupan</h4><p>Tahap perancangan tata letak berskala proyek mini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18A tentang mengukur lahan; ke: Subbab 18C tentang menghitung bahan proyek. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Meletakkan jalan setapak atau kolam tepat menabrak akar/batang pohon besar yang sudah ada di lahan.</p>
+</details>
+<details>
+<summary><h3>C. Menghitung bahan</h3></summary>
+<p><strong>Catatan:</strong> rekapitulasi kuantitas batu pijakan, bata tepi, lempeng rumput, bibit tanaman, dan cat pelapis bangku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung seluruh daftar kebutuhan bahan proyek taman sekolah beserta cadangannya secara terstruktur.</p><h4>Poin bahasan</h4><ul><li>rekapitulasi kuantitas batu pijakan, bata tepi, lempeng rumput, bibit tanaman, dan cat pelapis bangku</li><li>Integrasi langkah ukur menuju Subbab 18D tentang memamerkan desain serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap zona pada tata letak dikonversi menjadi satuan beli: luas area rumput -> lempeng rumput (cadangan 5%); keliling petak tanaman -> jumlah bata tepi; jalur pijakan -> jumlah keping batu atau volume cor; area tanam -> jumlah bibit pola grid/segitiga.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas bersih rumput (L_hijau - luas bak bunga) dan konversi ke jumlah lempeng 50x50 cm.</li><li>Hitung keliling petak taman dan kolam untuk kebutuhan bata/batako tepi.</li><li>Hitung jumlah bibit semak pada tepi jalur memakai jarak tanam 0,5 m.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk area hijau 38 m^2 (dikurangi 6 m^2 petak bunga = 32 m^2 rumput), dibutuhkan 32 * 4 = 128 lempeng rumput (+5% -> 135 lempeng). Jalur 12 m^2 memakai ubin taman 40x40 cm (0,16 m^2/keping -> 75 keping + 8% = 81 keping). Keliling kolam 2*(2,5 + 1,6) = 8,2 m memakai bata panjang 20 cm butuh 8,2 / 0,20 = 41 bata per lapis.</p><p><strong>Latihan Mandiri:</strong> Jika petak bunga berukuran 6,0 m x 1,0 m akan ditanami semak hias berjarak tanam grid 0,5 m dalam 2 baris sejajar (jarak dari tepi 0,25 m), berapa banyak bibit semak yang dibutuhkan? Kunci: 6,0 / 0,5 = 12 tanaman per baris; 2 baris = 24 bibit.</p><h4>Batas Cakupan</h4><p>Tahap kalkulasi kuantitas bahan proyek mini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18B tentang menyusun tata letak; ke: Subbab 18D tentang memamerkan desain. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa menghitung kebutuhan bata tepi (kanstin) penahan tanah antara area rumput dan jalan setapak.</p>
+</details>
+<details>
+<summary><h3>D. Memamerkan desain</h3></summary>
+<p><strong>Catatan:</strong> penyajian poster denah berskala, tabel perhitungan geometri, dan penjelasan lisan alasan rancangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mempresentasikan hasil desain taman sekolah beserta bukti perhitungan matematika yang mendasarinya.</p><h4>Poin bahasan</h4><ul><li>penyajian poster denah berskala, tabel perhitungan geometri, dan penjelasan lisan alasan rancangan</li><li>Integrasi langkah ukur menuju Subbab 18E tentang audit akhir kebutuhan dan biaya proyek serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Poster pameran proyek memuat empat komponen wajib: (1) denah berskala lengkap dengan legenda dan arah mata angin; (2) bukti kesikuan lahan dan rasio hijau (&gt;= 60%); (3) tabel rekapitulasi bahan; (4) refleksi pembuktian rumus geometri yang dipakai (Pythagoras, luas gabungan, skala, pola tanam).</p><h4>Rumus &amp; prosedur</h4><ol><li>Susun poster presentasi di kertas A3 atau papan display yang rapi.</li><li>Sertakan keterangan skala 1 : 50, ukuran nyata, dan komposisi persentase luas hijau.</li><li>Siapkan penjelasan singkat mengapa desain tersebut aman, hemat bahan, dan proporsional.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada poster proyek taman 10 m x 6 m, penulis menampilkan diagram pembagian luas (63,3% hijau vs 36,7% perkerasan), rumus Pythagoras verifikasi diagonal 11,66 m, serta perbandingan efisiensi pola tanam grid vs segitiga pada petak bunga.</p><p><strong>Latihan Mandiri:</strong> Sebutkan minimal 3 konsep geometri dari Bab 1 hingga Bab 17 yang dibuktikan dalam pameran desain taman sekolah 10 m x 6 m di atas! Kunci: (1) Skala denah 1 : 50 (Bab 1), (2) Teorema Pythagoras untuk cek kesikuan diagonal 11,66 m (Bab 1/5), dan (3) Luas bangun gabungan & faktor cadangan bahan (Bab 6/13/17).</p><h4>Batas Cakupan</h4><p>Tahap komunikasi dan diseminasi hasil proyek.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18C tentang menghitung bahan; ke: Subbab 18E tentang audit akhir kebutuhan dan biaya proyek. Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menampilkan gambar artistik taman tanpa mencantumkan skala, dimensi angka, atau perhitungan luasnya.</p>
+</details>
+<details>
+<summary><h3>E. Audit akhir kebutuhan dan biaya proyek</h3></summary>
+<p><strong>Catatan:</strong> verifikasi final daftar pengadaan bahan, taksiran anggaran proyek mini, dan kesiapan menuju Buku 28.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melakukan pengecekan silang terakhir atas seluruh daftar bahan dan anggaran taman sekolah sebelum pelaksanaan.</p><h4>Poin bahasan</h4><ul><li>verifikasi final daftar pengadaan bahan, taksiran anggaran proyek mini, dan kesiapan menuju Buku 28</li><li>Integrasi langkah ukur menuju Buku 28 tentang Soal Olimpiade Geometri (rumpun 07) serta kontrol galat lapangan.</li></ul><h4>Definisi &amp; notasi</h4><p>Audit akhir proyek memastikan tidak ada bahan yang terlewat, seluruh angka beli sudah dibulatkan ke atas sesuai satuan kemasan toko, uji kewajaran biaya/m^2 terpenuhi, dan seluruh catatan ukur siap didokumentasikan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa kesesuaian tiap pos pada tabel bahan dengan denah final skala 1 : 50.</li><li>Hitung total estimasi biaya bahan dan tambahkan 10 persen dana cadangan.</li><li>Catat pelajaran terpenting penerapan geometri terapan sebelum melangkah ke Buku 28 Soal Olimpiade Geometri.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rekap akhir proyek mini: 135 lempeng rumput @Rp8.000 (Rp1.080.000) + 81 ubin taman @Rp18.000 (Rp1.458.000) + 24 bibit semak @Rp15.000 (Rp360.000) + 123 bata tepi 3 lapis kolam @Rp1.200 (Rp147.600) + cat/semen (Rp300.000) = Rp3.345.600 (+10% cadangan = Rp3.680.160).</p><p><strong>Latihan Mandiri:</strong> Jika anggaran sekolah tersedia Rp4.000.000 dan total estimasi termasuk cadangan 10 persen adalah Rp3.680.160, berapa sisa anggaran yang dapat dialokasikan untuk penambahan 2 buah bangku taman kayu? Kunci: 4.000.000 - 3.680.160 = Rp319.840 (sekitar Rp159.920 per bangku sederhana).</p><h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian Buku 27 Geometri dalam Kehidupan; siap beralih ke Buku 28 Soal Olimpiade Geometri.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18D tentang memamerkan desain; ke: Buku 28 tentang Soal Olimpiade Geometri (rumpun 07). Sumber: OpenStax (2020a, 2020b), Sec. 3.4, 8.7 & 9.6; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menyerahkan daftar belanja proyek tanpa pembulatan kemasan dus/lempeng dan tanpa cadangan dana 10 persen.</p>
+</details>
+</details>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri dalam Kehidupan" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui mengukur lahan; Menyusun tata letak; Menghitung bahan; Memamerkan desain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek mini desain taman sekolah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengukur lahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur lahan secara tepat dalam rangkaian proyek mini desain taman sekolah. Pada akhir subbab, pembaca sanggup membedakan mengukur lahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek mini desain taman sekolah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur lahan dalam proyek mini desain taman sekolah</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengukur lahan dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (mengukur lahan) diurai lebih dulu, sebab kekeliruan pada proyek mini desain taman sekolah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur lahan bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengukur lahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini desain taman sekolah diambil kasus yang memuat mengukur lahan, lalu mengukur lahan dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengukur lahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengukur lahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek mini desain taman sekolah. Ruang subbab berikutnya ("Menyusun tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengukur lahan meletakkan bekal bagi seluruh rangkaian proyek mini desain taman sekolah. Ke depan, hasilnya diteruskan ke "Menyusun tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini desain taman sekolah dengan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengukur lahan, kekeliruan khas pembaca adalah tertukar antara mengukur lahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun tata letak secara tepat dalam rangkaian proyek mini desain taman sekolah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun tata letak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun tata letak dalam proyek mini desain taman sekolah</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun tata letak, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — menyusun tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek mini desain taman sekolah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek mini desain taman sekolah yang memuat menyusun tata letak: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada menyusun tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun tata letak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyek mini desain taman sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengukur lahan") dan subbab berikutnya ("Menghitung bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur lahan" sebagai bekal masuk; tanpa bekal itu, menyusun tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun tata letak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat berpenyiku 90 derajat dan berpelurus 180 derajat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung bahan secara tepat dalam rangkaian proyek mini desain taman sekolah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung bahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung bahan dalam proyek mini desain taman sekolah</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung bahan dipahami mengikuti pakem cabang Geometri — unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — menghitung bahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek mini desain taman sekolah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bahan bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung bahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini desain taman sekolah diambil kasus yang memuat menghitung bahan, lalu menghitung bahan dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung bahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung bahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek mini desain taman sekolah. Ruang subbab sebelumnya ("Menyusun tata letak") dan subbab berikutnya ("Memamerkan desain") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun tata letak" sebagai bekal masuk; tanpa bekal itu, menghitung bahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memamerkan desain", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini desain taman sekolah dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung bahan, kekeliruan khas pembaca adalah tertukar antara menghitung bahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memamerkan desain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memamerkan desain secara tepat dalam rangkaian proyek mini desain taman sekolah. Pada akhir subbab, pembaca sanggup membedakan memamerkan desain dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek mini desain taman sekolah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memamerkan desain dalam proyek mini desain taman sekolah</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memamerkan desain dipahami mengikuti pakem cabang Geometri — fraktal Sierpinski dan Koch serta isometri determinan. Unsur istilah yang menyusunnya (memamerkan desain) diurai lebih dulu, sebab kekeliruan pada proyek mini desain taman sekolah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memamerkan desain bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memamerkan desain dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini desain taman sekolah diambil kasus yang memuat memamerkan desain, lalu memamerkan desain dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memamerkan desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memamerkan desain harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek mini desain taman sekolah. Ruang subbab sebelumnya ("Menghitung bahan") dan subbab berikutnya ("Menaksir kebutuhan bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung bahan" sebagai bekal masuk; tanpa bekal itu, memamerkan desain kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir kebutuhan bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini desain taman sekolah dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memamerkan desain, kekeliruan khas pembaca adalah tertukar antara memamerkan desain dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir kebutuhan bahan secara tepat dalam rangkaian proyek mini desain taman sekolah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir kebutuhan bahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir kebutuhan bahan dalam proyek mini desain taman sekolah</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir kebutuhan bahan dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (menaksir kebutuhan bahan) diurai lebih dulu, sebab kekeliruan pada proyek mini desain taman sekolah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir kebutuhan bahan bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir kebutuhan bahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini desain taman sekolah diambil kasus yang memuat menaksir kebutuhan bahan, lalu menaksir kebutuhan bahan dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir kebutuhan bahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir kebutuhan bahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyek mini desain taman sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memamerkan desain") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memamerkan desain" sebagai bekal masuk; tanpa bekal itu, menaksir kebutuhan bahan kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 07. Terapan &amp; Olimpiade. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini desain taman sekolah dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menaksir kebutuhan bahan, kekeliruan khas pembaca adalah tertukar antara menaksir kebutuhan bahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Rujukan primer dan buku teks otoritatif berikut digunakan untuk memverifikasi rumus geometri terapan, kesebangunan bayangan, ergonomika tangga, aturan keselamatan tangga OSHA, teselasi poligon, hukum pemantulan optik, serta standar rambu jalan pada Bab 1 hingga Bab 18.</p>
+<ul>
+  <li>DailySafetyMoment &amp; OSHA 1926.1053(b)(4). (2025). <em>Ladder Safety: 4-to-1 Rule at 75.5 Degrees</em>. <a href="https://dailysafetymoment.com/tools/ladder-safety-calculator">https://dailysafetymoment.com/tools/ladder-safety-calculator</a></li>
+  <li>K12 LibreTexts. (2020). <em>Geometry, Section 8.19: Tessellations &amp; Regular Polygon Vertex Angles</em>. LibreTexts Mathematics. <a href="https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/08%3A_Rigid_Transformations/8.19%3A_Tessellations">https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/08%3A_Rigid_Transformations/8.19%3A_Tessellations</a></li>
+  <li>Kemendikbudristek. (2022). <em>Matematika untuk SMP/MTs Kelas IX: Kesebangunan, Kekongruenan, dan Bangun Ruang Sisi Datar</em>. Jakarta: Kemendikbudristek RI. <a href="https://repositori.kemendikdasmen.go.id/33742/">https://repositori.kemendikdasmen.go.id/33742/</a></li>
+  <li>Manual of Traffic Signs / FHWA MUTCD. (2019). <em>Sign Shapes: Octagon, Diamond, Equilateral Triangle, Circle</em>. <a href="https://www.trafficsign.us/signshape.html">https://www.trafficsign.us/signshape.html</a></li>
+  <li>OpenStax. (2020a). <em>Elementary Algebra 2e (Sec. 3.4 &amp; 8.7): Triangles, Rectangles, Pythagorean Theorem, and Similar Figures</em>. Rice University. <a href="https://openstax.org/books/elementary-algebra-2e/pages/8-7-solve-proportion-and-similar-figure-applications">https://openstax.org/books/elementary-algebra-2e/pages/8-7-solve-proportion-and-similar-figure-applications</a></li>
+  <li>OpenStax. (2020b). <em>Prealgebra 2e (Sec. 9.6): Volume and Surface Area Applications</em>. Rice University. <a href="https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area">https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area</a></li>
+  <li>OpenStax. (2022). <em>College Physics 2e (Sec. 25.2) &amp; University Physics Vol. 3 (Sec. 1.2): The Law of Reflection</em>. Rice University. <a href="https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection">https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection</a></li>
+  <li>StairCalculators.net. (2026). <em>Methodology: Stair Formulas, Blondel Comfort Rule (2R + T), and Pitch Angle</em>. <a href="https://staircalculators.net/methodology/">https://staircalculators.net/methodology/</a></li>
+</ul>
 </details>
