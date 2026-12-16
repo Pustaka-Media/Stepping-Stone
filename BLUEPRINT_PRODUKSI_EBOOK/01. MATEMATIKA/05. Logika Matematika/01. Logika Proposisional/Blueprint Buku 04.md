@@ -1,1984 +1,2422 @@
 <h1>Implikasi dan Biimplikasi</h1>
+
 <h2>Daftar Bab Buku 04</h2>
-<p><strong>Batas Cakupan:</strong> Buku <em>Implikasi dan Biimplikasi</em> membahas secara terstruktur logika kondisional dan bikondisional klasik — meliputi arah anteseden-konsekuen, tabel kebenaran $p \to q$, kebenaran hampa, konvers, invers, kontraposisi, biimplikasi $p \leftrightarrow q$, syarat perlu dan cukup, negasi implikasi $\neg(p \to q) \equiv p \land \neg q$, rangkaian implikasi, serta penerapannya pada aturan harian, definisi matematika, dan kajian kasus jaminan produk. Aturan inferensi formal berada pada Buku 12, pola argumen keliru berada pada Buku 31, dan teori kuantor penuh berada pada Rumpun 02 (Logika Predikat dan Inferensi).</p>
-<p><strong>Konvensi Notasi &amp; Sumber Utama:</strong> Variabel proposisi menggunakan $p, q, r$; nilai kebenaran B (benar) dan S (salah); konjungsi $\land$, disjungsi $\lor$, negasi $\neg$, implikasi $\to$, biimplikasi $\leftrightarrow$, dan ekuivalensi logis $\equiv$. Rujukan utama: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>, <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>, <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth &amp; Ryan (2004)</a>, dan <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
+
+<p><strong>Batas Cakupan:</strong> Buku ini membahas implikasi ($p \to q$) dan biimplikasi ($p \leftrightarrow q$) secara mendalam: tabel kebenaran, kasus anteseden salah (benar secara hampa), konvers, invers, dan kontraposisi, ekuivalensi implikasi dengan kontraposisinya, syarat perlu dan cukup, ungkapan 'hanya jika', negasi implikasi menjadi $p \land \neg q$, rangkaian implikasi, serta kajian kasus jaminan produk. Pembahasan operator dasar negasi, konjungsi, dan disjungsi berada di <em>Buku 03</em>; ekuivalensi logis menyeluruh berada di <em>Buku 06</em>; aturan inferensi formal berada di <em>Buku 12</em>; pola argumen keliru berada di <em>Buku 31</em>; serta pembahasan kuantor formal berada di <em>rumpun 02</em>.</p>
+
+<p><strong>Konvensi Notasi:</strong> Proposisi atomik ditulis $p, q, r$. Nilai kebenaran dinyatakan dalam pasangan <strong>B</strong> (Benar) dan <strong>S</strong> (Salah). Simbol implikasi adalah $\to$ dan simbol biimplikasi adalah $\leftrightarrow$.</p>
+
 <details>
 <summary><h2>Bab 1: Implikasi dan arahnya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas bentuk, arah, dan pemaknaan implikasi material serta cara menerjemahkan kalimat bersyarat ke notasi. Pembahasan dibatasi pada logika proposisional; penalaran kausal dan ragam makna kondisional dalam bahasa sehari-hari hanya dibedakan seperlunya.</p>
-<details>
-<summary><h3>A. Struktur kalimat bersyarat jika-maka</h3></summary>
-<p><strong>Brief:</strong> Kenali bentuk kalimat bersyarat sebagai hubungan antara syarat dan pernyataan yang mengikuti syarat tersebut.</p>
-<h4>Tujuan</h4>
-<p>Setelah mempelajari subbab ini, pembaca dapat mengenali pola “jika ..., maka ...”, memisahkan bagian syarat dari bagian hasil, dan menuliskannya sebagai proposisi majemuk $p \to q$ tanpa menukar urutannya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kalimat bersyarat memuat dua proposisi: bagian setelah “jika” dan bagian setelah “maka”.</li>
-<li>Kata “jika” umumnya memperkenalkan syarat, sedangkan “maka” memperkenalkan konsekuensi.</li>
-<li>Bentuk bahasa dapat bervariasi: “jika $p$, maka $q$”, “$q$ jika $p$”, atau “$p$ hanya jika $q$”.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Misalkan $p$ dan $q$ adalah proposisi, yakni kalimat yang memiliki nilai benar atau salah. Implikasi $p \to q$ dibaca “jika $p$, maka $q$”; $p$ disebut syarat yang diajukan, sedangkan $q$ adalah pernyataan yang dijanjikan berlaku apabila $p$ benar. Sebagai contoh, tetapkan $p$: “bilangan bulat $n$ habis dibagi 4” dan $q$: “$n$ genap”. Kalimat “Jika $n$ habis dibagi 4, maka $n$ genap” ditulis $p \to q$.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguraikan kalimat, pertama-tama tandai “jika” atau ungkapan syarat yang sepadan. Kedua, tuliskan proposisi yang menjadi syarat sebagai $p$. Ketiga, identifikasi pernyataan yang diklaim mengikuti syarat itu sebagai $q$. Terakhir, tulis $p \to q$ dan baca kembali dengan urutan “jika $p$, maka $q$”. Implikasi material hanya salah ketika $p$ benar dan $q$ salah; nilai kebenarannya tidak menyatakan bahwa $p$ menyebabkan $q$.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Kalimat “Jika lampu indikator menyala, maka perangkat sedang aktif” memiliki $p$: “lampu indikator menyala” dan $q$: “perangkat sedang aktif”, sehingga bentuknya $p \to q$. Latihan: tetapkan $r$: “suatu bilangan bulat habis dibagi 10” dan $s$: “bilangan itu berakhiran 0”. Tulislah kalimat bersyarat yang menyatakan $r \to s$, lalu sebutkan bagian syarat dan konsekuennya. Periksa jawaban dengan memastikan bahwa $r$ muncul sesudah “jika”, bukan sesudah “maka”.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini memperkenalkan pola kalimat dan notasi, bukan menguji kebenaran semua pernyataan dalam matematika atau bahasa sehari-hari. Kata “jika” juga dapat memiliki fungsi pragmatis yang tidak tercakup oleh tabel kebenaran proposisional.</p>
-<h4>Keterkaitan</h4>
-<p>Pemisahan dua bagian kalimat menjadi bekal untuk menamai anteseden dan konsekuen pada Subbab B. Konvensi notasi dan tabel kebenaran implikasi dibahas dalam buku logika matematika, antara lain <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah menganggap urutan kata dalam seluruh kalimat selalu sama dengan urutan simbol. Pada “$q$ jika $p$”, syarat tetap $p$, sehingga bentuknya $p \to q$, bukan $q \to p$. Kesalahan lain adalah membaca tanda panah sebagai tanda sebab-akibat, padahal di sini tanda itu menyatakan hubungan kebenaran formal.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini memperkenalkan pernyataan kondisional (implikasi $p \to q$), peran anteseden dan konsekuen, sifat tidak komutatif (arah panah menentukan makna), serta alasan implikasi dipakai untuk memodelkan janji, aturan, dan pernyataan 'jika–maka'.</p>
+  <details>
+  <summary><h3>A. Pengertian implikasi, anteseden, dan konsekuen</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan struktur dasar kalimat 'jika $p$, maka $q$' beserta istilah baku kedua bagiannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi anteseden (hipotesis) dan konsekuen (kesimpulan) pada berbagai kalimat bersyarat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Notasi standar $p \to q$ dibaca 'jika $p$, maka $q$' atau '$p$ berimplikasi $q$'.</li>
+    <li>Bagian $p$ disebut anteseden/hipotesis/sebab logis; bagian $q$ disebut konsekuen/kesimpulan.</li>
+    <li>Analogi kontrak/janji untuk memahami kapan suatu aturan dilanggar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Implikasi $p \to q$ adalah proposisi majemuk yang menyatakan bahwa setiap kali $p$ bernilai B, maka $q$ tidak boleh bernilai S.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membedah kalimat bersyarat: pisahkan klausa pengantar syarat (anteseden $p$) dari klausa akibat/janji yang dijanjikan (konsekuen $q$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada 'Jika hari hujan, maka jalan basah', $p$ = 'hari hujan' (anteseden) dan $q$ = 'jalan basah' (konsekuen), ditulis $p \to q$. Latihan: Tentukan anteseden dan konsekuen dari kalimat 'Budi lulus ujian jika ia belajar tekun'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas implikasi material klasik, bukan hubungan sebab-akibat fisik/kausalitas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan operator dasar Buku 03 menuju pernyataan bersyarat. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1, Table 5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Selalu menganggap kalimat pertama yang muncul dalam teks pasti menjadi anteseden (padahal pada '$q$ jika $p$', $p$ tetap berada di belakang).</p>
+  </details>
+  <details>
+  <summary><h3>B. Arah panah: mengapa $p \to q$ tidak sama dengan $q \to p$</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan sifat tidak komutatif pada operator implikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan dengan contoh nyata bahwa membalik arah panah implikasi mengubah kebenaran pernyataan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konjungsi dan disjungsi bersifat komutatif, tetapi implikasi TIDAK komutatif.</li>
+    <li>Contoh klasik geometri: persegi $\to$ persegi panjang (B), sedangkan persegi panjang $\to$ persegi (S).</li>
+    <li>Risiko membalik arah aturan dalam penalaran sehari-hari.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketidakkomutatifan implikasi berarti secara umum $p \to q \not\equiv q \to p$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk menguji apakah arah panah dapat dibalik, cari satu contoh konkret yang membuat $q$ bernilai B tetapi $p$ bernilai S.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika suatu bangun adalah persegi, maka keempat sudutnya siku-siku' bernilai B. Arah sebaliknya 'Jika keempat sudut suatu bangun siku-siku, maka ia adalah persegi' bernilai S karena bisa berupa persegi panjang bukan persegi. Latihan: Tentukan nilai kebenaran kedua arah dari pernyataan '$x = 3 \to x^2 = 9$'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Istilah formal untuk $q \to p$ (konvers) dibahas tuntas pada Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kekeliruan pembalikan syarat yang menjadi ciri argumen keliru (Buku 31). (Sumber: University of Portland, Section 1.2: Conditional Statements).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa bila 'jika $p$ maka $q$' benar, maka otomatis 'jika $q$ maka $p$' juga benar.</p>
+  </details>
+  <details>
+  <summary><h3>C. Padanan kalimat: jika, bila, apabila, setiap kali, maka</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali beragam ungkapan bahasa Indonesia yang seluruhnya bermakna $p \to q$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerjemahkan posisi kata 'jika' di awal maupun di tengah kalimat ke arah panah yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Posisi awal: 'Jika $p$, maka $q$' $\to p \to q$.</li>
+    <li>Posisi tengah: '$q$ jika $p$' $\to p \to q$ (arah panah tetap dari $p$ ke $q$).</li>
+    <li>Sinonim umum: *bila, apabila, manakala, andaikata, setiap kali*.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kata 'jika' (<em>if</em>) selalu menempel tepat di depan <strong>anteseden</strong> ($p$), terlepas dari posisinya di awal atau di tengah kalimat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah aman: cari klausa yang langsung mengikuti kata 'jika/bila/apabila', jadikan itu $p$, lalu jadikan klausa sisanya $q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Lampu taman menyala apabila hari mulai gelap'. Klausa tepat sesudah 'apabila' adalah 'hari mulai gelap' ($p$), sehingga simbolnya $p \to q$ (gelap $\to$ menyala). Latihan: Formalisasikan 'Angka $n$ habis dibagi $2$ bila digit terakhirnya genap'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ungkapan 'hanya jika' (<em>only if</em>) memiliki arah berbeda dan dibahas khusus di Subbab 1.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi keterampilan penerjemahan kalimat dari Buku 03 Bab 12–13. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'lampu menyala $\to$ hari gelap' hanya karena klausa lampu berada di bagian depan kalimat.</p>
+  </details>
+  <details>
+  <summary><h3>D. Membedakan '$p$ jika $q$' dan '$p$ hanya jika $q$'</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi jebakan bahasa paling umum dalam menerjemahkan implikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan secara tepat arah panah pada frasa 'jika' dibanding 'hanya jika'.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>'$p$ jika $q$' berarti $q \to p$ ($q$ adalah anteseden).</li>
+    <li>'$p$ hanya jika $q$' berarti $p \to q$ ($q$ adalah konsekuen/syarat wajib).</li>
+    <li>Alasan logis: jika $q$ gagal terjadi, maka $p$ mustahil terjadi ($\neg q \to \neg p \equiv p \to q$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Frasa '$p$ hanya jika $q$' (<em>$p$ only if $q$</em>) menyatakan bahwa $q$ mutlak diperlukan agar $p$ dapat benar; secara logis ditulis $p \to q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan kedua arah: 'jika' menarik panah MASUK dari klausa belakang ke depan ($q \to p$); 'hanya jika' menarik panah KELUAR dari klausa depan ke belakang ($p \to q$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Kamu dapat lulus ujian hanya jika nilai akhirmu $\ge 70$'. Nilai $< 70$ membuat lulus mustahil, sehingga bentuknya $\text{lulus} \to (\text{nilai} \ge 70)$. Bandingkan dengan 'Kamu lulus jika nilai $\ge 70$': $(\text{nilai} \ge 70) \to \text{lulus}$. Latihan: Tentukan arah panah untuk 'Bangun itu adalah persegi hanya jika keempat sisinya sama panjang'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengembangan menjadi 'jika dan hanya jika' dibahas lengkap pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi utama konsep syarat perlu dan syarat cukup di Bab 8. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, Sec. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis '$p$ hanya jika $q$' sebagai $q \to p$ karena terkecoh kata 'jika'.</p>
+  </details>
+  <details>
+  <summary><h3>E. Prioritas operator implikasi terhadap $\neg, \land, \lor$</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan posisi $\to$ dalam tangga urutan pengerjaan lambang logika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca dan memberi tanda kurung pada ekspresi campuran yang memuat $\to$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hierarki terbaru: `( )` $\to$ `¬` $\to$ `∧` $\to$ `∨` $\to$ `→`.</li>
+    <li>Implikasi memiliki prioritas lebih rendah daripada $\neg, \land, \lor$.</li>
+    <li>Contoh pembeda: $p \land q \to r$ dibaca $(p \land q) \to r$, bukan $p \land (q \to r)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam konvensi standar logika proposisional, implikasi dievaluasi sesudah negasi, konjungsi, dan disjungsi (kecuali ada tanda kurung lain).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selesaikan dulu seluruh blok di sebelah kiri panah dan di sebelah kanan panah, baru kerjakan operator $\to$ paling akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ekspresi $\neg p \lor q \to r$ dibaca $((\neg p) \lor q) \to r$. Saat $p$=B, $q$=S, $r$=S: kiri $(\text{S} \lor \text{S}) = \text{S}$, sehingga $\text{S} \to \text{S} = \text{B}$. Latihan: Sisipkan tanda kurung penuh pada $p \to q \land \neg r$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prioritas biimplikasi ($\leftrightarrow$) berada tepat di bawah $\to$ dan dibahas di Bab 6.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas aturan presedensi dari Buku 03 Bab 9. (Sumber: University of Portland, Section 1.2: Conditional Statements, Remark 1.6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengerjakan $q \to r$ sebelum menggabungkan $\land$ pada ekspresi tanpa kurung $p \land q \to r$.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Anteseden dan konsekuen dalam proposisi majemuk</h3></summary>
-<p><strong>Brief:</strong> Tetapkan nama dan fungsi setiap komponen implikasi agar pembacaan serta manipulasi notasi tetap terarah.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat mengidentifikasi anteseden dan konsekuen pada $p \to q$, menghubungkan keduanya dengan urutan kalimat, serta menentukan nilai implikasi dari nilai kebenaran komponennya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Anteseden adalah proposisi di sebelah kiri tanda panah.</li>
-<li>Konsekuen adalah proposisi di sebelah kanan tanda panah.</li>
-<li>Istilah “syarat” dan “hasil” sering membantu membaca bentuk “jika-maka”, tetapi tidak otomatis menyatakan sebab dan akibat.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Dalam $p \to q$, proposisi $p$ disebut anteseden (atau hipotesis), sedangkan $q$ disebut konsekuen (atau kesimpulan). Sebutan tersebut menunjukkan posisi dan fungsi dalam bentuk implikasi. Tabel kebenarannya adalah: jika $p$ benar dan $q$ benar, implikasi benar; jika $p$ benar dan $q$ salah, implikasi salah; jika $p$ salah, implikasi benar, baik $q$ benar maupun salah. Karena itu, $p \to q$ ekuivalen dengan $\neg p \lor q$ dalam logika proposisional klasik.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa bentuk yang sudah ditulis, lihat ekspresi tepat di kiri dan kanan tanda $\to$. Kemudian, bila nilai kebenaran diketahui, gunakan aturan: satu-satunya baris yang membuat implikasi salah ialah $p$ benar dan $q$ salah. Misalnya, untuk $p$: “6 habis dibagi 3” dan $q$: “6 genap”, kedua proposisi benar, sehingga $p \to q$ benar menurut tabel. Penetapan nilai ini tidak membuktikan bahwa hubungan tersebut merupakan penjelasan sebab-akibat.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Dalam “Jika suatu bilangan bulat habis dibagi 8, maka bilangan itu genap”, antesedennya adalah “bilangan bulat habis dibagi 8”, sedangkan konsekuennya adalah “bilangan itu genap”. Latihan: untuk $u$: “12 adalah bilangan prima” dan $v$: “12 lebih besar daripada 5”, tentukan anteseden dan konsekuen pada $u \to v$, lalu gunakan tabel kebenaran untuk menentukan nilai implikasi. Jawaban diperiksa dengan mencatat bahwa $u$ salah dan $v$ benar; baris dengan anteseden salah menghasilkan implikasi benar.</p>
-<h4>Batas Cakupan</h4>
-<p>Nilai benar pada tabel bukan bukti bahwa konsekuen dapat diturunkan dari anteseden berdasarkan definisi atau teorema matematika. Pembuktian hubungan matematis memerlukan premis dan aturan inferensi, yang akan dibedakan dari evaluasi proposisi dalam bab-bab lanjutan.</p>
-<h4>Keterkaitan</h4>
-<p>Penamaan komponen mendukung pembahasan asimetri pada Subbab C. Uraian mengenai implikasi, anteseden, dan konsekuen juga dapat dirujuk pada <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menyebut $q$ sebagai anteseden hanya karena $q$ muncul lebih dahulu dalam susunan kata. Dalam “$q$ jika $p$”, simbol yang berada di kiri tanda panah setelah diterjemahkan tetap $p$. Selain itu, jangan menyimpulkan bahwa anteseden benar hanya karena konsekuennya benar; implikasi tidak membalik arah penalaran tersebut.</p>
-</details>
-<details>
-<summary><h3>C. Asimetri arah pada implikasi material</h3></summary>
-<p><strong>Brief:</strong> Bandingkan implikasi dengan arah kebalikannya dan amati mengapa pertukaran anteseden serta konsekuen dapat mengubah nilai kebenaran.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat membedakan $p \to q$ dari $q \to p$, menguji keduanya menggunakan contoh dan tabel kebenaran, serta menghindari anggapan bahwa satu arah otomatis menjamin arah sebaliknya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi memiliki urutan: anteseden berada di kiri dan konsekuen di kanan.</li>
-<li>Kebalikan dari $p \to q$ adalah $q \to p$; kedua bentuk tidak ekuivalen pada semua penilaian.</li>
-<li>Jika $p$ benar dan $q$ salah, $p \to q$ salah, sementara $q \to p$ benar.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk implikasi $p \to q$, bentuk kebalikannya ialah $q \to p$. Kebalikan bukan sekadar cara baca lain, melainkan proposisi majemuk dengan anteceden dan konsekuen tertukar. Contoh: $p$: “bilangan bulat $n$ habis dibagi 4” dan $q$: “$n$ genap”. Pernyataan $p \to q$ benar untuk setiap bilangan bulat, tetapi $q \to p$ tidak selalu benar: $n=6$ genap, tetapi tidak habis dibagi 4. Dua arah dapat dirangkum oleh $p \leftrightarrow q$, yang benar tepat ketika $p$ dan $q$ memiliki nilai kebenaran sama.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguji apakah kebalikan mengikuti, cari kasus ketika anteseden kebalikan benar tetapi konsekuennya salah. Dalam contoh di atas, $n=6$ membuat $q$ benar dan $p$ salah, sehingga $q \to p$ salah. Jika kedua arah memang hendak dinyatakan, tulis $(p \to q) \land (q \to p)$ atau $p \leftrightarrow q$. Jangan mengganti $p \to q$ dengan biimplikasi tanpa alasan yang membenarkan kedua arah.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Misalkan $p$: “sebuah persegi adalah persegi panjang” dan $q$: “sebuah persegi mempunyai empat sudut siku-siku”. Untuk objek yang sama, kedua pernyataan saling terkait; namun contoh ini perlu dibaca dengan definisi geometri yang dipakai. Latihan: tetapkan $p$: “$n$ habis dibagi 6” dan $q$: “$n$ habis dibagi 3”, dengan $n$ bilangan bulat. Nyatakan arah $p \to q$ dan $q \to p$, lalu uji arah kedua dengan $n=3$. Tunjukkan nilai $p$ dan $q$ untuk kasus itu dan simpulkan apakah $q \to p$ selalu benar.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini membahas perbedaan nilai kebenaran antara implikasi dan kebalikannya. Istilah “kebalikan” di sini menunjuk pertukaran posisi, bukan negasi, kontraposisi, atau perubahan makna kata dalam bahasa sehari-hari.</p>
-<h4>Keterkaitan</h4>
-<p>Asimetri ini menjadi dasar untuk membaca kalimat “hanya jika” pada Subbab E dan membedakan implikasi dari biimplikasi pada bab berikutnya. Perlakuan formal atas implikasi dan ekuivalensi dapat dilihat pada <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan utama ialah menyimpulkan “jika $p$, maka $q$” dan “jika $q$, maka $p$” setara tanpa pengujian. Contoh bilangan genap yang tidak habis dibagi 4 membantah arah kebalikan. Jangan pula menyamakan kebalikan $q \to p$ dengan kontraposisi $\neg q \to \neg p$; keduanya berbeda bentuk, meskipun kontraposisi ekuivalen dengan implikasi asal.</p>
-</details>
-<details>
-<summary><h3>D. Membedakan implikasi material dan hubungan sebab-akibat</h3></summary>
-<p><strong>Brief:</strong> Pisahkan syarat kebenaran formal dari dugaan bahwa suatu peristiwa menimbulkan peristiwa lain.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan apa yang dinilai oleh implikasi material, mengenali batas informasi yang diberikan tanda $\to$, dan menghindari klaim kausal yang tidak didukung oleh kalimat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi material adalah operator proposisional dengan syarat kebenaran tertentu.</li>
-<li>Hubungan sebab-akibat menyatakan keterkaitan kausal yang memerlukan informasi tambahan.</li>
-<li>Jika anteseden salah, implikasi material benar menurut definisinya, tetapi ini tidak berarti ada peristiwa yang menyebabkan konsekuen.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Implikasi material $p \to q$ bernilai salah hanya ketika $p$ benar dan $q$ salah; pada tiga kombinasi nilai lainnya, implikasi bernilai benar. Definisi formal ini tidak memasukkan mekanisme penyebab, urutan waktu, atau korelasi. Sebagai contoh, “Jika 2 adalah bilangan ganjil, maka Jakarta berada di Indonesia” memiliki anteseden salah dan konsekuen benar. Implikasi materialnya benar menurut tabel, tetapi bagian-bagiannya tidak membentuk penjelasan kausal.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Ketika menemukan kalimat bersyarat, lakukan dua pemeriksaan terpisah. Pertama, tentukan bentuk proposisional dan nilai kebenaran $p \to q$ menurut tabel. Kedua, jika kalimat dimaksudkan sebagai klaim sebab-akibat, tanyakan bukti apa yang menghubungkan peristiwa $p$ dengan $q$, apakah ada faktor lain, dan apakah urutan waktunya sesuai. Hasil pemeriksaan formal tidak boleh dipakai sebagai bukti untuk pemeriksaan kausal. Pembahasan kondisional bahasa alami menunjukkan bahwa maknanya dapat melampaui analisis material; lihat <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Ambil $p$: “sensor mendeteksi suhu di atas 80°C” dan $q$: “sistem mengaktifkan alarm”. Kalimat $p \to q$ menyatakan bahwa setiap kali kondisi yang dirumuskan sebagai $p$ benar, $q$ juga benar dalam model tersebut. Untuk menyatakan bahwa sensor menyebabkan alarm aktif, diperlukan keterangan tentang rancangan sistem dan hubungan kerja sensor, bukan tanda panah saja. Latihan: tulis satu contoh implikasi dengan anteseden salah dan konsekuen benar. Nyatakan nilai implikasi menurut tabel, kemudian jelaskan dalam satu kalimat mengapa nilai itu tidak membuktikan hubungan sebab-akibat.</p>
-<h4>Batas Cakupan</h4>
-<p>Bab ini tidak membangun teori kausal, tidak menilai rancangan eksperimen, dan tidak memutuskan makna semua kalimat kondisional bahasa alami. Fokusnya ialah membatasi kesimpulan yang sah dari notasi proposisional $p \to q$.</p>
-<h4>Keterkaitan</h4>
-<p>Pembedaan ini membantu pembaca menerjemahkan pernyataan matematika tanpa menambahkan makna empiris. Konsep implikasi material dalam sistem formal juga dibahas oleh Huth dan Ryan (2004).</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menyimpulkan bahwa $p$ menyebabkan $q$ hanya karena ditulis $p \to q$. Jangan pula menganggap implikasi yang benar dengan anteseden salah sebagai laporan bahwa syarat tersebut pernah terjadi. Nilai formal tersebut mengikuti definisi operator; penilaian kausal memerlukan bukti dan kerangka analisis tersendiri.</p>
-</details>
-<details>
-<summary><h3>E. Translasi kalimat bersyarat ke notasi p → q</h3></summary>
-<p><strong>Brief:</strong> Latih penerjemahan kalimat bersyarat dengan memperhatikan penanda bahasa, cakupan negasi, dan arah syarat.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menetapkan proposisi sederhana, menerjemahkan beberapa bentuk kalimat bersyarat ke $p \to q$, serta mengenali ungkapan “hanya jika” yang sering tertukar arahnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kalimat “jika $p$, maka $q$” dan “$q$ jika $p$” sama-sama menyatakan $p \to q$.</li>
-<li>Kalimat “$p$ hanya jika $q$” juga menyatakan $p \to q$.</li>
-<li>“$p$ jika dan hanya jika $q$” menyatakan dua arah, yakni $p \leftrightarrow q$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Translasi adalah pemetaan kalimat ke simbol dengan mempertahankan hubungan logisnya. Misalkan $p$: “siswa menyerahkan formulir” dan $q$: “siswa dapat mengikuti seleksi”. “Siswa dapat mengikuti seleksi jika siswa menyerahkan formulir” berarti $p \to q$, bukan $q \to p$. Ungkapan “hanya jika” menandai syarat perlu: “$p$ hanya jika $q$” berarti apabila $p$ terjadi, $q$ harus terjadi. Sebaliknya, “$p$ jika $q$” berarti $q \to p$.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Tuliskan dahulu arti setiap huruf tanpa meringkasnya secara ambigu. Lingkari penanda kondisional: “jika”, “hanya jika”, atau “jika dan hanya jika”. Untuk “$p$ jika $q$”, letakkan $q$ sebagai anteseden; untuk “$p$ hanya jika $q$”, letakkan $p$ sebagai anteseden. Jika ada negasi, masukkan operator $\neg$ pada proposisi yang tepat, misalnya “jika tidak hujan, jalan tetap kering” menjadi $\neg p \to q$, dengan $p$: “hujan” dan $q$: “jalan tetap kering”.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Tetapkan $p$: “bilangan bulat $n$ habis dibagi 10” dan $q$: “digit terakhir $n$ adalah 0”. Kalimat “$n$ habis dibagi 10 hanya jika digit terakhirnya 0” diterjemahkan menjadi $p \to q$. Latihan: tetapkan $r$: “berkas dikirim sebelum pukul 17.00” dan $s$: “berkas diproses pada hari yang sama”. Terjemahkan “Berkas diproses pada hari yang sama jika berkas dikirim sebelum pukul 17.00” ke notasi. Lalu terjemahkan “Berkas dikirim sebelum pukul 17.00 hanya jika berkas diproses pada hari yang sama”. Keduanya menghasilkan $r \to s$; jelaskan penanda bahasa yang menentukan arah itu.</p>
-<h4>Batas Cakupan</h4>
-<p>Contoh translasi menganggap setiap bagian kalimat dapat diperlakukan sebagai proposisi. Kalimat yang memuat kuantor, waktu, modalitas, atau beberapa syarat sekaligus mungkin memerlukan logika yang lebih kaya daripada logika proposisional sederhana.</p>
-<h4>Keterkaitan</h4>
-<p>Kemampuan menerjemahkan kalimat adalah prasyarat untuk menguji arah implikasi pada Subbab F. Rujukan pengantar pembuktian dan pernyataan bersyarat tersedia dalam Velleman (2019).</p>
-<h4>Kesalahan umum</h4>
-<p>“Hanya jika” kerap diterjemahkan dengan arah terbalik. Gunakan parafrasa: “$p$ hanya jika $q$” berarti tidak mungkin $p$ benar sementara $q$ salah, sehingga bentuknya $p \to q$. Kesalahan lain ialah meniadakan seluruh kalimat tanpa memeriksa cakupan; $\neg(p \to q)$ ekuivalen dengan $p \land \neg q$, bukan sekadar $\neg p \to q$.</p>
-</details>
-<details>
-<summary><h3>F. Uji cepat identifikasi arah anteseden ke konsekuen</h3></summary>
-<p><strong>Brief:</strong> Terapkan pemeriksaan singkat untuk memastikan bahwa syarat ditempatkan sebagai anteseden dan pernyataan yang diikuti sebagai konsekuen.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat memakai uji arah pada kalimat baru, memeriksa notasi yang dibuat, dan memberikan alasan singkat atas pilihan anteseden serta konsekuen.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Uji dengan parafrasa “andaikan $p$ terjadi, pernyataan apa yang dijanjikan?”</li>
-<li>Bandingkan urutan simbol dengan penanda bahasa, bukan semata-mata urutan kata.</li>
-<li>Gunakan contoh tandingan untuk memeriksa apakah arah kebalikan dapat disimpulkan.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Uji arah adalah prosedur membaca yang memeriksa fungsi setiap proposisi dalam $p \to q$. Tanyakan: “Jika $p$ benar, apa yang diklaim harus benar?” Jawaban atas pertanyaan kedua menjadi $q$. Uji ini tidak menyatakan bahwa $p$ benar atau bahwa $q$ benar; uji ini hanya menetapkan susunan implikasi. Sebagai pemeriksaan tambahan, bentuk tabel menunjukkan bahwa satu-satunya keadaan yang membantah $p \to q$ ialah $p$ benar dan $q$ salah.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Gunakan empat langkah berikut. (1) Pecah kalimat menjadi dua proposisi bernama. (2) Parafrasakan dengan “jika ... maka ...”. (3) Letakkan bagian setelah “jika” sebagai anteseden di kiri $\to$, dan bagian setelah “maka” sebagai konsekuen di kanan. (4) Uji kebalikan dengan mencari contoh ketika konsekuen benar tetapi anteseden salah. Jika contoh itu ada, jangan menulis $p \leftrightarrow q$ tanpa syarat tambahan. Untuk kalimat “$q$ jika $p$”, parafrasa langkah kedua menjadi “jika $p$, maka $q$”.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Kalimat “Akun dapat masuk jika kata sandi benar” menetapkan $p$: “kata sandi benar” dan $q$: “akun dapat masuk”, sehingga ditulis $p \to q$. Uji cepatnya: jika kata sandi benar, apa yang dinyatakan? Akun dapat masuk. Latihan operasional: gunakan $a$: “suatu bilangan bulat habis dibagi 5” dan $b$: “digit terakhirnya 0 atau 5”. Terjemahkan “Digit terakhir bilangan itu 0 atau 5 jika bilangan itu habis dibagi 5”, tunjukkan arah panah, lalu uji kebalikannya dengan $n=15$. Catat nilai $a$ dan $b$ untuk menentukan apakah contoh tersebut membantah arah kebalikan.</p>
-<h4>Batas Cakupan</h4>
-<p>Uji ini merupakan alat identifikasi arah, bukan metode pembuktian teorema dan bukan pengganti analisis tata bahasa untuk kalimat kompleks. Jika sebuah kalimat ambigu, nyatakan tafsir yang dipilih sebelum menulis simbol.</p>
-<h4>Keterkaitan</h4>
-<p>Subbab ini merangkum struktur pada Subbab A, istilah pada Subbab B, dan kewaspadaan terhadap arah kebalikan pada Subbab C. Notasi $\to$ dan $\leftrightarrow$ harus tetap dibedakan karena implikasi menyatakan satu arah, sedangkan biimplikasi menyatakan kedua arah. Rujukan: Rosen (2019)..</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menentukan arah hanya dari posisi kalimat pertama atau dari urutan nama proposisi. Jangan menambahkan arah kedua karena contoh yang diuji kebetulan memenuhi keduanya. Untuk menyatakan $p \leftrightarrow q$, kedua implikasi harus benar; satu contoh yang mendukung $p \to q$ belum cukup untuk memastikan $q \to p$.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 2: Tabel kebenaran implikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan cara menentukan nilai kebenaran implikasi material melalui tabel, kasus sehari-hari, dan bentuk ekuivalennya. Pembahasan dibatasi pada logika proposisional klasik; makna kondisional dalam percakapan sehari-hari tidak selalu sama dengan nilai tabel tersebut.</p>
-<details>
-<summary><h3>A. Kondisi tunggal yang menyalahkan implikasi (B → S)</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menentukan kapan pernyataan bersyarat bernilai salah dengan memeriksa anteseden dan konsekuennya. Subbab ini menetapkan pola pemeriksaan yang dipakai pada tabel empat baris di subbab berikutnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Anteseden adalah bagian yang dinyatakan setelah “jika”; konsekuen adalah bagian setelah “maka”.</li>
-<li>Implikasi hanya salah saat syarat terpenuhi, tetapi hasil yang dijanjikan tidak terjadi.</li>
-<li>Tiga pasangan nilai lainnya menghasilkan implikasi benar dalam semantik material.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Misalkan $B$ adalah proposisi “saya mengirim berkas sebelum pukul 17.00” dan $S$ adalah proposisi “saya menerima tanda terima”. Implikasi $B \to S$ dibaca “jika $B$, maka $S$”. Dalam notasi proposisional, $B$ disebut anteseden dan $S$ disebut konsekuen. Nilai kebenaran proposisi ditulis benar (B) atau salah (S); simbol S untuk proposisi konsekuen pada judul tidak dengan sendirinya berarti nilai salah.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Aturan penentunya adalah $B \to S$ salah jika dan hanya jika $B$ benar serta $S$ salah. Untuk memeriksa sebuah kasus, tentukan dahulu nilai $B$, lalu nilai $S$, kemudian cocokkan pasangan itu dengan aturan tersebut. Jangan menyimpulkan bahwa implikasi salah hanya karena antesedennya salah atau karena konsekuennya salah: jika anteseden salah, implikasi material tetap benar, apa pun nilai konsekuennya. Aturan ini merupakan definisi tabel kebenaran, bukan klaim bahwa setiap janji sehari-hari terasa masuk akal saat syaratnya tidak terpenuhi. Rujuk pembahasan implikasi proposisional dalam <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Misalkan pernyataannya “Jika saya mengirim berkas sebelum pukul 17.00, saya menerima tanda terima.” Jika berkas dikirim sebelum pukul 17.00 tetapi tanda terima tidak diterima, pasangan nilainya B,S sehingga implikasi salah. Jika berkas tidak dikirim sebelum pukul 17.00, pasangan nilainya S,B atau S,S dan implikasi bernilai benar menurut definisi material, tanpa menyatakan apakah tanda terima itu lazim diterima. <strong>Latihan:</strong> Untuk $B$ = “lampu menyala” dan $S$ = “ruangan terang”, tentukan nilai $B \to S$ saat lampu menyala tetapi ruangan tidak terang. <strong>Kunci:</strong> salah, sebab pasangan nilainya B,S.</p>
-<h4>Batas Cakupan</h4>
-<p>Aturan di sini hanya menetapkan nilai kebenaran implikasi material dalam logika klasik. Bab ini tidak menilai hubungan sebab-akibat, kewajaran janji, atau apakah anteseden cukup masuk akal untuk diucapkan.</p>
-<h4>Keterkaitan</h4>
-<p>Pola satu-satunya pasangan yang salah menjadi dasar penyusunan empat baris pada subbab B. Setelah itu, pola yang sama akan digunakan untuk menguji janji dan rumus majemuk.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah menganggap implikasi salah setiap kali konsekuennya salah. Padahal, saat anteseden juga salah, nilai implikasinya benar. Kesalahan lain ialah membaca tanda panah sebagai hubungan sebab-akibat; simbol $B \to S$ hanya menyatakan hubungan nilai kebenaran menurut definisi yang sedang digunakan.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan konstruksi tabel kebenaran 4 baris untuk $p \to q$, membedah satu-satunya baris bernilai Salah (B $\to$ S = S), membuktikan ekuivalensi material $p \to q \equiv \neg p \lor q$, serta melatih penyusunan tabel dengan kolom bantu negasi.</p>
+  <details>
+  <summary><h3>A. Tabel kebenaran 4 baris baku untuk $p \to q$</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun urutan standar BB–BS–SB–SS untuk implikasi material.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengisi dan menghafal keempat nilai kebenaran $p \to q$ dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Baris 1 (BB): B $\to$ B = B.</li>
+    <li>Baris 2 (BS): B $\to$ S = S (satu-satunya baris Salah).</li>
+    <li>Baris 3 (SB): S $\to$ B = B.</li>
+    <li>Baris 4 (SS): S $\to$ S = B.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Implikasi $p \to q$ bernilai S <strong>jika dan hanya jika</strong> anteseden $p$ bernilai B dan konsekuen $q$ bernilai S secara bersamaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan ingat cepat: hanya janji yang syaratnya terpenuhi namun akibatnya diingkari (B $\to$ S) yang bernilai Salah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Janji guru: 'Jika kamu juara 1, maka kamu dapat piala'. Jika Andi juara 1 (B) tapi tidak diberi piala (S), guru melanggar janji ($B \to S = S$). Latihan: Tentukan nilai kebenaran 'Jika $2+2=4$, maka $3$ adalah bilangan genap'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan mendalam mengapa baris SB dan SS bernilai B dikhususkan pada Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi acuan pembuktian seluruh tabel di Bab 4, 5, 10, dan 16. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1, Table 5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi baris SB dan SS sebagai S karena terbawa intuisi sebab-akibat biasa.</p>
+  </details>
+  <details>
+  <summary><h3>B. Analogi janji dan kondisi pelanggaran tunggal (B $\to$ S)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan contoh kontrak kehidupan nyata untuk menguji setiap baris tabel implikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menjelaskan alasan logis setiap baris tabel kebenaran implikasi tanpa sekadar menghafal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skenario janji: 'Jika hujan, saya membawa payung'.</li>
+    <li>Kapan pembuat janji terbukti berbohong? Hanya saat hujan tapi tidak membawa payung.</li>
+    <li>Ketiga keadaan lain tidak melanggar janji sehingga tetap dianggap Benar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kondisi pemalsu (<em>falsifying case</em>) implikasi $p \to q$ bersifat tunggal, yaitu pasangan $(p, q) = (\text{B}, \text{S})$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji setiap kasus nyata dengan pertanyaan: 'Apakah janji tersebut resmi dilanggar?' Jika ya $\to$ S; jika tidak $\to$ B.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika saldo mencukupi, transaksi berhasil'. Saldo cukup (B) tetapi transaksi gagal (S) berarti sistem rusak (S). Saldo kurang (S) dan transaksi gagal (S) berarti sistem bekerja wajar (B). Latihan: Tentukan pada kondisi manakah aturan 'Jika baterai $< 10\%$, layar meredup' terbukti rusak!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup janji bersyarat dua arah (dibahas pada Bab 6).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat intuisi sebelum membedah negasi implikasi di Bab 10. (Sumber: University of Portland, Section 1.2, Example 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai aturan 'Jika baterai $< 10\%$, layar meredup' rusak ketika baterai $80\%$ dan layar kebetulan meredup karena pengguna menekannya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Ekuivalensi material: $p \to q \equiv \neg p \lor q$</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan operator baru $\to$ dengan operator dasar Buku 03 ($\neg$ dan $\lor$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan lewat tabel 4 baris bahwa $p \to q$ identik dengan $\neg p \lor q$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghitung kolom bantu $\neg p$ = (S, S, B, B).</li>
+    <li>Menghitung kolom $\neg p \lor q$ = (B, S, B, B).</li>
+    <li>Mencocokkan baris demi baris dengan kolom $p \to q$ = (B, S, B, B).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Implikasi material dapat selalu ditulis ulang tanpa panah menggunakan disjungsi: $p \to q \equiv \neg p \lor q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rumus konversi cepat: negasikan bagian kiri panah, ganti $\to$ menjadi $\lor$, dan biarkan bagian kanan tetap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kalimat 'Jika tidak ada tiket, kamu dilarang masuk' ($\neg t \to \neg m$) dapat diubah menjadi $\neg(\neg t) \lor \neg m \equiv t \lor \neg m$ ('Kamu punya tiket atau dilarang masuk'). Latihan: Ubah ekspresi $p \to \neg q$ menjadi bentuk disjungsi tanpa panah!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan keluarga ekuivalensi lengkap berada di Buku 06.</p>
+  <h4>Keterkaitan</h4>
+  <p>menentukan menurunkan hukum negasi implikasi di Bab 10. (Sumber: Stanford Encyclopedia of Philosophy, Propositional Logic, Sec. 2.1.4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik tanda bagian kiri sehingga menulis $p \to q \equiv p \lor q$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Tabel kebenaran untuk implikasi bernegasi: $\neg p \to q$ dan $p \to \neg q$</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel 4 baris ketika salah satu sisi panah memuat negasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan baris tunggal bernilai S pada keempat variasi kombinasi negasi implikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel $\neg p \to q$: salah hanya saat $\neg p$=B ($p$=S) dan $q$=S (baris 4: SS).</li>
+    <li>Tabel $p \to \neg q$: salah hanya saat $p$=B dan $\neg q$=S ($q$=B, baris 1: BB).</li>
+    <li>Tabel $\neg p \to \neg q$: salah hanya saat $p$=S dan $q$=B (baris 3: SB).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk mencari baris Salah tunggal dari implikasi bernegasi mana pun, cukup cari kondisi yang membuat <strong>kiri = B</strong> dan <strong>kanan = S</strong>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat kolom bantu untuk sisi kiri dan kanan yang bernegasi, lalu isi S hanya saat `(kiri=B, kanan=S)`.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada $\neg p \to \neg q$: baris 1 (BB): S$\to$S=B; baris 2 (BS): S$\to$B=B; baris 3 (SB): B$\to$S=S; baris 4 (SS): B$\to$B=B. Latihan: Tentukan satu-satunya baris bernilai S pada tabel $p \to \neg q$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan formal $\neg p \to \neg q$ sebagai invers dibahas di Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih kecepatan sebelum masuk tabel gabungan Bab 16. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah melihat kolom $q$ asli alih-alih kolom bantu $\neg q$ saat mencari kasus B $\to$ S.</p>
+  </details>
+  <details>
+  <summary><h3>E. Tabel kebenaran implikasi dengan operan majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi implikasi yang anteseden atau konsekuennya berupa konjungsi/disjungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tabel 4–8 baris untuk bentuk seperti $(p \land q) \to r$ atau $p \to (q \lor r)$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi $(p \land q) \to r$: salah hanya saat $p$=B, $q$=B, $r$=S.</li>
+    <li>Evaluasi $p \to (q \lor r)$: salah hanya saat $p$=B, $q$=S, $r$=S.</li>
+    <li>Pentingnya menyusun kolom bantu sebelum kolom panah akhir.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $(p \land q) \to r$, syarat majemuk di sisi kiri harus seluruhnya B sementara $r$ bernilai S untuk menghasilkan S.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan kolom `(p ∧ q)` atau `(q ∨ r)` lebih dulu, lalu terapkan aturan B $\to$ S = S.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tabel 8 baris $(p \land q) \to r$, terdapat 7 baris B dan hanya 1 baris S, yakni baris ke-2 ($p$=B, $q$=B, $r$=S). Latihan: Berapa baris bernilai S pada tabel 8 baris $p \to (q \lor r)$, dan baris manakah itu?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Latihan komprehensif tabel campuran disediakan pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan analisis syarat gabungan di Bab 12 dan Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $(p \land q) \to r$ bernilai S jika hanya $p$ yang B dan $r$ yang S (padahal $p \land q$ masih S, sehingga hasil S $\to$ S = B).</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Konstruksi tabel kebenaran empat baris p → q</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menyusun dan membaca tabel kebenaran lengkap untuk implikasi dua proposisi. Tabel ini memastikan bahwa setiap kemungkinan pasangan nilai $p$ dan $q$ telah diperiksa tepat satu kali.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dua proposisi memiliki empat pasangan nilai yang mungkin.</li>
-<li>Urutan baris harus konsisten agar kolom hasil mudah diperiksa.</li>
-<li>Kolom $p \to q$ ditentukan dari pasangan nilai pada kolom $p$ dan $q$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Huruf $p$ dan $q$ mewakili proposisi yang masing-masing dapat bernilai B atau S. Tabel kebenaran mencantumkan seluruh kemungkinan penetapan nilai tersebut dan nilai rumus yang dihasilkan. Untuk menghindari tertukar, B berarti benar dan S berarti salah; keduanya bukan nama variabel. Tabel menggunakan semantik implikasi material yang didefinisikan pada subbab A.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk membangun tabel, tulis empat pasangan $(p,q)$: (B,B), (B,S), (S,B), dan (S,S). Isikan kolom hasil dengan menerapkan aturan bahwa $p \to q$ salah hanya pada pasangan (B,S). Tabel lengkapnya adalah:</p>
-<table>
-<thead><tr><th>$p$</th><th>$q$</th><th>$p \to q$</th></tr></thead>
-<tbody>
-<tr><td>B</td><td>B</td><td>B</td></tr>
-<tr><td>B</td><td>S</td><td>S</td></tr>
-<tr><td>S</td><td>B</td><td>B</td></tr>
-<tr><td>S</td><td>S</td><td>B</td></tr>
-</tbody>
-</table>
-<p>Kolom $p$ dapat ditulis B, B, S, S, sedangkan kolom $q$ ditulis B, S, B, S. Pola itu mencakup seluruh kombinasi tanpa pengulangan. Penyajian tabel proposisional dan evaluasi rumus dapat dibandingkan dengan pembahasan dalam <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a> dan Rosen (2019).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Jika $p$ berarti “bilangan bulat $n$ habis dibagi 4” dan $q$ berarti “$n$ genap”, untuk $n=12$ kedua proposisi benar sehingga baris yang dipakai adalah B,B dan implikasi benar. Tabel itu menilai bentuk $p \to q$ pada satu penetapan nilai; ia belum membuktikan bahwa implikasi tersebut benar untuk semua bilangan bulat. <strong>Latihan:</strong> Salin tabel dan lingkari baris yang membuat $p \to q$ salah. <strong>Kunci:</strong> baris $p=$B, $q=$S saja. <strong>Latihan lanjutan:</strong> Jika $p=$S dan $q=$B, tentukan hasilnya dan sebutkan alasannya. <strong>Kunci:</strong> B, karena anteseden salah.</p>
-<h4>Batas Cakupan</h4>
-<p>Tabel ini memuat tepat dua proposisi sederhana dan satu operator implikasi. Tabel untuk rumus yang memiliki lebih banyak variabel memerlukan lebih banyak baris; cara mengevaluasi kolom rumus majemuk dibahas pada subbab E.</p>
-<h4>Keterkaitan</h4>
-<p>Empat baris menjadi rujukan untuk memeriksa kalimat bersyarat pada subbab C. Baris hasilnya juga dapat dibandingkan dengan tabel bentuk ekuivalen $ \neg p \lor q $ pada subbab D.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menghilangkan baris S,S hanya karena syarat tidak terjadi; baris itu tetap bagian dari tabel lengkap. Jangan pula menyalin nilai $q$ langsung menjadi nilai implikasi: saat $p=$S dan $q=$S, nilai $p \to q$ tetap B.</p>
-</details>
-<details>
-<summary><h3>C. Verifikasi kasus janji dan pelanggaran syarat</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Menguji kalimat bersyarat dengan memisahkan terpenuhi atau tidaknya syarat dari terlaksana atau tidaknya konsekuen. Pemeriksaan ini membantu menghindari penilaian berdasarkan kesan tentang janji semata.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Ubah kalimat menjadi anteseden $p$ dan konsekuen $q$ tanpa mengubah maknanya.</li>
-<li>Catat fakta kasus sebagai pasangan nilai $p,q$.</li>
-<li>Identifikasi pelanggaran implikasi sebagai keadaan $p$ benar dan $q$ salah.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Dalam contoh “Jika formulir diajukan sebelum tenggat, permohonan diproses pada hari yang sama”, tetapkan $p$ = “formulir diajukan sebelum tenggat” dan $q$ = “permohonan diproses pada hari yang sama”. Kalimat itu dimodelkan sebagai $p \to q$. Pelanggaran menurut tabel terjadi jika pemohon memenuhi syarat, tetapi permohonan tidak diproses pada hari yang sama. Jika syarat tidak dipenuhi, model material tidak menyatakan bahwa konsekuen pasti terjadi maupun pasti tidak terjadi.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Verifikasi sebuah kasus melalui empat langkah: tulis proposisi syarat dan hasil; tentukan fakta yang membuat masing-masing bernilai B atau S; bentuk pasangan nilai; lalu cocokkan dengan tabel $p \to q$. Kasus B,B memenuhi implikasi; B,S merupakan satu-satunya pelanggaran; S,B dan S,S tetap menghasilkan B dalam penilaian material. Prosedur ini tidak membuktikan bahwa kebijakan tersebut adil, realistis, atau telah dijalankan dengan benar. Perbedaan antara kondisional formal dan pembacaan kondisional dalam bahasa alami juga menjadi perhatian dalam <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Aturan layanan berbunyi, “Jika pelanggan menunjukkan kartu anggota, pelanggan mendapat potongan 10%.” Rani menunjukkan kartu dan tidak mendapat potongan; $p=$B dan $q=$S, sehingga implikasi bernilai S. Dito tidak menunjukkan kartu dan tidak mendapat potongan; $p=$S dan $q=$S, sehingga implikasi bernilai B dalam tabel material. Penilaian kedua tidak membuktikan bahwa layanan mematuhi maksud aturan dalam segala situasi; ia hanya menerapkan definisi logis. <strong>Latihan:</strong> Untuk aturan “Jika suhu turun di bawah 0°C, alarm aktif”, tentukan hasil saat suhu turun di bawah 0°C dan alarm tidak aktif. <strong>Kunci:</strong> salah, pasangan B,S.</p>
-<h4>Batas Cakupan</h4>
-<p>Contoh janji dipakai untuk memetakan struktur kalimat, bukan untuk memberikan nasihat hukum atau menetapkan tanggung jawab. Kalimat bersyarat yang memuat pengecualian, waktu, atau beberapa syarat perlu diterjemahkan lebih cermat sebelum diuji dengan tabel dua proposisi.</p>
-<h4>Keterkaitan</h4>
-<p>Kasus janji menghubungkan aturan abstrak subbab A dengan tabel lengkap subbab B. Setelah pasangan nilai dikenali, subbab D memberi cara lain untuk memverifikasi hasil yang sama.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menyamakan “syarat tidak dipenuhi” dengan “janji dilanggar”. Pelanggaran pada bentuk $p \to q$ mensyaratkan $p$ benar dan $q$ salah. Jangan pula menyimpulkan bahwa implikasi material menyatakan hubungan sebab-akibat hanya karena kalimatnya memakai kata “jika”.</p>
-</details>
-<details>
-<summary><h3>D. Ekuivalensi implikasi sebagai ¬p ∨ q</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Membuktikan bahwa implikasi $p \to q$ memiliki nilai kebenaran yang sama dengan disjungsi $\neg p \lor q$. Ekuivalensi ini menyediakan cara alternatif untuk menghitung dan memeriksa nilai implikasi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Negasi $\neg p$ bernilai benar ketika $p$ salah.</li>
-<li>Disjungsi $\neg p \lor q$ bernilai salah hanya jika kedua bagiannya salah.</li>
-<li>Kedua rumus dibandingkan pada seluruh empat pasangan nilai $p,q$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Rumus $p \to q$ ekuivalen secara logis dengan $\neg p \lor q$, ditulis $p \to q \equiv \neg p \lor q$. Disjungsi $\lor$ bernilai benar jika setidaknya salah satu komponennya benar. Negasi $\neg p$ membalik nilai $p$. Karena itu, ketika $p$ salah, $\neg p$ benar dan disjungsi benar; ketika $p$ benar, nilai disjungsi mengikuti nilai $q$.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa ekuivalensi, buat kolom $p$, $q$, $p \to q$, $\neg p$, dan $\neg p \lor q$. Pada baris B,B, kolom hasil kedua rumus bernilai B; pada B,S, keduanya S; pada S,B, keduanya B; dan pada S,S, keduanya B. Kolom $p \to q$ dan $\neg p \lor q$ sama di setiap baris, maka keduanya ekuivalen. Cara hitung langsungnya: negasikan anteseden, lalu lakukan disjungsi dengan konsekuen. Prinsip ini dibahas dalam sumber logika matematika seperti Rosen (2019) dan <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Ambil $p=$ “7 adalah bilangan genap” dan $q=$ “7 lebih besar dari 3”. Nilainya S dan B. Bentuk implikasi $p \to q$ bernilai B; bentuk $\neg p \lor q$ juga bernilai B karena $\neg p$ benar. <strong>Latihan:</strong> Tentukan nilai $\neg p \lor q$ saat $p=$B dan $q=$S, lalu bandingkan dengan $p \to q$. <strong>Kunci:</strong> $\neg p$ bernilai S; S $\lor$ S bernilai S, sama dengan $p \to q$. <strong>Latihan lanjutan:</strong> Sebutkan baris yang membuat kedua rumus salah. <strong>Kunci:</strong> $p=$B dan $q=$S.</p>
-<h4>Batas Cakupan</h4>
-<p>Ekuivalensi berlaku untuk implikasi material dan operator proposisional klasik yang digunakan di sini. Kesamaan ini tidak menyatakan bahwa pembacaan percakapan sehari-hari atas “jika” selalu dapat diganti begitu saja dengan “atau tidak”.</p>
-<h4>Keterkaitan</h4>
-<p>Subbab ini memberi metode verifikasi kedua setelah aturan satu baris salah dan tabel empat baris. Bentuk $\neg p \lor q$ juga berguna saat implikasi menjadi bagian dari rumus majemuk yang diperiksa pada subbab E.</p>
-<h4>Kesalahan umum</h4>
-<p>Hati-hati menempatkan negasi: bentuk yang benar adalah $\neg p \lor q$, bukan $p \lor \neg q$. Ingat pula bahwa disjungsi inklusif bernilai benar jika kedua bagian sama-sama benar; simbol $\lor$ tidak berarti “salah satu saja, tetapi bukan keduanya”.</p>
-</details>
-<details>
-<summary><h3>E. Pemeriksaan konsistensi nilai kebenaran pada rumus majemuk</h3></summary>
-<p><strong>Brief:</strong></p>
-<h4>Tujuan</h4>
-<p>Mengevaluasi rumus yang memuat implikasi bersama operator lain secara tertib dan menguji konsistensi hasil dengan bentuk ekuivalennya. Fokusnya adalah pengisian kolom demi kolom, bukan penilaian validitas argumen yang lebih luas.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Hitung jumlah baris berdasarkan banyaknya proposisi sederhana.</li>
-<li>Isi kolom dasar untuk setiap variabel sebelum kolom rumus majemuk.</li>
-<li>Kerjakan subrumus sesuai tanda kurung dan definisi operator.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Rumus majemuk dibentuk dengan menggabungkan proposisi dan operator seperti $\neg$, $\land$, $\lor$, serta $\to$. Untuk dua variabel $p$ dan $q$, tabel memiliki $2^2=4$ baris. Sebuah rumus konsisten secara perhitungan apabila setiap kolom antara mengikuti nilai kolom sebelumnya dan definisi operatornya. Pemeriksaan ini mendeteksi kekeliruan evaluasi; istilah tersebut di sini tidak berarti bahwa rumus pasti benar pada semua baris.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Contoh yang diperiksa ialah $(p \to q) \land p$. Buat empat baris untuk $p,q$, hitung $p \to q$, kemudian gabungkan hasilnya dengan $p$ menggunakan $\land$. Secara terpisah, hitung juga $(\neg p \lor q) \land p$. Karena $p \to q \equiv \neg p \lor q$, dua kolom akhir harus sama untuk setiap baris. Hasilnya: B,B menghasilkan B; B,S menghasilkan S; S,B menghasilkan S; S,S menghasilkan S. Untuk rumus dengan lebih banyak variabel, jumlah baris adalah $2^n$ bagi $n$ proposisi sederhana. Praktik evaluasi bertahap ini sejalan dengan pembahasan logika proposisional dalam Huth dan Ryan (2004).</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Pada baris $p=$B, $q=$B, implikasi $p \to q$ bernilai B; karena $p$ juga B, konjungsi $(p \to q) \land p$ bernilai B. Pada baris $p=$B, $q=$S, implikasi bernilai S sehingga konjungsinya S. <strong>Latihan:</strong> Lengkapi nilai $(p \to q) \land p$ untuk $p=$S, $q=$B dan bandingkan dengan $(\neg p \lor q) \land p$. <strong>Kunci:</strong> keduanya S; implikasi bernilai B, tetapi konjungsi dengan $p=$S bernilai S. <strong>Latihan lanjutan:</strong> Untuk $p=$S, $q=$S, tentukan nilai $\neg p \lor q$. <strong>Kunci:</strong> B, sebab $\neg p$ bernilai B.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini hanya menggunakan tabel proposisional klasik dengan operator yang telah disebutkan. Pembuktian argumen, kuantor, dan logika dengan lebih dari dua nilai kebenaran berada di luar cakupan bab ini.</p>
-<h4>Keterkaitan</h4>
-<p>Pengisian kolom menggabungkan aturan implikasi subbab A, konstruksi tabel subbab B, dan ekuivalensi subbab D. Pemeriksaan kasus seperti pada subbab C dapat menjadi sumber nilai untuk baris tertentu sebelum seluruh tabel disusun.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menghitung konjungsi sebelum nilai subrumus implikasi tersedia. Kesalahan lain ialah mengabaikan tanda kurung atau mengganti $\land$ dengan $\lor$ tanpa dasar. Jika dua bentuk ekuivalen menghasilkan kolom akhir berbeda, periksa kembali nilai negasi, urutan operasi, dan baris yang sedang dihitung.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 3: Implikasi dengan anteseden salah</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas nilai kebenaran implikasi material ketika antesedennya salah, baik melalui tabel kebenaran maupun penerapannya dalam pembuktian. Pembahasan dibatasi pada logika klasik proposisional; penafsiran janji dan kalimat bersyarat dalam percakapan sehari-hari dapat berbeda.</p>
+<p><strong>Catatan:</strong> Bab ini membedah secara khusus fenomena yang paling sering membingungkan pemula: mengapa $p \to q$ selalu bernilai Benar apabila anteseden $p$ bernilai Salah (<em>vacuously true</em> / benar secara hampa), baik saat $q$ Benar maupun $q$ Salah.</p>
+  <details>
+  <summary><h3>A. Pengertian benar secara hampa (vacuously true)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsep kebenaran hampa saat syarat pemicu tidak pernah terjadi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami makna logis mengapa S $\to$ B dan S $\to$ S keduanya bernilai B.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi *vacuously true*: implikasi benar semata-mata karena antesedennya Salah.</li>
+    <li>Aturan tersebut tidak pernah terpicu, sehingga tidak pernah dilanggar.</li>
+    <li>Contoh kalimat klasik matematika yang tidak memiliki contoh penyangkal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suatu implikasi $p \to q$ dikatakan <em>benar secara hampa</em> (<em>vacuously true</em>) apabila $p$ bernilai S, sehingga nilai kebenaran $q$ tidak lagi memengaruhi hasil akhir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika diketahui $p = \text{S}$, langsung simpulkan $p \to q = \text{B}$ tanpa perlu memeriksa apakah $q$ bernilai B atau S.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika suatu bilangan prima lebih besar dari $2$ bersifat genap, maka $1 = 0$'. Karena tidak ada bilangan prima $> 2$ yang genap ($p$=S), kalimat bersyarat ini bernilai B secara hampa! Latihan: Tentukan nilai kebenaran 'Jika $1+1=5$, maka bulan terbuat dari besi'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada logika proposisional klasik; tidak membahas logika relevansi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendasari alasan mengapa himpunan kosong adalah himpunan bagian dari semua himpunan (Buku 23). (Sumber: University of Portland, Section 1.2, Remark 1.5).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai kalimat 'Jika $1+1=5$, maka $2+2=9$' sebagai Salah hanya karena kedua klausa tunggalnya sama-sama Salah.</p>
+  </details>
+  <details>
+  <summary><h3>B. Mengapa teorema matematika tetap benar untuk kasus yang tak memenuhi hipotesis</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan fungsi penting aturan S $\to$ B = B dan S $\to$ S = B pada generalisasi teorema.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami bahwa bila S $\to$ q bernilai S, seluruh teorema matematika umum akan runtuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh teorema: 'Jika $n$ adalah kuadrat sempurna, maka $n$ bukan bilangan prima'.</li>
+    <li>Uji $n = 3$ (SS): bukan kuadrat sempurna, dan memang prima (S $\to$ S = B).</li>
+    <li>Uji $n = 6$ (SB): bukan kuadrat sempurna, dan bukan prima (S $\to$ B = B).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pernyataan bersyarat umum harus bernilai B untuk seluruh nilai substitusi variabel, termasuk nilai yang gagal memenuhi hipotesis awalnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusikan beberapa angka acak ke hipotesis dan kesimpulan; selama tidak ada angka yang menghasilkan `(B → S)`, pernyataan tetap sah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Teorema 'Jika $x > 5$, maka $x^2 > 25$' harus benar untuk semua $x$. Saat $x = -6$, $p$ ('$-6 > 5$') = S dan $q$ ('$36 > 25$') = B (S $\to$ B = B). Saat $x = 2$, keduanya S (S $\to$ S = B). Latihan: Uji teorema tersebut untuk $x = 5$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kuantor universal formal ($\forall x$) yang mengikat contoh ini dibahas di rumpun 02.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan implikasi material dengan pemakaiannya di Bab 9. (Sumber: University of Portland, Section 1.2, Example 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka nilai $x = -6$ adalah contoh penyangkal bagi pernyataan 'Jika $x > 5$, maka $x^2 > 25$'.</p>
+  </details>
+  <details>
+  <summary><h3>C. Uji pelanggaran janji dan aturan hukum</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan konsep benar hampa dengan kepatuhan aturan di sekolah atau perusahaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan aturan yang dipatuhi secara aktif dari aturan yang tidak terlanggar karena syaratnya tak terjadi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan sekolah: 'Jika terlambat $> 15$ menit, siswa melapor ke guru piket'.</li>
+    <li>Siswa datang tepat waktu ($p$=S) dan tidak melapor ($q$=S): patuh (B).</li>
+    <li>Siswa datang tepat waktu ($p$=S) tetapi tetap melapor untuk urusan lain ($q$=B): tidak melanggar aturan (B).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam hukum dan administrasi, aturan bersyarat $p \to q$ dipatuhi selama tidak ditemukan kasus $(p=\text{B}, q=\text{S})$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membuktikan seseorang melanggar aturan, wajib dibuktikan dua hal sekaligus: syarat pemicu terpenuhi ($p$=B) DAN kewajiban diabaikan ($q$=S).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pengumuman: 'Jika nilai di bawah $60$, wajib ikut remedial'. Siswa bernilai $85$ ($p$=S) yang iseng tetap ikut latihan remedial ($q$=B) tidak melanggar aturan (S $\to$ B = B). Latihan: Mengapa panitia tidak dapat menghukum siswa yang bernilai $75$ dan tidak ikut remedial?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas implikasi moral atau keadilan di luar struktur logika aturan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai langsung dalam kajian kasus jaminan produk di Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuduh seseorang 'melanggar aturan' pada kasus S $\to$ B padahal kewajibannya memang tidak melarang $q$ terjadi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghindari salah paham antara implikasi material dan sebab-akibat</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa logika klasik membolehkan anteseden dan konsekuen yang tidak berkaitan makna.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami perbedaan implikasi material (fungsi-kebenaran) dari kausalitas ilmiah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Implikasi material hanya menilai kombinasi B/S tanpa menuntut hubungan sebab-akibat fisik.</li>
+    <li>Contoh absurd tapi sah secara klasik: 'Jika $2$ ganjil, maka ibu kota Indonesia di Bulan' (S $\to$ S = B).</li>
+    <li>Mengapa pembatasan ini justru membuat matematika eksak dan mudah diautomasi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Implikasi material ($p \to q$) bersifat <em>truth-functional</em>: nilai kebenarannya tidak bergantung pada keterkaitan topik antara $p$ dan $q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat mengerjakan soal logika formal, abaikan apakah kedua kalimat berhubungan di dunia nyata; fokus murni pada nilai B/S masing-masing.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pernyataan 'Jika Jakarta di Kalimantan, maka $3 + 4 = 7$' bernilai B karena $p$=S dan $q$=B (S $\to$ B = B), meski tidak ada hubungan geografis dengan aritmetika. Latihan: Tentukan nilai kebenaran 'Jika $5$ genap, maka air membeku pada $0^\circ\text{C}$'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Logika kausal dan modal berada jauh di luar cakupan buku pengantar ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan kembali sifat *truth-functionality* dari Buku 03 Bab 1.E. (Sumber: Stanford Encyclopedia of Philosophy, Propositional Logic, Sec. 2.1.4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari 'alasan ilmiah' di balik pernyataan bersyarat absurd lalu menjawab S.</p>
+  </details>
+  <details>
+  <summary><h3>E. Contoh pernyataan bersyarat yang selalu benar pada program komputer</h3></summary>
+  <p><strong>Catatan:</strong> Melihat penerapan nyata aturan S $\to$ q = B pada kode penjaga (*guard condition*).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali mengapa blok `if false:` dalam kode selalu lolos tanpa pernah memicu kesalahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola `if (penyebut != 0) then hitung`: saat penyebut = 0, aturan tidak terpicu sehingga aman.</li>
+    <li>Jaminan spesifikasi *precondition → postcondition*: bila prasyarat salah, spesifikasi tidak mengikat.</li>
+    <li>Penggunaan contoh sederhana tanpa kode rumit.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam spesifikasi perangkat lunak, kontrak `precondition → postcondition` dianggap terpenuhi secara hampa apabila masukan melanggar prasyarat awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa terlebih dahulu apakah prasyarat bernilai S; jika S, sistem bebas tidak menjalankan akibat yang dijanjikan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Spesifikasi fungsi: 'Jika masukan $n \ge 0$, maka keluaran adalah akar kuadrat real'. Jika pengguna memasukkan $n = -4$ ($p$=S), fungsi mengembalikan pesan error tanpa dianggap melanggar kontrak. Latihan: Beri satu contoh syarat `if` lain yang aman secara hampa saat kondisi awalnya Salah!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemrograman lanjutan atau verifikasi formal perangkat lunak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani teori logika murni dengan praktik komputasi dasar. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuntut sebuah fungsi mematuhi janji keluaran bahkan ketika masukan sudah melanggar prasyarat.</p>
+  </details>
+</details>
+
 <details>
-<summary><h3>A. Prinsip kebenaran hampa (vacuous truth)</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menetapkan aturan nilai kebenaran implikasi material dan menjelaskan mengapa implikasi beranteseden salah dinilai benar.</p>
-<h4>Tujuan</h4>
-<p>Setelah mempelajari bagian ini, pembaca dapat menentukan nilai $p \to q$ saat $p$ salah, membedakannya dari nilai $q$, serta menerangkan arti “benar secara hampa” tanpa menganggap bahwa anteseden yang salah membuat konsekuen ikut benar.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi material hanya salah pada satu baris tabel kebenaran: anteseden benar dan konsekuen salah.</li>
-<li>Jika anteseden salah, implikasi bernilai benar, terlepas dari nilai konsekuennya.</li>
-<li>Kebenaran hampa merupakan penilaian terhadap keseluruhan pernyataan bersyarat, bukan pernyataan bahwa konsekuennya telah terjadi.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Dalam logika proposisional klasik, $p \to q$ dibaca “jika $p$, maka $q$”. Nilai kebenaran implikasi ditentukan oleh pasangan nilai $p$ dan $q$: $p \to q$ salah tepat ketika $p$ benar dan $q$ salah. Oleh sebab itu, untuk $p$ salah, baik saat $q$ benar maupun saat $q$ salah, $p \to q$ bernilai benar. Istilah <em>kebenaran hampa</em> menamai hasil penilaian ini ketika tidak ada keadaan yang memenuhi anteseden.</p>
-<p>Tabel ringkasnya: jika $p$ benar dan $q$ benar, implikasi benar; jika $p$ benar dan $q$ salah, implikasi salah; jika $p$ salah dan $q$ benar, implikasi benar; jika $p$ salah dan $q$ salah, implikasi juga benar. Hubungan ekuivalennya adalah $p \to q \equiv \neg p \lor q$. Tabel dan ekuivalensi ini dibahas dalam <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguji implikasi, tentukan nilai anteseden terlebih dahulu. Jika anteseden salah, tandai $p \to q$ benar dan berhenti; nilai konsekuen tidak mengubah hasil. Jika anteseden benar, periksa konsekuen: hasilnya sama dengan nilai $q$. Prosedur ini menghindari kekeliruan mencampuradukkan “implikasi benar” dengan “konsekuen benar”.</p>
-<p>Contoh evaluasi: tetapkan $p$ sebagai “8 adalah bilangan ganjil” dan $q$ sebagai “8 lebih besar dari 2”. Karena $p$ salah dan $q$ benar, $p \to q$ bernilai benar. Jika $q$ diganti dengan “8 kurang dari 0”, anteseden tetap salah dan implikasi tetap bernilai benar; hal itu tidak menjadikan kalimat “8 kurang dari 0” benar.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh operasional: dalam suatu penilaian, $p$ salah dan $q$ salah. Maka $\neg p$ benar, sehingga $\neg p \lor q$ benar dan, berdasarkan ekuivalensi, $p \to q$ benar. Latihan: untuk $p$ = “15 habis dibagi 4” dan $q$ = “15 lebih kecil dari 10”, tentukan nilai $p$, $q$, dan $p \to q$. Ulangi dengan $q$ = “15 bilangan ganjil”. Tuliskan alasan singkat yang menyebutkan apakah nilai $q$ memengaruhi hasil.</p>
-<h4>Batas Cakupan</h4>
-<p>Aturan ini berlaku bagi implikasi material dalam logika klasik. Aturan tersebut tidak dengan sendirinya menjelaskan hubungan sebab-akibat, niat pembicara, janji, atau hubungan relevansi antara dua kejadian.</p>
-<h4>Keterkaitan</h4>
-<p>Aturan kebenaran hampa dipakai saat membuktikan pernyataan “jika ... maka ...”, khususnya pada domain atau kasus yang tidak memenuhi anteseden. Ekuivalensi $p \to q \equiv \neg p \lor q$ juga menjadi landasan pengujian dengan tabel kebenaran.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah menyimpulkan bahwa $q$ benar hanya karena $p \to q$ benar. Kesimpulan itu tidak sah jika $p$ salah. Kesalahan lain ialah menganggap implikasi salah setiap kali konsekuennya salah; implikasi dengan anteseden salah tetap benar dalam logika material.</p>
+<summary><h2>Bab 4: Konvers invers dan kontraposisi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas tiga bentuk turunan dari implikasi $p \to q$: konvers ($q \to p$), invers ($\neg p \to \neg q$), dan kontraposisi ($\neg q \to \neg p$), lengkap dengan tabel perbandingan 4 baris dan cara membentuknya dari kalimat bahasa Indonesia.</p>
+  <details>
+  <summary><h3>A. Membentuk konvers ($q \to p$) dari implikasi asal</h3></summary>
+  <p><strong>Catatan:</strong> Membalik posisi anteseden dan konsekuen tanpa menambahkan negasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis konvers suatu implikasi dan memeriksa bahwa nilai kebenarannya belum tentu sama dengan asalnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi konvers dari $p \to q$ adalah $q \to p$.</li>
+    <li>Perubahan posisi murni (tukar tempat kiri dan kanan panah).</li>
+    <li>Contoh kasus di mana asal B tetapi konvers S.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konvers (<em>converse</em>) dari implikasi $p \to q$ adalah pernyataan bersyarat $q \to p$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: identifikasi $p$ (sebelum panah) dan $q$ (sesudah panah), lalu tukar posisinya menjadi '$q \to p$'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Asal: 'Jika hujan turun, maka halaman basah' ($p \to q$). Konvers: 'Jika halaman basah, maka hujan turun' ($q \to p$). Konvers ini bisa S jika halaman basah karena disiram. Latihan: Tuliskan konvers dari 'Jika suatu bilangan habis dibagi $4$, maka ia genap' dan tentukan apakah konversnya B atau S!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konvers pada pernyataan biimplikasi (yang otomatis selalu sama).</p>
+  <h4>Keterkaitan</h4>
+  <p>Berpasangan erat dengan invers (Subbab 4.B) dan kontraposisi (Subbab 4.C). (Sumber: Philadelphia University, Ch 1: Logic and Proofs, p. 23–24).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap konvers pasti memiliki nilai kebenaran sama dengan implikasi asalnya.</p>
+  </details>
+  <details>
+  <summary><h3>B. Membentuk invers ($\neg p \to \neg q$) dan bedanya dengan negasi</h3></summary>
+  <p><strong>Catatan:</strong> Menegasikan kedua sisi panah tanpa menukar posisinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membentuk invers serta membedakannya secara tegas dari negasi implikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi invers dari $p \to q$ adalah $\neg p \to \neg q$.</li>
+    <li>Peringatan penting: invers BUKAN negasi dari $p \to q$ (negasi adalah $p \land \neg q$, Bab 10).</li>
+    <li>Contoh konkret asal B tetapi invers S.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Invers (<em>inverse</em>) dari implikasi $p \to q$ adalah $\neg p \to \neg q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: biarkan posisi kiri dan kanan tetap, lalu negasikan masing-masing sisi (gunakan involusi jika sudah ada $\neg$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Asal: 'Jika $x$ adalah bilangan persegi, maka $x \ge 0$' ($p \to q$, B). Invers: 'Jika $x$ bukan bilangan persegi, maka $x < 0$' ($\neg p \to \neg q$, S karena $x = 3$ bukan persegi tetapi $3 \ge 0$). Latihan: Bentuk invers dari 'Jika tidak hujan, saya bersepeda' ($\neg p \to q$)!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penerapan hukum De Morgan untuk negasi sejati dikhususkan pada Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghindari salah kaprah antara operasi invers dan negasi. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, p. 24).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis invers $\neg p \to \neg q$ ketika soal meminta 'negasi dari $p \to q$'.</p>
+  </details>
+  <details>
+  <summary><h3>C. Membentuk kontraposisi ($\neg q \to \neg p$)</h3></summary>
+  <p><strong>Catatan:</strong> Menukar posisi sekaligus menegasikan kedua sisi panah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun kontraposisi secara tepat untuk implikasi positif maupun bernegasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi kontraposisi dari $p \to q$ adalah $\neg q \to \neg p$.</li>
+    <li>Dua langkah serentak: tukar tempat (konvers) lalu negasikan keduanya (invers dari konvers).</li>
+    <li>Contoh konkret yang selalu konsisten dengan nilai kebenaran asalnya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontraposisi (<em>contrapositive</em>) dari implikasi $p \to q$ adalah $\neg q \to \neg p$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: 1) Tukar $p$ dan $q$ menjadi $q \to p$. 2) Negasikan kedua sisinya menjadi $\neg q \to \neg p$ (hilangkan $\neg\neg$ bila ada).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Asal: 'Jika lulus ujian, maka mendapat ijazah' ($p \to q$). Kontraposisi: 'Jika tidak mendapat ijazah, maka tidak lulus ujian' ($\neg q \to \neg p$). Latihan: Bentuk kontraposisi dari 'Jika tidak ada listrik, maka lampu padam' ($\neg p \to q$)!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian formal kesetaraan penuhnya dibahas mendalam pada Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan teknik pembuktian matematika paling sering dipakai sesudah bukti langsung. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menukar posisi tanpa menegasikan (menghasilkan konvers) atau hanya menegasikan tanpa menukar (menghasilkan invers).</p>
+  </details>
+  <details>
+  <summary><h3>D. Tabel kebenaran perbandingan keempat bentuk sekaligus</h3></summary>
+  <p><strong>Catatan:</strong> Meletakkan implikasi asal, konvers, invers, dan kontraposisi dalam satu matriks 4 baris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat membandingkan secara visual dua pasang ekuivalensi yang muncul.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolom asal ($p \to q$): (B, S, B, B) identik dengan kontraposisi ($\neg q \to \neg p$): (B, S, B, B).</li>
+    <li>Kolom konvers ($q \to p$): (B, B, S, B) identik dengan invers ($\neg p \to \neg q$): (B, B, S, B).</li>
+    <li>Alasan logis: invers adalah kontraposisi dari konvers.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dari keempat bentuk implikasi, terbentuk tepat dua pasangan ekuivalen: $(p \to q) \equiv (\neg q \to \neg p)$ dan $(q \to p) \equiv (\neg p \to \neg q)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel `p | q | p→q | q→p | ¬p→¬q | ¬q→¬p`, lalu tandai baris pembeda (baris 2 dan baris 3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada baris 2 ($p$=B, $q$=S), implikasi asal dan kontraposisi sama-sama S, sedangkan konvers dan invers sama-sama B. Pada baris 3 ($p$=S, $q$=B), sebaliknya! Latihan: Tentukan pasangan nilai $(p, q)$ yang membuat $p \to q$ = B tetapi konversnya = S!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada 2 variabel proposisi atomik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi ringkasan visual utama Bab 4 menuju Bab 5. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira keempat bentuk memiliki kolom tabel kebenaran yang seluruhnya berbeda.</p>
+  </details>
+  <details>
+  <summary><h3>E. Membentuk konvers, invers, dan kontraposisi pada implikasi majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan keempat pola ketika sisi kiri atau kanan panah berupa konjungsi/disjungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan aturan Bab 4 dengan hukum De Morgan saat membalik implikasi majemuk.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh bentuk $(p \land q) \to r$.</li>
+    <li>Kontraposisinya: $\neg r \to \neg(p \land q) \equiv \neg r \to (\neg p \lor \neg q)$.</li>
+    <li>Menjaga ketelitian tanda kurung dan pembalikan $\land \leftrightarrow \lor$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat menegasikan sisi majemuk pada invers atau kontraposisi, wajib menerapkan hukum De Morgan dari Buku 03.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis dulu $\neg(\dots)$ di sekitar seluruh sisi kurung, baru buka kurung memakai De Morgan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Asal: 'Jika membawa kartu dan berpakaian rapi, maka boleh masuk' ($(k \land r) \to m$). Kontraposisi: 'Jika tidak boleh masuk, maka tidak membawa kartu <em>atau</em> tidak berpakaian rapi' ($\neg m \to (\neg k \lor \neg r)$). Latihan: Bentuk invers dari $p \to (q \lor r)$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup satu tingkat operator majemuk di masing-masing sisi panah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan keterampilan Buku 03 Bab 10–11 dengan Bab 4 ini. (Sumber: Stanford CS103, Mathematical Logic Lecture 05).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik tanda $\land$ menjadi $\lor$ ketika menegasikan anteseden $(p \land q)$ pada langkah kontraposisi.</p>
+  </details>
+  <details>
+  <summary><h3>F. Menguji kebenaran konvers dan invers pada pernyataan matematika nyata</h3></summary>
+  <p><strong>Catatan:</strong> Latihan membedakan teorema yang konversnya salah dari teorema yang konversnya ikut benar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan apakah konvers/invers suatu pernyataan geometri atau aljabar bernilai B atau S beserta contoh penyangkalnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Teorema 1 (konvers salah): '$x = 2 \to x^2 = 4$' (konvers salah untuk $x = -2$).</li>
+    <li>Teorema 2 (konvers benar): 'Segitiga sama sisi $\to$ ketiga sudutnya $60^\circ$' (konvers ikut benar).</li>
+    <li>Prinsip: bila konvers benar, maka invers otomatis benar karena keduanya ekuivalen.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema yang baik konversnya maupun asalnya sama-sama benar kelak menjadi bahan pembentuk biimplikasi (Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji konvers terlebih dahulu. Jika konvers terbukti salah lewat satu contoh penyangkal, maka invers juga otomatis salah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Asal: 'Jika $n$ kelipatan $6$, maka $n$ kelipatan $3$' (B). Konvers: 'Jika $n$ kelipatan $3$, maka $n$ kelipatan $6$' (S, penyangkal: $n = 9$). Maka inversnya juga S ($n = 9$ bukan kelipatan $6$, tapi tetap kelipatan $3$). Latihan: Uji apakah konvers dari 'Jika dua segitiga kongruen, maka luasnya sama' bernilai B atau S!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyusun bukti geometri formal panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani Bab 4 ke Bab 6 (Biimplikasi). (Sumber: Philadelphia University, Ch 1: Logic and Proofs, p. 23–24).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari dua contoh penyangkal terpisah padahal cukup membantah konvers untuk membantah invers sekaligus.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Landasan aksiomatik dan alasan logis di balik S → B dan S → S</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menjelaskan ekuivalensi logis yang mendasari kebenaran hampa, lalu membedakan hasil suatu penilaian dari tautologi yang benar pada semua penilaian.</p>
-<h4>Tujuan</h4>
-<p>Pembaca diharapkan dapat menguraikan $S \to B$ menjadi disjungsi, membuktikan $S \to S$ sebagai tautologi, serta menyebutkan asumsi yang diperlukan agar $S \to B$ bernilai benar karena antesedennya salah.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi material dapat ditulis sebagai disjungsi $\neg S \lor B$.</li>
-<li>$S \to S$ benar untuk setiap nilai $S$, bukan hanya ketika $S$ salah.</li>
-<li>$S \to B$ bukan tautologi tanpa syarat; implikasi itu benar pada penilaian tertentu ketika $S$ salah.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Gunakan $S$ sebagai anteseden dan $B$ sebagai konsekuen. Tanda $\to$ menyatakan implikasi material. Ekuivalensi $S \to B \equiv \neg S \lor B$ menyatakan bahwa kedua formula memiliki nilai kebenaran sama pada setiap penilaian. Ketika $S$ salah, $\neg S$ benar sehingga disjungsi $\neg S \lor B$ benar, apa pun nilai $B$.</p>
-<p>Untuk $S \to S$, bentuk ekuivalennya adalah $\neg S \lor S$. Hukum tertium non datur menyatakan bahwa salah satu dari $S$ atau $\neg S$ benar dalam logika klasik; karena itu $\neg S \lor S$ selalu benar. Formula yang selalu benar disebut tautologi. Sebaliknya, $S \to B$ hanya menjadi benar karena anteseden salah pada penilaian yang memenuhi $\neg S$; jika $S$ benar dan $B$ salah, formula tersebut salah.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguji formula, gunakan aturan penggantian $S \to B$ dengan $\neg S \lor B$. Periksa nilai kedua bagian disjungsi: disjungsi bernilai benar jika setidaknya satu bagiannya benar. Untuk membuktikan $S \to S$ tautologi, susun dua kasus: bila $S$ benar, konsekuen juga benar; bila $S$ salah, anteseden salah. Kedua kasus menghasilkan implikasi benar.</p>
-<p>Contoh penilaian: andaikan $S$ salah dan $B$ salah. Maka $\neg S$ benar dan $B$ salah, sehingga $\neg S \lor B$ benar. Jika $S$ benar dan $B$ salah, kedua bagian disjungsi salah sehingga implikasinya salah. Kontras ini menunjukkan mengapa anteseden harus diperiksa sebelum menyatakan bahwa $S \to B$ benar.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Misalkan $S$ berarti “bilangan 9 genap” dan $B$ berarti “segitiga memiliki empat sisi”. Keduanya salah, tetapi $S \to B$ benar secara material karena $S$ salah. Adapun $S \to S$ tetap benar, termasuk jika nilai $S$ diubah menjadi benar. Latihan: buat tabel empat baris untuk $S \to B$, kemudian buat tabel dua baris untuk $S \to S$. Tandai baris yang menunjukkan kebenaran hampa dan baris yang menunjukkan bahwa $S \to S$ merupakan tautologi.</p>
-<h4>Batas Cakupan</h4>
-<p>Uraian ini membahas semantik tabel kebenaran klasik dan ekuivalensi formula. “Landasan aksiomatik” di sini tidak berarti bahwa setiap implikasi dengan bentuk $S \to B$ dapat diterima sebagai teorema; kebenarannya tetap bergantung pada nilai proposisi atau pada pembuktian premis yang sesuai.</p>
-<h4>Keterkaitan</h4>
-<p>Perbedaan antara tautologi dan kebenaran pada satu penilaian membantu membaca pembuktian formal. Pembahasan implikasi, ekuivalensi, dan penalaran proposisional tersedia dalam <a href="https://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a> serta <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menyebut $S \to B$ tautologi hanya karena $S$ kebetulan salah pada satu contoh. Tautologi harus benar untuk semua penilaian. Jangan pula menyamakan $S \to S$ dengan klaim bahwa $S$ benar: formula itu menyatakan bahwa sebuah proposisi mengimplikasikan dirinya sendiri, bukan menetapkan nilai proposisi tersebut.</p>
-</details>
-<details>
-<summary><h3>C. Ilustrasi janji tak terpenuhi dalam konteks sehari-hari</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menggunakan contoh janji untuk menguji perbedaan antara pembacaan percakapan sehari-hari dan evaluasi implikasi material.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat memformalkan kalimat bersyarat sederhana, mengevaluasi nilai materialnya ketika syarat tidak terjadi, serta menjelaskan mengapa penilaian logis itu belum tentu sama dengan penilaian terhadap janji dalam percakapan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kalimat “jika $S$, maka $B$” dapat diberi bentuk proposisional $S \to B$ bila konteksnya memang menyatakan kondisi tersebut.</li>
-<li>Jika syarat $S$ tidak terjadi, implikasi material dinilai benar, tanpa menyatakan bahwa janji telah dipenuhi.</li>
-<li>Dalam percakapan, pendengar dapat mengharapkan hubungan relevan atau tindakan tertentu yang tidak tercakup dalam tabel kebenaran.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Misalkan seseorang berkata, “Jika kamu mengirimkan formulir sebelum pukul 12.00, saya akan memeriksa berkasmu hari ini.” Tetapkan $S$ = “formulir dikirim sebelum pukul 12.00” dan $B$ = “berkas diperiksa hari ini”. Bentuk material kalimat bersyaratnya ialah $S \to B$. Jika formulir dikirim pukul 13.00, maka $S$ salah. Dalam tabel kebenaran, $S \to B$ benar, baik pemeriksaan terjadi maupun tidak.</p>
-<p>Hasil tersebut bukan putusan bahwa pembicara telah menepati janji atau bertindak adil. Dalam pemakaian bahasa, janji dapat membawa harapan bahwa jika syarat tidak terpenuhi, tindakan yang dijanjikan tidak perlu dilakukan; pendengar juga bisa menilai kewajaran pembicara berdasarkan konteks. Kajian tentang perbedaan makna kondisional dalam bahasa dan kondisional material dibahas oleh <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Formalkan kalimat dengan langkah berikut: (1) nyatakan syarat sebagai proposisi $S$; (2) nyatakan hasil sebagai proposisi $B$; (3) tentukan apakah kalimat tersebut dimaksudkan sebagai implikasi material; (4) tetapkan nilai aktual $S$ dan $B$; (5) evaluasi $S \to B$. Jika langkah ketiga tidak dapat dipastikan, jangan langsung menganggap semua nuansa kalimat percakapan sudah terwakili oleh formula.</p>
-<p>Perbandingan dua keadaan memperjelas hasil. Formulir dikirim pukul 11.30 dan berkas diperiksa hari itu: $S$ benar, $B$ benar, sehingga implikasi benar. Formulir dikirim pukul 13.00 dan berkas tidak diperiksa: $S$ salah, $B$ salah, sehingga implikasi material tetap benar. Dalam pembacaan janji, keadaan kedua mungkin dinilai sebagai “syarat tidak terpenuhi”, tetapi itu penilaian pragmatis, bukan perubahan tabel kebenaran.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh kedua: “Jika bus tiba sebelum pukul 08.00, saya akan menunggu di halte.” Bus tiba pukul 08.10 dan penutur tidak menunggu. Dengan $S$ = bus tiba sebelum pukul 08.00 dan $B$ = penutur menunggu, kedua proposisi salah sehingga $S \to B$ benar secara material. Latihan: ubah waktu kedatangan menjadi pukul 07.50 dan tetapkan penutur tetap tidak menunggu. Tentukan nilai $S$, $B$, dan $S \to B$. Setelah itu, jelaskan dalam satu kalimat mengapa hasil logis tersebut dapat berbeda dari penilaian pendengar terhadap janji.</p>
-<h4>Batas Cakupan</h4>
-<p>Contoh ini tidak memberikan aturan etika untuk menilai janji dan tidak menyatakan bahwa setiap kalimat bersyarat sehari-hari harus dibaca sebagai implikasi material. Tujuannya hanya memisahkan evaluasi formula dari maksud, kewajiban, dan implikatur percakapan.</p>
-<h4>Keterkaitan</h4>
-<p>Pemisahan dua pembacaan ini penting sebelum memakai logika formal untuk menganalisis pernyataan lisan. Pembaca dapat membandingkan tabel kebenaran dari Subbab A dengan pembahasan kondisional bahasa alami pada sumber Edgington yang dirujuk di atas.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan pertama ialah menyimpulkan bahwa, karena formula benar, pembicara pasti memenuhi janji. Kesalahan kedua ialah menyimpulkan bahwa, ketika syarat gagal, konsekuen salah. Keduanya tidak mengikuti nilai $S \to B$: pada anteseden salah, formula benar tanpa menentukan nilai $B$.</p>
-</details>
-<details>
-<summary><h3>D. Penafsiran kebenaran hampa dalam pembuktian matematika</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menghubungkan implikasi beranteseden salah dengan pembuktian pernyataan universal dan pembuktian langsung, termasuk kasus ketika tidak ada objek yang memenuhi syarat.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menjelaskan bentuk $P(x) \to Q(x)$ dalam pernyataan universal, mengevaluasi kasus ketika $P(x)$ salah, dan membedakan pembuktian yang sah dari penggunaan kebenaran hampa untuk menghindari kewajiban membuktikan kasus yang memang ada.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pernyataan “untuk setiap $x$, jika $P(x)$ maka $Q(x)$” menyatakan $\forall x\,(P(x) \to Q(x))$.</li>
-<li>Objek yang tidak memenuhi $P$ tidak menjadi contoh penyangkal bagi implikasi tersebut.</li>
-<li>Jika tidak ada objek dalam domain yang memenuhi $P$, pernyataan universal bersyarat itu benar secara hampa.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Misalkan domainnya bilangan bulat dan pernyataan yang hendak dibuktikan ialah “untuk setiap bilangan bulat $n$, jika $n$ bilangan bulat genap dan ganjil, maka $n^2=7$.” Dengan $P(n)$ menyatakan “$n$ genap dan ganjil” dan $Q(n)$ menyatakan “$n^2=7$”, bentuknya $\forall n\in\mathbb{Z}\,(P(n)\to Q(n))$. Tidak ada bilangan bulat yang sekaligus genap dan ganjil. Maka tidak ada $n$ yang membuat anteseden benar; tiap implikasi bernilai benar.</p>
-<p>Dalam pembuktian langsung, asumsi $P(n)$ menjadi titik awal. Jika asumsi itu mustahil dipenuhi di domain yang ditentukan, tidak ada kasus konkret yang harus dilanjutkan menuju $Q(n)$. Ini tidak sama dengan membuktikan bahwa setiap bilangan bulat memiliki sifat $Q$. Keterampilan mengurai pernyataan dan memilih struktur pembuktian dibahas dalam Velleman (2019) dan Rosen (2019).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa pernyataan universal bersyarat: (1) tulis domain dan kuantor; (2) identifikasi $P(x)$ serta $Q(x)$; (3) cari objek yang memenuhi $P(x)$; (4) jika ada, uji apakah semuanya memenuhi $Q(x)$; (5) jika tidak ada, catat bahwa implikasi benar secara hampa. Untuk menyangkal pernyataan itu, cukup temukan satu objek dengan $P(x)$ benar dan $Q(x)$ salah.</p>
-<p>Contoh nonhampa: “untuk setiap bilangan bulat $n$, jika $n$ genap, maka $n^2$ genap.” Ada objek yang memenuhi anteseden, misalnya $n=4$. Pembuktian dapat menulis $n=2k$ untuk suatu bilangan bulat $k$, sehingga $n^2=4k^2=2(2k^2)$ genap. Contoh ini menunjukkan bahwa kebenaran hampa bukan pengganti pembuktian ketika anteseden dapat terpenuhi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh lain: “setiap bilangan prima yang habis dibagi 6 lebih besar dari 100.” Dalam domain bilangan prima, tidak ada bilangan prima yang habis dibagi 6, sebab bilangan tersebut memiliki pembagi 2 dan 3 serta nilainya lebih besar dari 6. Karena anteseden tidak pernah benar, implikasi universalnya benar secara hampa. Latihan: evaluasi “untuk setiap bilangan bulat $n$, jika $n^2=2$, maka $n$ positif.” Tentukan apakah ada bilangan bulat yang memenuhi anteseden, lalu simpulkan nilai pernyataan universal tersebut. Sebutkan domain dalam jawaban.</p>
-<h4>Batas Cakupan</h4>
-<p>Penilaian bergantung pada domain yang dinyatakan. Pernyataan tentang bilangan bulat tidak boleh dinilai dengan diam-diam mengganti domain menjadi bilangan real. Bab ini juga tidak mengulas teknik kuantifikasi tingkat lanjut atau teori himpunan secara formal.</p>
-<h4>Keterkaitan</h4>
-<p>Struktur $\forall x\,(P(x)\to Q(x))$ membawa aturan implikasi proposisional ke dalam pembuktian matematika. Konsep ini mendukung pembuktian langsung, pemeriksaan contoh penyangkal, dan pengenalan kasus yang tidak memenuhi syarat.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menyimpulkan bahwa semua objek memenuhi $Q$ hanya karena implikasi universal benar secara hampa. Jangan pula menyebut pernyataan nonhampa tanpa memeriksa domain dan syarat $P$. Sebaliknya, satu contoh dengan $P$ salah tidak dapat menyangkal $\forall x\,(P(x)\to Q(x))$.</p>
-</details>
-<details>
-<summary><h3>E. Batas intuisi bahasa alami versus logika klasik</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menandai batas penerapan tabel kebenaran material ketika kalimat bersyarat dipakai untuk menyampaikan sebab, relevansi, prediksi, atau janji.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat mengidentifikasi kapan tabel implikasi material memadai, mengenali intuisi bahasa alami yang tidak direpresentasikan oleh tabel tersebut, dan menyatakan dengan tepat ruang lingkup kesimpulan logisnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Logika klasik menilai formula berdasarkan nilai benar atau salah proposisi, bukan berdasarkan sebab-akibat atau maksud pembicara.</li>
-<li>Kalimat bersyarat dalam bahasa alami dapat menyiratkan relevansi, kemungkinan, bukti, atau hubungan waktu.</li>
-<li>Kebenaran hampa tidak membuktikan bahwa konsekuen masuk akal, terjadi, atau disebabkan oleh anteseden.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Dalam logika klasik, $p \to q \equiv \neg p \lor q$ hanya memerlukan nilai kebenaran $p$ dan $q$. Misalnya, “Jika 2 adalah bilangan ganjil, maka Jakarta berada di Pulau Jawa” bernilai benar secara material karena antesedennya salah. Formula itu tidak menyatakan bahwa kedua proposisi berhubungan secara sebab-akibat atau bahwa lokasi Jakarta merupakan akibat dari sifat bilangan 2.</p>
-<p>Untuk kalimat indikatif seperti “Jika lampu menyala, sakelar berada pada posisi aktif”, seorang penutur mungkin bermaksud menyatakan hubungan yang relevan berdasarkan rangkaian listrik tertentu. Penilaian terhadap maksud tersebut memerlukan konteks yang tidak terdapat dalam pasangan nilai benar-salah. Pembahasan filsafat mengenai kondisional indikatif dan hubungannya dengan kondisional material tersedia dalam Edgington (2020).</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Sebelum menerapkan $p \to q$, lakukan tiga pemeriksaan. Pertama, rumuskan $p$ dan $q$ sebagai proposisi yang dapat dinilai benar atau salah. Kedua, tentukan apakah soal menetapkan pembacaan material atau membahas penggunaan kalimat dalam konteks bahasa. Ketiga, bila yang diuji memang implikasi material, gunakan tabel kebenaran; bila yang dipersoalkan sebab atau janji, pisahkan pertanyaan kontekstual itu dari nilai formula.</p>
-<p>Contoh pembatasan: dari “jika hujan turun, halaman basah” dan fakta bahwa hujan tidak turun, logika material menyatakan implikasinya benar, apa pun kondisi halaman. Namun, pernyataan itu tidak menjawab apakah halaman basah karena penyiram otomatis. Untuk menjawab sebab, diperlukan informasi tambahan tentang keadaan dan hubungan kausal.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Kalimat “Jika Rina lulus ujian, ia akan mendapat sertifikat” diformalkan sebagai $L \to S$ hanya jika $L$ berarti “Rina lulus ujian” dan $S$ berarti “Rina mendapat sertifikat” dalam konteks yang disepakati. Jika Rina tidak lulus, formula material benar; tetapi belum ada informasi bahwa ia menerima sertifikat. Latihan: evaluasi $L \to S$ saat $L$ salah dan $S$ benar, lalu tulis satu hal yang dapat disimpulkan dari tabel dan satu hal yang tidak dapat disimpulkan tentang proses pemberian sertifikat.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini tidak mengembangkan semantik alternatif, logika modal, teori kausalitas, atau teori pragmatik secara formal. Tujuannya membatasi klaim: tabel kebenaran menetapkan nilai implikasi material, bukan seluruh makna kalimat bersyarat dalam bahasa Indonesia.</p>
-<h4>Keterkaitan</h4>
-<p>Pemahaman batas ini melengkapi contoh janji pada Subbab C dan penerapan pembuktian pada Subbab D. Logika formal memberi prosedur evaluasi yang tegas setelah bentuk pernyataannya ditetapkan; analisis bahasa alami membantu menentukan apakah bentuk itu sesuai dengan pertanyaan yang sedang dibahas.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan memakai intuisi percakapan untuk mengubah nilai tabel kebenaran yang sudah ditetapkan dalam soal logika klasik. Sebaliknya, jangan memakai kebenaran material untuk menyimpulkan maksud pembicara, kewajiban moral, hubungan kausal, atau terjadinya konsekuen. Nyatakan selalu apakah kesimpulan yang diberikan bersifat logis atau kontekstual.</p>
-</details>
-</details>
-<details>
-<summary><h2>Bab 4: Konvers, invers, dan kontraposisi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji perubahan arah implikasi, negasi anteseden dan konsekuen, serta hubungan logis antara bentuk-bentuk yang dihasilkan. Pembahasan dibatasi pada implikasi proposisional dan nilai kebenarannya; penafsiran kondisional dalam bahasa sehari-hari dapat memerlukan konteks tambahan.</p>
-<details>
-<summary><h3>A. Konvers q → p dan pembalikan arah</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menunjukkan cara membentuk konvers dengan menukar posisi anteseden dan konsekuen, serta menguji apakah penukaran tersebut mempertahankan kebenaran.</p>
-<h4>Tujuan</h4>
-<p>Setelah mempelajari bagian ini, pembaca dapat mengenali konvers dari implikasi $p \to q$, menuliskannya sebagai $q \to p$, dan menentukan nilai kebenarannya tanpa menganggap bahwa implikasi asal dan konvers selalu setara.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Anteseden adalah bagian yang dinyatakan oleh $p$; konsekuen dinyatakan oleh $q$.</li>
-<li>Konvers diperoleh dengan membalik urutan kedua komponen, bukan dengan menegasikan keduanya.</li>
-<li>Konvers dapat memiliki nilai kebenaran berbeda dari implikasi asal.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk implikasi $p \to q$, konversnya adalah $q \to p$. Simbol panah tetap menyatakan implikasi, tetapi pernyataan yang menjadi syarat dan akibat bertukar tempat. Misalkan $p$: “bilangan bulat $n$ habis dibagi 4” dan $q$: “bilangan bulat $n$ genap”. Implikasi asal berbunyi, “Jika $n$ habis dibagi 4, maka $n$ genap.” Konversnya berbunyi, “Jika $n$ genap, maka $n$ habis dibagi 4.”</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Gunakan pola $p \to q$ menjadi $q \to p$. Untuk menilai kebenaran konvers, periksa apakah setiap objek yang memenuhi $q$ juga memenuhi $p$. Pada contoh bilangan bulat, pilih $n=2$: bilangan itu genap, tetapi tidak habis dibagi 4. Jadi konvers tersebut salah. Contoh tandingan yang memenuhi anteseden konvers tetapi tidak memenuhi konsekuennya cukup untuk menggugurkan klaim universal. Sebaliknya, beberapa contoh yang berhasil belum membuktikan bahwa konvers selalu benar.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Kalimat “Jika suatu bilangan bulat merupakan kelipatan 10, maka angka satuannya 0” memiliki konvers “Jika angka satuan suatu bilangan bulat 0, maka bilangan itu merupakan kelipatan 10.” Keduanya benar untuk bilangan bulat dalam sistem desimal. Latihan: bentuk konvers dari “Jika suatu bilangan bulat habis dibagi 6, maka bilangan itu habis dibagi 3.” Tentukan apakah konversnya benar dan berikan alasannya. Jawaban: “Jika habis dibagi 3, maka habis dibagi 6”; salah, misalnya $n=3$.</p>
-<h4>Batas Cakupan</h4>
-<p>Bagian ini tidak membahas pembuktian konvers melalui induksi atau teori bilangan lanjut. Contoh bilangan mengandaikan domain bilangan bulat dan notasi desimal seperti yang dinyatakan; pergantian domain atau sistem bilangan dapat mengubah penilaian.</p>
-<h4>Keterkaitan</h4>
-<p>Konvers menjadi salah satu dari empat bentuk yang diturunkan dari $p \to q$. Hubungannya dengan invers dibahas pada Subbab B, sedangkan kesetaraannya dengan kontraposisi dibahas pada Subbab C. Pembedaan implikasi dan konvers juga dibahas dalam sumber <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah menganggap $p \to q$ dan $q \to p$ selalu ekuivalen karena keduanya memakai dua proposisi yang sama. Arah panah menentukan klaim yang berbeda. Kesalahan lain ialah menyimpulkan konvers benar hanya karena implikasi asal benar; keduanya harus diuji secara terpisah.</p>
-</details>
-<details>
-<summary><h3>B. Invers ¬p → ¬q dan negasi kedua komponen</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membentuk invers dengan menegasikan anteseden dan konsekuen tanpa menukar posisinya, lalu membedakan negasi proposisi dari pembalikan arah implikasi.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menulis invers dari $p \to q$, menentukan arti $\neg p$ dan $\neg q$ dalam konteks yang diberikan, serta menguji invers dengan tabel kebenaran atau contoh tandingan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Negasi mengubah suatu pernyataan menjadi penyangkalannya; negasi bukan sekadar menambahkan kata “tidak” tanpa memperhatikan makna.</li>
-<li>Invers mempertahankan urutan komponen: dari $p \to q$ menjadi $\neg p \to \neg q$.</li>
-<li>Invers memiliki nilai kebenaran yang sama dengan konvers, tetapi tidak selalu sama dengan implikasi asal.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Invers dari implikasi $p \to q$ adalah $\neg p \to \neg q$. Jika $p$ berbunyi “$n$ habis dibagi 4” dan $q$ berbunyi “$n$ genap”, maka $\neg p$ berarti “$n$ tidak habis dibagi 4”, sedangkan $\neg q$ berarti “$n$ tidak genap”. Inversnya ialah “Jika $n$ tidak habis dibagi 4, maka $n$ tidak genap.” Negasi harus diterapkan pada proposisi lengkap sesuai domain, bukan pada kata yang dipilih secara sembarang.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk memperoleh invers, lakukan dua langkah: tulis negasi tepat dari $p$ dan $q$, lalu pertahankan urutan sebelum panah, yakni $\neg p \to \neg q$. Tabel kebenaran menunjukkan bahwa implikasi bernilai salah hanya saat antesedennya benar dan konsekuennya salah. Karena itu, $\neg p \to \neg q$ bernilai salah tepat ketika $p$ salah dan $q$ benar. Kondisi salah yang sama berlaku bagi konvers $q \to p$, sehingga invers dan konvers ekuivalen secara logis: $(\neg p \to \neg q) \equiv (q \to p)$.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk $p$: “$n$ habis dibagi 4” dan $q$: “$n$ genap”, inversnya salah. Ambil $n=2$: pernyataan “tidak habis dibagi 4” benar, sedangkan “tidak genap” salah. Latihan: tulis invers dari “Jika lampu menyala, maka sakelar berada pada posisi hidup.” Jawaban proposisionalnya ialah “Jika lampu tidak menyala, maka sakelar tidak berada pada posisi hidup.” Periksa apakah ini selalu benar: tidak, sebab lampu dapat putus sementara sakelar hidup. Contoh ini menunjukkan bahwa kebenaran invers bergantung pada hubungan yang dinyatakan, bukan pada bentuk kalimatnya saja.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini menggunakan negasi proposisi sederhana. Negasi kalimat berkuantor seperti “semua” atau “ada” memerlukan aturan kuantor tersendiri; negasi “semua siswa lulus”, misalnya, bukan “semua siswa tidak lulus”.</p>
-<h4>Keterkaitan</h4>
-<p>Invers berpasangan ekuivalen dengan konvers, bukan otomatis dengan implikasi asal. Pemahaman tentang negasi dan implikasi proposisional dapat diperkuat melalui <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a> dan <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menulis invers sebagai $q \to p$; bentuk itu adalah konvers. Jangan pula menegasikan implikasi secara keliru sebagai $\neg p \to \neg q$. Negasi seluruh implikasi adalah $\neg(p \to q)$, yang ekuivalen dengan $p \land \neg q$, bukan inversnya.</p>
-</details>
-<details>
-<summary><h3>C. Kontraposisi ¬q → ¬p sebagai padanan logis asal</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menjelaskan kontraposisi sebagai bentuk yang menukar posisi $p$ dan $q sekaligus menegasikan keduanya, serta membuktikan kesetaraannya dengan implikasi asal.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat membentuk kontraposisi dari implikasi, menjelaskan mengapa bentuk itu ekuivalen dengan implikasi asal, dan menggunakan kontraposisi sebagai cara menyusun argumen yang sah.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kontraposisi dari $p \to q$ ialah $\neg q \to \neg p$.</li>
-<li>Urutan berubah dan kedua komponen dinegasikan.</li>
-<li>Implikasi asal dan kontraposisinya memiliki nilai kebenaran yang sama pada setiap penilaian $p$ dan $q$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk implikasi $p \to q$, kontraposisinya adalah $\neg q \to \neg p$. Dengan $p$: “$n$ habis dibagi 4” dan $q$: “$n$ genap”, kontraposisinya berbunyi, “Jika $n$ tidak genap, maka $n$ tidak habis dibagi 4.” Bentuk ini mempertahankan klaim implikasi asal, walaupun susunan kalimatnya berbeda. Hubungan tersebut ditulis $(p \to q) \equiv (\neg q \to \neg p)$.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk membentuk kontraposisi, identifikasi $p$ dan $q$, tukar urutannya, lalu negasikan masing-masing: $p \to q$ menjadi $\neg q \to \neg p$. Kesetaraan dapat diperiksa dengan tabel kebenaran. Nilai $p \to q$ salah hanya ketika $p$ benar dan $q$ salah. Pada $\neg q \to \neg p$, kondisi salah juga terjadi ketika $\neg q$ benar dan $\neg p$ salah, yakni ketika $q$ salah dan $p$ benar. Kedua bentuk selalu memiliki nilai kebenaran yang sama. Oleh sebab itu, pembuktian $p \to q$ dapat diganti dengan pembuktian $\neg q \to \neg p$.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Implikasi “Jika $n$ habis dibagi 4, maka $n$ genap” benar. Kontraposisinya, “Jika $n$ tidak genap, maka $n$ tidak habis dibagi 4,” juga benar. Latihan: kontraposisikan “Jika suatu bilangan bulat habis dibagi 8, maka bilangan itu genap.” Jawaban: “Jika suatu bilangan bulat tidak genap, maka bilangan itu tidak habis dibagi 8.” Untuk memeriksa struktur, tandai terlebih dahulu konsekuen asal sebagai $q$; negasinya harus menjadi anteseden kontraposisi.</p>
-<h4>Batas Cakupan</h4>
-<p>Kesetaraan ini berlaku bagi implikasi material dalam logika proposisional klasik. Kalimat kondisional dalam percakapan dapat menyampaikan sebab, waktu, kebiasaan, atau kemungkinan, sehingga perubahan bentuknya mungkin mengubah nuansa pragmatis walaupun pola proposisionalnya sama.</p>
-<h4>Keterkaitan</h4>
-<p>Kontraposisi membedakan ekuivalensi logis dari sekadar kemiripan bahasa. Untuk pembahasan kondisional dalam bahasa alami beserta persoalan penafsirannya, lihat <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>; pembahasan logika dan penalaran sistem juga tersedia dalam Huth dan Ryan (2004).</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan lazim ialah menukar posisi tanpa menegasikan, sehingga menghasilkan konvers, atau menegasikan tanpa menukar, sehingga menghasilkan invers. Ingat urutan operasi konseptualnya: konsekuen menjadi anteseden, anteseden menjadi konsekuen, lalu keduanya dinegasikan.</p>
-</details>
-<details>
-<summary><h3>D. Transformasi empat serangkai dari satu kalimat nyata</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menurunkan implikasi, konvers, invers, dan kontraposisi dari satu contoh yang sama agar perubahan struktur dan perbedaan nilai kebenarannya terlihat langsung.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat memetakan empat bentuk yang berkaitan dengan $p \to q$, mempertahankan makna $p$ dan $q$ selama transformasi, serta membandingkan kebenaran tiap bentuk dengan contoh bilangan yang terdefinisi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Empat bentuk yang dibandingkan ialah $p \to q$, $q \to p$, $\neg p \to \neg q$, dan $\neg q \to \neg p$.</li>
-<li>Implikasi asal ekuivalen dengan kontraposisi; konvers ekuivalen dengan invers.</li>
-<li>Contoh tandingan menilai klaim, sedangkan tabel kebenaran menetapkan hubungan logis umum.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Ambil kalimat nyata tentang bilangan bulat: “Jika $n$ habis dibagi 4, maka $n$ genap.” Tetapkan $p$: “$n$ habis dibagi 4” dan $q$: “$n$ genap”. Definisi simbol harus dipertahankan pada semua bentuk; jika arti $p$ atau $q$ berubah di tengah transformasi, perbandingan tidak lagi sah. Domain pada contoh ini ialah semua bilangan bulat.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Transformasinya dapat dicatat sebagai berikut: implikasi asal $p \to q$: “Jika $n$ habis dibagi 4, maka $n$ genap”; konvers $q \to p$: “Jika $n$ genap, maka $n$ habis dibagi 4”; invers $\neg p \to \neg q$: “Jika $n$ tidak habis dibagi 4, maka $n$ tidak genap”; kontraposisi $\neg q \to \neg p$: “Jika $n$ tidak genap, maka $n$ tidak habis dibagi 4.” Implikasi asal dan kontraposisi benar untuk setiap bilangan bulat. Konvers dan invers salah, sebagaimana ditunjukkan oleh $n=2$, yang genap tetapi tidak habis dibagi 4.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Latihan: gunakan $p$: “bilangan bulat $n$ habis dibagi 5” dan $q$: “angka satuan $n$ adalah 0 atau 5”. Tuliskan empat bentuknya, lalu tentukan bentuk yang benar. Jawaban: asal benar; konvers “jika angka satuan 0 atau 5, maka habis dibagi 5” benar; invers “jika tidak habis dibagi 5, maka angka satuan bukan 0 atau 5” benar; kontraposisi “jika angka satuan bukan 0 atau 5, maka tidak habis dibagi 5” benar. Kesamaan nilai pada contoh khusus ini tidak berarti setiap konvers selalu benar.</p>
-<h4>Batas Cakupan</h4>
-<p>Contoh memakai bilangan bulat dalam notasi desimal dan sifat habis dibagi. Ia tidak dimaksudkan untuk mengajarkan kriteria keterbagian secara formal atau menyimpulkan bahwa empat bentuk selalu memiliki nilai yang sama.</p>
-<h4>Keterkaitan</h4>
-<p>Transformasi empat bentuk merangkum Subbab A–C. Kerangka tabel kebenaran dan implikasi proposisional dapat diperiksa pada Rosen (2019); penataan pernyataan dalam argumen berkaitan dengan pendekatan pembuktian pada Velleman (2019).</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menyamakan “benar untuk contoh ini” dengan “ekuivalen secara logis”. Pada contoh habis dibagi 5, keempat bentuk kebetulan benar karena karakterisasi angka satuan berlaku dua arah. Untuk menguji klaim universal, gunakan definisi domain dan, bila klaim salah, carilah satu contoh tandingan yang memenuhi anteseden tetapi menggagalkan konsekuen.</p>
-</details>
-<details>
-<summary><h3>E. Latihan translasi simbolik konvers, invers, dan kontraposisi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini melatih penerjemahan kalimat ke simbol, pembentukan tiga transformasi, dan pemeriksaan agar negasi tidak tertukar dengan pembalikan arah.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menetapkan simbol untuk proposisi majemuk atau sederhana, menerjemahkan konvers, invers, dan kontraposisi, serta menjelaskan dasar jawaban secara singkat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Tetapkan arti $p$ dan $q$ sebelum mengubah kalimat.</li>
-<li>Gunakan bentuk baku $q \to p$, $\neg p \to \neg q$, dan $\neg q \to \neg p$.</li>
-<li>Periksa cakupan negasi, khususnya pada frasa yang memuat lebih dari satu unsur.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Translasi simbolik ialah proses memasangkan kalimat dengan proposisi dan operator logika secara konsisten. Untuk kalimat “Jika berkas dikirim sebelum pukul 17.00, maka berkas tercatat pada hari itu”, tetapkan $p$: “berkas dikirim sebelum pukul 17.00” dan $q$: “berkas tercatat pada hari itu”. Bentuk asal ialah $p \to q$. Negasi $p$ adalah “berkas tidak dikirim sebelum pukul 17.00”; negasi $q$ adalah “berkas tidak tercatat pada hari itu”.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Kerjakan berurutan: (1) tandai klausa syarat sebagai $p$ dan klausa akibat sebagai $q$; (2) tulis bentuk asal $p \to q$; (3) tukar posisi untuk memperoleh konvers $q \to p$; (4) negasikan keduanya tanpa menukar untuk memperoleh invers $\neg p \to \neg q$; (5) tukar sekaligus negasikan untuk memperoleh kontraposisi $\neg q \to \neg p$. Dalam contoh berkas, konvers menyatakan bahwa pencatatan pada hari itu menjamin pengiriman sebelum pukul 17.00. Pernyataan itu tidak otomatis mengikuti implikasi asal.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Latihan 1: “Jika bilangan bulat $n$ habis dibagi 9, maka jumlah digitnya habis dibagi 9.” Gunakan $p$: “$n$ habis dibagi 9” dan $q$: “jumlah digit $n$ habis dibagi 9”. Tuliskan tiga transformasi. Jawaban: konvers $q \to p$; invers $\neg p \to \neg q$; kontraposisi $\neg q \to \neg p$. Latihan 2: tentukan negasi kalimat $q$ dengan tepat. Jawaban: “jumlah digit $n$ tidak habis dibagi 9”, bukan “jumlah digit tidak 9”. Untuk uji makna, bilangan 18 memenuhi kedua proposisi; bilangan 12 menunjukkan bahwa konsekuen dapat gagal ketika anteseden gagal, tetapi tidak menjadi contoh tandingan bagi konvers.</p>
-<h4>Batas Cakupan</h4>
-<p>Latihan ini berfokus pada proposisi yang dapat diperlakukan sebagai satu kesatuan. Kalimat yang mengandung “dan”, “atau”, “semua”, atau “ada” mungkin memerlukan simbol tambahan dan aturan negasi operator yang tidak dikembangkan di sini.</p>
-<h4>Keterkaitan</h4>
-<p>Ketepatan translasi menjadi prasyarat untuk menyusun pembuktian langsung atau kontraposisi. Uraian tentang bentuk argumen dan penulisan bukti dapat dirujuk pada Velleman (2019); perlakuan formal logika proposisional juga terdapat pada Rosen (2019).</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan translasi meliputi menukar $p$ dan $q$ sebelum memastikan arti klausa, menulis $\neg q$ sebagai negasi hanya satu kata, atau memberi tanda negasi pada seluruh implikasi ketika yang diminta adalah invers. Setelah menulis simbol, bacakan kembali kalimatnya untuk memastikan setiap bagian sesuai dengan definisi awal.</p>
-</details>
-<details>
-<summary><h3>F. Membedakan pasangan ekuivalen dan non-ekuivalen</h3></summary>
-<p><strong>Brief:</strong> Subbab penutup ini menggunakan tabel kebenaran dan contoh penilaian untuk mengelompokkan pasangan yang ekuivalen dan yang tidak ekuivalen, sekaligus menguatkan batas kesimpulan dari satu contoh.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menentukan apakah dua bentuk memiliki nilai kebenaran sama pada semua kemungkinan, mengenali pasangan ekuivalen di antara empat bentuk, dan menggunakan satu baris tabel atau satu contoh tandingan secara tepat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dua proposisi ekuivalen jika nilai kebenarannya sama pada setiap kemungkinan nilai komponen.</li>
-<li>Pasangan $(p \to q)$ dan $(\neg q \to \neg p)$ ekuivalen; demikian pula $(q \to p)$ dan $(\neg p \to \neg q)$.</li>
-<li>Implikasi asal tidak ekuivalen dengan konvers pada semua penilaian, dan tidak ekuivalen dengan invers.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Notasi $A \equiv B$ menyatakan bahwa bentuk $A$ dan $B$ ekuivalen secara logis. Ekuivalensi menuntut kesamaan nilai kebenaran untuk semua kombinasi $p$ dan $q$, bukan hanya untuk satu contoh kalimat. Pada empat bentuk yang dipelajari, hasilnya ialah $(p \to q) \equiv (\neg q \to \neg p)$ dan $(q \to p) \equiv (\neg p \to \neg q)$. Hubungan antara dua kelompok itu tidak menyatakan bahwa anggota kelompok pertama ekuivalen dengan anggota kelompok kedua.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk membandingkan dua bentuk, buat empat baris nilai $p$ dan $q$: benar-benar, benar-salah, salah-benar, dan salah-salah. Hitung kolom tiap bentuk; pasangan ekuivalen mempunyai kolom akhir yang sama pada semua baris. Contoh pembeda untuk $p \to q$ dan $q \to p$ ialah $p$ benar dan $q$ salah: implikasi asal salah, sedangkan konvers benar. Untuk invers, pada baris yang sama $\neg p \to \neg q$ benar, sehingga implikasi asal dan invers juga berbeda. Satu baris berbeda sudah cukup membuktikan non-ekuivalensi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Latihan: kelompokkan pasangan berikut: (1) $p \to q$ dan $\neg q \to \neg p$; (2) $q \to p$ dan $\neg p \to \neg q$; (3) $p \to q$ dan $q \to p$. Jawaban: pasangan (1) dan (2) ekuivalen; pasangan (3) tidak ekuivalen, dengan penilaian $p$ benar dan $q$ salah sebagai pembeda. Latihan lanjutan: jika $p$ salah dan $q$ benar, hitung nilai $p \to q$, $q \to p$, $\neg p \to \neg q$, dan $\neg q \to \neg p$. Jawaban berurutan: benar, salah, salah, benar. Hasil ini kembali memperlihatkan pasangan ekuivalen yang telah disebutkan.</p>
-<h4>Batas Cakupan</h4>
-<p>Metode tabel ini berlaku untuk proposisi dengan dua komponen dan operator yang telah diperkenalkan. Untuk kalimat bahasa alami yang maknanya berubah menurut konteks, nilai logis harus ditetapkan setelah pembacaan proposisionalnya jelas.</p>
-<h4>Keterkaitan</h4>
-<p>Bagian ini merangkum hubungan konvers, invers, dan kontraposisi dari seluruh bab serta menyiapkan pembaca untuk membangun argumen. Pembahasan kondisional dan batas pembacaan kondisional bahasa alami tersedia dalam Edgington (2020); logika proposisional sebagai alat pemodelan juga dijelaskan oleh Huth dan Ryan (2004).</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menyatakan dua bentuk ekuivalen hanya karena sama-sama benar pada satu contoh. Jangan pula menyebut pasangan non-ekuivalen berdasarkan satu kalimat yang tidak menetapkan nilai $p$ dan $q$ dengan jelas. Gunakan tabel untuk membuktikan kesamaan pada seluruh baris atau satu penilaian yang membedakan keduanya untuk membuktikan ketidaksetaraan.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 5: Ekuivalensi implikasi dan kontraposisi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguji kesetaraan implikasi dengan kontraposisinya, lalu membedakan kesetaraan tersebut dari hubungan konvers dan invers. Pembahasan dibatasi pada logika proposisional klasik serta penerapan pembuktian pada bilangan bulat; penalaran tentang implikasi bahasa sehari-hari tidak menjadi fokus.</p>
-<details>
-<summary><h3>A. Pembuktian kesetaraan (p → q) ≡ (¬q → ¬p) lewat tabel</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menunjukkan melalui tabel kebenaran bahwa implikasi dan kontraposisinya selalu bernilai sama. Hasil tabel menjadi landasan untuk mengganti bentuk pernyataan dalam pembuktian.</p>
-<h4>Tujuan</h4>
-<p>Setelah mempelajari bagian ini, pembaca dapat menyusun tabel kebenaran untuk $p \to q$ dan $\neg q \to \neg p$, membandingkan kolom hasilnya, serta menyatakan dengan tepat mengapa kedua rumus ekuivalen.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi material hanya bernilai salah ketika anteseden benar dan konsekuen salah.</li>
-<li>Negasi membalik nilai kebenaran suatu proposisi.</li>
-<li>Kesamaan seluruh nilai dalam dua kolom membuktikan ekuivalensi logis.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk proposisi $p$ dan $q$, rumus $p \to q$ dibaca “jika $p$, maka $q$”. Kontraposisinya adalah $\neg q \to \neg p$: urutan proposisi ditukar, kemudian masing-masing dinegasikan. Notasi $A \equiv B$ menyatakan bahwa rumus $A$ dan $B$ memiliki nilai kebenaran yang sama untuk setiap penetapan nilai pada proposisi penyusunnya. Ini berbeda dari tanda $\leftrightarrow$ yang dapat dipakai sebagai konektif di dalam suatu rumus.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Susun empat baris untuk pasangan nilai $p$ dan $q$. Hitung $\neg p$ serta $\neg q$, lalu evaluasi kedua implikasi. Ingat bahwa $A \to B$ setara dengan $\neg A \lor B$ dan salah hanya pada baris $A$ benar, $B$ salah. Tabel berikut memperlihatkan hasilnya:</p>
-<table>
-<thead><tr><th>$p$</th><th>$q$</th><th>$p \to q$</th><th>$\neg q$</th><th>$\neg p$</th><th>$\neg q \to \neg p$</th></tr></thead>
-<tbody>
-<tr><td>B</td><td>B</td><td>B</td><td>S</td><td>S</td><td>B</td></tr>
-<tr><td>B</td><td>S</td><td>S</td><td>B</td><td>S</td><td>S</td></tr>
-<tr><td>S</td><td>B</td><td>B</td><td>S</td><td>B</td><td>B</td></tr>
-<tr><td>S</td><td>S</td><td>B</td><td>B</td><td>B</td><td>B</td></tr>
-</tbody>
-</table>
-<p>B berarti benar dan S berarti salah. Kolom ketiga dan keenam identik, sehingga $(p \to q) \equiv (\neg q \to \neg p)$. Bentuk aljabar memberi pemeriksaan lain: $p \to q \equiv \neg p \lor q$, sedangkan $\neg q \to \neg p \equiv \neg(\neg q) \lor \neg p \equiv q \lor \neg p$. Dengan hukum komutatif disjungsi, kedua bentuk sama. Uraian implikasi dalam logika formal dapat dibandingkan dengan pembahasan <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Misalkan $p$ berarti “bilangan bulat $n$ habis dibagi 4” dan $q$ berarti “$n$ genap”. Pernyataan “jika $n$ habis dibagi 4, maka $n$ genap” berkontraposisi “jika $n$ tidak genap, maka $n$ tidak habis dibagi 4”. Keduanya bernilai sama untuk setiap bilangan bulat $n$. <strong>Latihan:</strong> Buat tabel empat baris bagi $r \to s$ dan $\neg s \to \neg r$. Tuliskan baris yang membuat kedua implikasi bernilai salah dan simpulkan ekuivalensinya.</p>
-<h4>Batas Cakupan</h4>
-<p>Tabel ini membuktikan kesetaraan untuk implikasi material dalam logika klasik. Tabel tidak dengan sendirinya menetapkan bahwa setiap penggunaan kata “jika” dalam percakapan atau teks ilmiah memiliki perilaku yang sama; konteks dapat memberi syarat tambahan pada suatu kalimat kondisional.</p>
-<h4>Keterkaitan</h4>
-<p>Kesetaraan pada tabel memungkinkan pembuktian suatu implikasi dilakukan melalui kontraposisinya. Langkah penerapan itu dibahas pada subbab B, sedangkan pasangan konvers dan invers pada subbab C memiliki pola kesetaraan yang berbeda.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah menulis konvers $q \to p$ sebagai kontraposisi. Kontraposisi harus memuat negasi pada kedua proposisi sekaligus pertukaran posisi, yakni $\neg q \to \neg p$. Kesalahan lain adalah menyimpulkan ekuivalensi hanya dari beberapa contoh nilai, bukan dari seluruh baris tabel.</p>
-</details>
-<details>
-<summary><h3>B. Strategi pembuktian dengan kontraposisi pada bilangan bulat</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menerapkan kesetaraan logis untuk membuktikan implikasi tentang bilangan bulat. Pembaca berlatih mengubah sasaran pembuktian menjadi pernyataan “jika kesimpulan salah, maka hipotesis salah”.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat mengenali kapan kontraposisi menyederhanakan pembuktian, menuliskan negasi hipotesis dan kesimpulan dengan benar, serta menyusun argumen yang menggunakan definisi keterbagian atau paritas.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Nyatakan dahulu hipotesis $P(n)$ dan kesimpulan $Q(n)$ secara presisi.</li>
-<li>Tulis target kontraposisi $\neg Q(n) \to \neg P(n)$.</li>
-<li>Gunakan definisi bilangan genap, ganjil, dan keterbagian sebagai bentuk aljabar.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk bilangan bulat $a$ dan $b$, $a \mid b$ berarti terdapat $k \in \mathbb{Z}$ sehingga $b=ak$. Bilangan bulat $n$ genap jika terdapat $k \in \mathbb{Z}$ dengan $n=2k$; bilangan itu ganjil jika $n=2k+1$ untuk suatu $k \in \mathbb{Z}$. Jika teorema berbentuk $\forall n \in \mathbb{Z},\, P(n) \to Q(n)$, kontraposisinya ialah $\forall n \in \mathbb{Z},\, \neg Q(n) \to \neg P(n)$.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Gunakan urutan berikut. Pertama, tetapkan domain serta arti $P$ dan $Q$. Kedua, balik sasaran: andaikan $\neg Q$ benar dan buktikan $\neg P$. Ketiga, ubah asumsi menjadi bentuk yang dapat dihitung menurut definisi. Keempat, simpulkan kontraposisinya telah terbukti, lalu nyatakan bahwa implikasi asal mengikuti karena $(P \to Q) \equiv (\neg Q \to \neg P)$. Hindari membuktikan kebalikan yang berbeda, yaitu $Q \to P$.</p>
-<h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh pembuktian:</strong> Jika $n^2$ genap, maka $n$ genap, untuk $n \in \mathbb{Z}$. Buktikan kontraposisinya: jika $n$ ganjil, maka $n^2$ ganjil. Andaikan $n$ ganjil. Berdasarkan definisi, ada $k \in \mathbb{Z}$ sehingga $n=2k+1$. Maka $n^2=(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1$. Karena $2k^2+2k$ bilangan bulat, $n^2$ ganjil. Ini membuktikan bahwa jika $n^2$ tidak genap, maka $n$ tidak genap; untuk bilangan bulat, “tidak genap” berarti ganjil. Jadi implikasi asal terbukti. Strategi mengubah sasaran pembuktian ini sejalan dengan pendekatan pembuktian dalam <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>. <strong>Latihan:</strong> Buktikan dengan kontraposisi: jika $5 \mid n^2$, maka $5 \mid n$. Petunjuk: untuk negasi kesimpulan, periksa kemungkinan sisa $n$ ketika dibagi 5, lalu tunjukkan kuadratnya tidak bersisa 0.</p>
-<h4>Batas Cakupan</h4>
-<p>Contoh mengandalkan fakta bahwa bilangan bulat yang tidak genap adalah ganjil. Pada domain lain, atau untuk sifat yang tidak memiliki pembagian menjadi dua kemungkinan tersebut, langkah itu tidak otomatis berlaku. Latihan terakhir meminta pembuktian tambahan tentang sisa modulo 5 dan bukan hasil yang dapat diasumsikan tanpa pembenaran.</p>
-<h4>Keterkaitan</h4>
-<p>Subbab A membenarkan perubahan implikasi menjadi kontraposisinya secara formal. Di sini perubahan itu dipakai untuk memilih jalur aljabar yang lebih mudah; subbab E akan membandingkan jalur tersebut dengan bukti langsung berdasarkan bentuk asumsi dan sasaran.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan menulis “andaikan $n$ genap” saat membuktikan kontraposisi teorema pada contoh; asumsi yang benar ialah $n$ ganjil. Jangan pula menyimpulkan bahwa $n^2$ ganjil hanya karena beberapa nilai awal menunjukkannya. Argumen harus berlaku bagi sembarang $n$ dalam domain yang dinyatakan.</p>
-</details>
-<details>
-<summary><h3>C. Kesetaraan konvers dengan invers (q → p) ≡ (¬p → ¬q)</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membandingkan konvers suatu implikasi dengan inversnya. Kesetaraan pasangan ini tidak berarti keduanya setara dengan implikasi asal.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat membentuk konvers dan invers dari $p \to q$, membuktikan kesetaraan keduanya, serta menjelaskan perbedaannya dari kontraposisi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Konvers menukar anteseden dan konsekuen tanpa negasi.</li>
-<li>Invers menegasikan kedua proposisi tanpa menukar urutannya.</li>
-<li>Konvers suatu implikasi merupakan kontraposisi dari inversnya.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Dari $p \to q$, konversnya adalah $q \to p$, sedangkan inversnya adalah $\neg p \to \neg q$. Kontraposisi implikasi asal adalah $\neg q \to \neg p$. Nama-nama ini ditentukan relatif terhadap pernyataan asal; pertukaran posisi atau negasi harus diterapkan secara konsisten agar tidak tertukar.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Gunakan identitas implikasi material: $q \to p \equiv \neg q \lor p$. Untuk invers, $\neg p \to \neg q \equiv \neg(\neg p) \lor \neg q \equiv p \lor \neg q$. Dengan komutativitas disjungsi, $\neg q \lor p \equiv p \lor \neg q$, sehingga $(q \to p) \equiv (\neg p \to \neg q)$. Cara lain ialah menerapkan teorema kontraposisi pada $q \to p$: kontraposisinya tepat $\neg p \to \neg q$. Dalam pembuktian, tentukan dahulu implikasi yang sedang dibicarakan; jangan mengganti arah hanya berdasarkan bunyi kalimat.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Ambil $p$: “$n$ habis dibagi 6” dan $q$: “$n$ habis dibagi 3”. Konversnya menyatakan “jika $n$ habis dibagi 3, maka $n$ habis dibagi 6”. Inversnya menyatakan “jika $n$ tidak habis dibagi 6, maka $n$ tidak habis dibagi 3”. Keduanya bernilai sama untuk setiap $n$, meskipun keduanya tidak selalu benar. Konvers dari implikasi asal bukan teorema hanya karena implikasi asal benar. <strong>Latihan:</strong> Untuk “jika suatu bilangan bulat kelipatan 8, maka bilangan itu genap”, tuliskan konvers dan invers. Gunakan rumus pada bagian ini untuk menyatakan hubungan logis di antara dua pernyataan baru tersebut, tanpa mengklaim bahwa keduanya benar.</p>
-<h4>Batas Cakupan</h4>
-<p>Kesetaraan yang dibuktikan adalah hubungan antara konvers dan invers untuk setiap pasangan proposisi, bukan penilaian kebenaran suatu klaim matematika tertentu. Benar atau salahnya masing-masing klaim bergantung pada makna proposisi dan domain yang dipakai.</p>
-<h4>Keterkaitan</h4>
-<p>Pasangan ini mengikuti teorema kontraposisi jika $q \to p$ diperlakukan sebagai implikasi baru. Perbedaan antara pasangan tersebut dan implikasi asal penting saat menilai penalaran; subbab D menggunakan contoh tandingan untuk menguji klaim yang membalik arah tanpa dasar. Rujukan: Velleman (2019)..</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan umum ialah menyamakan konvers $q \to p$ dengan kontraposisi $\neg q \to \neg p$. Kesalahan lain adalah menganggap bahwa jika suatu implikasi benar, konversnya juga benar. Kesetaraan konvers dengan invers hanya menyatakan bahwa nilai kebenaran keduanya sama satu sama lain.</p>
-</details>
-<details>
-<summary><h3>D. Uji contoh penyangkal untuk konvers yang keliru</h3></summary>
-<p><strong>Brief:</strong> Bagian ini memakai contoh penyangkal untuk membuktikan bahwa suatu konvers tidak berlaku. Satu kasus yang memenuhi hipotesis konvers tetapi menggagalkan kesimpulannya sudah cukup untuk menunjukkan bahwa klaim universal itu salah.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat membedakan pengujian klaim universal dari pembuktian, menemukan nilai yang memenuhi anteseden tetapi tidak memenuhi konsekuen, serta menyatakan dengan jelas kesimpulan yang digugurkan oleh contoh penyangkal.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Konvers $q \to p$ diuji sebagai klaim tersendiri, bukan dianggap mengikuti dari $p \to q$.</li>
-<li>Contoh penyangkal harus membuat anteseden benar dan konsekuen salah.</li>
-<li>Satu contoh membantah klaim untuk semua anggota domain, tetapi tidak membuktikan klaim lain.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk membantah pernyataan universal $\forall x \in D,\, Q(x) \to P(x)$, cukup menemukan $a \in D$ sehingga $Q(a)$ benar dan $P(a)$ salah. Pada nilai itu, implikasi konvers bernilai salah. Contoh penyangkal berbeda dari contoh pendukung: beberapa nilai yang cocok dengan suatu klaim tidak membuktikan bahwa klaim berlaku bagi seluruh domain.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Tulis klaim asal $P(x) \to Q(x)$, kemudian tulis konversnya $Q(x) \to P(x)$. Cari objek dalam domain yang memenuhi $Q$ tetapi tidak memenuhi $P$. Verifikasi kedua kondisi itu secara terpisah dan simpulkan bahwa konvers gagal. Jika pencarian tidak segera berhasil, periksa definisi, batas domain, nilai kecil, atau kasus batas; kegagalan menemukan contoh bukan bukti bahwa konvers benar. Pembedaan antara bentuk logis kondisional dan penggunaan kondisional dalam bahasa dapat ditelusuri pada <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>; contoh di sini tetap dinilai menurut implikasi material.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk bilangan bulat $n$, pernyataan “jika $n$ habis dibagi 4, maka $n$ genap” benar. Konversnya adalah “jika $n$ genap, maka $n$ habis dibagi 4”. Ambil $n=2$: $n$ genap, tetapi 2 tidak habis dibagi 4. Jadi $n=2$ membuat anteseden konvers benar dan konsekuennya salah; konvers tersebut terbantahkan. Contoh ini tidak menggugurkan implikasi asal. <strong>Latihan:</strong> Uji konvers pernyataan “jika $n$ habis dibagi 10, maka $n$ habis dibagi 5” pada domain bilangan bulat. Jika konvers salah, berikan satu bilangan dan periksa dua syarat contoh penyangkal; jika benar, berikan alasan yang berlaku untuk setiap bilangan bulat.</p>
-<h4>Batas Cakupan</h4>
-<p>Contoh penyangkal cukup untuk menolak klaim universal, tetapi tidak menjelaskan seluruh struktur himpunan nilai yang memenuhi atau menggagalkan klaim. Untuk klaim dengan domain terbatas, contoh harus benar-benar berada di dalam domain tersebut. Pernyataan tentang implikasi material di sini tidak dimaksudkan sebagai teori lengkap kondisional bahasa alami.</p>
-<h4>Keterkaitan</h4>
-<p>Bagian ini menguatkan perbedaan antara kesetaraan kontraposisi dan dugaan keliru bahwa konvers mengikuti dari implikasi. Bersama subbab C, metode contoh penyangkal membantu menentukan klaim mana yang perlu dibuktikan dan mana yang sudah dapat ditolak dengan satu kasus.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan memilih contoh yang membuat anteseden konvers salah; dalam keadaan itu implikasi material justru bernilai benar dan contoh tersebut tidak membantah klaim. Jangan pula memakai satu contoh yang cocok sebagai bukti universal. Pastikan angka yang dipilih memenuhi domain dan semua syarat yang tercantum.</p>
-</details>
-<details>
-<summary><h3>E. Kriteria memilih bukti langsung versus kontraposisi</h3></summary>
-<p><strong>Brief:</strong> Subbab penutup menyajikan kriteria praktis untuk memilih antara bukti langsung dan bukti dengan kontraposisi. Pemilihan metode didasarkan pada bentuk asumsi dan kemudahan menghasilkan kesimpulan, bukan pada perbedaan kekuatan logis.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat memetakan hipotesis dan kesimpulan suatu implikasi, membandingkan dua strategi pembuktian yang ekuivalen, lalu memilih jalur yang menghasilkan argumen paling teratur dan paling mudah diverifikasi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Bukti langsung memulai dari $P$ dan menurunkan $Q$.</li>
-<li>Bukti kontraposisi memulai dari $\neg Q$ dan menurunkan $\neg P$.</li>
-<li>Definisi aljabar, paritas, keterbagian, dan sifat bilangan dapat membuat salah satu asumsi lebih produktif.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk membuktikan $P \to Q$ secara langsung, andaikan $P$ benar dan turunkan $Q$. Untuk membuktikannya dengan kontraposisi, andaikan $\neg Q$ benar dan turunkan $\neg P$. Karena $(P \to Q) \equiv (\neg Q \to \neg P)$, kedua pendekatan membuktikan teorema yang sama dalam logika klasik. Bukti kontradiksi memiliki susunan tujuan tersendiri dan tidak perlu disamakan namanya dengan bukti kontraposisi.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Sebelum memilih, tulis satu kalimat formal dengan domain yang jelas. Periksa apakah asumsi $P$ langsung memberi bentuk yang berguna untuk mencapai $Q$. Jika tidak, negasikan $Q$ dengan hati-hati dan periksa apakah asumsi itu memberi bentuk yang lebih kuat untuk meniadakan $P$. Pilih jalur dengan langkah paling transparan, lalu tutup bukti dengan menyebut kesimpulan yang tepat. Sebagai panduan, jika hipotesis menyatakan suatu objek memiliki bentuk tertentu, bukti langsung sering mudah; jika kesimpulan menolak suatu bentuk yang dapat dinyatakan eksplisit, kontraposisi sering menguntungkan. Panduan ini bukan aturan mutlak. Pembahasan tentang struktur bukti dapat dibandingkan dengan Velleman (2019), sedangkan kerangka logika proposisional tersedia dalam <a href="https://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Untuk teorema “jika $n^2$ genap, maka $n$ genap”, pembuktian langsung dapat memerlukan pemeriksaan bagaimana paritas $n^2$ membatasi paritas $n$. Kontraposisi memberi sasaran yang langsung dapat ditulis: jika $n$ ganjil, maka $n^2$ ganjil, lalu gunakan $n=2k+1$. Karena bentuk ganjil segera menghasilkan kuadrat ganjil, kontraposisi lebih ringkas. <strong>Latihan:</strong> Untuk klaim “jika $n$ genap, maka $n^2$ genap”, tulis langkah awal bukti langsung dan bukti kontraposisi. Dalam bukti langsung, gunakan $n=2k$; dalam kontraposisi, gunakan bahwa $n$ tidak genap berarti ganjil. Bandingkan mana yang lebih singkat dan jelaskan alasannya dalam satu atau dua kalimat.</p>
-<h4>Batas Cakupan</h4>
-<p>Kriteria ini merupakan alat memilih strategi, bukan algoritme yang selalu menentukan satu metode terbaik. Ada teorema yang dapat dibuktikan dengan kedua cara, ada pula yang lebih jelas melalui pendekatan lain. Keabsahan bukti tetap bergantung pada definisi yang tepat dan penalaran yang mencakup seluruh domain.</p>
-<h4>Keterkaitan</h4>
-<p>Subbab A menetapkan ekuivalensi yang membuat pilihan strategi ini sah. Subbab B menunjukkan penggunaan kontraposisi pada bilangan bulat, sedangkan subbab C dan D mencegah kekeliruan mengubah implikasi menjadi konvers tanpa pembuktian.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan memulai bukti kontraposisi dengan mengandaikan $P$; itu adalah langkah awal bukti langsung. Jangan menyimpulkan bahwa suatu metode lebih benar hanya karena lebih singkat. Periksa pula negasi kesimpulan: negasi dari “$n$ habis dibagi 3” adalah “$n$ tidak habis dibagi 3”, bukan “$n$ habis dibagi 3 dengan sisa tertentu” sebelum sifat sisa itu dibuktikan.</p>
-</details>
+<p><strong>Catatan:</strong> Bab ini memusatkan perhatian pada hukum fundamental $(p \to q) \equiv (\neg q \to \neg p)$: pembuktian aljabar lewat bentuk disjungsi, penggunaan praktis untuk membalik kalimat aturan yang kaku, pengantar intuisi bukti dengan kontraposisi, serta jebakan memakainya terbalik.</p>
+  <details>
+  <summary><h3>A. Pembuktian aljabar $(p \to q) \equiv (\neg q \to \neg p)$</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kesamaan implikasi dan kontraposisi tanpa tabel, memakai sifat komutatif dan involusi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan $\neg q \to \neg p$ dari $p \to q$ dalam tiga baris manipulasi simbol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: ubah $\neg q \to \neg p$ menjadi $\neg(\neg q) \lor \neg p$ (ekuivalensi material).</li>
+    <li>Langkah 2: terapkan involusi menjadi $q \lor \neg p$.</li>
+    <li>Langkah 3: terapkan komutatif menjadi $\neg p \lor q \equiv p \to q$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua pernyataan yang ekuivalen secara logis memiliki nilai kebenaran sama persis di setiap keadaan dunia yang mungkin.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rantai pembuktian: $\neg q \to \neg p \equiv \neg\neg q \lor \neg p \equiv q \lor \neg p \equiv \neg p \lor q \equiv p \to q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mulai dari 'Jika tidak lulus, maka tidak mendapat sertifikat' ($\neg l \to \neg s$). Ubah ke disjungsi: $l \lor \neg s \equiv \neg s \lor l \equiv s \to l$ ('Jika mendapat sertifikat, maka lulus'). Latihan: Buktikan secara aljabar bahwa konvers ($q \to p$) ekuivalen dengan invers ($\neg p \to \neg q$)!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukti formal deduksi alami berada di rumpun 02 dan Buku 06.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memakai ekuivalensi material dari Bab 2.C. (Sumber: Stanford CS103, Mathematical Logic Lecture 05).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kesamaan ini hanya berlaku bila kedua proposisi bersifat sebab-akibat.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menafsirkan ulang aturan menggunakan kontraposisi agar lebih mudah dicek</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan kontraposisi untuk memeriksa pelanggaran atau kepatuhan aturan dari sisi akibat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah aturan rumit ke bentuk kontraposisinya untuk mempercepat verifikasi lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika akibat ($q$) mudah diamati tetapi syarat ($p$) tersembunyi, cek $\neg q$ lebih praktis.</li>
+    <li>Contoh pemeriksaan dokumen, kelulusan, dan pengujian perangkat.</li>
+    <li>Kedua bentuk memiliki nilai kebenaran identik sehingga sah dipakai bergantian.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Strategi pengecekan kontrapositif memanfaatkan fakta bahwa menemukan $\neg q$ secara pasti memaksa $\neg p$ apabila aturan $p \to q$ berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat membaca pengumuman '$p \to q$', tuliskan versi kontraposisinya '$\neg q \to \neg p$' sebagai sudut pandang pemeriksaan kedua.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Aturan: 'Jika mahasiswa terdaftar resmi, ia menerima email konfirmasi' ($t \to e$). Jika Dita TIDAK menerima email konfirmasi ($\neg e$), kita langsung tahu ia belum terdaftar resmi ($\neg t$). Latihan: Tulis versi kontraposisi dari 'Jika mesin bekerja normal, lampu hijau menyala' untuk memudahkan teknisi!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan resmi aturan inferensi *Modus Tollens* berada di Buku 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 4.C ke dalam verifikasi kasus nyata Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan $\neg p$ hanya dari informasi $\neg q$ tanpa memastikan aturan $p \to q$ benar-benar berlaku.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengantar intuisi pembuktian matematika lewat kontraposisi</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan mengapa beberapa pernyataan bilangan jauh lebih mudah dibuktikan lewat kontraposisinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah pernyataan target bukti '$p \to q$' menjadi '$\neg q \to \neg p$' sebelum memulai perhitungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh klasik: 'Jika $n^2$ genap, maka $n$ genap'.</li>
+    <li>Bukti langsung sulit (harus tarik akar), sedangkan kontraposisi ('Jika $n$ ganjil, maka $n^2$ ganjil') sangat mudah.</li>
+    <li>Langkah singkat: tulis $n = 2k + 1$, kuadratkan menjadi $n^2 = 2(2k^2 + 2k) + 1$ (ganjil).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bukti dengan kontraposisi membuktikan $p \to q$ secara tidak langsung dengan mengasumsikan $\neg q$ dan menurunkan $\neg p$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Nyatakan bentuk kontraposisi $\neg q \to \neg p$. 2) Misalkan $\neg q$ benar. 3) Gunakan aljabar sederhana hingga diperoleh $\neg p$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk membuktikan 'Jika $3n + 2$ ganjil, maka $n$ ganjil', buktikan kontraposisinya: 'Jika $n$ genap ($n=2k$), maka $3n+2 = 3(2k)+2 = 2(3k+1)$ genap'. Selesai! Latihan: Tuliskan pernyataan kontraposisi yang harus dibuktikan untuk teorema 'Jika $x + y$ ganjil, maka salah satu dari $x$ atau $y$ genap'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teknik pembuktian formal lengkap (kontradiksi, induksi, kasus) berada di rumpun 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan peran penting kontraposisi di seluruh cabang matematika. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mulai membuktikan dengan memisalkan $\neg p$ (malah mencoba membuktikan invers) bukan $\neg q$.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghindari jebakan: kapan kontraposisi sah vs konvers tidak sah</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas tegas antara kesimpulan yang terjamin benar dan tebakan yang bisa salah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan pasangan aturan ekuivalen ($\neg q \to \neg p$) dari pasangan tidak ekuivalen ($q \to p$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skenario aturan: 'Jika hujan, jalan basah'.</li>
+    <li>Sah: 'Jika jalan tidak basah, maka tidak hujan' (kontraposisi).</li>
+    <li>Tidak sah: 'Jika jalan basah, maka hujan' (konvers) atau 'Jika tidak hujan, maka jalan tidak basah' (invers).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengganti $p \to q$ dengan $q \to p$ atau $\neg p \to \neg q$ dalam sebuah argumen adalah kesalahan logika (fallacy).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa cepat: apakah kedua klausa ditukar **dan** dinegasikan? Jika hanya salah satunya, jangan pernah mengganti pernyataan asal dengannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari aturan 'Jika nilai $\ge 80$, siswa mendapat A', pernyataan 'Jika tidak mendapat A, maka nilai $< 80$' adalah SAH (kontraposisi), tetapi 'Jika tidak mendapat nilai $\ge 80$, tidak mendapat A' adalah INVERS (tidak otomatis sah jika nilai $78$ bisa dibulatkan). Latihan: Identifikasi mana yang sah dari dua klaim turunan 'Jika listrik padam, komputer mati'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Katalog lengkap argumen keliru (menegaskan konsekuen / menyangkal anteseden) dibahas di Buku 31.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 4.D dan menjadi bahan koreksi Bab 15. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar menamakan 'Jika tidak hujan maka tidak basah' sebagai kontraposisi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan transformasi cepat ke kontraposisi berulang</h3></summary>
+  <p><strong>Catatan:</strong> Melatih refleks siswa mengenali bahwa kontraposisi dari kontraposisi mengembalikan pernyataan awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan dua kali transformasi kontraposisi kembali ke $p \to q$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat involusi kontraposisi: $\text{kontraposisi}(\text{kontraposisi}(p \to q)) \equiv p \to q$.</li>
+    <li>Aplikasi pada pernyataan yang memuat negasi ganda di kedua sisinya.</li>
+    <li>Verifikasi kesamaan pada kalimat aturan sehari-hari.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menerapkan operasi kontraposisi dua kali berturut-turut bertindak seperti cermin ganda yang mengembalikan kalimat persis ke bentuk semula.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah $p \to q$ menjadi $\neg q \to \neg p$, lalu tukar dan negasikan lagi menjadi $\neg\neg p \to \neg\neg q \equiv p \to q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pernyataan 'Jika tidak hadir, maka tidak dapat nilai' ($\neg h \to \neg n$) bila dikontraposisikan sekali menjadi 'Jika dapat nilai, maka hadir' ($n \to h$) yang jauh lebih positif dan mudah dibaca! Latihan: Sederhanakan $\neg b \to \neg a$ menjadi implikasi positif!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku pada implikasi tunggal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih kepekaan baca cepat sebelum masuk ke biimplikasi (Bab 6). (Sumber: Philadelphia University, Ch 1: Logic and Proofs, p. 23–24).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kalimat penuh negasi ganda ketika bentuk kontraposisinya sebenarnya jauh lebih bersih dan ringkas.</p>
+  </details>
 </details>
 <details>
 <summary><h2>Bab 6: Biimplikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas biimplikasi sebagai hubungan dua arah antara proposisi, cara menentukan nilai kebenarannya, serta penggunaannya dalam pernyataan klasifikasi. Pembahasan dibatasi pada logika proposisional klasik dan tidak mengulas secara mendalam penafsiran kondisional dalam bahasa sehari-hari.</p>
-<details>
-<summary><h3>A. Konsep jika dan hanya jika (iff) sebagai konjungsi dua arah</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menjelaskan makna “jika dan hanya jika” dengan memisahkan tuntutan dari masing-masing arah.</p>
-<h4>Tujuan</h4>
-<p>Setelah mempelajari subbab ini, pembaca dapat menguraikan pernyataan “$p$ jika dan hanya jika $q$” menjadi dua implikasi, lalu menjelaskan mengapa kedua arah itu harus dipenuhi agar pernyataan tersebut benar.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Arah pertama: jika $p$ benar, maka $q$ benar, ditulis $p \to q$.</li>
-<li>Arah kedua: jika $q$ benar, maka $p$ benar, ditulis $q \to p$.</li>
-<li>Biimplikasi menuntut kedua implikasi tersebut sekaligus.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Biimplikasi antara proposisi $p$ dan $q$ adalah pernyataan yang benar tepat ketika $p$ mengimplikasikan $q$ dan $q$ mengimplikasikan $p$. Secara simbolik, “$p$ jika dan hanya jika $q$” ditulis $p \leftrightarrow q$ dan dapat diuraikan menjadi $(p \to q) \land (q \to p)$. Istilah bahasa Inggrisnya ialah “if and only if”, yang lazim disingkat “iff”. Dalam pernyataan ini, $p$ dan $q$ dapat saling dipertukarkan dari segi keterikutan logis: tidak ada arah yang boleh diabaikan.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguji klaim “$p$ iff $q$”, tuliskan dua pertanyaan terpisah: “Apakah setiap keadaan yang membuat $p$ benar juga membuat $q$ benar?” dan “Apakah setiap keadaan yang membuat $q$ benar juga membuat $p$ benar?” Jawaban “ya” untuk keduanya mendukung biimplikasi. Jika salah satu arah gagal, seluruh biimplikasi gagal. Misalnya, untuk klaim “bilangan bulat $n$ genap jika dan hanya jika $n$ habis dibagi 2”, arah pertama menyatakan bahwa bilangan genap habis dibagi 2; arah kedua menyatakan bahwa bilangan bulat yang habis dibagi 2 adalah genap. Konteks domain bilangan bulat perlu dinyatakan agar istilah yang dipakai tidak ambigu.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Misalkan $p$: “bilangan bulat $n$ merupakan kelipatan 4” dan $q$: “$n$ habis dibagi 4”. Dalam domain bilangan bulat, kedua kalimat menyatakan syarat yang sama, sehingga klaim $p \leftrightarrow q$ dapat diperiksa melalui dua arah. <strong>Latihan:</strong> Untuk bilangan bulat $n$, misalkan $p$: “$n$ genap” dan $q$: “$n$ habis dibagi 2”. Tuliskan $p \to q$ dan $q \to p$ dalam kalimat, lalu tentukan apakah kedua arah benar. Nyatakan domain yang digunakan.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini memperkenalkan makna dua arah dalam logika proposisional klasik. Ia belum membahas kesetaraan dua himpunan, pembuktian formal dengan aturan inferensi, ataupun berbagai penafsiran kondisional dalam bahasa alami.</p>
-<h4>Keterkaitan</h4>
-<p>Penguraian dua arah menjadi dasar untuk membaca tabel kebenaran pada subbab B dan kesetaraan rumus pada subbab C. Untuk pengantar implikasi dan biimplikasi dalam logika diskret, lihat <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering terjadi ialah membuktikan hanya $p \to q$, lalu menyimpulkan $p \leftrightarrow q$. Arah balik $q \to p$ bukan pengulangan; arah itu memerlukan alasan tersendiri. Kesalahan lain adalah membaca “jika dan hanya jika” sebagai “jika” saja, sehingga syarat kecukupan diperiksa tetapi syarat keperluan terlewat.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan operator biimplikasi ($p \leftrightarrow q$, 'jika dan hanya jika') sebagai konjungsi dua implikasi saling berkebalikan ($p \to q$ dan $q \to p$), sifat komutatifnya, padanan bahasa alami, serta posisinya dalam hierarki prioritas operator.</p>
+  <details>
+  <summary><h3>A. Pengertian biimplikasi dan notasi '$p \leftrightarrow q$'</h3></summary>
+  <p><strong>Catatan:</strong> Memahami makna pernyataan dua arah 'jika dan hanya jika'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendefinisikan biimplikasi dan membacanya dalam berbagai padanan bahasa baku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Notasi $p \leftrightarrow q$ dibaca '$p$ jika dan hanya jika $q$' (disingkat <em>jhd</em> / <em>iff</em>).</li>
+    <li>Makna dua arah: $p \to q$ DAN $q \to p$ berlaku sekaligus.</li>
+    <li>Kondisi benar: $p$ dan $q$ memiliki nilai kebenaran sama (sama-sama B atau sama-sama S).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biimplikasi $p \leftrightarrow q$ adalah proposisi majemuk yang bernilai B jika dan hanya jika $p$ dan $q$ mempunyai nilai kebenaran yang identik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Definisi terurai: $p \leftrightarrow q \equiv (p \to q) \land (q \to p)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Suatu segitiga sama sisi jika dan hanya jika ketiga sudutnya sama besar' ($p \leftrightarrow q$) bernilai B karena kedua arahnya benar. Latihan: Tentukan nilai kebenaran '$x = 4$ jika dan hanya jika $x^2 = 16$' untuk $x = -4$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian formal kesetaraan antar-rumus biimplikasi berada di Buku 06.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan implikasi satu arah dari Bab 1–5. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1, Table 6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira '$p \leftrightarrow q$' hanya berarti '$p$ benar dan $q$ benar', padahal ketika keduanya Salah hasilnya juga Benar!</p>
+  </details>
+  <details>
+  <summary><h3>B. Memecah biimplikasi menjadi dua arah ($p \to q$) dan ($q \to p$)</h3></summary>
+  <p><strong>Catatan:</strong> Mengurai satu kalimat 'jika dan hanya jika' menjadi dua kewajiban terpisah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah biimplikasi menjadi arah maju dan arah balik untuk keperluan pemeriksaan maupun pembuktian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arah maju (<em>only if</em>): $p \to q$.</li>
+    <li>Arah balik (<em>if</em>): $q \to p$.</li>
+    <li>Keduanya harus sama-sama B agar $p \leftrightarrow q$ bernilai B.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membuktikan $p \leftrightarrow q$ selalu menuntut dua bukti terpisah: membuktikan $p \to q$ dan membuktikan konversnya $q \to p$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis dua kalimat terpisah: (1) Jika $p$, maka $q$; (2) Jika $q$, maka $p$. Jika salah satunya S, maka biimplikasi otomatis S.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk 'Bilangan bulat $n$ genap $\leftrightarrow n^2$ genap': arah maju '$n$ genap $\to n^2$ genap' (B), arah balik '$n^2$ genap $\to n$ genap' (B, terbukti di Bab 5.C), sehingga biimplikasinya B! Latihan: Pecah kalimat 'Pintu terbuka jika dan hanya jika alarm berbunyi' menjadi dua implikasi!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teknik bukti formal kedua arah diperdalam pada rumpun 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar penggunaan biimplikasi dalam definisi matematika pada Bab 9. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, Sec. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan satu arah ($p \to q$) lalu langsung menyimpulkan biimplikasi $p \leftrightarrow q$ benar.</p>
+  </details>
+  <details>
+  <summary><h3>C. Padanan bahasa: jika dan hanya jika, ekuivalen dengan, berlaku sebaliknya</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali frasa alternatif yang menandakan operator biimplikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerjemahkan beragam redaksi bahasa Indonesia dan Inggris ke simbol $\leftrightarrow$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Frasa baku: '$p$ jika dan hanya jika $q$' (<em>$p$ iff $q$</em>).</li>
+    <li>Frasa syarat: '$p$ adalah syarat perlu dan cukup bagi $q$' (diperdalam di Bab 8).</li>
+    <li>Frasa pembuktian: 'jika $p$ maka $q$, dan berlaku sebaliknya'.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh ungkapan yang menegaskan keberlakuan dua arah tanpa terkecuali dimodelkan sebagai $p \leftrightarrow q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji balik: pastikan teks memuat baik makna 'jika' maupun makna 'hanya jika' (tidak hanya salah satu).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Kupon dapat ditukar jika dan hanya jika masih dalam masa berlaku' memiliki makna sama dengan 'Jika kupon berlaku maka dapat ditukar, dan sebaliknya'. Latihan: Tuliskan tiga cara berbeda membaca $a \leftrightarrow b$ dalam bahasa Indonesia!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perbedaan gaya penulisan hukum yang panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan ke Bab 8 (Syarat perlu dan cukup). (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengartikan kalimat 'hanya jika' sebagai biimplikasi padahal hanya satu arah ($p \to q$).</p>
+  </details>
+  <details>
+  <summary><h3>D. Sifat komutatif biimplikasi dan prioritas terendah operator</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa $p \leftrightarrow q \equiv q \leftrightarrow p$ dan urutan pengerjaannya paling akhir.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menukar urutan operan biimplikasi serta memberi tanda kurung yang tepat pada rumus campuran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat komutatif: $p \leftrightarrow q \equiv q \leftrightarrow p$ (berbeda dari $\to$).</li>
+    <li>Hierarki prioritas penuh: `( )` $\to$ `¬` $\to$ `∧` $\to$ `∨` $\to$ `→` $\to$ `↔`.</li>
+    <li>Contoh: $p \land q \leftrightarrow r$ dibaca $(p \land q) \leftrightarrow r$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biimplikasi memiliki prioritas evaluasi paling rendah di antara seluruh operator logika proposisional dasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan dulu seluruh ekspresi $\neg, \land, \lor, \to$ di kiri dan kanan simbol $\leftrightarrow$, lalu bandingkan apakah kedua sisinya bernilai sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Evaluasi $\neg p \to q \leftrightarrow p \lor q$ saat $p$=S, $q$=B. Kiri: $(\neg\text{S} \to \text{B}) = (\text{B} \to \text{B}) = \text{B}$. Kanan: $(\text{S} \lor \text{B}) = \text{B}$. Akhir: $\text{B} \leftrightarrow \text{B} = \text{B}$. Latihan: Sisipkan tanda kurung penuh pada $p \lor q \leftrightarrow \neg r \land s$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sifat asosiatif berantai tiga biimplikasi secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan tangga prioritas dari Buku 03 Bab 9 dan Buku 04 Bab 1.E. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1, Table 8).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengerjakan $\leftrightarrow$ lebih dulu daripada $\land$ atau $\lor$ saat tidak ada tanda kurung.</p>
+  </details>
+  <details>
+  <summary><h3>E. Hubungan biimplikasi dengan negasi disjungsi eksklusif</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan kembali biimplikasi dengan operator XOR ($\oplus$) yang dipelajari di Buku 03.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali bahwa $p \leftrightarrow q$ selalu berlawanan nilai dengan $p \oplus q$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada Buku 03 Bab 5, $p \oplus q$ bernilai B bila $p$ dan $q$ BERBEDA.</li>
+    <li>Biimplikasi $p \leftrightarrow q$ bernilai B bila $p$ dan $q$ SAMA.</li>
+    <li>Kesimpulan langsung: $p \leftrightarrow q \equiv \neg(p \oplus q)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biimplikasi adalah komplemen (negasi) tepat dari disjungsi eksklusif (XNOR).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bila nilai $p \oplus q$ diketahui, cukup balikkan (B $\leftrightarrow$ S) untuk memperoleh $p \leftrightarrow q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk $p$=S, $q$=S: $p \oplus q = \text{S}$, sehingga $p \leftrightarrow q = \neg\text{S} = \text{B}$. Untuk $p$=B, $q$=S: $p \oplus q = \text{B}$, sehingga $p \leftrightarrow q = \text{S}$. Latihan: Tentukan nilai $(p \leftrightarrow q) \oplus (p \leftrightarrow q)$ untuk sembarang $p, q$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi gerbang XNOR fisik berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan secara utuh materi Buku 03 Bab 5.C & 11.D dengan Buku 04. (Sumber: Stanford Encyclopedia of Philosophy, Propositional Logic, Sec. 2.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka $p \leftrightarrow q$ memiliki tabel yang sama dengan $p \oplus q$.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Nilai benar biimplikasi saat kedua proposisi senilai</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menghubungkan nilai kebenaran biimplikasi dengan kesamaan nilai kebenaran kedua komponennya.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menentukan nilai benar atau salah dari $p \leftrightarrow q$ berdasarkan nilai $p$ dan $q$, serta mengenali bahwa “senilai” di sini merujuk pada nilai kebenaran dalam satu baris penilaian.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Biimplikasi benar ketika kedua proposisi sama-sama benar.</li>
-<li>Biimplikasi juga benar ketika kedua proposisi sama-sama salah.</li>
-<li>Biimplikasi salah ketika tepat satu proposisi benar.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Dalam satu penilaian, proposisi $p$ dan $q$ disebut memiliki nilai kebenaran yang sama apabila keduanya bernilai benar atau keduanya bernilai salah. Dengan demikian, $p \leftrightarrow q$ bernilai benar tepat saat nilai kedua komponennya sama. Jika $p$ benar dan $q$ salah, atau sebaliknya, biimplikasi bernilai salah. Istilah “senilai” pada konteks ini tidak boleh disamakan begitu saja dengan kesetaraan logis antarrumus yang dinilai pada seluruh kemungkinan.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Aturan nilai dapat diringkas sebagai berikut: $p \leftrightarrow q$ benar jika dan hanya jika nilai $p$ sama dengan nilai $q$. Untuk mengisi tabel, tentukan dahulu pasangan nilai $(p,q)$, kemudian bandingkan kedua komponen. Tabelnya: $p$ benar, $q$ benar menghasilkan biimplikasi benar; $p$ benar, $q$ salah menghasilkan salah; $p$ salah, $q$ benar menghasilkan salah; dan $p$ salah, $q$ salah menghasilkan benar. Aturan ini konsisten dengan bentuk $(p \to q) \land (q \to p)$: pada kasus kedua komponen salah, kedua implikasi tetap benar.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Misalkan $p$: “8 adalah bilangan genap” dan $q$: “9 adalah bilangan prima”. Kedua proposisi benar, sehingga $p \leftrightarrow q$ benar pada penilaian tersebut. Jika $p$ tetap benar tetapi $q$ diganti dengan “9 adalah bilangan genap”, maka $q$ salah dan biimplikasinya salah. <strong>Latihan:</strong> Lengkapi nilai $p \leftrightarrow q$ untuk pasangan $(B,B)$, $(B,S)$, $(S,B)$, dan $(S,S)$, dengan $B$ berarti benar dan $S$ berarti salah. Setelah itu, jelaskan mengapa kasus $(S,S)$ menghasilkan nilai benar.</p>
-<h4>Batas Cakupan</h4>
-<p>Aturan ini menentukan nilai biimplikasi dalam logika dua nilai, yaitu benar dan salah. Pembahasan tidak mencakup logika bernilai banyak, ketidakpastian, atau penilaian kebenaran berdasarkan konteks bahasa yang berubah-ubah.</p>
-<h4>Keterkaitan</h4>
-<p>Aturan kesamaan nilai ini dapat digunakan untuk memeriksa tabel kebenaran dan menjadi jembatan menuju kesetaraan rumus pada subbab C. Rujukan untuk perlakuan nilai kebenaran dan konektif proposisional tersedia pada Rosen (2019).</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan yang kerap muncul adalah mengira biimplikasi hanya benar saat kedua proposisi benar. Kasus ketika keduanya salah juga menghasilkan nilai benar. Kesalahan berikutnya ialah menyebut dua proposisi “senilai” tanpa menyatakan apakah yang dimaksud kesamaan nilai pada satu penilaian atau kesetaraan logis pada semua penilaian.</p>
-</details>
-<details>
-<summary><h3>C. Notasi p ↔ q dan hubungan dengan (p → q) ∧ (q → p)</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menetapkan notasi biimplikasi dan menunjukkan kesetaraan bentuknya dengan konjungsi dua implikasi.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat mengubah notasi $p \leftrightarrow q$ menjadi $(p \to q) \land (q \to p)$, serta menggunakan aturan tersebut untuk menghitung nilai kebenaran atau membandingkan bentuk rumus.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Simbol $p \leftrightarrow q$ dibaca “$p$ jika dan hanya jika $q$”.</li>
-<li>Bentuk panjangnya adalah konjungsi dari implikasi maju dan implikasi balik.</li>
-<li>Kesetaraan bentuk dapat diperiksa dengan tabel kebenaran.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Simbol $\leftrightarrow$ merupakan konektif yang membentuk proposisi baru dari dua proposisi. Secara logis, $p \leftrightarrow q \equiv (p \to q) \land (q \to p)$. Simbol $\equiv$ menyatakan kesetaraan logis antara dua bentuk, yakni keduanya memiliki nilai kebenaran yang sama pada setiap penilaian $p$ dan $q$. Karena kedua arah tetap ada setelah pertukaran urutan, $p \leftrightarrow q$ dan $q \leftrightarrow p$ setara secara logis.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa hubungan tersebut, buat kolom bagi $p$, $q$, $p \to q$, $q \to p$, dan konjungsinya. Nilai implikasi hanya salah ketika antesedennya benar dan konsekuennya salah. Setelah kolom konjungsi diperoleh, bandingkan dengan kolom $p \leftrightarrow q$. Keduanya harus cocok pada keempat pasangan nilai. Sebagai pemeriksaan alternatif, gunakan rumus $p \leftrightarrow q \equiv (p \land q) \lor (\neg p \land \neg q)$: bentuk ini menyatakan bahwa kedua proposisi sama-sama benar atau sama-sama salah.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Ambil $p$ benar dan $q$ salah. Implikasi $p \to q$ bernilai salah, sedangkan $q \to p$ bernilai benar; konjungsi keduanya salah, sama dengan nilai $p \leftrightarrow q$. <strong>Latihan:</strong> Buat tabel lengkap empat baris untuk $p$ dan $q$. Isi kolom $p \leftrightarrow q$, $p \to q$, $q \to p$, serta $(p \to q) \land (q \to p)$. Tandai baris yang menunjukkan nilai salah dan simpulkan apakah dua kolom terakhir yang dibandingkan selalu sama.</p>
-<h4>Batas Cakupan</h4>
-<p>Kesetaraan yang dibahas adalah kesetaraan logis antarrumus proposisional, bukan kesamaan susunan simbol. Pembuktian dengan sistem aksioma atau aturan deduksi formal tidak menjadi fokus subbab ini.</p>
-<h4>Keterkaitan</h4>
-<p>Penguraian ini menerangkan mengapa makna dua arah pada subbab A sejalan dengan tabel nilai pada subbab B. Teknik menggunakan tabel kebenaran dan ekuivalensi proposisional dibahas dalam teks logika matematika, antara lain Rosen (2019) dan <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Jangan mengganti $\land$ dengan $\lor$ saat menguraikan biimplikasi: kedua implikasi harus benar sekaligus. Jangan pula menyatakan bahwa $p \leftrightarrow q$ berarti $p \to q$ atau $q \to p$; “atau” tidak menuntut terpenuhinya kedua arah. Terakhir, $\equiv$ dalam rumus ini menandai kesetaraan bentuk, sedangkan $\leftrightarrow$ membentuk proposisi yang nilai kebenarannya dinilai.</p>
-</details>
-<details>
-<summary><h3>D. Peran biimplikasi dalam pernyataan klasifikasi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini memperlihatkan bagaimana biimplikasi menyatakan kriteria yang perlu dan cukup untuk memasukkan suatu objek ke dalam kelas tertentu.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat mengenali klaim klasifikasi berbentuk “objek termasuk kelas $C$ jika dan hanya jika memenuhi syarat $P$”, lalu memisahkannya menjadi syarat perlu dan syarat cukup.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Syarat $P$ cukup untuk klasifikasi $C$ bila $P \to C$ benar.</li>
-<li>Syarat $P$ perlu untuk klasifikasi $C$ bila $C \to P$ benar.</li>
-<li>Pernyataan “tepat ketika” menyatakan syarat perlu sekaligus cukup.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Misalkan $C(x)$ menyatakan “objek $x$ termasuk kelas tertentu” dan $P(x)$ menyatakan “objek $x$ memenuhi suatu kriteria”. Pernyataan bahwa kriteria tersebut tepat mengidentifikasi kelas ditulis $C(x) \leftrightarrow P(x)$. Bentuk ini setara dengan $(C(x) \to P(x)) \land (P(x) \to C(x))$. Arah pertama menyatakan bahwa keanggotaan kelas mengharuskan kriteria; arah kedua menyatakan bahwa pemenuhan kriteria menjamin keanggotaan kelas. Keduanya perlu agar tidak ada anggota kelas yang terlewat atau objek di luar kelas yang salah diklasifikasikan.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa suatu definisi klasifikasi, tentukan domain, rumuskan predikat kelas dan kriteria, lalu uji dua arah secara terpisah. Carilah contoh yang memenuhi kriteria tetapi bukan anggota kelas untuk menguji arah $P \to C$; carilah anggota kelas yang tidak memenuhi kriteria untuk menguji arah $C \to P$. Jika kedua pencarian menghasilkan contoh tandingan, klaim biimplikasi tidak berlaku. Dalam pembuktian, masing-masing arah dapat memerlukan argumen yang berbeda.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Dalam domain bilangan bulat, misalkan $C(n)$ berarti “$n$ genap” dan $P(n)$ berarti “terdapat bilangan bulat $k$ sehingga $n=2k$”. Klaim $C(n) \leftrightarrow P(n)$ menyatakan bahwa bentuk $2k$ merupakan kriteria tepat untuk bilangan genap. <strong>Latihan:</strong> Uji klaim “bilangan bulat $n$ positif jika dan hanya jika $n>0$”. Tuliskan predikat kedua arah dan nyatakan domainnya. Lalu uji klaim yang sengaja dibuat lebih lemah: “$n$ genap jika dan hanya jika $n>0$”; berikan satu bilangan bulat yang membantah setidaknya satu arah.</p>
-<h4>Batas Cakupan</h4>
-<p>Contoh klasifikasi di sini menggunakan predikat pada objek dan bilangan bulat. Bab ini tidak memperkenalkan teori himpunan secara formal, definisi rekursif, atau metode pembuktian khusus untuk semua kelas objek matematika.</p>
-<h4>Keterkaitan</h4>
-<p>Biimplikasi dalam definisi matematika menuntut pembaca memeriksa dua arah, sesuai penguraian pada subbab A dan C. Pembahasan tentang menyusun bukti dan membaca definisi dapat dilanjutkan melalui Velleman (2019).</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan klasifikasi yang umum adalah menganggap satu contoh yang memenuhi kriteria sudah membuktikan biimplikasi. Contoh itu paling jauh hanya mendukung kasus tertentu, bukan semua objek dalam domain. Kesalahan lain ialah menguji satu arah saja atau tidak menyebut domain, padahal kebenaran predikat dan kriteria dapat bergantung pada himpunan objek yang dibicarakan.</p>
-</details>
-<details>
-<summary><h3>E. Membedakan biimplikasi dari implikasi searah</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membedakan tuntutan satu arah pada implikasi dari tuntutan dua arah pada biimplikasi, dengan perhatian pada penulisan dan pemaknaan kalimat.</p>
-<h4>Tujuan</h4>
-<p>Pembaca dapat menentukan apakah sebuah kalimat menyatakan $p \to q$ atau $p \leftrightarrow q$, dan dapat menjelaskan konsekuensi ketika arah balik tidak benar.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi $p \to q$ menuntut hanya bahwa $p$ benar mengharuskan $q$ benar.</li>
-<li>Biimplikasi menuntut implikasi maju dan implikasi balik.</li>
-<li>Implikasi dapat benar meskipun arah baliknya salah.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Implikasi searah ditulis $p \to q$ dan dibaca “jika $p$, maka $q$”. Pernyataan itu tidak dengan sendirinya menyatakan $q \to p$. Sebaliknya, $p \leftrightarrow q$ menggabungkan dua arah melalui konjungsi. Misalnya, jika setiap persegi adalah persegi panjang, pernyataan “jika bangun itu persegi, maka bangun itu persegi panjang” menyatakan implikasi searah. Pernyataan kebalikannya tidak berlaku karena ada persegi panjang yang bukan persegi; karena itu, kedua kategori tersebut tidak dapat disamakan dengan biimplikasi.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk membedakan keduanya, tandai anteseden dan konsekuen pada kalimat “jika ..., maka ...”, kemudian tanyakan apakah klaim juga menyatakan kebalikannya. Jika hanya arah pertama yang dinyatakan, gunakan $p \to q$. Jika kedua arah harus benar, gunakan $p \leftrightarrow q$. Untuk membantah biimplikasi, cukup temukan satu arah yang gagal; untuk membantah implikasi $p \to q$, temukan keadaan dengan $p$ benar dan $q$ salah. Jangan menyimpulkan arah balik hanya dari urutan kata “jika” dan “maka”.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Misalkan $p$: “suatu bangun adalah persegi” dan $q$: “bangun itu memiliki empat sisi”. Dalam geometri bidang, $p \to q$ benar, tetapi $q \to p$ salah karena, misalnya, persegi panjang bukan persegi. Maka $p \leftrightarrow q$ salah. <strong>Latihan:</strong> Misalkan $p$: “bilangan bulat $n$ habis dibagi 6” dan $q$: “$n$ habis dibagi 3”. Tentukan apakah $p \to q$ benar, apakah $q \to p$ benar, dan apakah $p \leftrightarrow q$ benar. Gunakan $n=3$ untuk menguji kemungkinan arah balik.</p>
-<h4>Batas Cakupan</h4>
-<p>Perbedaan diuraikan dalam logika proposisional klasik. Kalimat kondisional bahasa sehari-hari dapat memiliki nuansa konteks yang tidak sepenuhnya tertangkap oleh simbolisasi sederhana; pembahasan filosofis tentang kondisional bukan sasaran utama bab ini.</p>
-<h4>Keterkaitan</h4>
-<p>Pembedaan ini melengkapi bentuk dua arah pada subbab A dan penggunaan klasifikasi pada subbab D. Untuk membaca perbedaan antara analisis kondisional formal dan pemakaian kondisional indikatif dalam bahasa, lihat <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>; untuk logika dalam pemodelan dan penalaran sistem, lihat <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Kesalahan umum</h4>
-<p>Kesalahan yang sering dilakukan adalah membalik implikasi tanpa bukti: dari $p \to q$ langsung menyimpulkan $q \to p$. Kesalahan lain ialah mengira bahwa jika $p \to q$ dan $q \to p$ sama-sama ditulis, keduanya otomatis benar; nilai masing-masing tetap harus diperiksa. Gunakan contoh tandingan konkret untuk menguji arah balik, bukan sekadar kemiripan bunyi kedua kalimat.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 7: Tabel kebenaran biimplikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas makna biimplikasi melalui tabel kebenaran, kesetaraan dengan dua implikasi, serta kaitannya dengan XOR. Pembahasan dibatasi pada logika proposisional klasik; penggunaan kalimat bersyarat dalam bahasa sehari-hari dapat memiliki nuansa lain.</p>
-<p>Rujukan utama untuk notasi dan tabel kebenaran meliputi <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> dan <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>. Pembahasan pembuktian kesetaraan dapat dikaitkan dengan <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>, sedangkan perbedaan antara tabel formal dan pemakaian kondisional indikatif dirujuk secara terbatas pada <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<details>
-<summary><h3>A. Konstruksi empat baris tabel kebenaran p ↔ q</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menyusun tabel kebenaran biimplikasi dari seluruh kemungkinan nilai dua proposisi. Penekanan diberikan pada aturan bahwa biimplikasi benar ketika kedua komponennya memiliki nilai kebenaran yang sama.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menyusun tabel kebenaran $p \leftrightarrow q$ secara lengkap dan menentukan nilai kolom biimplikasi pada keempat kombinasi nilai $p$ dan $q$ dengan benar.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Setiap proposisi sederhana, $p$ dan $q$, memiliki dua kemungkinan nilai: benar (B) atau salah (S).</li>
-<li>Dua proposisi menghasilkan empat pasangan nilai, yaitu (B,B), (B,S), (S,B), dan (S,S); tidak ada pasangan yang boleh dilewatkan.</li>
-<li>Nilai $p \leftrightarrow q$ adalah B pada pasangan yang nilai komponennya sama dan S pada pasangan yang nilainya berbeda.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Biimplikasi $p \leftrightarrow q$ dibaca “$p$ jika dan hanya jika $q$”. Simbol B dan S masing-masing menyatakan benar dan salah; kolom terakhir menyatakan nilai seluruh rumus, bukan nilai salah satu komponennya.</p>
-<h4>Rumus &amp; prosedur</h4><p>Daftarkan semua pasangan nilai $p,q$, lalu bandingkan nilainya pada setiap baris: tetapkan $p \leftrightarrow q=\mathrm{B}$ jika $p=q$ dan $p \leftrightarrow q=\mathrm{S}$ jika $p\ne q$. Dengan urutan baris (B,B), (B,S), (S,B), (S,S), kolom hasilnya adalah B, S, S, B.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: misalkan $p$ berarti “berkas memiliki tanda tangan” dan $q$ berarti “berkas memiliki persetujuan”; baris dengan kedua pernyataan benar menghasilkan $p \leftrightarrow q$ bernilai B. Latihan: lengkapi nilai $p \leftrightarrow q$ untuk empat pasangan nilai dan jelaskan mengapa baris (S,S) menghasilkan B.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini hanya mengonstruksi tabel untuk dua proposisi, bukan tabel gabungan dengan banyak variabel; perluasan jumlah variabel dibahas dalam materi tabel kebenaran umum.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman nilai kebenaran dan proposisi, sedangkan hasil tabel menjadi dasar untuk menguji pola kesamaan pada Subbab B. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap biimplikasi benar hanya ketika kedua proposisi benar, padahal pasangan (S,S) juga menghasilkan nilai benar.</p>
+<p><strong>Catatan:</strong> Bab ini memandu penyusunan tabel kebenaran 4 baris untuk biimplikasi ($p \leftrightarrow q$), pembuktian kesetaraannya dengan $(p \to q) \land (q \to p)$, perbandingan langsung dengan $\to$ dan $\oplus$, serta penyusunan tabel dengan negasi dan 3 variabel.</p>
+  <details>
+  <summary><h3>A. Tabel kebenaran 4 baris baku untuk $p \leftrightarrow q$</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan pola hasil (B, S, S, B) pada urutan BB–BS–SB–SS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengisi kolom tabel kebenaran biimplikasi dengan cepat dan tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Baris 1 (BB): B $\leftrightarrow$ B = B.</li>
+    <li>Baris 2 (BS): B $\leftrightarrow$ S = S.</li>
+    <li>Baris 3 (SB): S $\leftrightarrow$ B = S.</li>
+    <li>Baris 4 (SS): S $\leftrightarrow$ S = B.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biimplikasi bernilai B pada dua baris bernilai kembar (BB dan SS) dan bernilai S pada dua baris berbeda (BS dan SB).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan ingat cepat: 'Sama = Benar, Beda = Salah'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pernyataan '$1+1=3 \leftrightarrow \text{Bumi datar}$' bernilai B karena kedua klausa bernilai S (S $\leftrightarrow$ S = B). Latihan: Tentukan nilai kebenaran '$5 > 2 \leftrightarrow 4$ ganjil'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas logika klasik dua nilai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar verifikasi seluruh rumus biimplikasi di Bab 16. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1, Table 6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi baris 4 (SS) sebagai S karena mengira dua pernyataan salah tidak mungkin membentuk pernyataan benar.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pembuktian tabel: $p \leftrightarrow q \equiv (p \to q) \land (q \to p)$</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi kesamaan kolom demi kolom antara biimplikasi dan konjungsi dua arah implikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan secara visual lewat tabel 4 baris mengapa $\leftrightarrow$ identik dengan $(p \to q) \land (q \to p)$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolom $p \to q$: (B, S, B, B).</li>
+    <li>Kolom $q \to p$: (B, B, S, B).</li>
+    <li>Konjungsi keduanya: (B$\land$B, S$\land$B, B$\land$S, B$\land$B) = (B, S, S, B).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesamaan penuh kedua kolom di seluruh 4 baris membuktikan definisi operatif biimplikasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel `p | q | p→q | q→p | (p→q)∧(q→p) | p↔q` lalu bandingkan dua kolom terakhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada baris 2 (BS), $p \to q = \text{S}$ dan $q \to p = \text{B}$, sehingga konjungsinya S — cocok dengan $p \leftrightarrow q = \text{S}$. Latihan: Pada baris manakah $q \to p$ yang menjadi penyebab konjungsi bernilai S?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan bukti tabel kebenaran untuk definisi di Bab 6.B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diterapkan pada pemeriksaan dua arah syarat di Bab 8 dan Bab 9. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan $p \to q$ dan $q \to p$ memakai disjungsi ($\lor$) bukan konjungsi ($\land$).</p>
+  </details>
+  <details>
+  <summary><h3>C. Perbandingan berdampingan: $p \to q$, $q \to p$, $p \leftrightarrow q$, dan $p \oplus q$</h3></summary>
+  <p><strong>Catatan:</strong> Satu tabel ringkas yang membedakan keempat operator sekaligus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat melihat dengan jelas perbedaan baris demi baris di antara keempat kata hubung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$\to$ salah hanya di BS; konversnya salah hanya di SB.</li>
+    <li>$\leftrightarrow$ salah di BS dan SB (keduanya salah arah).</li>
+    <li>$\oplus$ adalah kebalikan persis dari $\leftrightarrow$ di seluruh 4 baris.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel komparatif mencegah pencampuran makna antar-operator biner yang sering muncul berdampingan di ujian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lihat pola: jika jumlah baris B = 3 $\to$ implikasi; jika jumlah baris B = 2 (kembar) $\to$ biimplikasi; jika jumlah baris B = 2 (beda) $\to$ XOR.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada baris 4 (SS): $p \to q$ = B, $q \to p$ = B, $p \leftrightarrow q$ = B, sedangkan $p \oplus q$ = S. Latihan: Tentukan pasangan $(p, q)$ di mana $p \to q$ dan $p \leftrightarrow q$ memiliki nilai berbeda!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merangkum seluruh operator dari Buku 03 dan Buku 04.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi referensi cepat saat mengerjakan latihan Bab 16. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar posisi baris salah antara $p \to q$ (BS) dan $q \to p$ (SB).</p>
+  </details>
+  <details>
+  <summary><h3>D. Tabel kebenaran biimplikasi dengan negasi: $p \leftrightarrow \neg q$ dan $\neg p \leftrightarrow \neg q$</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel ketika salah satu atau kedua sisi biimplikasi memuat tanda negasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan bahwa $\neg p \leftrightarrow \neg q$ selalu identik dengan $p \leftrightarrow q$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$\neg p \leftrightarrow \neg q$: bernilai B saat $\neg p$ dan $\neg q$ sama (yakni $p$ dan $q$ sama) $\implies$ identik $p \leftrightarrow q$.</li>
+    <li>$p \leftrightarrow \neg q$: bernilai B saat $p$ dan $q$ berbeda $\implies$ identik $p \oplus q$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menegasikan kedua sisi biimplikasi sekaligus tidak mengubah nilainya ($\neg p \leftrightarrow \neg q \equiv p \leftrightarrow q$), sedangkan menegasikan satu sisi membaliknya menjadi XOR.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat kolom bantu $\neg p$ dan $\neg q$, lalu beri B setiap kali nilai kedua sisi tanda $\leftrightarrow$ sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada baris 2 ($p$=B, $q$=S), $\neg p$=S dan $\neg q$=B (berbeda $\to$ S). Pada baris 4 (SS), $\neg p$=B dan $\neg q$=B (sama $\to$ B). Latihan: Buatlah tabel 4 baris untuk membuktikan $\neg p \leftrightarrow q \equiv p \oplus q$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Negasi luar penuh $\neg(p \leftrightarrow q)$ dibahas singkat di Bab 10.F.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan penguasaan manipulasi negasi pada Buku 04. (Sumber: Stanford CS103, Mathematical Logic Lecture 05).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\neg p \leftrightarrow \neg q$ bernilai berlawanan dengan $p \leftrightarrow q$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Tabel kebenaran 8 baris yang memuat biimplikasi dan tautologi</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan biimplikasi di kolom akhir untuk menguji apakah dua rumus 3 variabel ekuivalen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tabel 8 baris berbentuk $A \leftrightarrow B$ dan menafsirkan hasil semua B sebagai bukti ekuivalensi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kaitan penting: dua rumus $A$ dan $B$ ekuivalen secara logis $\iff A \leftrightarrow B$ adalah tautologi.</li>
+    <li>Contoh uji: $(p \to q) \leftrightarrow (\neg p \lor q)$ dan $(p \to (q \to r)) \leftrightarrow ((p \land q) \to r)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji biimplikasi (<em>biconditional equivalence test</em>): jika seluruh 8 baris kolom $A \leftrightarrow B$ bernilai B, maka $A \equiv B$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun kolom untuk sisi kiri ($A$), sisi kanan ($B$), lalu kolom akhir $A \leftrightarrow B$. Jika muncul satu saja S, berarti $A \not\equiv B$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $(p \to q) \leftrightarrow (\neg q \to \neg p)$: kedua sisi bernilai (B, S, B, B), sehingga seluruh baris $\leftrightarrow$ bernilai (B, B, B, B) — tautologi! Latihan: Tentukan apakah $(p \to q) \leftrightarrow (q \to p)$ termasuk tautologi atau kontingensi!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ekuivalensi formal lanjutan berada di Buku 06.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi teknik audit rumus pada Bab 16. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan dua rumus ekuivalen padahal ada satu baris pada kolom $A \leftrightarrow B$ yang masih bernilai S.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Pola simetri dan kesamaan nilai kebenaran</h3></summary>
-<p><strong>Brief:</strong> Bagian ini membaca pola pada tabel, bukan sekadar menghafal kolom hasil. Perhatian diarahkan pada pertukaran posisi proposisi dan pada makna “sama nilai kebenaran”.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan simetri $p \leftrightarrow q$ dan mengidentifikasi dua baris yang membuat biimplikasi benar serta dua baris yang membuatnya salah.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Menukar $p$ dan $q$ tidak mengubah nilai biimplikasi, sehingga $p \leftrightarrow q$ dan $q \leftrightarrow p$ memiliki tabel yang sama.</li>
-<li>Pasangan (B,B) dan (S,S) menyatakan kesamaan nilai, sedangkan (B,S) dan (S,B) menyatakan perbedaan.</li>
-<li>Simetri dapat diperiksa dengan membandingkan baris yang saling bertukar nilai, bukan dengan mengandalkan bentuk tulisan semata.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Simetri di sini berarti pertukaran komponen tidak mengubah hasil: $p \leftrightarrow q \equiv q \leftrightarrow p$. Kesamaan nilai adalah relasi pada satu baris penilaian; kesetaraan logis dua rumus menuntut nilai yang sama pada seluruh penilaian.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa pola, pasangkan baris (B,S) dengan (S,B), lalu bandingkan hasilnya; keduanya S. Pasangkan pula (B,B) dengan (S,S); keduanya B, sehingga tabel menunjukkan simetri dan aturan kesamaan nilai.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “lampu menyala” dan “indikator daya aktif” dapat bernilai sama pada suatu pemeriksaan, sehingga biimplikasinya benar pada baris itu, tanpa memastikan kedua kalimat selalu setara. Latihan: tunjukkan baris mana yang tetap sama ketika label $p$ dan $q$ ditukar.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membahas simetri pada operator biimplikasi, bukan semua sifat simetri dalam relasi matematika; pembahasan relasi berada di luar bab logika proposisional ini.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah tabel empat baris pada Subbab A, sedangkan pemahaman kesamaan nilai membantu membaca contoh penerapan pada Subbab C. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyimpulkan bahwa dua pernyataan selalu setara secara makna hanya karena keduanya kebetulan memiliki nilai yang sama pada satu keadaan.</p>
-</details>
-<details>
-<summary><h3>C. Contoh kasus syarat penerimaan ganda</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menggunakan konteks syarat penerimaan untuk menerjemahkan biimplikasi ke bentuk proposisi. Contoh dipakai untuk melatih pembacaan dua arah dan evaluasi nilai kebenaran, bukan untuk menetapkan kebijakan penerimaan tertentu.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat memodelkan pernyataan “diterima jika dan hanya jika memenuhi syarat” dengan biimplikasi dan mengevaluasi hasilnya pada keempat kombinasi nilai.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Tetapkan $p$ sebagai “pemohon diterima” dan $q$ sebagai “pemohon memenuhi syarat akademik yang ditentukan”.</li>
-<li>Pernyataan $p \leftrightarrow q$ menyatakan dua arah: diterima jika memenuhi syarat, dan memenuhi syarat jika diterima.</li>
-<li>Jika hanya satu arah yang dimaksud, biimplikasi terlalu kuat; gunakan implikasi sesuai arah yang dinyatakan.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Dengan $p$ dan $q$ seperti yang ditetapkan, $p \leftrightarrow q$ bernilai benar tepat ketika status penerimaan dan pemenuhan syarat memiliki nilai yang sama. Frasa “jika dan hanya jika” menandai adanya hubungan dua arah dalam model.</p>
-<h4>Rumus &amp; prosedur</h4><p>Identifikasi dahulu arti $p$ dan $q$, tentukan nilai masing-masing menurut kasus, lalu gunakan aturan kesamaan nilai dari Subbab A. Untuk (B,B) hasilnya B; untuk (B,S) atau (S,B) hasilnya S; untuk (S,S) hasilnya B.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: jika pemohon diterima dan memenuhi syarat, maka $p \leftrightarrow q$ bernilai B; jika pemohon memenuhi syarat tetapi tidak diterima, biimplikasi bernilai S. Latihan: tentukan hasil ketika pemohon tidak diterima dan tidak memenuhi syarat, lalu jelaskan apakah itu membuktikan bahwa kebijakan nyata selalu adil.</p>
-<h4>Batas Cakupan</h4><p>Contoh ini hanya menguji hubungan logis antara dua pernyataan dan tidak membahas aturan administratif, pengecualian, ataupun sebab penerimaan.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan menerjemahkan kalimat ke simbol dan membaca tabel, sedangkan pemisahan dua arah akan digunakan untuk verifikasi pada Subbab D. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah membaca “diterima jika memenuhi syarat” sebagai dua arah tanpa memeriksa apakah konteks memang menyatakan “jika dan hanya jika”.</p>
-</details>
-<details>
-<summary><h3>D. Verifikasi kesetaraan (p ↔ q) ≡ (p → q) ∧ (q → p)</h3></summary>
-<p><strong>Brief:</strong> Bagian ini memverifikasi bahwa biimplikasi setara dengan konjungsi dua implikasi yang arahnya berlawanan. Verifikasi dilakukan dengan menghitung kolom rumus majemuk untuk setiap baris.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat membuktikan kesetaraan $(p \leftrightarrow q) \equiv (p \to q) \land (q \to p)$ melalui tabel kebenaran empat baris.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi $p \to q$ hanya salah ketika $p$ benar dan $q$ salah; implikasi $q \to p$ hanya salah ketika $q$ benar dan $p$ salah.</li>
-<li>Konjungsi dua implikasi bernilai benar hanya jika kedua implikasi benar pada baris yang sama.</li>
-<li>Kolom biimplikasi dan kolom konjungsi dibandingkan baris demi baris untuk menentukan kesetaraan logis.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Simbol $\equiv$ menyatakan kesetaraan logis, yaitu kesamaan nilai kebenaran pada semua penilaian. Rumus $(p \to q) \land (q \to p)$ menuntut terpenuhinya implikasi dari $p$ ke $q$ sekaligus dari $q$ ke $p$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Buat kolom $p \to q$, $q \to p$, dan gabungan keduanya dengan $\land$; tambahkan kolom $p \leftrightarrow q$. Untuk urutan (B,B), (B,S), (S,B), (S,S), kedua kolom akhir berturut-turut adalah B, S, S, B, sehingga rumus setara.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada (S,B), $p \to q$ benar tetapi $q \to p$ salah; konjungsi keduanya salah, sama dengan $p \leftrightarrow q$. Latihan: hitung kedua implikasi untuk (B,S), lalu tunjukkan mengapa konjungsinya bernilai salah.</p>
-<h4>Batas Cakupan</h4><p>Verifikasi ini menggunakan tabel kebenaran klasik; pembuktian dengan hukum-hukum ekuivalensi simbolis dapat dipelajari pada materi kesetaraan logis lanjutan.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah aturan implikasi dan konjungsi, sedangkan bentuk kesetaraan ini menjadi alat untuk menguraikan rumus bersarang pada Subbab E. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menuliskan hanya satu arah implikasi, sebab $p \to q$ saja tidak menyatakan kesetaraan dua arah.</p>
-</details>
-<details>
-<summary><h3>E. Latihan evaluasi rumus biimplikasi bersarang</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menggabungkan biimplikasi dengan operator lain dalam rumus yang memiliki lebih dari satu tingkat. Prosedur evaluasi menuntut penetapan nilai subrumus secara berurutan serta penggunaan tanda kurung yang cermat.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat mengevaluasi rumus biimplikasi bersarang dengan tiga proposisi pada penilaian yang diberikan dan menunjukkan nilai setiap subrumus.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Subrumus di dalam tanda kurung dihitung sebelum operator luar, sehingga struktur rumus tidak berubah selama evaluasi.</li>
-<li>Nilai implikasi, negasi, konjungsi, dan biimplikasi ditentukan menggunakan aturan masing-masing, bukan berdasarkan intuisi kalimat.</li>
-<li>Kolom antara membantu menemukan letak kesalahan jika nilai akhir tidak sesuai.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Rumus bersarang ialah rumus majemuk yang memuat subrumus sebagai bagian dari rumus yang lebih besar, misalnya $(p \to q) \leftrightarrow \neg r$. Tanda kurung menunjukkan bagian yang dinilai lebih dahulu sebelum nilai akhirnya dipakai pada operator luar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk mengevaluasi $(p \to q) \leftrightarrow \neg r$, hitung dahulu $p \to q$ dan $\neg r$, kemudian bandingkan kedua hasil itu dengan aturan biimplikasi. Pada penilaian $p=\mathrm{B},q=\mathrm{S},r=\mathrm{B}$, subrumus bernilai S dan S, sehingga rumus keseluruhan bernilai B.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada penilaian tersebut, $p \to q$ salah dan $\neg r$ salah; karena kedua subrumus sama nilai, biimplikasi bernilai benar. Latihan: evaluasi rumus yang sama untuk $p=\mathrm{S},q=\mathrm{B},r=\mathrm{S}$ dan tuliskan hasil setiap subrumus sebelum menentukan hasil akhir.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membatasi latihan pada evaluasi rumus proposisional hingga tiga variabel dan tidak membahas kuantor atau pembuktian formal yang lebih panjang.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah tabel biimplikasi dan kesetaraan pada Subbab A–D, sedangkan evaluasi subrumus menjadi bekal untuk menganalisis negasi biimplikasi pada Subbab F. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan umum ialah menerapkan biimplikasi sebelum menentukan nilai kedua subrumus, atau mengabaikan tanda kurung sehingga struktur rumus berubah.</p>
-</details>
-<details>
-<summary><h3>F. Analisis tabel kebenaran untuk negasi biimplikasi (XOR)</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menganalisis negasi biimplikasi dan menghubungkannya dengan XOR, yaitu operator yang benar ketika nilai dua proposisi berbeda. Tabel digunakan untuk membedakan XOR dari biimplikasi secara langsung.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menyusun kolom $\neg(p \leftrightarrow q)$, mengidentifikasi baris bernilai benar, dan menjelaskan hubungannya dengan operator XOR.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Negasi membalik nilai biimplikasi: baris yang sebelumnya benar menjadi salah dan baris yang sebelumnya salah menjadi benar.</li>
-<li>Karena biimplikasi benar saat kedua nilai sama, negasinya benar tepat saat kedua nilai berbeda.</li>
-<li>XOR sering ditulis $p \oplus q$ dan mempunyai pola hasil S, B, B, S untuk urutan (B,B), (B,S), (S,B), (S,S).</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Negasi biimplikasi ditulis $\neg(p \leftrightarrow q)$ dan setara secara logis dengan XOR, $p \oplus q$. Operator ini bernilai benar apabila nilai $p$ dan $q$ berbeda, serta salah apabila keduanya sama.</p>
-<h4>Rumus &amp; prosedur</h4><p>Salin kolom $p \leftrightarrow q$ dari Subbab A, lalu balik setiap nilai untuk memperoleh $\neg(p \leftrightarrow q)$. Hasil empat barisnya adalah S, B, B, S; kolom ini sama dengan kolom $p \oplus q$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: jika $p$ berarti “kode memakai angka” dan $q$ berarti “kode memakai huruf”, XOR bernilai benar pada model yang menetapkan tepat salah satu ciri itu ada. Latihan: tentukan nilai $\neg(p \leftrightarrow q)$ untuk (B,B) dan (S,B), lalu jelaskan perbedaannya.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membahas XOR sebagai operator proposisional biner dan tidak menguraikan implementasi rangkaian digital atau operasi bit pada komputer.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman tabel biimplikasi dan negasi, sedangkan XOR memperluas perbandingan antara “nilai sama” dan “nilai berbeda” pada logika proposisional. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyamakan XOR dengan “setidaknya satu benar”, padahal baris (B,B) membuat XOR salah.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 8: Syarat perlu dan cukup</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara membaca syarat perlu dan syarat cukup melalui implikasi serta biimplikasi. Pembahasan dibatasi pada proposisi dan contoh dasar; penilaian kebenaran implikasi tidak dengan sendirinya menjelaskan hubungan sebab-akibat.</p>
-<details>
-<summary><h3>A. Pengertian syarat perlu (necessary condition) dalam p → q</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menghubungkan bentuk implikasi dengan makna syarat perlu. Fokusnya adalah mengenali proposisi yang harus benar ketika suatu proposisi lain benar.</p>
-<h4>Tujuan</h4>
-<p>Peserta didik dapat mengidentifikasi q sebagai syarat perlu bagi p dalam implikasi $p \to q$ dan menjelaskan alasannya dengan tepat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dalam $p \to q$, kebenaran p menjamin kebenaran q.</li>
-<li>Oleh karena itu, q merupakan syarat perlu bagi p: jika p benar, q tidak boleh salah.</li>
-<li>Syarat perlu tidak selalu cukup; q dapat benar tanpa p benar.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Dalam implikasi $p \to q$, q disebut syarat perlu bagi p karena setiap keadaan yang membuat p benar juga harus membuat q benar. Dengan kata lain, p tidak dapat benar tanpa q, tetapi q mungkin benar ketika p salah.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguji apakah q perlu bagi p, periksa apakah $p \to q$ benar pada semua keadaan yang dibahas. Jika mencari contoh yang membantah hubungan itu, carilah keadaan dengan $p$ benar dan $q$ salah.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk bilangan bulat n, “n habis dibagi 4” mengakibatkan “n genap”; jadi, genap merupakan syarat perlu agar n habis dibagi 4. Latihan: tentukan apakah “lebih dari 10” merupakan syarat perlu bagi “lebih dari 20”, lalu tuliskan implikasinya.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini membahas syarat perlu pada implikasi, bukan pembuktian formal berbagai teknik; pembuktian lebih lanjut dapat dipelajari melalui <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah pemahaman proposisi dan implikasi; konsep ini menjadi dasar untuk mempelajari syarat cukup pada subbab B.</p>
-<h4>Kesalahan umum</h4>
-<p>Kekeliruan yang sering terjadi ialah menyimpulkan bahwa q cukup untuk p hanya karena q merupakan syarat perlu bagi p.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan konsep syarat cukup (<em>sufficient condition</em>) dan syarat perlu (<em>necessary condition</em>) pada implikasi $p \to q$, syarat perlu dan cukup pada biimplikasi $p \leftrightarrow q$, serta cara membedakan keduanya dari contoh nyata.</p>
+  <details>
+  <summary><h3>A. Syarat cukup ($p$ cukup untuk $q$): makna $p \to q$</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa sebelum panah ($p$) adalah pemicu yang sudah memadai untuk menjamin $q$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali anteseden sebagai syarat cukup dan membedakannya dari syarat mutlak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi: $p$ adalah syarat cukup bagi $q$ artinya $p \to q$.</li>
+    <li>Makna: terjadinya $p$ saja sudah cukup menjamin $q$ pasti terjadi.</li>
+    <li>Catatan penting: meskipun $p$ tidak terjadi, $q$ mungkin masih bisa terjadi lewat cara lain.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam $p \to q$, $p$ disebut <em>syarat cukup</em> (<em>sufficient condition</em>) bagi $q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kalimat: 'Apakah memiliki $p$ saja sudah langsung menjamin $q$?' Jika ya, arahnya $p \to q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Menang undian utama' adalah syarat cukup untuk 'mendapat uang hadiah', karena menang saja sudah menjamin dapat hadiah—meski mendapat hadiah juga bisa lewat kerja atau beasiswa. Latihan: Mengapa '$x = 5$' adalah syarat cukup bagi '$x^2 = 25$', tetapi bukan syarat satu-satunya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sebab-akibat probabilistik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berpasangan erat dengan syarat perlu (Subbab 8.B). (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 'syarat cukup' berarti 'tidak ada cara lain untuk mencapai $q$'.</p>
+  </details>
+  <details>
+  <summary><h3>B. Syarat perlu ($q$ perlu untuk $p$): tetap bermakna $p \to q$</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa di belakang panah ($q$) adalah kondisi wajib yang tak boleh absen agar $p$ terjadi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan kalimat '$q$ adalah syarat perlu bagi $p$' ke arah panah $p \to q$ (bukan terbalik!).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi: $q$ adalah syarat perlu bagi $p$ artinya $p \to q$ (setara $\neg q \to \neg p$).</li>
+    <li>Makna: tanpa $q$, maka $p$ mustahil terjadi.</li>
+    <li>Catatan: adanya $q$ saja belum tentu menjamin $p$ terjadi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam $p \to q$, $q$ disebut <em>syarat perlu</em> (<em>necessary condition</em>) bagi $p$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kalimat: 'Jika $q$ tidak ada, mungkinkah $p$ tetap terjadi?' Jika tidak mungkin, arahnya $p \to q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Memiliki oksigen' adalah syarat perlu bagi 'api menyala': tanpa oksigen api padam ($\neg q \to \neg p$), sehingga ditulis $\text{api} \to \text{oksigen}$. Namun oksigen saja tidak otomatis menyalakan api! Latihan: Tentukan arah panah dari kalimat 'Lulus tes tulis adalah syarat perlu bagi penerimaan pegawai'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berhubungan langsung dengan frasa 'hanya jika' pada Bab 1.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperjelas salah tafsir umum pada aturan administrasi Bab 12 dan Bab 18. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, Sec. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis '$q$ syarat perlu bagi $p$' sebagai $q \to p$ (kesalahan arah panah paling sering terjadi!).</p>
+  </details>
+  <details>
+  <summary><h3>C. Syarat perlu dan cukup: $p \leftrightarrow q$</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan kedua peran sekaligus menjadi hubungan setara dua arah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan kapan suatu kondisi bersifat perlu sekaligus cukup.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$p$ perlu dan cukup untuk $q$ $\iff (p \to q) \land (q \to p) \iff p \leftrightarrow q$.</li>
+    <li>Tanpa $p$, $q$ gagal; dengan $p$, $q$ langsung terjamin.</li>
+    <li>Contoh klasik geometri dan aljabar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Apabila $p$ sekaligus merupakan syarat perlu dan syarat cukup bagi $q$, maka berlaku biimplikasi $p \leftrightarrow q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji dua pertanyaan: (1) Apakah $p$ menjamin $q$ ($p \to q$)? (2) Apakah tanpa $p$, $q$ mustahil ($q \to p$)? Bila keduanya ya, maka perlu dan cukup.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Sudut suatu segitiga berjumlah $180^\circ$' — atau lebih tepat 'Suatu bilangan bulat habis dibagi $6$' adalah syarat perlu dan cukup bagi 'bilangan itu habis dibagi $2$ sekaligus habis dibagi $3$'. Latihan: Apakah 'bangun adalah persegi' syarat perlu dan cukup bagi 'keempat sisinya sama panjang'?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penerapan dalam penulisan definisi resmi dibahas di Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Subbab 8.A, 8.B, dan Bab 6. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut suatu syarat sebagai 'perlu dan cukup' padahal baru memeriksa salah satu arahnya.</p>
+  </details>
+  <details>
+  <summary><h3>D. Tabel identifikasi 4 kategori hubungan (hanya cukup, hanya perlu, keduanya, tidak keduanya)</h3></summary>
+  <p><strong>Catatan:</strong> Kerangka klasifikasi cepat untuk menilai hubungan dua pernyataan $A$ dan $B$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengelompokkan pasangan kalimat ke dalam tepat satu dari empat kategori syarat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hanya cukup: $A \to B$ (B), $B \to A$ (S).</li>
+    <li>Hanya perlu: $A \to B$ (S), $B \to A$ (B).</li>
+    <li>Perlu dan cukup: keduanya B. Tidak keduanya: keduanya S.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks dua arah ($A \to B$ dan $B \to A$) secara lengkap mengklasifikasikan hubungan syarat antara $A$ dan $B$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu uji kedua arah panah secara terpisah sebelum memilih label: (B,S)=cukup; (S,B)=perlu; (B,B)=perlu & cukup; (S,S)=bukan keduanya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bandingkan $A$: '$x > 10$' dan $B$: '$x > 0$'. Arah $A \to B$ bernilai B, arah $B \to A$ bernilai S (mis. $x = 5$). Jadi $A$ adalah <strong>hanya syarat cukup</strong> bagi $B$. Latihan: Klasifikasikan hubungan $A$: 'hujan lebat' dan $B$: 'jalan basah' serta $A$: 'punya SIM' dan $B$: 'lulus ujian tulis SIM'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada penalaran logis dua pernyataan terdefinisi jelas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu menyelesaikan soal cerita syarat Bab 17. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menebak label 'perlu' atau 'cukup' tanpa menguji nilai kebenaran kedua arah panah.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan konversi redaksi: 'hanya jika', 'syarat perlu', 'syarat cukup'</h3></summary>
+  <p><strong>Catatan:</strong> Menulis ulang satu implikasi $p \to q$ ke empat gaya bahasa yang seluruhnya ekuivalen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali dan mengubah berbagai bentuk bahasa menjadi satu simbol baku yang seragam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk 1: Jika $p$, maka $q$.</li>
+    <li>Bentuk 2: $p$ hanya jika $q$.</li>
+    <li>Bentuk 3: $p$ adalah syarat cukup bagi $q$.</li>
+    <li>Bentuk 4: $q$ adalah syarat perlu bagi $p$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keempat ungkapan tersebut memiliki tabel kebenaran yang identik dengan $p \to q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Latih dengan mengambil satu fakta ($p$: bilangan kelipatan $4$, $q$: bilangan genap), lalu susun keempat kalimatnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (1) Jika $n$ kelipatan $4$, maka $n$ genap. (2) $n$ kelipatan $4$ hanya jika $n$ genap. (3) Kelipatan $4$ syarat cukup bagi genap. (4) Genap syarat perlu bagi kelipatan $4$. Latihan: Susun keempat kalimat ekuivalen untuk $p$: 'tinggal di Bandung', $q$: 'tinggal di Jawa Barat'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup variasi gaya bahasa hukum yang bertele-tele.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan siswa menghadapi soal ujian berbasis parafrase kalimat. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar posisi $p$ dan $q$ ketika mengubah dari 'syarat cukup' ke 'syarat perlu'.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Pengertian syarat cukup (sufficient condition) dalam p → q</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menafsirkan anteseden implikasi sebagai syarat cukup bagi konsekuennya. Peserta didik membedakan jaminan satu arah dari hubungan dua arah.</p>
-<h4>Tujuan</h4>
-<p>Peserta didik dapat menentukan bahwa p merupakan syarat cukup bagi q dalam $p \to q$ dan menguji makna tersebut melalui contoh atau kontra-contoh.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dalam $p \to q$, p menjamin q: setiap kali p benar, q juga benar.</li>
-<li>Dengan demikian, p adalah syarat cukup bagi q.</li>
-<li>Syarat cukup tidak harus menjadi syarat perlu; q dapat benar melalui keadaan lain.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Dalam $p \to q$, p disebut syarat cukup bagi q apabila kebenaran p menjamin kebenaran q. Notasi itu tidak menyatakan bahwa q mengakibatkan p; klaim tersebut memerlukan implikasi terpisah, yaitu $q \to p$.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa kecukupan p bagi q, uji apakah tidak ada keadaan dengan p benar dan q salah. Jika ingin mengetahui apakah p juga perlu, periksa arah balik $q \to p$ secara terpisah.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: jika n bilangan bulat habis dibagi 4, maka n genap; “habis dibagi 4” cukup untuk menjamin “genap”. Latihan: apakah “n genap” cukup untuk menjamin n habis dibagi 4? Berikan satu nilai n yang mendukung jawabanmu.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini membatasi kecukupan pada implikasi proposisional; pembahasan sistematis tentang implikasi dan bentuk argumen dapat dirujuk pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah pemaknaan anteseden dan konsekuen; berikutnya, subbab C menggabungkan kecukupan dan keperluan dalam satu hubungan dua arah.</p>
-<h4>Kesalahan umum</h4>
-<p>Kekeliruan yang sering terjadi ialah menganggap bahwa jika p cukup untuk q, maka q pasti cukup untuk p.</p>
-</details>
-<details>
-<summary><h3>C. Syarat perlu dan cukup (biimplikasi)</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menyatukan dua arah hubungan syarat. Biimplikasi digunakan ketika setiap proposisi menjadi syarat perlu sekaligus syarat cukup bagi proposisi lainnya.</p>
-<h4>Tujuan</h4>
-<p>Peserta didik dapat menuliskan dan menafsirkan biimplikasi sebagai dua implikasi sekaligus serta menyebutkan syarat perlu dan syarat cukupnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Biimplikasi $p \leftrightarrow q$ setara dengan gabungan $(p \to q) \land (q \to p)$.</li>
-<li>Jika $p \leftrightarrow q$, p cukup bagi q dan q cukup bagi p.</li>
-<li>Dalam hubungan yang sama, p perlu bagi q dan q perlu bagi p.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Biimplikasi $p \leftrightarrow q$ benar tepat ketika p dan q memiliki nilai kebenaran yang sama. Pernyataan ini menyatakan kedua arah, yakni $p \to q$ dan $q \to p$.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk memeriksa klaim “p jika dan hanya jika q”, buktikan arah $p \to q$ dan $q \to p$ secara terpisah. Kedua arah harus berlaku; satu implikasi saja belum cukup untuk menyimpulkan biimplikasi.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk bilangan bulat n, n genap jika dan hanya jika terdapat bilangan bulat k sehingga $n=2k$. Latihan: tuliskan dua implikasi yang membentuk pernyataan “n ganjil jika dan hanya jika $n=2k+1$ untuk suatu bilangan bulat k”.</p>
-<h4>Batas Cakupan</h4>
-<p>Subbab ini membahas biimplikasi dalam logika proposisional, bukan kesetaraan definisi dalam seluruh konteks matematika; pembahasan logika dan bahasa formal tersedia pada <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah pemahaman syarat perlu dan cukup; setelahnya, subbab D menerapkan kedua arah pada keterbagian bilangan bulat.</p>
-<h4>Kesalahan umum</h4>
-<p>Kekeliruan yang sering terjadi ialah membuktikan hanya $p \to q$, lalu menyatakan $p \leftrightarrow q$ tanpa memeriksa arah baliknya.</p>
-</details>
-<details>
-<summary><h3>D. Contoh syarat perlu dan cukup pada keterbagian bilangan</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menggunakan definisi keterbagian untuk menunjukkan cara membuktikan syarat perlu, syarat cukup, dan biimplikasi. Contoh berfokus pada bilangan bulat dan notasi keterbagian.</p>
-<h4>Tujuan</h4>
-<p>Peserta didik dapat menyusun dua arah pembuktian sederhana untuk menguji apakah suatu kondisi keterbagian merupakan syarat perlu dan cukup.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Notasi $a \mid b$ berarti terdapat bilangan bulat k sehingga $b=ak$.</li>
-<li>Jika $4 \mid n$, maka $2 \mid n$: keterbagian oleh 2 merupakan syarat perlu bagi keterbagian oleh 4.</li>
-<li>Keterbagian oleh 4 tidak menjadi syarat perlu bagi keterbagian oleh 2, sebab ada bilangan genap yang tidak habis dibagi 4.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk bilangan bulat a dan b, $a \mid b$ berarti ada bilangan bulat k dengan $b=ak$. Pernyataan “n habis dibagi 4 jika dan hanya jika n genap” salah, sebab arah dari genap menuju habis dibagi 4 tidak selalu berlaku.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Untuk membuktikan $4 \mid n \to 2 \mid n$, tulis $n=4k$; maka $n=2(2k)$ dan $2k$ bilangan bulat. Untuk membantah arah balik, gunakan $n=2$: bilangan itu genap, tetapi tidak habis dibagi 4.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: karena $12=4\cdot3$, 12 habis dibagi 4 dan juga habis dibagi 2; contoh ini selaras dengan arah $4 \mid n \to 2 \mid n$. Latihan: buktikan bahwa jika $6 \mid n$, maka $3 \mid n$, lalu berikan contoh yang menunjukkan bahwa arah baliknya tidak selalu benar.</p>
-<h4>Batas Cakupan</h4>
-<p>Contoh dibatasi pada bilangan bulat dan keterbagian dasar, bukan kongruensi atau teori bilangan lanjutan; notasi dan kerangka logikanya dapat diperdalam melalui Rosen (2019).</p>
-<h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah definisi keterbagian dan implikasi; subbab E selanjutnya menerapkan arah logis yang sama untuk menafsirkan frasa bahasa Indonesia.</p>
-<h4>Kesalahan umum</h4>
-<p>Kekeliruan yang sering terjadi ialah menganggap beberapa contoh yang memenuhi implikasi sebagai bukti bahwa implikasi berlaku untuk semua bilangan bulat.</p>
-</details>
-<details>
-<summary><h3>E. Memetakan variasi frasa bahasa Indonesia (hanya jika, asal, bila)</h3></summary>
-<p><strong>Brief:</strong> Subbab ini melatih penerjemahan frasa bersyarat ke bentuk simbolik dengan memperhatikan arah implikasi. Makna frasa ditetapkan berdasarkan konteks kalimat, bukan semata-mata satu kata yang berdiri sendiri.</p>
-<h4>Tujuan</h4>
-<p>Peserta didik dapat menerjemahkan kalimat dengan “hanya jika”, “asal”, dan “bila” menjadi implikasi serta mengidentifikasi syarat perlu dan syarat cukupnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>“p hanya jika q” umumnya diterjemahkan sebagai $p \to q$; q adalah syarat perlu bagi p.</li>
-<li>“p bila q” umumnya berarti “jika q, maka p”, sehingga bentuknya $q \to p$.</li>
-<li>“p asal q” lazim dibaca sebagai “p jika q” dalam konteks bersyarat; bentuknya $q \to p$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4>
-<p>Untuk proposisi p dan q, frasa “p hanya jika q” menempatkan q sebagai konsekuen, yaitu $p \to q$. Sebaliknya, “p bila q” dan “p asal q” biasanya menempatkan q sebagai anteseden, yaitu $q \to p$.</p>
-<h4>Rumus &amp; prosedur</h4>
-<p>Tandai dahulu dua proposisi, lalu tanyakan kondisi mana yang menjamin kondisi lainnya; tulis kondisi penjamin di sebelah kiri tanda $\to$. Setelah itu, uji pembacaan dengan parafrasa “jika …, maka …” agar arah implikasi tidak tertukar.</p>
-<h4>Contoh &amp; latihan</h4>
-<p>Contoh: “Bilangan bulat n genap hanya jika n habis dibagi 2” dipetakan menjadi $p \to q$, dengan p “n genap” dan q “n habis dibagi 2”. Latihan: petakan “Seseorang dapat masuk bila memiliki tiket” menjadi implikasi dan tentukan kondisi yang cukup untuk masuk.</p>
-<h4>Batas Cakupan</h4>
-<p>Pemetaan ini memakai pembacaan lazim untuk kalimat matematika sederhana, bukan analisis lengkap variasi pragmatik bahasa alami; perbedaan penafsiran kondisional dibahas dalam <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Keterkaitan</h4>
-<p>Prasyaratnya ialah pemahaman arah implikasi, syarat perlu, dan syarat cukup; keterampilan ini mendukung pembacaan definisi serta teorema matematika pada bab-bab berikutnya.</p>
-<h4>Kesalahan umum</h4>
-<p>Kekeliruan yang sering terjadi ialah menerjemahkan “p hanya jika q” sebagai $q \to p$, padahal bentuk yang lazim adalah $p \to q$.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 9: Implikasi dalam definisi matematika</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara membaca definisi sebagai syarat perlu dan cukup, serta membedakannya dari pernyataan yang hanya berlaku satu arah. Pembahasan berfokus pada logika proposisional dan predikat; pembuktian teorema secara mendalam berada di luar cakupan.</p>
-<details>
-<summary><h3>A. Konvensi definisi matematika sebagai biimplikasi implisit</h3></summary>
-<p><strong>Brief:</strong> Dalam matematika, ungkapan “x disebut P jika dan hanya jika memenuhi Q” menetapkan kesetaraan dua kondisi: menjadi P tepat ketika Q berlaku. Konvensi ini membantu pembaca mengenali bahwa definisi bukan sekadar menyatakan satu arah implikasi. Kata “disebut”, “berarti”, dan “didefinisikan sebagai” memberi isyarat adanya penetapan istilah, tetapi hubungan logisnya tetap perlu diperiksa dari redaksi dan konteks. Rosen membahas penggunaan implikasi dan biimplikasi dalam logika proposisional; lihat <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Tujuan</h4><p>Mahasiswa dapat mengubah sedikitnya dua definisi verbal menjadi bentuk biimplikasi dan menyebutkan kedua arah implikasinya dengan benar.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Perbedaan “jika”, “hanya jika”, dan “jika dan hanya jika”.</li>
-<li>Makna syarat perlu dan syarat cukup dalam definisi.</li>
-<li>Peran domain, konteks, dan kuantor dalam membaca definisi.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Biimplikasi $p\leftrightarrow q$ menyatakan bahwa $p$ dan $q$ memiliki nilai kebenaran yang sama, atau setara dengan $(p\to q)\land(q\to p)$. Dalam definisi, $p$ dapat menyatakan bahwa objek memiliki istilah tertentu, sedangkan $q$ menyatakan syarat yang menetapkan istilah itu.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tuliskan definisi sebagai “$p$ jika dan hanya jika $q$”, lalu uraikan menjadi dua pemeriksaan: $p\to q$ dan $q\to p$. Pastikan kedua proposisi memakai objek dan domain yang sama, serta tidak menghilangkan syarat seperti “untuk setiap” atau “terdapat”.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Bilangan bulat $n$ genap jika dan hanya jika terdapat $k\in\mathbb Z$ sehingga $n=2k$.” Arah pertama menyatakan bahwa genap mengharuskan bentuk $2k$; arah kedua menyatakan setiap bilangan bulat berbentuk $2k$ adalah genap. Latihan: nyatakan “suatu bilangan bulat ganjil tepat ketika berbentuk $2k+1$” sebagai dua implikasi.</p>
-<h4>Batas Cakupan</h4><p>Bab ini memakai semantik biimplikasi klasik dan tidak mengulas secara mendalam perubahan tafsir kondisional dalam bahasa alami; untuk konteks tersebut, lihat <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman proposisi dan tabel kebenaran; pembahasan ini menjadi dasar untuk menguji definisi dan membangun pembuktian dua arah pada bab pembuktian.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah membaca “$p$ jika $q$” sebagai $p\to q$, padahal bentuk itu menyatakan $q\to p$.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan peran konvensi definisi matematika: mengapa kalimat definisi yang ditulis dengan kata 'jika' sebenarnya bermakna biimplikasi ('jika dan hanya jika'), perbedaan antara definisi dan teorema satu arah, serta uji contoh penyangkal definisi.</p>
+  <details>
+  <summary><h3>A. Mengapa definisi matematika diam-diam bermakna biimplikasi</h3></summary>
+  <p><strong>Catatan:</strong> Memahami konvensi penulisan buku teks matematika untuk definisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca kalimat definisi 'disebut $X$ jika ...' sebagai hubungan dua arah ($\leftrightarrow$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh: 'Suatu bilangan disebut genap jika habis dibagi $2$'.</li>
+    <li>Secara konvensi, definisi berlaku dua arah: habis dibagi $2 \iff$ genap.</li>
+    <li>Alasan efisiensi: penulis tidak ingin terlalu sering mengulang frasa panjang 'jika dan hanya jika'.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam konvensi buku teks matematika, setiap definisi yang memakai kata 'jika' secara makna selalu diartikan sebagai biimplikasi ($\leftrightarrow$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah kalimat adalah <em>definisi</em> (memperkenalkan istilah baru) atau <em>teorema</em> (klaim sifat yang harus dibuktikan).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Segitiga disebut sama sisi jika ketiga sisinya sama panjang'. Baik 'sama sisi $\to$ 3 sisi sama' maupun '3 sisi sama $\to$ sama sisi' otomatis berlaku! Latihan: Tuliskan makna biimplikasi lengkap dari definisi 'Bilangan prima adalah bilangan bulat $> 1$ yang faktor positifnya hanya $1$ dan dirinya sendiri'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada konvensi definisi formal matematika, bukan teks berita sehari-hari.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperjelas perbedaan dari teorema satu arah pada Subbab 9.B. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan konvensi biimplikasi definisi ini pada teorema biasa (sehingga salah menganggap semua 'jika' bersifat dua arah).</p>
+  </details>
+  <details>
+  <summary><h3>B. Membedakan definisi (dua arah) dari teorema (sering satu arah)</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kesalahan menyamaratakan semua kalimat matematika sebagai biimplikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji apakah suatu kalimat matematika merupakan definisi (dua arah) atau teorema satu arah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Teorema contoh: 'Jika $f$ terdiferensialkan, maka $f$ kontinu' (hanya satu arah; konvers salah).</li>
+    <li>Definisi contoh: 'Bilangan $n$ ganjil jika $n = 2k+1$ untuk suatu bilangan bulat $k$' (dua arah).</li>
+    <li>Ciri praktis: definisi memperkenalkan arti label/istilah, teorema menghubungkan dua konsep yang sudah didefinisikan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema tidak boleh dibalik secara otomatis kecuali konversnya juga telah dibuktikan secara terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tanyakan: 'Apakah kedua istilah di kalimat ini sudah punya definisi sendiri sebelumnya?' Jika ya, kemungkinan besar ia teorema (uji satu arah dulu).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika sudut siku-siku, maka besarnya $90^\circ$' (definisi, dua arah). 'Jika bangun berupa belah ketupat, maka kedua diagonalnya tegak lurus' (teorema; konversnya salah karena layang-layang juga punya diagonal tegak lurus!). Latihan: Klasifikasikan 'Jika dua garis sejajar, maka tidak berpotongan di bidang datar'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan geometri Euclidean lanjut berada di cabang Geometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 4.F dan Bab 6. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik teorema satu arah seolah-olah merupakan definisi resmi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menguji definisi yang terlalu sempit atau terlalu luas</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan uji dua arah implikasi untuk mengevaluasi ketepatan sebuah definisi buatan siswa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan contoh penyangkal apabila sebuah definisi gagal pada salah satu arah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi terlalu luas: memuat objek yang seharusnya bukan kategori tersebut (gagal arah $q \to p$).</li>
+    <li>Definisi terlalu sempit: mengecualikan objek yang seharusnya masuk kategori (gagal arah $p \to q$).</li>
+    <li>Contoh klasik pada bangun datar (persegi panjang vs persegi).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisi yang baik harus tepat mencakup seluruh anggota konsep tanpa kelebihan (<em>over-inclusion</em>) maupun kekurangan (<em>under-inclusion</em>).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kandidat definisi: cari satu contoh yang cocok dengan definisi tapi bukan konsepnya, dan satu contoh konsepnya yang gagal memenuhi definisi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kandidat definisi 'Persegi adalah segiempat yang keempat sisinya sama panjang' terlalu luas karena memasukkan belah ketupat bukan persegi! Perbaikan: tambahkan syarat 'dan keempat sudutnya siku-siku'. Latihan: Uji apakah definisi 'Bilangan prima adalah bilangan ganjil $> 1$' terlalu sempit, terlalu luas, atau keduanya!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada ketepatan logika definisi, bukan gaya bahasa kamus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih kemampuan berpikir presisi saat menulis aturan Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima definisi 'bilangan prima adalah bilangan ganjil' tanpa menguji angka $2$ (terlalu sempit) dan angka $9$ (terlalu luas).</p>
+  </details>
+  <details>
+  <summary><h3>D. Struktur 'jika dan hanya jika' pada teorema berpasangan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami alasan teorema penting sering diringkas sebagai satu kalimat biimplikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun kembali dua teorema saling berkebalikan menjadi satu teorema 'jika dan hanya jika'.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Teorema Pythagoras dan konversnya menjadi satu pernyataan biimplikasi.</li>
+    <li>Uji keterbagian: '$n$ habis dibagi $3 \iff$ jumlah digit $n$ habis dibagi $3$'.</li>
+    <li>Pentingnya menyertakan penegasan dua arah secara eksplisit.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema karakterisasi menyatakan sifat yang sepenuhnya menentukan suatu objek melalui bentuk biimplikasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gabungkan `Teorema A (p → q)` dan `Teorema B (q → p)` menjadi `p jika dan hanya jika q`.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Segitiga $ABC$ siku-siku di $C$ jika dan hanya jika $a^2 + b^2 = c^2$'. Ini merangkum Teorema Pythagoras beserta kebalikannya dalam satu kalimat utuh. Latihan: Gabungkan '$n$ genap $\to n^2$ genap' dan '$n^2$ genap $\to n$ genap' menjadi satu pernyataan biimplikasi!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukti formal teorema Pythagoras berada di cabang Geometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan puncak kegunaan biimplikasi dari Bab 6. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, Sec. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan dua pernyataan menjadi 'jika dan hanya jika' padahal hanya satu arah yang sudah terbukti.</p>
+  </details>
+  <details>
+  <summary><h3>E. Implikasi bersyarat bertingkat dalam definisi sifat</h3></summary>
+  <p><strong>Catatan:</strong> Membaca definisi matematika yang mengandung kombinasi $\land$ dan $\to$ sekaligus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguraikan definisi dua lapis seperti 'bilangan bulat $a$ membagi $b$' ke bentuk implikasi dasar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh definisi yang mengandung syarat awal domain (mis. 'untuk $a \neq 0$').</li>
+    <li>Peran syarat domain sebagai anteseden terluar.</li>
+    <li>Pencegahan kasus pembagian dengan nol akibat lupa syarat domain.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyak definisi matematika diawali syarat domain yang melindungi definisi agar tetap terdefinisi baik (<em>well-defined</em>).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis syarat domain di sebelah kiri panah paling luar sebelum menuliskan isi sifat biimplikasinya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Untuk $b \neq 0$, bilangan $a/b$ adalah bilangan bulat jika dan hanya jika $b$ membagi habis $a$'. Jika $b = 0$, anteseden domain Salah sehingga pernyataan tidak memicu pembagian nol. Latihan: Sebutkan syarat domain yang wajib dipasang sebelum mendefinisikan rasio $\frac{x - 1}{x - 3} = 2$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas notasi kuantor formal $\forall, \exists$ (milik rumpun 02).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan siswa membaca definisi analisis dan aljabar tingkat lanjut. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan syarat awal $b \neq 0$ saat memanipulasi persamaan pecahan.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Analisis definisi bilangan genap, ganjil, dan prima</h3></summary>
-<p><strong>Brief:</strong> Contoh bilangan menunjukkan bahwa definisi harus dibaca bersama domain yang dinyatakan. Definisi genap dan ganjil menggunakan keterbagian oleh 2 pada bilangan bulat, sedangkan definisi prima lazimnya menggunakan bilangan bulat positif yang lebih besar daripada 1. Membatasi domain mencegah ambiguitas, misalnya mengenai apakah bilangan negatif atau nol termasuk dalam pembahasan bilangan prima.</p>
-<h4>Tujuan</h4><p>Mahasiswa dapat mengidentifikasi domain dan menguji kebenaran definisi genap, ganjil, serta prima untuk sedikitnya tiga bilangan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Genap sebagai kelipatan 2 di $\mathbb Z$.</li>
-<li>Ganjil sebagai bilangan yang berselisih satu dari kelipatan 2.</li>
-<li>Prima sebagai bilangan bulat positif lebih besar dari 1 dengan tepat dua pembagi positif.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk $n\in\mathbb Z$, genap berarti $\exists k\in\mathbb Z\,(n=2k)$, sedangkan ganjil berarti $\exists k\in\mathbb Z\,(n=2k+1)$. Untuk $n\in\mathbb Z^+$ dengan $n>1$, prima berarti pembagi positif $n$ hanya $1$ dan $n$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk menguji genap atau ganjil, cari representasi dengan $k\in\mathbb Z$ atau periksa sisa pembagian oleh 2. Untuk menguji prima, pastikan $n>1$, kemudian periksa apakah ada pembagi positif selain $1$ dan $n$; satu pembagi seperti itu sudah menggugurkan keprimaan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $-6=2(-3)$, jadi $-6$ genap menurut definisi pada $\mathbb Z$; $15$ bukan prima karena memiliki pembagi $3$. Latihan: tentukan apakah $0$ genap, ganjil, dan prima menurut domain serta definisi di atas, lalu jelaskan setiap keputusan.</p>
-<h4>Batas Cakupan</h4><p>Bab ini tidak membahas algoritma faktorisasi bilangan besar ataupun sifat-sifat bilangan prima yang memerlukan teorema.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah operasi bilangan bulat dan keterbagian; selanjutnya, bentuk definisi ini dapat dipakai untuk latihan pembuktian langsung dan pembuktian dengan kontraposisi. Rujukan: Velleman (2019)..</p>
-<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyatakan 1 prima karena hanya memiliki satu pembagi positif, padahal definisi mensyaratkan tepat dua pembagi positif dan $n>1$.</p>
-</details>
-<details>
-<summary><h3>C. Membaca dan menguji definisi fungsi serta himpunan bagian</h3></summary>
-<p><strong>Brief:</strong> Definisi yang melibatkan himpunan dan fungsi memuat kuantor, sehingga kesetaraan tidak boleh dipisahkan dari syarat “untuk setiap” dan “tepat satu”. Sebuah relasi dari $A$ ke $B$ merupakan fungsi apabila setiap unsur domain $A$ berpasangan dengan satu dan hanya satu unsur kodomain $B$. Himpunan $A$ merupakan bagian dari $B$ apabila setiap unsur $A$ juga unsur $B$.</p>
-<h4>Tujuan</h4><p>Mahasiswa dapat menuliskan definisi fungsi dan himpunan bagian dengan kuantor serta menguji satu contoh untuk masing-masing.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Domain, kodomain, dan relasi sebagai himpunan pasangan terurut.</li>
-<li>Syarat keberadaan dan keunikan nilai fungsi.</li>
-<li>Makna inklusi $A\subseteq B$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Relasi $R\subseteq A\times B$ adalah fungsi dari $A$ ke $B$ jika dan hanya jika $\forall a\in A\,\exists! b\in B\,((a,b)\in R)$. Inklusi $A\subseteq B$ berlaku jika dan hanya jika $\forall x\,(x\in A\to x\in B)$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk fungsi, periksa setiap masukan: harus memiliki keluaran di $B$ dan tidak boleh memiliki dua keluaran berbeda. Untuk inklusi, ambil unsur sebarang $x\in A$ lalu tunjukkan $x\in B$; untuk menyangkalnya, cukup temukan satu unsur $A$ yang bukan anggota $B$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: relasi $R=\{(1,a),(2,a)\}$ dari $A=\{1,2\}$ ke $B=\{a,b\}$ adalah fungsi, sebab setiap unsur $A$ memiliki tepat satu pasangan di $B$. Latihan: tentukan apakah $\{(1,a),(1,b),(2,a)\}$ merupakan fungsi dari $\{1,2\}$ ke $\{a,b\}$ dan nyatakan syarat yang gagal.</p>
-<h4>Batas Cakupan</h4><p>Pembahasan tidak mencakup fungsi parsial, fungsi multivalued, atau variasi konvensi simbol inklusi yang tidak mengubah makna relasi bagian.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah logika predikat, kuantor, dan pasangan terurut; topik ini mendukung pembahasan relasi dan fungsi yang lebih lanjut. Rujukan: Velleman (2019)..</p>
-<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menganggap relasi sebagai fungsi hanya karena setiap masukan memiliki keluaran, tanpa memeriksa keunikan keluaran.</p>
-</details>
-<details>
-<summary><h3>D. Membedakan definisi dari teorema searah</h3></summary>
-<p><strong>Brief:</strong> Definisi menetapkan arti suatu istilah, sedangkan teorema menyatakan hasil yang harus dibuktikan berdasarkan definisi dan asumsi yang telah diterima. Karena itu, satu implikasi yang benar belum tentu cukup untuk mendefinisikan dua kondisi sebagai setara. Dalam penalaran, membalik arah implikasi tanpa bukti dapat menghasilkan kesimpulan keliru. Velleman menguraikan strategi pembuktian dan pentingnya membedakan pernyataan yang hendak dibuktikan dari alasan pendukungnya; lihat <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Tujuan</h4><p>Mahasiswa dapat mengklasifikasikan sedikitnya empat pernyataan sebagai definisi, implikasi searah, atau teorema dua arah beserta alasan singkat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Definisi sebagai konvensi penamaan dengan syarat perlu dan cukup.</li>
-<li>Teorema sebagai pernyataan yang memerlukan pembuktian.</li>
-<li>Perbedaan arah maju dan arah balik.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Pernyataan $p\to q$ hanya menjamin bahwa $q$ mengikuti dari $p$, sedangkan $p\leftrightarrow q$ menuntut $p\to q$ sekaligus $q\to p$. Teorema searah dapat benar tanpa kebalikannya; definisi yang dinyatakan sebagai kesetaraan mencakup kedua arah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tandai subjek dan syarat, kemudian tulis arah implikasi sesuai susunan kalimat. Uji kebalikan dengan contoh tandingan; jika kebalikan benar, tetap diperlukan pembuktian sebelum menyimpulkan bahwa teorema itu berlaku dua arah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika $n$ kelipatan 4, maka $n$ genap” adalah implikasi searah; kebalikannya salah, sebab $6$ genap tetapi bukan kelipatan 4. Latihan: klasifikasikan “Jika $n$ habis dibagi 6, maka $n$ habis dibagi 3” dan berikan contoh yang menguji arah balik.</p>
-<h4>Batas Cakupan</h4><p>Bab ini tidak membahas sistem aksiomatik atau pembuktian lengkap teorema keterbagian.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah implikasi, negasi, dan contoh tandingan; selanjutnya, klasifikasi ini menjadi bekal menyusun bukti dua arah tanpa mengasumsikan kesimpulan. Rujukan: <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>, Bab 2.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah membalik “jika $p$ maka $q$” menjadi “jika $q$ maka $p$” hanya karena arah pertama telah terbukti.</p>
-</details>
-<details>
-<summary><h3>E. Menyusun ulang definisi verbal ke bentuk p ↔ q</h3></summary>
-<p><strong>Brief:</strong> Mengubah kalimat ke bentuk simbolik membutuhkan pengenalan objek, istilah yang didefinisikan, syarat, dan kuantor. Simbol biimplikasi menyederhanakan hubungan dua arah, tetapi tidak menggantikan kebutuhan menjelaskan domain atau maksud istilah. Jika kalimat verbal sebenarnya menyatakan teorema, penulisan simbolik harus mempertahankan arah aslinya dan tidak menambahkan arah balik tanpa alasan.</p>
-<h4>Tujuan</h4><p>Mahasiswa dapat menyimbolkan tiga kalimat definisi menggunakan $p\leftrightarrow q$ atau bentuk berkuantor yang sesuai serta menerangkan kedua arah.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Mengenali istilah yang diperkenalkan dan syarat pendefinisinya.</li>
-<li>Menerjemahkan “tepat ketika” dan “jika dan hanya jika”.</li>
-<li>Menetapkan domain variabel dan menempatkan kuantor.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Jika $p(x)$ menyatakan “$x$ memiliki istilah yang didefinisikan” dan $q(x)$ menyatakan syaratnya, definisi untuk objek dalam domain $D$ dapat ditulis $\forall x\in D\,(p(x)\leftrightarrow q(x))$. Bentuk ini setara dengan dua pernyataan berkuantor: $\forall x\in D\,(p(x)\to q(x))$ dan $\forall x\in D\,(q(x)\to p(x))$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan domain $D$, definisikan predikat $p$ dan $q$, lalu tulis $\forall x\in D\,(p(x)\leftrightarrow q(x))$. Baca kembali simbol itu sebagai “$x$ disebut $p$ jika dan hanya jika $q$”, kemudian verifikasi arah $p\to q$ dan $q\to p$ secara terpisah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Bilangan bulat $n$ merupakan kelipatan 5 tepat ketika ada $k\in\mathbb Z$ dengan $n=5k$” menjadi $\forall n\in\mathbb Z\,(5\mid n\leftrightarrow \exists k\in\mathbb Z\,(n=5k))$. Latihan: simbolkan “Himpunan $A$ adalah himpunan kosong jika dan hanya jika tidak memiliki anggota”, dengan kuantor yang tepat.</p>
-<h4>Batas Cakupan</h4><p>Latihan dibatasi pada definisi elementer; penerjemahan kalimat bahasa alami yang memiliki konteks percakapan atau tafsir kondisional khusus tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah notasi predikat dan kuantor; keterampilan ini menghubungkan pembacaan definisi dengan pembuktian formal dan pemeriksaan kesetaraan.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menuliskan $\exists k$ tanpa batas domain yang diperlukan, sehingga syarat definisi berubah makna.</p>
-</details>
-<p><strong>Rujukan bab:</strong> Konvensi logika proposisional dan biimplikasi dapat dibandingkan dengan pembahasan formal dalam <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>; sifat kondisional dalam bahasa alami dibahas oleh Edgington (2020). Rujukan tambahan untuk definisi, logika, dan pembuktian ialah Rosen (2019) dan Velleman (2019).</p>
-</details>
+
 <details>
 <summary><h2>Bab 10: Negasi implikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas negasi implikasi dalam logika proposisional klasik, dengan fokus pada kondisi tepat yang membuat pernyataan jika-maka salah. Pembahasan kalimat bersyarat dalam bahasa sehari-hari dibatasi pada contoh yang dapat diterjemahkan secara wajar ke bentuk proposisional.</p>
-<details>
-<summary><h3>A. Penolakan pernyataan jika-maka sebagai kasus tunggal B ∧ ¬S</h3></summary>
-<p><strong>Brief:</strong> Bagian ini mengubah penolakan terhadap pernyataan bersyarat menjadi satu kasus yang memenuhi syarat, tetapi tidak menghasilkan akibat yang dijanjikan.</p>
-<h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi satu keadaan yang membantah pernyataan jika-maka dengan menyatakan bahwa syaratnya terpenuhi dan akibatnya tidak terjadi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi menyatakan hubungan antara anteseden dan konsekuen, bukan bahwa keduanya selalu terjadi bersamaan.</li>
-<li>Penolakan implikasi memerlukan anteseden benar dan konsekuen salah pada keadaan yang sama.</li>
-<li>Simbol B mewakili kondisi atau anteseden, sedangkan S mewakili hasil atau konsekuen.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk implikasi “jika B, maka S”, kasus penolaknya ditulis $B \land \neg S$. Di sini $B$ benar menyatakan syarat terpenuhi, sedangkan $\neg S$ menyatakan akibat yang dijanjikan tidak terjadi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa dahulu apakah kondisi $B$ terpenuhi, lalu periksa apakah $S$ gagal; hanya jika keduanya terjadi bersama, klaim tersebut terbantahkan. Dengan kata lain, cari keadaan yang memenuhi $B \land \neg S$, bukan sekadar keadaan ketika $S$ tidak terjadi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: klaim “Jika kartu mahasiswa masih berlaku, pemegangnya dapat memasuki perpustakaan” dibantah oleh satu kasus ketika kartu masih berlaku tetapi pemegangnya ditolak masuk. Latihan: nyatakan kondisi penyangkal untuk klaim “Jika berkas dikirim sebelum tenggat, berkas diterima sistem”.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini hanya membahas penolakan implikasi proposisional, bukan penilaian keadilan atau kelayakan aturan yang dinyatakan.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah pemahaman tentang anteseden, konsekuen, dan konjungsi; bagian berikutnya membuktikan bentuk umum aturan ini secara simbolis. Rujukan: Rosen (2019)..</p>
-<h4>Kesalahan umum</h4><p>Menganggap bahwa tidak terjadinya $S$ saja cukup untuk membantah “jika $B$, maka $S$”, padahal $B$ juga harus benar.</p>
-</details>
-<details>
-<summary><h3>B. Pembuktian kesetaraan ¬(p → q) ≡ (p ∧ ¬q)</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menunjukkan mengapa negasi implikasi setara dengan konjungsi antara anteseden dan negasi konsekuen.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menurunkan dan menjelaskan kesetaraan $\neg(p \to q) \equiv (p \land \neg q)$ menggunakan definisi implikasi dan hukum De Morgan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi material dapat ditulis ulang sebagai disjungsi, yaitu $\neg p \lor q$.</li>
-<li>Negasi atas implikasi diterapkan pada keseluruhan pernyataan, bukan hanya pada salah satu komponennya.</li>
-<li>Hukum De Morgan mengubah negasi disjungsi menjadi konjungsi negasi.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Simbol $p \to q$ berarti implikasi dengan anteseden $p$ dan konsekuen $q$. Simbol $\equiv$ menyatakan kesetaraan logis, sementara $\neg$ menyatakan negasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan definisi $p \to q \equiv \neg p \lor q$, sehingga $\neg(p \to q) \equiv \neg(\neg p \lor q) \equiv p \land \neg q$. Langkah kedua memakai hukum De Morgan dan penghapusan negasi ganda pada $p$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: untuk $p$ = “peserta hadir” dan $q$ = “peserta memperoleh sertifikat”, negasi “jika peserta hadir, maka ia memperoleh sertifikat” menjadi “peserta hadir dan tidak memperoleh sertifikat”. Latihan: turunkan bentuk konjungsi yang setara dengan $\neg(r \to s)$.</p>
-<h4>Batas Cakupan</h4><p>Pembuktian ini berlaku bagi implikasi material dalam logika proposisional; makna bersyarat dalam bahasa alami dapat memerlukan analisis konteks tambahan.</p>
-<h4>Keterkaitan</h4><p>Bagian ini menggunakan hukum ekuivalensi proposisional yang dipelajari sebelumnya dan menjadi dasar verifikasi dengan tabel kebenaran pada bagian D; lihat pula <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Kesalahan umum</h4><p>Mendistribusikan negasi secara keliru sehingga memperoleh $\neg p \land q$ atau $\neg p \to \neg q$, bukan $p \land \neg q$.</p>
-</details>
-<details>
-<summary><h3>C. Contoh negasi janji dan aturan akademik nyata</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menerapkan bentuk negasi implikasi pada janji dan aturan akademik, dengan membedakan syarat yang dipenuhi dari akibat yang dijanjikan.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menyusun negasi yang tepat untuk dua kalimat bersyarat kontekstual dan menjelaskan keadaan yang menjadi penyangkalnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Janji bersyarat dapat dibaca sebagai implikasi jika syarat dan hasilnya dinyatakan jelas.</li>
-<li>Aturan akademik perlu dibaca sesuai cakupan dan ketentuan yang tertulis, bukan diperluas tanpa dasar.</li>
-<li>Negasi yang tepat menyebutkan terpenuhinya syarat sekaligus gagalnya hasil.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Jika $p$ menyatakan syarat dan $q$ menyatakan konsekuensi, maka negasi klaim bersyarat berbentuk $p \land \neg q$. Rumus tersebut menyatakan kasus pelanggaran terhadap klaim, bukan sekadar keraguan terhadapnya.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu syarat dan hasil secara terpisah, lalu gabungkan syarat dengan negasi hasil. Untuk aturan akademik, periksa juga subjek, masa berlaku, dan pengecualian yang disebutkan agar bentuk formal tidak mengubah isi aturan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh janji: “Jika saya menerima laporan sebelum Jumat, saya akan membalasnya pada Senin” dinegasikan sebagai “Saya menerima laporan sebelum Jumat dan saya tidak membalasnya pada Senin”. Contoh aturan: “Jika mahasiswa mengumpulkan tugas melalui portal sebelum tenggat, tugas tercatat sebagai terkirim” dapat dibantah oleh tugas yang dikumpulkan melalui portal sebelum tenggat tetapi tidak tercatat terkirim. Latihan: tulis negasi klaim “Jika mahasiswa memenuhi prasyarat, ia dapat mendaftar mata kuliah” tanpa mengubah cakupan klaim.</p>
-<h4>Batas Cakupan</h4><p>Contoh ini menerangkan bentuk logis, bukan memberikan tafsir hukum atau menetapkan kebijakan akademik lembaga tertentu.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah kesetaraan pada bagian B; pembahasan kalimat bersyarat dalam bahasa alami dapat dilanjutkan melalui kajian tentang kondisional, misalnya <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Kesalahan umum</h4><p>Mengganti negasi klaim dengan “janji itu tidak ditepati” tanpa menyebut apakah syarat janji benar-benar terpenuhi.</p>
-</details>
-<details>
-<summary><h3>D. Verifikasi tabel kebenaran empat baris ¬(p → q)</h3></summary>
-<p><strong>Brief:</strong> Bagian ini memeriksa kesetaraan negasi implikasi melalui empat kemungkinan nilai kebenaran bagi dua proposisi.</p>
-<h4>Tujuan</h4><p>Pembaca dapat melengkapi tabel kebenaran $\neg(p \to q)$ dan memastikan bahwa kolomnya sama dengan kolom $p \land \neg q$.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dua proposisi memiliki empat pasangan nilai kebenaran yang mungkin.</li>
-<li>Implikasi hanya salah pada baris ketika anteseden benar dan konsekuen salah.</li>
-<li>Negasi implikasi membalik nilai kebenaran kolom implikasi.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Nilai $T$ berarti benar dan $F$ berarti salah. Kolom $\neg(p \to q)$ diperoleh dengan membalik kolom $p \to q$, sedangkan kolom $p \land \neg q$ bernilai benar hanya jika kedua komponennya benar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Isi kolom $p \to q$ terlebih dahulu, lalu negasikan nilainya; secara terpisah, hitung $p \land \neg q$. Tabel berikut menunjukkan kedua hasil pada setiap baris.</p>
-<table><thead><tr><th>p</th><th>q</th><th>p → q</th><th>¬(p → q)</th><th>¬q</th><th>p ∧ ¬q</th></tr></thead><tbody><tr><td>T</td><td>T</td><td>T</td><td>F</td><td>F</td><td>F</td></tr><tr><td>T</td><td>F</td><td>F</td><td>T</td><td>T</td><td>T</td></tr><tr><td>F</td><td>T</td><td>T</td><td>F</td><td>F</td><td>F</td></tr><tr><td>F</td><td>F</td><td>T</td><td>F</td><td>T</td><td>F</td></tr></tbody></table>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada baris $p=T$ dan $q=F$, implikasi salah sehingga negasinya benar; konjungsi $p \land \neg q$ juga benar. Latihan: jelaskan mengapa baris $p=F$ dan $q=F$ tidak membuat negasi implikasi bernilai benar.</p>
-<h4>Batas Cakupan</h4><p>Tabel ini mencakup dua proposisi dan semantik klasik biner, bukan sistem logika dengan nilai kebenaran lebih dari dua.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah operasi negasi dan implikasi; tabel kebenaran merupakan pemeriksaan alternatif terhadap pembuktian ekuivalensi pada bagian B. Rujukan: Rosen (2019)..</p>
-<h4>Kesalahan umum</h4><p>Mengisi $p \to q$ sebagai salah setiap kali $p$ dan $q$ berbeda, padahal implikasi juga benar saat keduanya salah.</p>
-</details>
-<details>
-<summary><h3>E. Latihan menegasikan kalimat bersyarat tanpa kata 'tidak benar bahwa'</h3></summary>
-<p><strong>Brief:</strong> Bagian ini melatih penyusunan negasi langsung yang menyebut kasus penyangkal, bukan sekadar mengulang kalimat dengan penanda penolakan umum.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menulis negasi tiga kalimat bersyarat sebagai kalimat afirmatif tentang syarat yang terpenuhi dan hasil yang gagal.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Terjemahkan kalimat ke bentuk “jika p, maka q” sebelum menegasikannya.</li>
-<li>Pertahankan subjek, waktu, dan cakupan kuantor dari kalimat asal.</li>
-<li>Nyatakan $p$ secara positif dan negasikan hanya $q$ pada bentuk hasil.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Negasi langsung untuk kalimat bersyarat dengan anteseden $p$ dan konsekuen $q$ ialah $p \land \neg q$. Dalam bahasa Indonesia, bentuk ini dapat dinyatakan dengan kata “dan” serta penyangkalan terhadap akibat yang diklaim.</p>
-<h4>Rumus &amp; prosedur</h4><p>Identifikasi p dan q, lalu susun “p terjadi dan q tidak terjadi”; sesuaikan tata bahasa tanpa mengubah kondisi. Hindari menegasikan anteseden sebagai pengganti langkah tersebut.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika suhu turun di bawah nol, air di wadah ini membeku” dinegasikan menjadi “Suhu turun di bawah nol dan air di wadah ini tidak membeku”. Latihan: tulis negasi langsung untuk “Jika kode dimasukkan dengan benar, aplikasi menampilkan halaman utama” dan “Jika anggota membayar iuran, kartu aksesnya aktif”.</p>
-<h4>Batas Cakupan</h4><p>Latihan menganggap tiap kalimat dapat diperlakukan sebagai satu implikasi; ambiguitas konteks dan klaim probabilistik tidak dibahas.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah penerjemahan kalimat ke proposisi pada bagian C; kemampuan ini berguna sebelum mempelajari negasi pernyataan berkuantor. Rujukan: Rosen (2019)..</p>
-<h4>Kesalahan umum</h4><p>Menghasilkan kalimat yang hanya menyatakan akibat tidak terjadi, tanpa memastikan bahwa syarat dalam kalimat asal terjadi.</p>
-</details>
-<details>
-<summary><h3>F. Menghindari kesalahan menegasikan p → q menjadi ¬p → ¬q</h3></summary>
-<p><strong>Brief:</strong> Bagian ini membedakan negasi implikasi dari implikasi dengan kedua komponen dinegasikan, yang bukan merupakan bentuk negasi yang setara.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menjelaskan dengan rumus atau contoh mengapa $\neg p \to \neg q$ tidak setara dengan $\neg(p \to q)$.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Negasi sebuah pernyataan majemuk menolak keseluruhan hubungan, bukan sekadar mengubah tanda pada p dan q.</li>
-<li>Bentuk $\neg p \to \neg q$ adalah implikasi lain yang dikenal sebagai kontraposisi dari $q \to p$, bukan negasi dari $p \to q$.</li>
-<li>Bandingkan nilai kebenaran kedua bentuk untuk menemukan baris yang berbeda.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Negasi $\neg(p \to q)$ setara dengan $p \land \neg q$. Sebaliknya, $\neg p \to \neg q$ bernilai salah saat $\neg p$ benar dan $\neg q$ salah, yaitu ketika $p=F$ dan $q=T$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa kandidat negasi, sederhanakan dahulu $\neg(p \to q)$ menjadi $p \land \neg q$, kemudian bandingkan dengan kandidat pada nilai p dan q yang sama. Satu baris dengan nilai berbeda cukup membuktikan bahwa keduanya tidak ekuivalen.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: misalkan $p$ berarti “mahasiswa hadir” dan $q$ berarti “mahasiswa mengisi daftar hadir”. Negasi klaim “jika hadir, maka mengisi daftar hadir” ialah “hadir dan tidak mengisi daftar hadir”, bukan “jika tidak hadir, maka tidak mengisi daftar hadir”. Latihan: gunakan nilai $p=F$, $q=T$ untuk membandingkan kedua bentuk tersebut.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membahas kekeliruan formal pada proposisi; relasi antara implikasi, invers, konvers, dan kontraposisi dapat diperdalam pada bab khusus tentang implikasi.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah kesetaraan pada bagian B dan tabel pada bagian D; untuk pembahasan teknik pembuktian dan bentuk pernyataan, lihat <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a> serta <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Kesalahan umum</h4><p>Mengira bahwa menambahkan simbol negasi pada p dan q otomatis menegasikan implikasi, padahal operator negasi harus mencakup seluruh $p \to q$.</p>
-</details>
+<p><strong>Catatan:</strong> Bab ini membedah rumus penting negasi implikasi: $\neg(p \to q) \equiv p \land \neg q$, pembuktiannya memakai ekuivalensi material dan hukum De Morgan, penjelasan mengapa negasi implikasi bukan implikasi lagi, contoh penerapan untuk membantah aturan, serta pengantar negasi biimplikasi.</p>
+  <details>
+  <summary><h3>A. Menurunkan rumus $\neg(p \to q) \equiv p \land \neg q$</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara aljabar dan tabel kebenaran mengapa negasi implikasi berupa konjungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan dan menghafal bentuk negasi sejati dari implikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: ubah $p \to q$ menjadi $\neg p \lor q$ (Bab 2.C).</li>
+    <li>Langkah 2: negasikan dengan De Morgan kedua: $\neg(\neg p \lor q) \equiv \neg\neg p \land \neg q$.</li>
+    <li>Langkah 3: terapkan involusi: $p \land \neg q$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Negasi dari implikasi $p \to q$ adalah konjungsi $p \land \neg q$, yaitu satu-satunya kasus ketika janji $p \to q$ dilanggar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rumus wajib: $\neg(p \to q) \equiv p \land \neg q$. Verifikasi tabel 4 baris: $\neg$(B, S, B, B) = (S, B, S, S), identik dengan kolom $p \land \neg q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Negasi dari 'Jika hari hujan, maka saya membawa payung' adalah 'Hari hujan dan saya <em>tidak</em> membawa payung'. Latihan: Tuliskan negasi dari 'Jika $n$ habis dibagi $4$, maka $n$ habis dibagi $8$'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hukum De Morgan yang dipakai merujuk langsung ke Buku 03 Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi senjata utama untuk membantah pernyataan bersyarat di Bab 15 dan Bab 18. (Sumber: Stanford CS103, Mathematical Logic Lecture 05).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis negasi $p \to q$ sebagai $p \to \neg q$ atau $\neg p \to \neg q$ (salah fatal: negasi implikasi bukan lagi implikasi!).</p>
+  </details>
+  <details>
+  <summary><h3>B. Menegasi implikasi sebagai cara menemukan contoh penyangkal</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan rumus $p \land \neg q$ untuk membuktikan suatu klaim umum bernilai Salah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencari satu contoh nyata yang memenuhi $p \land \neg q$ untuk membantah sebuah pernyataan bersyarat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membantah aturan '$p \to q$' berarti membuktikan '$\neg(p \to q)$' bernilai B.</li>
+    <li>Artinya cukup menemukan SATU kasus di mana $p$ = B sekaligus $q$ = S.</li>
+    <li>Contoh penyangkal pada aljabar dan geometri.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebuah <em>counterexample</em> (contoh penyangkal) terhadap $p \to q$ adalah objek spesifik yang membuat $p \land \neg q$ bernilai B.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membantah '$p \to q$', tuliskan syarat $p \land \neg q$ lalu cari satu angka/objek sederhana yang memenuhi kedua bagian tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim: 'Jika $x^2 > 9$, maka $x > 3$'. Syarat penyangkalnya: $x^2 > 9 \land x \le 3$. Pilih $x = -4$: $(-4)^2 = 16 > 9$ (B) dan $-4 \le 3$ (B). Klaim terbukti Salah! Latihan: Carilah satu contoh penyangkal untuk 'Jika suatu bilangan prima, maka ia ganjil'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pencarian penyangkal untuk pernyataan berkuantor kompleks dibahas lebih dalam di rumpun 02.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan langsung Bab 10.A ke dalam pembuktian matematis. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba membantah klaim dengan memilih angka yang bahkan tidak memenuhi $p$ (bukan penyangkal!).</p>
+  </details>
+  <details>
+  <summary><h3>C. Negasi implikasi yang sudah memuat negasi di dalam sisi-sisinya</h3></summary>
+  <p><strong>Catatan:</strong> Menangani pola seperti $\neg(\neg p \to q)$ dan $\neg(p \to \neg q)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan negasi implikasi bernegasi menggunakan involusi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus dasar: $\neg(A \to B) \equiv A \land \neg B$.</li>
+    <li>Untuk $A = \neg p, B = q$: $\neg(\neg p \to q) \equiv \neg p \land \neg q$.</li>
+    <li>Untuk $A = p, B = \neg q$: $\neg(p \to \neg q) \equiv p \land \neg\neg q \equiv p \land q$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat menerapkan $\neg(A \to B) \equiv A \land \neg B$, biarkan bagian kiri ($A$) utuh dan balikkan bagian kanan ($B$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi blok $A$ dan $B$ terlebih dahulu, tulis $A \land \neg B$, lalu bersihkan tanda $\neg\neg$ bila muncul.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Negasi dari 'Jika tidak lulus, maka tidak dapat hadiah' ($\neg l \to \neg h$) adalah 'Tidak lulus dan tetap dapat hadiah' ($\neg l \land h$). Latihan: Tentukan negasi dari 'Jika saldo cukup, maka transaksi tidak ditolak' ($s \to \neg t$)!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya melibatkan satu panah utama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan keterampilan involusi dari Buku 03 Bab 2.D. (Sumber: Stanford CS103, Mathematical Logic Lecture 05).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Ikut membalik tanda sisi kiri $A$ padahal pada $\neg(A \to B)$, sisi kiri tetap tidak dinegasikan.</p>
+  </details>
+  <details>
+  <summary><h3>D. Negasi implikasi dengan anteseden atau konsekuen majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan rumus negasi implikasi dengan hukum De Morgan untuk blok majemuk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menegasikan bentuk $(p \land q) \to r$ dan $p \to (q \lor r)$ secara rapi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$\neg((p \land q) \to r) \equiv p \land q \land \neg r$.</li>
+    <li>$\neg(p \to (q \lor r)) \equiv p \land \neg(q \lor r) \equiv p \land \neg q \land \neg r$.</li>
+    <li>$\neg(p \to (q \land r)) \equiv p \land (\neg q \lor \neg r)$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada negasi implikasi majemuk, terapkan $A \land \neg B$ lebih dahulu baru buka $\neg B$ dengan hukum De Morgan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Contoh alur: $\neg(p \to (q \land r)) \equiv p \land \neg(q \land r) \equiv p \land (\neg q \lor \neg r)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Aturan: 'Jika terdaftar, maka mendapat akun dan kartu akses' ($t \to (a \land k)$). Pelanggaran (negasi): 'Terdaftar, tetapi tidak mendapat akun <em>atau</em> tidak mendapat kartu akses' ($t \land (\neg a \lor \neg k)$). Latihan: Negasikan aturan 'Jika nilai $\ge 80$ dan hadir penuh, maka lulus'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Memakai De Morgan dari Buku 03 Bab 10–11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat krusial untuk menganalisis pelanggaran jaminan produk di Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis negasi $p \to (q \land r)$ sebagai $p \land \neg q \land \neg r$ (salah karena gagal mendapat salah satu saja sudah melanggar aturan).</p>
+  </details>
+  <details>
+  <summary><h3>E. Perbandingan tegas: negasi vs invers vs kontraposisi</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan kebingungan tiga istilah yang paling sering tertukar dalam ujian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menampilkan ketiga transformasi dari satu kalimat $p \to q$ tanpa satu pun kesalahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Negasi: $p \land \neg q$ (berlawanan nilai kebenaran di seluruh 4 baris).</li>
+    <li>Invers: $\neg p \to \neg q$ (setara konvers, BUKAN negasi).</li>
+    <li>Kontraposisi: $\neg q \to \neg p$ (setara implikasi asal).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketiga istilah tersebut memiliki fungsi berbeda: kontraposisi mempertahankan nilai, negasi membalik nilai sepenuhnya, dan invers membentuk pasangan konvers.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk satu kalimat '$p \to q$', tuliskan tabel 3 baris: `Negasi | Invers | Kontraposisi` dan cek baris BS sebagai penguji cepat (asal=S, negasi=B, kontraposisi=S, invers=B).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk 'Jika hujan, jalan basah': Negasi = 'Hujan dan jalan tidak basah'; Invers = 'Jika tidak hujan, jalan tidak basah'; Kontraposisi = 'Jika jalan tidak basah, tidak hujan'. Latihan: Susun ketiga bentuk tersebut untuk kalimat 'Jika $x = 3$, maka $x^2 = 9$'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merangkum tuntas perbandingan dari Bab 4 dan Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi poin kunci pencegahan salah kaprah di Bab 15. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, p. 24).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'Jika tidak hujan, maka jalan tidak basah' ketika diminta negasi dari 'Jika hujan, maka jalan basah'.</p>
+  </details>
+  <details>
+  <summary><h3>F. Pengantar negasi biimplikasi: $\neg(p \leftrightarrow q)$</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung negasi pernyataan dua arah memakai definisi $(p \to q) \land (q \to p)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan dan menjelaskan bahwa $\neg(p \leftrightarrow q) \equiv p \oplus q \equiv (p \land \neg q) \lor (q \land \neg p)$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uraikan $p \leftrightarrow q \equiv (p \to q) \land (q \to p)$.</li>
+    <li>Terapkan De Morgan pertama: $\neg(p \to q) \lor \neg(q \to p)$.</li>
+    <li>Substitusi negasi implikasi: $(p \land \neg q) \lor (q \land \neg p) \equiv p \oplus q$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Negasi dari biimplikasi menyatakan bahwa kedua komponen mempunyai nilai kebenaran yang berlawanan (satu B, satu S), identik dengan XOR.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\neg(p \leftrightarrow q) \equiv (p \land \neg q) \lor (q \land \neg p) \equiv p \oplus q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Negasi dari 'Siswa lulus jika dan hanya jika hadir penuh' adalah 'Siswa lulus tetapi tidak hadir penuh, atau ia hadir penuh tetapi tidak lulus'. Latihan: Verifikasi $\neg(p \leftrightarrow q)$ dan $p \oplus q$ pada keempat baris tabel kebenaran!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup melengkapi negasi operator implikasi dan biimplikasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan secara utuh Bab 6.E, Bab 7.B, dan Bab 10.A. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis negasi $p \leftrightarrow q$ sebagai $\neg p \leftrightarrow \neg q$ (salah, karena nilainya justru sama dengan $p \leftrightarrow q$!).</p>
+  </details>
 </details>
 <details>
 <summary><h2>Bab 11: Rangkaian implikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas implikasi majemuk dalam logika proposisional klasik, termasuk cara membaca, menguji, dan membedakan susunannya. Pembahasan berfokus pada bentuk simbolis dan contoh sederhana; penilaian kebenaran implikasi dalam bahasa sehari-hari dapat memerlukan konteks tambahan.</p>
-<details>
-<summary><h3>A. Struktur implikasi bersarang p → (q → r) dan (p ∧ q) → r</h3></summary>
-<p><strong>Brief:</strong> Subbab ini memperlihatkan dua bentuk implikasi yang berbeda susunan, tetapi ekuivalen secara logis dalam logika proposisional klasik. Kunci pembacaannya adalah memperhatikan cakupan setiap tanda kurung dan memahami bahwa anteseden implikasi boleh berupa proposisi majemuk.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menjelaskan dan memeriksa ekuivalensi $p \to (q \to r)$ dengan $(p \land q) \to r$ menggunakan aturan ekuivalensi atau tabel kebenaran.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Implikasi $a \to b$ memiliki anteseden $a$ dan konsekuen $b$; kedua bagian itu dapat berupa proposisi tunggal maupun majemuk.</li>
-<li>Pada $p \to (q \to r)$, anteseden terluar adalah $p$, sedangkan konsekuen terluarnya adalah implikasi $q \to r$.</li>
-<li>Pada $(p \land q) \to r$, kedua syarat $p$ dan $q$ digabungkan sebagai satu anteseden konjungtif.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Implikasi material $a \to b$ bernilai salah hanya ketika $a$ benar dan $b$ salah. Karena $q \to r \equiv \neg q \lor r$, maka $p \to (q \to r) \equiv \neg p \lor \neg q \lor r$, yang sama dengan $(p \land q) \to r$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan kedua bentuk, uraikan implikasi dengan $a \to b \equiv \neg a \lor b$, lalu sederhanakan menggunakan hukum De Morgan. Sebagai pemeriksaan, buat tabel untuk delapan kemungkinan nilai $p,q,r$ dan bandingkan kolom akhir kedua bentuk.</p>
-<h4>Contoh &amp; latihan</h4><p>Misalkan $p$ berarti “pengguna masuk”, $q$ berarti “kode valid”, dan $r$ berarti “halaman dibuka”. $p \to (q \to r)$ ekuivalen dengan “jika pengguna masuk dan kode valid, halaman dibuka”. Latihan: buktikan ekuivalensi tersebut dengan tabel kebenaran dan tuliskan baris ketika kedua formula bernilai salah.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas implikasi kausal atau tafsir kondisional dalam percakapan; untuk konteks bahasa alami, lihat pembahasan kondisional oleh <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah konjungsi, negasi, dan tabel kebenaran; hasilnya menjadi dasar untuk memahami pembacaan rantai pada Subbab B.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi adalah menganggap $p \to (q \to r)$ berarti “jika $p$ maka $q$, lalu $r$” tanpa memeriksa bahwa seluruh $q \to r$ merupakan konsekuen dari implikasi terluar.</p>
+<p><strong>Catatan:</strong> Bab ini membahas perangkaian beberapa implikasi berurutan ($p \to q$ dan $q \to r$), perbedaan antara implikasi bersarang $p \to (q \to r)$ dan $(p \to q) \to r$ (tidak asosiatif!), pengantar intuitif sifat transitif, serta siklus ekuivalensi melingkar ($p \to q \to r \to p$).</p>
+  <details>
+  <summary><h3>A. Sifat tidak asosiatif: $p \to (q \to r)$ vs $(p \to q) \to r$</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa operator implikasi tidak bersifat asosiatif sehingga tanda kurung wajib diperhatikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan baris pembeda antara kedua pengelompokan tanda kurung pada rangkaian tiga variabel.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Berbeda dari $\land$ dan $\lor$, tanda kurung pada implikasi berantai mengubah nilai kebenaran.</li>
+    <li>Baris pembeda cepat: saat $p$=S, $q$=B, $r$=S.</li>
+    <li>Konvensi standar matematika: $p \to q \to r$ tanpa kurung biasanya dimaknai sebagai konjungsi $(p \to q) \land (q \to r)$ dalam rantai penurunan, atau asosiatif kanan $p \to (q \to r)$ dalam sintaksis formal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Operator implikasi bersifat tidak asosiatif karena secara umum $(p \to q) \to r \not\equiv p \to (q \to r)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji baris $(p,q,r) = (\text{S}, \text{B}, \text{S})$: $p \to (q \to r) = \text{S} \to \text{S} = \text{B}$, sedangkan $(p \to q) \to r = \text{B} \to \text{S} = \text{S}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada $(p,q,r) = (\text{S}, \text{S}, \text{S})$: $(S \to S) \to S = B \to S = S$, sedangkan $S \to (S \to S) = S \to B = B$. Latihan: Tentukan nilai kedua ekspresi tersebut saat $p$=B, $q$=B, $r$=S!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemrograman fungsional (*currying*) secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pembahasan prioritas dari Bab 1.E dan Bab 6.D. (Sumber: Stanford Encyclopedia of Philosophy, Propositional Logic, Sec. 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus tanda kurung pada $(p \to q) \to r$ karena mengira implikasi bersifat asosiatif seperti konjungsi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Konversi bersarang (ekspor): $(p \land q) \to r \equiv p \to (q \to r)$</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah dua syarat bertahap menjadi satu konjungsi anteseden.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan dan memakai hukum ekspor untuk menyederhanakan kalimat bersyarat ganda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk kiri: 'Jika $p$ dan $q$, maka $r$'.</li>
+    <li>Bentuk kanan: 'Jika $p$, maka (jika $q$, maka $r$)'.</li>
+    <li>Bukti aljabar cepat lewat ekuivalensi material: $\neg p \lor (\neg q \lor r) \equiv \neg(p \land q) \lor r$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hukum ekspor (<em>exportation</em>) menyatakan bahwa dua implikasi bersarang $p \to (q \to r)$ ekuivalen dengan satu implikasi beranteseden konjungsi $(p \land q) \to r$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$(p \land q) \to r \equiv \neg(p \land q) \lor r \equiv (\neg p \lor \neg q) \lor r \equiv \neg p \lor (\neg q \lor r) \equiv p \to (q \to r)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika Anda adalah anggota, maka jika Anda membeli $> \text{Rp}200\text{ ribu}$, Anda dapat diskon' identik dengan 'Jika Anda adalah anggota DAN membeli $> \text{Rp}200\text{ ribu}$, maka Anda dapat diskon'. Latihan: Ubah bentuk 'Jika hujan, maka jika jalanan licin, kendaraan harus melambat' ke satu implikasi tunggal!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hukum inferensi turunannya tidak dibahas di sini (milik Buku 12).</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat berguna dalam membedah kalimat hukum bertingkat di Bab 12 dan Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.3, Table 7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $p \to (q \to r)$ sama dengan $(p \to q) \to r$ (salah kaprah karena tertukar posisi kurung).</p>
+  </details>
+  <details>
+  <summary><h3>C. Rantai transitif: $p \to q$ dan $q \to r$ menghasilkan $p \to r$</h3></summary>
+  <p><strong>Catatan:</strong> Memahami cara merangkai beberapa implikasi berurutan bagai efek domino.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyimpulkan hubungan langsung antara awal dan akhir dari suatu rantai implikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola berantai: $p \to q$, $q \to r$, maka bila $p$ benar otomatis $r$ benar ($p \to r$).</li>
+    <li>Analogi domino: jatuhnya kartu pertama menjatuhkan kartu kedua lalu kartu ketiga.</li>
+    <li>Catatan batas: silogisme hipotetik sebagai aturan inferensi formal dibahas penuh di Buku 12.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rantai implikasi menghubungkan konsekuen dari satu implikasi menjadi anteseden bagi implikasi berikutnya: $(p \to q) \land (q \to r) \implies (p \to r)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan pasangan implikasi hingga sisi kanan satu pernyataan cocok persis dengan sisi kiri pernyataan berikutnya, lalu sambungkan awal ke akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (1) Jika rajin berlatih ($p$), maka nilai meningkat ($q$). (2) Jika nilai meningkat ($q$), maka lulus seleksi ($r$). Rantai langsung: $p \to r$ ('Jika rajin berlatih, maka lulus seleksi'). Latihan: Sambungkan rantai tiga langkah: $a \to b$, $c \to d$, $b \to c$ menjadi satu implikasi dari $a$ ke $d$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian formal validitas argumen berada di Buku 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan alasan mengapa rantai panjang sering dipakai dalam definisi dan penurunan rumus. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambung $p \to q$ dengan $r \to q$ untuk menyimpulkan $p \to r$ (rantai terputus karena arah panah kedua terbalik).</p>
+  </details>
+  <details>
+  <summary><h3>D. Kontraposisi dari rantai implikasi</h3></summary>
+  <p><strong>Catatan:</strong> Membalik seluruh arah rantai implikasi menggunakan kontraposisi serentak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membalik rantai $p \to q \to r$ menjadi rantai ekuivalen $\neg r \to \neg q \to \neg p$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kontraposisi dari $p \to q$ adalah $\neg q \to \neg p$.</li>
+    <li>Kontraposisi dari $q \to r$ adalah $\neg r \to \neg q$.</li>
+    <li>Digabung menjadi rantai mundur: $\neg r \to \neg q \to \neg p$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh rantai implikasi dapat dibalik arahnya dengan menegasi setiap suku dan membalik urutan panahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis ulang dari belakang ke depan sambil menambahkan tanda $\neg$ di setiap proposisi (gunakan involusi bila sudah negatif).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rantai 'Kabel putus ($p$) $\to$ listrik padam ($q$) $\to$ server mati ($r$)'. Dibalik menjadi 'Server menyala ($\neg r$) $\to$ listrik menyala ($\neg q$) $\to$ kabel utuh ($\neg p$)'. Latihan: Balik rantai implikasi $\neg a \to b \to \neg c$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk rantai konjungsi implikasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 5 dengan Bab 11.C. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, Sec. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik urutan tetapi lupa menegasikan suku tengah ($q$).</p>
+  </details>
+  <details>
+  <summary><h3>E. Siklus tertutup tiga pernyataan ekuivalen ($p \to q \to r \to p$)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami cara membuktikan bahwa tiga pernyataan seluruhnya saling ekuivalen hanya dengan 3 panah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa siklus $p \to q \to r \to p$ cukup untuk menjamin semua pasang pernyataan saling biimplikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daripada membuktikan 6 implikasi (3 pasang biimplikasi), cukup buktikan 3 implikasi melingkar.</li>
+    <li>Dari siklus $p \to q$, $q \to r$, $r \to p$, otomatis didapat $p \to r$, $q \to p$, dan $r \to q$.</li>
+    <li>Pola standar buku teks matematika ('Pernyataan berikut seluruhnya ekuivalen:').</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebuah siklus implikasi tertutup ($p \to q$, $q \to r$, $r \to p$) secara logis ekuivalen dengan konjungsi semua biimplikasi berpasangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membuktikan $p \leftrightarrow q \leftrightarrow r$, cukup susun satu lintasan melingkar tertutup yang mengunjungi ketiga pernyataan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk membuktikan segitiga $ABC$ sama sisi ($p$) $\iff$ sama sudut ($q$) $\iff$ semua sudut $60^\circ$ ($r$), cukup buktikan $p \to q$, $q \to r$, dan $r \to p$! Latihan: Jika diketahui $a \to b$, $b \to c$, dan $c \to a$, bagaimana cara menunjukkan $a \leftrightarrow c$?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema lengkap graf berarah terhubung kuat berada di Matematika Diskrit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Puncak efisiensi penggunaan rantai implikasi sebelum masuk ke aturan sehari-hari Bab 12. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuktikan $p \to q$, $q \to r$, dan $p \to r$ lalu mengira siklus sudah tertutup (padahal tidak ada jalan kembali dari $r$ ke $p$!).</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Urutan baca dan hukum asosiatif kanan pada implikasi berantai</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menetapkan cara membaca rangkaian implikasi tanpa tanda kurung yang cukup. Tanda panah implikasi tidak boleh diperlakukan seperti operasi asosiatif yang bebas dipindahkan; konvensi pengelompokan harus dinyatakan dan diperiksa.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menguraikan $p \to q \to r$ sesuai konvensi pengelompokan kanan dan membedakannya dari pengelompokan kiri.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Dalam notasi yang digunakan pada bab ini, rangkaian $p \to q \to r$ dibaca sebagai $p \to (q \to r)$.</li>
-<li>Konvensi tersebut disebut pengelompokan atau asosiasi ke kanan; tanda kurung tetap dianjurkan saat terdapat lebih dari satu kemungkinan pembacaan.</li>
-<li>Implikasi tidak memenuhi hukum asosiatif umum: $(p \to q) \to r$ tidak selalu ekuivalen dengan $p \to (q \to r)$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Asosiasi kanan adalah aturan notasi yang mengelompokkan operator berulang dari kanan, bukan pernyataan bahwa operator implikasi bersifat asosiatif. Dengan demikian, tanpa tanda kurung, $p \to q \to r$ pada konvensi bab ini berarti $p \to (q \to r)$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan: tandai implikasi paling kanan sebagai bagian dari konsekuen, tambahkan tanda kurung, lalu identifikasi anteseden dan konsekuen terluar. Jika rumus berasal dari buku atau sistem notasi lain, periksa konvensi yang dinyatakan sumber tersebut sebelum menafsirkan ekspresi tanpa kurung.</p>
-<h4>Contoh &amp; latihan</h4><p>Dalam aturan “jika berkas lengkap, maka jika tanda tangan sah, permohonan diproses”, bentuknya $p \to (q \to r)$, bukan otomatis $(p \to q) \to r$. Latihan: tambahkan tanda kurung pada $a \to b \to c \to d$ menurut konvensi kanan, lalu sebutkan anteseden implikasi terluarnya.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membahas konvensi simbolis, bukan seluruh variasi notasi dalam perangkat lunak atau teks matematika; untuk penggunaan notasi, cocokkan dengan pengantar logika pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah memahami struktur implikasi pada Subbab A; kemampuan mengelompokkan rumus digunakan dalam contoh terapan pada Subbab C.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya adalah menyebut implikasi bersifat asosiatif hanya karena suatu buku memakai konvensi pengelompokan kanan.</p>
-</details>
-<details>
-<summary><h3>C. Contoh rantai syarat administratif dan alur program</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menerjemahkan rangkaian syarat menjadi simbol logika dan menunjukkan cara membaca implikasi bersarang pada situasi administratif maupun alur program. Model yang digunakan menyatakan hubungan formal antarkondisi, bukan jaminan bahwa aturan tersebut adil, lengkap, atau berlaku di semua institusi.</p>
-<h4>Tujuan</h4><p>Pembaca dapat memetakan satu rantai syarat administratif dan satu alur program ke formula implikasi yang tanda kurungnya jelas.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Tetapkan arti setiap proposisi sebelum menulis simbol agar syarat dan hasil tidak tertukar.</li>
-<li>Kalimat “jika $p$, maka jika $q$, hasilnya $r$” diterjemahkan sebagai $p \to (q \to r)$.</li>
-<li>Jika dua syarat harus dipenuhi bersama untuk memperoleh hasil, gunakan $(p \land q) \to r$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $p$ berarti “formulir diterima”, $q$ berarti “dokumen pendukung lengkap”, dan $r$ berarti “berkas masuk tahap verifikasi”. Formula $(p \land q) \to r$ menyatakan implikasi dari pemenuhan kedua syarat tersebut, bukan pernyataan bahwa salah satu syarat saja cukup.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tulis proposisi atomik, tentukan syarat gabungan dengan $\land$ bila diperlukan, kemudian pasangkan anteseden dan konsekuen menggunakan $\to$. Dalam contoh program, jika $p$ berarti “permintaan diterima”, $q$ berarti “token sah”, dan $r$ berarti “fungsi dijalankan”, model $p \to (q \to r)$ menyatakan bahwa ketika permintaan diterima, token sah mengharuskan fungsi dijalankan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh administratif: “Jika permohonan tercatat dan bukti pembayaran tersedia, berkas diteruskan” menjadi $(p \land q) \to r$. Contoh program: “Jika pengguna terautentikasi, maka jika izin tersedia, data ditampilkan” menjadi $p \to (q \to r)$. Latihan: definisikan proposisi untuk “jika jaringan tersedia dan alamat valid, paket dikirim”, lalu tulis formulanya.</p>
-<h4>Batas Cakupan</h4><p>Contoh hanya menguji pemodelan logis dan tidak menetapkan kebijakan administratif atau spesifikasi keamanan program; analisis kebutuhan sistem memerlukan sumber dan ketentuan tersendiri.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah kemampuan membaca pengelompokan kanan pada Subbab B; formulasi yang jelas menjadi masukan bagi pengujian konsistensi di Subbab D. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari adalah menulis $p \land q \to r$ tanpa memastikan cakupan tanda kurung, khususnya ketika notasi atau konvensi yang dipakai tidak dijelaskan.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa konsistensi dan transitivitas rantai implikasi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membedakan pemeriksaan konsistensi kumpulan aturan dari penarikan kesimpulan transitif. Sebuah rangkaian implikasi dapat diuji dengan tabel kebenaran atau penalaran ekuivalen; setiap kesimpulan harus mengikuti aturan yang tersedia, bukan hanya tampak masuk akal dari susunan katanya.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menguji konsistensi kumpulan implikasi sederhana dan menggunakan transitivitas untuk menyimpulkan $p \to r$ dari $p \to q$ serta $q \to r$.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kumpulan formula konsisten jika ada penetapan nilai kebenaran yang membuat semua formula dalam kumpulan itu benar.</li>
-<li>Untuk memeriksa konsistensi, cari baris tabel yang memenuhi seluruh formula; jika tidak ada, kumpulan tersebut tidak dapat dipenuhi bersama.</li>
-<li>Transitivitas implikasi menyatakan bahwa dari $p \to q$ dan $q \to r$ dapat disimpulkan $p \to r$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Konsistensi berarti satisfiabilitas bersama, bukan berarti setiap formula dalam kumpulan itu benar untuk semua kemungkinan nilai proposisi. Aturan transitivitas dapat ditulis $\{p \to q,\ q \to r\} \models p \to r$, dengan $\models$ menyatakan bahwa kesimpulan mengikuti dari premis.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk transitivitas, andaikan $p$ benar; dari premis pertama diperoleh $q$, lalu dari premis kedua diperoleh $r$, sehingga $p \to r$. Untuk konsistensi, buat tabel nilai bagi semua proposisi, evaluasi setiap formula, kemudian periksa apakah ada baris yang menjadikan semuanya benar.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika “anggota aktif” mengakibatkan “dapat mengajukan”, dan “dapat mengajukan” mengakibatkan “masuk antrean”, maka anggota aktif mengakibatkan masuk antrean menurut aturan transitivitas. Latihan: tentukan apakah $\{p \to q,\ q \to r,\ p,\ \neg r\}$ konsisten, dan jelaskan alasan berdasarkan nilai proposisi.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini membatasi pemeriksaan pada logika proposisional klasik dan tidak membahas logika temporal, probabilistik, atau aturan yang berubah menurut waktu; teknik pembuktian formal lebih luas dapat dipelajari melalui <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah tabel kebenaran dan ekuivalensi pada Subbab A; hasil pemeriksaan membantu membedakan aturan yang dapat diturunkan dari susunan yang sekadar tampak berantai.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan yang sering muncul adalah menganggap kumpulan premis konsisten hanya karena setiap premis terlihat masuk akal secara terpisah, tanpa mencari satu penetapan nilai yang memenuhi semuanya.</p>
-</details>
-<details>
-<summary><h3>E. Membedakan (p → q) → r dengan p → (q → r)</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menekankan bahwa posisi tanda kurung dapat mengubah nilai kebenaran dan makna formula. Kedua bentuk tidak ekuivalen secara umum, meskipun keduanya menggunakan proposisi $p$, $q$, dan $r$ serta simbol implikasi yang sama.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menunjukkan dengan satu penetapan nilai kebenaran bahwa $(p \to q) \to r$ dan $p \to (q \to r)$ tidak ekuivalen.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pada $(p \to q) \to r$, anteseden terluar adalah seluruh formula $p \to q$ dan konsekuennya adalah $r$.</li>
-<li>Pada $p \to (q \to r)$, anteseden terluarnya adalah $p$ dan konsekuennya adalah seluruh formula $q \to r$.</li>
-<li>Ambil $p$ salah dan $r$ salah; untuk nilai $q$ apa pun, implikasi $p \to q$ benar, sehingga bentuk pertama salah, sedangkan bentuk kedua benar.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Dua formula ekuivalen jika keduanya memiliki nilai kebenaran yang sama pada setiap penetapan nilai proposisi. Sebagai contoh, untuk $p=F$, $q=F$, dan $r=F$, $(p \to q) \to r$ bernilai $F$, sedangkan $p \to (q \to r)$ bernilai $T$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Evaluasi tanda kurung bagian dalam terlebih dahulu, kemudian hitung implikasi terluar. Untuk membuktikan ketidaksetaraan, cukup berikan satu baris tabel yang menghasilkan nilai akhir berbeda; untuk membuktikan ekuivalensi, semua baris harus cocok.</p>
-<h4>Contoh &amp; latihan</h4><p>Gunakan $p$: “permintaan dikirim”, $q$: “format benar”, dan $r$: “layanan tersedia”. Kedua susunan mengaitkan kondisi-kondisi tersebut secara berbeda karena bagian yang menjadi anteseden terluarnya tidak sama. Latihan: cari seluruh baris tabel yang membuat $(p \to q) \to r$ salah, lalu bandingkan dengan baris yang membuat $p \to (q \to r)$ salah.</p>
-<h4>Batas Cakupan</h4><p>Perbandingan ini hanya menilai struktur dan kebenaran material, bukan ketepatan hubungan sebab-akibat dalam contoh bahasa sehari-hari; pembahasan sistem logika untuk ilmu komputer tersedia pada <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah pengelompokan pada Subbab B dan evaluasi tabel kebenaran; subbab ini menutup bab dengan menguji perbedaan susunan implikasi yang mudah tertukar.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya adalah menghapus atau memindahkan tanda kurung lalu menganggap nilai formula tidak berubah hanya karena urutan huruf proposisinya tetap sama.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 12: Implikasi dan aturan sehari-hari</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara menerjemahkan aturan sehari-hari menjadi implikasi dan menguji penerapannya pada kasus tertentu. Analisis logis tidak menggantikan penafsiran resmi atas peraturan sekolah, hukum, atau ketentuan transaksi.</p>
-<details>
-<summary><h3>A. Analisis tata tertib sekolah dan syarat kelulusan</h3></summary>
-<p><strong>Brief:</strong> Subbab ini mengajak pembaca membaca aturan sekolah sebagai pernyataan bersyarat, membedakan syarat yang cukup dari syarat yang perlu, serta memeriksa kesimpulan yang dapat ditarik. Contoh tata tertib dan kelulusan dipakai sebagai model logika, bukan sebagai penetapan kebijakan sekolah tertentu.</p>
-<h4>Tujuan</h4><p>Pembaca dapat memformalkan sedikitnya dua aturan sekolah sebagai implikasi dan menentukan apakah suatu kasus memenuhi anteseden atau konsekuennya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Mengenali bentuk “jika ..., maka ...” pada tata tertib dan persyaratan akademik.</li>
-<li>Membedakan anteseden, konsekuen, syarat perlu, dan syarat cukup.</li>
-<li>Menguji aturan pada contoh, termasuk membedakan implikasi benar dari dugaan sebab-akibat.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk proposisi $p$ “siswa memenuhi seluruh syarat kelulusan” dan $q$ “siswa dinyatakan lulus”, aturan “jika $p$, maka $q$” ditulis $p\to q$. Dalam implikasi material, pernyataan itu salah hanya ketika $p$ benar dan $q$ salah; aturan tersebut sendiri tidak menyatakan bahwa $p$ menyebabkan $q$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan arti setiap proposisi, tulis aturan sebagai $p\to q$, lalu periksa nilai kebenaran $p$ dan $q$ pada kasus yang diberikan. Jika $p$ benar, aturan mengharuskan $q$ benar; jika $p$ salah, bentuk implikasi material tidak cukup untuk menyimpulkan bahwa $q$ salah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika semua tugas wajib dikumpulkan, siswa berhak mengikuti penilaian akhir.” Misalkan $p$ berarti semua tugas dikumpulkan dan $q$ berarti berhak mengikuti penilaian; bentuknya $p\to q$. Latihan: tulis sebagai implikasi aturan “siswa lulus apabila memenuhi nilai minimum dan menyelesaikan proyek”, lalu tentukan anteseden dan konsekuennya.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menentukan syarat kelulusan yang berlaku di sekolah tertentu; pembahasan tentang ekuivalensi dan negasi aturan dapat dikembangkan pada bab khusus logika proposisional.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami proposisi dan nilai kebenaran; lanjutannya ialah menguji aturan serupa pada ketentuan lalu lintas dan transaksi.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menyimpulkan “tidak memenuhi syarat, maka pasti tidak lulus” dari aturan $p\to q$ saja, sebab implikasi itu tidak menyatakan arah kebalikannya.</p>
-<p><a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> membahas implikasi dalam logika proposisional; <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a> menjadi rujukan untuk ketelitian dalam menyusun dan menilai pernyataan.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep implikasi ke dalam pembacaan aturan sekolah, peraturan lalu lintas, ketentuan diskon, dan pengumuman publik—termasuk membedakan aturan yang mengikat satu arah dari aturan dua arah serta menganalisis kapan aturan benar-benar dilanggar.</p>
+  <details>
+  <summary><h3>A. Membedakan aturan satu arah dari aturan dua arah di dunia nyata</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari salah tafsir bahwa setiap peraturan otomatis berlaku sebaliknya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi pengumuman umum untuk menentukan apakah berlaku $\to$ atau $\leftrightarrow$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan satu arah: 'Jika nilai $\ge 75$, lulus' (bagaimana jika $< 75$? Apakah boleh ada ujian susulan?).</li>
+    <li>Aturan dua arah: 'Peserta berhak mendapat sertifikat jika dan hanya jika hadir $\ge 80\%$'.</li>
+    <li>Bahaya membuat asumsi tersirat di luar teks aturan tertulis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam logika dokumen resmi, aturan 'Jika $p$, maka $q$' hanya mengikat kondisi $p$; ia tidak otomatis mengatur keadaan saat $\neg p$ terjadi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu pisahkan apa yang <em>dinyatakan eksplisit</em> oleh teks ($p \to q$) dari apa yang sekadar diasumsikan pembaca ($\neg p \to \neg q$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Brosur: 'Jika belanja $\ge \text{Rp}100\text{ ribu}$, dapat gratis ongkir'. Aturan ini tidak melarang toko memberi gratis ongkir kepada pelanggan baru yang belanja $\text{Rp}50\text{ ribu}$! Latihan: Tentukan apakah kalimat 'Jika membawa kartu member, dapat diskon $10\%$' melarang non-member mendapat diskon lewat promo lain!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada analisis teks logis, bukan interpretasi hukum perdata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 3.C dengan kajian kasus jaminan produk Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Otomatis menganggap 'Jika tidak belanja $\ge \text{Rp}100\text{ ribu}$, pasti tidak dapat gratis ongkir' padahal brosur tidak menulis 'hanya jika'.</p>
+  </details>
+  <details>
+  <summary><h3>B. Aturan lalu lintas dan rambu bersyarat</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan tanda perintah dan larangan berkendara sebagai implikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah rambu dan aturan jalan menjadi implikasi beserta kontraposisinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh: 'Jika lampu merah menyala, kendaraan wajib berhenti'.</li>
+    <li>Kontraposisi: 'Jika kendaraan tidak berhenti, maka lampu merah tidak menyala' (jika patuh aturan).</li>
+    <li>Kondisi pelanggaran (negasi): lampu merah menyala DAN kendaraan tidak berhenti.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kepatuhan terhadap aturan lalu lintas berarti tidak pernah terjadi keadaan pelanggaran $p \land \neg q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis aturan sebagai $p \to q$, lalu tulis kondisi tilang/pelanggaran sebagai $p \land \neg q$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika melaju di atas $60\text{ km/jam}$ di zona sekolah, pengendara ditilang'. Pengendara yang melaju $45\text{ km/jam}$ ($p$=S) patuh aturan. Pengendara melaju $70\text{ km/jam}$ ($p$=B) dan lolos tidak ditilang ($q$=S) menunjukkan penegakan aturan gagal. Latihan: Tuliskan kontraposisi dan negasi dari 'Jika mengendarai motor, wajib memakai helm'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas detail undang-undang lalu lintas negara.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 5.B dan Bab 10.A ke konteks keseharian. (Sumber: University of Portland, Section 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai pengendara yang melaju $40\text{ km/jam}$ dan tetap diberhentikan polisi untuk cek surat sebagai pelanggaran aturan kecepatan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Ketentuan promo, potongan harga, dan kupon</h3></summary>
+  <p><strong>Catatan:</strong> Membedah syarat belanja menggunakan gabungan konjungsi, disjungsi, dan implikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji siapa saja pembeli yang berhak mendapat promo dari teks iklan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengenali syarat berlapis: minimal belanja DAN metode bayar tertentu.</li>
+    <li>Mengenali syarat 'hanya berlaku jika' sebagai panah keluar ($p \to q$).</li>
+    <li>Menguji kasus batas seperti nilai belanja tepat di ambang batas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teks promosi dagang sering menggabungkan $(s_1 \land s_2) \to d$ untuk syarat cukup dan $d \to s_3$ untuk syarat perlu ('hanya jika').</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pecah setiap kalimat promo menjadi implikasi terpisah, lalu substitusikan profil keranjang belanja pembeli.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Promo: 'Gratis ongkir berlaku hanya jika belanja $\ge \text{Rp}150\text{ ribu}$ ($b$)'. Jika pembeli mendapat gratis ongkir ($g$), pasti $b$ benar ($g \to b$). Namun belanja $\text{Rp}200\text{ ribu}$ ($b$) bisa saja tidak dapat gratis ongkir jika kuota harian habis. Latihan: Apa perbedaan antara 'Dapat hadiah jika belanja $100$ ribu' dan 'Dapat hadiah hanya jika belanja $100$ ribu'?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada interpretasi logis teks promo tanpa kalkulasi persen diskon rumit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat kemampuan baca kritis sebelum membedah garansi di Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kata 'hanya jika' pada promo berarti 'pasti langsung dapat'.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menulis ulang peringatan larangan menjadi implikasi positif</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah tanda peringatan negatif menjadi format implikasi terstruktur yang mudah dipahami.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerjemahkan aturan berbentuk larangan ('Dilarang ...') menjadi implikasi dan kontraposisinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh: 'Dilarang masuk jika tidak memakai masker' ($\neg m \to \neg k$).</li>
+    <li>Kontraposisi positif: 'Jika masuk, maka wajib memakai masker' ($k \to m$).</li>
+    <li>Menghindari tumpukan kata negatif yang membingungkan pengunjung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk kontraposisi positif sering kali jauh lebih jelas dan ringkas daripada bentuk negatif ganda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah larangan menjadi $\neg a \to \neg b$, lalu ambil kontraposisinya menjadi $b \to a$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Tidak ada pengembalian dana jika segel telah dibuka' ($\neg s \to \neg r$, dengan $s$: segel utuh, $r$: ada refund). Kontraposisi positifnya: 'Jika ada pengembalian dana, maka segel masih utuh' ($r \to s$). Latihan: Ubah 'Tidak boleh ikut praktikum tanpa jas lab' menjadi implikasi positif!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penerjemahan praktis tanpa analisis retorika iklan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 5.E ke dalam tata tulis dokumen operasional. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, p. 23–24).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah membalik arah panah saat mengubah kalimat larangan menjadi kalimat positif.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mendeteksi aturan yang saling bertentangan dalam satu pengumuman</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa konsistensi dua atau lebih kalimat bersyarat yang berlaku bersamaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan situasi ketika dua aturan berbeda menghasilkan konsekuensi yang saling menegasikan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh benturan: Aturan 1 ($p \to q$) dan Aturan 2 ($p \to \neg q$).</li>
+    <li>Jika $p$ terjadi, maka $q$ sekaligus $\neg q$ dituntut — kontradiksi!</li>
+    <li>Cara penyelesaian: perjelas prioritas pengecualian atau tambahkan syarat pembeda pada anteseden.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sekumpulan aturan disebut <em>konsisten</em> jika terdapat minimal satu penugasan nilai kebenaran yang membuat seluruh aturan sekaligus bernilai B.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji apakah ada skenario yang membuat kedua anteseden sama-sama B sementara konsekuennya saling bertolak belakang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Aturan 1: 'Jika tamu VIP ($v$), wajib lewat pintu timur ($t$)'. Aturan 2: 'Jika tidak bawa undangan ($u$), dilarang lewat pintu timur ($\neg t$)'. Jika seorang tamu VIP lupa membawa undangan ($v \land \neg u$), kedua aturan bertabrakan! Latihan: Tentukan syarat tambahan agar kedua aturan tersebut tidak lagi bertabrakan!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan konsistensi formal (*SAT solver*) berada di luar cakupan buku dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi latihan langsung menuju audit klausul jaminan produk di Bab 18. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tidak ada masalah selama masing-masing aturan masuk akal jika dibaca sendirian.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Ketentuan lalu lintas sebagai pasangan kondisi-sanksi</h3></summary>
-<p><strong>Brief:</strong> Ketentuan lalu lintas sering menyandingkan kondisi yang dilarang dengan akibat atau sanksi. Subbab ini memusatkan perhatian pada bentuk logis pasangan tersebut dan pemisahan antara analisis struktur pernyataan dengan penentuan sanksi yang sah.</p>
-<h4>Tujuan</h4><p>Pembaca dapat mengubah dua ketentuan lalu lintas hipotetis menjadi implikasi dan menguji satu kasus tanpa membalik arah aturannya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Mengidentifikasi kondisi pelanggaran dan konsekuensi yang dinyatakan aturan.</li>
-<li>Membedakan “jika terjadi pelanggaran, dikenai sanksi” dari “jika tidak dikenai sanksi, tidak terjadi pelanggaran”.</li>
-<li>Memeriksa apakah fakta kasus yang tersedia cukup untuk menerapkan aturan.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $p$ berarti “pengendara melanggar ketentuan yang dinyatakan” dan $q$ berarti “sanksi yang ditetapkan berlaku”; bentuk “jika pelanggaran terjadi, maka sanksi berlaku” ialah $p\to q$. Notasi ini memodelkan hubungan pernyataan, bukan menetapkan bahwa suatu tindakan tertentu benar-benar melanggar hukum.</p>
-<h4>Rumus &amp; prosedur</h4><p>Catat kondisi dan akibat secara terpisah, lalu tulis $p\to q$; cocokkan bukti kasus dengan $p$ sebelum menarik konsekuensi $q$. Jika aturan memiliki pengecualian, nyatakan dalam bentuk tambahan, misalnya $p\land r\to q$, dengan $r$ sebagai syarat yang relevan dan terdefinisi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: “Jika kendaraan memasuki ruas yang ditutup, pengendara harus mengikuti penanganan yang ditetapkan petugas.” Misalkan $p$ menyatakan kendaraan memasuki ruas tertutup dan $q$ menyatakan pengendara mengikuti penanganan itu; bentuknya $p\to q$. Latihan: buat model simbolik untuk aturan hipotetis tentang pelanggaran batas kecepatan, lalu sebutkan fakta apa yang diperlukan sebelum menerapkannya.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini bukan panduan hukum dan tidak menetapkan jenis pelanggaran atau sanksi; verifikasi isi aturan melalui naskah resmi dan bahas penafsiran hukumnya pada sumber hukum yang sesuai.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah membedakan anteseden dan konsekuen; lanjutannya ialah memformalkan ketentuan denda serta memeriksa beberapa aturan sekaligus.</p>
-<h4>Kesalahan umum</h4><p>Jangan menganggap bentuk kebalikan $q\to p$ otomatis benar hanya karena aturan menyatakan $p\to q$.</p>
-<p>Rosen (2019) dapat digunakan untuk memeriksa bentuk implikasi dan variasinya; <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a> mendukung pembahasan representasi formal dan penalaran logis.</p>
-</details>
-<details>
-<summary><h3>C. Formulasi aturan denda, diskon, dan kuota belanja</h3></summary>
-<p><strong>Brief:</strong> Aturan transaksi dapat memuat ambang nilai, periode, status pelanggan, atau batas jumlah barang. Subbab ini melatih pembaca mengubah ketentuan semacam itu menjadi proposisi dan implikasi, lalu menandai unsur yang harus diperjelas sebelum aturan diterapkan.</p>
-<h4>Tujuan</h4><p>Pembaca dapat memformalkan tiga aturan transaksi sederhana, masing-masing terkait denda, diskon, dan kuota, dengan variabel serta syarat yang dinyatakan jelas.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Menguraikan ambang angka dan keterangan waktu menjadi kondisi yang dapat diuji.</li>
-<li>Menggabungkan beberapa syarat dengan konjungsi dan memisahkan alternatif dengan disjungsi.</li>
-<li>Membedakan nilai batas “lebih dari”, “sekurang-kurangnya”, dan “paling banyak”.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $x$ adalah nilai transaksi dan $p$ menyatakan “$x$ mencapai ambang yang ditentukan”; aturan “jika $p$, maka diskon berlaku” ditulis $p\to q$. Predikat seperti $x\geq 500\,000$ memberi makna terukur pada $p$, sedangkan simbol angka dan satuan harus mengikuti ketentuan yang sedang dimodelkan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan variabel, satuan, periode, serta batas inklusif atau eksklusif; rumuskan kondisi, kemudian tulis implikasi menuju akibatnya. Untuk syarat gabungan gunakan, misalnya, $(x\geq a)\land r\to q$; uji nilai batas agar kesalahan pembacaan tanda pertidaksamaan terlihat.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: “Jika pembelian minimal Rp500.000 dalam satu transaksi, pelanggan memperoleh potongan 10%.” Dengan $x$ sebagai nilai pembelian, bentuknya $(x\geq500\,000)\to q$. Latihan: formalkan aturan “denda berlaku jika pembayaran melewati tanggal jatuh tempo” dan aturan kuota “maksimal tiga barang per akun”, lalu tentukan informasi yang belum cukup jelas.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan tarif denda, diskon, pajak, atau hak konsumen; pembahasan berhenti pada model logika dan tidak menggantikan syarat transaksi resmi.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah implikasi dan operator dasar; lanjutannya ialah menguji kumpulan aturan pada kasus nyata dengan memeriksa semua syarat yang relevan.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengubah “minimal Rp500.000” menjadi $x>500\,000$, padahal “minimal” mencakup nilai tepat Rp500.000.</p>
-<p>Rosen (2019) menjadi rujukan notasi dan operator proposisional; <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a> membantu membedakan pembacaan kondisional dalam bahasa sehari-hari dari model formal yang digunakan di sini.</p>
-</details>
-<details>
-<summary><h3>D. Uji kepatuhan kasus nyata terhadap satu set aturan</h3></summary>
-<p><strong>Brief:</strong> Satu kasus dapat tunduk pada beberapa aturan sekaligus, sehingga pemeriksaan perlu dilakukan secara sistematis. Subbab ini mengajarkan pencatatan fakta, pencocokan kondisi, dan penarikan kesimpulan terbatas pada aturan yang tersedia.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menyusun tabel pemeriksaan untuk satu kasus dengan sedikitnya tiga aturan bersyarat dan menyatakan aturan mana yang terpicu.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Menginventarisasi fakta kasus dan aturan dalam bentuk proposisi yang berbeda.</li>
-<li>Menguji anteseden tiap aturan sebelum memeriksa konsekuennya.</li>
-<li>Menggabungkan aturan yang saling terkait tanpa menganggap kesimpulan sementara sebagai fakta awal.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Satu set aturan dapat ditulis $\{p_1\to q_1,\ p_2\to q_2,\ldots\}$, sedangkan fakta kasus dicatat terpisah, misalnya $p_1$ dan $\neg p_2$. Aturan yang antesedennya terpenuhi dapat digunakan untuk memperoleh konsekuen melalui modus ponens: dari $p$ dan $p\to q$, simpulkan $q$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Buat kolom aturan, kondisi, fakta pendukung, dan hasil; cocokkan setiap kondisi dengan fakta yang benar-benar diketahui. Terapkan modus ponens hanya jika anteseden terbukti, lalu ulangi pemeriksaan bila konsekuen yang diperoleh memenuhi kondisi aturan lain.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: aturan R1 menyatakan anggota dengan iuran tertunggak tidak dapat meminjam; R2 menyatakan anggota yang mengembalikan buku tepat waktu dapat meminjam lagi. Untuk kasus anggota yang tidak memiliki tunggakan dan mengembalikan buku tepat waktu, catat fakta per aturan; R2 terpicu, sedangkan ketiadaan tunggakan saja tidak membuktikan semua syarat lain terpenuhi. Latihan: uji tiga aturan hipotetis sebuah perpustakaan pada kasus dengan satu fakta yang belum diketahui, lalu nyatakan kesimpulan yang dapat dan tidak dapat ditarik.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menguji konsistensi penerapan model yang diberikan, bukan memastikan kelengkapan atau keabsahan aturan; analisis kontradiksi formal dapat diperdalam pada bab tentang sistem pembuktian.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah memformalkan implikasi dan menguji antesedennya; lanjutannya ialah mengenali kekurangan bahasa aturan yang dapat menghambat uji kepatuhan.</p>
-<h4>Kesalahan umum</h4><p>Jangan menyatakan seseorang patuh atau melanggar hanya dari satu kondisi apabila aturan lain yang relevan belum diperiksa atau faktanya belum diketahui.</p>
-<p>Huth dan Ryan (2004) relevan untuk penalaran formal atas kumpulan pernyataan; Velleman (2019) dapat mendukung penyusunan kesimpulan yang mengikuti premis secara tertib.</p>
-</details>
-<details>
-<summary><h3>E. Mendeteksi celah atau ambiguitas pada aturan lisan</h3></summary>
-<p><strong>Brief:</strong> Aturan yang disampaikan secara lisan kerap mengandalkan konteks, istilah yang tidak terdefinisi, atau pengecualian yang tidak disebutkan. Subbab ini melatih pembaca mengubah ucapan menjadi pernyataan yang dapat diuji sambil menandai bagian yang masih memerlukan klarifikasi.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menemukan sekurang-kurangnya dua ambiguitas pada satu aturan lisan dan mengusulkan pertanyaan klarifikasi yang menghasilkan rumusan lebih teruji.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Membedakan ambiguitas istilah, batas angka, waktu berlaku, dan pihak yang dikenai aturan.</li>
-<li>Mencari syarat tersembunyi atau pengecualian yang tidak dinyatakan.</li>
-<li>Membandingkan dua penafsiran yang mungkin tanpa menganggap salah satunya pasti benar.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Aturan lisan seperti “kalau terlambat, ada konsekuensi” belum menetapkan arti “terlambat” maupun “konsekuensi”. Setelah istilah diperjelas, model dapat ditulis $p\to q$, tetapi pilihan definisi untuk $p$ dan $q$ perlu disepakati sebelum pengujian.</p>
-<h4>Rumus &amp; prosedur</h4><p>Garisbawahi istilah yang tidak terukur, tentukan siapa dan kapan aturan berlaku, lalu tanyakan batas serta pengecualiannya. Setelah klarifikasi, tetapkan proposisi $p$ dan $q$, tulis $p\to q$, dan uji dengan contoh batas serta contoh pengecualian yang dinyatakan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Belanja banyak mendapat diskon.” Kata “banyak” dan besaran diskon belum terdefinisi, sehingga kondisi belum dapat diuji; klarifikasi dapat menanyakan ambang nilai, jenis barang, periode, dan besar potongan. Latihan: analisis aturan lisan “siswa yang rajin mendapat penghargaan”; rumuskan dua kemungkinan arti “rajin” dan satu pertanyaan untuk membedakannya.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menganalisis kejelasan dan struktur aturan, bukan menetapkan maksud pembicara atau menyelesaikan sengketa penafsiran tanpa bukti tambahan.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah mengidentifikasi proposisi dan anteseden; lanjutannya ialah pembahasan bahasa alami, semantik kondisional, dan analisis wacana dalam kajian logika yang lebih lanjut.</p>
-<h4>Kesalahan umum</h4><p>Jangan mengganti istilah kabur dengan definisi pilihan sendiri lalu memperlakukan hasilnya sebagai maksud pasti pembicara.</p>
-<p>Edgington (2020) membahas kondisional dalam bahasa alami; Rosen (2019) menyediakan kerangka proposisional untuk memeriksa bentuk implikasi setelah istilahnya diperjelas.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 13: Mengubah kalimat menjadi implikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih pembaca mengenali hubungan syarat dan akibat, lalu menyatakannya dengan bentuk $p \to q$. Translasi yang benar perlu mempertahankan makna kalimat, bukan sekadar mencocokkan kata tertentu dengan simbol.</p>
-<p>Dalam logika proposisional, implikasi material bernilai salah hanya ketika antesedennya benar dan konsekuennya salah. Pemakaian “jika” dalam bahasa sehari-hari dapat memiliki nuansa yang lebih kaya daripada hubungan formal tersebut; karena itu, tentukan dahulu cakupan dan maksud kalimat. Landasan notasi dan tabel kebenaran dapat ditelaah pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> dan <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<details>
-<summary><h3>A. Menemukan frasa penanda syarat dalam bahasa Indonesia</h3></summary>
-<p><strong>Brief:</strong> Subbab ini membahas cara mengenali ungkapan yang memperkenalkan syarat, termasuk variasi susunan kalimat. Penanda bahasa membantu menemukan calon anteseden, tetapi tidak menggantikan pemeriksaan hubungan makna antarklausa.</p>
-<h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi klausa bersyarat dan klausa hasil pada sedikitnya empat dari lima kalimat kondisional yang diberikan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Penanda eksplisit: “jika”, “apabila”, “bila”, dan “kalau”.</li>
-<li>Susunan terbalik: akibat dapat disebut lebih dahulu, sedangkan syarat muncul pada bagian akhir.</li>
-<li>Ungkapan “hanya jika”, “dengan syarat”, dan “asalkan” perlu dibaca menurut arah hubungan yang dinyatakannya.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Klausa syarat menyatakan keadaan yang menjadi dasar klausa lain, sedangkan klausa hasil menyatakan apa yang berlaku menurut hubungan kalimat. Jika keduanya dinyatakan sebagai proposisi, tulis calon syarat sebagai $p$ dan calon hasil sebagai $q$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tandai semua klausa, lingkari penanda hubungan, lalu tanyakan “keadaan apa yang diasumsikan?” dan “apa yang dinyatakan berlaku jika keadaan itu terjadi?”. Jangan menetapkan arah hanya dari posisi klausa di awal atau akhir kalimat.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Apabila lampu menyala, ruangan menjadi terang”; syaratnya lampu menyala dan hasilnya ruangan menjadi terang. Latihan: identifikasi syarat dan hasil dalam “Jadwal berubah jika kereta terlambat”.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini mengenali penanda dan klausa, bukan menganalisis semua nuansa pragmatis kondisional; pembahasan kondisional bahasa alami lebih lanjut tersedia pada <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman tentang proposisi; hasil identifikasi menjadi masukan untuk menentukan anteseden dan konsekuen pada Subbab B.</p>
-<h4>Kesalahan umum</h4><p>Menganggap setiap kalimat yang memuat kata “jika” otomatis menyatakan implikasi tanpa memeriksa klausa dan maksud hubungannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan kamus terjemahan lengkap berbagai ungkapan bahasa alami (seperti 'setiap kali', 'selama', 'kecuali', 'hanya jika', 'tidak bisa ... tanpa ...') menjadi bentuk standar $p \to q$, beserta uji verifikasi balik.</p>
+  <details>
+  <summary><h3>A. Daftar lengkap ungkapan yang berpola $p \to q$</h3></summary>
+  <p><strong>Catatan:</strong> Katalog referensi cepat untuk mengubah berbagai gaya kalimat bahasa Indonesia ke bentuk $p \to q$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan sekurangnya 8 variasi kalimat menjadi implikasi standar tanpa ragu arah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>'Jika $p$, maka $q$'; '$q$ jika $p$'; '$q$ apabila $p$'; 'Bila $p$, $q$'.</li>
+    <li>'$p$ mengakibatkan $q$'; '$p$ hanya jika $q$'; 'Setiap kali $p$, $q$'.</li>
+    <li>'$p$ cukup untuk $q$'; '$q$ perlu untuk $p$'.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh ungkapan pada daftar di atas mempunyai nilai kebenaran identik dengan $p \to q$ setelah kamus $p, q$ ditetapkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cocokkan pola kata kunci dengan daftar, lalu pastikan klausa mana yang berperan sebagai syarat cukup ($p$) dan mana yang syarat perlu ($q$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Setiap kali lampu indikator berkedip, baterai lemah' menjadi $k \to l$. 'Listrik menyala perlu bagi berjalannya komputer' menjadi $m \to s$ (komputer berjalan $\to$ listrik menyala). Latihan: Ubah 'Hadir tepat waktu cukup untuk mendapat poin kehadiran' ke simbol panah!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan kamus linguistik umum; terbatas pada kalimat proposisional formal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum dan memperluas Bab 1.C, 1.D, dan Bab 8.E. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal pola posisi kiri-kanan alih-alih peran klausa terhadap kata kunci.</p>
+  </details>
+  <details>
+  <summary><h3>B. Mengubah pola '$p$, kecuali $q$' menjadi implikasi</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan kata 'kecuali' secara akurat menggunakan $\neg q \to p$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah kalimat pengecualian menjadi implikasi standar dan membuktikan kesetaraannya dengan $p \lor q$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan baku: '$p$, kecuali $q$' berarti 'jika tidak $q$, maka $p$' ($\neg q \to p$).</li>
+    <li>Bukti ekuivalensi: $\neg q \to p \equiv \neg\neg q \lor p \equiv q \lor p \equiv p \lor q$.</li>
+    <li>Alternatif kontrapositif: $\neg p \to q$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam logika standar, '$p$ kecuali $q$' (<em>$p$ unless $q$</em>) dimodelkan sebagai $\neg q \to p$ (setara dengan $p \lor q$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: jadikan klausa sesudah kata 'kecuali' sebagai $q$, negasikan menjadi $\neg q$, lalu arahkan panah menuju $p$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Pertandingan dilanjutkan, kecuali turun hujan lebat' ($l$: lanjut, $h$: hujan lebat) diterjemahkan menjadi $\neg h \to l$ ('Jika tidak hujan lebat, pertandingan dilanjutkan'). Latihan: Ubah 'Akses ditolak, kecuali memiliki izin khusus' menjadi bentuk implikasi $\neg q \to p$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menyelesaikan pengantar singkat kata 'kecuali' dari Buku 03 Bab 13.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan jembatan mulus antara operator disjungsi dan implikasi. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis '$p$ kecuali $q$' sebagai $q \to \neg p$ tanpa mengecek bahwa makna 'kecuali' pada konteks dasar justru memicu $p$ saat $\neg q$.</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengubah pola 'tidak mungkin $p$ tanpa $q$' menjadi implikasi</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan larangan kombinasi menjadi pernyataan bersyarat $p \to q$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah kalimat '$p$ tidak terjadi tanpa $q$' ke bentuk implikasi maupun kontraposisi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>'Tidak mungkin $p$ tanpa $q$' berarti $\neg(p \land \neg q)$.</li>
+    <li>Dengan hukum De Morgan pertama: $\neg p \lor q \equiv p \to q$.</li>
+    <li>Artinya $q$ adalah syarat perlu bagi $p$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ungkapan 'tidak bisa $p$ tanpa $q$' melarang keadaan $p \land \neg q$, sehingga tepat ekuivalen dengan $p \to q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ganti pola 'tidak ada $p$ tanpa $q$' langsung menjadi $p \to q$ (atau $\neg q \to \neg p$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Tidak ada sukses tanpa kerja keras' berarti $\text{sukses} \to \text{kerja keras}$ (kerja keras adalah syarat perlu untuk sukses, bukan jaminan tunggal!). Latihan: Ubah 'Siswa tidak boleh ujian tanpa kartu peserta' menjadi bentuk implikasi $p \to q$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas implikasi kausal yang lebih kuat dari implikasi material.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan langsung negasi implikasi dari Bab 10.A secara terbalik. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerjemahkan 'tidak ada sukses tanpa kerja keras' sebagai 'kerja keras $\to$ sukses' (terbalik arah panah).</p>
+  </details>
+  <details>
+  <summary><h3>D. Mengubah kalimat disjungsi menjadi implikasi ($
+eg p 	o q$)</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan ekuivalensi material secara dua arah untuk mengubah 'atau' menjadi 'jika–maka'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah pernyataan berbentuk $a \lor b$ menjadi implikasi yang setara maknanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dari $a \lor b \equiv \neg(\neg a) \lor b \equiv \neg a \to b$.</li>
+    <li>Dari komutatif: $a \lor b \equiv b \lor a \equiv \neg b \to a$.</li>
+    <li>Setiap disjungsi selalu punya dua bentuk implikasi ekuivalen.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap pernyataan 'A atau B' dapat ditulis ulang sebagai 'Jika bukan A, maka B' maupun 'Jika bukan B, maka A'.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih salah satu klausa untuk dinegasikan menjadi anteseden, ganti $\lor$ dengan $\to$, dan biarkan klausa lainnya menjadi konsekuen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Kunci ada di saku atau di atas meja' ($s \lor m$) ekuivalen dengan 'Jika kunci tidak di saku, maka ia di atas meja' ($\neg s \to m$). Latihan: Tulis dua bentuk implikasi ekuivalen dari 'Kamu bayar tunai atau menggunakan kartu debit'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan ekuivalensi material dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas penggunaan Bab 2.C ke dua arah konversi. (Sumber: Stanford Encyclopedia of Philosophy, Propositional Logic, Sec. 2.1.4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menegasikan klausa yang dipindah ke depan panah sehingga menulis $s \to m$.</p>
+  </details>
+  <details>
+  <summary><h3>E. Uji verifikasi balik: memastikan arah panah tidak terbalik</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa ulang setiap hasil terjemahan kalimat dengan satu contoh penyangkal hipotetis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan hasil konversinya benar-benar setia pada maksud kalimat asli.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah uji 1: tentukan satu skenario yang menurut kalimat asli bernilai S (melanggar).</li>
+    <li>Langkah uji 2: masukkan skenario itu ke rumus panah Anda; nilainya wajib S (B $\to$ S).</li>
+    <li>Jika rumus malah memberi B, berarti arah panah terbalik atau tanda negasi kurang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji pelanggaran adalah metode verifikasi paling cepat karena setiap implikasi hanya memiliki tepat satu baris Salah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu tanya: 'Skenario konkret apa yang membuat kalimat asli ini terbukti bohong?' Cocokkan dengan $p \land \neg q$ dari rumus Anda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kalimat 'Kamu dapat masuk taman hanya jika membawa tiket'. Kalimat ini dilanggar bila 'kamu masuk taman TANPA tiket' ($m \land \neg t$). Maka rumus benar adalah $m \to t$ (bukan $t \to m$). Latihan: Gunakan uji pelanggaran untuk memverifikasi terjemahan kalimat 'Setiap kali alarm mati, pintu terkunci'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjadi standar pemeriksaan mandiri di seluruh bab terapan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 10.A ke dalam rutinitas verifikasi terjemahan. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengumpulkan jawaban terjemahan tanpa pernah menguji kasus pelanggarannya.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Menentukan arah anteseden dan konsekuen tanpa tertukar</h3></summary>
-<p><strong>Brief:</strong> Subbab ini memusatkan perhatian pada arah implikasi. Pembaca berlatih membedakan syarat yang menjadi anteseden dari pernyataan yang menjadi konsekuen, termasuk ketika kalimat disusun dengan urutan yang tidak biasa.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menetapkan anteseden dan konsekuen dengan benar serta menuliskan implikasinya untuk sedikitnya empat dari lima kalimat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Anteseden adalah proposisi di sebelah kiri tanda panah; konsekuen berada di sebelah kanan.</li>
-<li>Dalam “jika $p$, maka $q$”, arah formalnya ialah $p \to q$.</li>
-<li>“$q$ jika $p$” juga menyatakan $p \to q$, meskipun klausa hasil ditulis lebih dahulu.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Pada implikasi $p \to q$, $p$ disebut anteseden dan $q$ disebut konsekuen. Urutan kiri ke kanan menunjukkan arah hubungan formal, bukan urutan waktu atau urutan penyebutan dalam kalimat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Ubah kalimat menjadi bentuk “jika [syarat], maka [hasil]” tanpa mengubah isi klausa; kemudian tulis $p \to q$. Untuk “hanya jika”, tanyakan apa yang harus benar agar klausa pertama berlaku: syarat yang diperlukan itu menjadi konsekuen.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Seseorang dapat masuk hanya jika memiliki tiket” menjadi “Jika seseorang dapat masuk, ia memiliki tiket”; dengan $p$ = dapat masuk dan $q$ = memiliki tiket, bentuknya $p \to q$. Latihan: formalkan “Rina lulus jika memperoleh nilai minimal 70”.</p>
-<h4>Batas Cakupan</h4><p>Fokusnya ialah arah implikasi sederhana dan ungkapan “hanya jika”; hubungan ekuivalen dan syarat perlu-cukup secara menyeluruh dibahas pada bab terkait.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah kemampuan mengenali klausa syarat pada Subbab A; penetapan arah ini diperlukan untuk formalisasi pada Subbab C. Rujukan: Rosen (2019)..</p>
-<h4>Kesalahan umum</h4><p>Menerjemahkan “$p$ hanya jika $q$” sebagai $q \to p$ karena mengira frasa “hanya jika” selalu menunjuk anteseden.</p>
-</details>
-<details>
-<summary><h3>C. Formalisasi kalimat tunggal dan majemuk ke lambang p → q</h3></summary>
-<p><strong>Brief:</strong> Subbab ini mengubah klausa berbahasa Indonesia menjadi proposisi simbolik. Kalimat tunggal dapat langsung menjadi satu huruf proposisi, sedangkan klausa majemuk perlu mempertahankan penghubung logis di dalam anteseden atau konsekuen.</p>
-<h4>Tujuan</h4><p>Pembaca dapat mendefinisikan simbol proposisi dan memformalkan kalimat kondisional tunggal maupun majemuk secara konsisten.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Tetapkan arti setiap huruf sebelum menulis rumus.</li>
-<li>Kurung memperjelas batas klausa yang memuat negasi, konjungsi, atau disjungsi.</li>
-<li>Kalimat “jika $p$ dan $r$, maka $q$” memiliki anteseden majemuk $(p \land r)$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Huruf proposisi seperti $p$, $q$, dan $r$ mewakili kalimat deklaratif yang dapat dinilai benar atau salah. Simbol $\land$, $\lor$, dan $\neg$ menyatakan “dan”, “atau” inklusif, dan “tidak”; rumus bersarang mempertahankan bentuk klausa asal.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan batas klausa, beri simbol pada setiap proposisi sederhana, susun penghubung internal dengan tanda kurung, lalu hubungkan anteseden dan konsekuen memakai $\to$. Periksa kembali bahwa negasi atau kata “dan” tidak berpindah cakupan ketika kalimat ditulis ulang.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika berkas lengkap dan formulir ditandatangani, permohonan diproses”; dengan $p$ = berkas lengkap, $q$ = formulir ditandatangani, dan $r$ = permohonan diproses, bentuknya $(p \land q) \to r$. Latihan: formalkan “Jika alarm tidak berbunyi, petugas memeriksa sensor atau sumber daya”.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menggunakan penghubung proposisional dasar dan tidak membahas kuantor atau struktur predikat; notasi proposisional dasar dijelaskan dalam teks logika diskret.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah penentuan arah pada Subbab B; hasil formalisasi menjadi bahan pemeriksaan kesetaraan pada Subbab D. Rujukan: Rosen (2019)..</p>
-<h4>Kesalahan umum</h4><p>Menghilangkan tanda kurung sehingga tidak jelas apakah konjungsi menjadi bagian anteseden atau bagian konsekuen.</p>
-</details>
-<details>
-<summary><h3>D. Memeriksa kesetaraan makna hasil translasi dengan kalimat asal</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menyediakan pemeriksaan agar rumus simbolik tetap mewakili kalimat sumber. Kesamaan bentuk kata bukan ukuran utama; yang diperiksa ialah klausa, arah, cakupan, dan kondisi ketika pernyataan dinilai salah.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menguji hasil translasi dengan parafrasa dan kasus batas serta menemukan ketidakcocokan arah atau cakupan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Parafrasakan kembali rumus $p \to q$ sebagai “jika $p$, maka $q$”.</li>
-<li>Pastikan setiap proposisi simbolik mempunyai padanan yang jelas pada kalimat asal.</li>
-<li>Uji kasus $p$ benar dan $q$ salah: implikasi material bernilai salah pada kasus ini.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Translasi memadai apabila struktur proposisional yang dimaksud dalam kalimat asal dipertahankan oleh rumus. Untuk implikasi material, tabel kebenaran menetapkan $p \to q$ setara dengan $\neg p \lor q$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa: cocokkan arti $p$ dan $q$, pastikan arah panah, baca ulang rumus sebagai kalimat, lalu uji baris $p = \mathrm{B}$ dan $q = \mathrm{S}$. Bila hasilnya tidak sesuai maksud proposisional yang dituju, revisi pembagian klausa atau simbolnya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika berkas lengkap, permohonan diproses” diterjemahkan menjadi $p \to q$; kasus berkas lengkap tetapi permohonan tidak diproses membuat implikasi material salah. Latihan: periksa apakah “Permohonan diproses hanya jika berkas lengkap” memiliki bentuk yang sama dengan contoh.</p>
-<h4>Batas Cakupan</h4><p>Pemeriksaan ini menilai translasi ke logika proposisional klasik, bukan menetapkan kebenaran faktual atau menuntaskan perdebatan tentang kondisional bahasa alami.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya adalah formalisasi pada Subbab C; kebiasaan memeriksa makna ini diterapkan pada latihan Subbab E dan uji balik Subbab F. Rujukan: Rosen (2019)..</p>
-<h4>Kesalahan umum</h4><p>Menganggap kalimat asal dan rumus selalu sepadan sepenuhnya dalam semua konteks hanya karena sama-sama memuat kata “jika”.</p>
-</details>
-<details>
-<summary><h3>E. Latihan translasi berbagai ragam kalimat kondisional</h3></summary>
-<p><strong>Brief:</strong> Subbab ini mengonsolidasikan keterampilan melalui variasi susunan, penanda syarat, dan klausa majemuk. Setiap latihan menuntut pembaca menjelaskan arti simbol agar jawaban dapat dinilai berdasarkan struktur, bukan tebakan.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menerjemahkan sekurang-kurangnya lima dari enam kalimat kondisional dengan arah dan cakupan yang tepat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kalimat dengan “jika”, “apabila”, dan “asalkan”.</li>
-<li>Kalimat dengan klausa hasil di depan: “q apabila p”.</li>
-<li>Pola “p hanya jika q” dan “q jika p”.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk setiap soal, nyatakan secara eksplisit arti tiap huruf proposisi sebelum menulis rumus. Notasi $p \to q$ dipakai untuk implikasi dari anteseden $p$ ke konsekuen $q$, sementara penghubung dalam klausa tetap ditulis di dalam rumus.</p>
-<h4>Rumus &amp; prosedur</h4><p>Kerjakan berurutan: pisahkan klausa, kenali syarat dan hasil, tetapkan huruf, pertahankan negasi atau penghubung, lalu baca rumus kembali. Jika kalimat memakai “hanya jika”, ubah dahulu ke parafrasa “jika ... maka ...” agar arah tidak tertukar.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Kartu aktif asalkan saldo mencukupi”; dengan $p$ = saldo mencukupi dan $q$ = kartu aktif, bentuk yang dimaksud ialah $p \to q$. Latihan: formalkan “Nilai akhir diumumkan jika semua tugas terkumpul dan ujian selesai”, lalu jelaskan arti setiap simbol.</p>
-<h4>Batas Cakupan</h4><p>Latihan terbatas pada kalimat yang dapat dimodelkan dengan proposisi dan penghubung dasar; soal yang memerlukan kuantor, modalitas, atau analisis wacana berada di luar bab ini.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah materi Subbab A–D; kemampuan yang diperoleh dipakai untuk membaca kalimat dari rumus pada Subbab F. Rujukan: Rosen (2019)..</p>
-<h4>Kesalahan umum</h4><p>Menulis rumus tanpa mendefinisikan simbol sehingga pembaca tidak dapat memeriksa apakah rumus mempertahankan arti klausa asal.</p>
-</details>
-<details>
-<summary><h3>F. Uji balik simbolik ke kalimat natural</h3></summary>
-<p><strong>Brief:</strong> Subbab penutup membalik proses translasi: dari rumus menuju kalimat Indonesia yang jelas. Tujuannya bukan menemukan satu-satunya redaksi, melainkan menghasilkan kalimat yang mempertahankan definisi simbol, arah implikasi, dan cakupan penghubung.</p>
-<h4>Tujuan</h4><p>Pembaca dapat mengubah rumus implikasi sederhana dan majemuk menjadi kalimat natural yang sesuai dengan definisi simbol tanpa membalik arah.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Baca $p \to q$ sebagai “jika $p$, maka $q$”.</li>
-<li>Terjemahkan anteseden dan konsekuen majemuk sesuai tanda kurung.</li>
-<li>Pertahankan negasi pada proposisi yang tepat.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Uji balik adalah pembacaan rumus simbolik menjadi kalimat deklaratif dengan padanan makna yang telah ditetapkan. Contohnya, $(p \land r) \to \neg q$ dibaca “Jika $p$ dan $r$, maka tidak $q$”.</p>
-<h4>Rumus &amp; prosedur</h4><p>Mulai dari tanda panah, tulis anteseden setelah “jika” dan konsekuen setelah “maka”; kemudian uraikan tanda kurung, negasi, serta penghubung di dalam kedua bagian. Cocokkan hasil bacaan dengan definisi masing-masing huruf dan periksa bahwa tidak ada klausa yang tertukar.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: jika $p$ berarti “koneksi tersedia” dan $q$ berarti “data terkirim”, maka $p \to q$ menjadi “Jika koneksi tersedia, data terkirim”. Latihan: dengan $r$ = “pintu terkunci” dan $s$ = “petugas datang”, nyatakan $(r \lor s) \to \neg s$ dalam kalimat natural.</p>
-<h4>Batas Cakupan</h4><p>Uji balik ini tidak menyimpulkan kebenaran rumus ataupun hubungan sebab-akibat; penilaian kebenaran memerlukan interpretasi dan aturan semantik yang sesuai.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman notasi dan definisi simbol dari Subbab C; keterampilan ini menutup siklus translasi dan mendukung pembuktian proposisional pada materi berikutnya, sejalan dengan pendekatan formal dalam <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Kesalahan umum</h4><p>Membaca konsekuen sebagai syarat atau memindahkan negasi ke seluruh kalimat ketika negasi hanya melekat pada satu proposisi.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 14: Implikasi berkuantor sederhana</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan pernyataan umum yang berbentuk “untuk setiap objek, jika syarat tertentu terpenuhi, maka sifat lain berlaku”. Pembahasan dibatasi pada satu kuantor universal dan predikat sederhana; kuantor bertingkat, relasi kompleks, serta teknik pembuktian formal mendalam menjadi materi lanjutan.</p>
-<details>
-<summary><h3>A. Pengenalan pola 'untuk setiap x, jika P(x) maka Q(x)'</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menghubungkan implikasi proposisional yang telah dikenal dengan pernyataan yang mencakup setiap anggota suatu himpunan. Siswa mengidentifikasi syarat dan kesimpulan, menentukan domain pembicaraan, serta membedakan pernyataan umum dari contoh yang hanya berlaku pada satu objek. Pola ini penting karena banyak sifat matematika dinyatakan sebagai aturan yang berlaku bagi semua objek yang memenuhi syarat tertentu, bukan sebagai klaim bahwa semua objek memiliki sifat yang sama.</p>
-<h4>Tujuan</h4><p>Siswa dapat menguraikan pernyataan “untuk setiap x, jika P(x) maka Q(x)” menjadi domain, syarat P, dan kesimpulan Q secara tepat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Domain menentukan objek apa yang mungkin menjadi nilai variabel $x$, misalnya bilangan bulat atau bilangan asli.</li>
-<li>$P(x)$ menyatakan syarat yang diperiksa pada objek $x$, sedangkan $Q(x)$ menyatakan konsekuensi yang diklaim apabila syarat itu terpenuhi.</li>
-<li>Aturan berlaku untuk seluruh anggota domain; objek yang tidak memenuhi $P(x)$ tidak menjadi contoh untuk menguji konsekuensi $Q(x)$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk domain $D$, pernyataan universal bersyarat ditulis $\forall x\in D\,(P(x)\to Q(x))$, dibaca “untuk setiap $x$ di $D$, jika $P(x)$ maka $Q(x)$”. Simbol $\to$ menyatakan implikasi, sementara $\forall$ menyatakan bahwa klaim diperiksa untuk seluruh anggota domain.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk membaca kalimat, tentukan domain, tandai bagian “jika” sebagai anteseden $P(x)$ dan bagian “maka” sebagai konsekuen $Q(x)$, lalu pastikan keduanya menyatakan sifat pada objek yang sama. Sebagai pola pemeriksaan, tanyakan apakah setiap anggota domain yang memenuhi $P$ juga memenuhi $Q$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Untuk setiap bilangan bulat $x$, jika $x$ kelipatan 4 maka $x$ genap”; syaratnya kelipatan 4 dan kesimpulannya genap. Latihan: Nyatakan domain, $P(x)$, dan $Q(x)$ pada kalimat “Setiap bilangan asli yang lebih besar dari 1 memiliki kuadrat lebih besar dari 1”.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini belum membahas kuantor eksistensial atau negasi dengan urutan kuantor yang lebih kompleks; lihat Rosen untuk pengantar kuantifikasi dalam logika diskret.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengertian proposisi dan implikasi, sedangkan bagian berikutnya menerapkan pola tersebut pada sifat bilangan bulat dan keterbagian.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap kalimat tersebut menyatakan bahwa $P(x)$ benar bagi setiap anggota domain, padahal klaimnya hanya menghubungkan $P(x)$ dengan $Q(x)$.</p>
-<p>Rujukan: <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-</details>
-<details>
-<summary><h3>B. Contoh sifat bilangan bulat dan keterbagian</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menggunakan domain bilangan bulat agar pembaca dapat menerjemahkan aturan matematika yang konkret ke bentuk implikasi berkuantor. Contoh dipilih untuk menonjolkan peran syarat, bukan untuk memperkenalkan pembuktian keterbagian yang panjang. Siswa perlu mengenali bahwa definisi seperti “$a$ membagi $b$” memberikan makna tepat bagi predikat dan memungkinkan klaim diperiksa dengan contoh maupun penalaran umum.</p>
-<h4>Tujuan</h4><p>Siswa dapat menuliskan dua sifat sederhana bilangan bulat dalam bentuk $\forall x\in\mathbb Z\,(P(x)\to Q(x))$ dan menjelaskan arti predikatnya.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Bilangan genap dapat dinyatakan sebagai bilangan bulat yang berbentuk $2k$ untuk suatu $k\in\mathbb Z$; bilangan ganjil berbentuk $2k+1$.</li>
-<li>Jika $a,b\in\mathbb Z$ dan $a\mid b$, maka menurut definisi terdapat $k\in\mathbb Z$ sehingga $b=ak$.</li>
-<li>Contoh aturan: bilangan bulat yang habis dibagi 4 adalah genap; objek yang memenuhi syarat ialah bilangan bulat tertentu, bukan sembarang bilangan real.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Untuk bilangan bulat $a,b$, notasi $a\mid b$ berarti ada $k\in\mathbb Z$ sehingga $b=ak$. Contohnya, $\forall x\in\mathbb Z\,(4\mid x\to 2\mid x)$ menyatakan bahwa setiap bilangan bulat yang habis dibagi 4 juga habis dibagi 2.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk menilai contoh, substitusikan nilai yang memenuhi syarat dan periksa kesimpulannya; untuk alasan umum, gunakan definisi keterbagian dan bentuk aljabar yang sesuai. Jika $4\mid x$, tulis $x=4k$; maka $x=2(2k)$, sehingga $2\mid x$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Ambil $x=12$; karena $12=4\cdot3$, $x$ memenuhi syarat, dan $12=2\cdot6$ memenuhi kesimpulan. Latihan: Tuliskan dalam notasi berkuantor kalimat “Setiap bilangan bulat yang habis dibagi 6 juga habis dibagi 3”, lalu tentukan domain, $P(x)$, dan $Q(x)$.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini tidak membahas algoritma pembagian, kongruensi, atau pembuktian seluruh teorema keterbagian; lihat buku teks teori bilangan atau bab terkait untuk materi tersebut.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pola implikasi pada bagian A dan pemahaman bilangan bulat, sedangkan bagian C menekankan cara membaca notasi secara intuitif.</p>
-<h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa jika $x$ genap maka $x$ habis dibagi 4; arah implikasi pada contoh hanya dari keterbagian 4 menuju keterbagian 2.</p>
-<p>Rujukan: <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-</details>
-<details>
-<summary><h3>C. Membaca notasi ∀x (P(x) → Q(x)) secara intuitif</h3></summary>
-<p><strong>Brief:</strong> Notasi formal dapat terasa padat karena simbol kuantor, predikat, dan implikasi muncul bersamaan. Bagian ini membangun kebiasaan membacanya kembali sebagai kalimat biasa tanpa menghilangkan domain dan hubungan syarat-kesimpulan. Penekanan diberikan pada pemaknaan implikasi sebagai aturan bersyarat: fokus pengujian berada pada kasus yang memenuhi anteseden, bukan pada kasus yang tidak memenuhi syarat.</p>
-<h4>Tujuan</h4><p>Siswa dapat membaca notasi $\forall x\in D\,(P(x)\to Q(x))$ dengan kalimat yang mempertahankan domain, cakupan kuantor, dan arah implikasi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Bacaan bertahap: “untuk setiap $x$ dalam domain $D$”, kemudian “jika $P(x)$, maka $Q(x)$”.</li>
-<li>Kuantor $\forall x$ mencakup rumus yang mengikutinya; tanda kurung membantu menunjukkan bahwa implikasi merupakan bagian dari klaim universal.</li>
-<li>Nilai $x$ yang tidak memenuhi $P(x)$ tidak membantah aturan bersyarat tersebut; nilai itu tidak mengaktifkan syarat yang diperiksa.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Kalimat $\forall x\in D\,(P(x)\to Q(x))$ berarti setiap anggota $D$ yang memenuhi $P$ juga memenuhi $Q$. Kurung memperlihatkan bahwa kuantor mengikat variabel dalam kedua predikat, sedangkan $P(x)\to Q(x)$ menyatakan implikasi untuk suatu nilai $x$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Bacalah dari kiri ke kanan: sebutkan “untuk setiap”, nyatakan domain, lalu baca anteseden dan konsekuen. Saat menguji suatu nilai, evaluasi $P(x)$ dan $Q(x)$; satu-satunya pola yang menggugurkan implikasi ialah $P(x)$ benar dan $Q(x)$ salah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $\forall x\in\mathbb Z\,(x&gt;0\to x^2&gt;0)$ dibaca “untuk setiap bilangan bulat, jika bilangan itu positif maka kuadratnya positif”. Latihan: Bacalah $\forall n\in\mathbb Z\,(n\text{ genap}\to n^2\text{ genap})$ dengan kalimat lengkap dan jelaskan apa yang perlu diperiksa.</p>
-<h4>Batas Cakupan</h4><p>Penjelasan ini memakai implikasi dalam logika klasik dan belum menguraikan berbagai teori tentang kondisional dalam bahasa sehari-hari; pembahasan filosofi kondisional dapat dilihat pada Edgington.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengenalan kuantor dan implikasi pada bagian A, sedangkan bagian D memakai makna ini untuk menyusun penyangkal.</p>
-<h4>Kesalahan umum</h4><p>Jangan membaca notasi sebagai “setiap $x$ memenuhi $P(x)$ dan $Q(x)$”, karena bentuk tersebut lebih kuat dan berbeda dari implikasi berkuantor.</p>
-<p>Rujukan: <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a> serta <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-</details>
-<details>
-<summary><h3>D. Menemukan contoh penyangkal berupa P(x) ∧ ¬Q(x)</h3></summary>
-<p><strong>Brief:</strong> Pernyataan universal gugur apabila ditemukan satu anggota domain yang memenuhi syarat, tetapi gagal memenuhi kesimpulan. Bentuk ini mengubah pencarian penyangkal menjadi langkah yang terarah: cari $x$ dengan $P(x)$ benar dan $Q(x)$ salah. Bagian ini membedakan penyangkal dari contoh yang sekadar tidak memenuhi syarat, dan memberi latihan memeriksa klaim sederhana secara efisien.</p>
-<h4>Tujuan</h4><p>Siswa dapat menentukan bentuk logis penyangkal pernyataan universal bersyarat dan memberikan satu nilai yang memenuhi kedua kondisi penyangkal.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Negasi dari $\forall x\in D\,(P(x)\to Q(x))$ setara dengan adanya $x\in D$ yang membuat $P(x)\to Q(x)$ salah.</li>
-<li>Implikasi salah tepat ketika antesedennya benar dan konsekuennya salah; karena itu penyangkal memenuhi $P(x)\land\neg Q(x)$.</li>
-<li>Nilai yang membuat $P(x)$ salah bukan penyangkal, sekalipun nilai tersebut juga tidak memenuhi $Q(x)$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Suatu penyangkal bagi $\forall x\in D\,(P(x)\to Q(x))$ ialah nilai $a\in D$ sehingga $P(a)\land\neg Q(a)$ benar. Secara ekuivalen, negasi klaim universal tersebut ditulis $\exists x\in D\,(P(x)\land\neg Q(x))$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk mencari penyangkal, pilih nilai dalam domain yang memenuhi $P$, lalu uji apakah $Q$ gagal; jika ya, nilai itu membantah klaim. Contohnya, klaim “setiap bilangan bulat positif lebih besar dari 2 adalah prima” dibantah oleh $x=4$: positif dan lebih besar dari 2, tetapi bukan prima.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk klaim $\forall x\in\mathbb Z\,(x\text{ genap}\to 4\mid x)$, ambil $x=6$; $x$ genap, tetapi $4\nmid6$, sehingga $P(6)\land\neg Q(6)$. Latihan: Uji klaim “untuk setiap bilangan bulat $x$, jika $x$ ganjil maka $x^2$ genap”; jika salah, berikan penyangkal dan tuliskan kedua bagiannya.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini berfokus pada penyangkal satu variabel dan tidak membahas pencarian saksi bagi rumus dengan banyak kuantor atau domain tak terbatas secara sistematis.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah tabel kebenaran implikasi dan pembacaan notasi pada bagian C, sedangkan keterampilan ini menjadi dasar untuk memahami pembuktian dengan kontraposisi dan negasi kuantor.</p>
-<h4>Kesalahan umum</h4><p>Nilai $x$ yang membuat $P(x)$ salah tidak membantah implikasi, sebab penyangkal harus memenuhi $P(x)$ sekaligus membuat $Q(x)$ salah.</p>
-<p>Rujukan: Rosen (2019) dan Velleman (2019).</p>
-</details>
-<details>
-<summary><h3>E. Batas transisi menuju logika predikat penuh (Rumpun 02)</h3></summary>
-<p><strong>Brief:</strong> Implikasi berkuantor sederhana merupakan jembatan dari logika proposisional menuju logika predikat. Pembaca mulai melihat variabel, domain, dan predikat sebagai unsur penting, tetapi pola yang dipakai di bab ini masih terbatas pada satu kuantor universal yang membawahi satu implikasi. Rumpun 02 memperluas cakupan tersebut ke pengolahan kuantor, relasi, negasi, dan struktur pernyataan yang lebih beragam.</p>
-<h4>Tujuan</h4><p>Siswa dapat mengidentifikasi unsur logika predikat yang telah digunakan dalam bab ini dan menyebutkan sekurang-kurangnya dua hal yang belum dicakup.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Variabel $x$ merujuk pada anggota domain, sementara $P(x)$ dan $Q(x)$ adalah predikat yang nilai kebenarannya bergantung pada nilai tersebut.</li>
-<li>Bentuk yang dipelajari ialah satu kuantor universal dengan pola $\forall x\,(P(x)\to Q(x))$; susunan kuantor yang lebih rumit belum menjadi fokus.</li>
-<li>Logika predikat penuh memerlukan perhatian pada cakupan kuantor, variabel bebas dan terikat, serta interaksi antara kuantor universal dan eksistensial.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Predikat adalah ungkapan terbuka seperti $P(x)$ yang menjadi pernyataan setelah nilai variabel ditentukan atau variabel dikuantifikasi. Dalam bab ini, bentuk $\forall x\in D\,(P(x)\to Q(x))$ menyajikan pengenalan terbatas terhadap logika predikat, bukan uraian lengkap seluruh sistemnya.</p>
-<h4>Rumus &amp; prosedur</h4><p>Saat berpindah ke rumus yang lebih kompleks, tandai setiap kuantor dan variabel yang dicakupnya sebelum membaca hubungan antarpredikat. Jangan mengubah urutan kuantor secara sembarang, karena $\forall x\,\exists y\,R(x,y)$ umumnya tidak bermakna sama dengan $\exists y\,\forall x\,R(x,y)$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $\forall x\in\mathbb Z\,(2\mid x\to 2\mid x^2)$ masih mengikuti pola satu kuantor dan dua predikat sederhana. Latihan: Sebutkan dua unsur baru yang tampak pada $\forall x\in\mathbb Z\,\exists y\in\mathbb Z\,(y=x+1)$ dibandingkan dengan pola bab ini.</p>
-<h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan aturan inferensi logika predikat penuh, pembuktian dengan banyak kuantor, atau semantik formal relasi; materi tersebut dilanjutkan pada Rumpun 02.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah bagian A–D, terutama pemahaman domain dan penyangkal, sedangkan materi lanjutan ialah logika predikat dalam Rumpun 02 serta pembahasan formal di Rosen dan Huth–Ryan.</p>
-<h4>Kesalahan umum</h4><p>Jangan menganggap satu contoh nilai cukup untuk membuktikan klaim universal, dan jangan menganggap kuantor dapat dipindahkan melewati kuantor lain tanpa mengubah makna.</p>
-<p>Rujukan: Rosen (2019) dan Huth dan Ryan (2004).</p>
-</details>
+<p><strong>Catatan:</strong> Bab ini menjadi jembatan ringan dari logika proposisional menuju rumpun 02 (Logika Predikat): mengenali kalimat 'Semua $A$ adalah $B$' sebagai implikasi umum, mengapa 'Tidak semua' bukan 'Semua bukan', serta peran contoh penyangkal tunggal.</p>
+  <details>
+  <summary><h3>A. Membaca 'Semua $A$ adalah $B$' sebagai pola implikasi umum</h3></summary>
+  <p><strong>Catatan:</strong> Memahami hubungan intuitif antara himpunan semua objek dan kalimat bersyarat 'jika $x$ anggota $A$, maka $x$ anggota $B$'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah kalimat 'Semua $A$ adalah $B$' menjadi pola bersyarat 'Untuk setiap $x$, jika $x \in A$, maka $x \in B$'.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh: 'Semua persegi adalah segiempat' $\equiv$ 'Jika suatu bangun persegi, maka ia segiempat'.</li>
+    <li>Penggunaan variabel objek $x$ secara intuitif tanpa kalkulus kuantor formal.</li>
+    <li>Konversnya ('Semua segiempat adalah persegi') jelas belum tentu benar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kalimat universal positif 'Semua $A$ adalah $B$' secara struktural adalah implikasi yang berlaku bagi seluruh objek $x$ di semesta pembicaraan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah 'Semua $A$ adalah $B$' menjadi 'Jika $x$ adalah $A$, maka $x$ adalah $B$'.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Semua burung memiliki sayap' diubah menjadi 'Jika $x$ adalah burung, maka $x$ memiliki sayap'. Latihan: Ubah kalimat 'Setiap bilangan kelipatan $10$ pasti habis dibagi $5$' menjadi pola implikasi umum!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teori formal kuantor universal dan eksistensial ($\forall, \exists$) menjadi materi utama rumpun 02.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan materi implikasi Buku 04 dengan prasyarat rumpun 02. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan 'Semua $A$ adalah $B$' sebagai konjungsi '$x$ adalah $A$ dan $x$ adalah $B$'.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menegasikan 'Semua $A$ adalah $B$' menjadi 'Ada $A$ yang bukan $B$'</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan negasi implikasi ($p \land \neg q$) pada kalimat berpola 'semua'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membentuk negasi tepat dari 'Semua $A$ adalah $B$' tanpa jatuh pada jebakan 'Semua $A$ bukan $B$'.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Negasi dari 'semua memenuhi $A \to B$' adalah 'ada minimal satu yang melanggar $A \to B$'.</li>
+    <li>Karena negasi $A \to B$ adalah $A \land \neg B$, hasilnya: 'Ada $A$ yang bukan $B$'.</li>
+    <li>Contoh: negasi 'Semua siswa hadir' adalah 'Ada minimal satu siswa yang tidak hadir'.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Negasi dari pernyataan universal positif ('Semua $A$ adalah $B$') adalah pernyataan eksistensial ('Ada $A$ yang tidak $B$').</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ganti kata 'Semua' menjadi 'Ada' dan negasikan bagian konsekuennya saja (biarkan subjek $A$ tetap).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Negasi dari 'Semua bilangan prima bersifat ganjil' adalah 'Ada bilangan prima yang tidak ganjil' (yakni angka $2$). Latihan: Tentukan negasi dari 'Setiap peserta membawa kartu pelajar'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aturan lengkap manipulasi negasi kuantor bertingkat berada di rumpun 02.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung rumus negasi implikasi dari Bab 10.A. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.4, Table 2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menegasikan 'Semua siswa lulus' menjadi 'Semua siswa tidak lulus' (terlalu ekstrem!).</p>
+  </details>
+  <details>
+  <summary><h3>C. Satu contoh penyangkal sudah cukup meruntuhkan 'Semua $A$ adalah $B$'</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan asimetri antara membuktikan 'semua' dan membantah 'semua'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa satu kasus $A \land \neg B$ cukup untuk menggugurkan klaim universal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk membuktikan 'Semua $A$ adalah $B$' benar, seluruh anggota $A$ tanpa kecuali harus diperiksa.</li>
+    <li>Untuk membuktikannya Salah, cukup tunjukkan SATU anggota $A$ yang gagal memenuhi $B$.</li>
+    <li>Contoh klasik: membantah 'Semua angsa berwarna putih' cukup dengan 1 angsa hitam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu contoh penyangkal tunggal sudah bernilai bukti sah bahwa pernyataan universal 'Semua $A$ adalah $B$' bernilai Salah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari satu objek yang memenuhi syarat $A$ sekaligus melanggar $B$; jangan buang waktu mencari objek di luar $A$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim 'Untuk semua bilangan bulat $n$, nilai $n^2 + n + 41$ adalah prima' gagal karena saat $n = 41$, nilainya $41(43)$ yang bukan prima! Cukup 1 angka itu untuk mematahkan klaim. Latihan: Cari satu contoh penyangkal untuk klaim 'Semua segiempat bersisi sama panjang adalah persegi'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas induksi matematika (milik rumpun 03).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan *counterexample* pada Bab 10.B. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa bila 100 kasus pertama benar, maka klaim 'Semua $A$ adalah $B$' sudah pasti terbukti benar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kontraposisi sederhana pada kalimat 'Semua $A$ adalah $B$'</h3></summary>
+  <p><strong>Catatan:</strong> Membalik kalimat universal menjadi 'Semua bukan-$B$ adalah bukan-$A$'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan kontraposisi pada kalimat kategori 'Semua/Setiap'.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola asal: 'Semua $A$ adalah $B$' ($x \in A \to x \in B$).</li>
+    <li>Kontraposisi: 'Semua bukan-$B$ adalah bukan-$A$' ($x \notin B \to x \notin A$).</li>
+    <li>Padanan bahasa: 'Tidak ada $A$ yang bukan $B$' dan 'Setiap bukan-$B$ bukan $A$'.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sama seperti implikasi tunggal, kalimat 'Semua $A$ adalah $B$' selalu ekuivalen dengan 'Semua bukan-$B$ adalah bukan-$A$'.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tukar posisi $A$ dan $B$ lalu tambahkan kata 'bukan/tidak' pada masing-masing kategori.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Semua mamalia menyusui anaknya' ekuivalen dengan 'Semua hewan yang tidak menyusui anaknya bukan mamalia'. Latihan: Tuliskan bentuk kontraposisi dari 'Semua logam menghantarkan listrik'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas silogisme kategorik Aristotelian secara lengkap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Bab 5 ke dalam kalimat berkategori. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah 'Semua $A$ adalah $B$' menjadi 'Semua bukan-$A$ adalah bukan-$B$' (invers, tidak ekuivalen!).</p>
+  </details>
+  <details>
+  <summary><h3>E. Jembatan ke Rumpun 02: kapan notasi $\forall$ dan $\exists$ dibutuhkan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan batas ekspresi kalimat tanpa kuantor agar pembaca siap naik tingkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali mengapa logika proposisional murni tidak cukup untuk membedah pernyataan bernilai variabel $x$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kalimat '$x > 5$' belum menjadi proposisi sebelum $x$ diberi nilai atau diikat kuantor.</li>
+    <li>Perbedaan makna '$\forall x (x > 0 \to x^2 > 0)$' dengan pernyataan tunggal tanpa $x$.</li>
+    <li>Pratinjau topik rumpun 02 (*Logika Predikat dan Inferensi*).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kalimat terbuka (<em>predicate</em>) mengandung variabel bebas yang membutuhkan nilai spesifik atau pengikat kuantor ($\forall$ 'untuk semua' / $\exists$ 'ada') untuk menjadi proposisi bernilai B/S.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi variabel yang masih bebas ($x, y, n$) sebelum mencoba menyusun tabel kebenaran proposisional.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pernyataan 'Jika $x$ genap, maka $x^2$ genap' sebenarnya diam-diam berarti 'Untuk setiap bilangan bulat $x$, jika $x$ genap maka $x^2$ genap'. Latihan: Identifikasi mana dari dua kalimat ini yang merupakan kalimat terbuka: '$2 + 3 = 5$' atau '$x + 3 = 5$'?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfungsi sebagai pengantar transisi; tidak menurunkan aturan inferensi kuantor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup jembatan menuju Rumpun 02 dalam struktur seri Logika Matematika. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membuat tabel kebenaran B/S untuk variabel bebas '$x$' seolah-olah ia adalah huruf proposisi.</p>
+  </details>
 </details>
 <details>
 <summary><h2>Bab 15: Kesalahan umum implikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas kekeliruan dalam membaca, mengubah, dan menegasikan implikasi proposisional berdasarkan semantik tabel kebenaran. Pembahasan dibatasi pada implikasi material; penggunaan kalimat bersyarat dalam bahasa sehari-hari dapat memerlukan konteks tambahan.</p>
-<details>
-<summary><h3>A. Kekeliruan membalik arah implikasi (p → q dianggap q → p)</h3></summary>
-<p><strong>Brief:</strong> Implikasi menyatakan hubungan berarah: kebenaran anteseden menjamin kebenaran konsekuen. Menukar posisi kedua proposisi menghasilkan pernyataan lain, bukan penulisan ulang yang setara.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat membedakan $p \to q$ dari $q \to p$ dan menunjukkan dengan satu penilaian kebenaran bahwa keduanya tidak ekuivalen.</p>
-<h4>Poin bahasan</h4><ul>
-<li>Pada $p \to q$, $p$ adalah anteseden dan $q$ adalah konsekuen; urutan tersebut menentukan arah klaim.</li>
-<li>Konvers dari $p \to q$ ialah $q \to p$. Konvers tidak otomatis memiliki nilai kebenaran yang sama dengan pernyataan asal.</li>
-<li>Untuk membantah bahwa kedua bentuk selalu setara, cukup temukan keadaan ketika $p$ salah dan $q$ benar: implikasi asal benar, sedangkan konvers salah.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Implikasi material $p \to q$ bernilai salah hanya ketika $p$ benar dan $q$ salah. Karena itu, $p \to q$ dan $q \to p$ adalah bentuk yang berbeda, meskipun keduanya dapat kebetulan sama nilai kebenarannya pada keadaan tertentu.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa pembalikan, tandai dahulu anteseden dan konsekuen, lalu tulis konvers dengan menukar keduanya. Uji pasangan nilai $p=S$ dan $q=B$: pada pasangan ini $p \to q$ benar, tetapi $q \to p$ salah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika suatu bilangan habis dibagi 4, bilangan itu genap” tidak dapat dibalik menjadi “Jika suatu bilangan genap, bilangan itu habis dibagi 4”; 6 menjadi contoh penyangkal. Latihan: berikan contoh penyangkal untuk pembalikan “Jika sebuah bangun adalah persegi, bangun itu adalah persegi panjang.”</p>
-<h4>Batas Cakupan</h4><p>Bagian ini menguji kesetaraan bentuk proposisional, bukan membahas apakah hubungan sebab-akibat dalam kalimat bahasa alami dapat dibalik; pembacaan kalimat bersyarat dibahas lebih lanjut dalam <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengenalan proposisi dan tabel kebenaran; pemahaman konvers ini menjadi dasar untuk membandingkan invers dan kontraposisi pada bagian berikutnya.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap bahwa karena $p \to q$ benar, maka $q \to p$ juga benar tanpa menguji arah kebalikannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengaudit kekeliruan yang paling sering muncul saat menalar dengan implikasi dan biimplikasi: membalik menjadi konvers, mengganti dengan invers, menegasikan secara keliru menjadi $p \to \neg q$, menuntut hubungan sebab-akibat fisis, serta mengacaukan arah syarat perlu dan syarat cukup. Seluruh analisis berhenti pada struktur nilai kebenaran; katalog formal sesat pikir menjadi milik Buku 31.</p>
+  <details>
+  <summary><h3>A. Menyamakan implikasi dengan konversnya ($p \to q$ vs. $q \to p$)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan implikasi asli dari kebalikannya pada konteks harian dan matematika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi dan membantah anggapan keliru bahwa kebenaran $p \to q$ otomatis menjamin kebenaran $q \to p$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menunjukkan pasangan nilai kebenaran pembeda: saat $p$ salah dan $q$ benar, $p \to q$ bernilai B sedangkan $q \to p$ bernilai S.</li>
+    <li>Menganalisis contoh matematika sederhana: '$x = 2 \to x^2 = 4$' benar, tetapi '$x^2 = 4 \to x = 2$' salah karena $x = -2$.</li>
+    <li>Mengenali kapan konvers kebetulan ikut benar (yaitu pada pernyataan biimplikasi $p \leftrightarrow q$).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Implikasi $p \to q$ tidak ekuivalen secara logis dengan konversnya $q \to p$ ($p \to q \not\equiv q \to p$). Keduanya berbeda pada baris $(p=\text{S}, q=\text{B})$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membuktikan $q \to p$ tidak selalu benar meski $p \to q$ benar, cukup berikan satu contoh penyangkal (<em>counterexample</em>) dengan $q = \text{B}$ dan $p = \text{S}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika hujan, jalanan basah' benar, tetapi melihat jalanan basah tidak memastikan baru saja hujan (bisa jadi disiram petugas). Latihan: Berikan satu contoh penyangkal untuk konvers dari 'Jika suatu bilangan habis dibagi 4, maka bilangan itu genap'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada ketidakekuivalenan tabel kebenaran; nama dan analisis sesat pikir formal (<em>affirming the consequent</em>) menjadi cakupan Buku 31.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Bab 4 dan Bab 5 tentang konvers serta kontraposisi. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.1; University of Portland, Section 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kalimat 'Jika $p$ maka $q$' selalu bisa dibalik seenaknya hanya karena kedua frasa sering muncul bersamaan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menyamakan implikasi dengan inversnya ($\neg p \to \neg q$)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa menyangkal anteseden tidak membatalkan konsekuen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan dengan tabel kebenaran maupun contoh konkret bahwa $p \to q$ tidak ekuivalen dengan $\neg p \to \neg q$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membandingkan kolom $p \to q$ dan $\neg p \to \neg q$ pada baris $(p=\text{S}, q=\text{B})$.</li>
+    <li>Mengingatkan bahwa invers adalah kontraposisi dari konvers, sehingga invers selalu sejalan dengan konvers, bukan dengan implikasi awal.</li>
+    <li>Menyajikan contoh keputusan sehari-hari agar jebakan invers mudah diingat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Invers $\neg p \to \neg q$ secara logis ekuivalen dengan konvers $q \to p$, bukan dengan $p \to q$. Baris pembeda dari $p \to q$ adalah $(p=\text{S}, q=\text{B})$, ketika $p \to q$ benar tetapi $\neg p \to \neg q$ salah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat mendengar aturan 'Jika $p$ maka $q$', jangan menyimpulkan 'Jika bukan $p$ maka bukan $q$'; periksa apakah $q$ masih bisa terjadi melalui sebab atau jalur lain.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Aturan 'Jika membayar tunai, mendapat diskon 5%' tidak otomatis berarti 'Jika tidak membayar tunai, tidak mendapat diskon' (bisa saja kartu debit tertentu juga berdiskon). Latihan: Buatlah satu contoh situasi nyata di mana $p \to q$ benar tetapi inversnya $\neg p \to \neg q$ salah!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas aturan inferensi formal <em>denying the antecedent</em> yang berada di Buku 31.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat Bab 4 dan Bab 5 serta menjadi pengantar bagi kewaspadaan membaca syarat pada Bab 17. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menambahkan 'tidak' di kedua sisi implikasi mempertahankan makna aslinya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Negasi implikasi yang keliru ($p \to \neg q$ atau $\neg p \to \neg q$)</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan kesalahan paling umum saat menulis ingkaran dari kalimat bersyarat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan negasi implikasi yang benar ($p \land \neg q$) dari dua bentuk ingkaran palsu ($p \to \neg q$ dan $\neg p \to \neg q$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menguji ketiga rumus pada baris $(p=\text{S}, q=\text{B})$ dan $(p=\text{S}, q=\text{S})$.</li>
+    <li>Menegaskan bahwa negasi dari sebuah implikasi bukanlah implikasi baru, melainkan pernyataan fakta yang melanggar janji (konjungsi).</li>
+    <li>Menghubungkan kembali ke hukum De Morgan melalui transformasi $p \to q \equiv \neg p \lor q$.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Negasi baku implikasi adalah $\neg(p \to q) \equiv p \land \neg q$. Rumus $p \to \neg q$ bernilai B saat $p = \text{S}$, padahal $\neg(p \to q)$ wajib bernilai S saat $p = \text{S}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk mengingkari 'Jika $p$ maka $q$', pertahankan $p$ tetap benar lalu ingkari $q$, sambungkan dengan kata 'dan' (bukan 'jika... maka...').</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Negasi dari 'Jika lampu hijau, kendaraan boleh jalan' adalah 'Lampu hijau dan kendaraan tidak boleh jalan', bukan 'Jika lampu hijau, kendaraan tidak boleh jalan'. Latihan: Tuliskan negasi yang benar dari 'Jika hari ini Jumat, perpustakaan tutup cepat'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperluas ke negasi kuantor kompleks yang berada di Rumpun 02.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan langsung dengan Bab 10 (*Negasi implikasi*) dan Buku 03 (Hukum De Morgan). (Sumber: Lumen Learning, DeMorgan's Laws; Rosen, Ch. 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tetap mempertahankan kata 'jika... maka...' ketika diminta menegasikan kalimat implikasi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menuntut hubungan sebab-akibat fisis pada implikasi material</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan makna logika material dari kausalitas ilmiah atau relevansi topik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerima nilai kebenaran implikasi material meski $p$ dan $q$ tidak berhubungan secara kausal di dunia nyata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan kalimat 'Jika bulan terbuat dari keju, maka $2+2=4$' (benar secara material) dari pernyataan ilmiah sebab-akibat.</li>
+    <li>Menjelaskan mengapa logika klasik hanya peduli pada kombinasi nilai kebenaran B/S, bukan mekanisme fisika.</li>
+    <li>Menunjukkan peran definisi material ini dalam pembuktian matematika agar tetap konsisten tanpa celah kasus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Implikasi material $p \to q$ didefinisikan murni oleh fungsi kebenaran: salah hanya jika $p = \text{B}$ dan $q = \text{S}$. Ia tidak mensyaratkan $p$ menjadi penyebab fisis dari $q$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat mengevaluasi implikasi dalam soal logika formal, abaikan apakah kedua klausa 'nyambung' secara topik; cukup tentukan nilai B/S masing-masing lalu baca baris tabel kebenaran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Jika Jakarta di Pulau Kalimantan, maka air mendidih pada $100^\circ\text{C}$' bernilai B karena antesedennya S dan konsekuennya B. Latihan: Tentukan nilai kebenaran 'Jika $3 > 5$, maka Jakarta ibu kota Jepang'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas logika relevansi atau logika kondisional non-klasik secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan ulang Bab 2 dan Bab 3 tentang tabel kebenaran dan anteseden salah. (Sumber: Stanford Encyclopedia of Philosophy, <em>Propositional Logic</em>).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai kalimat implikasi bernilai 'salah' atau 'tidak masuk akal' hanya karena kedua bagiannya tidak saling berhubungan secara fisis.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengacaukan syarat perlu dengan syarat cukup</h3></summary>
+  <p><strong>Catatan:</strong> Membetulkan penukaran peran '$p$ syarat cukup bagi $q$' dan '$q$ syarat perlu bagi $p$'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan ungkapan 'cukup untuk', 'perlu untuk', dan 'hanya jika' ke arah panah yang tepat tanpa tertukar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghafal jangkar arah panah: Cukup $\to$ Perlu (anteseden = syarat cukup, konsekuen = syarat perlu).</li>
+    <li>Menguji dengan kasus ekstrem: tanpa syarat perlu, hasil pasti gagal; dengan syarat cukup, hasil pasti tercapai.</li>
+    <li>Membandingkan dua kalimat mirip: 'mendaftar adalah syarat perlu lulus' vs. 'nilai 100 adalah syarat cukup lulus'.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $p \to q$, $p$ adalah syarat cukup bagi $q$ (kehadiran $p$ mencukupi untuk menjamin $q$), sedangkan $q$ adalah syarat perlu bagi $p$ (ketiadaan $q$ mustahil disertai $p$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kalimat '$A$ adalah syarat perlu bagi $B$' dengan bertanya: 'Bisakah $B$ terjadi tanpa $A$?' Jika tidak bisa, arah panahnya adalah $B \to A$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memiliki tiket adalah syarat perlu untuk naik kereta ($T_{\text{naik}} \to T_{\text{tiket}}$), bukan syarat cukup (Anda masih harus datang tepat waktu). Latihan: Tentukan arah panah dari 'Lulus ujian teori adalah syarat perlu untuk memperoleh SIM'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pembuktian ekuivalensi dua arah yang memerlukan teorema matematika lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengonsolidasikan Bab 8 (*Syarat perlu dan cukup*) untuk persiapan soal cerita di Bab 17. (Sumber: Stanford CS103, Mathematical Logic Lecture 05; Philadelphia University, Ch. 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerjemahkan '$p$ hanya jika $q$' menjadi $q \to p$ alih-alih $p \to q$.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Menyamakan konvers dan invers dengan pernyataan asal</h3></summary>
-<p><strong>Brief:</strong> Konvers dan invers diperoleh melalui operasi yang berbeda atas anteseden dan konsekuen. Keduanya tidak boleh disamakan begitu saja dengan implikasi asal; bentuk yang selalu ekuivalen dengan implikasi asal adalah kontraposisinya.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menuliskan konvers, invers, dan kontraposisi dari suatu implikasi serta mengidentifikasi pasangan yang ekuivalen secara logis.</p>
-<h4>Poin bahasan</h4><ul>
-<li>Konvers menukar posisi proposisi: dari $p \to q$ menjadi $q \to p$.</li>
-<li>Invers menegasikan kedua proposisi tanpa menukar posisinya: dari $p \to q$ menjadi $\neg p \to \neg q$.</li>
-<li>Kontraposisi menukar posisi sekaligus menegasikan kedua proposisi: dari $p \to q$ menjadi $\neg q \to \neg p$; bentuk ini ekuivalen dengan implikasi asal.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Dua pernyataan disebut ekuivalen secara logis jika nilai kebenarannya sama pada setiap penilaian proposisi. Dalam notasi, $p \to q \equiv \neg q \to \neg p$, sedangkan konvers dan invers tidak selalu ekuivalen dengan $p \to q$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Buat empat kolom bentuk turunan dengan urutan tetap: asal $p \to q$, konvers $q \to p$, invers $\neg p \to \neg q$, dan kontraposisi $\neg q \to \neg p$. Untuk membuktikan ekuivalensi, bandingkan kolom nilai kebenaran pada semua kemungkinan nilai $p$ dan $q$, bukan hanya satu contoh.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: dari “Jika lampu menyala, rangkaian tertutup” diperoleh konvers “Jika rangkaian tertutup, lampu menyala” dan invers “Jika lampu tidak menyala, rangkaian tidak tertutup”; keduanya dapat gagal jika ada sumber listrik atau lampu rusak. Latihan: tulis kontraposisi pernyataan “Jika bilangan bulat habis dibagi 10, angka satuannya 0”, lalu jelaskan pasangan ekuivalennya.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membahas hubungan formal antara empat bentuk implikasi, bukan pembuktian matematika atas isi proposisi tertentu; notasi dan penalaran formal sejalan dengan pembahasan logika dalam <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan menegasikan proposisi dan membaca implikasi; setelah bagian ini, peserta didik dapat menelusuri mengapa negasi implikasi hanya memiliki satu kondisi salah.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyebut invers sebagai kontraposisi atau menyimpulkan bahwa konvers dan invers selalu ekuivalen dengan pernyataan asal.</p>
-</details>
-<details>
-<summary><h3>C. Lupa kondisi tunggal penyalah implikasi (B → S)</h3></summary>
-<p><strong>Brief:</strong> Untuk implikasi material, hanya satu kombinasi nilai yang membuat pernyataan salah: anteseden benar dan konsekuen salah. Mengingat kondisi tunggal ini mencegah penilaian berdasarkan kesan bahasa sehari-hari.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai kebenaran $p \to q$ pada keempat kemungkinan pasangan nilai $p$ dan $q$, serta menunjukkan satu-satunya baris yang membuatnya salah.</p>
-<h4>Poin bahasan</h4><ul>
-<li>Jika $p$ benar dan $q$ salah, implikasi $p \to q$ salah karena klaim bahwa $q$ mengikuti dari $p$ tidak terpenuhi.</li>
-<li>Jika $p$ salah, implikasi material dinilai benar, baik $q$ benar maupun salah; hal ini disebut kebenaran vakum.</li>
-<li>Jika $p$ dan $q$ sama-sama benar, implikasi bernilai benar karena tidak ada pelanggaran terhadap klaim bersyarat.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Huruf $B$ berarti benar dan $S$ berarti salah, sehingga kondisi tunggal penyalah implikasi ditulis $B \to S$. Tabel ringkasnya adalah $B \to B=B$, $B \to S=S$, $S \to B=B$, dan $S \to S=B$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan ekuivalensi $p \to q \equiv \neg p \lor q$: implikasi salah hanya jika $\neg p$ salah dan $q$ salah, yakni saat $p$ benar serta $q$ salah. Saat menilai contoh, tentukan nilai anteseden dan konsekuen terlebih dahulu; jangan menyimpulkan nilai implikasi hanya dari nilai salah satu bagian.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika suatu bilangan bulat merupakan kelipatan 6, maka bilangan itu genap” salah untuk 9 hanya apabila anteseden benar dan konsekuen salah; pada 9 antesedennya salah, sehingga implikasi material bernilai benar. Latihan: tentukan nilai “Jika 8 adalah bilangan ganjil, maka 8 lebih kecil dari 10” dengan memeriksa kedua komponennya.</p>
-<h4>Batas Cakupan</h4><p>Nilai vakum merupakan hasil definisi implikasi material dalam logika proposisional dan tidak berarti bahwa kalimat bersyarat dengan anteseden yang tidak terpenuhi selalu terasa benar dalam percakapan sehari-hari; lihat pembahasan pengantar logika formal pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman nilai benar dan salah; kondisi ini menjadi kunci untuk menurunkan rumus negasi implikasi pada bagian D.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap implikasi salah setiap kali salah satu komponennya salah, padahal jika antesedennya salah, implikasi material tetap benar.</p>
-</details>
-<details>
-<summary><h3>D. Menyamakan negasi implikasi dengan implikasi ternegasi</h3></summary>
-<p><strong>Brief:</strong> Menegasikan seluruh pernyataan $p \to q$ tidak sama dengan menegasikan hanya salah satu komponennya atau menaruh negasi pada kedua komponen dalam bentuk implikasi baru. Letak tanda negasi dan cakupan operator harus ditulis dengan jelas.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat mengubah negasi $p \to q$ ke bentuk konjungsi yang ekuivalen dan membedakannya dari implikasi yang komponennya dinegasikan.</p>
-<h4>Poin bahasan</h4><ul>
-<li>Negasi dari seluruh implikasi ditulis $\neg(p \to q)$; tanda kurung menunjukkan bahwa yang disangkal ialah pernyataan utuh.</li>
-<li>Dengan ekuivalensi $p \to q \equiv \neg p \lor q$, diperoleh $\neg(p \to q) \equiv p \land \neg q$.</li>
-<li>Bentuk $\neg p \to \neg q$ adalah invers, bukan negasi dari implikasi asal; bentuk itu dapat benar pada keadaan ketika $p \to q$ salah.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Negasi suatu proposisi bernilai benar tepat ketika proposisi asal bernilai salah. Maka $\neg(p \to q)$ menyatakan bahwa $p$ benar dan $q$ salah, sedangkan $\neg p \to \neg q$ tetap merupakan implikasi dengan anteseden $\neg p$ dan konsekuen $\neg q$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk menegasikan implikasi, pertahankan tanda kurung pada bentuk awal, gunakan $\neg(p \to q) \equiv \neg(\neg p \lor q)$, lalu terapkan hukum De Morgan sehingga diperoleh $p \land \neg q$. Periksa hasilnya dengan kondisi tunggal penyalah: negasi harus benar persis ketika $p=B$ dan $q=S$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: negasi “Jika suatu bilangan habis dibagi 4, maka bilangan itu genap” ialah “Ada bilangan yang habis dibagi 4 dan tidak genap”, bukan “Jika bilangan tidak habis dibagi 4, maka bilangan itu tidak genap.” Latihan: tulis negasi formal dan negasi dalam bahasa biasa dari “Jika suatu bilangan positif, kuadratnya positif.”</p>
-<h4>Batas Cakupan</h4><p>Bagian ini berfokus pada negasi proposisional; negasi pernyataan berkuantor seperti “untuk semua” dan “ada” memerlukan aturan kuantor yang dibahas dalam materi logika predikat.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah tabel kebenaran implikasi dan hukum De Morgan; hasilnya dapat dipakai untuk menyusun bantahan langsung terhadap klaim bersyarat. Rujukan: Edgington (2020)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah mengubah $\neg(p \to q)$ menjadi $\neg p \to \neg q$, padahal bentuk pertama ekuivalen dengan $p \land \neg q$.</p>
-</details>
-<details>
-<summary><h3>E. Daftar periksa koreksi cepat untuk setiap kesalahan</h3></summary>
-<p><strong>Brief:</strong> Daftar periksa ini menyatukan cara mengenali kesalahan arah, bentuk turunan, kondisi salah, dan negasi. Gunakan urutannya setiap kali memeriksa argumen atau mengoreksi solusi implikasi.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menggunakan daftar periksa berurutan untuk menemukan dan memperbaiki sedikitnya empat jenis kekeliruan implikasi dalam latihan.</p>
-<h4>Poin bahasan</h4><ul>
-<li>Tandai anteseden $p$ dan konsekuen $q$ sebelum mengubah kalimat menjadi simbol; pastikan urutan klaim tidak tertukar.</li>
-<li>Labeli bentuk turunan: konvers $q \to p$, invers $\neg p \to \neg q$, dan kontraposisi $\neg q \to \neg p$; hanya kontraposisi yang ekuivalen dengan pernyataan asal.</li>
-<li>Uji implikasi dengan baris tunggal $B \to S$; jika negasi yang diminta, pastikan hasilnya tepat $p \land \neg q$.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Daftar periksa adalah urutan pemeriksaan yang membantu menguji bentuk simbolik dan nilai kebenaran, bukan aturan baru yang menggantikan definisi. Simbol utama yang diperiksa ialah $p \to q$, $\neg q \to \neg p$, dan $\neg(p \to q) \equiv p \land \neg q$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Langkah koreksi cepat: (1) identifikasi $p$ dan $q$; (2) salin arah implikasi asal; (3) beri nama setiap bentuk yang ditukar atau dinegasikan; (4) uji kondisi $p=B, q=S$; dan (5) jika diminta negasi, tulis $p \land \neg q$ serta cocokkan maknanya dengan kalimat. Jika klaim menyatakan dua bentuk ekuivalen, bandingkan seluruh baris tabel kebenaran atau gunakan hukum ekuivalensi yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: untuk “Jika kartu anggota berlaku, pemilik dapat meminjam buku”, cek bahwa “Jika pemilik dapat meminjam buku, kartu anggota berlaku” adalah konvers, bukan kesimpulan yang otomatis benar. Latihan: koreksi solusi yang menulis negasi kalimat “Jika hujan, jalan basah” sebagai “Jika tidak hujan, jalan tidak basah”; tuliskan bentuk simbolik yang benar dan jelaskan jenis kekeliruannya.</p>
-<h4>Batas Cakupan</h4><p>Daftar ini berlaku untuk implikasi proposisional material dan tidak menggantikan pemeriksaan asumsi, definisi, atau bukti pada soal matematika; untuk pembahasan sistem logika dalam ilmu komputer, lihat <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah seluruh konsep pada subbab A–D; keterampilan ini dapat diterapkan pada penyusunan bukti langsung, kontraposisi, dan analisis argumen dalam bab atau buku lanjutan.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah memeriksa kalimat berdasarkan kemiripan kata, tetapi melewatkan arah implikasi, cakupan negasi, atau pasangan nilai yang benar-benar membuatnya salah.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 16: Latihan tabel implikasi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih penyusunan dan pemeriksaan tabel kebenaran untuk implikasi, biimplikasi, negasi implikasi, serta rumus yang ekuivalen. Fokusnya adalah logika proposisional klasik dengan dua nilai kebenaran, benar (B) dan salah (S).</p>
-<details>
-<summary><h3>A. Latihan empat baris dasar p → q dan turunannya</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menguatkan cara membaca implikasi pada setiap pasangan nilai p dan q, lalu membentuk kolom turunan tanpa mengubah urutan baris.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat mengisi tabel p → q, ¬p, ¬q, dan p ∧ ¬q secara benar pada keempat kombinasi nilai p dan q.</p>
-<h4>Poin bahasan</h4><ul><li>Urutan empat pasangan nilai: (B,B), (B,S), (S,B), (S,S).</li><li>Implikasi p → q hanya salah ketika p benar dan q salah.</li><li>Kolom turunan dihitung dari kolom asal, bukan dari perkiraan makna kalimat.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Implikasi p → q dibaca “jika p, maka q”. Nilai ¬p adalah kebalikan nilai p; konjungsi p ∧ ¬q benar hanya jika p benar dan q salah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan ekuivalensi p → q ≡ ¬p ∨ q. Isi p dan q menurut urutan baku, hitung negasi, lalu evaluasi setiap operator sesuai prioritas tanda kurung.</p>
-<table><thead><tr><th>p</th><th>q</th><th>¬p</th><th>¬q</th><th>p ∧ ¬q</th><th>p → q</th></tr></thead><tbody><tr><td>B</td><td>B</td><td>S</td><td>S</td><td>S</td><td>B</td></tr><tr><td>B</td><td>S</td><td>S</td><td>B</td><td>B</td><td>S</td></tr><tr><td>S</td><td>B</td><td>B</td><td>S</td><td>S</td><td>B</td></tr><tr><td>S</td><td>S</td><td>B</td><td>B</td><td>S</td><td>B</td></tr></tbody></table>
-<h4>Contoh &amp; latihan</h4><p>Misalkan p berarti “lampu dinyalakan” dan q berarti “ruangan terang”. Jika lampu tidak dinyalakan, baris p=S, q=B tetap memberi p → q bernilai B menurut definisi tabel. Latihan: lengkapi kolom ¬p ∨ q untuk keempat baris dan bandingkan dengan p → q.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini tidak membahas penafsiran kondisional dalam percakapan sehari-hari; pembahasan lanjut tentang kalimat bersyarat dibedakan dari definisi formal proposisional.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah mengenali proposisi dan operator dasar; tabel ini menjadi landasan untuk biimplikasi dan negasi implikasi pada bagian berikutnya. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap p → q salah ketika p salah, padahal pada tabel kebenaran klasik baris tersebut bernilai benar.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan pelatihan terstruktur menyusun tabel kebenaran untuk ekspresi majemuk yang melibatkan implikasi, biimplikasi, negasi, konjungsi, dan disjungsi. Fokusnya adalah disiplin urutan operasi (presedensi), ketepatan kolom perantara, serta deteksi tautologi dan kontradiksi secara mandiri.</p>
+  <details>
+  <summary><h3>A. Tabel implikasi sederhana dan variasinya</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kecepatan dan ketelitian pada 4 baris untuk bentuk $p \to q$, $q \to p$, $\neg p \to q$, dan $p \to \neg q$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melengkapi tabel 2 variabel dengan variasi negasi tanpa salah satu pun baris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menjaga urutan baku pasangan input $(p, q)$: BB, BS, SB, SS.</li>
+    <li>Membuat kolom terpisah untuk $\neg p$ atau $\neg q$ sebelum mengevaluasi panah.</li>
+    <li>Menandai satu-satunya baris bernilai S pada setiap variasi implikasi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap tabel 2 variabel memiliki $2^2 = 4$ baris kombinasi nilai kebenaran; setiap implikasi tunggal $X \to Y$ bernilai S tepat pada baris di mana $X = \text{B}$ dan $Y = \text{S}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: (1) tulis kolom $p, q$, (2) tulis kolom negasi bila ada, (3) cari baris dengan anteseden B dan konsekuen S lalu isi S, (4) isi semua baris sisa dengan B.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk $\neg p \to q$, kolom $\neg p$ adalah SSBB; baris dengan $\neg p=\text{B}$ dan $q=\text{S}$ hanya baris ke-4 (SS), sehingga hasil akhirnya BBB S. Latihan: Susun tabel kebenaran lengkap untuk $p \to \neg q$ dan tentukan baris mana yang bernilai S!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada 2 variabel proposisi; tabel 3 variabel dibahas pada Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengulang dan memperkuat keterampilan dari Bab 2 serta Buku 03. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menebak kolom implikasi bernegasi di kepala tanpa menuliskan kolom perantara $\neg p$ atau $\neg q$.</p>
+  </details>
+  <details>
+  <summary><h3>B. Tabel ekspresi campuran dengan tanda kurung dan prioritas operator</h3></summary>
+  <p><strong>Catatan:</strong> Menegakkan urutan prioritas: $\neg$, lalu $\land/\lor$, lalu $\to$, lalu $\leftrightarrow$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi rumus majemuk seperti $(p \land q) \to (p \lor q)$ dan $\neg p \lor q \leftrightarrow (p \to q)$ dengan urutan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Meninjau aturan presedensi operator proposisional saat tanda kurung tidak lengkap.</li>
+    <li>Memecah ekspresi panjang menjadi sub-ekspresi kolom demi kolom.</li>
+    <li>Memeriksa apakah dua rumus berbeda memiliki kolom akhir identik (ekuivalensi).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Presedensi baku (tertinggi ke terendah): tanda kurung $()$, negasi $\neg$, konjungsi $\land$, disjungsi $\lor$, implikasi $\to$, biimplikasi $\leftrightarrow$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi operator paling luar (terakhir dievaluasi), lalu bangun kolom dari komponen terkecil menuju operator utama tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada $\neg p \land q \to r$, evaluasi diartikan $((\neg p) \land q) \to r$, bukan $\neg(p \land (q \to r))$. Latihan: Susun tabel kebenaran untuk $(p \lor q) \to (p \land q)$ dan bandingkan hasilnya dengan $p \leftrightarrow q$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas notasi Polandia atau parsing pohon sintaksis abstrak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan aturan prioritas dari Bab 6 dan Buku 03. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengevaluasi ekspresi selalu dari kiri ke kanan tanpa mengindahkan presedensi operator maupun tanda kurung.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menguji tautologi, kontradiksi, dan kontingensi dengan implikasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengklasifikasikan hasil akhir tabel kebenaran menjadi selalu benar, selalu salah, atau campuran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan status logis suatu ekspresi implikasi/biimplikasi melalui seluruh kolom akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengecek contoh tautologi penting: $(p \to q) \leftrightarrow (\neg q \to \neg p)$ dan $((p \to q) \land p) \to q$.</li>
+    <li>Mengecek contoh kontradiksi penting: $(p \to q) \land (p \land \neg q)$.</li>
+    <li>Membedakan kontingensi seperti $p \to q$ dan $p \leftrightarrow q$ yang bergantung pada nilai input.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tautologi: semua baris kolom akhir bernilai B. Kontradiksi: semua baris bernilai S. Kontingensi: memuat minimal satu B dan minimal satu S.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel lengkap, lalu pindai kolom utama dari baris pertama hingga terakhir tanpa melewatkan satu pun baris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $(p \to q) \lor (q \to p)$ selalu bernilai B (tautologi) karena tidak mungkin $p=\text{B}, q=\text{S}$ sekaligus $q=\text{B}, p=\text{S}$. Latihan: Buktikan lewat tabel apakah $p \to (q \to p)$ merupakan tautologi, kontradiksi, atau kontingensi!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak masuk ke aturan derivasi alami atau metode resolusi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Bab 5, Bab 7, dan Bab 10; menyiapkan pemahaman dasar sebelum masuk Buku 12 (Aturan Inferensi). (Sumber: Stanford Encyclopedia of Philosophy, <em>Classical Logic</em>).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan suatu rumus adalah tautologi hanya setelah mengecek 2 atau 3 baris tanpa memeriksa seluruh baris.</p>
+  </details>
+  <details>
+  <summary><h3>D. Tabel 3 variabel: menguji rantai implikasi (8 baris)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel 8 baris untuk $p, q, r$ pada ekspresi $((p \to q) \land (q \to r)) \to (p \to r)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membangun 8 kombinasi input secara sistematis dan memverifikasi sifat transitif implikasi secara tabel.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola pengisian baku 8 baris: $p$ = BBBB SSSS, $q$ = BB SS BB SS, $r$ = B S B S B S B S.</li>
+    <li>Menghitung kolom $(p \to q)$, $(q \to r)$, konjungsinya, lalu $(p \to r)$.</li>
+    <li>Menemukan bahwa kolom utama selalu B di kedelapan baris.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk 3 variabel proposisi terdapat $2^3 = 8$ baris. Transitivitas implikasi menyatakan bahwa $((p \to q) \land (q \to r)) \to (p \to r)$ adalah tautologi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan per kolom dari kiri ke kanan; beri garis pembatas atau warna berbeda setiap 4 baris agar mata tidak melompat baris saat membandingkan nilai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada baris $(p=\text{B}, q=\text{S}, r=\text{S})$, $p \to q$ bernilai S sehingga anteseden konjungsi bernilai S, maka seluruh implikasi utama bernilai B. Latihan: Lengkapi tabel 8 baris untuk $((p \leftrightarrow q) \land (q \leftrightarrow r)) \to (p \leftrightarrow r)$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas tabel 4+ variabel (16+ baris) yang tidak praktis dikerjakan manual.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembuktian tabel bagi materi Bab 11 (*Rangkaian implikasi*). (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengacak urutan kombinasi B/S sehingga ada baris yang terduplikasi atau terlewat dari total 8 baris.</p>
+  </details>
+  <details>
+  <summary><h3>E. Trik cepat: menguji apakah suatu implikasi mungkin bernilai salah</h3></summary>
+  <p><strong>Catatan:</strong> Mencari baris pelanggar secara langsung tanpa harus mengisi penuh seluruh 8 atau 16 baris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan metode penugasan mundur (<em>falsification</em>) untuk mengecek apakah ekspresi implikasi merupakan tautologi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hanya ada satu cara membuat $A \to B$ salah: paksa $A = \text{B}$ dan $B = \text{S}$ secara bersamaan.</li>
+    <li>Jika $A$ dan $B$ memunculkan kontradiksi nilai pada salah satu variabel, berarti implikasi tidak pernah salah (tautologi).</li>
+    <li>Jika tidak ada kontradiksi, maka penugasan tersebut langsung menjadi contoh penyangkal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode pemalsuan langsung: asumsikan ekspresi utama bernilai S, lalu turunkan nilai paksa untuk tiap variabel hingga ditemukan kontradiksi atau penugasan sah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk menguji $A \to B$: (1) tulis $A=\text{B}$ dan $B=\text{S}$, (2) pecah nilai $B$ dahulu bila $B$ sederhana, (3) substitusikan ke $A$, (4) periksa konsistensi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji $((p \to q) \land p) \to q$. Agar salah, paksa $q=\text{S}$ dan $(p \to q) \land p = \text{B}$, yang memaksa $p=\text{B}$. Namun saat $p=\text{B}, q=\text{S}$, nilai $p \to q$ menjadi S — kontradiksi! Jadi ekspresi selalu B. Latihan: Gunakan trik cepat untuk menguji apakah $(p \to (q \to r)) \to ((p \to q) \to (p \to r))$ bisa dibuat salah!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Trik ini berfokus pada intuisi tabel kebenaran; pohon semantik formal (<em>tableau</em>) tidak dibahas di buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani pembaca menuju penalaran cepat pada Bab 17 dan Bab 18. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bahwa jika ditemukan 1 penugasan sah tanpa kontradiksi, ekspresi tersebut terbukti bukan tautologi (bukan berarti kontradiksi).</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Latihan tabel kebenaran biimplikasi p ↔ q</h3></summary>
-<p><strong>Brief:</strong> Bagian ini membandingkan nilai kedua proposisi untuk menentukan nilai biimplikasi, kemudian menghubungkannya dengan dua implikasi searah.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menyusun tabel p ↔ q dan membuktikan melalui empat baris bahwa p ↔ q ekuivalen dengan (p → q) ∧ (q → p).</p>
-<h4>Poin bahasan</h4><ul><li>Biimplikasi benar ketika p dan q memiliki nilai sama.</li><li>Biimplikasi salah ketika tepat satu dari p dan q bernilai benar.</li><li>Setiap arah implikasi diperiksa tersendiri sebelum hasil konjungsi ditentukan.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>p ↔ q dibaca “p jika dan hanya jika q”. Secara tabel, nilainya benar bila p dan q sama; secara rumus, p ↔ q ≡ (p → q) ∧ (q → p).</p>
-<h4>Rumus &amp; prosedur</h4><p>Susun empat pasangan (B,B), (B,S), (S,B), (S,S); hitung p → q dan q → p, lalu ambil konjungsinya. Kolom terakhir harus bernilai B, S, S, B.</p>
-<table><thead><tr><th>p</th><th>q</th><th>p → q</th><th>q → p</th><th>p ↔ q</th></tr></thead><tbody><tr><td>B</td><td>B</td><td>B</td><td>B</td><td>B</td></tr><tr><td>B</td><td>S</td><td>S</td><td>B</td><td>S</td></tr><tr><td>S</td><td>B</td><td>B</td><td>S</td><td>S</td></tr><tr><td>S</td><td>S</td><td>B</td><td>B</td><td>B</td></tr></tbody></table>
-<h4>Contoh &amp; latihan</h4><p>Misalkan p berarti “bilangan n genap” dan q berarti “n habis dibagi 2”; dalam aritmetika bilangan bulat, kedua pernyataan setara sehingga biimplikasinya benar untuk setiap n. Latihan: isi tabel p ↔ q dengan memakai kolom (p ∧ q) ∨ (¬p ∧ ¬q), lalu cocokkan hasilnya.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membatasi ekuivalensi pada nilai kebenaran proposisi; pembuktian kesetaraan predikat dengan variabel dan kuantor dibahas pada materi logika predikat.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah tabel implikasi empat baris; hasil bagian ini dipakai saat mengenali rumus ekuivalen pada bagian E. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Jangan menyamakan p ↔ q dengan p → q saja, sebab biimplikasi mensyaratkan kedua arah implikasi benar.</p>
-</details>
-<details>
-<summary><h3>C. Latihan tabel kebenaran negasi implikasi ¬(p → q)</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menempatkan negasi pada seluruh implikasi, membedakannya dari negasi pada salah satu komponennya, dan menguji bentuk ekuivalennya.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menentukan nilai ¬(p → q) pada empat pasangan nilai serta menunjukkan bahwa bentuk tersebut ekuivalen dengan p ∧ ¬q.</p>
-<h4>Poin bahasan</h4><ul><li>Tanda kurung menunjukkan bahwa seluruh p → q dinegasikan.</li><li>Negasi implikasi hanya benar pada kasus p benar dan q salah.</li><li>Identitas ¬(p → q) ≡ p ∧ ¬q dapat diverifikasi lewat kolom tabel.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>¬(p → q) berarti “tidak benar bahwa jika p maka q”. Notasi ini berbeda dari (¬p) → q maupun p → (¬q), karena cakupan negasinya meliputi seluruh implikasi.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung dahulu p → q, kemudian balik nilainya untuk memperoleh ¬(p → q). Sebagai pemeriksaan alternatif, hitung p ∧ ¬q dan pastikan kedua kolom hasil identik.</p>
-<table><thead><tr><th>p</th><th>q</th><th>p → q</th><th>¬(p → q)</th><th>p ∧ ¬q</th></tr></thead><tbody><tr><td>B</td><td>B</td><td>B</td><td>S</td><td>S</td></tr><tr><td>B</td><td>S</td><td>S</td><td>B</td><td>B</td></tr><tr><td>S</td><td>B</td><td>B</td><td>S</td><td>S</td></tr><tr><td>S</td><td>S</td><td>B</td><td>S</td><td>S</td></tr></tbody></table>
-<h4>Contoh &amp; latihan</h4><p>Jika p adalah “berkas memenuhi format” dan q adalah “berkas diterima”, maka ¬(p → q) terjadi hanya pada keadaan berkas memenuhi format tetapi tidak diterima, sesuai model proposisionalnya. Latihan: buat kolom ¬(¬p → q) dan tentukan pada baris mana kolom itu benar.</p>
-<h4>Batas Cakupan</h4><p>Analisis ini memakai negasi klasik dengan dua nilai; nuansa pemakaian kalimat “jika” dalam bahasa alami tidak disimpulkan hanya dari tabel formal.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah definisi implikasi dan negasi; identitas yang diperoleh membantu penyederhanaan rumus pada bagian E. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menghapus tanda kurung lalu membaca ¬(p → q) sebagai (¬p) → q, padahal keduanya memiliki tabel berbeda.</p>
-</details>
-<details>
-<summary><h3>D. Pembahasan sistematis dan verifikasi baris kunci</h3></summary>
-<p><strong>Brief:</strong> Bagian ini menyajikan metode kerja yang konsisten untuk menghindari kesalahan urutan operator, serta cara memeriksa baris yang menentukan kebenaran suatu klaim.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat memverifikasi tabel rumus majemuk dengan kolom antara dan menjelaskan mengapa satu baris tertentu menjadi penentu ekuivalensi atau ketidaksetaraan.</p>
-<h4>Poin bahasan</h4><ul><li>Penentuan jumlah baris melalui 2<sup>n</sup> untuk n variabel.</li><li>Penggunaan kolom antara bagi subrumus yang berulang atau bertingkat.</li><li>Verifikasi baris kunci: contoh tandingan cukup untuk membantah ekuivalensi.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Dua rumus X dan Y ekuivalen jika nilai kebenarannya sama pada setiap baris. Untuk n variabel proposisional, tabel lengkap memuat 2<sup>n</sup> kemungkinan penetapan nilai.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tulis variabel dengan urutan baris tetap, tambahkan kolom untuk setiap subrumus dalam tanda kurung, lalu evaluasi operator dari bagian terdalam. Untuk menguji X ≡ Y, bandingkan kolom akhir; satu baris berbeda sudah menjadi contoh tandingan.</p>
-<table><thead><tr><th>p</th><th>q</th><th>¬p</th><th>¬p ∨ q</th><th>p → q</th><th>cocok?</th></tr></thead><tbody><tr><td>B</td><td>B</td><td>S</td><td>B</td><td>B</td><td>Ya</td></tr><tr><td>B</td><td>S</td><td>S</td><td>S</td><td>S</td><td>Ya</td></tr><tr><td>S</td><td>B</td><td>B</td><td>B</td><td>B</td><td>Ya</td></tr><tr><td>S</td><td>S</td><td>B</td><td>B</td><td>B</td><td>Ya</td></tr></tbody></table>
-<h4>Contoh &amp; latihan</h4><p>Pada verifikasi p → q ≡ ¬p ∨ q, baris p=B dan q=S merupakan baris kunci karena kedua sisi sama-sama salah di sana; tiga baris lain juga harus cocok agar ekuivalensi terbukti. Latihan: bandingkan ¬(p ↔ q) dengan (p ∧ ¬q) ∨ (¬p ∧ q), lalu jelaskan fungsi kolom antara.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini tidak mengembangkan algoritme otomatis pembangkit tabel; pembuktian formal dengan sistem deduksi dapat dipelajari dalam buku logika atau metode pembuktian.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah tabel satu dan dua variabel; keterampilan verifikasi ini menjadi dasar latihan rumus ekuivalen dan evaluasi tiga variabel. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Menyimpulkan dua rumus ekuivalen setelah hanya memeriksa satu baris yang cocok adalah keliru; kecocokan harus berlaku pada seluruh baris.</p>
-</details>
-<details>
-<summary><h3>E. Latihan membangun rumus ekuivalen dari tabel kebenaran</h3></summary>
-<p><strong>Brief:</strong> Bagian ini bergerak dari tabel yang sudah diketahui menuju rumus, dengan memanfaatkan baris bernilai benar atau identitas implikasi yang telah dipelajari.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat membentuk satu rumus dari pola tabel dua variabel dan menguji kesetaraannya dengan tabel asal pada setiap baris.</p>
-<h4>Poin bahasan</h4><ul><li>Kelompokkan baris yang kolom hasilnya bernilai benar.</li><li>Nyatakan tiap baris sebagai konjungsi literal, misalnya p ∧ ¬q.</li><li>Gabungkan kelompok dengan disjungsi dan verifikasi hasilnya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Literal ialah variabel proposisional atau negasinya. Baris p=B, q=S dinyatakan oleh p ∧ ¬q; disjungsi beberapa bentuk baris mencakup semua penetapan yang membuat tabel bernilai benar.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk setiap baris benar, tulis konjungsi literal yang sesuai, lalu hubungkan semua konjungsi dengan ∨. Sederhanakan bila memungkinkan dan pastikan kolom rumus baru sama dengan kolom target.</p>
-<table><thead><tr><th>p</th><th>q</th><th>Target T</th><th>Bentuk baris</th></tr></thead><tbody><tr><td>B</td><td>B</td><td>S</td><td>p ∧ q</td></tr><tr><td>B</td><td>S</td><td>B</td><td>p ∧ ¬q</td></tr><tr><td>S</td><td>B</td><td>S</td><td>¬p ∧ q</td></tr><tr><td>S</td><td>S</td><td>B</td><td>¬p ∧ ¬q</td></tr></tbody></table>
-<p>Dari baris benar pada contoh, diperoleh T ≡ (p ∧ ¬q) ∨ (¬p ∧ ¬q), yang dapat disederhanakan menjadi ¬q. Pemeriksaan tabel tetap diperlukan untuk memastikan bentuk sederhana mewakili semua baris target.</p>
-<h4>Contoh &amp; latihan</h4><p>Pola target di atas bernilai benar tepat ketika q salah, sehingga rumus hasilnya ialah ¬q. Latihan: bangun rumus untuk kolom yang benar pada baris (B,B) dan (S,S), lalu sederhanakan dan verifikasi.</p>
-<h4>Batas Cakupan</h4><p>Latihan ini membahas pembentukan rumus proposisional dari tabel berhingga, bukan minimalisasi rangkaian digital atau optimasi biaya perangkat keras.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah konjungsi, disjungsi, dan negasi; bagian ini menerapkan ekuivalensi implikasi serta mempersiapkan evaluasi rumus lebih panjang. Rujukan: Huth &amp; Ryan (2004)..</p>
-<h4>Kesalahan umum</h4><p>Dalam menulis bentuk baris, literal harus mengikuti nilai variabel pada baris tersebut; misalnya q=S ditulis ¬q, bukan q.</p>
-</details>
-<details>
-<summary><h3>F. Latihan evaluasi tiga variabel dengan implikasi berantai</h3></summary>
-<p><strong>Brief:</strong> Bagian penutup memperluas evaluasi menjadi tiga variabel dan menekankan bahwa tanda kurung menentukan pengelompokan implikasi berantai.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menyusun tabel delapan baris dan mengevaluasi (p → q) ∧ (q → r) serta implikasi berantai p → (q → r) dengan kolom antara.</p>
-<h4>Poin bahasan</h4><ul><li>Tiga variabel menghasilkan 2<sup>3</sup> atau delapan kemungkinan nilai.</li><li>Evaluasi rumus bertingkat dilakukan dari subrumus di dalam tanda kurung.</li><li>Perbandingan tabel menunjukkan bahwa bentuk berkurung berbeda dapat menghasilkan rumus yang ekuivalen atau tidak, sesuai operatornya.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Rumus (p → q) ∧ (q → r) menyatakan bahwa kedua implikasi berurutan benar. Rumus p → (q → r) memiliki cakupan berbeda dan, berdasarkan p → q ≡ ¬p ∨ q, ekuivalen dengan (p ∧ q) → r.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan urutan baris p: B pada empat baris pertama lalu S pada empat baris berikutnya; susun q dan r secara bergantian teratur. Hitung p → q, q → r, lalu konjungsi keduanya; untuk rumus kedua, hitung q → r terlebih dahulu sebelum implikasi terluar.</p>
-<table><thead><tr><th>p</th><th>q</th><th>r</th><th>p → q</th><th>q → r</th><th>(p → q) ∧ (q → r)</th></tr></thead><tbody><tr><td>B</td><td>B</td><td>B</td><td>B</td><td>B</td><td>B</td></tr><tr><td>B</td><td>B</td><td>S</td><td>B</td><td>S</td><td>S</td></tr><tr><td>B</td><td>S</td><td>B</td><td>S</td><td>B</td><td>S</td></tr><tr><td>B</td><td>S</td><td>S</td><td>S</td><td>B</td><td>S</td></tr><tr><td>S</td><td>B</td><td>B</td><td>B</td><td>B</td><td>B</td></tr><tr><td>S</td><td>B</td><td>S</td><td>B</td><td>S</td><td>S</td></tr><tr><td>S</td><td>S</td><td>B</td><td>B</td><td>B</td><td>B</td></tr><tr><td>S</td><td>S</td><td>S</td><td>B</td><td>B</td><td>B</td></tr></tbody></table>
-<h4>Contoh &amp; latihan</h4><p>Dalam rantai “jika p maka q” dan “jika q maka r”, baris p=B, q=S, r=B membuat implikasi pertama salah, sehingga konjungsi kedua syarat bernilai salah. Latihan: buat kolom p → (q → r), bandingkan dengan (p ∧ q) → r, lalu uji apakah kolomnya selalu sama.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini berhenti pada tiga variabel proposisional; rangkaian premis yang lebih panjang dan validitas argumen dibahas pada bab penalaran atau inferensi.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah evaluasi implikasi dua variabel dan penggunaan tanda kurung; keterampilan ini menjadi jembatan menuju tabel kebenaran rumus majemuk yang lebih kompleks.</p>
-<h4>Kesalahan umum</h4><p>Jangan menilai p → q → r tanpa menetapkan pengelompokan; tuliskan tanda kurung agar pembaca mengetahui subrumus yang dievaluasi terlebih dahulu.</p>
-</details>
-<p><strong>Rujukan akademik:</strong> Prinsip tabel kebenaran, ekuivalensi, dan implikasi proposisional selaras dengan pembahasan dalam <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> dan <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>. Untuk konteks logika dalam ilmu komputer, lihat <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth &amp; Ryan (2004)</a>; pembahasan kondisional indikatif tersedia dalam <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-</details>
+
 <details>
 <summary><h2>Bab 17: Soal cerita bersyarat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas cara menerjemahkan aturan bersyarat dalam cerita ke dalam logika proposisional, lalu menguji fakta terhadap aturan tersebut. Pembahasan dibatasi pada proposisi bernilai benar atau salah; nuansa waktu, sebab-akibat, dan pengecualian dibahas hanya sebagai batas model.</p>
-<details>
-<summary><h3>A. Strategi membaca aturan multi-syarat dari teks panjang</h3></summary>
-<p><strong>Brief:</strong> Pembaca memisahkan informasi faktual, aturan, pengecualian, dan simpulan yang diminta sebelum menulis simbol. Strategi ini mencegah satu kalimat panjang atau kata penghubung yang ambigu mengubah makna aturan.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat mengelompokkan sedikitnya tiga aturan dan fakta dari satu teks cerita, serta menandai anteseden dan konsekuen setiap aturan dengan tepat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Baca teks utuh untuk mengenali konteks, pihak yang dibicarakan, dan pertanyaan akhir; jangan langsung menerjemahkan kata “jika” secara terpisah.</li>
-<li>Garisbawahi penanda syarat seperti “jika”, “apabila”, dan “dengan syarat”, serta penanda konsekuensi seperti “maka” atau “harus”. Catat pula negasi, kuantitas, dan pengecualian.</li>
-<li>Pisahkan kalimat yang menyatakan aturan umum dari kalimat yang menyatakan keadaan tertentu. Aturan “jika P maka Q” tidak menyatakan bahwa P benar atau bahwa Q hanya terjadi jika P benar.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Aturan bersyarat sederhana ditulis $P\to Q$, dengan $P$ sebagai anteseden dan $Q$ sebagai konsekuen. Dalam logika proposisional klasik, implikasi material bernilai salah hanya ketika $P$ benar dan $Q$ salah; pembacaan ini tidak dengan sendirinya menyatakan hubungan sebab-akibat.</p>
-<h4>Rumus &amp; prosedur</h4><p>Buat tabel kerja berisi kutipan aturan, syarat, akibat, negasi atau pengecualian, serta fakta yang diketahui. Pecah klausa majemuk secara hati-hati, tetapkan lingkup kata “tidak”, kemudian cocokkan bentuknya dengan $P\to Q$, $P\land R\to Q$, atau bentuk lain yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Aturan klub berbunyi, “Jika anggota mengembalikan buku tepat waktu dan tidak merusaknya, ia boleh meminjam buku baru.” Pisahkan syarat tepat waktu dan tidak rusak dari akibat boleh meminjam; latihan: tandai syarat, akibat, dan pengecualian dalam aturan tertulis “Jika formulir lengkap, petugas memproses permohonan, kecuali pemohon belum membayar biaya.”</p>
-<h4>Batas Cakupan</h4><p>Subbab ini belum membahas kuantor formal atau tafsir mendalam kondisional bahasa alami; pengantar implikasi dapat ditinjau pada <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a> dan persoalan kondisional indikatif pada <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah mengenali proposisi, negasi, konjungsi, dan disjungsi; hasil pemetaan teks pada subbab ini menjadi bahan untuk menetapkan simbol pada subbab B.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap aturan “jika P maka Q” juga menyatakan “jika Q maka P”, padahal arah implikasi tidak boleh dibalik tanpa premis tambahan.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan seluruh perangkat implikasi dan biimplikasi ke dalam soal cerita berbasis aturan: tata tertib, syarat kelulusan, teka-teki siapa-berkata-benar, pemrograman kondisi sederhana (if-then), serta penerjemahan multi-kalimat menjadi rangkaian syarat yang bersih.</p>
+  <details>
+  <summary><h3>A. Aturan tata tertib dan syarat kelayakan bersyarat</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan peraturan sekolah, kantor, atau layanan publik menjadi daftar implikasi dan biimplikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerjemahkan paragraf aturan kelayakan menjadi himpunan ekspresi logika dan menguji kasus pelanggaran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memisahkan aturan 'wajib' (implikasi) dari aturan 'satu-satunya cara / jika dan hanya jika' (biimplikasi).</li>
+    <li>Mendeteksi kasus batas di mana peserta memenuhi sebagian syarat tetapi melanggar satu syarat wajib.</li>
+    <li>Menerjemahkan ulang hasil evaluasi logika menjadi keputusan tertulis yang jelas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap syarat kelayakan berbentuk konjungsi beberapa proposisi atau implikasi: lulus jika dan hanya jika semua syarat wajib terpenuhi ($L \leftrightarrow S_1 \land S_2 \land \dots$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Garis bawahi kata kunci syarat ('wajib', 'hanya jika', 'kecuali', 'setidaknya'), definisikan variabel ($S_1, S_2, L$), lalu tuliskan rumus dan uji profil peserta.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Beasiswa diberikan jika dan hanya jika IPK $\ge 3{,}5$ dan tidak ada nilai D.' Jika Budi ber-IPK $3{,}7$ tetapi memiliki satu nilai D, maka $S_1 \land S_2$ bernilai S sehingga Budi tidak menerima beasiswa. Latihan: Tentukan kelayakan peserta jika syarat berbunyi 'Boleh ikut ujian susulan hanya jika memiliki surat dokter atau surat tugas resmi'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan proposisi Boolean tanpa bobot skor numerik kompleks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan Bab 8, Bab 12, dan Bab 13 dalam skenario praktis. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar kata 'atau' dan 'dan' saat membaca syarat gabungan dari teks panjang.</p>
+  </details>
+  <details>
+  <summary><h3>B. Teka-teki logika bersyarat sederhana (jujur dan bohong)</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan teka-teki klasik dengan menguji konsistensi nilai kebenaran pernyataan para tokoh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecahkan teka-teki 2–3 tokoh menggunakan tabel asumsi dan mengeliminasi kemungkinan yang kontradiktif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menulis pernyataan tiap tokoh sebagai implikasi atau biimplikasi atas variabel status tokoh (jujur/bohong).</li>
+    <li>Menguji dua cabang awal (asumsikan tokoh A jujur vs. A bohong) lalu periksa konsistensi.</li>
+    <li>Mengingat bahwa pernyataan orang yang berbohong harus bernilai S, termasuk saat pernyataannya berupa implikasi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tokoh jujur selalu menghasilkan proposisi bernilai B; tokoh pembohong selalu menghasilkan proposisi bernilai S (berarti jika ia mengucapkan $p \to q$, maka yang terjadi justru $p \land \neg q$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: (1) tetapkan variabel, (2) terjemahkan ucapan ke rumus, (3) buat tabel mini untuk menguji semua kombinasi identitas, (4) pilih satu-satunya baris yang konsisten.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ani berkata 'Jika saya jujur, maka Budi juga jujur.' Jika Ani berbohong, pernyataan implikasinya harus S, yang hanya terjadi jika Ani jujur dan Budi bohong — kontradiksi! Maka Ani pasti jujur, dan karena implikasinya benar, Budi juga harus jujur. Latihan: Jika Cici berkata 'Saya tidak pergi kecuali Dedi pergi', apa yang terjadi bila ucapan Cici terbukti bohong?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada 2–3 tokoh agar tetap dapat diselesaikan manual dengan tabel kebenaran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 10 (negasi implikasi) secara langsung dalam pemecahan masalah kreatif. (Sumber: Philadelphia University, Ch. 1).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kalimat implikasi yang diucapkan seorang pembohong bernilai benar hanya karena bagian 'jika'-nya salah.</p>
+  </details>
+  <details>
+  <summary><h3>C. Logika kondisi sederhana dalam alur keputusan (if-then)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan aturan 'jika... maka... selain itu...' pada bagan alur atau instruksi kerja.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa apakah dua aturan bersyarat tumpang tindih atau meninggalkan celah kasus yang tak tertangani.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menuliskan setiap cabang 'jika $A$, lakukan $X$' sebagai implikasi dan memeriksa kombinasi $(A, B)$.</li>
+    <li>Mendeteksi kondisi 'jika bukan $A$' vs. cabang terpisah yang mungkin sama-sama bernilai benar.</li>
+    <li>Menyederhanakan aturan ganda dengan bantuan kontraposisi atau hukum De Morgan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam sistem aturan, dua implikasi $p \to r_1$ dan $q \to r_2$ disebut lengkap bila $p \lor q$ mencakup semua kemungkinan (tautologi), dan saling lepas bila $\neg(p \land q)$ selalu benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun matriks 2x2 atau tabel 4 baris untuk memeriksa apakah setiap baris mendapat tepat satu keluaran aturan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Aturan 1: 'Jika suhu $> 30^\circ\text{C}$, nyalakan AC.' Aturan 2: 'Jika suhu $\le 30^\circ\text{C}$ dan ada orang, nyalakan kipas.' Perhatikan celah: bagaimana jika suhu $\le 30^\circ\text{C}$ dan tidak ada orang? Latihan: Tulis kondisi komplemen untuk menutup celah tersebut secara lengkap!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menulis sintaksis bahasa pemrograman tertentu seperti Python atau C++; cukup bahasa aturan dan notasi logika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan implikasi dengan aplikasi sistem aturan di Buku 12 dan pengantar ilmu komputer. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap daftar aturan 'jika... maka...' sudah mencakup semua situasi tanpa memeriksa baris (S, S).</p>
+  </details>
+  <details>
+  <summary><h3>D. Menelusuri rantai syarat bertingkat dalam soal cerita</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun urutan konsekuensi dari 3–4 kalimat bersyarat yang tersebar secara acak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan beberapa aturan bersyarat menjadi satu rantai deduksi yang valid dan mengetahui kapan tidak ada kesimpulan pasti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah setiap kalimat ke bentuk standar $X \to Y$ (termasuk yang memakai 'hanya jika' atau 'kecuali').</li>
+    <li>Menambahkan bentuk kontraposisi $\neg Y \to \neg X$ di samping aturan asli untuk membantu penyambungan rantai.</li>
+    <li>Membedakan kesimpulan yang pasti valid dari tebakan konvers/invers.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rantai deduksi valid mengikuti pola $p_1 \to p_2 \to \dots \to p_k$ sehingga jika $p_1 = \text{B}$ maka $p_k = \text{B}$, atau dengan kontraposisi jika $p_k = \text{S}$ maka $p_1 = \text{S}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Daftarkan semua panah $\to$ yang diketahui, cari variabel yang muncul di kanan satu panah dan di kiri panah lain, lalu sambungkan menjadi satu lintasan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (1) Jika alarm berbunyi, pintu terkunci. (2) Pintu terkunci hanya jika listrik menyala. Hari ini listrik padam. Dari kontraposisi (2), pintu tidak terkunci; dari kontraposisi (1), alarm tidak berbunyi. Latihan: Jika (1) dan (2) benar dan pintu terkunci, apakah alarm pasti berbunyi?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan penyambungan panah intuitif; nama resmi aturan inferensi (<em>modus tollens</em>, silogisme hipotetis) dibahas resmi di Buku 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 5 dan Bab 11 pada narasi kehidupan nyata. (Sumber: Stanford CS103, Mathematical Logic Lecture 05).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti saat melihat dua kalimat tidak bisa langsung disambung, lupa mengecek bentuk kontraposisinya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Merancang soal cerita bersyarat dan kunci pemeriksaannya</h3></summary>
+  <p><strong>Catatan:</strong> Menguji pemahaman puncak dengan menyusun satu soal cerita orisinal lengkap dengan tabel kebenaran dan pembahasan jebakan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menciptakan satu skenario aturan yang bebas ambigu serta menyediakan jawaban benar beserta alasan salahnya opsi pengecoh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memilih konteks yang akrab (koperasi sekolah, tiket museum, aturan pinjam buku, jadwal piket).</li>
+    <li>Menentukan minimal 3 variabel proposisi, 2 implikasi, dan 1 biimplikasi atau negasi implikasi.</li>
+    <li>Menuliskan satu opsi jebakan berbasis konvers dan satu berbasis invers.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal cerita logika yang baik bersifat deterministik: setiap kalimat memiliki tepat satu terjemahan simbolik standar tanpa ketergantungan pada asumsi tersembunyi di luar teks.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun konteks $\to$ tulis variabel $\to$ susun aturan dalam kalimat alami $\to$ rumuskan pertanyaan (validitas/negasi/pelanggaran) $\to$ lampirkan verifikasi tabel atau pemalsuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rancang aturan akses ruang laboratorium dengan variabel: $K$ (membawa kartu), $I$ (ada instruktur), $J$ (memakai jas lab), $A$ (boleh masuk). Latihan: Tulis 3 kalimat aturan menggunakan 'jika', 'hanya jika', dan 'kecuali', lalu uji apakah mahasiswa tanpa jas lab tetap bisa masuk!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada latihan penulis/pembaca mandiri; rubrik penilaian formal kelas berada di luar buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan pembaca sebelum menangani studi kasus penuh di Bab 18. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyisipkan kata sifat kabur ('rajin', 'pantas') yang tidak memiliki kriteria B/S yang tegas.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Menyusun model simbolik p, q, r dan implikasinya</h3></summary>
-<p><strong>Brief:</strong> Bagian ini mengubah klausa dalam cerita menjadi variabel proposisional yang memiliki arti tetap, kemudian menyusun hubungan antarvariabel sesuai struktur syarat. Model yang baik dapat dibaca kembali sebagai kalimat asal tanpa mengubah maknanya.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat mendefinisikan $p$, $q$, dan $r$ secara eksplisit serta membentuk representasi simbolik yang ekuivalen dengan sedikitnya dua aturan dalam cerita.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Tetapkan satu proposisi atomik untuk setiap klausa yang dapat dinilai benar atau salah, misalnya $p$: “Nara menyerahkan formulir lengkap”, $q$: “Nara membayar biaya”, dan $r$: “permohonan Nara diproses”.</li>
-<li>Gunakan konjungsi bila semua syarat harus terpenuhi: “jika formulir lengkap dan biaya dibayar, permohonan diproses” menjadi $(p\land q)\to r$.</li>
-<li>Gunakan disjungsi bila teks menyatakan pilihan yang cukup, tetapi pastikan apakah “atau” bersifat inklusif atau eksklusif dalam konteks sebelum memodelkannya.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Variabel proposisional seperti $p$, $q$, dan $r$ mewakili kalimat deklaratif yang memiliki nilai benar atau salah dalam konteks cerita. Ekspresi seperti $(p\land q)\to r$ menyatakan bahwa gabungan kedua syarat cukup untuk mengharuskan akibat menurut aturan yang dimodelkan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tulis kamus simbol, terjemahkan tiap aturan satu per satu, lalu baca hasilnya kembali dalam bahasa biasa untuk memeriksa arah dan lingkupnya. Jika antesedennya $p\land q$, implikasi salah hanya pada keadaan $p$ dan $q$ benar sementara $r$ salah; bentuk ekuivalennya ialah $\neg(p\land q)\lor r$.</p>
-<h4>Contoh &amp; latihan</h4><p>Misalkan $p$: “peserta hadir”, $q$: “peserta membawa kartu”, dan $r$: “peserta menerima sertifikat”. Aturan “peserta menerima sertifikat jika hadir dan membawa kartu” menjadi $(p\land q)\to r$; latihan: definisikan variabel dan simbolkan “jika suhu melewati batas atau alarm aktif, teknisi memeriksa mesin”.</p>
-<h4>Batas Cakupan</h4><p>Model proposisional memperlakukan setiap klausa sebagai satu unit dan tidak menguraikan objek atau kuantitas; pembuktian serta ketelitian dalam mendefinisikan pernyataan dapat diperdalam melalui <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah hasil pengelompokan teks pada subbab A; model simbolik ini dipakai untuk menguji kombinasi fakta dan aturan pada subbab C.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah memberi arti berbeda kepada simbol yang sama dalam satu model, atau menulis $p\to q$ ketika teks menyatakan bahwa $q$ merupakan syarat bagi $p$.</p>
-</details>
-<details>
-<summary><h3>C. Menguji skenario faktual terhadap seluruh aturan</h3></summary>
-<p><strong>Brief:</strong> Setelah model terbentuk, setiap fakta ditempatkan sebagai nilai proposisi dan diuji terhadap semua aturan yang berlaku. Pengujian menyeluruh diperlukan karena suatu skenario dapat memenuhi satu aturan, tetapi melanggar aturan lain.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat mengevaluasi sekurang-kurangnya tiga aturan bersyarat pada satu skenario dan menunjukkan aturan mana yang benar, salah, atau belum dapat dipastikan dari fakta.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Catat fakta eksplisit sebagai nilai benar atau salah; jangan menyamakan informasi yang tidak disebutkan dengan fakta yang salah.</li>
-<li>Untuk tiap implikasi $A\to B$, periksa apakah anteseden $A$ benar. Jika benar, konsekuen $B$ wajib benar agar aturan terpenuhi.</li>
-<li>Jika anteseden salah, implikasi material dinilai benar secara logis; ini tidak berarti akibat benar-benar terjadi atau aturan memberikan penjelasan faktual tentang akibat tersebut.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Skenario faktual adalah penetapan nilai benar atau salah pada variabel model, misalnya $p=1$, $q=1$, dan $r=0$. Evaluasi dilakukan pada setiap rumus aturan; untuk implikasi, pola salahnya ialah anteseden benar dan konsekuen salah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Susun kolom untuk fakta, setiap anteseden, setiap konsekuen, dan nilai akhir aturan. Untuk $(p\land q)\to r$, hitung $p\land q$ terlebih dahulu, kemudian bandingkan hasilnya dengan $r$; ulangi langkah tersebut untuk seluruh aturan tanpa mengabaikan fakta yang belum diketahui.</p>
-<h4>Contoh &amp; latihan</h4><p>Aturan layanan ialah $(p\land q)\to r$: jika dokumen lengkap ($p$) dan biaya dibayar ($q$), permohonan diproses ($r$). Pada skenario $p=1$, $q=1$, $r=0$, aturan bernilai salah; latihan: evaluasi aturan itu ketika $p=1$, $q=0$, $r=0$, dan jelaskan mengapa nilai aturan tidak membuktikan bahwa permohonan diproses.</p>
-<h4>Batas Cakupan</h4><p>Pengujian ini menganggap nilai fakta telah ditetapkan dan aturan bersifat klasik; semantik formal kondisional dalam logika komputasi dapat dibandingkan secara pengantar melalui <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah model proposisional yang konsisten pada subbab B; hasil evaluasi menjadi dasar untuk membedakan kepatuhan, pelanggaran, dan ketidakcukupan informasi pada subbab D.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyebut akibat benar hanya karena aturan bernilai benar ketika antesedennya salah, padahal nilai benar implikasi tersebut tidak menetapkan nilai konsekuennya.</p>
-</details>
-<details>
-<summary><h3>D. Menarik simpulan kepatuhan dan pelanggaran secara sah</h3></summary>
-<p><strong>Brief:</strong> Bagian ini membatasi simpulan pada hal yang sungguh didukung oleh fakta dan aturan. Pembedaan antara “aturan terpenuhi”, “aturan dilanggar”, dan “fakta belum cukup” mencegah klaim yang lebih kuat daripada model.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menyatakan status satu skenario terhadap seluruh aturan serta membenarkan simpulannya dengan menyebut fakta dan bentuk logis yang relevan.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Nyatakan skenario patuh terhadap kumpulan aturan hanya jika setiap implikasi yang dimodelkan bernilai benar pada penetapan fakta tersebut.</li>
-<li>Nyatakan pelanggaran aturan $A\to B$ apabila bukti menunjukkan $A$ benar dan $B$ salah; kutip kedua nilai itu sebagai alasan, bukan hanya menyebut akibat tidak terjadi.</li>
-<li>Jika nilai anteseden atau konsekuen belum diketahui, jangan memaksakan putusan. Bedakan “tidak diketahui” dari “salah” dan sebutkan informasi tambahan yang diperlukan.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Simpulan sah ialah simpulan yang mengikuti dari premis menurut aturan inferensi yang berlaku, bukan sekadar simpulan yang terdengar masuk akal. Kontraposisi $P\to Q$ adalah $\neg Q\to\neg P$ dan ekuivalen secara klasik, sedangkan konvers $Q\to P$ tidak ekuivalen.</p>
-<h4>Rumus &amp; prosedur</h4><p>Daftarkan fakta dan aturan, uji setiap implikasi, lalu tulis status beserta alasan dalam pola “aturan ke-$i$ terpenuhi/dilanggar/belum dapat ditentukan karena …”. Jika hendak menyimpulkan fakta baru, tunjukkan premis dan inferensi yang mengizinkannya; misalnya $P\to Q$ bersama $P$ mengizinkan $Q$.</p>
-<h4>Contoh &amp; latihan</h4><p>Aturan menyatakan, “Jika peserta lulus ujian, peserta menerima sertifikat.” Fakta bahwa seseorang menerima sertifikat saja tidak cukup untuk menyimpulkan ia lulus; latihan: dari aturan yang sama, tentukan simpulan yang sah jika diketahui peserta tidak menerima sertifikat, dengan asumsi implikasi klasik berlaku.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menilai konsekuensi logis dalam model, bukan menetapkan sanksi, niat, sebab, atau putusan hukum; pembahasan pembuktian formal lebih luas tersedia pada Velleman (2019).</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah hasil evaluasi aturan pada subbab C; setelah simpulan diuji, subbab E meninjau keterbatasan yang mungkin membuat simpulan model tidak memadai bagi cerita nyata.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah mengafirmasi konsekuen, yaitu menyimpulkan $P$ dari $P\to Q$ dan $Q$, tanpa premis yang menjamin arah balik.</p>
-</details>
-<details>
-<summary><h3>E. Refleksi batas model proposisional pada soal cerita nyata</h3></summary>
-<p><strong>Brief:</strong> Soal cerita sering memuat ketidakpastian, konteks, perubahan waktu, dan makna kewajiban yang tidak tertangkap oleh nilai benar-salah sederhana. Refleksi ini membantu pembaca menggunakan model sebagai alat analisis terbatas, bukan sebagai pengganti seluruh penafsiran bahasa.</p>
-<h4>Tujuan</h4><p>Peserta didik dapat menyebutkan sedikitnya dua batas model proposisional dan menjelaskan bagaimana batas tersebut memengaruhi simpulan pada satu cerita bersyarat.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kalimat yang sama dapat ditafsirkan berbeda menurut konteks, terutama kata “jika”, “kecuali”, “hanya jika”, dan “kecuali apabila”; penetapan simbol harus menyatakan tafsir yang dipakai.</li>
-<li>Implikasi material tidak merepresentasikan dengan sendirinya sebab-akibat, kebiasaan, relevansi, kemungkinan, atau hubungan waktu antara syarat dan akibat.</li>
-<li>Model proposisional tidak mengungkap struktur subjek dan objek di dalam satu klausa. Pernyataan “setiap siswa yang hadir membawa kartu” memerlukan cakupan kuantor jika hendak dianalisis secara rinci.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Batas model adalah aspek makna atau informasi cerita yang tidak direpresentasikan oleh variabel dan konektif yang dipilih. Jika klausa $p$ menggabungkan beberapa kondisi atau berubah menurut waktu, simbol tunggal dapat menyembunyikan perbedaan yang diperlukan bagi simpulan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Setelah evaluasi, tanyakan apakah arti setiap proposisi stabil, apakah ada konteks atau waktu yang terlewat, dan apakah pembacaan material cocok dengan tujuan cerita. Bila tidak, nyatakan asumsi secara terbuka atau pilih kerangka yang lebih sesuai; jangan mengubah tabel kebenaran untuk menutupi ketidakjelasan bahasa.</p>
-<h4>Contoh &amp; latihan</h4><p>Kalimat “Jika jalan basah, hujan turun” mungkin dimaksudkan sebagai dugaan sebab, tetapi jalan dapat basah karena penyiraman; implikasi proposisional saja tidak menerangkan penyebabnya. Latihan: sebutkan dua informasi konteks yang perlu ditambahkan agar aturan parkir “jika izin aktif, kendaraan boleh masuk” dapat dinilai dalam kasus izin kedaluwarsa atau sistem gerbang gagal.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini hanya mengenali keterbatasan dan tidak mengembangkan logika modal, temporal, deontik, atau semantik kondisional; pengantar perdebatan kondisional indikatif dapat dibaca pada Edgington (2020), sedangkan kerangka logika komputasi dibahas oleh Huth dan Ryan (2004).</p>
-<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan mengevaluasi dan membatasi simpulan pada subbab A–D; pemahaman batas ini menyiapkan pembaca untuk mempelajari logika predikat atau logika modal pada materi lanjutan.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah memperlakukan implikasi material sebagai penjelasan kausal atau janji bahwa akibat akan terjadi setiap kali syarat tampak terpenuhi dalam kehidupan nyata.</p>
-</details>
-</details>
+
 <details>
 <summary><h2>Bab 18: Kajian kasus jaminan produk</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih pembacaan dan pemodelan logis atas klausul garansi tertulis melalui contoh hipotetis; pembahasan tidak menentukan hak hukum konsumen. Fokusnya ialah membedakan syarat, pengecualian, dan kesimpulan yang benar-benar didukung oleh informasi yang tersedia.</p>
-<details>
-<summary><h3>A. Membaca klausul syarat dan pengecualian garansi tertulis</h3></summary>
-<p><strong>Brief:</strong> Pembaca memecah klausul garansi menjadi unsur yang dapat diperiksa, bukan langsung menyimpulkan bahwa setiap kerusakan ditanggung atau ditolak. Perhatikan siapa yang berjanji, produk yang dicakup, jangka waktu, jenis kerusakan, bukti yang diminta, dan pengecualian yang dinyatakan secara eksplisit.</p>
-<h4>Tujuan</h4><p>Setelah subbab ini, pembaca dapat menandai sekurang-kurangnya empat unsur klausul garansi dan membedakan syarat cakupan dari pengecualian.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Identifikasi subjek garansi, misalnya produsen atau penjual, serta objek dan masa berlakunya.</li>
-<li>Pisahkan kondisi yang harus dipenuhi untuk memperoleh layanan dari keadaan yang secara eksplisit dikecualikan.</li>
-<li>Catat istilah yang belum terukur, seperti “pemakaian wajar”, dan jangan menafsirkannya sebagai fakta yang sudah terbukti.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Klausul adalah pernyataan atau rangkaian pernyataan yang menetapkan cakupan, syarat, dan pengecualian jaminan. Misalkan $W$ berarti “produk masih dalam masa garansi”, $D$ berarti “kerusakan termasuk jenis yang ditanggung”, dan $E$ berarti “kerusakan timbul dari sebab yang dikecualikan”.</p>
-<h4>Rumus &amp; prosedur</h4><p>Baca teks dari awal hingga akhir, lalu susun daftar fakta, syarat, dan pengecualian secara terpisah. Bentuk awal cakupan dapat ditulis $W \land D \land \neg E$; bentuk ini hanya model sementara dan harus disesuaikan dengan kata-kata klausul, bukan dianggap sebagai aturan hukum universal.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: kartu garansi menyatakan kerusakan komponen ditanggung selama 12 bulan, kecuali kerusakan akibat cairan. Tandai masa, jenis kerusakan, dan pengecualian; latihan: dari klausul pilihan dalam bahan ajar, temukan satu syarat yang dapat dibuktikan dan satu istilah yang masih memerlukan penjelasan.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini tidak menafsirkan keberlakuan hukum suatu klausul; pembahasan penalaran kondisional dapat dibandingkan dengan <a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">Rosen (2019)</a>.</p>
-<h4>Keterkaitan</h4><p>Pemecahan klausul menjadi fakta dan syarat menjadi prasyarat untuk pemodelan proposisional pada subbab B dan pengujian kasus pada subbab C.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap penyebutan satu syarat sebagai bukti bahwa semua syarat lain telah terpenuhi.</p>
+<p><strong>Catatan:</strong> Bab penutup ini mengintegrasikan seluruh materi Buku 04—implikasi, tabel kebenaran, anteseden salah, konvers/invers/kontraposisi, biimplikasi, syarat perlu dan cukup, serta negasi implikasi—ke dalam satu kajian kasus utuh: membaca, membedah, dan mengaudit klaim jaminan (garansi) produk elektronik dan jasa pengiriman.</p>
+  <details>
+  <summary><h3>A. Membedah klausul garansi menjadi proposisi atomik</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah teks jaminan produk yang padat menjadi daftar variabel B/S yang bersih dan terukur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan fakta klausa garansi menjadi variabel proposisi atomik sebelum menyusun rumus logika.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengidentifikasi kondisi kejadian kerusakan, syarat bukti pembelian, batas waktu garansi, dan tindakan ganti rugi.</li>
+    <li>Menyingkirkan kalimat promosi yang tidak memiliki konsekuensi logis.</li>
+    <li>Menetapkan kode huruf jelas seperti $P$ (kerusakan pabrik), $B$ (ada nota asli), $W$ (dalam 12 bulan), $G$ (berhak ganti baru).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proposisi atomik dalam klausul hukum/garansi adalah pernyataan faktual yang dapat diverifikasi bernilai B atau S pada satu klaim pelanggan tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca klausul satu kalimat per satu; tandai setiap kata kerja syarat dengan warna/nomor lalu susun glosarium variabel sebelum membuat rumus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klausul 'Jika barang mengalami cacat produksi dalam 12 bulan sejak pembelian dan pelanggan menunjukkan nota asli, maka toko mengganti unit baru' dipecah menjadi $(P \land W \land B) \to G$. Latihan: Pecah kalimat 'Garansi hangus jika segel rusak atau unit terkena cairan' menjadi variabel atomik!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ini adalah latihan pemodelan logika proposisional, bukan nasihat hukum konsumen atau tafsir undang-undang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan keterampilan Bab 13 dan Bab 17 pada dokumen kehidupan nyata. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan dua kondisi berbeda (misal 'cacat pabrik' dan 'jatuh') ke dalam satu variabel sehingga status klaim menjadi kabur.</p>
+  </details>
+  <details>
+  <summary><h3>B. Memetakan syarat perlu, syarat cukup, dan klausa 'hanya jika' pada garansi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan apakah memiliki nota adalah syarat perlu, cukup, atau biimplikasi untuk klaim garansi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai apakah klausa garansi menjanjikan penggantian otomatis atau sekadar memasang prasyarat minimum.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membedakan '$G$ hanya jika $B$' ($G \to B$, nota wajib tetapi belum menjamin ganti) dari 'Jika $B$ maka $G$' ($B \to G$).</li>
+    <li>Mendeteksi kapan produsen menggunakan biimplikasi '$G$ jika dan hanya jika $(P \land W \land B)$'.</li>
+    <li>Menjelaskan dampak praktis kedua perbedaan tersebut bagi hak pelanggan dan kewajiban toko.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Klausul 'garansi berlaku jika dan hanya jika syarat terpenuhi' menutup seluruh celah interpretasi (pelanggan di luar syarat pasti ditolak), sedangkan 'garansi berlaku jika syarat terpenuhi' hanya menjamin satu arah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa kalimat dengan uji dua arah: (1) Jika syarat terpenuhi, apakah unit pasti diganti? (2) Jika unit diganti, apakah syarat pasti terpenuhi?</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Toko menulis 'Klaim diterima hanya jika kotak asli masih lengkap.' Pelanggan dengan kotak lengkap tetap bisa ditolak jika kerusakan akibat kelalaian sendiri karena kotak hanya syarat perlu ($G \to K$), bukan syarat cukup. Latihan: Tulis ulang klausa tersebut agar kotak lengkap bersifat syarat perlu tetapi tidak cukup!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas hukum perdata maupun regulasi garansi negara tertentu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 6, Bab 7, dan Bab 8 secara menyeluruh. (Sumber: Stanford CS103, Mathematical Logic Lecture 05).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap syarat tertulis pada kartu garansi otomatis menjadi jaminan penggantian unit begitu syarat itu dipenuhi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kapan sebuah janji garansi terbukti dilanggar (negasi implikasi)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan $\neg(A \to B) \equiv A \land \neg B$ untuk mengaudit skenario sengketa klaim.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan tepat kondisi fakta yang membuktikan toko mengingkari janji garansi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Membuktikan bahwa jika produk tidak rusak ($A = \text{S}$), janji garansi tetap tidak dilanggar (anteseden salah).</li>
+    <li>Membuktikan bahwa satu-satunya bukti wanprestasi logis adalah saat seluruh syarat klaim terpenuhi ($A = \text{B}$) namun toko menolak mengganti ($B = \text{S}$).</li>
+    <li>Menghindari tuntutan keliru yang hanya berbasis konvers atau invers klausa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Janji garansi $S \to G$ dilanggar secara logis jika dan hanya jika $\neg(S \to G) \equiv S \land \neg G$ bernilai B.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk mengaudit sengketa: periksa nilai kebenaran tiap variabel syarat $S$; jika semua benar lalu $G$ salah, janji terbukti dilanggar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Produk cacat pabrik ($P=\text{B}$), masih bulan ke-6 ($W=\text{B}$), ada nota asli ($B=\text{B}$), tetapi toko menolak mengganti ($G=\text{S}$). Maka $(P \land W \land B) \land \neg G = \text{B}$, janji resmi dilanggar! Latihan: Jika nota hilang ($B=\text{S}$) dan toko menolak mengganti ($G=\text{S}$), apakah janji $(P \land W \land B) \to G$ dilanggar?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penilaian bersifat logis berdasarkan teks klausa, bukan putusan sengketa hukum formal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan kembali Bab 3 (*Anteseden salah*) dan Bab 10 (*Negasi implikasi*). (Sumber: Lumen Learning, DeMorgan's Laws; Rosen, Ch. 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai toko melanggar janji ketika syarat belum lengkap, atau menilai janji 'salah' karena selama ini belum ada produk yang rusak.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kontraposisi dalam prosedur penolakan klaim yang adil</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun panduan ringkas agar petugas layanan hanya menarik kesimpulan penolakan yang sah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah klausa garansi menjadi kalimat kontraposisi untuk memeriksa alasan penolakan klaim secara cepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengubah $(P \land W \land B) \to G$ menjadi $\neg G \to \neg(P \land W \land B) \equiv \neg G \to (\neg P \lor \neg W \lor \neg B)$.</li>
+    <li>Menjelaskan makna praktis: bila klaim sah ditolak ($\neg G$), maka minimal salah satu syarat wajib tidak terpenuhi.</li>
+    <li>Mendeteksi kesalahan penolakan berbasis invers yang keliru.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontraposisi dari implikasi bersyarat majemuk $(S_1 \land S_2 \land S_3) \to G$ adalah $\neg G \to (\neg S_1 \lor \neg S_2 \lor \neg S_3)$ berkat hukum De Morgan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: (1) balik arah panah, (2) negasikan kedua sisi, (3) pecah negasi konjungsi menjadi disjungsi negasi agar alasan penolakan spesifik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika sebuah unit memang tidak berhak diganti menurut klausul $(P \land W \land B) \to G$, maka pasti bukan cacat pabrik, atau sudah lewat 12 bulan, atau tidak ada nota asli. Latihan: Tuliskan kontraposisi dari 'Jika pengiriman terlambat dan alamat valid, maka ongkos kirim dikembalikan'!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada hukum De Morgan dan kontraposisi tingkat proposisional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 5 (*Ekuivalensi kontraposisi*) dengan hukum De Morgan dari Buku 03. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.3).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah $\neg(P \land W \land B)$ menjadi $\neg P \land \neg W \land \neg B$ (seolah semua syarat sekaligus harus gagal).</p>
+  </details>
+  <details>
+  <summary><h3>E. Jebakan pemasaran: konvers, invers, dan janji kabur</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bahasa promosi seperti 'Gratis ongkir!' atau 'Garansi 100% uang kembali' agar pembaca kritis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali klaim bersyarat tersembunyi, kalimat ambigu, serta perbedaan antara janji satu arah dan dua arah pada iklan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengidentifikasi 'syarat dan ketentuan berlaku' yang mengubah klaim umum menjadi implikasi dengan banyak syarat konjungsi.</li>
+    <li>Menemukan jebakan asumsi invers pada slogan 'Daftar member untuk harga spesial'.</li>
+    <li>Menyarankan perumusan ulang klaim agar transparan dan bernilai kebenaran tegas.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Slogan bersyarat yang tidak menyebutkan syarat eksplisit bersifat eliptis; sebelum dievaluasi sebagai $p \to q$, seluruh syarat tersembunyi harus ditambahkan ke anteseden $p$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tanyakan tiga hal pada setiap janji iklan: (1) apa tepatnya anteseden $p$? (2) apa tepatnya konsekuen $q$? (3) apakah ini implikasi ($\to$) atau biimplikasi ($\leftrightarrow$)?</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Slogan 'Beli hari ini, dapat voucer Rp50.000' tidak merinci apakah berlaku untuk semua nominal transaksi; begitu dibuka catatan kecilnya ternyata $p$ memuat 'belanja minimal Rp500.000'. Latihan: Cari satu kalimat janji jaminan atau promo sehari-hari dan ubah menjadi notasi $p \to q$ yang jujur!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada literasi logika; tidak membahas regulasi periklanan nasional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan Bab 12, Bab 15, dan Bab 17 sebagai bekal berpikir kritis konsumen. (Sumber: Stanford Encyclopedia of Philosophy, <em>Propositional Logic</em>).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima kalimat promosi sepotong sebagai biimplikasi penuh tanpa memeriksa klausa syarat di baliknya.</p>
+  </details>
+  <details>
+  <summary><h3>F. Daftar periksa penutup Buku 04 dan jembatan ke Buku 05</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh penguasaan implikasi dan biimplikasi sebelum melangkah ke ekuivalensi dan tabel kebenaran lanjutan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melakukan audit mandiri atas 18 bab Buku 04 dan memetakan kesiapan menuju buku berikutnya dalam rumpun 01.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar periksa: memahami arah $p \to q$, baris tunggal S pada $(B, S)$, serta prinsip anteseden salah.</li>
+    <li>Daftar periksa: membedakan konvers, invers, kontraposisi; menguasai biimplikasi $p \leftrightarrow q$, syarat perlu vs. cukup, dan negasi $p \land \neg q$.</li>
+    <li>Gambaran jembatan menuju Buku 05 (ekuivalensi logis lanjutan / penyederhanaan ekspresi) dan Buku 12 (aturan inferensi).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguasaan Buku 04 dinyatakan tuntas bila pembaca dapat membedakan nilai kebenaran seluruh variasi $(p \to q, q \to p, \neg p \to \neg q, \neg q \to \neg p, p \leftrightarrow q, \neg(p \to q))$ tanpa tertukar pada 4 baris standar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan uji diagnostik singkat 4 pertanyaan (satu translasi 'hanya jika', satu kontraposisi, satu negasi implikasi, satu evaluasi anteseden salah); jika ada salah, kembali ke bab rujukannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rangkuman mini kasus garansi akhir: satu paragraf 3 aturan diuji dengan 2 profil pelanggan berbeda. Latihan: Tulis dalam satu lembar catatan pribadi perbandingan rumus $p \to q$, $\neg p \lor q$, $\neg q \to \neg p$, $p \leftrightarrow q$, dan $\neg(p \to q)$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Rumpun 01 bagian implikasi & biimplikasi; tidak mendahului materi aturan inferensi (Buku 12) atau katalog sesat pikir (Buku 31).</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup resmi Buku 04; merujuk kembali Bab 1–17 serta membuka jalan ke buku berikutnya pada rumpun Logika Proposisional. (Sumber: Rosen, <em>Discrete Mathematics and Its Applications</em>, 8th ed., Ch. 1.1–1.4).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat ke pembuktian formal di buku berikutnya saat masih ragu menentukan arah panah pada kalimat 'hanya jika' atau bentuk negasi implikasi.</p>
+  </details>
 </details>
-<details>
-<summary><h3>B. Merumuskan klaim garansi sebagai implikasi dan biimplikasi</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menerjemahkan kalimat garansi ke bentuk simbolik dengan menjaga arah hubungan antarkondisi. Simbol membantu menguji kesimpulan, tetapi tidak menggantikan pemeriksaan makna bahasa dan konteks klausul.</p>
-<h4>Tujuan</h4><p>Pembaca dapat mengubah satu klausul bersyarat menjadi implikasi dan menjelaskan mengapa implikasi itu tidak otomatis setara dengan biimplikasi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Bedakan anteseden, yaitu syarat pada bagian “jika”, dari konsekuen pada bagian “maka”.</li>
-<li>Maknai implikasi $p \to q$ sebagai “jika $p$, maka $q$”; implikasi hanya salah ketika $p$ benar dan $q$ salah.</li>
-<li>Gunakan biimplikasi $p \leftrightarrow q$ hanya apabila kedua arah hubungan memang dinyatakan atau dapat dibenarkan.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Misalkan $p$ berarti “semua syarat klaim yang tercantum terpenuhi” dan $q$ berarti “klaim memenuhi kriteria garansi menurut klausul yang dimodelkan”. Implikasi $p \to q$ menyatakan kecukupan $p$ bagi $q$, sedangkan $p \leftrightarrow q$ setara dengan $(p \to q) \land (q \to p)$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan makna setiap proposisi, pertahankan urutan “jika ... maka ...”, kemudian uji arah balik secara terpisah. Contohnya, kalimat “jika syarat terpenuhi, klaim diproses” memberi $p \to q$, tetapi belum menyatakan $q \to p$ ataupun bahwa pemrosesan pasti berakhir dengan penggantian produk.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: “Jika formulir dan bukti pembelian lengkap, pemeriksaan klaim dapat dimulai” dimodelkan $p \to q$. Latihan: tuliskan proposisi untuk “klaim disetujui hanya jika produk masih dalam masa garansi”, lalu jelaskan arah implikasinya.</p>
-<h4>Batas Cakupan</h4><p>Model ini menyederhanakan bahasa alami dan tidak membahas semua tafsir kondisional; rujukan pengantar logika dapat dilihat pada <a href="https://users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Keterkaitan</h4><p>Subbab A menyediakan unsur klausul yang akan menjadi proposisi, sedangkan subbab C memakai tabel kebenaran dan fakta kasus untuk menguji modelnya.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah membalik $p \to q$ menjadi $q \to p$ tanpa dasar, seolah-olah syarat yang cukup pasti juga merupakan syarat yang perlu.</p>
-</details>
-<details>
-<summary><h3>C. Menguji empat skenario klaim konsumen (termasuk anteseden salah)</h3></summary>
-<p><strong>Brief:</strong> Empat skenario berikut menguji konsistensi penalaran menggunakan satu model yang sama. Untuk tujuan latihan, tetapkan $p$ sebagai “syarat garansi terpenuhi” dan $q$ sebagai “klaim disetujui menurut aturan hipotetis”; klausa utama ialah $p \to q$.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menilai empat kombinasi nilai kebenaran $p$ dan $q$ serta mengenali bahwa anteseden salah tidak membuktikan konsekuen benar.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Kasus 1: $p$ benar dan $q$ benar; implikasi konsisten dengan hasil ini.</li>
-<li>Kasus 2: $p$ benar dan $q$ salah; implikasi dilanggar dalam model, sehingga perlu diperiksa apakah ada syarat terlewat atau keputusan bertentangan dengan aturan.</li>
-<li>Kasus 3: $p$ salah dan $q$ benar; implikasi tetap benar secara material, tetapi kasus ini tidak membuktikan bahwa syarat tidak diperlukan.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Anteseden adalah proposisi di sebelah kiri tanda panah pada $p \to q$, sedangkan konsekuen berada di sebelah kanan. Dalam tabel kebenaran implikasi material, hanya kombinasi $p$ benar dan $q$ salah yang menghasilkan nilai salah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Catat bukti untuk $p$ dan hasil keputusan untuk $q$, lalu cocokkan dengan empat baris tabel kebenaran. Jangan menyimpulkan $q$ hanya dari $\neg p$, dan jangan menyimpulkan $\neg p$ hanya dari $\neg q$ tanpa bentuk argumen serta premis tambahan yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: produk masih dalam masa garansi, kerusakan tercakup, dan tidak ditemukan pengecualian; jika klaim tetap ditolak, kasusnya menyerupai $p$ benar, $q$ salah dan alasan penolakan perlu ditelaah. Latihan: buat satu kasus $p$ salah, $q$ benar, lalu jelaskan mengapa nilai implikasinya tidak membuktikan bahwa syarat $p$ tidak relevan.</p>
-<h4>Batas Cakupan</h4><p>Empat baris ini menguji logika proposisional dasar, bukan menilai bukti faktual atau menentukan keputusan hukum; pembahasan kondisional bahasa alami dapat dibandingkan dengan <a href="https://plato.stanford.edu/entries/conditionals/">Edgington (2020)</a>.</p>
-<h4>Keterkaitan</h4><p>Subbab B menetapkan simbol dan arah implikasi, sementara subbab D menggunakan hasil pengujian untuk merumuskan keputusan yang beralasan.</p>
-<h4>Kesalahan umum</h4><p>Jangan menyatakan bahwa implikasi salah pada semua kasus dengan anteseden salah; kekeliruan itu bertentangan dengan tabel kebenaran material yang digunakan di sini.</p>
-</details>
-<details>
-<summary><h3>D. Menyusun keputusan klaim yang sah secara logis</h3></summary>
-<p><strong>Brief:</strong> Keputusan yang sah secara logis menghubungkan klausul, fakta yang didukung bukti, dan kesimpulan tanpa melompati langkah. Bedakan keputusan pemeriksaan administratif, seperti meminta dokumen tambahan, dari kesimpulan substantif tentang cakupan garansi.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menyusun argumen klaim dengan premis yang dinyatakan, bukti yang relevan, dan kesimpulan yang mengikuti bentuk inferensi valid.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Nyatakan premis aturan secara akurat, misalnya $p \to q$, dan nyatakan fakta kasus secara terpisah.</li>
-<li>Gunakan modus ponens: dari $p \to q$ dan $p$, simpulkan $q$; periksa bahwa fakta $p$ benar-benar didukung bukti.</li>
-<li>Untuk menolak melalui modus tollens, diperlukan $p \to q$ dan $\neg q$ agar dapat disimpulkan $\neg p$; kesimpulan ini bergantung pada ketepatan aturan dan makna proposisi.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Argumen valid adalah argumen yang tidak mungkin memiliki semua premis benar sekaligus kesimpulan salah. Bentuk modus ponens ialah $p \to q,\ p \therefore q$, sedangkan modus tollens ialah $p \to q,\ \neg q \therefore \neg p$.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tulis aturan, bukti untuk setiap fakta, dan kesimpulan dalam tiga bagian; tandai fakta yang belum diketahui sebagai belum terverifikasi, bukan sebagai salah. Jika klausul memuat pengecualian, modelkan syarat lengkapnya sebelum menarik kesimpulan, misalnya $(W \land D \land \neg E) \to q$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: aturan menyatakan bahwa klaim dengan bukti pembelian dan kerusakan tercakup dapat diterima untuk pemeriksaan; dokumen lengkap dan jenis kerusakan terkonfirmasi mendukung langkah pemeriksaan, tetapi belum membuktikan bahwa semua prosedur lain telah selesai. Latihan: tulis premis dan kesimpulan untuk kasus ketika aturan berlaku, tetapi satu syarat belum terverifikasi; tentukan apakah keputusan yang tepat adalah menerima, menolak, atau meminta verifikasi lanjutan.</p>
-<h4>Batas Cakupan</h4><p>Subbab ini menilai validitas bentuk argumen, bukan kebenaran faktual premis atau kewenangan pengambil keputusan; bentuk pembuktian dan inferensi dibahas dalam <a href="http://staff.ustc.edu.cn/~huangwc/book/LogicInCS.pdf">Huth dan Ryan (2004)</a>.</p>
-<h4>Keterkaitan</h4><p>Pengujian skenario pada subbab C menghasilkan bahan evaluasi, sedangkan subbab E merangkum pemeriksaan bahasa dan konsistensi sebelum keputusan disampaikan.</p>
-<h4>Kesalahan umum</h4><p>Kekeliruan afirmasi konsekuen terjadi saat $p \to q$ dan $q$ dipakai untuk menyimpulkan $p$ tanpa premis tambahan.</p>
-</details>
-<details>
-<summary><h3>E. Ringkasan audit klausul garansi agar bebas ambiguitas</h3></summary>
-<p><strong>Brief:</strong> Audit ringkas memastikan istilah dan arah syarat dalam klausul cukup jelas untuk dimodelkan dan diuji. “Bebas ambiguitas” di sini berarti sasaran penyuntingan bahasa, bukan jaminan bahwa setiap sengketa atau tafsir telah tertutup.</p>
-<h4>Tujuan</h4><p>Pembaca dapat menerapkan daftar periksa sedikitnya lima unsur untuk menemukan bagian klausul yang perlu diperjelas atau dikonfirmasi.</p>
-<h4>Poin bahasan</h4>
-<ul>
-<li>Pastikan produk, pihak yang memberi garansi, tanggal mulai, lama perlindungan, dan cara menghitung masa berlaku disebut jelas.</li>
-<li>Tentukan jenis kerusakan yang dicakup, bukti yang diminta, saluran pengajuan, dan tahapan penanganan klaim.</li>
-<li>Uraikan pengecualian dengan istilah yang dapat diperiksa; hindari kata umum tanpa definisi atau contoh batas penerapannya.</li>
-</ul>
-<h4>Definisi &amp; notasi</h4><p>Audit klausul adalah pemeriksaan sistematis terhadap kejelasan proposisi, hubungan syarat, dan batas cakupan. Untuk daftar periksa, gunakan $W$ (masa berlaku), $D$ (jenis kerusakan tercakup), $E$ (pengecualian berlaku), dan $B$ (bukti lengkap), lalu pastikan tiap simbol mempunyai arti yang tidak tumpang tindih.</p>
-<h4>Rumus &amp; prosedur</h4><p>Baca kembali setiap “jika”, “hanya jika”, “kecuali”, dan “dan/atau”; tulis proposisi serta arah implikasinya, kemudian uji dengan satu contoh yang memenuhi syarat dan satu yang terkena pengecualian. Jika dua pembaca dapat memberi nilai berbeda pada fakta yang sama karena istilah tidak terukur, tandai klausul untuk klarifikasi, bukan memilih tafsir tanpa dasar.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: ganti frasa “kerusakan akibat penggunaan tidak semestinya” dengan kriteria yang lebih terukur dan prosedur pemeriksaannya, jika memang sesuai kebijakan penerbit garansi. Latihan: audit satu klausul pendek dan laporkan lima unsur yang jelas, satu istilah ambigu, serta pertanyaan klarifikasi yang netral.</p>
-<h4>Batas Cakupan</h4><p>Daftar periksa ini merupakan alat belajar logika dan penyuntingan, bukan pendapat hukum atau pengganti pemeriksaan oleh pihak yang berwenang; prinsip pemodelan dan evaluasi argumen dapat ditinjau kembali pada Rosen (2019) dan <a href="users.metu.edu.tr/serge/courses/111-2011/textbook-math111.pdf">Velleman (2019)</a>.</p>
-<h4>Keterkaitan</h4><p>Subbab ini merangkum pembacaan klausul, pemodelan kondisional, pengujian empat skenario, dan penyusunan keputusan agar dapat diterapkan sebagai satu alur audit.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan yang harus dihindari ialah menganggap kata “hanya jika” setara dengan “jika dan hanya jika”, padahal yang pertama menyatakan satu arah implikasi.</p>
-</details>
-</details>
+
