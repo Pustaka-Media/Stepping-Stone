@@ -783,7 +783,7 @@
   <h4>Poin bahasan</h4><p>Dokumentasikan alasan teknis pemilihan kekakuan, massa, serta perubahan desain yang menjauhkan sistem dari resonansi.</p>
   <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah pemilihan konfigurasi yang memenuhi batas operasi dan dapat diverifikasi secara teknis.</p>
   <h4>Rumus &amp; prosedur</h4><p>ωₙ = √(k_eq/m_eq); faktor pemisahan frekuensi dapat dinilai sebagai ωₙ/ω_exc.</p>
-  <h4>Contoh &amp; latihan</h4><p>Konveyor 42 kg dengan k_eq = 110.000 N/m memberi ωₙ = √(110.000/42) ≈ 51,19 rad/s atau 8,15 Hz; terhadap eksitasi 6 Hz, rasio frekuensi 1,36. Latihan: nilai perubahan rasio bila putaran naik 10 persen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Konveyor 42 kg dengan k_eq = 110.000 N/m memberi ωₙ = √(110.000/42) ≈ 51,18 rad/s atau 8,15 Hz; terhadap eksitasi 6 Hz, rasio frekuensi 1,36. Latihan: nilai perubahan rasio bila putaran naik 10 persen.</p>
   <h4>Batas Cakupan</h4><p>Keputusan dari pendekatan pengantar perlu ditinjau ulang bila konfigurasi, beban muatan, atau putaran operasi berubah.</p>
   <h4>Keterkaitan</h4><p>Keputusan desain menggabungkan estimasi Dunkerley, bentuk Rayleigh, batas komponen, dan kebutuhan pemeliharaan.</p>
   <h4>Kesalahan umum</h4><p>Jangan memilih komponen hanya karena frekuensi hitung meningkat tanpa memeriksa beban dan kekuatan dudukan.</p>
@@ -1214,7 +1214,7 @@
   <h4>Poin bahasan</h4><p>Tentukan r = ω/ωₙ, ambil faktor amplifikasi pada kurva sesuai redaman, lalu cocokkan dengan batas perpindahan proyek.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio frekuensi r membandingkan frekuensi eksitasi terhadap frekuensi alami mode yang sedang diperiksa.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk gaya harmonik satu derajat kebebasan, faktor amplifikasi adalah 1/√((1 − r²)² + (2ζr)²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika ωₙ = 100 rad/s dan motor berputar 1.200 rpm, ω = 125,7 rad/s serta r = 1,257; pada ζ = 0,05 faktor amplifikasi ≈ 1,65. Latihan: baca nilai untuk ζ = 0,10.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika ωₙ = 100 rad/s dan motor berputar 1.200 rpm, ω = 125,7 rad/s serta r = 1,257; pada ζ = 0,05 faktor amplifikasi ≈ 1,685. Latihan: baca nilai untuk ζ = 0,10.</p>
   <h4>Batas Cakupan</h4><p>Kurva satu derajat kebebasan hanya pendekatan bagi mode dominan dan tidak menggantikan respons lengkap sistem MDOF.</p>
   <h4>Keterkaitan</h4><p>Pembacaan kurva menghubungkan hasil frekuensi modal dengan evaluasi amplitudo dan kriteria aman.</p>
   <h4>Kesalahan umum</h4><p>Membaca kurva pada r dalam Hz atau mengabaikan nilai redaman menghasilkan faktor amplifikasi yang salah.</p>
@@ -1692,7 +1692,7 @@
   <h4>Poin bahasan</h4><p>Untuk dua massa terkopel, bandingkan akar determinan dengan frekuensi hasil substitusi ke persamaan gerak.</p>
   <h4>Definisi &amp; notasi</h4><p>Derajat kebebasan adalah koordinat independen minimum yang diperlukan untuk menyatakan konfigurasi dinamis mesin.</p>
   <h4>Rumus &amp; prosedur</h4><p>det(K − ω²M) = 0; untuk M = 2I dan K = [[300, −100], [−100, 300]], ω₁² = 100 dan ω₂² = 200.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin dua massa, M = 2I kg dan K berdiagonal 300 N/m serta kopling −100 N/m menghasilkan ω₁ = 10 rad/s dan ω₂ = 14,14 rad/s; substitusi memberi determinan nol. Latihan: ulangi untuk K berd diagonal 500 N/m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin dua massa, M = 2I kg dan K berdiagonal 300 N/m serta kopling −100 N/m menghasilkan ω₁ = 10 rad/s dan ω₂ = 14,14 rad/s; substitusi memberi determinan nol. Latihan: ulangi untuk K berdiagonal 500 N/m.</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan manual praktis untuk dua atau tiga koordinat, tetapi cepat rawan salah saat ekspansi determinan makin panjang.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan silang ini menjadi dasar memilih jumlah koordinat yang tetap dapat diverifikasi tanpa perangkat lunak.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan akar ω² dengan frekuensi ω atau mengabaikan satuan rad/s.</p>
