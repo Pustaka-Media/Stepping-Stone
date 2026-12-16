@@ -627,3 +627,99 @@ ___
 </details>
 
 </details>
+
+___
+
+<details>
+<summary><h2>8. MEMBACA NASKAH YANG TERPOTONG (PEMECAHAN MASALAH)</h2></summary>
+
+<details>
+<summary><strong>A. Gejala</strong></summary>
+
+- `get_document_text` dan `get_document` (connector Google Docs) mengembalikan hasil yang terpotong di tengah, dengan penanda `...[middle of result omitted]...`. Ini terjadi pada naskah satu buku yang panjangnya sekitar 500 KB karakter.
+- Bagian tengah naskah tidak bisa dibaca dengan alat itu. Memanggil ulang dengan argumen yang sama menghasilkan hasil yang sama.
+- Alat itu tidak menyediakan paginasi atau rentang untuk membaca satu bab saja.
+- Akibatnya, Auditor atau Eksekutor tidak bisa memeriksa seluruh naskah dalam satu panggilan.
+
+Masalah ini adalah keterbatasan teknis pembacaan. Ini BUKAN aturan ronde. Satu ronde tetap berisi dua bab dengan satu audit (Bagian 5.B, Aturan ronde).
+
+</details>
+
+<details>
+<summary><strong>B. Penyebab</strong></summary>
+
+- Hasil connector dipotong oleh batas ukuran respons. Bagian awal dan akhir tetap dikembalikan, bagian tengah hilang.
+- `get_document` mengambil seluruh tab. Alat ini tidak bisa membatasi rentang indeks.
+- Sandbox tidak bisa mengakses `docs.google.com` atau `googleapis.com` secara langsung. Akses internet sandbox hanya ke github, npm, dan pypi, sehingga `curl` ke Google tidak berhasil.
+
+</details>
+
+<details>
+<summary><strong>C. Solusi: ekspor naskah lewat connector Google Drive</strong></summary>
+
+**Langkah:**
+
+1. Panggil `export_file` pada connector `google_drive` dengan `file_id` master naskah. Lakukan dua ekspor sesuai kebutuhan:
+   - Teks, untuk membaca isi naskah:
+     `{"input": {"file_id": "<ID>", "mime_type": "text/plain"}}`
+   - DOCX, untuk memeriksa gambar, warna, gaya, dan tingkat judul:
+     `{"input": {"file_id": "<ID>", "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}}`
+2. Hasil ekspor otomatis tersimpan di workspace, di folder `google_drive/`, dengan nama dokumen. Segera pindahkan berkas itu ke luar repository, misalnya ke `/tmp/audit/`, lalu hapus folder `google_drive/` yang kosong.
+   - Jangan biarkan berkas ekspor di dalam repository. Ukurannya besar dan berisi naskah utuh.
+3. Baca berkas ekspor hanya untuk analisis (read-only), misalnya memecah teks per bab dengan baris berawalan `Chapter N. `, menghitung kata, atau mencari pola.
+4. Catat tanggal dan jam ekspor di laporan atau issue. Naskah bisa berubah setelah ekspor.
+5. Jika berkas di `/tmp` sudah tidak ada, ulangi ekspor. `/tmp` tidak bertahan lintas sesi.
+
+**Catatan:**
+
+- Ekspor hanya membaca. Dokumen tidak berubah.
+- Ekspor teks tidak membawa gambar, warna, huruf tebal atau miring, tingkat judul, tautan, atau senarai asli. Untuk pemeriksaan itu gunakan ekspor DOCX.
+- Ukuran ekspor kira-kira: teks sekitar 0,5 MB, DOCX sekitar 5 MB.
+- Ekspor tidak dipakai untuk mengedit. Pengeditan tetap lewat alat Google Docs, sesuai Siklus 1 dan 2 Eksekutor.
+- Jika ekspor gagal karena izin, laporkan ke Operator di issue. Jangan mencoba jalur lain yang tidak disetujui.
+
+</details>
+
+<details>
+<summary><strong>D. Pemeriksaan DOCX secara read-only</strong></summary>
+
+DOCX adalah berkas zip. Bagian yang berguna:
+
+- `word/document.xml`: isi naskah, gaya paragraf, warna, dan gambar.
+- `word/media/`: berkas gambar. Batasnya 72.000 byte per gambar (Bagian 4.A).
+- `word/styles.xml`: definisi gaya. Warna yang diatur di sini tidak terlihat di `document.xml`, jadi periksa keduanya.
+
+Pemeriksaan yang bisa dilakukan:
+
+- Jumlah gambar per bab: hitung `<w:drawing>` di antara paragraf `Heading2` (judul bab). Target 2 sampai 7 per bab.
+- Ukuran gambar: bandingkan ukuran tiap berkas di `word/media/` dengan 72.000 byte.
+- Warna: hitung nilai `<w:color w:val="...">` dan bandingkan dengan enam kode di Bagian 4.B. Warna di luar palet adalah pelanggaran. Warna tautan dari sistem bisa berbeda; tandai sebagai perlu verifikasi, jangan langsung dinyatakan pelanggaran.
+- Subbab: hitung `Heading3` per bab. Target 5 per bab, dan 6 untuk Bab 19 dan 24.
+- Tabel: hitung `<w:tbl>`. Hasilnya harus 0 (Bagian 7.A).
+
+Python boleh dipakai untuk analisis berkas ekspor. Larangan menulis naskah dengan Python (Bagian 7.B) tetap berlaku.
+
+</details>
+
+<details>
+<summary><strong>E. Batasan yang tetap berlaku</strong></summary>
+
+- Ronde tetap berisi dua bab dengan satu audit per ronde. Membaca naskah penuh tidak mengubah aturan ronde.
+- Auditor tetap menulis Laporan Audit di issue, bukan sebagai berkas di workspace (Bagian 6.B).
+- Ekspor hanya dipakai di sandbox. Jangan mengunggah isi naskah ke layanan pihak ketiga, dan jangan memakai URL unduhan sementara di luar sandbox.
+- Di chat, kutip naskah seperlunya. Isi lengkap tetap berada di issue atau di berkas kerja sandbox.
+
+</details>
+
+<details>
+<summary><strong>F. Langkah untuk Agent yang menemui masalah ini</strong></summary>
+
+1. Jangan menyimpulkan bahwa bagian tengah naskah kosong atau tidak ada. Itu hanya pemotongan hasil.
+2. Jalankan ekspor teks sesuai Bagian C untuk membaca isi.
+3. Jalankan ekspor DOCX jika perlu memeriksa gambar, warna, atau gaya.
+4. Catat di issue bahwa pembacaan memakai ekspor, dengan tanggal, format, dan ukuran berkas.
+5. Jika ekspor gagal, catat di issue dan minta keputusan Operator.
+
+</details>
+
+</details>
