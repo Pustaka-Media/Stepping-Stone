@@ -75,7 +75,7 @@
   <h4>Batas Cakupan</h4><p>Pembacaan grafik tidak menggantikan analisis amplitudo, redaman, spektrum torsi, atau validasi pengukuran lapangan.</p>
   <h4>Keterkaitan</h4><p>Sesudah kandidat resonansi diketahui, keputusan operasi dan kekuatan poros dinilai menurut batas pada subbab F.</p>
   <h4>Kesalahan umum</h4><p>Menganggap setiap perpotongan sebagai kondisi gagal tanpa menilai redaman dan amplitudo dapat menghasilkan keputusan operasi yang terlalu konservatif.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>F. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -89,21 +89,21 @@
   <h4>Batas Cakupan</h4><p>Pemeriksaan tegangan statik ini tidak mencakup konsentrasi tegangan, kelelahan, korosi, beban kejut, atau pengaruh alur pasak.</p>
   <h4>Keterkaitan</h4><p>Batas operasi yang lolos pemeriksaan harus tetap ditinjau terhadap mekanisme kerusakan pada subbab G.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan tegangan izin tanpa memperhitungkan faktor kelelahan dan konsentrasi tegangan dapat melebihkan kapasitas poros.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>G. Model Torsional Poros Bercakram Majemuk dan Inersia Ekuivalennya: Mode Gagal yang Harus Dicegah</h3></summary>
   <p><strong>Catatan:</strong> Pada rangkaian turbin dan generator, riwayat torsi transien dapat memicu retak lelah di dekat perubahan diameter meskipun tegangan nominal tampak rendah. Pemantauan bentuk gelombang dan inspeksi terarah membantu membedakan masalah resonansi dari cacat sambungan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali mekanisme kerusakan yang berkaitan dengan puntiran berulang dan ketidakcocokan model.</p>
-  <h4>Poin bahasan</h4><p>Resonansi torsional dapat memperbesar amplitudo tegangan berulang; Retak lelah dapat bermula pada alur pasak, bahu poros, atau sambungan yang memiliki konsentrasi tegangan; Kelonggaran kopling dan gigi dapat menimbulkan tumbukan torsi serta respons nonlinier; Perubahan massa atau kekakuan akibat modifikasi mesin dapat menggeser frekuensi alami.</p>
+  <h4>Poin bahasan</h4><p>Resonansi torsional dapat memperbesar amplitudo tegangan berulang.</p>
   <h4>Definisi &amp; notasi</h4><p>Kegagalan torsional adalah hilangnya fungsi komponen akibat tegangan puntir berlebih, akumulasi kerusakan lelah, atau respons dinamik yang tidak terkendali.</p>
   <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k/m); I_p = πd⁴/32; k_t = G·I_p/L.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk penyaring getaran translasi pada dudukan generator dengan k = 20.000 N/m dan m = 50 kg, ω_cr = √(20.000/50) = 20 rad/s dan f_n = 20/(2π) = 3,18 Hz. Nilai ini adalah frekuensi alami translasi dudukan, bukan frekuensi alami torsional poros.</p>
   <h4>Batas Cakupan</h4><p>Rumus ω_cr = √(k/m) berlaku untuk model satu derajat kebebasan translasi.</p>
   <h4>Keterkaitan</h4><p>Temuan inspeksi dan pengukuran getaran dapat digunakan untuk memperbarui asumsi model, parameter redaman, serta batas operasi.</p>
   <h4>Kesalahan umum</h4><p>Mencampur frekuensi alami translasi dudukan dengan frekuensi torsional poros dapat mengarahkan diagnosis ke sumber masalah yang keliru.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
 </details>
 
@@ -118,7 +118,7 @@
   <h4>Poin bahasan</h4><p>Ubah seluruh panjang, diameter, dan modulus geser ke satuan SI; Hitung momen kutub penampang untuk setiap diameter menggunakan Iₚ = πd⁴/32.</p>
   <h4>Definisi &amp; notasi</h4><p>Kekakuan torsi adalah rasio antara torsi yang diterapkan dan sudut puntir yang dihasilkan, dengan satuan N·m/rad.</p>
   <h4>Rumus &amp; prosedur</h4><p>Iₚ = πd⁴/32; kₜ = G·Iₚ/L; 1/kₑq = Σ(1/kᵢ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Poros pompa baja memiliki G = 80 GPa. Ruas pertama berdiameter 30 mm dan panjang 0,40 m; ruas kedua berdiameter 20 mm dan panjang 0,25 m. Untuk ruas pertama, Iₚ = 7,952 × 10⁻⁸ m⁴ dan k₁ = 15.904 N·m/rad. Untuk ruas kedua, Iₚ = 1,571 × 10⁻⁸ m⁴ dan k₂ = 5.027 N·m/rad. Maka kₑq = 1/(1/15.904 + 1/5.027) ≈ 3.806 N·m/rad.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pompa baja memiliki G = 80 GPa. Ruas pertama berdiameter 30 mm dan panjang 0,40 m; ruas kedua berdiameter 20 mm dan panjang 0,25 m. Untuk ruas pertama, Iₚ = 7,952 × 10⁻⁸ m⁴ dan k₁ = 15.904 N·m/rad. Untuk ruas kedua, Iₚ = 1,571 × 10⁻⁸ m⁴ dan k₂ = 5.027 N·m/rad. Maka kₑq = 1/(1/15.904 + 1/5.027) ≈ 3.820 N·m/rad.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan mengasumsikan material elastis linier, penampang bulat pejal, dan tidak ada kelenturan tambahan pada sambungan atau pasak.</p>
   <h4>Keterkaitan</h4><p>Nilai kₑq dapat dipakai sebagai kekakuan elemen penghubung dalam model getaran torsional dua cakram.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan kekakuan ruas secara langsung akan memberikan hasil keliru untuk ruas yang tersusun seri.</p>
@@ -133,7 +133,7 @@
   <h4>Definisi &amp; notasi</h4><p>Pembacaan tabel atau grafik standar adalah pengambilan parameter teknik dari sumber terdokumentasi sambil mempertahankan satuan, kondisi, dan asumsi yang menyertainya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Iₚ = πd⁴/32; kₜ = G·Iₚ/L; ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂)); fₙ = ωₙ/(2π).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk poros penghubung baja, tabel material memberikan G = 79,3 GPa. Dengan d = 16 mm dan L = 0,30 m, Iₚ = 6,430 × 10⁻⁹ m⁴ dan kₜ ≈ 1.700 N·m/rad. Jika J₁ = 0,012 kg·m² dan J₂ = 0,020 kg·m², maka ωₙ = √(1.700 × 0,032/0,00024) ≈ 476,1 rad/s dan fₙ ≈ 75,8 Hz.</p>
-  <h4>Batas Cakupan</h4><p>Nilai yang dibaca dari grafik memiliki ketidakpastian resolusi; catat sumber, edisi, interpolasi, dan satuan yang digunakan.</p>
+  <h4>Batas Cakupan</h4><p>Nilai yang dibaca dari grafik memiliki ketidakpastian resolusi.</p>
   <h4>Keterkaitan</h4><p>Frekuensi alami hasil evaluasi menjadi masukan untuk pemeriksaan pemisahan frekuensi terhadap putaran dan harmonik mesin.</p>
   <h4>Kesalahan umum</h4><p>Mencampur modulus geser dalam GPa dengan dimensi dalam milimeter tanpa konversi dapat mengubah hasil beberapa orde besaran.</p>
   <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 2</p>
@@ -150,7 +150,7 @@
   <h4>Batas Cakupan</h4><p>Hasil contoh belum memasukkan konsentrasi tegangan, beban lelah, korosi, dan pengaruh sambungan.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan kekuatan perlu berjalan bersama pemeriksaan kekakuan karena poros yang tidak patah masih dapat menghasilkan puntiran berlebih atau resonansi.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan tegangan izin material tanpa koreksi kondisi permukaan dan geometri dapat melebihkan margin aman poros bertakik.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>D. Kekakuan Torsi Poros Bertingkat dan Poros Penghubung antar Cakram: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -160,7 +160,7 @@
   <h4>Poin bahasan</h4><p>Periksa retak lelah di bahu poros, alur pasak, dan perubahan penampang.</p>
   <h4>Definisi &amp; notasi</h4><p>Kegagalan torsional adalah hilangnya fungsi akibat tegangan geser, puntiran berlebih, resonansi, atau kerusakan berulang pada poros dan sambungannya.</p>
   <h4>Rumus &amp; prosedur</h4><p>kₜ = G·Iₚ/L; ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂)); fₙ = ωₙ/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Poros penghubung kompresor memiliki G = 80 GPa, d = 12 mm, dan L = 0,50 m. Diperoleh Iₚ = 2,036 × 10⁻¹⁰ m⁴ dan kₜ ≈ 32,58 N·m/rad. Dengan J₁ = 0,0008 kg·m² dan J₂ = 0,0012 kg·m², ωₙ = √(32,58 × 0,0020/0,00000096) ≈ 260,6 rad/s, sehingga fₙ ≈ 41,5 Hz. Harmonik operasi di sekitar frekuensi tersebut perlu diperiksa sebagai potensi pemicu resonansi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros penghubung kompresor memiliki G = 80 GPa, d = 12 mm, dan L = 0,50 m. Diperoleh Iₚ = 2,036 × 10⁻⁹ m⁴ dan kₜ ≈ 325,7 N·m/rad. Dengan J₁ = 0,0008 kg·m² dan J₂ = 0,0012 kg·m², ωₙ = √(325,7 × 0,0020/0,00000096) ≈ 824,1 rad/s, sehingga fₙ ≈ 131,2 Hz. Harmonik operasi di sekitar frekuensi tersebut perlu diperiksa sebagai potensi pemicu resonansi.</p>
   <h4>Batas Cakupan</h4><p>Model dua cakram mengabaikan kelenturan bantalan, kopling, dan casing; sistem nyata dapat memiliki lebih banyak mode.</p>
   <h4>Keterkaitan</h4><p>Hasil analisis mode membantu menentukan apakah perubahan diameter, panjang, inersia, atau profil kendali kecepatan diperlukan.</p>
   <h4>Kesalahan umum</h4><p>Menganggap tidak adanya retak visual sebagai bukti bahwa poros bebas dari kerusakan lelah torsional.</p>
@@ -174,11 +174,11 @@
   <h4>Poin bahasan</h4><p>Ambil kekakuan torsional dan kapasitas torsi dari katalog untuk ukuran serta konfigurasi komponen yang tepat.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemilihan komponen katalog adalah proses mencocokkan karakteristik terverifikasi produk dengan kebutuhan beban, kekakuan, umur, dan batas operasi sistem.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jₑq = n²J; ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂)); fₙ = ωₙ/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Katalog kopling pengaduk mencantumkan kₜ = 1.200 N·m/rad. Inersia beban J = 0,018 kg·m² direfleksikan ke koordinat acuan dengan rasio n = 1,5, sehingga Jₑq = n²J = 1,5² × 0,018 = 0,0405 kg·m². Dengan inersia motor J₁ = 0,006 kg·m², ωₙ = √(1.200 × (0,006 + 0,0405)/(0,006 × 0,0405)) ≈ 480,9 rad/s dan fₙ ≈ 76,5 Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Katalog kopling pengaduk mencantumkan kₜ = 1.200 N·m/rad. Inersia beban J = 0,018 kg·m² direfleksikan ke koordinat acuan dengan rasio n = 1,5, sehingga Jₑq = n²J = 1,5² × 0,018 = 0,0405 kg·m². Dengan inersia motor J₁ = 0,006 kg·m², ωₙ = √(1.200 × (0,006 + 0,0405)/(0,006 × 0,0405)) ≈ 479,2 rad/s dan fₙ ≈ 76,3 Hz.</p>
   <h4>Batas Cakupan</h4><p>Pastikan definisi n pada katalog dan model sama; nilai kekakuan nominal tidak otomatis mencakup kelenturan poros, hub, dan sambungan.</p>
   <h4>Keterkaitan</h4><p>Komponen yang terpilih perlu divalidasi terhadap torsi puncak, frekuensi eksitasi, dan batas suhu sebelum dibekukan dalam desain.</p>
   <h4>Kesalahan umum</h4><p>Memilih kopling hanya dari kapasitas torsi tanpa memeriksa kekakuan torsional dapat menempatkan frekuensi alami dekat frekuensi operasi.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
 </details>
 
@@ -204,14 +204,14 @@
   <p><strong>Catatan:</strong> Pada penggerak konveyor, pemilihan kopling elastomer perlu memakai kekakuan torsional dinamis yang sesuai dengan kondisi operasi, bukan sekadar ukuran poros.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan data katalog komponen dengan model kekakuan dan frekuensi alami torsional.</p>
-  <h4>Poin bahasan</h4><p>Periksa satuan kekakuan torsional pada katalog, misalnya N·m/rad; Bedakan kekakuan statis dari kekakuan dinamis dan pastikan data berlaku pada suhu serta torsi operasi; Untuk poros silinder pejal, kekakuan torsional dapat diperkirakan dari modulus geser, momen inersia polar, dan panjang efektif.</p>
+  <h4>Poin bahasan</h4><p>Periksa satuan kekakuan torsional pada katalog, misalnya N·m/rad.</p>
   <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional adalah torsi yang diperlukan per satuan perubahan sudut relatif, dengan satuan N·m/rad.</p>
   <h4>Rumus &amp; prosedur</h4><p>kₜ = G·Iₚ/L; Iₚ = πd⁴/32; ωₙ = √(kₜ(J₁ + J₂)/(J₁J₂)).</p>
   <h4>Contoh &amp; latihan</h4><p>Poros penghubung konveyor memiliki G = 80 × 10⁹ Pa, d = 0,020 m, dan L = 0,50 m. Iₚ = π(0,020)⁴/32 ≈ 1,5708 × 10⁻⁸ m⁴, sehingga kₜ = 80 × 10⁹ × 1,5708 × 10⁻⁸/0,50 ≈ 2513,3 N·m/rad. Jika katalog kopling menunjukkan kekakuan dinamis 1800 N·m/rad, kekakuan ekuivalen poros dan kopling seri adalah 1/(1/2513,3 + 1/1800) ≈ 1049 N·m/rad.</p>
   <h4>Batas Cakupan</h4><p>Nilai katalog dapat berubah terhadap amplitudo, frekuensi, temperatur, penuaan elastomer, dan kondisi pemasangan.</p>
   <h4>Keterkaitan</h4><p>Kekakuan komponen yang tervalidasi digunakan dalam model dua atau tiga inersia untuk menghitung frekuensi alami dan respons torsional.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan kekakuan kopling paralel dengan poros, padahal keduanya tersusun seri pada jalur torsi, menghasilkan kekakuan sistem yang terlalu besar.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>C. Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -253,7 +253,7 @@
   <h4>Batas Cakupan</h4><p>Pergeseran frekuensi alami saja tidak membuktikan desain aman.</p>
   <h4>Keterkaitan</h4><p>Keputusan desain menggabungkan hasil hitungan, data material, batas komponen, dan kebutuhan operasi generator.</p>
   <h4>Kesalahan umum</h4><p>Memilih diameter lebih kecil hanya untuk menggeser resonansi tanpa memeriksa tegangan geser dan kelelahan dapat menukar satu risiko dengan kegagalan poros.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>F. Frekuensi Alami Torsional Sistem Dua dan Tiga Massa Inersia: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -267,7 +267,7 @@
   <h4>Batas Cakupan</h4><p>Radian secara dimensional tidak berdimensi, tetapi tetap dicantumkan agar besaran sudut dapat dibedakan secara praktis dari besaran tak berdimensi lainnya.</p>
   <h4>Keterkaitan</h4><p>Notasi dan satuan yang konsisten memungkinkan hasil katalog, hitungan tangan, pengukuran, serta simulasi dibandingkan tanpa konversi tersembunyi.</p>
   <h4>Kesalahan umum</h4><p>Mencampur frekuensi sudut dalam rad/s dengan frekuensi dalam Hz tanpa faktor 2π menyebabkan perbandingan terhadap kecepatan putar menjadi keliru.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
 </details>
 
@@ -279,7 +279,7 @@
   <p><strong>Catatan:</strong> Pada unit pompa sentrifugal yang baru dipasangi kopling elastomer, bunyi berulang saat putaran naik belum cukup untuk menyimpulkan bahwa kopling rusak; frekuensi eksitasi dan frekuensi alami torsional perlu dibandingkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali kekeliruan diagnosis lapangan yang dapat menyamarkan resonansi torsional sebagai masalah keseimbangan atau keselarasan.</p>
-  <h4>Poin bahasan</h4><p>Bedakan getaran sudut poros dari getaran radial pada rumah bantalan; Catat putaran saat gejala muncul, lalu kaitkan dengan orde eksitasi mesin.</p>
+  <h4>Poin bahasan</h4><p>Bedakan getaran sudut poros dari getaran radial pada rumah bantalan.</p>
   <h4>Definisi &amp; notasi</h4><p>Resonansi torsional terjadi ketika frekuensi eksitasi torsi mendekati frekuensi alami salah satu mode puntir sistem.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
   <h4>Contoh &amp; latihan</h4><p>Poros baja pada pompa memiliki G = 80 GPa, d = 0,020 m, L = 0,50 m, J_1 = 0,040 kg·m², dan J_2 = 0,010 kg·m². I_p = π(0,020)⁴/32 = 1,571 × 10⁻⁸ m⁴; k_t = 80 × 10⁹ × 1,571 × 10⁻⁸/0,50 = 2.513 N·m/rad. Maka ω_n = √(2.513(0,040 + 0,010)/(0,040 × 0,010)) = 560,5 rad/s dan f_n = 560,5/(2π) = 89,2 Hz.</p>
@@ -300,7 +300,7 @@
   <h4>Batas Cakupan</h4><p>Hubungan J_eq hanya berlaku untuk rasio kecepatan konstan pada pasangan roda gigi ideal.</p>
   <h4>Keterkaitan</h4><p>Pemilihan konfigurasi memerlukan konsistensi notasi dan satuan sebagaimana dirangkum pada subbab C.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan desain yang khas pada konveyor ialah memakai inersia beban tanpa merujuknya ke sisi poros yang dianalisis, sehingga prediksi frekuensi alami menjadi keliru.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>C. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -314,7 +314,7 @@
   <h4>Batas Cakupan</h4><p>Sudut dalam derajat harus dikonversi ke radian sebelum dipakai dalam hubungan k_t = τ/θ, kecuali konstanta kekakuan memang dinyatakan per derajat.</p>
   <h4>Keterkaitan</h4><p>Notasi ini menjadi landasan untuk memakai persamaan kerja dan asumsi pada subbab D.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan pencatatan yang umum pada rig ialah mengisi kecepatan sudut dalam putaran per menit ke persamaan yang mensyaratkan rad/s tanpa konversi.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018 / API 684</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary) / API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>D. Resonansi Torsional pada Sistem Poros, Kopling, dan Roda Gigi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -338,7 +338,7 @@
   <h4>Poin bahasan</h4><p>Tentukan material, panjang aktif poros, diameter, serta inersia komponen yang terhubung.</p>
   <h4>Definisi &amp; notasi</h4><p>Prosedur hitung langkah demi langkah adalah urutan operasi yang mempertahankan konsistensi satuan dan memudahkan pemeriksaan hasil antara.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Poros pencacah memiliki G = 80 GPa, d = 0,030 m, L = 0,60 m, J_1 = 0,050 kg·m², dan J_2 = 0,020 kg·m². I_p = π(0,030)⁴/32 = 7,952 × 10⁻⁸ m⁴. k_t = 80 × 10⁹ × 7,952 × 10⁻⁸/0,60 = 10.603 N·m/rad. ω_n = √(10.603(0,050 + 0,020)/(0,050 × 0,020)) = 860,5 rad/s; f_n = 860,5/(2π) = 136,9 Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pencacah memiliki G = 80 GPa, d = 0,030 m, L = 0,60 m, J_1 = 0,050 kg·m², dan J_2 = 0,020 kg·m². I_p = π(0,030)⁴/32 = 7,952 × 10⁻⁸ m⁴. k_t = 80 × 10⁹ × 7,952 × 10⁻⁸/0,60 = 10.603 N·m/rad. ω_n = √(10.603(0,050 + 0,020)/(0,050 × 0,020)) = 861,5 rad/s; f_n = 861,5/(2π) = 137,1 Hz.</p>
   <h4>Batas Cakupan</h4><p>Angka hasil hitung mengikuti asumsi poros pejal bulat dan modulus geser konstan.</p>
   <h4>Keterkaitan</h4><p>Hasil prosedur ini dapat dipetakan terhadap kurva atau tabel pabrikan seperti dijelaskan pada subbab F.</p>
   <h4>Kesalahan umum</h4><p>Pada mesin pencacah, kekeliruan yang sering terjadi ialah memakai diameter nominal poros ketika bagian bertakik atau beralur memiliki diameter efektif lebih kecil.</p>
@@ -370,7 +370,7 @@
   <h4>Batas Cakupan</h4><p>Pemeriksaan tegangan nominal tidak mencakup konsentrasi tegangan, kelelahan, transien torsi, atau efek redaman.</p>
   <h4>Keterkaitan</h4><p>Subbab A sampai F menyediakan diagnosis, model, dan hasil frekuensi yang diperlukan untuk menetapkan keputusan penerimaan sistem.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan evaluasi pada turbin kecil ialah menyatakan sistem aman hanya karena tegangan statis rendah, tanpa memeriksa amplitudo torsi siklik dan lintasan kecepatan saat melewati resonansi.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
 </details>
 
@@ -417,7 +417,7 @@
   <h4>Batas Cakupan</h4><p>Grafik pabrikan hanya berlaku untuk konfigurasi, kondisi beban, dan metode pengukuran yang disebutkan pada dokumennya.</p>
   <h4>Keterkaitan</h4><p>Identifikasi perpotongan pada diagram Campbell menyediakan kecepatan kritis untuk pemeriksaan batas tegangan dan faktor keamanan.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan amplitudo RMS dari satu sumber dengan amplitudo puncak dari sumber lain tanpa konversi.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>D. Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -431,7 +431,7 @@
   <h4>Batas Cakupan</h4><p>Nilai tegangan izin pada contoh hanya berlaku sebagai masukan desain yang diasumsikan.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan ini melengkapi penentuan kecepatan kritis dengan memastikan bahwa tegangan dinamis yang diterima poros tetap dalam batas desain.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan tegangan leleh statik sebagai satu-satunya kriteria untuk poros yang mengalami pembebanan berulang.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>E. Eksitasi Torsional dari Mesin Resiprokal dan Beban Kerja Berdenyut Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -471,7 +471,7 @@
   <p><strong>Catatan:</strong> Pada kompresor bolak-balik, pulsasi torsi dapat membebani elemen elastomer berulang kali meskipun torsi rata-rata tampak wajar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kerusakan yang dapat timbul ketika frekuensi sistem dan eksitasi berinteraksi dengan kemampuan kopling.</p>
-  <h4>Poin bahasan</h4><p>Resonansi dapat menaikkan amplitudo sudut puntir dan torsi siklik; Elastomer dapat mengalami pemanasan internal, retak lelah, atau kehilangan kekakuan; Elemen logam dapat mengalami retak lelah, fretting, atau keausan pada sambungan; Ketidakselarasan dan beban radial dapat mempercepat kerusakan, walaupun bukan penyebab langsung resonansi torsional.</p>
+  <h4>Poin bahasan</h4><p>Resonansi dapat menaikkan amplitudo sudut puntir dan torsi siklik.</p>
   <h4>Definisi &amp; notasi</h4><p>Mode gagal adalah mekanisme kerusakan fisik yang membuat kopling atau transmisi tidak lagi memenuhi fungsi dan batas operasi yang dirancang.</p>
   <h4>Rumus &amp; prosedur</h4><p>ω_n = √(k_t(J_1 + J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk kompresor dengan J_1 = 0,40 kg·m², J_2 = 0,60 kg·m², dan k_t = 900 N·m/rad, ω_n = √(900 × 1,00/0,24) = √3750 ≈ 61,24 rad/s, sehingga f_n ≈ 9,75 Hz. Jika pulsasi torsi berulang berada dekat frekuensi tersebut, amplitudo respons dan pemanasan kopling perlu dievaluasi.</p>
@@ -492,7 +492,7 @@
   <h4>Batas Cakupan</h4><p>Data katalog dapat berubah menurut frekuensi, amplitudo, temperatur, dan umur elemen.</p>
   <h4>Keterkaitan</h4><p>Hasil perhitungan dari katalog menjadi dasar pemeriksaan silang dan keputusan desain, bukan pengganti verifikasi seluruh sistem.</p>
   <h4>Kesalahan umum</h4><p>Memakai kekakuan statis sebagai kekakuan dinamis tanpa memastikan kesetaraannya dapat menggeser prediksi frekuensi alami.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>D. Pengaruh Kopling Fleksibel terhadap Frekuensi Torsional Sistem Transmisi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -503,7 +503,7 @@
   <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah perbandingan independen untuk memastikan bahwa model dan hasil hitung berada pada kisaran yang konsisten secara fisik.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1 + J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
   <h4>Contoh &amp; latihan</h4><p>Poros ekstruder pejal memiliki d = 0,040 m, G = 80 × 10⁹ Pa, dan L = 0,80 m. I_p = π × 0,040⁴/32 ≈ 2,513 × 10⁻⁷ m⁴, sehingga k_t ≈ 80 × 10⁹ × 2,513 × 10⁻⁷/0,80 ≈ 25132,7 N·m/rad. Dengan J_1 = 0,10 kg·m² dan J_2 = 0,25 kg·m², ω_n = √(25132,7 × 0,35/0,025) ≈ 593,18 rad/s dan f_n ≈ 94,40 Hz.</p>
-  <h4>Batas Cakupan</h4><p>Hitungan ini menganggap poros seragam dan elastis linear; perubahan diameter, sambungan, serta kelenturan komponen lain memerlukan model tambahan.</p>
+  <h4>Batas Cakupan</h4><p>Hitungan ini menganggap poros seragam dan elastis linear.</p>
   <h4>Keterkaitan</h4><p>Nilai hitung tangan menyediakan acuan untuk memeriksa input dan keluaran model rotor yang lebih lengkap.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan mengubah diameter dari milimeter ke meter dapat mengubah I_p secara besar karena diameter berpangkat empat.</p>
   <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
@@ -534,7 +534,7 @@
   <h4>Batas Cakupan</h4><p>Contoh dua inersia belum mencakup fleksibilitas poros engkol, variasi pembakaran antarsilinder, maupun respons transien.</p>
   <h4>Keterkaitan</h4><p>Keputusan yang terdokumentasi menghubungkan hasil perhitungan, data katalog, batas operasi, dan rencana verifikasi setelah pemasangan.</p>
   <h4>Kesalahan umum</h4><p>Menyetujui komponen hanya karena frekuensi alami berada di luar satu titik putaran dapat mengabaikan lintasan percepatan dan harmonik lain.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
 </details>
 
@@ -552,7 +552,7 @@
   <h4>Contoh &amp; latihan</h4><p>Kipas memiliki kekakuan lateral ekuivalen k = 4,00 × 10⁶ N/m dan massa cakram m = 25,0 kg. Maka ω_cr = √(4,00 × 10⁶/25,0) = 400 rad/s, f_n = 400/(2π) ≈ 63,66 Hz, dan n_cr ≈ 3 820 r/min.</p>
   <h4>Batas Cakupan</h4><p>Hasil ini mengabaikan massa poros, redaman, ketidakisotropian bantalan, efek giroskopik, dan perubahan kekakuan terhadap kecepatan.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan ini menjadi acuan awal sebelum memakai model rotor yang memiliki beberapa cakram atau bentang poros bertingkat.</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap 400 rad/s sebagai 400 r/min; konversi yang benar menggunakan 2π rad per putaran dan 60 s per menit.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap 400 rad/s sebagai 400 r/min.</p>
   <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
   </details>
   <details>
@@ -567,7 +567,7 @@
   <h4>Batas Cakupan</h4><p>Model satu derajat kebebasan tidak dapat mengidentifikasi sendiri kelonggaran, misalignment, rub, atau resonansi struktur fondasi.</p>
   <h4>Keterkaitan</h4><p>Jika prediksi dan pengukuran berbeda, evaluasi kondisi bantalan, kekakuan penumpu, serta bentuk modus sebelum mengubah komponen rotor.</p>
   <h4>Kesalahan umum</h4><p>Mengukur diameter poros di lokasi yang salah, memakai massa rotor tanpa cakram atau kopling yang relevan, dan mengabaikan kelonggaran bantalan dapat menghasilkan prediksi yang menyesatkan.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018 / API 684</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary) / API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>C. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -577,11 +577,11 @@
   <h4>Poin bahasan</h4><p>Tetapkan kecepatan operasi kontinu dan rentang percepatan saat start serta coast-down.</p>
   <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah pilihan rancangan yang didukung oleh estimasi dinamis, batas operasi, dan verifikasi terhadap kondisi mesin yang sebenarnya.</p>
   <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k/m); f_n = ω_n/(2π)</p>
-  <h4>Contoh &amp; latihan</h4><p>Blower rancangan memiliki k = 6,40 × 10⁶ N/m dan m = 40,0 kg. Perkiraan ω_cr = √(6,40 × 10⁶/40,0) ≈ 400 rad/s, sehingga f_n ≈ 63,66 Hz atau n_cr ≈ 3 820 r/min. Jika kecepatan kontinu rancangan 3 000 r/min, hasil sederhana ini menunjukkan pemisahan awal, tetapi belum cukup untuk menerima rancangan tanpa pemeriksaan transien dan model bantalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros Jeffcott bermassa cakram m = 18 kg dan kekakuan lentur k = 1,44 × 10⁶ N/m memiliki ω_cr = √(1,44×10⁶ / 18) = 282,8 rad/s (f_cr = 45,0 Hz, N_cr = 2.701 rpm). Latihan: hitung amplitudo pada 2.000 rpm jika eksentrisitas e = 0,05 mm.</p>
   <h4>Batas Cakupan</h4><p>Tidak ada satu margin universal yang dapat ditetapkan dari model Jeffcott saja.</p>
   <h4>Keterkaitan</h4><p>Keputusan menerima rancangan perlu diikuti verifikasi respons tak seimbang dan evaluasi kecepatan kritis pada konfigurasi penumpu aktual.</p>
   <h4>Kesalahan umum</h4><p>Memilih diameter poros hanya untuk menaikkan kecepatan kritis tanpa menilai tegangan, defleksi, umur bantalan, dan batas manufaktur dapat memindahkan masalah ke aspek lain.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>D. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -595,7 +595,7 @@
   <h4>Batas Cakupan</h4><p>Radian secara dimensional tidak berdimensi, tetapi tetap dicantumkan pada rad/s untuk membedakan frekuensi sudut dari frekuensi dalam siklus per detik.</p>
   <h4>Keterkaitan</h4><p>Notasi ini melengkapi simbol torsional seperti k_t dan J, yang tidak boleh disamakan dengan kekakuan lateral k dan massa m.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan momen inersia polar sebagai massa translasi tanpa transformasi model adalah kesalahan dimensi dan fisik.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
   <details>
   <summary><h3>E. Model Terpusat Jeffcott untuk Kecepatan Kritis Lateral Poros Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -605,7 +605,7 @@
   <h4>Poin bahasan</h4><p>Persamaan lateral tanpa redaman dan gaya luar adalah mẍ + kx = 0; Frekuensi alami sudut sistem adalah ω_n = √(k/m).</p>
   <h4>Definisi &amp; notasi</h4><p>Model Jeffcott terpusat merepresentasikan rotor sebagai massa cakram pada poros lentur dengan kekakuan lateral ekuivalen dan penumpu ideal.</p>
   <h4>Rumus &amp; prosedur</h4><p>mẍ + kx = 0; ω_n = √(k/m); f_n = ω_n/(2π)</p>
-  <h4>Contoh &amp; latihan</h4><p>Rotor konveyor bermassa terpusat 18,0 kg dengan kekakuan lateral ekuivalen 2,88 × 10⁶ N/m memiliki ω_n = √(2,88 × 10⁶/18,0) = 400 rad/s dan f_n ≈ 63,66 Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rotor pompa bermassa m = 28 kg dengan k = 3,50 × 10⁶ N/m memiliki ω_cr = √(3,50×10⁶ / 28) = 353,6 rad/s (f_cr = 56,3 Hz, N_cr = 3.376 rpm). Latihan: hitung ω_cr jika massa cakram bertambah 20%.</p>
   <h4>Batas Cakupan</h4><p>Persamaan tersebut tidak mencakup redaman, gaya ketakseimbangan eksplisit, lentur terdistribusi, maupun kopling dinamis antara bidang lateral.</p>
   <h4>Keterkaitan</h4><p>Untuk memperkirakan respons di sekitar resonansi, tambahkan redaman dan gaya eksitasi.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan persamaan tanpa redaman untuk memprediksi amplitudo puncak aktual tidak tepat karena amplitudo resonansi bergantung pada redaman dan gaya eksitasi.</p>
@@ -619,7 +619,7 @@
   <h4>Poin bahasan</h4><p>Tentukan massa rotor yang dimodelkan sebagai massa terpusat; Tentukan kekakuan lateral ekuivalen poros dan penumpu untuk arah yang ditinjau.</p>
   <h4>Definisi &amp; notasi</h4><p>Prosedur hitung adalah urutan penetapan data, evaluasi persamaan, konversi satuan, dan pemeriksaan kewajaran hasil.</p>
   <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k/m); f_n = ω_n/(2π); n_cr = 60f_n</p>
-  <h4>Contoh &amp; latihan</h4><p>Poros pengaduk dimodelkan dengan m = 32,0 kg dan k = 5,12 × 10⁶ N/m. Langkah hitung memberi ω_cr = √(5,12 × 10⁶/32,0) = 400 rad/s; f_n = 400/(2π) ≈ 63,66 Hz; n_cr ≈ 3 820 r/min.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros blower bermassa m = 14 kg dengan k = 2,94 × 10⁶ N/m memiliki ω_cr = √(2,94×10⁶ / 14) = 458,3 rad/s (f_cr = 72,9 Hz, N_cr = 4.376 rpm). Latihan: tentukan batas bawah zona superkritis 1,3·N_cr.</p>
   <h4>Batas Cakupan</h4><p>Ketelitian hasil bergantung pada mutu estimasi kekakuan ekuivalen dan kesesuaian massa terpusat dengan distribusi massa rotor.</p>
   <h4>Keterkaitan</h4><p>Jika data geometri poros digunakan untuk membangun kekakuan, pastikan kondisi tumpuan dan lokasi cakram tercermin pada model lentur yang dipilih.</p>
   <h4>Kesalahan umum</h4><p>Mencampur N/mm dengan N/m tanpa konversi menghasilkan kesalahan skala besar pada kecepatan kritis.</p>
@@ -637,7 +637,7 @@
   <h4>Batas Cakupan</h4><p>Grafik yang resolusinya rendah, memakai penyaringan, atau berasal dari arah sensor berbeda dapat memberi lokasi puncak yang kurang presisi.</p>
   <h4>Keterkaitan</h4><p>Gunakan tabel definisi besaran dan prosedur pengukuran standar untuk memastikan data pembanding berasal dari kondisi dan satuan yang sepadan.</p>
   <h4>Kesalahan umum</h4><p>Membaca frekuensi 50 Hz sebagai 50 r/min mengabaikan konversi antara siklus per detik dan putaran per menit.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
 </details>
 
@@ -663,11 +663,11 @@
   <p><strong>Catatan:</strong> Pada kompresor berporos pendek, bantalan dan poros dapat diperlakukan sebagai elemen elastis yang bersama-sama menentukan kekakuan efektif bagi gerak lateral.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan persamaan pendekatan kecepatan kritis dan asumsi yang membatasi penerapannya pada model rotor sederhana.</p>
-  <h4>Poin bahasan</h4><p>Untuk model massa dan pegas ekuivalen, frekuensi kritis meningkat ketika kekakuan efektif bertambah dan menurun ketika massa modal bertambah.</p>
+  <h4>Poin bahasan</h4><p>Untuk model massa dan pegas ekuivalen, frekuensi kritis meningkat ketika kekakuan efektif bertambah dan menurun ketika massa modal bertambah; Jika kelenturan poros dan bantalan tersusun dalam lintasan gaya yang sama, kekakuan ekuivalen dua elemen dapat dihitung dengan hubungan seri; Persamaan satu modus tidak menggantikan analisis eigen untuk rotor fleksibel dengan banyak cakram, bentang, atau bantalan; Redaman memengaruhi amplitudo dan respons resonansi, tetapi tidak muncul dalam bentuk frekuensi alami tak teredam yang sederhana.</p>
   <h4>Definisi &amp; notasi</h4><p>k_s = Kekakuan lateral ekuivalen poros, N/m; k_b = Kekakuan lateral bantalan pada arah yang dianalisis, N/m.</p>
   <h4>Rumus &amp; prosedur</h4><p>ω_cr = √(k_eq/M); f_cr = ω_cr/(2π); 1/k_eq = 1/k_s + 1/k_b untuk elemen elastis seri.</p>
   <h4>Contoh &amp; latihan</h4><p>Poros baja dengan kekakuan lentur k_s = 3,0 × 10⁶ N/m ditumpu bantalan dengan kekakuan radial k_b = 6,0 × 10⁶ N/m dan massa rotor M = 25 kg. Kekakuan seri ekuivalen 1/k_eq = 1/(3,0×10⁶) + 1/(6,0×10⁶) memberi k_eq = 2,0 × 10⁶ N/m, sehingga ω_cr = √(2,0×10⁶ / 25) = 282,84 rad/s (f_cr = 45,02 Hz, N_cr = 2.701 rpm). Latihan: hitung N_cr jika k_b turun menjadi 3,0 × 10⁶ N/m.</p>
-  <h4>Batas Cakupan</h4><p>Penggabungan seri hanya tepat bila elemen mengalami gaya yang sama dan simpangannya menjumlah pada lintasan yang dimodelkan.</p>
+  <h4>Batas Cakupan</h4><p>Penggabungan seri hanya tepat bila elemen mengalami gaya yang sama dan simpangannya menjumlah pada lintasan yang dimodelkan; susunan bantalan nyata dapat memerlukan matriks kekakuan.</p>
   <h4>Keterkaitan</h4><p>Asumsi persamaan ini menentukan apakah prosedur hitung sederhana pada subbab C layak digunakan atau perlu diganti dengan model rotor yang lebih lengkap.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kekakuan bantalan sebagai satu-satunya kekakuan sistem dapat menghasilkan prediksi keliru bila kelenturan poros atau rumah bantalan berarti.</p>
   <p><strong>Sumber:</strong> Inman (2014) Bab 4</p>
@@ -698,7 +698,7 @@
   <h4>Batas Cakupan</h4><p>Interpolasi linear dapat kurang akurat bila karakteristik bantalan berubah tajam terhadap kecepatan, beban, temperatur, atau rezim pelumasan.</p>
   <h4>Keterkaitan</h4><p>Data tabel yang telah diverifikasi menyediakan masukan k_eq untuk perhitungan subbab C dan menjadi dasar pemeriksaan margin pada subbab E.</p>
   <h4>Kesalahan umum</h4><p>Mengambil angka kekakuan tanpa memeriksa satuan atau arah radial dapat menyebabkan hasil frekuensi kritis yang tidak mewakili kondisi mesin.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>E. Pengaruh Kekakuan Bantalan terhadap Kecepatan Kritis Lateral Poros: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -712,7 +712,7 @@
   <h4>Batas Cakupan</h4><p>Nilai SF = 1,25 pada contoh adalah hasil rasio, bukan batas penerimaan universal.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan ini memakai frekuensi kritis dari perhitungan atau data yang telah diverifikasi pada subbab C dan D.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan mesin aman hanya karena SF melebihi suatu angka umum mengabaikan toleransi kekakuan, perubahan kondisi bantalan, dan amplitudo respons.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
 </details>
 
@@ -745,7 +745,7 @@
   <h4>Batas Cakupan</h4><p>Faktor pemisahan tidak menggambarkan amplitudo getaran, tegangan siklik, atau pengaruh redaman.</p>
   <h4>Keterkaitan</h4><p>Hasil pembacaan diagram Campbell pada subbab A dapat dipakai untuk memilih pasangan frekuensi alami dan frekuensi eksitasi yang perlu dievaluasi jaraknya.</p>
   <h4>Kesalahan umum</h4><p>Menyebut suatu persentase sebagai batas aman universal tanpa merujuk kriteria kontrak atau standar yang berlaku.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>C. Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -759,7 +759,7 @@
   <h4>Batas Cakupan</h4><p>Perhitungan tegangan nominal tidak memprediksi umur lelah tanpa riwayat beban, sifat material, kondisi permukaan, geometri detail, dan faktor lingkungan.</p>
   <h4>Keterkaitan</h4><p>Titik potong pada diagram menunjukkan kondisi frekuensi yang perlu diprioritaskan dalam evaluasi tegangan, inspeksi, dan pengendalian operasi.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan poros aman hanya karena tegangan rata-rata berada di bawah kekuatan luluh.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>D. Diagram Campbell Tingkat Pengantar untuk Poros Berputar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -801,7 +801,7 @@
   <h4>Batas Cakupan</h4><p>Model massa dan pegas tunggal tidak mewakili seluruh dinamika rotor, tumpuan, fondasi, atau kopling.</p>
   <h4>Keterkaitan</h4><p>Pembedaan jenis getaran mencegah salah tafsir saat hasil pengukuran lapangan dibandingkan dengan garis pada diagram Campbell.</p>
   <h4>Kesalahan umum</h4><p>Menganggap setiap kenaikan getaran radial sebagai bukti resonansi torsional.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
 </details>
 
@@ -844,11 +844,11 @@
   <h4>Poin bahasan</h4><p>Verifikasi putaran aktual dengan takometer, bukan hanya mengandalkan nilai pada pelat nama motor.</p>
   <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan adalah penggunaan data, model, atau aturan praktis yang tidak sesuai dengan keadaan mesin aktual, sehingga kesimpulannya tidak dapat diandalkan.</p>
   <h4>Rumus &amp; prosedur</h4><p>k_t = G·I_p/L; I_p = πd⁴/32.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada penggiling, teknisi dapat keliru memakai panjang poros total sebagai L meskipun bagian yang mengalami puntiran hanya bentang di antara puli dan sambungan. Karena k_t berbanding terbalik dengan L, pemilihan panjang yang terlalu besar akan merendahkan estimasi kekakuan. Pemeriksaan yang benar memakai panjang efektif segmen yang sesuai dengan lintasan torsi dan mencatat kondisi sambungannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros baja d = 0,030 m (I_p = 7,952 × 10⁻⁸ m⁴, G = 80 GPa) yang panjang efektifnya salah diukur sebagai L = 0,40 m alih-alih L = 0,55 m menghasilkan k_t semu = 15.904 N·m/rad, padahal k_t aktual = 11.567 N·m/rad (galat kekakuan +37,5% dan galat f_n +17,3%). Latihan: hitung selisih f_n untuk J_1 = 0,20 kg·m² dan J_2 = 0,30 kg·m².</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan bengkel tidak menggantikan pengukuran bentuk modus atau analisis ketika mesin memiliki beberapa poros, puli, kopling, dan sumber eksitasi yang saling berinteraksi.</p>
   <h4>Keterkaitan</h4><p>Hasil inspeksi fisik menjadi dasar pembaruan parameter model sebelum hitungan aturan praktis dibandingkan dengan pengukuran getaran.</p>
   <h4>Kesalahan umum</h4><p>Mengubah tegangan sabuk untuk meredakan getaran tanpa mengidentifikasi sumbernya dapat menambah beban bantalan dan menghasilkan kondisi uji yang tidak konsisten.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>D. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -858,11 +858,11 @@
   <h4>Poin bahasan</h4><p>Pertahankan desain bila pemisahan frekuensi memadai untuk seluruh rentang operasi dan ketidakpastian parameter telah dinilai.</p>
   <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah pemilihan konfigurasi yang dapat diterima setelah frekuensi alami, eksitasi, ketidakpastian, batas komponen, dan kondisi operasi diperiksa bersama.</p>
   <h4>Rumus &amp; prosedur</h4><p>ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk kompresor resiprokal, hasil hitungan awal yang menunjukkan frekuensi alami berdekatan dengan salah satu orde pulsa torsi tidak cukup untuk menyetujui desain, sekalipun putaran nominal berada di bawah angka itu. Keputusan teknis yang masuk akal adalah menahan persetujuan, memvalidasi data inersia dan kekakuan, lalu meminta analisis model torsional yang memasukkan harmonik eksitasi kompresor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aturan praktis Buku 04 memperkirakan defleksi statis δ_st = 0,18 mm pada poros pompa, menghasilkan N_cr ≈ 30/√0,00018 = 2.236 rpm, sedangkan model Jeffcott (m = 18 kg, k = 9,87 × 10⁵ N/m) memberi N_cr = 2.235 rpm. Latihan: hitung batas kecepatan kerja aman 0,70·N_cr.</p>
   <h4>Batas Cakupan</h4><p>Tidak ada satu margin pemisahan universal yang berlaku untuk semua mesin.</p>
-  <h4>Keterkaitan</h4><p>Aturan praktis Buku 04 berperan sebagai pembanding awal; persetujuan akhir tetap perlu ditopang pemeriksaan yang sesuai dengan tingkat risiko mesin.</p>
+  <h4>Keterkaitan</h4><p>Aturan praktis Buku 04 berperan sebagai pembanding awal.</p>
   <h4>Kesalahan umum</h4><p>Menyetujui desain hanya karena satu frekuensi alami berada di luar putaran nominal mengabaikan rentang operasi, harmonik, dan transien.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>E. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -872,11 +872,11 @@
   <h4>Poin bahasan</h4><p>Gunakan k_t untuk kekakuan torsional dalam N·m/rad dan k untuk kekakuan translasi dalam N/m.</p>
   <h4>Definisi &amp; notasi</h4><p>Notasi adalah simbol ringkas untuk besaran fisik, sedangkan satuan menyatakan dimensi pengukurannya.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = 2πf_n.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk poros pengaduk, d menyatakan diameter dalam m, L panjang efektif dalam m, G modulus geser dalam Pa atau N/m², dan I_p momen inersia polar penampang dalam m⁴. Dengan demikian, G·I_p/L memiliki satuan N·m, yang secara fisik setara dengan N·m/rad karena radian tidak berdimensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros penggerak konveyor memiliki f_n = 28,0 Hz (1.680 rpm) dan putaran kerja 1.450 rpm (rasio r = 0,863). Karena masuk zona bahaya 0,80-1,20, diameter poros dinaikkan dari 32 mm ke 38 mm sehingga k_t naik (38/32)⁴ = 1,99 kali dan f_n naik menjadi 39,5 Hz (r = 0,612). Latihan: hitung margin pemisahan baru.</p>
   <h4>Batas Cakupan</h4><p>Simbol dapat berbeda antarstandar atau perangkat lunak; definisi lokal harus diperiksa sebelum menggabungkan tabel, spesifikasi, dan hasil analisis.</p>
   <h4>Keterkaitan</h4><p>Konsistensi notasi menjadi prasyarat untuk memeriksa persamaan kerja serta menelusuri kesalahan satuan pada hitungan tangan.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan I_p seolah-olah sama dengan J adalah kekeliruan dimensi dan fisika: I_p menggambarkan geometri penampang, sedangkan J menggambarkan distribusi massa terhadap sumbu putar.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
   <details>
   <summary><h3>F. Pemeriksaan Awal Kecepatan Kritis dengan Aturan Praktis Buku 04 sebagai Pembanding: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -886,7 +886,7 @@
   <h4>Poin bahasan</h4><p>Model dua inersia menganggap poros penghubung memiliki kekakuan torsional terkonsentrasi dan kedua inersia terhubung melalui elemen elastis.</p>
   <h4>Definisi &amp; notasi</h4><p>Persamaan kerja adalah hubungan matematis yang dipakai untuk menghitung frekuensi alami dari kekakuan dan inersia, dengan asumsi model dinyatakan secara eksplisit.</p>
   <h4>Rumus &amp; prosedur</h4><p>k_t = G·I_p/L; I_p = πd⁴/32; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); J_eq = n²J; f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada reduktor, jika rasio didefinisikan sebagai n = ω_acuan/ω_komponen, inersia komponen yang direfleksikan ke sisi acuan adalah J_eq = n²J. Karena definisi rasio menentukan sisi refleksi, nilai n harus dicatat sebelum persamaan dipakai; membalik rasio tanpa mengubah sisi acuan akan menghasilkan inersia ekuivalen yang salah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin diesel 4-silinder berputar pada 1.500 rpm (25,0 Hz) menghasilkan eksitasi orde ke-2 sebesar 50,0 Hz. Jika frekuensi alami torsional sistem poros f_n = 48,5 Hz, rasio eksitasi r = 50,0/48,5 = 1,031 memicu resonansi. Latihan: tentukan f_n target agar r ≤ 0,75.</p>
   <h4>Batas Cakupan</h4><p>Persamaan dasar tidak dengan sendirinya mencakup kelenturan gigi, backlash, redaman material, variasi kekakuan kopling, atau eksitasi periodik. Sistem demikian mungkin membutuhkan model berparameter terdistribusi atau analisis numerik.</p>
   <h4>Keterkaitan</h4><p>Persamaan ini menyediakan kerangka hitungan tangan yang dapat dibandingkan dengan aturan praktis Buku 04 dan hasil model yang lebih lengkap.</p>
   <h4>Kesalahan umum</h4><p>Memakai rumus inersia refleksi tanpa mendefinisikan rasio dan sisi acuan dapat membalik faktor kuadrat dan menggeser frekuensi hasil secara besar.</p>
@@ -900,7 +900,7 @@
   <h4>Poin bahasan</h4><p>Gambarkan lintasan torsi dan tandai komponen yang terlibat; Tentukan sisi acuan, rasio transmisi, serta inersia yang direfleksikan.</p>
   <h4>Definisi &amp; notasi</h4><p>Prosedur hitung langkah demi langkah adalah urutan terdokumentasi dari identifikasi model hingga penilaian hasil, dengan satuan dan asumsi yang dapat diperiksa.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; J_eq = n²J; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk penyaringan konveyor bergigi, ambil n = 2, inersia komponen pada sisi berkecepatan lebih rendah J = 0,010 kg·m², sehingga inersia yang direfleksikan ke sisi acuan adalah J_eq = 2² × 0,010 = 0,040 kg·m². Jika inersia sisi lainnya 0,090 kg·m² dan kekakuan poros k_t = 1.000 N·m/rad, maka ω_n = √(1.000(0,040 + 0,090)/(0,040 × 0,090)) ≈ 189,0 rad/s. Frekuensinya f_n = 189,0/(2π) ≈ 30,1 Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk penyaringan konveyor bergigi, ambil n = 2, inersia komponen pada sisi berkecepatan lebih rendah J = 0,010 kg·m², sehingga inersia yang direfleksikan ke sisi acuan adalah J_eq = 2² × 0,010 = 0,040 kg·m². Jika inersia sisi lainnya 0,090 kg·m² dan kekakuan poros k_t = 1.000 N·m/rad, maka ω_n = √(1.000(0,040 + 0,090)/(0,040 × 0,090)) ≈ 190,0 rad/s. Frekuensinya f_n = 190,0/(2π) ≈ 30,2 Hz.</p>
   <h4>Batas Cakupan</h4><p>Contoh memakai model dua inersia tanpa redaman dan menganggap kekakuan poros sudah diketahui.</p>
   <h4>Keterkaitan</h4><p>Urutan tersebut menghubungkan data geometri, refleksi inersia, frekuensi alami, dan aturan praktis menjadi pemeriksaan awal yang dapat ditinjau ulang.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan f_n dalam Hz sebagai putaran per menit tanpa mengalikan frekuensi dengan 60 dan tanpa memperhitungkan orde eksitasi dapat menyesatkan keputusan.</p>
@@ -931,7 +931,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan simbol dan satuan yang digunakan saat mengolah sinyal strain gauge dari poros konveyor.</p>
   <h4>Poin bahasan</h4><p>ε₄₅ menyatakan regangan normal yang dibaca gauge pada orientasi ±45° dan tidak berdimensi; γ menyatakan regangan geser dan tidak berdimensi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Regangan adalah perubahan relatif panjang, tegangan geser adalah gaya tangensial per luas, dan torsi adalah momen puntir terhadap sumbu poros.</p>
+  <h4>Definisi &amp; notasi</h4><p>Regangan adalah perubahan relatif panjang, tegangan geser adalah gaya tangensial per luas, dan torsi adalah momen puntir terhadap sumbu poros. Simbol yang konsisten membuat setiap tahap konversi besaran dapat ditelusuri.</p>
   <h4>Rumus &amp; prosedur</h4><p>γ = 2ε₄₅; τ = Gγ; T = τπd³/16; ω = 2πf.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada poros konveyor berdiameter 0,020 m, gunakan G = 80 GPa dan ε₄₅ = 75 με. Maka γ = 150 × 10⁻⁶, τ = 12 MPa, dan T = 12 × 10⁶ × π × 0,020³/16 = 18,85 N·m. Nilai GPa telah dikonversi menjadi Pa sebelum dikalikan dengan regangan.</p>
   <h4>Batas Cakupan</h4><p>Jangan mencampur diameter dalam mm dengan modulus dalam Pa tanpa konversi satuan.</p>
@@ -948,7 +948,7 @@
   <h4>Definisi &amp; notasi</h4><p>Torsi sesaat T(t) adalah jumlah komponen rata-rata dan komponen berubah terhadap waktu.</p>
   <h4>Rumus &amp; prosedur</h4><p>γ(t) = 2ε₄₅(t); τ(t) = Gγ(t); T(t) = τ(t)πd³/16; T̃(t) = T(t) − T̄.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk poros kipas dengan d = 0,025 m, G = 79 GPa, dan ε₄₅ = 120 με, diperoleh γ = 240 × 10⁻⁶, τ = 18,96 MPa, dan T = 18,96 × 10⁶ × π × 0,025³/16 = 58,17 N·m. Hasil ini adalah torsi pada saat regangan tersebut diukur.</p>
-  <h4>Batas Cakupan</h4><p>Persamaan mengasumsikan poros pejal berbentuk silinder, material homogen dan elastis linier, serta tegangan geser dominan.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan mengasumsikan poros pejal berbentuk silinder, material homogen dan elastis linier, serta tegangan geser dominan. Pengaruh lentur, tegangan sisa, perubahan suhu, dan geometri bertingkat perlu dievaluasi terpisah.</p>
   <h4>Keterkaitan</h4><p>Setelah T(t) dihitung, komponen T̃(t) dapat dibandingkan dengan kecepatan putar dan frekuensi harmonik untuk menilai respons torsional kipas.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan amplitudo regangan tanpa mengurangi nilai rata-rata dapat membuat torsi statik keliru dibaca sebagai amplitudo getaran.</p>
   <p><strong>Sumber:</strong> Thomson & Dahleh (1998) Bab 9</p>
@@ -965,7 +965,7 @@
   <h4>Batas Cakupan</h4><p>Contoh menganggap regangan yang sudah dikompensasi suhu dan telah dikonversi dari keluaran jembatan.</p>
   <h4>Keterkaitan</h4><p>Nilai torsi yang dihitung dapat dipasangkan dengan kecepatan putar gearbox untuk mengidentifikasi perubahan beban dan komponen periodik.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan d dalam mm ke persamaan SI atau menghitung torsi langsung dari ε tanpa faktor G dan geometri poros menghasilkan nilai yang salah.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>E. Pengukuran Getaran Torsional dengan Strain Gauge Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -979,7 +979,7 @@
   <h4>Batas Cakupan</h4><p>Persamaan sensitivitas linear hanya berlaku dalam rentang kalibrasi yang tercatat.</p>
   <h4>Keterkaitan</h4><p>Pembacaan tabel dan grafik menghubungkan sinyal strain gauge dengan respons dinamis poros serta model kekakuan dan inersia rotor.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan tegangan nol, membaca mV sebagai V, atau menyamakan amplitudo puncak dengan nilai RMS dapat menghasilkan interpretasi torsi yang keliru.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018 / API 684</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary) / API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
 </details>
 
@@ -1012,7 +1012,7 @@
   <h4>Batas Cakupan</h4><p>Hubungan J_eq = n²J berlaku untuk hubungan kinematik rasio kecepatan tetap dan transmisi ideal.</p>
   <h4>Keterkaitan</h4><p>Pembacaan data yang benar menyediakan masukan bagi pemilihan komponen pada subbab E dan mencegah ketidakcocokan antara diagram mesin dengan model hitung.</p>
   <h4>Kesalahan umum</h4><p>Salah membaca satuan atau menganggap rasio kecepatan sebagai kebalikannya dapat mengubah inersia terpantul secara kuadrat.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>C. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -1026,7 +1026,7 @@
   <h4>Batas Cakupan</h4><p>Tidak ada satu ambang pemisahan yang otomatis aman bagi semua mesin.</p>
   <h4>Keterkaitan</h4><p>Hasil pemeriksaan batas menentukan apakah massa kopling perlu diubah, kekakuan poros perlu disesuaikan, atau rentang kecepatan operasi perlu dibatasi.</p>
   <h4>Kesalahan umum</h4><p>Menganggap margin frekuensi sebagai faktor keamanan universal dapat menutupi tegangan dinamis tinggi ketika eksitasi memiliki amplitudo besar atau redaman rendah.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>D. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -1054,7 +1054,7 @@
   <h4>Batas Cakupan</h4><p>Data katalog tidak selalu mencakup baut, spacer, atau adaptor yang dipilih terpisah.</p>
   <h4>Keterkaitan</h4><p>Katalog menyediakan parameter nyata untuk prosedur hitung subbab A serta menjadi masukan bagi evaluasi batas operasi subbab C.</p>
   <h4>Kesalahan umum</h4><p>Memilih kopling hanya berdasarkan kapasitas torsi dapat menghasilkan komponen yang memenuhi beban statis tetapi menggeser frekuensi alami sistem.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>F. Kesalahan Mengabaikan Inersia Kopling dan Roda Gigi dalam Model Torsional: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -1064,7 +1064,7 @@
   <h4>Poin bahasan</h4><p>Hitung kekakuan poros secara mandiri dari geometri dan sifat material; Pastikan seluruh inersia dinyatakan terhadap sumbu acuan yang sama.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah perhitungan independen yang digunakan untuk menguji kewajaran hasil, satuan, dan asumsi sebelum hasil analisis diterapkan.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk poros generator dengan G = 80 GPa, d = 0,030 m, dan L = 0,80 m, I_p = π(0,030)⁴/32 ≈ 7,952 × 10⁻⁸ m⁴ dan k_t ≈ 7.952 N·m/rad. Dengan J_1 = 0,20 kg·m² dan J_2 = 0,10 kg·m², diperoleh ω_n = √(7.952 × 0,30/(0,20 × 0,10)) ≈ 345,9 rad/s dan f_n ≈ 55,1 Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros generator dengan G = 80 GPa, d = 0,030 m, dan L = 0,80 m, I_p = π(0,030)⁴/32 ≈ 7,952 × 10⁻⁸ m⁴ dan k_t ≈ 7.952 N·m/rad. Dengan J_1 = 0,20 kg·m² dan J_2 = 0,10 kg·m², diperoleh ω_n = √(7.952 × 0,30/(0,20 × 0,10)) ≈ 345,4 rad/s dan f_n ≈ 55,0 Hz.</p>
   <h4>Batas Cakupan</h4><p>Hitungan tangan dua inersia tidak menggantikan analisis sistem bercabang atau model dengan distribusi massa poros.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan independen ini menutup rangkaian pemodelan dari pembacaan data katalog hingga penilaian respons torsional.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan diameter dalam milimeter ke persamaan SI tanpa konversi ke meter akan membuat kekakuan poros meleset karena diameter berpangkat empat.</p>
@@ -1097,11 +1097,11 @@
   <h4>Poin bahasan</h4><p>Cocokkan kapasitas torsi nominal dan torsi puncak komponen dengan kondisi kerja mesin.</p>
   <h4>Definisi &amp; notasi</h4><p>Kekakuan torsional katalog menyatakan hubungan antara perubahan torsi dan perubahan sudut puntir untuk kondisi pengujian atau operasi yang dijelaskan pabrikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>k_t = ΔT/Δθ; ω_n = √(k_t(J_1 + J_2)/(J_1 J_2)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk kipas dengan torsi kerja 420 N·m dan torsi puncak hasil analisis 760 N·m, komponen yang dipilih harus memenuhi kedua kebutuhan tersebut menurut batas katalog pada suhu dan kecepatan terkait. Nilai kekakuan torsional dinamis dari katalog kemudian dimasukkan ke model untuk mengevaluasi perubahan frekuensi alami.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kipas sentrifugal memakai kopling elastomer katalog berketegaran k_t = 4.200 N·m/rad yang menghubungkan motor J_1 = 0,45 kg·m² ke impeller J_2 = 0,90 kg·m². Frekuensi alami torsional ω_n = √(4.200 × (0,45 + 0,90)/(0,45 × 0,90)) = 112,25 rad/s (f_n = 17,87 Hz). Latihan: hitung f_n jika J_2 diganti impeller 1,20 kg·m².</p>
   <h4>Batas Cakupan</h4><p>Data katalog hanya berlaku pada definisi kondisi uji, konfigurasi, dan rentang operasi yang dinyatakan oleh pabrikan.</p>
   <h4>Keterkaitan</h4><p>Parameter katalog menjadi data masukan untuk pemeriksaan frekuensi alami serta evaluasi respons torsi sistem.</p>
   <h4>Kesalahan umum</h4><p>Memilih kopling hanya berdasarkan diameter poros atau torsi nominal, sementara kekakuan torsional dan torsi puncak diabaikan.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>C. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -1125,11 +1125,11 @@
   <h4>Poin bahasan</h4><p>Catat orientasi, posisi, dan konfigurasi komponen sebelum pembongkaran.</p>
   <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan bengkel adalah penyimpangan dalam pemasangan, penggantian, atau inspeksi yang mengubah karakteristik dinamis sistem transmisi.</p>
   <h4>Rumus &amp; prosedur</h4><p>τ = T r/I_p; ω_n = √(k_t(J_1 + J_2)/(J_1 J_2)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Ketika kopling kompresor diganti dengan tipe yang lebih kaku, kekakuan efektif rangkaian dapat meningkat dan menggeser frekuensi alami. Tanpa nilai katalog komponen baru, besar pergeseran tidak dapat dihitung secara andal; karena itu karakteristik komponen harus dicatat sebelum mesin dikembalikan ke operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros baja kontinu (d = 0,050 m, L = 1,80 m, ρ = 7.850 kg/m³, G = 80 GPa) memiliki inersia poros J_poros = ρ·I_p·L = 7.850 × 6,136×10⁻⁷ × 1,80 = 0,00867 kg·m². Jika cakram ujung memiliki J_cakram = 0,35 kg·m², rasio J_poros/J_cakram = 2,48% sehingga koreksi Rayleigh menambah inersia efektif sebesar (1/3)J_poros = 0,00289 kg·m². Latihan: hitung persen perubahan f_n akibat koreksi tersebut.</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan bengkel tidak menggantikan pengukuran getaran atau analisis torsional ketika terdapat indikasi resonansi maupun kerusakan berulang.</p>
   <h4>Keterkaitan</h4><p>Kesesuaian kondisi bengkel dengan konfigurasi model merupakan prasyarat agar hasil analisis tetap relevan setelah perawatan.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kopling pengganti setara karena ukuran poros dan pola bautnya sama, tanpa memeriksa kekakuan torsional serta kapasitas torsi.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>E. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -1139,7 +1139,7 @@
   <h4>Poin bahasan</h4><p>Bandingkan rentang operasi kontinu dan transien dengan hasil analisis frekuensi alami serta respons torsi.</p>
   <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah penetapan konfigurasi komponen dan rentang operasi berdasarkan pemenuhan persyaratan kekuatan, dinamika, dan keandalan.</p>
   <h4>Rumus &amp; prosedur</h4><p>J_eq = n² J; f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada evaluasi poros propulsi, tim desain membandingkan frekuensi harmonik baling-baling dengan hasil analisis torsional pada seluruh rentang kecepatan. Jika kedekatan frekuensi menimbulkan respons torsi yang tidak memenuhi batas komponen, keputusan dapat berupa perubahan kekakuan atau penetapan rentang operasi terlarang, setelah diverifikasi dengan model yang diperbarui.</p>
+  <h4>Contoh &amp; latihan</h4><p>Batang baja seragam panjang L = 3,0 m dengan c = √(G/ρ) = 3.192,4 m/s dimodelkan dengan pendekatan 1-segmen (J_eq = 0,5 J_poros) menghasilkan galat frekuensi mode pertama sebesar +10,3% dibanding solusi kontinu eksak f_1 = c/(2L) = 532,1 Hz. Latihan: hitung frekuensi mode kedua kontinu f_2 = c/L.</p>
   <h4>Batas Cakupan</h4><p>Keputusan tidak dapat didasarkan pada frekuensi alami saja.</p>
   <h4>Keterkaitan</h4><p>Dokumentasi keputusan menjadi penghubung antara hasil analisis, spesifikasi komponen, dan prosedur operasi kapal.</p>
   <h4>Kesalahan umum</h4><p>Menerima rancangan hanya karena satu frekuensi alami berada di luar kecepatan jelajah, tanpa mengevaluasi harmonik dan kondisi transien.</p>
@@ -1157,7 +1157,7 @@
   <h4>Batas Cakupan</h4><p>Satuan dan simbol dapat berbeda antarperangkat lunak atau standar; definisi yang dipakai harus dinyatakan pada laporan.</p>
   <h4>Keterkaitan</h4><p>Notasi konsisten memungkinkan data katalog, perhitungan manual, dan hasil simulasi dibandingkan tanpa mencampur besaran yang berbeda.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan I_p, yaitu momen kutub luas, dengan J, yaitu momen inersia massa, meskipun keduanya memiliki satuan dan fungsi fisik berbeda.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
   <details>
   <summary><h3>G. Hubungan Getaran Torsional dengan Sistem Kontinu Buku 32: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -1186,8 +1186,8 @@
   <h4>Poin bahasan</h4><p>Mengukur diameter poros pada bagian yang benar, bukan pada alur pasak atau permukaan aus.</p>
   <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan adalah penyimpangan pengukuran, perakitan, atau pemodelan yang mengubah kekakuan torsional, inersia, atau kondisi batas aktual dari sistem.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk poros pejal seragam, k_t = G·I_p/L dan I_p = πd⁴/32. Untuk dua inersia yang dihubungkan poros, ω_n = √(k_t(J_1+J_2)/(J_1J_2)) dan f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada poros baja dengan G = 80 GPa, d = 0,04 m, L = 1,2 m, J_1 = 0,8 kg·m², dan J_2 = 1,2 kg·m², I_p = π(0,04)⁴/32 = 2,5133 × 10⁻⁷ m⁴. Maka k_t = 80 × 10⁹ × 2,5133 × 10⁻⁷/1,2 = 16.755 N·m/rad. Frekuensi alaminya ω_n = √(16.755 × 2/0,96) = 186,8 rad/s dan f_n = 186,8/(2π) = 29,7 Hz.</p>
-  <h4>Batas Cakupan</h4><p>Model dua inersia mengabaikan kelenturan sabuk, redaman, kelenturan lokal kopling, dan perubahan kekakuan akibat sambungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros kompresor berdiameter d = 0,048 m (I_p = 5,212 × 10⁻⁷ m⁴), panjang L = 1,10 m, G = 80 GPa memiliki k_t = 37.905 N·m/rad. Dengan J_1 = 0,95 kg·m² dan J_2 = 1,45 kg·m², ω_n = √(37.905 × 2,40 / 1,3775) = 257,0 rad/s (f_n = 40,9 Hz). Latihan: hitung f_n jika L diperpanjang menjadi 1,50 m.</p>
+  <h4>Batas Cakupan</h4><p>Model dua inersia mengabaikan kelenturan sabuk, redaman, kelenturan lokal kopling, dan perubahan kekakuan akibat sambungan. Hasilnya merupakan pendekatan untuk pemeriksaan awal.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan geometri poros dan perakitan menjadi masukan langsung bagi keputusan desain kopling serta verifikasi frekuensi alami.</p>
   <h4>Kesalahan umum</h4><p>Menganggap roda puli sebagai massa tanpa inersia, menggunakan panjang poros total ketika sebagian poros terkunci oleh bantalan, atau mengabaikan efek sabuk dapat menghasilkan prediksi yang tidak mewakili kondisi bengkel.</p>
   <p><strong>Sumber:</strong> Rao (2018) Bab 5</p>
@@ -1204,7 +1204,7 @@
   <h4>Batas Cakupan</h4><p>Rasio kecepatan harus didefinisikan terhadap sisi acuan sebelum memakai J_eq.</p>
   <h4>Keterkaitan</h4><p>Keputusan pemilihan kopling mengikuti hasil identifikasi kesalahan bengkel dan menjadi dasar prosedur hitung verifikasi akhir.</p>
   <h4>Kesalahan umum</h4><p>Memilih kopling hanya dari daya motor tanpa memeriksa torsi start dan harmonik beban dapat menyebabkan elemen elastis terlalu lunak atau kapasitas transien tidak memadai.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>C. Studi Penutup: Poros Penggerak Kompresor dengan Dua Roda dan Satu Kopling: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -1303,11 +1303,11 @@
   <h4>Poin bahasan</h4><p>Daftar sumber eksitasi mencakup frekuensi putaran dan harmonik torsi mesin.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio pemisahan frekuensi dapat dinyatakan sebagai |f_n−f_e|/f_e, dengan f_e sebagai frekuensi eksitasi yang sedang diperiksa.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π); Margin relatif = |f_n−f_e|/f_e.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk poros kipas dengan G = 80 GPa, d = 0,020 m, L = 1,20 m, J_1 = 0,12 kg·m², dan J_2 = 0,08 kg·m², frekuensi alami dari perhitungan adalah 23,5 Hz. Jika harmonik torsi yang diperiksa berada pada 18 Hz, margin relatif = |23,5−18|/18 = 0,306 atau 30,6%. Angka ini merupakan hasil perbandingan contoh, bukan ambang aman universal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros transmisi d = 0,026 m (I_p = 4,487 × 10⁻⁸ m⁴), L = 1,05 m, G = 80 GPa memberi k_t = 3.419 N·m/rad. Dengan J_1 = 0,14 kg·m² dan J_2 = 0,10 kg·m², ω_n = √(3.419 × 0,24 / 0,014) = 242,1 rad/s (f_n = 38,5 Hz). Latihan: hitung f_n jika J_2 menjadi 0,20 kg·m².</p>
   <h4>Batas Cakupan</h4><p>Kriteria penerimaan harus ditentukan dari standar yang berlaku, karakteristik redaman, rentang kecepatan, dan konsekuensi kegagalan kipas.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan margin membantu memilih rentang kecepatan operasi yang menghindari penguatan respons dekat resonansi.</p>
   <h4>Kesalahan umum</h4><p>Menganggap faktor keamanan material yang tinggi otomatis menjamin jarak resonansi memadai adalah kekeliruan desain.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>E. Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -1317,11 +1317,11 @@
   <h4>Poin bahasan</h4><p>Eksitasi berulang dekat frekuensi alami dapat menaikkan amplitudo puntir; Tegangan siklik pada perubahan penampang dapat memicu retak lelah.</p>
   <h4>Definisi &amp; notasi</h4><p>Mode gagal yang relevan meliputi retak lelah torsional, kegagalan pasak, kerusakan kopling, dan pelonggaran sambungan akibat respons berulang.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada konveyor dengan G = 80 GPa, d = 0,020 m, L = 1,20 m, J_1 = 0,12 kg·m², dan J_2 = 0,08 kg·m², k_t = 1.047,2 N·m/rad dan f_n = 23,5 Hz. Jika siklus masuk material berulang pada 23,5 Hz, sistem berpotensi mengalami respons torsional besar; pemeriksaan lanjutan perlu mengukur amplitudo torsi dan kondisi sambungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pengaduk d = 0,028 m (I_p = 6,032 × 10⁻⁸ m⁴), L = 1,35 m, G = 80 GPa memberi k_t = 3.575 N·m/rad. Dengan J_1 = 0,22 kg·m² dan J_2 = 0,16 kg·m², ω_n = √(3.575 × 0,38 / 0,0352) = 196,4 rad/s (f_n = 31,3 Hz). Latihan: hitung rasio amplitudo θ_1/θ_2 = J_2/J_1.</p>
   <h4>Batas Cakupan</h4><p>Frekuensi alami saja tidak menentukan umur lelah; spektrum beban, konsentrasi tegangan, material, dan redaman harus ikut dinilai.</p>
   <h4>Keterkaitan</h4><p>Analisis ini mendasari inspeksi berkala pada akar pasak, alur poros, dan elemen elastomer kopling.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan harmonik beban yang lebih tinggi dapat melewatkan kondisi resonansi meskipun frekuensi putaran dasar tampak jauh.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>F. Latihan Menghitung Frekuensi Torsional Sistem Dua Cakram: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
@@ -1331,11 +1331,11 @@
   <h4>Poin bahasan</h4><p>Catat rasio transmisi, inersia setiap komponen, dan kekakuan torsional kopling dari katalog.</p>
   <h4>Definisi &amp; notasi</h4><p>J_eq = n²J adalah inersia yang direfleksikan melalui rasio kecepatan n, dengan definisi sisi acuan rasio harus dinyatakan secara konsisten.</p>
   <h4>Rumus &amp; prosedur</h4><p>J_eq = n² J; I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Blower memakai rasio kecepatan n = 0,80 dan katalog motor mencantumkan J = 0,10 kg·m² pada sisi motor. Inersia refleksi pada sisi keluaran adalah J_eq = 0,80² · 0,10 = 0,064 kg·m². Dengan inersia rotor blower J_2 = 0,15 kg·m² dan poros keluaran G = 80 GPa, d = 0,020 m, L = 1,20 m, diperoleh k_t = 1.047,2 N·m/rad. Maka ω_n = √(1.047,2(0,064+0,15)/(0,064·0,15)) = 153,0 rad/s dan f_n = 24,4 Hz.</p>
-  <h4>Batas Cakupan</h4><p>Konvensi rasio transmisi katalog dapat berbeda antarprodusen; pastikan J_eq dirujuk ke sisi poros yang sama dengan model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Blower memakai rasio kecepatan n = 0,80 dan katalog motor mencantumkan J = 0,10 kg·m² pada sisi motor. Inersia refleksi pada sisi keluaran adalah J_eq = 0,80² · 0,10 = 0,064 kg·m². Dengan inersia rotor blower J_2 = 0,15 kg·m² dan poros keluaran G = 80 GPa, d = 0,020 m, L = 1,20 m, diperoleh k_t = 1.047,2 N·m/rad. Maka ω_n = √(1.047,2(0,064+0,15)/(0,064·0,15)) = 152,8 rad/s dan f_n = 24,3 Hz.</p>
+  <h4>Batas Cakupan</h4><p>Konvensi rasio transmisi katalog dapat berbeda antarprodusen.</p>
   <h4>Keterkaitan</h4><p>Data katalog yang tervalidasi memungkinkan evaluasi awal pilihan kopling sebelum uji torsional pada unit blower.</p>
   <h4>Kesalahan umum</h4><p>Merefleksikan inersia dengan n alih-alih n² menghasilkan nilai dinamis yang salah.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
 </details>
 
@@ -1354,7 +1354,7 @@
   <h4>Batas Cakupan</h4><p>Perbandingan kapasitas terhadap tuntutan tidak menggantikan analisis respons torsional seluruh sistem atau verifikasi umur lelah poros engkol.</p>
   <h4>Keterkaitan</h4><p>Hasil pemeriksaan batas aman menjadi masukan untuk pemilihan komponen katalog dan keputusan desain akhir.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kapasitas torsi puncak sesaat sebagai kapasitas dinamis kontinu dapat memberi kesan aman yang keliru.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>B. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -1382,7 +1382,7 @@
   <h4>Batas Cakupan</h4><p>Katalog tidak selalu menyediakan data cukup untuk menghitung respons seluruh rangkaian poros.</p>
   <h4>Keterkaitan</h4><p>Data katalog terverifikasi menjadi dasar pemeriksaan silang terhadap hitungan tangan dan gambar pemasangan.</p>
   <h4>Kesalahan umum</h4><p>Memilih komponen hanya dari diameter luar tanpa memeriksa batas putaran dan kapasitas dinamis berisiko menghasilkan komponen yang tidak sesuai.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>D. Peredam Torsional Viskos pada Ujung Poros Engkol Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -1392,7 +1392,7 @@
   <h4>Poin bahasan</h4><p>Gunakan geometri poros dan modulus geser dengan satuan konsisten; Periksa apakah momen inersia kedua sisi mengacu pada sumbu yang sama.</p>
   <h4>Definisi &amp; notasi</h4><p>Frekuensi alami torsional adalah frekuensi osilasi bebas yang ditentukan oleh kekakuan puntir dan momen inersia sistem.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan d = 0,020 m, G = 80 × 10⁹ Pa, dan L = 0,50 m, I_p = π(0,020)⁴/32 ≈ 1,571 × 10⁻⁸ m⁴ dan k_t ≈ 2513 N·m/rad. Dengan J_1 = 0,12 kg·m² dan J_2 = 0,08 kg·m², ω_n = √(2513 × 0,20/0,0096) ≈ 228,8 rad/s, sehingga f_n ≈ 36,4 Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros peredam d = 0,024 m (I_p = 3,257 × 10⁻⁸ m⁴), L = 0,65 m, G = 80 GPa memberi k_t = 4.009 N·m/rad. Dengan J_1 = 0,15 kg·m² dan J_2 = 0,09 kg·m², ω_n = √(4.009 × 0,24 / 0,0135) = 266,9 rad/s (f_n = 42,5 Hz). Latihan: tentukan redaman c_t untuk ζ = 0,12.</p>
   <h4>Batas Cakupan</h4><p>Model dua inersia tidak mencakup seluruh distribusi massa, kekakuan, redaman, maupun eksitasi periodik mesin kompresor.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan ini memberi nilai pembanding awal bagi model analisis torsional multitingkat.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan diameter dalam milimeter sementara panjang poros dinyatakan dalam meter membuat kekakuan puntir meleset besar karena diameter berpangkat empat.</p>
@@ -1406,7 +1406,7 @@
   <h4>Poin bahasan</h4><p>Gunakan alat penarik atau pemasang yang ditentukan agar hub tidak menerima pukulan langsung.</p>
   <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan adalah penyimpangan dari prosedur pemasangan atau penanganan yang dapat merusak komponen maupun mengubah kondisi kerja sistem.</p>
   <h4>Rumus &amp; prosedur</h4><p>T_baut harus mengikuti nilai dan metode pengencangan yang ditetapkan pabrikan untuk sambungan terkait.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada truk yang menggunakan baut berulir metrik, teknisi harus memakai nilai torsi dari manual untuk ukuran, kelas kekuatan, dan kondisi pelumasan yang benar; nilai generik tanpa identifikasi sambungan tidak dapat dipastikan aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baut pengikat hub peredam viskos M12 kelas 10.9 (diameter nominal 12 mm, koefisien torsi K = 0,20) memerlukan gaya prakencang F_i = 42.000 N. Torsi pengencangan T = K·F_i·d = 0,20 × 42.000 × 0,012 = 100,8 N·m. Latihan: hitung torsi jika baut dilumasi sehingga K turun menjadi 0,15.</p>
   <h4>Batas Cakupan</h4><p>Tidak ada nilai torsi baut universal karena kapasitas sambungan dipengaruhi ukuran, kelas baut, pelumasan, dan geometri sambungan.</p>
   <h4>Keterkaitan</h4><p>Catatan pemasangan perlu disimpan bersama nomor seri komponen agar inspeksi dan penelusuran kegagalan dapat dilakukan.</p>
   <h4>Kesalahan umum</h4><p>Memukul peredam hingga masuk ke poros dapat merusak bantalan, hub, atau elemen internal tanpa tanda kerusakan langsung.</p>
@@ -1438,7 +1438,7 @@
   <h4>Batas Cakupan</h4><p>Persamaan ω_cr = √(k/m) berlaku untuk model translasi satu derajat kebebasan dan tidak boleh digunakan langsung sebagai rumus torsional.</p>
   <h4>Keterkaitan</h4><p>Notasi yang seragam menghubungkan data eksperimen, hitungan tangan, katalog, dan laporan analisis.</p>
   <h4>Kesalahan umum</h4><p>Mencampur Hz dengan rad/s tanpa faktor 2π menyebabkan salah tafsir frekuensi resonansi.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
 </details>
 
@@ -1453,7 +1453,7 @@
   <h4>Poin bahasan</h4><p>Untuk poros pejal, hitung momen inersia polar penampang dari diameternya.</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak relatif terhadap kecepatan kritis dihitung sebagai |N_op − N_cr| ÷ N_cr × 100%, dengan N_op sebagai putaran kerja dan N_cr sebagai putaran kritis torsional.</p>
   <h4>Rumus &amp; prosedur</h4><p>I_p = πd⁴/32; k_t = G·I_p/L; ω_n = √(k_t(J_1+J_2)/(J_1J_2)); f_n = ω_n/(2π); N_cr = 60ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk poros generator dengan G = 80 × 10⁹ Pa, d = 0,04 m, L = 1,2 m, J_1 = 0,8 kg·m², dan J_2 = 1,2 kg·m², diperoleh I_p = π(0,04)⁴/32 = 2,513 × 10⁻⁷ m⁴ dan k_t = 80 × 10⁹ × 2,513 × 10⁻⁷/1,2 = 16.755 N·m/rad. Selanjutnya ω_n = √(16.755 × 2,0/(0,8 × 1,2)) = 186,8 rad/s, sehingga f_n = 29,7 Hz dan N_cr ≈ 1.784 rpm. Pada putaran kerja 1.500 rpm, jarak relatifnya sekitar 15,9%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros turbin-generator d = 0,055 m (I_p = 8,982 × 10⁻⁷ m⁴), L = 1,40 m, G = 79 GPa memiliki k_t = 50.684 N·m/rad. Dengan J_1 = 1,60 kg·m² dan J_2 = 2,40 kg·m², ω_n = √(50.684 × 4,00 / 3,84) = 229,8 rad/s (f_n = 36,6 Hz). Latihan: cek jarak aman terhadap putaran kerja 1.500 rpm.</p>
   <h4>Batas Cakupan</h4><p>Hasil ini berlaku sebagai estimasi model dua inersia dengan poros seragam dan tumpuan yang tidak menambahkan kekakuan torsional signifikan; jarak 15,9% bukan bukti tunggal bahwa operasi aman.</p>
   <h4>Keterkaitan</h4><p>Pemeriksaan hitungan tangan menjadi pembanding awal bagi model transfer-matrix atau model elemen hingga yang memasukkan beberapa massa dan beberapa segmen poros.</p>
   <h4>Kesalahan umum</h4><p>Jangan mencampur satuan diameter milimeter dengan panjang meter saat menghitung I_p dan k_t, sebab kekeliruan skala pada diameter berpangkat empat dapat sangat mengubah hasil.</p>
@@ -1471,7 +1471,7 @@
   <h4>Batas Cakupan</h4><p>Relasi reduksi inersia itu hanya tepat untuk definisi rasio n yang dinyatakan dan transmisi ideal.</p>
   <h4>Keterkaitan</h4><p>Setelah acuan besaran dipastikan, hasil pengukuran tachometer dan analisis orde dapat digunakan untuk membedakan resonansi torsional dari getaran yang bersumber pada komponen lain.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan yang lazim ialah memakai rpm motor untuk menilai resonansi sisi pompa tanpa mengubah basis kecepatan, atau menganggap setiap puncak spektrum pada putaran tertentu sebagai kecepatan kritis torsional.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>C. Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -1485,7 +1485,7 @@
   <h4>Batas Cakupan</h4><p>Tidak ada satu persentase pemisahan yang otomatis menjamin aman untuk semua turbin dan kompresor.</p>
   <h4>Keterkaitan</h4><p>Keputusan ini meneruskan hasil identifikasi mode dan sumber eksitasi menjadi persyaratan desain, pengujian, dan pembatasan rentang operasi.</p>
   <h4>Kesalahan umum</h4><p>Menetapkan desain hanya dari jarak putaran kontinu dapat melewatkan resonansi yang dilalui saat akselerasi atau resonansi harmonik yang tetap berada dekat dengan frekuensi eksitasi.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>D. Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -1499,7 +1499,7 @@
   <h4>Batas Cakupan</h4><p>Satuan rad sering diperlakukan tak berdimensi dalam analisis dimensional, tetapi pencantumannya pada besaran sudut tetap membantu mencegah kekeliruan konversi.</p>
   <h4>Keterkaitan</h4><p>Notasi yang seragam memungkinkan hasil pengukuran sudut puntir dan torsi pada rol dicocokkan dengan parameter model dinamis.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan notasi yang umum ialah memakai simbol N untuk kecepatan putaran sekaligus gaya dalam catatan yang sama tanpa memberi indeks atau keterangan.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
   <details>
   <summary><h3>E. Batas Aman Jarak Putaran Kerja terhadap Kecepatan Kritis Torsional: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -1532,7 +1532,7 @@
   <h4>Batas Cakupan</h4><p>Nilai putaran dari tachometer harus menggunakan basis yang sama dengan data getaran.</p>
   <h4>Keterkaitan</h4><p>Notasi ini menjadi dasar untuk menghubungkan pembacaan tachometer dengan spektrum getaran dan kurva amplitudo terhadap putaran.</p>
   <h4>Kesalahan umum</h4><p>Mencampur satuan rpm, Hz, dan rad/s dapat menghasilkan penentuan lokasi puncak respons yang keliru.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary)</p>
   </details>
   <details>
   <summary><h3>B. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -1554,13 +1554,13 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun alur pengolahan data run-up dari pemeriksaan awal sampai estimasi kecepatan kritis.</p>
   <h4>Poin bahasan</h4><p>Periksa pemasangan sensor, arah ukur lateral, kalibrasi, dan kanal tachometer sebelum mesin dijalankan.</p>
-  <h4>Definisi &amp; notasi</h4><p>puncak_respons = Nilai amplitudo lokal yang menonjol pada kurva getaran terhadap putaran dan perlu diperiksa terhadap data fase serta spektrum.</p>
+  <h4>Definisi &amp; notasi</h4><p>puncak_respons = Nilai amplitudo lokal yang menonjol pada kurva getaran terhadap putaran dan perlu diperiksa terhadap data fase serta spektrum; tachometer = Alat yang menyediakan referensi putaran poros untuk mengaitkan respons dinamik dengan kecepatan operasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>f₁X = N/60; ω₁X = 2πN/60; N_cr ≈ N_puncak.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada turbin kecil, puncak respons lateral yang konsisten terukur pada 2400 rpm. Frekuensi 1X pada titik itu adalah 2400/60 = 40 Hz dan frekuensi sudutnya 2π × 40 ≈ 251,33 rad/s; estimasi awal kecepatan kritis adalah 2400 rpm.</p>
   <h4>Batas Cakupan</h4><p>Puncak tunggal tidak cukup untuk menetapkan mode kritis apabila gangguan proses, perubahan beban, atau kualitas sinyal dapat menjelaskan lonjakan tersebut.</p>
   <h4>Keterkaitan</h4><p>Langkah ini menerapkan notasi pada subbab A dan memakai interpretasi model sederhana yang dibahas pada subbab B.</p>
   <h4>Kesalahan umum</h4><p>Mengambil nilai maksimum dari satu kanal tanpa memeriksa tachometer, fase, atau pengulangan sapuan dapat menandai gangguan sebagai resonansi.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>D. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
@@ -1582,13 +1582,13 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara menilai jarak operasi terhadap kecepatan kritis tanpa mengabaikan kriteria penerimaan yang relevan.</p>
   <h4>Poin bahasan</h4><p>Tentukan kecepatan kritis dari data tervalidasi dan identifikasi rentang ketidakpastian pengukurannya.</p>
-  <h4>Definisi &amp; notasi</h4><p>faktor_pemisahan = Ukuran jarak antara kecepatan operasi dan kecepatan kritis menurut definisi yang ditetapkan dalam standar atau spesifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>faktor_pemisahan = Ukuran jarak antara kecepatan operasi dan kecepatan kritis menurut definisi yang ditetapkan dalam standar atau spesifikasi; batas_getaran = Kriteria penerimaan atau tindakan yang ditetapkan untuk amplitudo getaran pada kondisi operasi tertentu.</p>
   <h4>Rumus &amp; prosedur</h4><p>f_n = N_cr/60; S = |N_op − N_cr|/N_cr.</p>
   <h4>Contoh &amp; latihan</h4><p>Generator memiliki kecepatan kritis terukur 3000 rpm dan kecepatan operasi kontinu 3600 rpm. Faktor pemisahan menurut definisi S di atas adalah |3600 − 3000|/3000 = 0,20 atau 20 persen. Penerimaan nilai tersebut tetap harus diperiksa terhadap kriteria proyek yang berlaku.</p>
-  <h4>Batas Cakupan</h4><p>Nilai faktor pemisahan pada contoh bukan batas universal; batas penerimaan bergantung pada jenis mesin, konfigurasi rotor, standar, dan spesifikasi yang disetujui.</p>
+  <h4>Batas Cakupan</h4><p>Nilai faktor pemisahan pada contoh bukan batas universal.</p>
   <h4>Keterkaitan</h4><p>Penilaian keselamatan menggunakan hasil estimasi kritis dan pembacaan grafik, lalu menerjemahkannya menjadi keputusan operasi yang terdokumentasi.</p>
   <h4>Kesalahan umum</h4><p>Menganggap satu angka faktor pemisahan sebagai aturan umum untuk semua mesin dapat menghasilkan keputusan operasi yang tidak sesuai.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>F. Pengukuran Kecepatan Kritis Lateral dengan Uji Lari Naik (Run-Up) Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -1596,13 +1596,13 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kondisi yang dapat merusak mesin atau membuat hasil run-up tidak dapat dipercaya.</p>
   <h4>Poin bahasan</h4><p>Hentikan pengujian jika getaran meningkat tajam, muncul bunyi benturan, atau terjadi indikasi gesekan rotor dengan komponen diam.</p>
-  <h4>Definisi &amp; notasi</h4><p>sinyal_jenuh = Kondisi ketika keluaran sensor atau sistem akuisisi mencapai batas rentangnya sehingga amplitudo sebenarnya tidak lagi terwakili.</p>
+  <h4>Definisi &amp; notasi</h4><p>sinyal_jenuh = Kondisi ketika keluaran sensor atau sistem akuisisi mencapai batas rentangnya sehingga amplitudo sebenarnya tidak lagi terwakili; gesekan_rotor = Kontak tidak diinginkan antara bagian rotor dan bagian stasioner yang dapat menimbulkan panas, kerusakan, dan perubahan respons.</p>
   <h4>Rumus &amp; prosedur</h4><p>f₁X = N/60.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada blower, alarm getaran aktif saat pembacaan putaran 1500 rpm. Frekuensi 1X pada saat itu adalah 1500/60 = 25 Hz. Pengujian dihentikan dan kondisi mesin diperiksa, bukan diteruskan hanya untuk mencari puncak yang lebih tinggi.</p>
   <h4>Batas Cakupan</h4><p>Penghentian uji harus mengikuti batas proteksi mesin dan prosedur keselamatan fasilitas.</p>
   <h4>Keterkaitan</h4><p>Pencegahan mode gagal melindungi mesin sekaligus menjaga agar data run-up yang dipakai untuk menetapkan kecepatan kritis tetap sahih.</p>
   <h4>Kesalahan umum</h4><p>Menonaktifkan proteksi atau meneruskan pengujian setelah tanda bahaya muncul dapat meningkatkan risiko kerusakan rotor dan membahayakan personel.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
 </details>
 
@@ -1617,7 +1617,7 @@
   <h4>Poin bahasan</h4><p>Catat satuan frekuensi pada grafik, misalnya Hz, rad/s, atau siklus per menit, sebelum membandingkan nilainya.</p>
   <h4>Definisi &amp; notasi</h4><p>Resonansi torsional terjadi ketika frekuensi eksitasi torsi berada dekat frekuensi alami torsional sehingga respons sudut atau tegangan bolak-balik meningkat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk dua inersia yang dihubungkan poros elastis, k_t = G·I_p/L, I_p = πd⁴/32, ω_n = √(k_t(J_1+J_2)/(J_1J_2)), dan f_n = ω_n/(2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk poros baja dengan G = 80 × 10⁹ Pa, d = 0,04 m, L = 0,8 m, J_1 = 0,12 kg·m², dan J_2 = 0,08 kg·m², I_p = π(0,04)⁴/32 = 2,513 × 10⁻⁷ m⁴. Maka k_t = 80 × 10⁹ × 2,513 × 10⁻⁷/0,8 = 25.133 N·m/rad, ω_n = √(25.133 × 0,20/(0,12 × 0,08)) = 723,6 rad/s, dan f_n = 723,6/(2π) = 115,2 Hz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros pompa berdiameter d = 0,036 m (I_p = 1,649 × 10⁻⁷ m⁴), L = 0,75 m, G = 80 GPa memberi k_t = 17.589 N·m/rad. Dengan J_1 = 0,18 kg·m² dan J_2 = 0,11 kg·m², ω_n = √(17.589 × 0,29 / 0,0198) = 507,6 rad/s (f_n = 80,8 Hz). Latihan: hitung tegangan geser dinamik untuk amplitudo puntir 0,008 rad.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan dua inersia merupakan penyederhanaan; poros bertingkat, kopling fleksibel, dan beberapa massa rotor memerlukan model sistem dengan banyak derajat kebebasan.</p>
   <h4>Keterkaitan</h4><p>Hasil pembacaan grafik menjadi masukan untuk evaluasi batas aman tegangan bolak-balik dan penentuan rentang kecepatan terlarang.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan putaran poros dalam rpm langsung dengan frekuensi alami dalam Hz tanpa konversi dan tanpa memperhitungkan orde harmonik.</p>
@@ -1635,7 +1635,7 @@
   <h4>Batas Cakupan</h4><p>Nilai tegangan nominal saja tidak cukup untuk menyatakan aman.</p>
   <h4>Keterkaitan</h4><p>Kriteria batas aman mengubah hasil analisis resonansi menjadi persyaratan dimensi poros, material, dan pembatasan operasi.</p>
   <h4>Kesalahan umum</h4><p>Menganggap faktor keamanan terhadap luluh statis otomatis menjamin umur lelah saat poros menerima torsi siklik dekat resonansi.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>C. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -1663,7 +1663,7 @@
   <h4>Batas Cakupan</h4><p>Data katalog hanya berlaku untuk konfigurasi, suhu, dan kondisi pemasangan yang dinyatakan pabrikan.</p>
   <h4>Keterkaitan</h4><p>Pemilihan komponen harus diselaraskan dengan analisis sistem lengkap agar komponen pengganti tidak memindahkan resonansi ke rentang operasi.</p>
   <h4>Kesalahan umum</h4><p>Memilih kopling hanya karena diameter lubang dan torsi nominalnya cocok, sementara kekakuan torsional atau batas kecepatan tidak diperiksa.</p>
-  <p><strong>Sumber:</strong> Norton (2020) Machine Design</p>
+  <p><strong>Sumber:</strong> Norton (2020) Machine Design: An Integrated Approach (6th ed., Pearson) Bab 10</p>
   </details>
   <details>
   <summary><h3>E. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
@@ -1691,7 +1691,7 @@
   <h4>Batas Cakupan</h4><p>Perhitungan tersebut menganggap poros bulat pejal dan torsi seragam.</p>
   <h4>Keterkaitan</h4><p>Mutu pelaksanaan menentukan apakah kondisi nyata tetap sesuai asumsi analisis dan spesifikasi komponen.</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan bekas retak dengan menggerinda tanpa memeriksa kedalaman retak, diameter akhir, radius transisi, dan kelayakan poros untuk dipakai kembali.</p>
-  <p><strong>Sumber:</strong> API 684</p>
+  <p><strong>Sumber:</strong> API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
   <details>
   <summary><h3>G. Mode Gagal Lelah Poros akibat Resonansi Torsional yang Terlewat: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -1705,6 +1705,6 @@
   <h4>Batas Cakupan</h4><p>Keputusan akhir tidak boleh didasarkan pada frekuensi alami poros terisolasi saja.</p>
   <h4>Keterkaitan</h4><p>Dokumentasi keputusan menghubungkan analisis resonansi, kriteria lelah, pemilihan komponen, dan prosedur operasi menjadi satu dasar persetujuan desain.</p>
   <h4>Kesalahan umum</h4><p>Menyetujui rancangan hanya karena frekuensi alami nominal berada di luar putaran operasi normal, tanpa memeriksa harmonik, transien, dan variasi parameter.</p>
-  <p><strong>Sumber:</strong> ISO 2041:2018 / API 684</p>
+  <p><strong>Sumber:</strong> ISO 2041:2018 Klausul 2.2 (Mechanical Vibration Vocabulary) / API 684 Pasal 2.6 (Tutorial on Rotordynamics)</p>
   </details>
 </details>
