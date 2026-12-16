@@ -839,7 +839,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh:</strong> Kalimat 'Tidak benar bahwa proyek tersebut tidak lulus uji' memiliki inti $p$: 'proyek tersebut lulus uji'. Bentuk logisnya $\neg(\neg p) \equiv p$, sehingga kalimat ringkas yang ekuivalen adalah 'Proyek tersebut lulus uji'.</p>
   <ul>
-    <li>Sederhanakan kalimat logis berikut ke bentuk positif: 'Bukan tidak mungkin bahwa ia tidak hadir'? (Hati-hati dengan jumlah ingkar!) <strong>Kunci:</strong> 3 ingkar ('bukan', 'tidak', 'tidak') = $\neg\neg\neg p \equiv \neg p$, yaitu 'Mungkin ia tidak hadir' (atau 'Tidak mungkin ia hadir' bergantung cakupan 'mungkin').</li>
+    <li>Sederhanakan kalimat logis berikut ke bentuk positif: 'Bukan tidak benar bahwa ia tidak hadir'? (Hati-hati dengan jumlah ingkar!) <strong>Kunci:</strong> 3 ingkar ('bukan', 'tidak', 'tidak') = $\neg\neg\neg p \equiv \neg p$, yaitu 'Mungkin ia tidak hadir' (atau 'Tidak mungkin ia hadir' bergantung cakupan 'mungkin').</li>
     <li>Sederhanakan: 'Tidak benar bahwa tidak ada siswa yang terlambat' (dalam logika kalimat 'bukan tidak ada'). <strong>Kunci:</strong> Ada siswa yang terlambat.</li>
   </ul>
 
@@ -928,12 +928,8 @@
 
   <h4>Rumus &amp; prosedur</h4>
   <ul>
-    <li>Arah kanan-ke-kiri ($
-eg
-eg A 	o A$): untuk menghapus negasi ganda.</li>
-    <li>Arah kiri-ke-kanan ($A 	o 
-eg
-eg A$): untuk memunculkan negasi agar dapat difaktorkan oleh De Morgan.</li>
+    <li>Arah kanan-ke-kiri ($\neg\neg A \to A$): untuk menghapus negasi ganda.</li>
+    <li>Arah kiri-ke-kanan ($A \to \neg\neg A$): untuk memunculkan negasi agar dapat difaktorkan oleh De Morgan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1973,7 +1969,7 @@ eg A$): untuk memunculkan negasi agar dapat difaktorkan oleh De Morgan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kali satu tanda $\neg$ melintasi satu operator $\land$, tepat satu perubahan operator ($\land 	o \lor$) terjadi dan setiap operan langsung mendapat satu tanda $\neg$.</p>
+  <p>Setiap kali satu tanda $\neg$ melintasi satu operator $\land$, tepat satu perubahan operator ($\land \to \lor$) terjadi dan setiap operan langsung mendapat satu tanda $\neg$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ul>
@@ -3089,7 +3085,7 @@ eg A$): untuk memunculkan negasi agar dapat difaktorkan oleh De Morgan.</li>
   <p><strong>Contoh:</strong> Buktikan $p \to (q \land r) \equiv (p \to q) \land (p \to r)$.<br>1. $\neg p \lor (q \land r)$ (hukum implikasi)<br>2. $(\neg p \lor q) \land (\neg p \lor r)$ (distributif kedua)<br>3. $(p \to q) \land (p \to r)$ (hukum implikasi).</p>
   <ul>
     <li>Buktikan tanpa tabel bahwa $p \to (q \lor r) \equiv (p \to q) \lor (p \to r)$! <strong>Kunci:</strong> $\neg p \lor (q \lor r) \equiv (\neg p \lor \neg p) \lor (q \lor r) \equiv (\neg p \lor q) \lor (\neg p \lor r) \equiv (p \to q) \lor (p \to r)$.</li>
-    <li>Buktikan bahwa $\neg(p \to q) \to \neg p$ adalah tautologi ($T$)! <strong>Kunci:</strong> $\neg(p \land \neg q) \lor \neg p \equiv (\neg p \lor q) \lor \neg p \equiv \neg p \lor q$ (tunggu: uji $p = B, q = S$: $\neg(B \to S) \to \neg B = B \to S = S$! Maka bukan tautologi ,  pembuktian aljabar berhasil menangkap kesalahan klaim!).</li>
+    <li>Buktikan bahwa $\neg(p \to q) \to p$ adalah tautologi ($T$)! <strong>Kunci:</strong> $\neg(p \to q) \to p \equiv \neg(\neg(p \to q)) \lor p \equiv (p \to q) \lor p \equiv (\neg p \lor q) \lor p \equiv (\neg p \lor p) \lor q \equiv T \lor q \equiv T$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -3567,8 +3563,7 @@ eg A$): untuk memunculkan negasi agar dapat difaktorkan oleh De Morgan.</li>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjaga prioritas operator ($
-eg > \land > \lor > 	o > \leftrightarrow$) dan mencegah perubahan makna saat menyederhanakan.</p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjaga prioritas operator ($\neg > \land > \lor > \to > \leftrightarrow$) dan mencegah perubahan makna saat menyederhanakan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4086,7 +4081,7 @@ eg > \land > \lor > 	o > \leftrightarrow$) dan mencegah perubahan makna saat men
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh:</strong> Melanjutkan contoh subbab A: 'akses diberikan ($r$) jika (ijazah terverifikasi ($p$) dan tidak melanggar ($\neg q$)), atau memiliki rekomendasi ($r_s$)' ditulis sebagai $((p \land \neg q) \lor r_s) \to r$.</p>
   <ul>
-    <li>Terjemahkan ke simbol: 'Anda tidak boleh mendaftar kecuali berumur minimal 17 tahun ($p$) dan membawa KTP ($q$)'! <strong>Kunci:</strong> $\neg(p \land q) \to \neg d$ (atau $d \to (p \land q)$).</li>
+    <li>Terjemahkan ke simbol: 'Anda tidak boleh mendaftar ($d$ = boleh mendaftar) kecuali berumur minimal 17 tahun ($p$) dan membawa KTP ($q$)'! <strong>Kunci:</strong> $\neg(p \land q) \to \neg d$ (atau $d \to (p \land q)$).</li>
     <li>Mengapa 'Lampu menyala hanya jika sakelar ditekan' ditulis $l \to s$ bukan $s \to l$? <strong>Kunci:</strong> Karena jika lampu menyala, sakelar pasti ditekan; namun menekan sakelar belum tentu menyalakan lampu (misalnya listrik padam).</li>
   </ul>
 
@@ -4776,11 +4771,11 @@ eg > \land > \lor > 	o > \leftrightarrow$) dan mencegah perubahan makna saat men
     <li>Langkah 1 (Eliminasi): ganti $p \leftrightarrow q \equiv (p \to q) \land (q \to p)$ dan $p \to q \equiv \neg p \lor q$.</li>
     <li>Langkah 2 (Negasi dalam): terapkan $\neg(\neg p) \equiv p$, $\neg(p \land q) \equiv \neg p \lor \neg q$, dan $\neg(p \lor q) \equiv \neg p \land \neg q$ hingga negasi hanya menempel pada variabel atom.</li>
     <li>Langkah 3 (Reduksi struktur): gunakan distributif, absorpsi $p \lor (p \land q) \equiv p$ dan $p \land (p \lor q) \equiv p$, idempoten, negasi, identitas, serta dominasi untuk memangkas suku berlebih.</li>
-    <li>Langkah 4 (Uji silang): cek hasil akhir pada kombinasi nilai kritis (misalnya $p=T, q=F$ dan sebaliknya) serta pastikan prinsip dualitas terpenuhi bila rumus diuji terhadap bentuk dualnya.</li>
+    <li>Langkah 4 (Uji silang): cek hasil akhir pada kombinasi nilai kritis (misalnya $p=B, q=S$ dan sebaliknya) serta pastikan prinsip dualitas terpenuhi bila rumus diuji terhadap bentuk dualnya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Audit klaim penyederhanaan $\neg(p \to (q \land \neg p)) \equiv p$: langkah pertama mengubah implikasi menjadi $\neg(\neg p \lor (q \land \neg p))$; hukum absorpsi menyederhanakan bagian dalam kurung menjadi $\neg(\neg p)$; negasi ganda menghasilkan $p$. Uji silang saat $p=F, q=T$ memberi ruas kiri $\neg(F \to T) = \neg T = F$ dan ruas kanan $F$ (cocok).</p>
+  <p><strong>Contoh:</strong> Audit klaim penyederhanaan $\neg(p \to (q \land \neg p)) \equiv p$: langkah pertama mengubah implikasi menjadi $\neg(\neg p \lor (q \land \neg p))$; hukum absorpsi menyederhanakan bagian dalam kurung menjadi $\neg(\neg p)$; negasi ganda menghasilkan $p$. Uji silang saat $p=S, q=B$ memberi ruas kiri $\neg(S \to B) = \neg B = S$ dan ruas kanan $S$ (cocok).</p>
   <ul>
     <li>Sederhanakan dan audit setiap langkah dari $\neg((p \land q) \to p)$ lalu tuliskan hukum yang dipakai pada tiap baris! <strong>Kunci:</strong> $\neg(\neg(p \land q) \lor p) \equiv (p \land q) \land \neg p \equiv (p \land \neg p) \land q \equiv F \land q \equiv F$ (eliminasi implikasi, De Morgan + negasi ganda, asosiatif + komutatif, hukum negasi, hukum dominasi).</li>
     <li>Temukan letak kesalahan pada rantai klaim $\neg(p \lor (q \land r)) \equiv \neg p \land \neg q \land \neg r$ dan perbaiki hasil akhirnya! <strong>Kunci:</strong> Saat mendorong negasi ke dalam $(q \land r)$, perangkai $\land$ lupa ditukar menjadi $\lor$; perbaikan yang benar adalah $\neg p \land (\neg q \lor \neg r)$.</li>
