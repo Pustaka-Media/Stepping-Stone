@@ -2,4229 +2,653 @@
 
 <h2>Daftar Bab Buku 20</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Dilatasi dan Kesebangunan" menguraikan rangkaian bab berikut: pengertian dilatasi dan faktor skala; pusat dilatasi di titik asal; pusat dilatasi sembarang; koordinat bayangan hasil dilatasi; matriks dilatasi; dilatasi dengan faktor negatif; sifat kesebangunan pada bangun; perbandingan sisi bangun sebangun — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 05. Transformasi, Inversi &amp; Proyeksi yang sama — Buku 18 ("Translasi dan Rotasi"); Buku 19 ("Refleksi dan Simetri") — membahas pokoknya masing-masing dan tidak diulang di sini. Bahasan di luar daftar bab itu bukan bagian dari buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku &quot;Dilatasi dan Kesebangunan&quot; (Bidang Matematika, Cabang Geometri, Rumpun 05. Transformasi, Inversi &amp; Proyeksi) membahas transformasi penskalaan (homoteti) beserta teori kesebangunan bidang dan ruang dalam 18 bab: pengertian dilatasi dan faktor skala; pusat dilatasi di titik asal; pusat dilatasi sembarang; koordinat bayangan hasil dilatasi; matriks dilatasi; dilatasi dengan faktor negatif; sifat kesebangunan pada bangun; perbandingan sisi bangun sebangun; perbandingan luas dan volume; dilatasi pada peta dan skala; komposisi dilatasi; dilatasi dan translasi bergabung; kesebangunan segitiga bersyarat (AA, SSS, SAS); penerapan dilatasi pada fotografi; pembesaran gambar digital; model skala maket; kajian kasus maket rumah; serta proyek mini skala peta kelas. Buku tetangga dalam rumpun yang sama, yaitu Buku 18 (&quot;Translasi dan Rotasi&quot;) dan Buku 19 (&quot;Refleksi dan Simetri&quot;) untuk transformasi isometri, serta Buku 21 (&quot;Inversi dan Proyeksi&quot;) untuk inversi lingkaran dan proyeksi umum, tidak diulang di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Pengertian dilatasi dan faktor skala</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui titik tetap sebagai pusat; Faktor skala lebih dari satu; Faktor skala antara nol dan satu; Bentuk tetap sama. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengertian dilatasi dan faktor skala sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Titik tetap sebagai pusat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik tetap sebagai pusat secara tepat dalam rangkaian pengertian dilatasi dan faktor skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titik tetap sebagai pusat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok titik tetap sebagai pusat dalam pengertian dilatasi dan faktor skala</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titik tetap sebagai pusat dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — titik tetap sebagai pusat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengertian dilatasi dan faktor skala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titik tetap sebagai pusat bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titik tetap sebagai pusat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengertian dilatasi dan faktor skala diambil kasus yang memuat titik tetap sebagai pusat, lalu titik tetap sebagai pusat dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titik tetap sebagai pusat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titik tetap sebagai pusat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengertian dilatasi dan faktor skala. Ruang subbab berikutnya ("Faktor skala lebih dari satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titik tetap sebagai pusat meletakkan bekal bagi seluruh rangkaian pengertian dilatasi dan faktor skala. Ke depan, hasilnya diteruskan ke "Faktor skala lebih dari satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pengertian dilatasi dan faktor skala dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada titik tetap sebagai pusat, kekeliruan khas pembaca adalah tertukar antara titik tetap sebagai pusat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor skala lebih dari satu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor skala lebih dari satu secara tepat dalam rangkaian pengertian dilatasi dan faktor skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor skala lebih dari satu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok faktor skala lebih dari satu dalam pengertian dilatasi dan faktor skala</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor skala lebih dari satu sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (faktor skala lebih dari satu) diurai lebih dulu, sebab kekeliruan pada pengertian dilatasi dan faktor skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor skala lebih dari satu diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor skala lebih dari satu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor skala lebih dari satu dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada faktor skala lebih dari satu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor skala lebih dari satu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor skala lebih dari satu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengertian dilatasi dan faktor skala. Ruang subbab sebelumnya ("Titik tetap sebagai pusat") dan subbab berikutnya ("Faktor skala antara nol dan satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik tetap sebagai pusat" sebagai bekal masuk; tanpa bekal itu, faktor skala lebih dari satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor skala antara nol dan satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor skala lebih dari satu sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Faktor skala antara nol dan satu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor skala antara nol dan satu secara tepat dalam rangkaian pengertian dilatasi dan faktor skala. Pada akhir subbab, pembaca sanggup membedakan faktor skala antara nol dari satu dan memilih pendekatan yang tepat untuk masing-masing di dalam pengertian dilatasi dan faktor skala.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok faktor skala antara nol dalam pengertian dilatasi dan faktor skala</li>
-    <li>Pokok satu pada subbab ini</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor skala antara nol dan satu sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (faktor skala antara nol; satu) diurai lebih dulu, sebab kekeliruan pada pengertian dilatasi dan faktor skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor skala antara nol dan satu diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor skala antara nol dan satu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor skala antara nol dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada faktor skala antara nol dan satu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor skala antara nol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor skala antara nol dan satu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengertian dilatasi dan faktor skala. Ruang subbab sebelumnya ("Faktor skala lebih dari satu") dan subbab berikutnya ("Bentuk tetap sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor skala lebih dari satu" sebagai bekal masuk; tanpa bekal itu, faktor skala antara nol dan satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bentuk tetap sama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor skala antara nol dan satu sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada faktor skala antara nol dan satu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengertian dilatasi dan faktor skala. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bentuk tetap sama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk tetap sama secara tepat dalam rangkaian pengertian dilatasi dan faktor skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bentuk tetap sama dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk tetap sama dalam pengertian dilatasi dan faktor skala</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bentuk tetap sama sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (bentuk tetap sama) diurai lebih dulu, sebab kekeliruan pada pengertian dilatasi dan faktor skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bentuk tetap sama diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bentuk tetap sama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bentuk tetap sama dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada bentuk tetap sama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bentuk tetap sama yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bentuk tetap sama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengertian dilatasi dan faktor skala. Ruang subbab sebelumnya ("Faktor skala antara nol dan satu") dan subbab berikutnya ("Latihan menghitung perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor skala antara nol dan satu" sebagai bekal masuk; tanpa bekal itu, bentuk tetap sama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bentuk tetap sama sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bentuk tetap sama rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengertian dilatasi dan faktor skala. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menghitung perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung perbandingan secara tepat dalam rangkaian pengertian dilatasi dan faktor skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menghitung perbandingan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung perbandingan dalam pengertian dilatasi dan faktor skala</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung perbandingan dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (latihan menghitung perbandingan) diurai lebih dulu, sebab kekeliruan pada pengertian dilatasi dan faktor skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung perbandingan bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menghitung perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengertian dilatasi dan faktor skala diambil kasus yang memuat latihan menghitung perbandingan, lalu latihan menghitung perbandingan dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengertian dilatasi dan faktor skala. Ruang subbab sebelumnya ("Bentuk tetap sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk tetap sama" sebagai bekal masuk; tanpa bekal itu, latihan menghitung perbandingan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengertian dilatasi dan faktor skala untuk dipakai pada bab berikutnya, "Pusat dilatasi di titik asal". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pengertian dilatasi dan faktor skala dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung perbandingan, kekeliruan khas pembaca adalah tertukar antara latihan menghitung perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memperkenalkan dilatasi (homoteti) sebagai transformasi non-isometri yang mengubah ukuran tanpa mengubah bentuk, peran titik pusat tetap, efek faktor skala k > 1 maupun 0 < k < 1, sifat kelestarian sudut, serta perhitungan rasio jarak.</p>
+<details>
+<summary><h3>A. Titik tetap sebagai pusat</h3></summary>
+<p><strong>Catatan:</strong> definisi pusat dilatasi sebagai titik invarian yang mengarahkan sinar perbesaran atau pengecilan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi titik pusat dilatasi O dalam menjaga kelurusan garis O, P, dan P' serta mengidentifikasi bahwa titik pusat tidak berpindah tempat.</p><h4>Poin bahasan</h4><ul><li>definisi pusat dilatasi sebagai titik invarian yang mengarahkan sinar perbesaran atau pengecilan</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Dilatasi D(O, k) memetakan setiap titik P ke P' sehingga O, P, dan P' segaris (kolinear) dan jarak |OP'| = |k| * |OP|. Titik pusat O adalah satu-satunya titik tetap (fixed point) untuk k != 1 karena D(O, k)(O) = O.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan posisi titik pusat O dan titik asal P.</li><li>Tarik sinar garis dari O melalui P.</li><li>Tempatkan P' pada sinar tersebut dengan jarak |OP'| = |k| * |OP|.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik O(0, 0) menjadi pusat dilatasi dengan faktor skala k = 3. Titik A berjarak 4 cm di kanan O dipetakan ke A' yang tetap segaris di kanan O dengan jarak 3 * 4 = 12 cm, sedangkan titik O sendiri tetap di (0, 0).</p><p><strong>Latihan Mandiri:</strong> Jika jarak OP = 5 cm dan bayangan P' berada segaris searah pada jarak OP' = 20 cm dari pusat O, tentukan faktor skala k dan posisi bayangan dari pusat O itu sendiri. Kunci: k = 20 / 5 = 4; bayangan pusat O tetap di O.</p><h4>Batas Cakupan</h4><p>Membahas konsep geometris pusat dilatasi tunggal; pergeseran pusat ke koordinat (a, b) dibahas pada Bab 3.</p><h4>Keterkaitan</h4><p>Dari: Konsep sinar garis dan transformasi titik; ke: Subbab 1B tentang faktor skala lebih dari satu. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengira titik pusat dilatasi ikut bergeser sejauh k kali lipat seperti titik-titik pada bangun yang didilatasi.</p>
+</details>
+<details>
+<summary><h3>B. Faktor skala lebih dari satu</h3></summary>
+<p><strong>Catatan:</strong> sifat perbesaran (enlargement) ketika faktor skala k > 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan perubahan jarak ke pusat, panjang sisi, dan keliling bangun ketika didilatasi dengan faktor skala k > 1.</p><h4>Poin bahasan</h4><ul><li>sifat perbesaran (enlargement) ketika faktor skala k > 1</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika k > 1, dilatasi menghasilkan perbesaran (enlargement) searah sinar dari O. Setiap jarak terhadap pusat dan setiap panjang ruas garis pada bangun dikalikan k, sehingga bangun bayangan terletak lebih jauh dari O dibanding bangun asal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Verifikasi nilai k > 1.</li><li>Hitung panjang sisi bayangan: s' = k * s.</li><li>Hitung jarak bayangan ke pusat: |OP'| = k * |OP|.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga ABC dengan panjang sisi 3 cm, 4 cm, 5 cm (keliling 12 cm) didilatasi dengan k = 2,5 terhadap pusat O. Panjang sisi bayangannya menjadi 7,5 cm, 10 cm, dan 12,5 cm dengan keliling 2,5 * 12 = 30 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah persegi panjang berdimensi 6 cm x 4 cm mengalami dilatasi dengan k = 3. Hitung panjang, lebar, dan keliling bayangannya. Kunci: panjang 18 cm, lebar 12 cm, keliling 2*(18+12) = 60 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada faktor skala k > 1 (perbesaran searah); faktor pecahan dibahas pada Subbab 1C dan faktor negatif pada Bab 6.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1A tentang titik tetap sebagai pusat; ke: Subbab 1C tentang faktor skala antara nol dan satu. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Menambahkan faktor skala k pada panjang sisi (s + k) alih-alih mengalikannya (k * s).</p>
+</details>
+<details>
+<summary><h3>C. Faktor skala antara nol dan satu</h3></summary>
+<p><strong>Catatan:</strong> sifat pengecilan (reduction) ketika 0 < k < 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran bangun hasil pengecilan serta menentukan faktor pengecilan dari rasio ukuran bayangan terhadap ukuran awal.</p><h4>Poin bahasan</h4><ul><li>sifat pengecilan (reduction) ketika 0 < k < 1</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika 0 < k < 1, dilatasi menghasilkan pengecilan (reduction) searah sinar dari O. Bayangan P' terletak di antara pusat O dan titik asal P dengan |OP'| < |OP|, sedangkan k = 1 menghasilkan transformasi identitas (kongruen).</p><h4>Rumus &amp; prosedur</h4><ol><li>Pastikan 0 < k < 1.</li><li>Kalikan seluruh panjang sisi dan jarak ke pusat dengan pecahan k.</li><li>Periksa bahwa P' berada di antara O dan P.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ruas garis AB sepanjang 18 cm berjarak 12 cm dari pusat O didilatasi dengan k = 1/3. Panjang bayangan A'B' menjadi (1/3)*18 = 6 cm dan jaraknya ke pusat O menjadi (1/3)*12 = 4 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah poster selebar 60 cm dan tinggi 90 cm diperkecil dengan faktor skala k = 2/5. Tentukan ukuran lebar dan tinggi poster hasil pengecilan. Kunci: lebar = 24 cm, tinggi = 36 cm.</p><h4>Batas Cakupan</h4><p>Membahas reduksi 0 < k < 1; nilai k = 0 dilarang karena meruntuhkan seluruh bangun menjadi satu titik tunggal di O.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1B tentang faktor skala k > 1; ke: Subbab 1D tentang kelestarian bentuk dan sudut. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Membagi ukuran awal dengan penyebut pecahan k saat k = 2/5 (lupa mengalikan dengan pembilang 2).</p>
+</details>
+<details>
+<summary><h3>D. Bentuk tetap sama</h3></summary>
+<p><strong>Catatan:</strong> invariansi besar sudut dan kesejajaran sisi di bawah transformasi dilatasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan secara geometris bahwa dilatasi mempertahankan besar setiap sudut dalam dan kesejajaran garis sehingga bentuk bangun tidak berubah.</p><h4>Poin bahasan</h4><ul><li>invariansi besar sudut dan kesejajaran sisi di bawah transformasi dilatasi</li><li>Keseimbangan sudut bersesuaian, proporsionalitas sisi, dan teorema rasio luas kuadrat.</li></ul><h4>Definisi &amp; notasi</h4><p>Dilatasi bukan isometri (jarak tidak tetap untuk |k| != 1), namun merupakan transformasi kesebangunan (similarity transformation). Setiap sudut tetap sama besar (sudut A'B'C' = sudut ABC) dan setiap garis yang tidak melalui pusat O dipetakan ke garis yang sejajar dengannya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bandingkan besar sudut bersesuaian sebelum dan sesudah dilatasi.</li><li>Periksa kesejajaran ruas garis AB dengan bayangannya A'B'.</li><li>Verifikasi bahwa rasio antar-sisi dalam bangun yang sama (misal AB / BC) tetap konstan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga siku-siku ABC bersudut 30, 60, 90 derajat didilatasi dengan k = 4. Sisi-sisinya membesar 4 kali, namun sudut-sudut A'B'C' tetap 30, 60, 90 derajat dan sisi A'B' tetap sejajar AB (gradien sama).</p><p><strong>Latihan Mandiri:</strong> Jika sebuah belah ketupat memiliki sudut lancip 50 derajat dan sisi 6 cm lalu didilatasi dengan k = 0,5, tentukan besar sudut tumpul bayangan dan panjang sisinya. Kunci: sudut tumpul tetap 180 - 50 = 130 derajat (bentuk belah ketupat tetap); panjang sisi = 3 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada sifat invariansi bentuk dan sudut pada dilatasi; transformasi isometri murni dibahas di Buku 18 dan 19.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1C tentang pengecilan; ke: Subbab 1E tentang menghitung perbandingan dasar. Sumber: Euclid, Elements Book VI Def. 1 & Prop. 4-20 (clarku.edu/~djoyce); K12 LibreTexts (2020).</p><h4>Kesalahan umum</h4><p>Mengira besar sudut ikut dikalikan dengan faktor skala k seperti panjang sisi (misal sudut 30 deg menjadi 60 deg saat k = 2).</p>
+</details>
+<details>
+<summary><h3>E. Menghitung faktor skala dari ukuran</h3></summary>
+<p><strong>Catatan:</strong> penentuan nilai faktor skala k dari perbandingan dua panjang bersesuaian (bayangan / asal).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung faktor skala k secara akurat dari data ukuran awal dan ukuran bayangan serta membedakan arah perbesaran dan pengecilan.</p><h4>Poin bahasan</h4><ul><li>penentuan nilai faktor skala k dari perbandingan dua panjang bersesuaian (bayangan / asal)</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Faktor skala selalu didefinisikan sebagai rasio panjang bayangan terhadap panjang bangun asal: k = |A'B'| / |AB| = |OP'| / |OP|. Kesalahan membalik pembilang dan penyebut mengubah perbesaran menjadi pengecilan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi panjang sisi asal (pre-image) dan sisi bayangan (image) yang bersesuaian.</li><li>Hitung rasio k = ukuran_bayangan / ukuran_asal.</li><li>Tafsirkan k > 1 sebagai perbesaran dan 0 < k < 1 sebagai pengecilan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Foto asli berlebar 12 cm diperbesar menjadi foto berlebar 30 cm. Faktor skalanya adalah k = 30 / 12 = 2,5. Sebaliknya, jika foto 30 cm diperkecil kembali ke 12 cm, faktor skalanya k_balik = 12 / 30 = 0,4 = 1 / 2,5.</p><p><strong>Latihan Mandiri:</strong> Diketahui jarak OA = 15 cm dan bayangannya OA' = 9 cm searah dari O. Tentukan faktor skala dilatasi tersebut. Kunci: k = 9 / 15 = 3/5 = 0,6 (pengecilan).</p><h4>Batas Cakupan</h4><p>Menutup konsep dasar faktor skala non-negatif sebelum masuk ke sistem koordinat Kartesius di Bab 2.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1D tentang kelestarian bentuk; ke: Bab 2 tentang pusat dilatasi di titik asal. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Menulis k = ukuran_asal / ukuran_bayangan sehingga perbesaran 2 kali tercatat sebagai k = 0,5.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Pusat dilatasi di titik asal</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui mengalikan koordinat dengan faktor; Contoh faktor dua; Contoh faktor setengah; Memeriksa arah bayangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pusat dilatasi di titik asal sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengalikan koordinat dengan faktor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengalikan koordinat dengan faktor secara tepat dalam rangkaian pusat dilatasi di titik asal. Pada akhir subbab, pembaca sanggup membedakan mengalikan koordinat dengan faktor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pusat dilatasi di titik asal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengalikan koordinat dengan faktor dalam pusat dilatasi di titik asal</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengalikan koordinat dengan faktor sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — mengalikan koordinat dengan faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pusat dilatasi di titik asal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengalikan koordinat dengan faktor diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengalikan koordinat dengan faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengalikan koordinat dengan faktor dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada mengalikan koordinat dengan faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengalikan koordinat dengan faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengalikan koordinat dengan faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pusat dilatasi di titik asal. Ruang subbab berikutnya ("Contoh faktor dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengalikan koordinat dengan faktor meletakkan bekal bagi seluruh rangkaian pusat dilatasi di titik asal. Ke depan, hasilnya diteruskan ke "Contoh faktor dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengalikan koordinat dengan faktor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengalikan koordinat dengan faktor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pusat dilatasi di titik asal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konstruksi berjangka-penggaris serta GPS trilaterasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh faktor dua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh faktor dua secara tepat dalam rangkaian pusat dilatasi di titik asal. Pada akhir subbab, pembaca sanggup membedakan contoh faktor dua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pusat dilatasi di titik asal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh faktor dua dalam pusat dilatasi di titik asal</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh faktor dua dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh faktor dua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pusat dilatasi di titik asal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh faktor dua bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh faktor dua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pusat dilatasi di titik asal diambil kasus yang memuat contoh faktor dua, lalu contoh faktor dua dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh faktor dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh faktor dua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pusat dilatasi di titik asal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengalikan koordinat dengan faktor") dan subbab berikutnya ("Contoh faktor setengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengalikan koordinat dengan faktor" sebagai bekal masuk; tanpa bekal itu, contoh faktor dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh faktor setengah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pusat dilatasi di titik asal dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh faktor setengah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh faktor setengah secara tepat dalam rangkaian pusat dilatasi di titik asal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh faktor setengah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh faktor setengah dalam pusat dilatasi di titik asal</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh faktor setengah, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh faktor setengah) diurai lebih dulu, sebab kekeliruan pada pusat dilatasi di titik asal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh faktor setengah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh faktor setengah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pusat dilatasi di titik asal yang memuat contoh faktor setengah: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada contoh faktor setengah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh faktor setengah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh faktor setengah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pusat dilatasi di titik asal. Ruang subbab sebelumnya ("Contoh faktor dua") dan subbab berikutnya ("Memeriksa arah bayangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh faktor dua" sebagai bekal masuk; tanpa bekal itu, contoh faktor setengah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah bayangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh faktor setengah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa arah bayangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah bayangan secara tepat dalam rangkaian pusat dilatasi di titik asal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa arah bayangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah bayangan dalam pusat dilatasi di titik asal</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arah bayangan, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (memeriksa arah bayangan) diurai lebih dulu, sebab kekeliruan pada pusat dilatasi di titik asal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arah bayangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arah bayangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pusat dilatasi di titik asal yang memuat memeriksa arah bayangan: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada memeriksa arah bayangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arah bayangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arah bayangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pusat dilatasi di titik asal. Ruang subbab sebelumnya ("Contoh faktor setengah") dan subbab berikutnya ("Memeriksa hasil dengan penggaris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh faktor setengah" sebagai bekal masuk; tanpa bekal itu, memeriksa arah bayangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan penggaris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan penggaris secara tepat dalam rangkaian pusat dilatasi di titik asal. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dengan penggaris dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pusat dilatasi di titik asal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan penggaris dalam pusat dilatasi di titik asal</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil dengan penggaris sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil dengan penggaris — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pusat dilatasi di titik asal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil dengan penggaris diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil dengan penggaris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dengan penggaris dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada memeriksa hasil dengan penggaris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil dengan penggaris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dengan penggaris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pusat dilatasi di titik asal. Ruang subbab sebelumnya ("Memeriksa arah bayangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arah bayangan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan penggaris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pusat dilatasi di titik asal untuk dipakai pada bab berikutnya, "Pusat dilatasi sembarang". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil dengan penggaris sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil dengan penggaris rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pusat dilatasi di titik asal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas aturan koordinat Kartesius untuk dilatasi berpusat di titik asal O(0, 0), penerapan faktor skala bulat dan pecahan, analisis arah posisi bayangan terhadap kuadran, serta verifikasi jarak asal-bayangan.</p>
+<details>
+<summary><h3>A. Mengalikan koordinat dengan faktor</h3></summary>
+<p><strong>Catatan:</strong> rumus pemetaan koordinat (x', y') = (k*x, k*y) terhadap pusat O(0, 0).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan pemetaan koordinat D[O(0,0), k] pada titik maupun seluruh titik sudut poligon pada bidang Kartesius.</p><h4>Poin bahasan</h4><ul><li>rumus pemetaan koordinat (x', y') = (k*x, k*y) terhadap pusat O(0, 0)</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada sistem koordinat Kartesius, dilatasi berpusat di titik asal O(0, 0) dengan faktor skala k memetakan titik P(x, y) ke bayangan P'(k*x, k*y). Sifat ini berasal langsung dari kesebangunan segitiga siku-siku pada sumbu koordinat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Catat koordinat titik asal (x, y) dan faktor skala k.</li><li>Kalikan absis dengan k: x' = k * x.</li><li>Kalikan ordinat dengan k: y' = k * y.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik A(3, -4) didilatasi terhadap O(0, 0) dengan k = 3 menghasilkan A'(3*3, 3*(-4)) = A'(9, -12). Jarak ke pusat asal pun berubah dari sqrt(3^2 + (-4)^2) = 5 menjadi sqrt(9^2 + (-12)^2) = 15 = 3 * 5.</p><p><strong>Latihan Mandiri:</strong> Segitiga PQR memiliki koordinat P(2, 1), Q(5, 1), dan R(2, 5). Tentukan koordinat bayangan P'Q'R' di bawah dilatasi D[O(0,0), 4]. Kunci: P'(8, 4), Q'(20, 4), R'(8, 20).</p><h4>Batas Cakupan</h4><p>Terbatas pada pusat dilatasi di O(0, 0) pada bidang Kartesius 2D.</p><h4>Keterkaitan</h4><p>Dari: Bab 1 tentang faktor skala; ke: Subbab 2B tentang contoh faktor dua. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengalikan hanya salah satu koordinat (misal x saja) dengan k sehingga bangun menjadi terdistorsi (bukan dilatasi melainkan regangan/stretch).</p>
+</details>
+<details>
+<summary><h3>B. Contoh faktor dua</h3></summary>
+<p><strong>Catatan:</strong> penerapan dilatasi D[O(0,0), 2] pada bangun poligon dan garis lurus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar serta menghitung koordinat, panjang sisi, dan persamaan garis bayangan hasil dilatasi dengan k = 2 berpusat di O(0, 0).</p><h4>Poin bahasan</h4><ul><li>penerapan dilatasi D[O(0,0), 2] pada bangun poligon dan garis lurus</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk k = 2 pada pusat O(0, 0), setiap vektor posisi digandakan: (x', y') = (2x, 2y). Pada persamaan garis a*x + b*y = c, substitusi x = x'/2 dan y = y'/2 menghasilkan bayangan a*x + b*y = 2*c (garis sejajar dengan jarak dari titik asal dua kali lebih jauh).</p><h4>Rumus &amp; prosedur</h4><ol><li>Kalikan seluruh koordinat titik sudut poligon dengan 2.</li><li>Untuk kurva/garis, substitusikan x = x'/2 dan y = y'/2 ke persamaan asal.</li><li>Sederhanakan kembali dalam variabel x dan y.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Garis 3x + 4y = 12 didilatasi dengan pusat O(0, 0) dan k = 2. Substitusi x = x'/2 dan y = y'/2 memberi 3(x'/2) + 4(y'/2) = 12, dikali 2 menghasilkan 3x + 4y = 24 (sejajar garis awal dengan titik potong sumbu y bergeser dari 3 ke 6).</p><p><strong>Latihan Mandiri:</strong> Persegi panjang ABCD berkoordinat A(1, 1), B(4, 1), C(4, 3), D(1, 3) didilatasi D[O(0,0), 2]. Tentukan koordinat A'B'C'D' dan luas bayangannya. Kunci: A'(2,2), B'(8,2), C'(8,6), D'(2,6); luas = 6 * 4 = 24 satuan luas (4 kali luas asal 6).</p><h4>Batas Cakupan</h4><p>Fokus pada k = 2 untuk titik, poligon, dan garis lurus berpusat di O(0, 0).</p><h4>Keterkaitan</h4><p>Dari: Subbab 2A tentang aturan koordinat; ke: Subbab 2C tentang contoh faktor setengah. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Menggandakan koefisien x dan y pada persamaan garis alih-alih menggandakan konstanta c (misal mengira bayangan 3x+4y=12 adalah 6x+8y=12).</p>
+</details>
+<details>
+<summary><h3>C. Contoh faktor setengah</h3></summary>
+<p><strong>Catatan:</strong> penerapan dilatasi reduksi D[O(0,0), 1/2] pada titik dan persamaan parabola atau lingkaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan koordinat bayangan dan persamaan kurva sederhana di bawah dilatasi k = 1/2 terhadap pusat O(0, 0).</p><h4>Poin bahasan</h4><ul><li>penerapan dilatasi reduksi D[O(0,0), 1/2] pada titik dan persamaan parabola atau lingkaran</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk k = 1/2 pada pusat O(0, 0), pemetaan (x', y') = (x/2, y/2) berarti x = 2x' dan y = 2y'. Pada lingkaran x^2 + y^2 = r^2, bayangannya menjadi (2x')^2 + (2y')^2 = r^2 atau x^2 + y^2 = (r/2)^2, sehingga jari-jari menyusut setengahnya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bagi setiap koordinat titik sudut dengan 2.</li><li>Untuk kurva f(x, y) = 0, substitusikan x = 2x' dan y = 2y'.</li><li>Pastikan luas bangun menyusut menjadi (1/2)^2 = 1/4 kali luas semula.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lingkaran x^2 + y^2 = 36 (jari-jari r = 6) didilatasi dengan D[O(0,0), 1/2]. Substitusi x = 2x' dan y = 2y' memberi 4x'^2 + 4y'^2 = 36, dibagi 4 menjadi x^2 + y^2 = 9 (jari-jari baru r' = 3).</p><p><strong>Latihan Mandiri:</strong> Titik K(-10, 6) dan L(4, -8) didilatasi dengan D[O(0,0), 1/2]. Tentukan K', L', dan panjang ruas K'L' dibanding KL. Kunci: K'(-5, 3), L'(2, -4); KL = sqrt(14^2 + (-14)^2) = 14*sqrt(2), K'L' = 7*sqrt(2) (setengah KL).</p><h4>Batas Cakupan</h4><p>Terbatas pada faktor k = 1/2 berpusat di O(0, 0).</p><h4>Keterkaitan</h4><p>Dari: Subbab 2B tentang faktor dua; ke: Subbab 2D tentang arah posisi bayangan di kuadran. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mensubstitusikan x = x'/2 pada dilatasi k = 1/2 untuk persamaan kurva, padahal kebalikan dari x' = (1/2)x adalah x = 2x'.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa arah bayangan</h3></summary>
+<p><strong>Catatan:</strong> konsistensi kuadran dan vektor arah bayangan untuk k > 0 berpusat di O(0, 0).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memprediksi letak kuadran bayangan serta memverifikasi kesamaan vektor arah antara sinar asal dan sinar bayangan untuk faktor skala positif.</p><h4>Poin bahasan</h4><ul><li>konsistensi kuadran dan vektor arah bayangan untuk k > 0 berpusat di O(0, 0)</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk k > 0 dan pusat O(0, 0), tanda absis dan ordinat tidak berubah: jika P berada di Kuadran II (-, +), maka P' tetap di Kuadran II (-, +). Gradien garis OP (y/x) juga tepat sama dengan gradien OP' ((ky)/(kx) = y/x).</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa tanda (x, y) sebelum dan sesudah dilatasi untuk k > 0.</li><li>Hitung kemiringan/gradien ruas OP dan OP' dari titik asal.</li><li>Pastikan sudut arah terhadap sumbu x positif tidak berubah.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P(-6, 8) berada di Kuadran II dengan gradien OP = 8 / (-6) = -4/3. Setelah dilatasi k = 1/2, bayangan P'(-3, 4) tetap di Kuadran II dengan gradien OP' = 4 / (-3) = -4/3.</p><p><strong>Latihan Mandiri:</strong> Jika titik Q(a, b) berada di Kuadran IV dan didilatasi oleh D[O(0,0), 3/2], di kuadran manakah Q' berada dan apakah Q' bisa melompati sumbu x? Kunci: tetap di Kuadran IV karena k = 3/2 > 0 tidak membalik tanda absis maupun ordinat.</p><h4>Batas Cakupan</h4><p>Khusus analisis arah kuadran untuk faktor skala positif k > 0; pembalikan arah kuadran dibahas pada Bab 6 (faktor negatif).</p><h4>Keterkaitan</h4><p>Dari: Subbab 2C tentang faktor setengah; ke: Subbab 2E tentang verifikasi jarak dan kolinearitas. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengira faktor pecahan 0 < k < 1 memindahkan titik ke kuadran berlawanan (terjadi pencampuran dengan bilangan negatif).</p>
+</details>
+<details>
+<summary><h3>E. Verifikasi jarak dan kolinearitas</h3></summary>
+<p><strong>Catatan:</strong> uji numerik jarak Euklides |OP'| = k*|OP| dan determinan kolinearitas pada pusat O(0,0).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan hasil perhitungan koordinat dilatasi melalui perhitungan jarak Euklides dan pemeriksaan kesejajaran titik O, P, P'.</p><h4>Poin bahasan</h4><ul><li>uji numerik jarak Euklides |OP'| = k*|OP| dan determinan kolinearitas pada pusat O(0,0)</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Setelah menghitung koordinat P'(x', y'), hasil dapat diverifikasi lewat dua uji: (1) uji jarak sqrt(x'^2 + y'^2) = k * sqrt(x^2 + y^2); dan (2) uji kolinearitas x*y' - y*x' = 0.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung jarak asal d = sqrt(x^2 + y^2) dan jarak bayangan d' = sqrt(x'^2 + y'^2).</li><li>Periksa apakah d' / d = k.</li><li>Hitung hasil kali silang x*y' - y*x' untuk memastikan nilainya tepat 0 (kolinear dengan O).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P(5, 12) didilatasi k = 2 menjadi P'(10, 24). Uji jarak: |OP| = 13 dan |OP'| = sqrt(100 + 576) = 26 = 2 * 13. Uji kolinearitas: 5*24 - 12*10 = 120 - 120 = 0 (terbukti segaris).</p><p><strong>Latihan Mandiri:</strong> Seseorang menghitung bayangan titik M(4, -3) oleh D[O(0,0), 3] dan memperoleh M'(12, -6). Gunakan uji jarak dan kolinearitas untuk membuktikan hasil tersebut salah dan perbaiki! Kunci: 4*(-6) - (-3)*12 = -24 + 36 = 12 != 0 (tidak segaris); hasil benar M'(12, -9) dengan jarak 15 = 3*5.</p><h4>Batas Cakupan</h4><p>Menutup Bab 2 dengan verifikasi analitik pada pusat O(0, 0); pusat sembarang (a, b) dibahas pada Bab 3.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2D tentang arah bayangan; ke: Bab 3 tentang pusat dilatasi sembarang. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Hanya memeriksa x' / x = k tanpa memeriksa y' / y = k saat menguji hasil koordinat bayangan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Pusat dilatasi sembarang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui menggeser pusat ke titik lain; Menghitung selisih ke pusat; Mengalikan lalu menggeser balik; Contoh pusat di kuadran dua. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pusat dilatasi sembarang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menggeser pusat ke titik lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggeser pusat ke titik lain secara tepat dalam rangkaian pusat dilatasi sembarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menggeser pusat ke titik lain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggeser pusat ke titik lain dalam pusat dilatasi sembarang</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggeser pusat ke titik lain dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — menggeser pusat ke titik lain — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pusat dilatasi sembarang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggeser pusat ke titik lain bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggeser pusat ke titik lain dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pusat dilatasi sembarang diambil kasus yang memuat menggeser pusat ke titik lain, lalu menggeser pusat ke titik lain dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggeser pusat ke titik lain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggeser pusat ke titik lain harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pusat dilatasi sembarang. Ruang subbab berikutnya ("Menghitung selisih ke pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menggeser pusat ke titik lain meletakkan bekal bagi seluruh rangkaian pusat dilatasi sembarang. Ke depan, hasilnya diteruskan ke "Menghitung selisih ke pusat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pusat dilatasi sembarang dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung selisih ke pusat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung selisih ke pusat secara tepat dalam rangkaian pusat dilatasi sembarang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung selisih ke pusat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung selisih ke pusat dalam pusat dilatasi sembarang</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung selisih ke pusat dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Pembaca dikenalkan pada kosakata pokoknya — menghitung selisih ke pusat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pusat dilatasi sembarang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung selisih ke pusat bertumpu pada pakem cabang ini: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung selisih ke pusat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pusat dilatasi sembarang diambil kasus yang memuat menghitung selisih ke pusat, lalu menghitung selisih ke pusat dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung selisih ke pusat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung selisih ke pusat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pusat dilatasi sembarang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menggeser pusat ke titik lain") dan subbab berikutnya ("Mengalikan lalu menggeser balik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggeser pusat ke titik lain" sebagai bekal masuk; tanpa bekal itu, menghitung selisih ke pusat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengalikan lalu menggeser balik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pusat dilatasi sembarang dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung selisih ke pusat, kekeliruan khas pembaca adalah tertukar antara menghitung selisih ke pusat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengalikan lalu menggeser balik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengalikan lalu menggeser balik secara tepat dalam rangkaian pusat dilatasi sembarang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengalikan lalu menggeser balik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengalikan lalu menggeser balik dalam pusat dilatasi sembarang</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengalikan lalu menggeser balik, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (mengalikan lalu menggeser balik) diurai lebih dulu, sebab kekeliruan pada pusat dilatasi sembarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengalikan lalu menggeser balik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengalikan lalu menggeser balik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pusat dilatasi sembarang yang memuat mengalikan lalu menggeser balik: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada mengalikan lalu menggeser balik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengalikan lalu menggeser balik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengalikan lalu menggeser balik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pusat dilatasi sembarang. Ruang subbab sebelumnya ("Menghitung selisih ke pusat") dan subbab berikutnya ("Contoh pusat di kuadran dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung selisih ke pusat" sebagai bekal masuk; tanpa bekal itu, mengalikan lalu menggeser balik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pusat di kuadran dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengalikan lalu menggeser balik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konstruksi berjangka-penggaris serta GPS trilaterasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh pusat di kuadran dua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pusat di kuadran dua secara tepat dalam rangkaian pusat dilatasi sembarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pusat di kuadran dua — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pusat di kuadran dua dalam pusat dilatasi sembarang</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pusat di kuadran dua, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (contoh pusat di kuadran dua) diurai lebih dulu, sebab kekeliruan pada pusat dilatasi sembarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pusat di kuadran dua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pusat di kuadran dua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pusat dilatasi sembarang yang memuat contoh pusat di kuadran dua: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada contoh pusat di kuadran dua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pusat di kuadran dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pusat di kuadran dua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pusat dilatasi sembarang. Ruang subbab sebelumnya ("Mengalikan lalu menggeser balik") dan subbab berikutnya ("Menuliskan kesimpulan hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengalikan lalu menggeser balik" sebagai bekal masuk; tanpa bekal itu, contoh pusat di kuadran dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan kesimpulan hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan kesimpulan hitungan secara tepat dalam rangkaian pusat dilatasi sembarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan kesimpulan hitungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan kesimpulan hitungan dalam pusat dilatasi sembarang</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan kesimpulan hitungan, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — menuliskan kesimpulan hitungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pusat dilatasi sembarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan kesimpulan hitungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan kesimpulan hitungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pusat dilatasi sembarang yang memuat menuliskan kesimpulan hitungan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada menuliskan kesimpulan hitungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan kesimpulan hitungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan kesimpulan hitungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pusat dilatasi sembarang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pusat di kuadran dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pusat di kuadran dua" sebagai bekal masuk; tanpa bekal itu, menuliskan kesimpulan hitungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pusat dilatasi sembarang untuk dipakai pada bab berikutnya, "Koordinat bayangan hasil dilatasi". Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menuliskan kesimpulan hitungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menggeneralisasi rumus koordinat dilatasi untuk pusat sembarang P_0(a, b) melalui metode geser-skala-geser balik, selisih vektor ke pusat, serta analisis kasus pusat di kuadran dua.</p>
+<details>
+<summary><h3>A. Menggeser pusat ke titik lain</h3></summary>
+<p><strong>Catatan:</strong> prinsip konjugasi translasi dalam memindahkan pusat dilatasi dari (0, 0) ke (a, b).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan rumus dilatasi berpusat di A(a, b) dengan cara menggeser pusat ke titik asal, mendilatasi, lalu menggeser kembali.</p><h4>Poin bahasan</h4><ul><li>prinsip konjugasi translasi dalam memindahkan pusat dilatasi dari (0, 0) ke (a, b)</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Dilatasi berpusat di A(a, b) dengan faktor k ekuivalen dengan tiga langkah: (1) translasikan A ke (0,0) dengan mengurangkan (a, b) dari titik P(x, y); (2) skalakan dengan k; (3) translasikan balik dengan menambahkan (a, b). Rumus umumnya: (x', y') = (a + k*(x - a), b + k*(y - b)).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan koordinat pusat dilatasi A(a, b).</li><li>Kurangkan (a, b) dari koordinat titik P(x, y) untuk mendapat vektor relatif.</li><li>Kalikan vektor relatif dengan k lalu tambahkan kembali (a, b).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P(5, 7) didilatasi dengan pusat A(2, 3) dan k = 3. Geser ke asal: (5 - 2, 7 - 3) = (3, 4). Kalikan 3: (9, 12). Geser balik + (2, 3): P'(11, 15).</p><p><strong>Latihan Mandiri:</strong> Tentukan bayangan titik B(6, -1) jika didilatasi terhadap pusat A(1, 2) dengan faktor skala k = 2. Kunci: x' = 1 + 2*(6 - 1) = 11; y' = 2 + 2*(-1 - 2) = -4 -> B'(11, -4).</p><h4>Batas Cakupan</h4><p>Fokus pada penurunan dan penerapan rumus pusat (a, b); tidak membahas komposisi dilatasi dua pusat berbeda (Bab 11).</p><h4>Keterkaitan</h4><p>Dari: Bab 2 tentang pusat di titik asal; ke: Subbab 3B tentang menghitung selisih ke pusat. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Langsung mengalikan (x, y) dengan k lalu menambahkan (a, b), yakni (kx + a, ky + b), sehingga melupakan suku -k*a dan -k*b.</p>
+</details>
+<details>
+<summary><h3>B. Menghitung selisih ke pusat</h3></summary>
+<p><strong>Catatan:</strong> interpretasi vektor posisi relatif (dx, dy) = (x - a, y - b) dari pusat ke titik asal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan selisih koordinat (dx, dy) untuk menghitung jarak titik ke pusat sembarang dan perubahan jaraknya setelah dilatasi.</p><h4>Poin bahasan</h4><ul><li>interpretasi vektor posisi relatif (dx, dy) = (x - a, y - b) dari pusat ke titik asal</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Selisih dx = x - a dan dy = y - b menyatakan pergeseran dari pusat A(a, b) menuju titik P(x, y). Setelah dilatasi oleh k, pergeseran baru dari pusat menjadi (k*dx, k*dy), sehingga P' berjarak |k| * sqrt(dx^2 + dy^2) dari pusat A.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung dx = x - a dan dy = y - b.</li><li>Hitung pergeseran bayangan dx' = k * dx dan dy' = k * dy.</li><li>Tentukan koordinat bayangan x' = a + dx' dan y' = b + dy'.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P(8, 10) terhadap pusat A(4, 7) memiliki selisih (dx, dy) = (4, 3) dengan jarak AP = 5 satuan. Untuk k = 4, selisih baru adalah (16, 12) dengan jarak AP' = 20 = 4 * 5 satuan, dan posisi P'(4 + 16, 7 + 12) = P'(20, 19).</p><p><strong>Latihan Mandiri:</strong> Diketahui pusat A(-2, 1) dan titik Q(4, 9). Hitung selisih (dx, dy), jarak AQ, serta selisih baru jika k = 1/2. Kunci: (dx, dy) = (6, 8); AQ = 10; selisih baru = (3, 4) -> Q'(1, 5) berjarak 5.</p><h4>Batas Cakupan</h4><p>Terbatas pada perhitungan selisih komponen x dan y terhadap pusat dilatasi sembarang.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3A tentang menggeser pusat; ke: Subbab 3C tentang mengalikan lalu menggeser balik. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Menghitung selisih terbalik (a - x, b - y) lalu menambahkannya ke (a, b), yang secara tidak sengaja membalik tanda faktor skala menjadi -k.</p>
+</details>
+<details>
+<summary><h3>C. Mengalikan lalu menggeser balik</h3></summary>
+<p><strong>Catatan:</strong> bentuk aljabar terurai x' = k*x + (1 - k)*a dan penggunaannya untuk persamaan kurva.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan bentuk terurai x' = k*x + (1 - k)*a dan menentukan pusat dilatasi jika diketahui koordinat asal, bayangan, dan k.</p><h4>Poin bahasan</h4><ul><li>bentuk aljabar terurai x' = k*x + (1 - k)*a dan penggunaannya untuk persamaan kurva</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Bentuk x' = a + k(x - a) dapat ditulis ulang sebagai x' = k*x + (1 - k)*a dan y' = k*y + (1 - k)*b. Bentuk ini mempermudah pencarian pusat (a, b) jika P, P', dan k diketahui: a = (x' - k*x) / (1 - k) untuk k != 1.</p><h4>Rumus &amp; prosedur</h4><ol><li>Untuk mencari bayangan: hitung x' = k*x + (1 - k)*a.</li><li>Untuk mencari pusat A(a, b) dari P, P', dan k: gunakan a = (x' - k*x) / (1 - k) dan b = (y' - k*y) / (1 - k).</li><li>Untuk kurva: balikkan rumus menjadi x = (x' - (1 - k)*a) / k.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P(3, 5) dipetakan oleh dilatasi faktor k = 3 ke P'(7, 11). Pusat dilatasinya adalah a = (7 - 3*3) / (1 - 3) = -2 / (-2) = 1 dan b = (11 - 3*5) / (1 - 3) = -4 / (-2) = 2, jadi pusatnya A(1, 2).</p><p><strong>Latihan Mandiri:</strong> Suatu dilatasi berfaktor skala k = 2 memetakan titik K(4, 3) ke K'(5, 8). Tentukan koordinat pusat dilatasi A(a, b)! Kunci: a = (5 - 2*4)/(1 - 2) = -3/(-1) = 3; b = (8 - 2*3)/(1 - 2) = 2/(-1) = -2 -> A(3, -2).</p><h4>Batas Cakupan</h4><p>Membahas manipulasi aljabar rumus pusat sembarang (a, b) termasuk pencarian pusat balik.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3B tentang selisih ke pusat; ke: Subbab 3D tentang contoh pusat di kuadran dua. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Membagi dengan (k - 1) alih-alih (1 - k) tanpa membalik tanda pembilang saat mencari pusat (a, b).</p>
+</details>
+<details>
+<summary><h3>D. Contoh pusat di kuadran dua</h3></summary>
+<p><strong>Catatan:</strong> studi kasus dilatasi dengan pusat bertanda negatif-positif (-a, +b) di Kuadran II.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung secara cermat dilatasi dengan pusat A(a, b) berabsis negatif di Kuadran II tanpa kesalahan tanda negatif ganda.</p><h4>Poin bahasan</h4><ul><li>studi kasus dilatasi dengan pusat bertanda negatif-positif (-a, +b) di Kuadran II</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika pusat A(a, b) berada di Kuadran II, nilai a < 0 dan b > 0. Pengurangan (x - a) mengubah tanda negatif menjadi penjumlahan: x - (-|a|) = x + |a|. Ketelitian tanda menjadi kunci agar arah pergeseran bayangan tepat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Substitusikan nilai a yang negatif ke rumus a + k*(x - a) dengan tanda kurung.</li><li>Sederhanakan pengurangan bilangan negatif menjadi penjumlahan.</li><li>Periksa ulang secara visual bahwa bayangan bergerak menjauhi pusat di Kuadran II untuk k > 1.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P(1, 2) didilatasi terhadap pusat A(-3, 4) di Kuadran II dengan faktor skala k = 2. Maka x' = -3 + 2*(1 - (-3)) = -3 + 2*(4) = 5, dan y' = 4 + 2*(2 - 4) = 4 - 4 = 0. Jadi bayangannya P'(5, 0).</p><p><strong>Latihan Mandiri:</strong> Hitung bayangan titik B(-1, 7) oleh dilatasi berpusat di A(-4, 3) dengan k = 3. Kunci: x' = -4 + 3*(-1 - (-4)) = -4 + 9 = 5; y' = 3 + 3*(7 - 3) = 15 -> B'(5, 15).</p><h4>Batas Cakupan</h4><p>Khusus latihan ketelitian tanda ketika pusat dilatasi berada di Kuadran II (atau kuadran berabsis negatif).</p><h4>Keterkaitan</h4><p>Dari: Subbab 3C tentang rumus terurai; ke: Subbab 3E tentang kesesuaian pusat sembarang pada kurva. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Menulis 1 - (-3) menjadi 1 - 3 = -2 karena ceroboh terhadap tanda negatif pusat a = -3.</p>
+</details>
+<details>
+<summary><h3>E. Validasi bayangan pusat sembarang</h3></summary>
+<p><strong>Catatan:</strong> pemeriksaan rasio vektor AP' = k * AP untuk memastikan hasil pusat sembarang bebas galat tanda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil hitungan dilatasi pusat sembarang dengan membandingkan vektor AP' dan vektor AP.</p><h4>Poin bahasan</h4><ul><li>pemeriksaan rasio vektor AP' = k * AP untuk memastikan hasil pusat sembarang bebas galat tanda</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Cara tercepat memverifikasi hitungan P'(x', y') terhadap pusat A(a, b) adalah memeriksa bahwa vektor (x' - a, y' - b) tepat sama dengan k kali vektor (x - a, y - b).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung vektor asal v = (x - a, y - b).</li><li>Hitung vektor bayangan v' = (x' - a, y' - b).</li><li>Pastikan v'_x / v_x = k dan v'_y / v_y = k secara serempak.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk A(-3, 4), P(1, 2), dan P'(5, 0): vektor AP = (4, -2) dan vektor AP' = (8, -4). Rasio 8/4 = 2 dan (-4)/(-2) = 2, mengonfirmasi k = 2 benar.</p><p><strong>Latihan Mandiri:</strong> Diperoleh hasil bayangan R'(10, -5) untuk titik R(4, -1) terhadap pusat A(1, 1) dengan k = 3. Lakukan uji vektor AP' = k * AP untuk menilai kebenarannya! Kunci: AR = (3, -2), AR' = (9, -6) = 3*(3, -2), sehingga hasil R'(10, -5) benar.</p><h4>Batas Cakupan</h4><p>Menutup Bab 3 tentang pusat sembarang; dilanjutkan dengan pemetaan bangun penuh di Bab 4.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3D tentang pusat di kuadran dua; ke: Bab 4 tentang koordinat bayangan hasil dilatasi. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Menguji rasio x'/x = k pada pusat sembarang (hanya berlaku bila pusatnya O(0, 0)).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Koordinat bayangan hasil dilatasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui menuliskan hasil hitung; Memeriksa dengan gambar; Contoh faktor tiga; Bayangan di luar bangun awal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan koordinat bayangan hasil dilatasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menuliskan hasil hitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan hasil hitung secara tepat dalam rangkaian koordinat bayangan hasil dilatasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan hasil hitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan hasil hitung dalam koordinat bayangan hasil dilatasi</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan hasil hitung dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Pembaca dikenalkan pada kosakata pokoknya — menuliskan hasil hitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koordinat bayangan hasil dilatasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan hasil hitung bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan hasil hitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koordinat bayangan hasil dilatasi diambil kasus yang memuat menuliskan hasil hitung, lalu menuliskan hasil hitung dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan hasil hitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan hasil hitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koordinat bayangan hasil dilatasi. Ruang subbab berikutnya ("Memeriksa dengan gambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menuliskan hasil hitung meletakkan bekal bagi seluruh rangkaian koordinat bayangan hasil dilatasi. Ke depan, hasilnya diteruskan ke "Memeriksa dengan gambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan koordinat bayangan hasil dilatasi dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan hasil hitung, kekeliruan khas pembaca adalah tertukar antara menuliskan hasil hitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa dengan gambar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan gambar secara tepat dalam rangkaian koordinat bayangan hasil dilatasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan gambar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dengan gambar dalam koordinat bayangan hasil dilatasi</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan gambar sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan gambar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koordinat bayangan hasil dilatasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan gambar diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan gambar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan gambar dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada memeriksa dengan gambar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan gambar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan gambar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koordinat bayangan hasil dilatasi. Ruang subbab sebelumnya ("Menuliskan hasil hitung") dan subbab berikutnya ("Contoh faktor tiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan hasil hitung" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan gambar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh faktor tiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan gambar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa dengan gambar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam koordinat bayangan hasil dilatasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh faktor tiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh faktor tiga secara tepat dalam rangkaian koordinat bayangan hasil dilatasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh faktor tiga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh faktor tiga dalam koordinat bayangan hasil dilatasi</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh faktor tiga sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Unsur istilah yang menyusunnya (contoh faktor tiga) diurai lebih dulu, sebab kekeliruan pada koordinat bayangan hasil dilatasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh faktor tiga diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh faktor tiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh faktor tiga dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada contoh faktor tiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh faktor tiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh faktor tiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini koordinat bayangan hasil dilatasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan gambar") dan subbab berikutnya ("Bayangan di luar bangun awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan gambar" sebagai bekal masuk; tanpa bekal itu, contoh faktor tiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bayangan di luar bangun awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh faktor tiga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bayangan di luar bangun awal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bayangan di luar bangun awal secara tepat dalam rangkaian koordinat bayangan hasil dilatasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bayangan di luar bangun awal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bayangan di luar bangun awal dalam koordinat bayangan hasil dilatasi</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bayangan di luar bangun awal, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — bayangan di luar bangun awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koordinat bayangan hasil dilatasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bayangan di luar bangun awal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bayangan di luar bangun awal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koordinat bayangan hasil dilatasi yang memuat bayangan di luar bangun awal: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada bayangan di luar bangun awal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bayangan di luar bangun awal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bayangan di luar bangun awal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koordinat bayangan hasil dilatasi. Ruang subbab sebelumnya ("Contoh faktor tiga") dan subbab berikutnya ("Latihan menghitung perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh faktor tiga" sebagai bekal masuk; tanpa bekal itu, bayangan di luar bangun awal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bayangan di luar bangun awal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menghitung perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung perbandingan secara tepat dalam rangkaian koordinat bayangan hasil dilatasi. Pada akhir subbab, pembaca sanggup membedakan latihan menghitung perbandingan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam koordinat bayangan hasil dilatasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung perbandingan dalam koordinat bayangan hasil dilatasi</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung perbandingan dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — latihan menghitung perbandingan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koordinat bayangan hasil dilatasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung perbandingan bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menghitung perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koordinat bayangan hasil dilatasi diambil kasus yang memuat latihan menghitung perbandingan, lalu latihan menghitung perbandingan dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koordinat bayangan hasil dilatasi. Ruang subbab sebelumnya ("Bayangan di luar bangun awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bayangan di luar bangun awal" sebagai bekal masuk; tanpa bekal itu, latihan menghitung perbandingan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal koordinat bayangan hasil dilatasi untuk dipakai pada bab berikutnya, "Matriks dilatasi". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan koordinat bayangan hasil dilatasi dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung perbandingan, kekeliruan khas pembaca adalah tertukar antara latihan menghitung perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan pemetaan koordinat seluruh titik sudut poligon, pemeriksaan grafis sinar perspektif dari pusat, contoh faktor tiga, posisi bayangan yang berada di luar atau menelan bangun awal, serta perbandingan keliling-luas koordinat.</p>
+<details>
+<summary><h3>A. Menuliskan hasil hitung poligon</h3></summary>
+<p><strong>Catatan:</strong> pemetaan terstruktur tabel titik sudut bangun datar (segitiga, segi empat) oleh dilatasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun tabel pemetaan koordinat seluruh titik sudut suatu poligon secara sistematis sebelum menggambar bayangannya.</p><h4>Poin bahasan</h4><ul><li>pemetaan terstruktur tabel titik sudut bangun datar (segitiga, segi empat) oleh dilatasi</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Mendilatasi poligon cukup dilakukan dengan mendilatasi seluruh titik sudutnya P_1, P_2, ..., P_n menjadi P'_1, P'_2, ..., P'_n lalu menghubungkan titik-titik bayangan dengan urutan yang sama, karena dilatasi memetakan ruas garis ke ruas garis.</p><h4>Rumus &amp; prosedur</h4><ol><li>Buat tabel berisi kolom Titik Asal, Vektor Relatif (x-a, y-b), dan Titik Bayangan.</li><li>Hitung koordinat bayangan untuk semua titik sudut secara berurutan.</li><li>Hubungkan titik bayangan sesuai urutan poligon asal.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jajar genjang KLMN dengan K(1,1), L(4,1), M(5,3), N(2,3) didilatasi D[O(0,0), 2] menghasilkan tabel bayangan: K'(2,2), L'(8,2), M'(10,6), N'(4,6). Sisi K'L' = 6 tetap sejajar N'M' = 6.</p><p><strong>Latihan Mandiri:</strong> Trapesium siku-siku ABCD dengan A(0,0), B(6,0), C(4,4), D(0,4) didilatasi D[O(0,0), 1/2]. Susun daftar koordinat bayangannya dan hitung tingginya. Kunci: A'(0,0), B'(3,0), C'(2,2), D'(0,2); tinggi bayangan = 2 satuan.</p><h4>Batas Cakupan</h4><p>Berfokus pada pemetaan himpunan titik sudut poligon tertutup pada bidang Kartesius.</p><h4>Keterkaitan</h4><p>Dari: Bab 3 tentang pusat sembarang; ke: Subbab 4B tentang memeriksa dengan sinar pusat. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengubah urutan penyambungan titik sudut bayangan sehingga sisi-sisinya saling menyilang.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa dengan sinar gambar</h3></summary>
+<p><strong>Catatan:</strong> verifikasi grafis bahwa seluruh garis hubung titik bersesuaian (AA', BB', CC') berpotongan di pusat O.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa keakuratan gambar hasil dilatasi menggunakan garis sinar proyeksi dari pusat dilatasi melalui setiap pasangan titik bersesuaian.</p><h4>Poin bahasan</h4><ul><li>verifikasi grafis bahwa seluruh garis hubung titik bersesuaian (AA', BB', CC') berpotongan di pusat O</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Sifat dasar homoteti menyatakan bahwa garis yang menghubungkan setiap titik asal dan bayangannya (AA', BB', CC') selalu bertemu di satu titik tunggal (konkuren), yaitu pusat dilatasi O. Selain itu, setiap pasang sisi bersesuaian AB dan A'B' harus sejajar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Plot titik pusat O, bangun asal, dan bangun bayangan pada bidang berpetak.</li><li>Tarik garis putus-putus lurus dari O melalui A menuju A', ulangi untuk B ke B' dan C ke C'.</li><li>Jika ada garis yang tidak melalui A' secara lurus, periksa ulang koordinat titik tersebut.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga A(1,2), B(3,2), C(1,4) dan bayangan A'(3,6), B'(9,6), C'(3,12) dengan pusat O(0,0), garis OA' bergradien 2, OB' bergradien 2/3, OC' bergradien 4; ketiganya tepat melewati A, B, C dan bertemu di (0,0).</p><p><strong>Latihan Mandiri:</strong> Dua segitiga sebangun memiliki sisi bersesuaian sejajar: A(2,1) ke A'(4,3) dan B(5,1) ke B'(10,3). Apakah pusat dilatasinya di (0,0)? Kunci: garis AA' melewati (2,1) dan (4,3) bergradien 1, memotong sumbu x di (1,0) bukan (0,0), jadi pusatnya bukan O(0,0) melainkan titik potong AA' dan BB' yakni P(-1, -2)? Cek: B(5,1)->B'(10,3) bergradien 2/5: (y-1)=2/5(x-5) & (y-1)=(x-2) -> x-2 = 2/5 x - 2 -> 3/5 x = 0 -> x=0, y=-1! Jadi pusatnya (0, -1)!</p><h4>Batas Cakupan</h4><p>Fokus pada uji grafis sinar proyeksi (teorema Desargues kasus pusat perspektif).</p><h4>Keterkaitan</h4><p>Dari: Subbab 4A tentang tabel titik sudut; ke: Subbab 4C tentang contoh faktor tiga. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengira dua bangun sebangun yang posisinya terputar 90 derajat masih memiliki sinar penghubung yang bertemu di satu pusat dilatasi murni.</p>
+</details>
+<details>
+<summary><h3>C. Contoh faktor tiga</h3></summary>
+<p><strong>Catatan:</strong> analisis lengkap dilatasi k = 3 pada koordinat, panjang keliling, dan luas poligon.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung efek faktor skala k = 3 terhadap koordinat titik sudut, panjang sisi miring (lewat Pythagoras), serta luas poligon di bidang koordinat.</p><h4>Poin bahasan</h4><ul><li>analisis lengkap dilatasi k = 3 pada koordinat, panjang keliling, dan luas poligon</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada dilatasi k = 3, koordinat relatif dikalikan 3, panjang seluruh sisi (termasuk sisi miring) memanjang 3 kali lipat, dan luas poligon membesar 3^2 = 9 kali lipat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung koordinat bayangan dengan k = 3.</li><li>Hitung panjang sisi asal menggunakan jarak dua titik dan bandingkan dengan panjang sisi bayangan.</li><li>Hitung luas bayangan menggunakan rumus koordinat (shoelace atau alas*tinggi) dan pastikan hasilnya 9 * Luas_asal.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga siku-siku dengan A(1,1), B(4,1), C(1,5) memiliki sisi 3, 4, 5 dan luas 6 satuan. Di bawah D[A(1,1), 3], A' tetap di (1,1), B'(10,1), dan C'(1,13) dengan sisi 9, 12, 15 dan luas 0,5 * 9 * 12 = 54 = 9 * 6 satuan luas.</p><p><strong>Latihan Mandiri:</strong> Titik sudut belah ketupat memiliki diagonal berpotongan di O(0,0) pada (2,0), (0,3), (-2,0), (0,-3). Jika didilatasi D[O(0,0), 3], hitung koordinat bayangan dan luas belah ketupat baru. Kunci: (6,0), (0,9), (-6,0), (0,-9); luas asal = 0,5*4*6 = 12, luas baru = 0,5*12*18 = 108 = 9*12.</p><h4>Batas Cakupan</h4><p>Studi kasus koordinat faktor k = 3 pada pusat asal maupun titik sudut bangun.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4B tentang pemeriksaan sinar; ke: Subbab 4D tentang bayangan di luar bangun awal. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengalikan luas poligon asal dengan 3 saja (bukan 3^2 = 9) saat dilatasi k = 3.</p>
+</details>
+<details>
+<summary><h3>D. Bayangan di luar bangun awal</h3></summary>
+<p><strong>Catatan:</strong> posisi relatif bangun bayangan terhadap bangun awal (terpisah di luar vs bertumpuk di dalam).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan apakah bangun bayangan terpisah seluruhnya di luar bangun asal atau melingkupi bangun asal berdasarkan letak pusat dilatasi.</p><h4>Poin bahasan</h4><ul><li>posisi relatif bangun bayangan terhadap bangun awal (terpisah di luar vs bertumpuk di dalam)</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika pusat dilatasi O berada di dalam interior bangun asal dan k > 1, maka bangun bayangan selalu melingkupi bangun asal (konsentris/internal). Sebaliknya, jika pusat O berada cukup jauh di luar bangun asal dan k besar, bayangan bergeser menjauh dan terpisah seluruhnya di luar bangun asal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan posisi pusat O terhadap interior bangun asal (di dalam, pada tepi, atau di luar).</li><li>Hitung rentang koordinat [x_min, x_max] bangun asal dan bayangan.</li><li>Periksa apakah interval x dan y kedua bangun saling lepas atau bersarang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Persegi satuan [1, 2] x [1, 2] berpusat dilatasi di O(0, 0) dengan k = 3 menghasilkan bayangan [3, 6] x [3, 6]. Karena [1, 2] dan [3, 6] tidak beririsan, bayangan terletak sepenuhnya di luar persegi awal. Namun jika pusatnya di (1.5, 1.5), bayangan [0, 3] x [0, 3] melingkupi penuh persegi awal.</p><p><strong>Latihan Mandiri:</strong> Persegi [2, 4] x [2, 4] didilatasi dengan k = 2 terhadap pusat O(0, 0). Apakah bayangannya terpisah atau bersinggungan dengan persegi awal? Kunci: bayangan [4, 8] x [4, 8] bersinggungan tepat di satu titik sudut (4, 4) dari persegi awal.</p><h4>Batas Cakupan</h4><p>Membahas posisi relatif bayangan terhadap bangun asal pada bidang koordinat.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4C tentang faktor tiga; ke: Subbab 4E tentang perbandingan keliling dan luas koordinat. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengira setiap dilatasi k > 1 selalu menghasilkan bayangan yang melingkupi bangun asal seperti pembesaran terpusat.</p>
+</details>
+<details>
+<summary><h3>E. Perbandingan keliling dan luas koordinat</h3></summary>
+<p><strong>Catatan:</strong> verifikasi rasio keliling k dan rasio luas k^2 menggunakan koordinat poligon.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung dan membuktikan rasio keliling serta rasio luas langsung dari koordinat poligon asal dan bayangan.</p><h4>Poin bahasan</h4><ul><li>verifikasi rasio keliling k dan rasio luas k^2 menggunakan koordinat poligon</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk sebarang poligon tertutup dengan koordinat (x_i, y_i) yang didilatasi oleh faktor k, keliling bayangan memenuhi K' = |k| * K dan luas bayangan memenuhi L' = k^2 * L (termasuk menggunakan rumus tali sepatu/shoelace).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung keliling K dan luas L bangun asal dari koordinat titik sudutnya.</li><li>Hitung keliling K' dan luas L' bangun bayangan.</li><li>Verifikasi bahwa K'/K = |k| dan L'/L = k^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Persegi panjang A(1,1), B(5,1), C(5,3), D(1,3) berkeliling K = 2*(4+2) = 12 dan luas L = 8. Setelah dilatasi D[O(0,0), 2,5], menjadi A'(2.5, 2.5), B'(12.5, 2.5), C'(12.5, 7.5), D'(2.5, 7.5) dengan K' = 2*(10+5) = 30 = 2,5*12 dan L' = 10*5 = 50 = (2,5)^2 * 8.</p><p><strong>Latihan Mandiri:</strong> Jika segitiga koordinat memiliki keliling 16 satuan dan luas 12 satuan luas, lalu didilatasi dengan faktor skala k = 1,5 terhadap pusat A(2, -5), berapa keliling dan luas bayangannya? Kunci: K' = 1,5 * 16 = 24 satuan; L' = 1,5^2 * 12 = 2,25 * 12 = 27 satuan luas (tidak bergantung pada posisi pusat).</p><h4>Batas Cakupan</h4><p>Menutup koordinat poligon sebelum masuk ke representasi matriks dilatasi pada Bab 5.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4D tentang posisi relatif bayangan; ke: Bab 5 tentang matriks dilatasi. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap perubahan pusat dilatasi dari (0, 0) ke (2, -5) mengubah nilai keliling dan luas bayangan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Matriks dilatasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui matriks faktor skala; Menerapkan pada titik; Contoh pusat di titik asal; Memeriksa hasil hitung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan matriks dilatasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Matriks faktor skala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks faktor skala secara tepat dalam rangkaian matriks dilatasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matriks faktor skala tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok matriks faktor skala dalam matriks dilatasi</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks faktor skala, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — matriks faktor skala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam matriks dilatasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks faktor skala.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks faktor skala, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang matriks dilatasi yang memuat matriks faktor skala: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada matriks faktor skala baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks faktor skala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks faktor skala, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini matriks dilatasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menerapkan pada titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matriks faktor skala meletakkan bekal bagi seluruh rangkaian matriks dilatasi. Ke depan, hasilnya diteruskan ke "Menerapkan pada titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menerapkan pada titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menerapkan pada titik secara tepat dalam rangkaian matriks dilatasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menerapkan pada titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menerapkan pada titik dalam matriks dilatasi</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menerapkan pada titik dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — menerapkan pada titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di matriks dilatasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menerapkan pada titik bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menerapkan pada titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi matriks dilatasi diambil kasus yang memuat menerapkan pada titik, lalu menerapkan pada titik dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menerapkan pada titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menerapkan pada titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam matriks dilatasi. Ruang subbab sebelumnya ("Matriks faktor skala") dan subbab berikutnya ("Contoh pusat di titik asal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Matriks faktor skala" sebagai bekal masuk; tanpa bekal itu, menerapkan pada titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pusat di titik asal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan matriks dilatasi dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menerapkan pada titik, kekeliruan khas pembaca adalah tertukar antara menerapkan pada titik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pusat di titik asal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pusat di titik asal secara tepat dalam rangkaian matriks dilatasi. Pada akhir subbab, pembaca sanggup membedakan contoh pusat di titik asal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam matriks dilatasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pusat di titik asal dalam matriks dilatasi</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pusat di titik asal sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh pusat di titik asal) diurai lebih dulu, sebab kekeliruan pada matriks dilatasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pusat di titik asal diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pusat di titik asal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pusat di titik asal dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada contoh pusat di titik asal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pusat di titik asal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pusat di titik asal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam matriks dilatasi. Ruang subbab sebelumnya ("Menerapkan pada titik") dan subbab berikutnya ("Memeriksa hasil hitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menerapkan pada titik" sebagai bekal masuk; tanpa bekal itu, contoh pusat di titik asal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil hitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pusat di titik asal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pusat di titik asal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam matriks dilatasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil hitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil hitung secara tepat dalam rangkaian matriks dilatasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil hitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil hitung dalam matriks dilatasi</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil hitung sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (memeriksa hasil hitung) diurai lebih dulu, sebab kekeliruan pada matriks dilatasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil hitung diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil hitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil hitung dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada memeriksa hasil hitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil hitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil hitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam matriks dilatasi. Ruang subbab sebelumnya ("Contoh pusat di titik asal") dan subbab berikutnya ("Memeriksa hasil dengan penggaris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pusat di titik asal" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil hitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan penggaris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil hitung sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil hitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam matriks dilatasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan penggaris secara tepat dalam rangkaian matriks dilatasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dengan penggaris dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan penggaris dalam matriks dilatasi</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil dengan penggaris sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — memeriksa hasil dengan penggaris — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam matriks dilatasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil dengan penggaris diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil dengan penggaris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dengan penggaris dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada memeriksa hasil dengan penggaris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil dengan penggaris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dengan penggaris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam matriks dilatasi. Ruang subbab sebelumnya ("Memeriksa hasil hitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil hitung" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan penggaris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal matriks dilatasi untuk dipakai pada bab berikutnya, "Dilatasi dengan faktor negatif". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil dengan penggaris sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas formulasi aljabar linier dilatasi berpusat di O(0, 0) sebagai matriks skalar 2x2 [[k, 0], [0, k]], perkalian matriks dengan vektor kolom titik, determinan matriks sebagai faktor skala luas, serta verifikasi sifat liniernya.</p>
+<details>
+<summary><h3>A. Matriks faktor skala</h3></summary>
+<p><strong>Catatan:</strong> konstruksi matriks transformasi dilatasi M_k = [[k, 0], [0, k]] = k * I_2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan matriks transformasi dilatasi 2x2 untuk sebarang faktor skala k dan membedakannya dari matriks regangan (stretch) atau geser (shear).</p><h4>Poin bahasan</h4><ul><li>konstruksi matriks transformasi dilatasi M_k = [[k, 0], [0, k]] = k * I_2</li><li>Representasi matriks skalar k*I, perkalian matriks terhadap vektor titik, dan determinan k^2.</li></ul><h4>Definisi &amp; notasi</h4><p>Transformasi linier dilatasi berpusat di O(0, 0) dengan faktor skala k direpresentasikan oleh matriks skalar M_k = [[k, 0], [0, k]] = k * I, di mana I = [[1, 0], [0, 1]] adalah matriks identitas. Elemen diagonal utama sama (k), sedangkan elemen luar diagonal nol.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan faktor skala k.</li><li>Tempatkan k pada posisi (1,1) dan (2,2), serta 0 pada (1,2) dan (2,1).</li><li>Bandingkan: jika (1,1) != (2,2) maka bukan dilatasi seragam melainkan penskalaan tak seragam.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Matriks dilatasi dengan faktor skala k = 5 adalah [[5, 0], [0, 5]], sedangkan untuk faktor skala k = -2 adalah [[-2, 0], [0, -2]]. Matriks [[3, 0], [0, 2]] bukan matriks dilatasi karena faktor skala sumbu x (3) berbeda dari sumbu y (2).</p><p><strong>Latihan Mandiri:</strong> Tuliskan matriks dilatasi berpusat di O(0, 0) dengan faktor skala k = 3/4 dan tentukan jenis transformasi matriks [[4, 0], [0, 1]]. Kunci: M = [[3/4, 0], [0, 3/4]]; matriks [[4, 0], [0, 1]] adalah regangan horizontal 4x (bukan dilatasi).</p><h4>Batas Cakupan</h4><p>Dibatasi pada matriks 2x2 berpusat di O(0, 0); koordinat homogen 3x3 untuk pusat sembarang hanya disebut sekilas sebagai perluasan.</p><h4>Keterkaitan</h4><p>Dari: Bab 4 tentang koordinat bayangan; ke: Subbab 5B tentang menerapkan matriks pada titik. Sumber: Kemendikbudristek (2022), Matriks Transformasi Geometri; Varsity Tutors (2025).</p><h4>Kesalahan umum</h4><p>Menulis matriks dilatasi sebagai [[k, k], [k, k]] atau [[0, k], [k, 0]] (yang merupakan refleksi y = x disertai skala).</p>
+</details>
+<details>
+<summary><h3>B. Menerapkan pada titik</h3></summary>
+<p><strong>Catatan:</strong> perkalian matriks 2x2 dengan vektor kolom titik [x; y] dan matriks titik poligon 2xn.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung bayangan satu titik maupun banyak titik sekaligus menggunakan perkalian matriks [[k, 0], [0, k]] * [x; y].</p><h4>Poin bahasan</h4><ul><li>perkalian matriks 2x2 dengan vektor kolom titik [x; y] dan matriks titik poligon 2xn</li><li>Representasi matriks skalar k*I, perkalian matriks terhadap vektor titik, dan determinan k^2.</li></ul><h4>Definisi &amp; notasi</h4><p>Persamaan matriks dilatasi untuk titik P(x, y) adalah [x'; y'] = [[k, 0], [0, k]] * [x; y] = [k*x + 0*y; 0*x + k*y] = [k*x; k*y]. Untuk n titik sekaligus, susun koordinat menjadi matriks kolom 2 x n.</p><h4>Rumus &amp; prosedur</h4><ol><li>Susun koordinat titik dalam vektor kolom [x; y] (atau matriks 2 x n untuk beberapa titik).</li><li>Lakukan perkalian baris-kali-kolom terhadap matriks [[k, 0], [0, k]].</li><li>Baca setiap kolom hasil sebagai koordinat bayangan (x', y').</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga dengan matriks titik [[1, 3, 2], [2, 2, 5]] didilatasi dengan [[3, 0], [0, 3]]. Hasil perkalian: [[3*1, 3*3, 3*2], [3*2, 3*2, 3*5]] = [[3, 9, 6], [6, 6, 15]], yakni titik (3,6), (9,6), dan (6,15).</p><p><strong>Latihan Mandiri:</strong> Hitung bayangan titik P(-4, 6) dan Q(2, -8) sekaligus menggunakan perkalian matriks dengan faktor skala k = 0,5. Kunci: [[0.5, 0], [0, 0.5]] * [[-4, 2], [6, -8]] = [[-2, 1], [3, -4]] -> P'(-2, 3) dan Q'(1, -4).</p><h4>Batas Cakupan</h4><p>Terbatas pada perkalian matriks 2x2 dengan vektor 2D.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5A tentang matriks faktor skala; ke: Subbab 5C tentang contoh pusat di titik asal. Sumber: Kemendikbudristek (2022), Matriks Transformasi Geometri; Varsity Tutors (2025).</p><h4>Kesalahan umum</h4><p>Mengalikan vektor baris [x, y] di sebelah kanan matriks [[k, 0], [0, k]] yang secara dimensi matriks tidak terdefinisi.</p>
+</details>
+<details>
+<summary><h3>C. Contoh pusat di titik asal dengan matriks</h3></summary>
+<p><strong>Catatan:</strong> hubungan determinan matriks dilatasi det(M_k) = k^2 dengan rasio luas bangun datar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung determinan matriks dilatasi dan menggunakannya untuk menentukan luas bayangan bangun datar tanpa menggambar ulang.</p><h4>Poin bahasan</h4><ul><li>hubungan determinan matriks dilatasi det(M_k) = k^2 dengan rasio luas bangun datar</li><li>Representasi matriks skalar k*I, perkalian matriks terhadap vektor titik, dan determinan k^2.</li></ul><h4>Definisi &amp; notasi</h4><p>Determinan matriks dilatasi M_k = [[k, 0], [0, k]] bernilai det(M_k) = k*k - 0*0 = k^2. Secara umum dalam transformasi linier, Luas_bayangan = |det(M)| * Luas_asal = k^2 * Luas_asal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung determinan matriks M_k: det(M_k) = k^2.</li><li>Hitung luas bangun asal L_asal.</li><li>Tentukan luas bayangan L_bayangan = |det(M_k)| * L_asal.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah segi lima memiliki luas 18 cm^2 didilatasi oleh matriks [[2, 0], [0, 2]] terhadap O(0,0). Determinan matriks adalah 2*2 - 0 = 4, sehingga luas bayangannya = 4 * 18 = 72 cm^2.</p><p><strong>Latihan Mandiri:</strong> Matriks transformasi T = [[-3, 0], [0, -3]] memetakan jajaran genjang berluas 10 satuan luas. Hitung determinan T dan luas bayangannya. Kunci: det(T) = (-3)*(-3) - 0 = 9; luas bayangan = 9 * 10 = 90 satuan luas.</p><h4>Batas Cakupan</h4><p>Fokus pada aplikasi determinan matriks 2x2 sebagai pengali luas pada dilatasi berpusat di O(0, 0).</p><h4>Keterkaitan</h4><p>Dari: Subbab 5B tentang perkalian matriks; ke: Subbab 5D tentang matriks dilatasi pada pusat sembarang. Sumber: Kemendikbudristek (2022), Matriks Transformasi Geometri; Varsity Tutors (2025).</p><h4>Kesalahan umum</h4><p>Mengira nilai determinan matriks dilatasi sama dengan k (alih-alih k^2) atau bernilai negatif saat k negatif.</p>
+</details>
+<details>
+<summary><h3>D. Bentuk matriks untuk pusat sembarang</h3></summary>
+<p><strong>Catatan:</strong> persamaan matriks geser [x'; y'] = [[k,0],[0,k]] * [x-a; y-b] + [a; b].</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan dan menghitung dilatasi berpusat di A(a, b) dalam bentuk persamaan matriks afin (matriks + vektor translasi).</p><h4>Poin bahasan</h4><ul><li>persamaan matriks geser [x'; y'] = [[k,0],[0,k]] * [x-a; y-b] + [a; b]</li><li>Representasi matriks skalar k*I, perkalian matriks terhadap vektor titik, dan determinan k^2.</li></ul><h4>Definisi &amp; notasi</h4><p>Karena dilatasi pusat A(a, b) != (0, 0) bukan transformasi linier murni (melainkan transformasi afin), persamaannya dalam matriks 2x2 berbentuk [x'; y'] = [[k, 0], [0, k]] * [x - a; y - b] + [a; b].</p><h4>Rumus &amp; prosedur</h4><ol><li>Kurangkan vektor pusat [a; b] dari vektor titik [x; y].</li><li>Kalikan selisihnya dengan matriks [[k, 0], [0, k]].</li><li>Tambahkan kembali vektor pusat [a; b].</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk pusat A(2, -1), titik P(5, 3), dan k = 2: [x'; y'] = [[2, 0], [0, 2]] * [5 - 2; 3 - (-1)] + [2; -1] = [[2, 0], [0, 2]] * [3; 4] + [2; -1] = [6; 8] + [2; -1] = [8; 7].</p><p><strong>Latihan Mandiri:</strong> Gunakan persamaan matriks untuk menentukan bayangan titik M(1, 4) terhadap pusat A(-1, 2) dengan k = 3. Kunci: [[3,0],[0,3]] * [2; 2] + [-1; 2] = [6; 6] + [-1; 2] = [5; 8].</p><h4>Batas Cakupan</h4><p>Menggunakan bentuk afin 2x2 + vektor translasi (tidak mewajibkan matriks homogen 3x3).</p><h4>Keterkaitan</h4><p>Dari: Subbab 5C tentang determinan; ke: Subbab 5E tentang invers matriks dilatasi. Sumber: Kemendikbudristek (2022), Matriks Transformasi Geometri; Varsity Tutors (2025).</p><h4>Kesalahan umum</h4><p>Menerapkan matriks [[k, 0], [0, k]] langsung pada [x; y] tanpa mengurangkan dan menambahkan vektor pusat [a; b].</p>
+</details>
+<details>
+<summary><h3>E. Invers matriks dilatasi</h3></summary>
+<p><strong>Catatan:</strong> matriks invers M_k^(-1) = [[1/k, 0], [0, 1/k]] untuk mengembalikan bayangan ke titik asal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan invers matriks dilatasi dan menggunakannya untuk mencari koordinat titik asal dari bayangan yang diketahui.</p><h4>Poin bahasan</h4><ul><li>matriks invers M_k^(-1) = [[1/k, 0], [0, 1/k]] untuk mengembalikan bayangan ke titik asal</li><li>Representasi matriks skalar k*I, perkalian matriks terhadap vektor titik, dan determinan k^2.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk k != 0, invers dari matriks dilatasi M_k = [[k, 0], [0, k]] adalah M_k^(-1) = (1/k^2) * [[k, 0], [0, k]] = [[1/k, 0], [0, 1/k]], yang tak lain adalah dilatasi berpusat sama dengan faktor skala kebalikan 1/k.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pastikan k != 0.</li><li>Bentuk matriks invers dengan mengganti k menjadi 1/k pada diagonal utama.</li><li>Kalikan M_k^(-1) dengan vektor bayangan [x'; y'] untuk memperoleh [x; y].</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bayangan titik P'(12, -18) merupakan hasil dilatasi oleh matriks [[3, 0], [0, 3]]. Matriks inversnya adalah [[1/3, 0], [0, 1/3]]. Titik asalnya adalah [x; y] = [[1/3, 0], [0, 1/3]] * [12; -18] = [4; -6].</p><p><strong>Latihan Mandiri:</strong> Diketahui bayangan Q'(-6, 10) adalah hasil transformasi matriks [[-2, 0], [0, -2]]. Tentukan matriks inversnya dan koordinat titik Q awal! Kunci: invers = [[-1/2, 0], [0, -1/2]]; Q = (3, -5).</p><h4>Batas Cakupan</h4><p>Menutup Bab 5 tentang matriks dilatasi; dilanjutkan dengan faktor skala negatif pada Bab 6.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5D tentang matriks pusat sembarang; ke: Bab 6 tentang dilatasi dengan faktor negatif. Sumber: Kemendikbudristek (2022), Matriks Transformasi Geometri; Varsity Tutors (2025).</p><h4>Kesalahan umum</h4><p>Menulis invers matriks [[k, 0], [0, k]] sebagai [[-k, 0], [0, -k]] (tertukar antara invers perkalian 1/k dan lawan penjumlahan -k).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Dilatasi dengan faktor negatif</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui bayangan di sisi berlawanan; Contoh faktor minus dua; Contoh titik di titik asal; Menafsirkan hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dilatasi dengan faktor negatif sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bayangan di sisi berlawanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bayangan di sisi berlawanan secara tepat dalam rangkaian dilatasi dengan faktor negatif. Pada akhir subbab, pembaca sanggup membedakan bayangan di sisi berlawanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dilatasi dengan faktor negatif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bayangan di sisi berlawanan dalam dilatasi dengan faktor negatif</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bayangan di sisi berlawanan, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (bayangan di sisi berlawanan) diurai lebih dulu, sebab kekeliruan pada dilatasi dengan faktor negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bayangan di sisi berlawanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bayangan di sisi berlawanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dilatasi dengan faktor negatif yang memuat bayangan di sisi berlawanan: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada bayangan di sisi berlawanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bayangan di sisi berlawanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bayangan di sisi berlawanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dilatasi dengan faktor negatif. Ruang subbab berikutnya ("Contoh faktor minus dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bayangan di sisi berlawanan meletakkan bekal bagi seluruh rangkaian dilatasi dengan faktor negatif. Ke depan, hasilnya diteruskan ke "Contoh faktor minus dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh faktor minus dua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh faktor minus dua secara tepat dalam rangkaian dilatasi dengan faktor negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh faktor minus dua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh faktor minus dua dalam dilatasi dengan faktor negatif</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh faktor minus dua sebagaimana dirumuskan pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Istilah penyusunnya — contoh faktor minus dua — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dilatasi dengan faktor negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh faktor minus dua diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh faktor minus dua pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh faktor minus dua dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada contoh faktor minus dua, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh faktor minus dua yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh faktor minus dua dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dilatasi dengan faktor negatif. Ruang subbab sebelumnya ("Bayangan di sisi berlawanan") dan subbab berikutnya ("Contoh titik di titik asal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bayangan di sisi berlawanan" sebagai bekal masuk; tanpa bekal itu, contoh faktor minus dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh titik di titik asal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh faktor minus dua sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh titik di titik asal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik di titik asal secara tepat dalam rangkaian dilatasi dengan faktor negatif. Pada akhir subbab, pembaca sanggup membedakan contoh titik di titik asal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dilatasi dengan faktor negatif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh titik di titik asal dalam dilatasi dengan faktor negatif</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh titik di titik asal sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh titik di titik asal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dilatasi dengan faktor negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh titik di titik asal diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh titik di titik asal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh titik di titik asal dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada contoh titik di titik asal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh titik di titik asal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh titik di titik asal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dilatasi dengan faktor negatif. Ruang subbab sebelumnya ("Contoh faktor minus dua") dan subbab berikutnya ("Menafsirkan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh faktor minus dua" sebagai bekal masuk; tanpa bekal itu, contoh titik di titik asal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh titik di titik asal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh titik di titik asal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dilatasi dengan faktor negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menafsirkan hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan hasil secara tepat dalam rangkaian dilatasi dengan faktor negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menafsirkan hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menafsirkan hasil dalam dilatasi dengan faktor negatif</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menafsirkan hasil, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — menafsirkan hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dilatasi dengan faktor negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menafsirkan hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menafsirkan hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dilatasi dengan faktor negatif yang memuat menafsirkan hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada menafsirkan hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menafsirkan hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menafsirkan hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilatasi dengan faktor negatif. Ruang subbab sebelumnya ("Contoh titik di titik asal") dan subbab berikutnya ("Menuliskan kesimpulan hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh titik di titik asal" sebagai bekal masuk; tanpa bekal itu, menafsirkan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan kesimpulan hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan kesimpulan hitungan secara tepat dalam rangkaian dilatasi dengan faktor negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan kesimpulan hitungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan kesimpulan hitungan dalam dilatasi dengan faktor negatif</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan kesimpulan hitungan sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — menuliskan kesimpulan hitungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dilatasi dengan faktor negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan kesimpulan hitungan diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan kesimpulan hitungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan kesimpulan hitungan dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada menuliskan kesimpulan hitungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan kesimpulan hitungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan kesimpulan hitungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dilatasi dengan faktor negatif. Ruang subbab sebelumnya ("Menafsirkan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan kesimpulan hitungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dilatasi dengan faktor negatif untuk dipakai pada bab berikutnya, "Sifat kesebangunan pada bangun". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan kesimpulan hitungan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan kesimpulan hitungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dilatasi dengan faktor negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas dilatasi dengan faktor skala negatif k < 0, posisi bayangan di sisi berlawanan terhadap pusat, kesetaraannya dengan dilatasi positif disertai rotasi 180 derajat, contoh k = -2, serta interpretasi geometrisnya.</p>
+<details>
+<summary><h3>A. Bayangan di sisi berlawanan</h3></summary>
+<p><strong>Catatan:</strong> mekanisme pembalikan arah sinar oleh faktor skala negatif k < 0 (pusat berada di antara P dan P').</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan posisi bayangan antara k > 0 (searah) dan k < 0 (berlawanan arah melewati pusat O).</p><h4>Poin bahasan</h4><ul><li>mekanisme pembalikan arah sinar oleh faktor skala negatif k < 0 (pusat berada di antara P dan P')</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika k < 0, titik asal P dan bayangan P' berada pada sisi yang berlawanan dari pusat O, sehingga pusat O terletak di antara ruas garis PP'. Panjang jarak ke pusat memenuhi |OP'| = |k| * |OP|, dan orientasi gambar berputar 180 derajat (setengah putaran).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan jarak |OP| dari pusat O.</li><li>Tarik garis lurus dari P melewati O ke sisi seberangnya.</li><li>Ukur jarak |OP'| = |k| * |OP| di sisi berlawanan tersebut.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik A berjarak 4 cm di sebelah kanan pusat O. Jika didilatasi dengan k = -1,5, bayangan A' terletak 1,5 * 4 = 6 cm di sebelah KIRI pusat O (segaris melewati O, jarak A ke A' adalah 4 + 6 = 10 cm).</p><p><strong>Latihan Mandiri:</strong> Titik P berjarak 6 cm di atas pusat O didilatasi dengan k = -0,5. Di mana letak P' dan berapa jarak total antara P dan P'? Kunci: P' terletak 3 cm di bawah pusat O; jarak PP' = 6 + 3 = 9 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada makna geometris pembalikan arah lewat pusat oleh k < 0.</p><h4>Keterkaitan</h4><p>Dari: Bab 5 tentang matriks dilatasi; ke: Subbab 6B tentang contoh faktor minus dua. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengukur jarak PP' sebesar |k| * |OP| alih-alih jarak dari pusat O ke P' (|OP'| = |k| * |OP|).</p>
+</details>
+<details>
+<summary><h3>B. Contoh faktor minus dua</h3></summary>
+<p><strong>Catatan:</strong> perhitungan koordinat dan orientasi bangun untuk faktor skala k = -2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung koordinat bayangan bangun datar dengan k = -2 pada pusat O(0, 0) maupun pusat sembarang A(a, b) serta memeriksa efek rotasi 180 derajat.</p><h4>Poin bahasan</h4><ul><li>perhitungan koordinat dan orientasi bangun untuk faktor skala k = -2</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Dilatasi dengan k = -2 ekuivalen dengan komposisi perbesaran k = 2 dan rotasi 180 derajat berpusat di titik yang sama. Koordinat (x, y) relatif terhadap pusat dikalikan -2, sehingga bangun membesar 2 kali lipat dalam posisi terbalik 180 derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Substitusikan k = -2 ke rumus (x', y') = (a - 2*(x - a), b - 2*(y - b)).</li><li>Plot bangun asal dan bayangan untuk melihat pembalikan atas-bawah dan kiri-kanan.</li><li>Verifikasi luas bayangan tetap (-2)^2 = 4 kali luas asal.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga dengan A(1, 1), B(3, 1), C(1, 2) didilatasi D[O(0,0), -2] menghasilkan A'(-2, -2), B'(-6, -2), C'(-2, -4). Posisi C' kini berada di bawah A'B' (terbalik 180 derajat dibanding C di atas AB) dengan panjang sisi 2 kali lipat.</p><p><strong>Latihan Mandiri:</strong> Titik K(4, -3) didilatasi dengan pusat P(1, 1) dan faktor skala k = -2. Tentukan koordinat K'! Kunci: x' = 1 - 2*(4 - 1) = -5; y' = 1 - 2*(-3 - 1) = 9 -> K'(-5, 9).</p><h4>Batas Cakupan</h4><p>Studi kasus khusus k = -2 pada koordinat titik dan bangun datar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6A tentang sisi berlawanan; ke: Subbab 6C tentang kasus k = -1 pada titik asal. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengira faktor negatif k = -2 membuat luas bangun menjadi negatif atau lebih kecil dari bangun asal.</p>
+</details>
+<details>
+<summary><h3>C. Kasus khusus faktor minus satu</h3></summary>
+<p><strong>Catatan:</strong> kesetaraan dilatasi k = -1 dengan refleksi titik (setengah putaran 180 derajat) terhadap pusat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa dilatasi D(O, -1) merupakan satu-satunya kasus dilatasi negatif yang bersifat isometri (kongruen).</p><h4>Poin bahasan</h4><ul><li>kesetaraan dilatasi k = -1 dengan refleksi titik (setengah putaran 180 derajat) terhadap pusat</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika k = -1, berlaku |k| = 1 sehingga semua panjang sisi dan luas tetap sama persis (kongruen). Pemetaan (x', y') = (-x, -y) pada pusat O(0, 0) identik dengan rotasi 180 derajat terhadap O(0, 0) maupun pencerminan titik terhadap pusat O.</p><h4>Rumus &amp; prosedur</h4><ol><li>Substitusikan k = -1 ke rumus koordinat pusat O atau pusat A(a, b).</li><li>Bandingkan hasilnya dengan rumus rotasi 180 derajat (2a - x, 2b - y).</li><li>Verifikasi panjang sisi bayangan tepat sama dengan panjang sisi asal.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P(5, -7) didilatasi D[O(0,0), -1] menjadi P'(-5, 7). Titik tengah antara P dan P' adalah ((5-5)/2, (-7+7)/2) = (0, 0), membuktikan bahwa pusat O adalah titik tengah ruas PP'.</p><p><strong>Latihan Mandiri:</strong> Diketahui ruas garis AB dengan A(2, 3) dan B(6, 3) didilatasi dengan pusat M(4, 1) dan k = -1. Tentukan A' dan B' serta jarak A'B'! Kunci: A' = (8-2, 2-3) = (6, -1), B' = (8-6, 2-3) = (2, -1); jarak A'B' = 4 = AB.</p><h4>Batas Cakupan</h4><p>Membahas sifat isometri khusus pada k = -1 sebagai jembatan ke Buku 18 dan 19.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6B tentang contoh minus dua; ke: Subbab 6D tentang menafsirkan posisi dan sifat k negatif. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Menganggap dilatasi k = -1 sama dengan pencerminan terhadap sumbu x atau sumbu y, padahal merupakan refleksi terhadap titik pusat (rotasi 180 derajat).</p>
+</details>
+<details>
+<summary><h3>D. Menafsirkan hasil faktor negatif</h3></summary>
+<p><strong>Catatan:</strong> pemisahan makna tanda negatif (arah berlawanan) dan nilai mutlak |k| (besar skala).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menafsirkan apakah suatu dilatasi faktor negatif memperbesar atau memperkecil bangun berdasarkan nilai |k|.</p><h4>Poin bahasan</h4><ul><li>pemisahan makna tanda negatif (arah berlawanan) dan nilai mutlak |k| (besar skala)</li><li>Penentuan pusat dilatasi, faktor skala k, kolinearitas O-P-P', dan rasio jarak.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada k < 0, penentuan pembesaran atau pengecilan bergantung pada nilai mutlak |k|, bukan tanda negatifnya. Jika k < -1 (|k| > 1, misal k = -3), bangun MEMBESAR 3 kali dan berbalik arah. Jika -1 < k < 0 (0 < |k| < 1, misal k = -0,5), bangun MENGECIL setengahnya dan berbalik arah.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ambil nilai mutlak |k| untuk menentukan jenis perubahan ukuran (|k| > 1 besar, |k| < 1 kecil).</li><li>Gunakan tanda minus untuk menentukan pembalikan posisi ke sisi berlawanan pusat.</li><li>Pastikan panjang sisi selalu positif dengan s' = |k| * s.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dilatasi dengan k = -0,25 pada persegi bersisi 12 cm menghasilkan bayangan persegi bersisi |-0,25| * 12 = 3 cm (pengecilan menjadi seperempat ukuran) yang terletak di kuadran berlawanan jika berpusat di O(0,0).</p><p><strong>Latihan Mandiri:</strong> Urutkan faktor skala berikut dari ukuran bayangan terkecil hingga terbesar untuk bangun awal yang sama: k_1 = -3, k_2 = 0,5, k_3 = -0,8, k_4 = 1,5! Kunci: |k_2|=0,5 < |k_3|=0,8 < |k_4|=1,5 < |k_1|=3 -> urutan k_2, k_3, k_4, k_1.</p><h4>Batas Cakupan</h4><p>Fokus pada interpretasi ukuran |k| vs arah tanda minus.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6C tentang k = -1; ke: Subbab 6E tentang proyeksi optik lensa terbalik. Sumber: Mathnasium (2024), Dilation & Scale Factor; Varsity Tutors (2025), Coordinate Dilation.</p><h4>Kesalahan umum</h4><p>Mengurutkan k = -3 lebih kecil ukurannya daripada k = 0,5 karena menganggap bilangan negatif selalu berarti pengecilan.</p>
+</details>
+<details>
+<summary><h3>E. Aplikasi lensa terbalik faktor negatif</h3></summary>
+<p><strong>Catatan:</strong> pemodelan pembentukan bayangan terbalik pada kamera lubang jarum (pinhole) sebagai dilatasi negatif.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memodelkan bayangan terbalik pada kamera lubang jarum atau proyektor lensa cembung sebagai dilatasi dengan faktor skala negatif.</p><h4>Poin bahasan</h4><ul><li>pemodelan pembentukan bayangan terbalik pada kamera lubang jarum (pinhole) sebagai dilatasi negatif</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada kamera lubang jarum (pinhole), berkas cahaya lurus melewati lubang kecil (pusat dilatasi O) sehingga bayangan di layar belakang terbentuk terbalik (k < 0). Faktor pembesaran optik dirumuskan m = - (jarak_layar / jarak_benda) = - (d_i / d_o), dan tinggi bayangan h' = |m| * h.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi jarak benda ke lubang d_o dan jarak lubang ke layar d_i.</li><li>Hitung faktor skala negatif k = - d_i / d_o.</li><li>Tentukan tinggi bayangan terbalik h' = |k| * h.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah pohon setinggi 6 m berada pada jarak d_o = 12 m di depan lubang kamera pinhole, sementara layar berjarak d_i = 0,4 m di belakang lubang. Faktor skalanya k = -0,4 / 12 = -1/30, sehingga tinggi bayangan terbalik di layar adalah (1/30) * 6 m = 0,2 m = 20 cm.</p><p><strong>Latihan Mandiri:</strong> Proyektor sederhana menempatkan slide selebar 3 cm pada jarak 15 cm di depan titik fokus lensa (pusat dilatasi) dan layar berjarak 180 cm di sisi seberang. Hitung faktor skala k dan lebar bayangan terbalik di layar! Kunci: k = -180 / 15 = -12; lebar bayangan = 12 * 3 = 36 cm (terbalik).</p><h4>Batas Cakupan</h4><p>Menutup Bab 6 dan bagian pertama dilatasi koordinat; beralih ke teori kesebangunan bangun pada Bab 7.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6D tentang penafsiran k negatif; ke: Bab 7 tentang sifat kesebangunan pada bangun. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Melupakan tanda negatif saat menyatakan hubungan orientasi terbalik pada pembentukan bayangan lubang jarum.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Sifat kesebangunan pada bangun</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui sudut sama besar; Sisi sebanding; Bentuk sama; Contoh dua segitiga sebangun. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat kesebangunan pada bangun sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Sudut sama besar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut sama besar secara tepat dalam rangkaian sifat kesebangunan pada bangun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sudut sama besar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut sama besar dalam sifat kesebangunan pada bangun</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut sama besar, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (sudut sama besar) diurai lebih dulu, sebab kekeliruan pada sifat kesebangunan pada bangun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut sama besar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut sama besar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat kesebangunan pada bangun yang memuat sudut sama besar: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik diterapkan pada sudut sama besar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut sama besar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut sama besar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sifat kesebangunan pada bangun. Ruang subbab berikutnya ("Sisi sebanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut sama besar meletakkan bekal bagi seluruh rangkaian sifat kesebangunan pada bangun. Ke depan, hasilnya diteruskan ke "Sisi sebanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sisi sebanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisi sebanding secara tepat dalam rangkaian sifat kesebangunan pada bangun. Pada akhir subbab, pembaca sanggup membedakan sisi sebanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sifat kesebangunan pada bangun.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sisi sebanding dalam sifat kesebangunan pada bangun</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sisi sebanding sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (sisi sebanding) diurai lebih dulu, sebab kekeliruan pada sifat kesebangunan pada bangun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sisi sebanding diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sisi sebanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sisi sebanding dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada sisi sebanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sisi sebanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sisi sebanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sifat kesebangunan pada bangun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut sama besar") dan subbab berikutnya ("Bentuk sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut sama besar" sebagai bekal masuk; tanpa bekal itu, sisi sebanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bentuk sama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sisi sebanding sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sisi sebanding rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sifat kesebangunan pada bangun. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bentuk sama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk sama secara tepat dalam rangkaian sifat kesebangunan pada bangun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bentuk sama dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk sama dalam sifat kesebangunan pada bangun</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bentuk sama dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — bentuk sama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat kesebangunan pada bangun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bentuk sama bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bentuk sama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat kesebangunan pada bangun diambil kasus yang memuat bentuk sama, lalu bentuk sama dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bentuk sama dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bentuk sama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sifat kesebangunan pada bangun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sisi sebanding") dan subbab berikutnya ("Contoh dua segitiga sebangun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisi sebanding" sebagai bekal masuk; tanpa bekal itu, bentuk sama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua segitiga sebangun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan sifat kesebangunan pada bangun dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bentuk sama, kekeliruan khas pembaca adalah tertukar antara bentuk sama dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh dua segitiga sebangun</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua segitiga sebangun secara tepat dalam rangkaian sifat kesebangunan pada bangun. Pada akhir subbab, pembaca sanggup membedakan contoh dua segitiga sebangun dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sifat kesebangunan pada bangun.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua segitiga sebangun dalam sifat kesebangunan pada bangun</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua segitiga sebangun dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — contoh dua segitiga sebangun — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat kesebangunan pada bangun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua segitiga sebangun bertumpu pada pakem cabang ini: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua segitiga sebangun dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat kesebangunan pada bangun diambil kasus yang memuat contoh dua segitiga sebangun, lalu contoh dua segitiga sebangun dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua segitiga sebangun dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua segitiga sebangun harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sifat kesebangunan pada bangun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bentuk sama") dan subbab berikutnya ("Latihan menghitung perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk sama" sebagai bekal masuk; tanpa bekal itu, contoh dua segitiga sebangun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan sifat kesebangunan pada bangun dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh dua segitiga sebangun, kekeliruan khas pembaca adalah tertukar antara contoh dua segitiga sebangun dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menghitung perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung perbandingan secara tepat dalam rangkaian sifat kesebangunan pada bangun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung perbandingan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung perbandingan dalam sifat kesebangunan pada bangun</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung perbandingan sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung perbandingan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat kesebangunan pada bangun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung perbandingan diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menghitung perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada latihan menghitung perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sifat kesebangunan pada bangun. Ruang subbab sebelumnya ("Contoh dua segitiga sebangun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua segitiga sebangun" sebagai bekal masuk; tanpa bekal itu, latihan menghitung perbandingan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sifat kesebangunan pada bangun untuk dipakai pada bab berikutnya, "Perbandingan sisi bangun sebangun". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung perbandingan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sifat kesebangunan pada bangun. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konstruksi berjangka-penggaris serta GPS trilaterasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas definisi formal kesebangunan poligon menurut Euclid (Book VI Def. 1), dua syarat mutlak kesebangunan (sudut bersesuaian sama besar dan sisi bersesuaian sebanding), kontras antara kesebangunan dan kekongruenan, serta contoh segitiga sebangun.</p>
+<details>
+<summary><h3>A. Sudut sama besar</h3></summary>
+<p><strong>Catatan:</strong> syarat pertama kesebangunan: seluruh pasang sudut bersesuaian kongruen (sama besar).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memasangkan sudut-sudut bersesuaian pada dua poligon berdasarkan urutan titik sudut dan memeriksa apakah keduanya ekuangular.</p><h4>Poin bahasan</h4><ul><li>syarat pertama kesebangunan: seluruh pasang sudut bersesuaian kongruen (sama besar)</li><li>Keseimbangan sudut bersesuaian, proporsionalitas sisi, dan teorema rasio luas kuadrat.</li></ul><h4>Definisi &amp; notasi</h4><p>Menurut Euclid Book VI Definisi 1, dua bangun datar lurus sebangun (~) harus memenuhi syarat pertama: sudut-sudut yang bersesuaian sama besar (ekuangular). Penulisan ABCDE ~ PQRST secara otomatis menyamakan sudut A = P, B = Q, C = R, D = S, dan E = T.</p><h4>Rumus &amp; prosedur</h4><ol><li>Baca urutan nama titik sudut kedua poligon.</li><li>Pasangkan sudut sesuai posisi huruf (pertama dengan pertama, dst.).</li><li>Hitung sudut yang belum diketahui memakai jumlah sudut dalam poligon ((n-2)*180 deg) lalu periksa kesamaannya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga ABC memiliki sudut A = 45 deg dan B = 65 deg, sedangkan segitiga DEF memiliki sudut D = 45 deg dan F = 70 deg. Karena C = 180 - 45 - 65 = 70 deg dan E = 180 - 45 - 70 = 65 deg, ketiga pasang sudut sama besar (45, 65, 70), dengan urutan kesebangunan ABC ~ DFE.</p><p><strong>Latihan Mandiri:</strong> Diketahui segi empat PQRS ~ KLMN dengan sudut P = 80 deg, sudut Q = 110 deg, sudut R = 95 deg. Hitung besar sudut N pada KLMN! Kunci: sudut S = 360 - (80+110+95) = 75 deg, sehingga sudut N = sudut S = 75 deg.</p><h4>Batas Cakupan</h4><p>Membahas syarat sudut bersesuaian saja; untuk segi banyak bersisi >= 4, sudut sama besar belum cukup tanpa syarat perbandingan sisi (Subbab 7B).</p><h4>Keterkaitan</h4><p>Dari: Bab 6 tentang dilatasi negatif; ke: Subbab 7B tentang sisi sebanding. Sumber: Euclid, Elements Book VI Def. 1 & Prop. 4-20 (clarku.edu/~djoyce); K12 LibreTexts (2020).</p><h4>Kesalahan umum</h4><p>Menganggap persegi dan persegi panjang (semua sudut 90 derajat) saling sebangun padahal sisi-sisinya tidak sebanding.</p>
+</details>
+<details>
+<summary><h3>B. Sisi sebanding</h3></summary>
+<p><strong>Catatan:</strong> syarat kedua kesebangunan: perbandingan panjang seluruh pasang sisi bersesuaian bernilai konstan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji proporsionalitas sisi-sisi bersesuaian pada dua segi empat atau poligon untuk membuktikan kesebangunan (termasuk kasus belah ketupat vs persegi).</p><h4>Poin bahasan</h4><ul><li>syarat kedua kesebangunan: perbandingan panjang seluruh pasang sisi bersesuaian bernilai konstan</li><li>Keseimbangan sudut bersesuaian, proporsionalitas sisi, dan teorema rasio luas kuadrat.</li></ul><h4>Definisi &amp; notasi</h4><p>Syarat kedua kesebangunan poligon adalah perbandingan panjang sisi-sisi bersesuaian sama untuk semua sisi: AB/PQ = BC/QR = CD/RS = DA/SP = k. Pada segi-n dengan n >= 4, kesebangunan mewajibkan kedua syarat (sudut sama DAN sisi sebanding) terpenuhi bersama.</p><h4>Rumus &amp; prosedur</h4><ol><li>Urutkan sisi bersesuaian dari kedua bangun.</li><li>Hitung rasio masing-masing pasangan sisi.</li><li>Pastikan seluruh rasio bernilai sama persis; jika ada satu rasio berbeda, kedua bangun tidak sebangun.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Persegi panjang A (6 cm x 4 cm) dan B (9 cm x 6 cm) memiliki seluruh sudut 90 derajat. Rasio sisi panjang 9/6 = 1,5 dan rasio sisi lebar 6/4 = 1,5, sehingga A ~ B. Namun persegi panjang C (12 cm x 6 cm) memberi rasio 12/6 = 2 != 6/4 = 1,5 sehingga C tidak sebangun dengan A.</p><p><strong>Latihan Mandiri:</strong> Persegi bersisi 5 cm dibandingkan dengan belah ketupat bersisi 10 cm yang salah satu sudutnya 60 derajat. Apakah keduanya sebangun? Kunci: tidak sebangun; meskipun perbandingan semua sisinya seragam 10/5 = 2, syarat sudut tidak terpenuhi (90 deg != 60 deg dan 120 deg).</p><h4>Batas Cakupan</h4><p>Menekankan keharusan memeriksa perbandingan sisi pada segi empat dan poligon bersisi >= 4.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7A tentang sudut sama besar; ke: Subbab 7C tentang kesebangunan versus kekongruenan. Sumber: Euclid, Elements Book VI Def. 1 & Prop. 4-20 (clarku.edu/~djoyce); K12 LibreTexts (2020).</p><h4>Kesalahan umum</h4><p>Mengira belah ketupat dan persegi sebangun hanya karena rasio keempat pasang sisinya bernilai sama.</p>
+</details>
+<details>
+<summary><h3>C. Bentuk sama dan kekongruenan</h3></summary>
+<p><strong>Catatan:</strong> hubungan antara kesebangunan (~), kekongruenan (=~), dan sifat refleksif-simetris-transitif kesebangunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan kesebangunan dan kekongruenan serta menggunakan sifat transitif kesebangunan (Euclid VI.21) pada rangkaian poligon.</p><h4>Poin bahasan</h4><ul><li>hubungan antara kesebangunan (~), kekongruenan (=~), dan sifat refleksif-simetris-transitif kesebangunan</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Kekongruenan adalah kasus khusus kesebangunan dengan faktor skala k = 1: setiap dua bangun kongruen pasti sebangun, tetapi dua bangun sebangun belum tentu kongruen. Menurut Euclid Book VI Prop. 21, kesebangunan bersifat transitif: jika A ~ B dan B ~ C, maka A ~ C.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa kesamaan bentuk (sudut sama, sisi sebanding).</li><li>Jika faktor skala k = 1, nyatakan kongruen dan sebangun; jika k != 1, nyatakan sebangun saja.</li><li>Gunakan sifat transitif untuk menghubungkan dua bangun melalui bangun perantara.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Semua lingkaran saling sebangun; semua persegi saling sebangun; semua segitiga sama sisi saling sebangun. Namun dua persegi bersisi 4 cm dan 7 cm hanya sebangun (k = 7/4) dan tidak kongruen.</p><p><strong>Latihan Mandiri:</strong> Jika segitiga P ~ Q dengan faktor skala 2 dan segitiga Q ~ R dengan faktor skala 3, apakah P ~ R dan berapa faktor skalanya? Kunci: ya, P ~ R (transitif) dengan faktor skala 2 * 3 = 6.</p><h4>Batas Cakupan</h4><p>Fokus pada relasi logika antara kongruen, sebangun, dan poligon beraturan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7B tentang sisi sebanding; ke: Subbab 7D tentang contoh dua segitiga sebangun. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Menganggap semua segitiga sama kaki atau semua persegi panjang pasti saling sebangun.</p>
+</details>
+<details>
+<summary><h3>D. Contoh dua segitiga sebangun</h3></summary>
+<p><strong>Catatan:</strong> identifikasi dan pembuktian kesebangunan pada dua segitiga dengan posisi terputar atau bertumpuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan pasangan sisi bersesuaian pada dua segitiga sebangun yang posisinya dirotasi atau dicerminkan serta menghitung sisi yang belum diketahui.</p><h4>Poin bahasan</h4><ul><li>identifikasi dan pembuktian kesebangunan pada dua segitiga dengan posisi terputar atau bertumpuk</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada dua segitiga sebangun, sisi bersesuaian adalah sisi yang terletak DI HADAPAN sudut yang sama besar. Jangan memasangkan sisi berdasarkan posisi kanan-kiri pada gambar jika salah satu segitiga diputar atau dibalik.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tandai sudut-sudut yang sama besar dengan simbol lengkung (1, 2, 3 garis).</li><li>Pasangkan sisi di hadapan sudut bertanda sama.</li><li>Susun proporsi sisi dan selesaikan perkalian silang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga ABC memiliki AB = 6 cm, BC = 8 cm, sudut B = 90 deg, dan segitiga PQR memiliki PQ = 12 cm, PR = 15 cm, sudut Q = 90 deg. Sisi miring AC = 10 cm bersesuaian dengan sisi miring PR = 15 cm (rasio 15/10 = 1,5). Jadi QR = 1,5 * 8 = 12 cm? Periksa: PQ = 12 = 1,5*8 (bersesuaian dengan BC), maka QR = 1,5*6 = 9 cm! (Segitiga 9-12-15 sebangun dengan 6-8-10).</p><p><strong>Latihan Mandiri:</strong> Segitiga KLM bersudut K = 50 deg, L = 70 deg, KM = 8 cm. Segitiga XYZ bersudut X = 60 deg, Y = 50 deg, XZ = 12 cm. Tentukan pasangan kesebangunannya dan panjang YZ! Kunci: sudut M = 60 deg = X, K = 50 deg = Y, L = 70 deg = Z -> KLM ~ YZX. Sisi di depan 70 deg: KM = 8 dan YX (bukan XZ); XZ = 12 di depan Y(50 deg) bersesuaian dengan LM di depan K(50 deg).</p><h4>Batas Cakupan</h4><p>Contoh konkret kesebangunan dua segitiga dasar; tiga teorema ringkas AA, SSS, SAS dibahas lengkap di Bab 13.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7C tentang sifat transitif; ke: Subbab 7E tentang latihan proporsi kesebangunan. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Memasangkan sisi berdasarkan posisi horizontal-vertikal gambar tanpa mengecek sudut di hadapannya.</p>
+</details>
+<details>
+<summary><h3>E. Latihan proporsi kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> penyusunan proporsi kesebangunan segitiga dalam segitiga (garis sejajar sisi alas, Euclid VI.2).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan Teorema Proporsionalitas Segitiga (Euclid Book VI Prop. 2) ketika sebuah garis memotong dua sisi segitiga secara sejajar sisi ketiga.</p><h4>Poin bahasan</h4><ul><li>penyusunan proporsi kesebangunan segitiga dalam segitiga (garis sejajar sisi alas, Euclid VI.2)</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Menurut Euclid VI Prop. 2, garis DE yang sejajar sisi BC pada segitiga ABC memotong AB dan AC secara sebanding dan membentuk segitiga kecil ADE yang sebangun dengan segitiga besar ABC: AD / AB = AE / AC = DE / BC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pastikan garis pemotong DE sejajar sisi alas BC.</li><li>Gunakan perbandingan sisi keseluruhan: AD / AB = DE / BC (bukan AD / DB = DE / BC).</li><li>Untuk ruas samping saja, berlaku juga AD / DB = AE / EC.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, DE sejajar BC dengan D pada AB (AD = 4 cm, DB = 6 cm) dan DE = 6 cm. Panjang AB = 4 + 6 = 10 cm. Dari AD / AB = DE / BC diperoleh 4 / 10 = 6 / BC, sehingga BC = (10 * 6) / 4 = 15 cm.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga PQR, garis ST sejajar QR dengan PS = 6 cm, SQ = 3 cm, dan QR = 12 cm. Hitung panjang ST! Kunci: PQ = 6 + 3 = 9 cm; ST / 12 = 6 / 9 -> ST = 8 cm.</p><h4>Batas Cakupan</h4><p>Menutup Bab 7 dengan teorema garis sejajar dalam segitiga sebelum pendalaman proporsi umum di Bab 8.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7D tentang dua segitiga sebangun; ke: Bab 8 tentang perbandingan sisi bangun sebangun. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Menulis AD / DB = DE / BC (menggunakan bagian bawah DB alih-alih panjang sisi total AB saat menghitung alas sejajar).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Perbandingan sisi bangun sebangun</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui menentukan pasangan sisi; Menyusun perbandingan; Mencari sisi yang belum diketahui; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan sisi bangun sebangun sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menentukan pasangan sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan pasangan sisi secara tepat dalam rangkaian perbandingan sisi bangun sebangun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menentukan pasangan sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menentukan pasangan sisi dalam perbandingan sisi bangun sebangun</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menentukan pasangan sisi, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (menentukan pasangan sisi) diurai lebih dulu, sebab kekeliruan pada perbandingan sisi bangun sebangun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menentukan pasangan sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menentukan pasangan sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan sisi bangun sebangun yang memuat menentukan pasangan sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada menentukan pasangan sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menentukan pasangan sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menentukan pasangan sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan sisi bangun sebangun dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menentukan pasangan sisi meletakkan bekal bagi seluruh rangkaian perbandingan sisi bangun sebangun. Ke depan, hasilnya diteruskan ke "Menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menentukan pasangan sisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun perbandingan secara tepat dalam rangkaian perbandingan sisi bangun sebangun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun perbandingan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun perbandingan dalam perbandingan sisi bangun sebangun</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun perbandingan dipahami mengikuti pakem cabang Geometri — konstruksi berjangka-penggaris serta GPS trilaterasi. Pembaca dikenalkan pada kosakata pokoknya — menyusun perbandingan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan sisi bangun sebangun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun perbandingan bertumpu pada pakem cabang ini: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan sisi bangun sebangun diambil kasus yang memuat menyusun perbandingan, lalu menyusun perbandingan dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan sisi bangun sebangun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menentukan pasangan sisi") dan subbab berikutnya ("Mencari sisi yang belum diketahui") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan pasangan sisi" sebagai bekal masuk; tanpa bekal itu, menyusun perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencari sisi yang belum diketahui", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan perbandingan sisi bangun sebangun dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun perbandingan, kekeliruan khas pembaca adalah tertukar antara menyusun perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mencari sisi yang belum diketahui</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari sisi yang belum diketahui secara tepat dalam rangkaian perbandingan sisi bangun sebangun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencari sisi yang belum diketahui — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencari sisi yang belum diketahui dalam perbandingan sisi bangun sebangun</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencari sisi yang belum diketahui dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (mencari sisi yang belum diketahui) diurai lebih dulu, sebab kekeliruan pada perbandingan sisi bangun sebangun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencari sisi yang belum diketahui bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencari sisi yang belum diketahui dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan sisi bangun sebangun diambil kasus yang memuat mencari sisi yang belum diketahui, lalu mencari sisi yang belum diketahui dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencari sisi yang belum diketahui dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencari sisi yang belum diketahui harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan sisi bangun sebangun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun perbandingan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun perbandingan" sebagai bekal masuk; tanpa bekal itu, mencari sisi yang belum diketahui kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan perbandingan sisi bangun sebangun dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perbandingan sisi bangun sebangun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam perbandingan sisi bangun sebangun</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan sisi bangun sebangun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan sisi bangun sebangun yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan sisi bangun sebangun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencari sisi yang belum diketahui") dan subbab berikutnya ("Memeriksa hasil dengan penggaris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari sisi yang belum diketahui" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan penggaris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan penggaris secara tepat dalam rangkaian perbandingan sisi bangun sebangun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil dengan penggaris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan penggaris dalam perbandingan sisi bangun sebangun</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil dengan penggaris sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil dengan penggaris — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan sisi bangun sebangun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil dengan penggaris diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil dengan penggaris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dengan penggaris dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada memeriksa hasil dengan penggaris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil dengan penggaris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dengan penggaris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan sisi bangun sebangun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan penggaris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan sisi bangun sebangun untuk dipakai pada bab berikutnya, "Perbandingan luas dan volume". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil dengan penggaris sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil dengan penggaris rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan sisi bangun sebangun. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan aljabar proporsi pada bangun sebangun: pemetaan korespondensi sisi, penyusunan persamaan perbandingan, pencarian panjang sisi tak diketahui (termasuk bangun bersarang dan foto berbingkai), serta pemeriksaan kewajaran hasil.</p>
+<details>
+<summary><h3>A. Menentukan pasangan sisi</h3></summary>
+<p><strong>Catatan:</strong> metode pelabelan korespondensi titik sudut untuk menghindari kesalahan pemasangan sisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun korespondensi satu-satu antar-titik sudut dua bangun sebangun dari ukuran sisi atau sudut yang tersedia.</p><h4>Poin bahasan</h4><ul><li>metode pelabelan korespondensi titik sudut untuk menghindari kesalahan pemasangan sisi</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika dua poligon sebangun tidak disertai pernyataan urutan hurufnya, pasangan sisi bersesuaian dapat ditemukan dengan mengurutkan panjang sisi dari terpendek ke terpanjang pada masing-masing bangun, atau mencocokkan sudut yang sama besar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Urutkan panjang sisi bangun pertama dari terpendek hingga terpanjang.</li><li>Urutkan panjang sisi bangun kedua dari terpendek hingga terpanjang.</li><li>Pasangkan sisi terpendek dengan terpendek, sedang dengan sedang, dan terpanjang dengan terpanjang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga pertama bersisi 5 cm, 7 cm, 9 cm dan segitiga sebangunnya bersisi 15 cm, 27 cm, x cm. Pasangan terpendek 5 -> 15 (faktor skala 3) dan terpanjang 9 -> 27 (faktor 3), sehingga sisi sedang x = 3 * 7 = 21 cm.</p><p><strong>Latihan Mandiri:</strong> Dua trapesium siku-siku sebangun. Trapesium I memiliki sisi sejajar 6 cm dan 10 cm serta tinggi 4 cm. Trapesium II memiliki sisi sejajar terpendek 9 cm. Tentukan sisi sejajar terpanjang dan tinggi trapesium II! Kunci: rasio 9/6 = 1,5 -> sisi sejajar panjang = 15 cm, tinggi = 6 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada identifikasi korespondensi sisi pada bangun datar sebangun.</p><h4>Keterkaitan</h4><p>Dari: Bab 7 tentang sifat kesebangunan; ke: Subbab 8B tentang menyusun perbandingan. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Memasangkan sisi terpendek bangun I dengan sisi terpanjang bangun II karena melihat orientasi gambar yang diputar.</p>
+</details>
+<details>
+<summary><h3>B. Menyusun perbandingan</h3></summary>
+<p><strong>Catatan:</strong> penulisan proporsi konsisten (bangun A / bangun B) dan rasio internal (sisi 1 / sisi 2).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun persamaan perbandingan secara konsisten baik antar-bangun maupun rasio internal dalam satu bangun.</p><h4>Poin bahasan</h4><ul><li>penulisan proporsi konsisten (bangun A / bangun B) dan rasio internal (sisi 1 / sisi 2)</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Proporsi kesebangunan dua persegi panjang A (p_1, l_1) dan B (p_2, l_2) dapat ditulis dalam dua bentuk ekuivalen: antar-bangun (p_1 / p_2 = l_1 / l_2) atau rasio internal (p_1 / l_1 = p_2 / l_2). Keduanya menghasilkan perkalian silang yang sama: p_1 * l_2 = p_2 * l_1.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih satu pola proporsi (misal selalu bangun besar di pembilang dan bangun kecil di penyebut).</li><li>Substitusikan nilai panjang yang diketahui.</li><li>Hindari mencampur arah pembilang-penyebut di kedua ruas persamaan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah foto berukuran lebar 8 cm dan tinggi 12 cm diperbesar sehingga lebarnya menjadi 20 cm. Proporsi antar-bangun: 20 / 8 = t_baru / 12 -> 2,5 = t_baru / 12 -> t_baru = 30 cm. Proporsi internal: 8 / 12 = 20 / t_baru -> t_baru = 30 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah tiang setinggi 3 m menghasilkan bayangan 4,5 m. Pada saat yang sama, bayangan sebuah pohon adalah 12 m. Susun proporsi dan hitung tinggi pohon! Kunci: t_pohon / 3 = 12 / 4,5 -> t_pohon = (3 * 12) / 4,5 = 8 m.</p><h4>Batas Cakupan</h4><p>Fokus pada konsistensi penulisan proporsi kesebangunan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8A tentang pasangan sisi; ke: Subbab 8C tentang mencari sisi yang belum diketahui. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Menulis proporsi terbalik antar-ruas: p_1 / p_2 = l_2 / l_1 sehingga menghasilkan perbandingan berbalik nilai yang keliru.</p>
+</details>
+<details>
+<summary><h3>C. Mencari sisi yang belum diketahui</h3></summary>
+<p><strong>Catatan:</strong> penyelesaian masalah aljabar linear pada bingkai foto sebangun dan segitiga siku-siku tinggi ke sisi miring.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan persamaan linier satu variabel yang muncul dari kesebangunan bingkai foto atau kesebangunan tiga segitiga siku-siku.</p><h4>Poin bahasan</h4><ul><li>penyelesaian masalah aljabar linear pada bingkai foto sebangun dan segitiga siku-siku tinggi ke sisi miring</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada foto berukuran w x h yang ditempel pada karton berpinggiran seragam atau bersisa bawah x cm, kesebangunan antara foto dan karton menghasilkan persamaan (w + 2*m_s) / w = (h + m_a + x) / h yang dapat diselesaikan untuk x.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan dimensi bangun dalam (foto) dan ekspresi aljabar dimensi bangun luar (karton).</li><li>Susun persamaan proporsi (lebar_luar / lebar_dalam = tinggi_luar / tinggi_dalam).</li><li>Selesaikan persamaan linier dengan perkalian silang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah foto berukuran lebar 20 cm dan tinggi 30 cm ditempel pada karton. Sisa karton di kiri, kanan, dan atas masing-masing 2 cm. Lebar karton = 20 + 2 + 2 = 24 cm, tinggi karton = 30 + 2 + x = 32 + x. Jika foto dan karton sebangun: 24 / 20 = (32 + x) / 30 -> 6/5 = (32+x)/30 -> 36 = 32 + x -> x = 4 cm (sisa karton di bawah).</p><p><strong>Latihan Mandiri:</strong> Sebuah foto berukuran 12 cm x 18 cm dipasang pada bingkai sebangun dengan sisa kiri, kanan, dan atas masing-masing 3 cm. Hitung lebar sisa bingkai di bagian bawah foto! Kunci: lebar luar = 18 cm; 18/12 = (21 + x)/18 -> 1,5 * 18 = 27 = 21 + x -> x = 6 cm.</p><h4>Batas Cakupan</h4><p>Membahas soal cerita aljabar kesebangunan dua dimensi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8B tentang menyusun perbandingan; ke: Subbab 8D tentang proyeksi siku-siku pada sisi miring. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Menganggap sisa karton bagian bawah selalu sama dengan kiri-kanan (2 cm), padahal untuk tinggi > lebar sisa bawah harus lebih lebar agar tetap sebangun.</p>
+</details>
+<details>
+<summary><h3>D. Kesebangunan pada segitiga siku-siku</h3></summary>
+<p><strong>Catatan:</strong> teorema garis tinggi ke sisi miring (Euclid Book VI Prop. 8 Corollary: rata-rata geometrik).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan tiga segitiga siku-siku sebangun yang dibentuk oleh garis tinggi menuju hipotenusa untuk menghitung panjang ruas yang tidak diketahui.</p><h4>Poin bahasan</h4><ul><li>teorema garis tinggi ke sisi miring (Euclid Book VI Prop. 8 Corollary: rata-rata geometrik)</li><li>Keseimbangan sudut bersesuaian, proporsionalitas sisi, dan teorema rasio luas kuadrat.</li></ul><h4>Definisi &amp; notasi</h4><p>Menurut Euclid VI Prop. 8 (Corollary), jika garis tinggi CD ditarik dari sudut siku-siku C ke hipotenusa AB pada segitiga siku-siku ABC, maka segitiga ABC ~ ACD ~ CBD. Dari sini berlaku tiga rumus rata-rata geometrik: CD^2 = AD * DB, AC^2 = AD * AB, dan BC^2 = BD * AB.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi titik kaki tinggi D pada hipotenusa AB.</li><li>Pilih rumus kuadrat yang sesuai dengan ruas yang diketahui (CD, AC, atau BC).</li><li>Tarik akar kuadrat dari hasil perkalian dua segmen.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga siku-siku ABC (siku-siku di C) memiliki garis tinggi CD ke hipotenusa AB dengan AD = 4 cm dan DB = 9 cm. Panjang tinggi CD = sqrt(4 * 9) = 6 cm, panjang AC = sqrt(4 * 13) = 2*sqrt(13) cm, dan BC = sqrt(9 * 13) = 3*sqrt(13) cm.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga siku-siku PQR (siku-siku di Q) ditarik garis tinggi QS ke PR. Jika PS = 3 cm dan PR = 12 cm, hitung panjang PQ dan QS! Kunci: SR = 9 cm; PQ = sqrt(3 * 12) = 6 cm; QS = sqrt(3 * 9) = 3*sqrt(3) cm.</p><h4>Batas Cakupan</h4><p>Khusus teorema proyeksi/rata-rata geometrik pada segitiga siku-siku sebangun.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8C tentang mencari sisi aljabar; ke: Subbab 8E tentang uji kewajaran hasil proporsi. Sumber: Euclid, Elements Book VI Def. 1 & Prop. 4-20 (clarku.edu/~djoyce); K12 LibreTexts (2020).</p><h4>Kesalahan umum</h4><p>Menggunakan rumus CD^2 = AD * AB alih-alih CD^2 = AD * DB (tertukar antara rumus tinggi CD dan rumus sisi siku-siku AC).</p>
+</details>
+<details>
+<summary><h3>E. Uji kewajaran hasil proporsi</h3></summary>
+<p><strong>Catatan:</strong> pemeriksaan ulang nilai faktor skala, ketaksamaan segitiga, dan konsistensi satuan pada hasil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil hitungan sisi bangun sebangun melalui pengecekan rasio seragam dan batas ketaksamaan segitiga.</p><h4>Poin bahasan</h4><ul><li>pemeriksaan ulang nilai faktor skala, ketaksamaan segitiga, dan konsistensi satuan pada hasil</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap hasil hitungan sisi baru x wajib diuji dengan tiga pemeriksaan cepat: (1) faktor skala tiap pasang sisi harus identik; (2) sisi terpanjang segitiga bayangan harus lebih kecil dari jumlah dua sisi lainnya; (3) satuan kedua bangun harus disamakan sebelum membagi.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung ulang rasio sisi yang baru diperoleh terhadap sisi pasangannya dan bandingkan dengan k awal.</li><li>Periksa syarat segitiga a + b > c pada bangun bayangan.</li><li>Pastikan satuan panjang (cm vs m) seragam.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua segitiga sebangun memiliki rasio sisi 2 : 5. Sisi-sisi segitiga kecil 3 cm, 4 cm, 5 cm menghasilkan segitiga besar 7,5 cm, 10 cm, 12,5 cm. Cek rasio: 7,5/3 = 2,5; 10/4 = 2,5; 12,5/5 = 2,5. Cek Pythagoras: 7,5^2 + 10^2 = 56,25 + 100 = 156,25 = 12,5^2 (valid).</p><p><strong>Latihan Mandiri:</strong> Sebuah tiang 150 cm berbayangan 2 m, sedangkan gedung berbayangan 16 m. Seorang siswa menghitung tinggi gedung = (150 * 16) / 2 = 1.200 m. Di mana letak kesalahannya dan berapa tinggi gedung sebenarnya? Kunci: mencampur satuan cm dan m (150 cm = 1,5 m); tinggi gedung sebenarnya = (1,5 * 16) / 2 = 12 m.</p><h4>Batas Cakupan</h4><p>Menutup Bab 8 tentang perbandingan sisi; dilanjutkan ke perbandingan luas dan volume pada Bab 9.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8D tentang segitiga siku-siku; ke: Bab 9 tentang perbandingan luas dan volume. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Memasukkan angka berbeda satuan (cm dan meter) langsung ke persamaan proporsi tanpa konversi terlebih dahulu.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Perbandingan luas dan volume</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui kuadrat perbandingan sisi; Pangkat tiga perbandingan sisi; Contoh dua kubus berbeda; Menafsirkan hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan luas dan volume sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kuadrat perbandingan sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuadrat perbandingan sisi secara tepat dalam rangkaian perbandingan luas dan volume. Pada akhir subbab, pembaca sanggup membedakan kuadrat perbandingan sisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan luas dan volume.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kuadrat perbandingan sisi dalam perbandingan luas dan volume</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kuadrat perbandingan sisi dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (kuadrat perbandingan sisi) diurai lebih dulu, sebab kekeliruan pada perbandingan luas dan volume umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kuadrat perbandingan sisi bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kuadrat perbandingan sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan luas dan volume diambil kasus yang memuat kuadrat perbandingan sisi, lalu kuadrat perbandingan sisi dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kuadrat perbandingan sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kuadrat perbandingan sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan luas dan volume. Ruang subbab berikutnya ("Pangkat tiga perbandingan sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kuadrat perbandingan sisi meletakkan bekal bagi seluruh rangkaian perbandingan luas dan volume. Ke depan, hasilnya diteruskan ke "Pangkat tiga perbandingan sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan perbandingan luas dan volume dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pangkat tiga perbandingan sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pangkat tiga perbandingan sisi secara tepat dalam rangkaian perbandingan luas dan volume. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pangkat tiga perbandingan sisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pangkat tiga perbandingan sisi dalam perbandingan luas dan volume</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pangkat tiga perbandingan sisi sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (pangkat tiga perbandingan sisi) diurai lebih dulu, sebab kekeliruan pada perbandingan luas dan volume umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pangkat tiga perbandingan sisi diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pangkat tiga perbandingan sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pangkat tiga perbandingan sisi dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada pangkat tiga perbandingan sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pangkat tiga perbandingan sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pangkat tiga perbandingan sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan luas dan volume dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kuadrat perbandingan sisi") dan subbab berikutnya ("Contoh dua kubus berbeda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kuadrat perbandingan sisi" sebagai bekal masuk; tanpa bekal itu, pangkat tiga perbandingan sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua kubus berbeda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pangkat tiga perbandingan sisi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh dua kubus berbeda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua kubus berbeda secara tepat dalam rangkaian perbandingan luas dan volume. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua kubus berbeda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua kubus berbeda dalam perbandingan luas dan volume</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua kubus berbeda, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — contoh dua kubus berbeda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan luas dan volume, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua kubus berbeda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua kubus berbeda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan luas dan volume yang memuat contoh dua kubus berbeda: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada contoh dua kubus berbeda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua kubus berbeda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua kubus berbeda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan luas dan volume. Ruang subbab sebelumnya ("Pangkat tiga perbandingan sisi") dan subbab berikutnya ("Menafsirkan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pangkat tiga perbandingan sisi" sebagai bekal masuk; tanpa bekal itu, contoh dua kubus berbeda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua kubus berbeda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menafsirkan hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan hasil secara tepat dalam rangkaian perbandingan luas dan volume. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menafsirkan hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menafsirkan hasil dalam perbandingan luas dan volume</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menafsirkan hasil, dibaca persis dalam pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (menafsirkan hasil) diurai lebih dulu, sebab kekeliruan pada perbandingan luas dan volume umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menafsirkan hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menafsirkan hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan luas dan volume yang memuat menafsirkan hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada menafsirkan hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menafsirkan hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menafsirkan hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan luas dan volume. Ruang subbab sebelumnya ("Contoh dua kubus berbeda") dan subbab berikutnya ("Menuliskan kesimpulan hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua kubus berbeda" sebagai bekal masuk; tanpa bekal itu, menafsirkan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan kesimpulan hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan kesimpulan hitungan secara tepat dalam rangkaian perbandingan luas dan volume. Pada akhir subbab, pembaca sanggup membedakan menuliskan kesimpulan hitungan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan luas dan volume.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan kesimpulan hitungan dalam perbandingan luas dan volume</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan kesimpulan hitungan dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — menuliskan kesimpulan hitungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan luas dan volume. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan kesimpulan hitungan bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan kesimpulan hitungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan luas dan volume diambil kasus yang memuat menuliskan kesimpulan hitungan, lalu menuliskan kesimpulan hitungan dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan kesimpulan hitungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan kesimpulan hitungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan luas dan volume dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menafsirkan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan kesimpulan hitungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan luas dan volume untuk dipakai pada bab berikutnya, "Dilatasi pada peta dan skala". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan perbandingan luas dan volume dengan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan kesimpulan hitungan, kekeliruan khas pembaca adalah tertukar antara menuliskan kesimpulan hitungan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menguraikan teorema rasio duplikat luas (k^2) dari Euclid Book VI Prop. 19–20 dan perluasan rasio kubik volume (k^3) pada bangun ruang sebangun, dengan contoh dua kubus berbeda serta penafsirannya.</p>
+<details>
+<summary><h3>A. Kuadrat perbandingan sisi</h3></summary>
+<p><strong>Catatan:</strong> teorema rasio luas bangun datar sebangun L_2 / L_1 = k^2 (rasio duplikat).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menghitung rasio luas dua bangun datar sebangun sebagai kuadrat dari perbandingan panjang sisi bersesuaiannya.</p><h4>Poin bahasan</h4><ul><li>teorema rasio luas bangun datar sebangun L_2 / L_1 = k^2 (rasio duplikat)</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Menurut Euclid Book VI Prop. 19 dan 20, perbandingan luas dua poligon sebangun sama dengan kuadrat perbandingan sisi-sisi bersesuaiannya (duplicate ratio): jika faktor skala panjang adalah k = s_2 / s_1, maka rasio luas adalah L_2 / L_1 = k^2 = (s_2 / s_1)^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan faktor skala panjang k = s_2 / s_1.</li><li>Kuadratkan faktor skala untuk mendapat faktor pengali luas k^2.</li><li>Hitung luas bangun kedua dengan L_2 = k^2 * L_1, atau cari k = sqrt(L_2 / L_1) jika luas diketahui.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua segitiga sebangun memiliki alas masing-masing 4 cm dan 12 cm (k = 12/4 = 3). Jika luas segitiga kecil adalah 10 cm^2, maka luas segitiga besar adalah 3^2 * 10 = 9 * 10 = 90 cm^2.</p><p><strong>Latihan Mandiri:</strong> Dua segi lima sebangun memiliki luas 27 cm^2 dan 75 cm^2. Jika keliling segi lima kecil adalah 18 cm, tentukan keliling segi lima besar! Kunci: k^2 = 75/27 = 25/9 -> k = 5/3; keliling besar = (5/3) * 18 = 30 cm.</p><h4>Batas Cakupan</h4><p>Membahas perbandingan luas bangun datar dan luas permukaan bangun ruang sebangun; volume dibahas di Subbab 9B.</p><h4>Keterkaitan</h4><p>Dari: Bab 8 tentang perbandingan sisi; ke: Subbab 9B tentang pangkat tiga perbandingan sisi. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap luas bangun sebangun ikut membesar k kali (bukan k^2 kali) ketika sisinya diperbesar k kali.</p>
+</details>
+<details>
+<summary><h3>B. Pangkat tiga perbandingan sisi</h3></summary>
+<p><strong>Catatan:</strong> teorema rasio volume bangun ruang sebangun V_2 / V_1 = k^3.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan dan menerapkan hubungan kubik antara faktor skala linier k dan perbandingan volume bangun ruang sebangun V_2 / V_1 = k^3.</p><h4>Poin bahasan</h4><ul><li>teorema rasio volume bangun ruang sebangun V_2 / V_1 = k^3</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk dua bangun ruang sebangun (seperti dua balok, dua bola, atau dua limas sebangun) dengan rasio panjang linier k = s_2 / s_1, karena volume melibatkan perkalian tiga dimensi ortogonal (panjang * lebar * tinggi), berlaku rasio volume V_2 / V_1 = k^3 = (s_2 / s_1)^3.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan faktor skala linier k = s_2 / s_1.</li><li>Pangkat tigakan k untuk memperoleh rasio volume k^3.</li><li>Jika diketahui rasio volume V_2 / V_1, tarik akar pangkat tiga untuk mendapat k = (V_2 / V_1)^(1/3).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua model kapal sebangun berskala 1 : 10 (k = 10 untuk kapal asli dibanding model). Jika tangki air pada model berkapasitas 0,5 liter, maka kapasitas tangki kapal asli adalah 10^3 * 0,5 = 1.000 * 0,5 = 500 liter.</p><p><strong>Latihan Mandiri:</strong> Dua kerucut sebangun memiliki tinggi 6 cm dan 12 cm. Jika volume kerucut kecil 40 cm^3, hitung volume kerucut besar! Kunci: k = 12/6 = 2; V_besar = 2^3 * 40 = 8 * 40 = 320 cm^3.</p><h4>Batas Cakupan</h4><p>Fokus pada hubungan kubik k^3 antar-bangun ruang sebangun.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9A tentang kuadrat luas; ke: Subbab 9C tentang contoh dua kubus berbeda. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengalikan volume dengan k atau k^2 alih-alih k^3 saat membandingkan dua bangun ruang sebangun.</p>
+</details>
+<details>
+<summary><h3>C. Contoh dua kubus berbeda</h3></summary>
+<p><strong>Catatan:</strong> komparasi langsung panjang rusuk, keliling rusuk, luas permukaan, dan volume pada dua kubus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung secara serempak rasio dimensi 1D (rusuk), 2D (luas permukaan), dan 3D (volume) pada dua kubus berbeda ukuran serta menghubungkan luas ke volume lewat pangkat 3/2.</p><h4>Poin bahasan</h4><ul><li>komparasi langsung panjang rusuk, keliling rusuk, luas permukaan, dan volume pada dua kubus</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Semua kubus saling sebangun. Untuk kubus A berusuk s_1 dan kubus B berusuk s_2 dengan k = s_2 / s_1: rasio rusuk/diagonal = k, rasio luas permukaan = k^2, dan rasio volume = k^3. Jika rasio luas diketahui L_2 / L_1, maka rasio volume memenuhi V_2 / V_1 = (L_2 / L_1)^(3/2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung rasio linier k = s_2 / s_1.</li><li>Verifikasi L_2 / L_1 = (6*s_2^2) / (6*s_1^2) = k^2.</li><li>Verifikasi V_2 / V_1 = s_2^3 / s_1^3 = k^3.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kubus A berusuk 2 cm (L_1 = 24 cm^2, V_1 = 8 cm^3) dan kubus B berusuk 6 cm (L_2 = 216 cm^2, V_2 = 216 cm^3). Rasio rusuk k = 6/2 = 3; rasio luas = 216/24 = 9 = 3^2; rasio volume = 216/8 = 27 = 3^3.</p><p><strong>Latihan Mandiri:</strong> Dua kubus memiliki perbandingan luas permukaan 4 : 25. Tentukan perbandingan panjang rusuk dan perbandingan volumenya! Kunci: k = sqrt(4/25) = 2/5 (2 : 5); rasio volume = (2/5)^3 = 8 : 125.</p><h4>Batas Cakupan</h4><p>Studi kasus kubus untuk mengilustrasikan hubungan dimensi k, k^2, dan k^3.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9B tentang pangkat tiga volume; ke: Subbab 9D tentang hukum kuadrat-kubik dalam rekayasa. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menyamakan rasio luas permukaan 6*s^2 dengan rasio volume s^3 karena sama-sama melibatkan pangkat rusuk.</p>
+</details>
+<details>
+<summary><h3>D. Menafsirkan hukum kuadrat-kubik</h3></summary>
+<p><strong>Catatan:</strong> implikasi hukum kuadrat-kubik (rasio luas terhadap volume menurun saat skala membesar).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menafsirkan dampak selisih laju pertumbuhan k^2 (luas) dan k^3 (volume/berat) pada penskalaan objek nyata.</p><h4>Poin bahasan</h4><ul><li>implikasi hukum kuadrat-kubik (rasio luas terhadap volume menurun saat skala membesar)</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika panjang benda diperbesar k kali, luas permukaannya (atau luas penampang penopang) tumbuh sebesar k^2, sedangkan volume dan massanya (pada massa jenis tetap) tumbuh lebih cepat sebesar k^3. Akibatnya, rasio luas/volume menyusut dengan faktor 1/k.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung rasio pertumbuhan massa/volume k^3.</li><li>Hitung rasio pertumbuhan luas penampang/kulit k^2.</li><li>Bandingkan rasio luas terhadap volume: (L/V)_baru = (1/k) * (L/V)_awal.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika sebuah balok es diperbesar semua rusuknya k = 2 kali, luas permukaannya yang terkena udara naik 4 kali, tetapi volume dan massanya naik 8 kali. Rasio luas permukaan per unit volume turun menjadi setengahnya sehingga es besar mencair lebih lambat per kg.</p><p><strong>Latihan Mandiri:</strong> Sebuah patung perunggu diperbesar replikanya dengan faktor skala k = 3 menggunakan bahan perunggu yang sama. Berapa kali lipat pertambahan kebutuhan cat permukaan luar dan berapa kali lipat pertambahan berat patung tersebut? Kunci: kebutuhan cat naik 3^2 = 9 kali lipat; berat patung naik 3^3 = 27 kali lipat.</p><h4>Batas Cakupan</h4><p>Fokus pada penafsiran matematis hukum kuadrat-kubik tanpa masuk ke mekanika kekuatan bahan lanjut.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9C tentang dua kubus; ke: Subbab 9E tentang konversi skala balik dari volume atau luas. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira berat benda padat hanya naik 3 kali lipat saat tingginya dibuat 3 kali lipat secara proporsional.</p>
+</details>
+<details>
+<summary><h3>E. Menentukan skala balik dari luas dan volume</h3></summary>
+<p><strong>Catatan:</strong> rekonstruksi faktor skala linier k menggunakan akar kuadrat (luas) dan akar pangkat tiga (volume).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan faktor skala linier dan dimensi panjang baru apabila hanya perbandingan luas atau perbandingan volume yang diketahui.</p><h4>Poin bahasan</h4><ul><li>rekonstruksi faktor skala linier k menggunakan akar kuadrat (luas) dan akar pangkat tiga (volume)</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk memulihkan faktor skala panjang k dari data luas atau volume: jika L_2 / L_1 = R_L maka k = sqrt(R_L); jika V_2 / V_1 = R_V maka k = (R_V)^(1/3). Setelah k didapat, seluruh ukuran panjang dihitung dengan s_2 = k * s_1.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung rasio luas R_L = L_2 / L_1 atau rasio volume R_V = V_2 / V_1.</li><li>Tarik akar kuadrat (untuk R_L) atau akar pangkat tiga (untuk R_V) guna memperoleh k.</li><li>Kalikan panjang sisi asal s_1 dengan k.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua botol kaca sebangun memiliki kapasitas 125 ml dan 1.000 ml. Rasio volumenya R_V = 1.000 / 125 = 8, sehingga faktor skala linier k = 8^(1/3) = 2. Jika tinggi botol kecil 14 cm, tinggi botol besar adalah 2 * 14 = 28 cm.</p><p><strong>Latihan Mandiri:</strong> Dua lapangan rumput berbentuk trapesium sebangun berluas 100 m^2 dan 225 m^2. Jika panjang pagar tepi lapangan kecil 16 m, berapa panjang pagar bersesuaian pada lapangan besar? Kunci: k = sqrt(225/100) = 15/10 = 1,5; panjang pagar = 1,5 * 16 = 24 m.</p><h4>Batas Cakupan</h4><p>Menutup Bab 9; dilanjutkan ke penerapan peta dan skala pada Bab 10.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9D tentang hukum kuadrat-kubik; ke: Bab 10 tentang dilatasi pada peta dan skala. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menarik akar kuadrat dari rasio volume (bukan akar pangkat tiga) saat mencari panjang sisi.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Dilatasi pada peta dan skala</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui skala sebagai faktor; Menghitung jarak nyata; Contoh peta kota; Memeriksa satuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dilatasi pada peta dan skala sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Skala sebagai faktor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala sebagai faktor secara tepat dalam rangkaian dilatasi pada peta dan skala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala sebagai faktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok skala sebagai faktor dalam dilatasi pada peta dan skala</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala sebagai faktor, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — skala sebagai faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dilatasi pada peta dan skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala sebagai faktor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala sebagai faktor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dilatasi pada peta dan skala yang memuat skala sebagai faktor: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada skala sebagai faktor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala sebagai faktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala sebagai faktor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dilatasi pada peta dan skala dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung jarak nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala sebagai faktor meletakkan bekal bagi seluruh rangkaian dilatasi pada peta dan skala. Ke depan, hasilnya diteruskan ke "Menghitung jarak nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada skala sebagai faktor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung jarak nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung jarak nyata secara tepat dalam rangkaian dilatasi pada peta dan skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung jarak nyata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung jarak nyata dalam dilatasi pada peta dan skala</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung jarak nyata, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — menghitung jarak nyata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dilatasi pada peta dan skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung jarak nyata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung jarak nyata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dilatasi pada peta dan skala yang memuat menghitung jarak nyata: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada menghitung jarak nyata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung jarak nyata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung jarak nyata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilatasi pada peta dan skala. Ruang subbab sebelumnya ("Skala sebagai faktor") dan subbab berikutnya ("Contoh peta kota") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Skala sebagai faktor" sebagai bekal masuk; tanpa bekal itu, menghitung jarak nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh peta kota", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung jarak nyata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh peta kota</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh peta kota secara tepat dalam rangkaian dilatasi pada peta dan skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh peta kota dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh peta kota dalam dilatasi pada peta dan skala</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh peta kota, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — contoh peta kota — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dilatasi pada peta dan skala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh peta kota.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh peta kota, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dilatasi pada peta dan skala yang memuat contoh peta kota: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada contoh peta kota baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh peta kota diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh peta kota, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilatasi pada peta dan skala. Ruang subbab sebelumnya ("Menghitung jarak nyata") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung jarak nyata" sebagai bekal masuk; tanpa bekal itu, contoh peta kota kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh peta kota ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian dilatasi pada peta dan skala. Pada akhir subbab, pembaca sanggup membedakan memeriksa satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dilatasi pada peta dan skala.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa satuan dalam dilatasi pada peta dan skala</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa satuan sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — memeriksa satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dilatasi pada peta dan skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa satuan diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa satuan dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada memeriksa satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilatasi pada peta dan skala. Ruang subbab sebelumnya ("Contoh peta kota") dan subbab berikutnya ("Latihan menghitung perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh peta kota" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa satuan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menghitung perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung perbandingan secara tepat dalam rangkaian dilatasi pada peta dan skala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung perbandingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung perbandingan dalam dilatasi pada peta dan skala</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung perbandingan dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (latihan menghitung perbandingan) diurai lebih dulu, sebab kekeliruan pada dilatasi pada peta dan skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung perbandingan bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menghitung perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dilatasi pada peta dan skala diambil kasus yang memuat latihan menghitung perbandingan, lalu latihan menghitung perbandingan dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dilatasi pada peta dan skala. Ruang subbab sebelumnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa satuan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung perbandingan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dilatasi pada peta dan skala untuk dipakai pada bab berikutnya, "Komposisi dilatasi". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan dilatasi pada peta dan skala dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung perbandingan, kekeliruan khas pembaca adalah tertukar antara latihan menghitung perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas interpretasi skala peta 1 : N sebagai faktor dilatasi pengecilan k = 1/N, konversi jarak peta ke jarak nyata, contoh peta kota, konversi satuan cm-km-m^2, serta perbandingan luas wilayah pada peta.</p>
+<details>
+<summary><h3>A. Skala sebagai faktor dilatasi</h3></summary>
+<p><strong>Catatan:</strong> penafsiran skala peta 1 : N sebagai faktor dilatasi k = 1/N dari bumi ke kertas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyatakan skala peta 1 : N dalam bentuk faktor skala pecahan k = 1/N dan faktor perbesaran balik N saat mengembalikan ukuran ke lapangan.</p><h4>Poin bahasan</h4><ul><li>penafsiran skala peta 1 : N sebagai faktor dilatasi k = 1/N dari bumi ke kertas</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Skala peta 1 : N berarti 1 satuan panjang pada peta mewakili N satuan panjang yang sama di lapangan nyata. Secara transformasi geometri, peta merupakan hasil dilatasi pengecilan objek permukaan bumi dengan faktor k = 1 / N (0 < k < 1).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tulis skala 1 : N sebagai pecahan k = 1 / N.</li><li>Gunakan J_peta = (1 / N) * J_nyata dalam satuan yang sama.</li><li>Untuk perubahan peta ke skala baru, hitung rasio N_lama / N_baru.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Peta berskala 1 : 50.000 adalah dilatasi dengan faktor k = 1/50.000 = 0,00002. Jika jalan lurus di kota panjangnya 2,5 km = 250.000 cm, panjangnya di peta menjadi 250.000 / 50.000 = 5 cm.</p><p><strong>Latihan Mandiri:</strong> Sebuah peta taman dibuat dengan skala 1 : 400. Berapa faktor dilatasi pengecilannya, dan jika lebar kolam sebenarnya 12 m, berapa cm lebar kolam di peta? Kunci: k = 1/400 = 0,0025; lebar di peta = 1.200 / 400 = 3 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada skala numerik 1 : N pada peta datar lokal; proyeksi lengkung bumi (Mercator) masuk kartografi/geografi.</p><h4>Keterkaitan</h4><p>Dari: Bab 9 tentang perbandingan luas dan volume; ke: Subbab 10B tentang menghitung jarak nyata. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap skala 1 : 50.000 berarti 1 cm mewakili 50.000 meter, padahal satuannya harus sama (1 cm mewakili 50.000 cm = 500 m).</p>
+</details>
+<details>
+<summary><h3>B. Menghitung jarak nyata</h3></summary>
+<p><strong>Catatan:</strong> penentuan jarak sebenarnya dari jarak peta dan skala J_nyata = N * J_peta.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jarak sebenarnya antar-dua lokasi pada peta maupun mencari skala peta dari pasangan jarak yang diketahui.</p><h4>Poin bahasan</h4><ul><li>penentuan jarak sebenarnya dari jarak peta dan skala J_nyata = N * J_peta</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk memulihkan jarak nyata dari jarak pada peta, kalikan jarak peta dengan penyebut skala N: J_nyata = N * J_peta, lalu ubah ke meter (bagi 100) atau kilometer (bagi 100.000). Jika J_peta dan J_nyata diketahui, skala adalah 1 : (J_nyata_cm / J_peta_cm).</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur jarak dua titik di peta dalam sentimeter.</li><li>Kalikan dengan penyebut skala N.</li><li>Konversikan hasil dari cm ke m (bagi 100) atau km (bagi 100.000).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jarak dua stasiun pada peta berskala 1 : 250.000 adalah 6,4 cm. Jarak sebenarnya = 6,4 * 250.000 = 1.600.000 cm = 16.000 m = 16 km.</p><p><strong>Latihan Mandiri:</strong> Jarak dua desa di lapangan adalah 18 km, sedangkan pada sebuah peta jaraknya 4,5 cm. Tentukan skala peta tersebut! Kunci: 18 km = 1.800.000 cm; N = 1.800.000 / 4,5 = 400.000 -> skala 1 : 400.000.</p><h4>Batas Cakupan</h4><p>Terbatas pada jarak linier garis lurus peta; rute berkelok mengikuti jalan dibahas secara aproksimasi poligonal saja.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10A tentang skala sebagai faktor; ke: Subbab 10C tentang contoh peta kota. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa mengubah km ke cm sebelum membagi jarak nyata dengan jarak peta saat mencari skala.</p>
+</details>
+<details>
+<summary><h3>C. Contoh peta kota</h3></summary>
+<p><strong>Catatan:</strong> perhitungan panjang lintasan poligonal dan pengubahan skala peta kota (perbesaran/pengecilan peta).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jarak tempuh beberapa ruas jalan pada peta kota serta menghitung perubahan ukuran peta jika peta difotokopi diperbesar atau diperkecil.</p><h4>Poin bahasan</h4><ul><li>perhitungan panjang lintasan poligonal dan pengubahan skala peta kota (perbesaran/pengecilan peta)</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika sebuah peta berskala 1 : N_lama diperbesar dengan faktor fotokopi m (m > 1), maka penyebut skala mengecil menjadi N_baru = N_lama / m karena setiap objek di peta kini tampak m kali lebih besar. Sebaliknya, jika diperkecil dengan faktor m < 1, N_baru = N_lama / m (lebih besar).</p><h4>Rumus &amp; prosedur</h4><ol><li>Jumlahkan panjang seluruh ruas lintasan di peta dalam cm.</li><li>Konversi ke jarak nyata memakai skala aktif.</li><li>Jika peta diperbesar m kali, hitung skala baru dengan N_baru = N_lama / m.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Peta kota berskala 1 : 20.000 diperbesar 2 kali lipat dengan mesin fotokopi. Skala peta baru menjadi 1 : (20.000 / 2) = 1 : 10.000. Jalan sepanjang 3 cm di peta lama menjadi 6 cm di peta baru, dan jarak nyatanya tetap 6 * 10.000 = 60.000 cm = 600 m.</p><p><strong>Latihan Mandiri:</strong> Pada peta kota berskala 1 : 25.000, rute bus dari titik A ke B ke C terukur 3,2 cm lalu 4,8 cm. Jika peta tersebut diperkecil menjadi 50% (m = 0,5), tentukan skala baru peta dan total jarak tempuh nyata A-B-C! Kunci: skala baru = 1 : (25.000/0,5) = 1 : 50.000; total jarak nyata = (3,2+4,8) * 25.000 = 200.000 cm = 2 km.</p><h4>Batas Cakupan</h4><p>Studi kasus skala peta kota dan perubahan skala akibat reproduksi grafis.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10B tentang jarak nyata; ke: Subbab 10D tentang konversi satuan peta dan luas. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengalikan penyebut skala N dengan 2 saat peta diperbesar 2 kali (menulis 1 : 40.000 alih-alih 1 : 10.000).</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa satuan jarak dan luas peta</h3></summary>
+<p><strong>Catatan:</strong> konversi satuan luas peta (cm^2) ke luas wilayah nyata (m^2 dan hektar) dengan faktor N^2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas wilayah sesungguhnya dari luas gambar pada peta tanpa terjebak konversi linier N yang lupa dikuadratkan.</p><h4>Poin bahasan</h4><ul><li>konversi satuan luas peta (cm^2) ke luas wilayah nyata (m^2 dan hektar) dengan faktor N^2</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Karena 1 cm di peta mewakili N cm di lapangan, maka 1 cm^2 pada peta mewakili N^2 cm^2 di lapangan. Mengingat 1 m^2 = 10.000 cm^2 dan 1 hektar (ha) = 10.000 m^2 = 10^8 cm^2, luas nyata dihitung sebagai L_nyata = L_peta * N^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas poligon di peta dalam cm^2.</li><li>Kalikan dengan kuadrat penyebut skala N^2.</li><li>Bagi dengan 10^4 untuk mendapat m^2, atau bagi dengan 10^8 untuk mendapat hektar (ha).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah kawasan industri di peta berskala 1 : 10.000 berbentuk persegi panjang 4 cm x 5 cm (L_peta = 20 cm^2). Luas nyatanya = 20 * (10.000)^2 = 20 * 10^8 cm^2 = 200.000 m^2 = 20 hektar.</p><p><strong>Latihan Mandiri:</strong> Taman kota pada denah berskala 1 : 500 memiliki luas 12 cm^2. Berapa meter persegi luas taman sesungguhnya? Kunci: L_nyata = 12 * 500^2 = 12 * 250.000 = 3.000.000 cm^2 = 300 m^2.</p><h4>Batas Cakupan</h4><p>Menekankan ketelitian konversi satuan luas 2D (pangkat dua) pada peta dan denah.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10C tentang peta kota; ke: Subbab 10E tentang menghitung ulang skala dari dua peta. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengalikan luas peta hanya dengan N (bukan N^2) sehingga hasil luas lapangan meleset ribuan kali lipat.</p>
+</details>
+<details>
+<summary><h3>E. Membandingkan dua peta berbeda skala</h3></summary>
+<p><strong>Catatan:</strong> penentuan skala peta kedua tanpa keterangan skala dengan membandingkan ruas garis yang sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan skala sebuah peta tak berskala dengan membandingkan panjang ruas jalan yang sama terhadap peta rujukan yang skalanya diketahui.</p><h4>Poin bahasan</h4><ul><li>penentuan skala peta kedua tanpa keterangan skala dengan membandingkan ruas garis yang sama</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika jarak dua objek yang sama pada Peta 1 (skala 1 : N_1) adalah d_1 dan pada Peta 2 (skala 1 : N_2) adalah d_2, karena jarak nyata sama maka berlaku d_1 * N_1 = d_2 * N_2, sehingga N_2 = (d_1 / d_2) * N_1.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih dua titik landmark yang tampak jelas pada kedua peta.</li><li>Ukur jarak kedua titik di Peta 1 (d_1) dan di Peta 2 (d_2).</li><li>Hitung penyebut skala Peta 2: N_2 = (d_1 * N_1) / d_2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jarak dua jembatan pada peta resmi berskala 1 : 50.000 adalah 8 cm. Pada brosur wisata tanpa angka skala, jarak kedua jembatan tersebut terukur 5 cm. Maka penyebut skala brosur adalah N_2 = (8 * 50.000) / 5 = 80.000, yakni 1 : 80.000.</p><p><strong>Latihan Mandiri:</strong> Pada denah A berskala 1 : 200, panjang aula terukur 15 cm. Pada denah B, panjang aula yang sama terukur 6 cm. Tentukan skala denah B! Kunci: N_B = (15 * 200) / 6 = 500 -> skala 1 : 500.</p><h4>Batas Cakupan</h4><p>Menutup Bab 10 tentang peta dan skala; beralih ke komposisi dilatasi pada Bab 11.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10D tentang konversi satuan; ke: Bab 11 tentang komposisi dilatasi. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menulis proporsi sebanding d_1 / N_1 = d_2 / N_2 (yang keliru karena penyebut skala berbanding terbalik dengan panjang gambar di peta).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Komposisi dilatasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui dua dilatasi sepusat; Hasil faktor skala dikalikan; Contoh faktor dua lalu dua; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan komposisi dilatasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua dilatasi sepusat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua dilatasi sepusat secara tepat dalam rangkaian komposisi dilatasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua dilatasi sepusat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua dilatasi sepusat dalam komposisi dilatasi</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua dilatasi sepusat, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (dua dilatasi sepusat) diurai lebih dulu, sebab kekeliruan pada komposisi dilatasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua dilatasi sepusat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua dilatasi sepusat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komposisi dilatasi yang memuat dua dilatasi sepusat: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada dua dilatasi sepusat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua dilatasi sepusat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua dilatasi sepusat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam komposisi dilatasi. Ruang subbab berikutnya ("Hasil faktor skala dikalikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua dilatasi sepusat meletakkan bekal bagi seluruh rangkaian komposisi dilatasi. Ke depan, hasilnya diteruskan ke "Hasil faktor skala dikalikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dua dilatasi sepusat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hasil faktor skala dikalikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil faktor skala dikalikan secara tepat dalam rangkaian komposisi dilatasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hasil faktor skala dikalikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hasil faktor skala dikalikan dalam komposisi dilatasi</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hasil faktor skala dikalikan, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (hasil faktor skala dikalikan) diurai lebih dulu, sebab kekeliruan pada komposisi dilatasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hasil faktor skala dikalikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hasil faktor skala dikalikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komposisi dilatasi yang memuat hasil faktor skala dikalikan: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada hasil faktor skala dikalikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hasil faktor skala dikalikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hasil faktor skala dikalikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam komposisi dilatasi. Ruang subbab sebelumnya ("Dua dilatasi sepusat") dan subbab berikutnya ("Contoh faktor dua lalu dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua dilatasi sepusat" sebagai bekal masuk; tanpa bekal itu, hasil faktor skala dikalikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh faktor dua lalu dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh faktor dua lalu dua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh faktor dua lalu dua secara tepat dalam rangkaian komposisi dilatasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh faktor dua lalu dua — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh faktor dua lalu dua dalam komposisi dilatasi</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh faktor dua lalu dua, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — contoh faktor dua lalu dua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komposisi dilatasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh faktor dua lalu dua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh faktor dua lalu dua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komposisi dilatasi yang memuat contoh faktor dua lalu dua: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada contoh faktor dua lalu dua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh faktor dua lalu dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh faktor dua lalu dua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam komposisi dilatasi. Ruang subbab sebelumnya ("Hasil faktor skala dikalikan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil faktor skala dikalikan" sebagai bekal masuk; tanpa bekal itu, contoh faktor dua lalu dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh faktor dua lalu dua ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian komposisi dilatasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam komposisi dilatasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam komposisi dilatasi</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komposisi dilatasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komposisi dilatasi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam komposisi dilatasi. Ruang subbab sebelumnya ("Contoh faktor dua lalu dua") dan subbab berikutnya ("Memeriksa hasil dengan penggaris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh faktor dua lalu dua" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan penggaris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan penggaris secara tepat dalam rangkaian komposisi dilatasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dengan penggaris dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan penggaris dalam komposisi dilatasi</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dengan penggaris dipahami mengikuti pakem cabang Geometri — konstruksi berjangka-penggaris serta GPS trilaterasi. Unsur istilah yang menyusunnya (memeriksa hasil dengan penggaris) diurai lebih dulu, sebab kekeliruan pada komposisi dilatasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil dengan penggaris bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan penggaris dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi komposisi dilatasi diambil kasus yang memuat memeriksa hasil dengan penggaris, lalu memeriksa hasil dengan penggaris dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dengan penggaris dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil dengan penggaris harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam komposisi dilatasi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan penggaris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal komposisi dilatasi untuk dipakai pada bab berikutnya, "Dilatasi dan translasi bergabung". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan komposisi dilatasi dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengkaji komposisi dua atau lebih transformasi dilatasi: dua dilatasi sepusat yang bersifat komutatif dengan faktor skala k_1 * k_2, contoh faktor dua lalu dua, komposisi dilatasi berbeda pusat, serta pemeriksaan kesetaraan matriks.</p>
+<details>
+<summary><h3>A. Dua dilatasi sepusat</h3></summary>
+<p><strong>Catatan:</strong> komposisi D(O, k_2) o D(O, k_1) pada pusat yang sama O.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa komposisi dua dilatasi berpusat sama menghasilkan satu dilatasi tunggal berpusat sama dan bersifat komutatif.</p><h4>Poin bahasan</h4><ul><li>komposisi D(O, k_2) o D(O, k_1) pada pusat yang sama O</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika titik P didilatasi oleh D_1(O, k_1) menghasilkan P' lalu P' didilatasi oleh D_2(O, k_2) pada pusat yang sama O menghasilkan P'', maka D_2 o D_1 = D(O, k_2 * k_1) = D_1 o D_2. Komposisi dua dilatasi sepusat bersifat komutatif.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pastikan kedua dilatasi memiliki pusat yang tepat sama O.</li><li>Kalikan kedua faktor skala: k_total = k_1 * k_2.</li><li>Terapkan dilatasi tunggal D(O, k_total) pada titik atau bangun asal.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik A(2, -3) didilatasi terhadap O(0,0) dengan k_1 = 3 menghasilkan A'(6, -9), lalu didilatasi lagi terhadap O(0,0) dengan k_2 = 1/2 menghasilkan A''(3, -4,5). Hasil langsung dengan k_total = 3 * (1/2) = 1,5 memberi A''(1,5*2, 1,5*(-3)) = (3, -4,5).</p><p><strong>Latihan Mandiri:</strong> Titik B(-4, 6) terhadap pusat P(2, 0) didilatasi berurutan dengan k_1 = 2 lalu k_2 = -1,5. Tentukan faktor skala tunggal dan koordinat B''! Kunci: k_total = 2 * (-1,5) = -3; x'' = 2 - 3*(-4 - 2) = 20, y'' = 0 - 3*(6 - 0) = -18 -> B''(20, -18).</p><h4>Batas Cakupan</h4><p>Terbatas pada komposisi dua dilatasi dengan titik pusat yang sama; pusat berbeda dibahas pada Subbab 11D.</p><h4>Keterkaitan</h4><p>Dari: Bab 10 tentang peta dan skala; ke: Subbab 11B tentang perkalian faktor skala. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Menjumlahkan faktor skala (k_1 + k_2) alih-alih mengalikannya (k_1 * k_2) saat menggabungkan dua dilatasi sepusat.</p>
+</details>
+<details>
+<summary><h3>B. Hasil faktor skala dikalikan</h3></summary>
+<p><strong>Catatan:</strong> komposisi matriks skalar M_2 * M_1 = (k_2 * k_1) * I_2 dan peluruhan/pembesaran berantai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan aturan perkalian faktor skala melalui perkalian matriks dilatasi dan menghitung faktor total dari rangkaian n dilatasi.</p><h4>Poin bahasan</h4><ul><li>komposisi matriks skalar M_2 * M_1 = (k_2 * k_1) * I_2 dan peluruhan/pembesaran berantai</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Secara aljabar matriks, M_(k2) * M_(k1) = [[k_2, 0], [0, k_2]] * [[k_1, 0], [0, k_1]] = [[k_2*k_1, 0], [0, k_2*k_1]]. Untuk rantai n dilatasi sepusat, faktor totalnya k_total = k_1 * k_2 * ... * k_n, dan luas total berubah dengan faktor (k_total)^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tulis matriks masing-masing dilatasi.</li><li>Kalikan kedua matriks secara berurutan.</li><li>Identifikasi elemen diagonal utama sebagai k_total dan determinan sebagai (k_total)^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tiga dilatasi sepusat berturut-turut dengan k_1 = 2, k_2 = 0,5, k_3 = 3 memiliki faktor total k_total = 2 * 0,5 * 3 = 3. Luas bayangan akhir adalah 3^2 = 9 kali luas awal. Matriks gabungannya = [[3, 0], [0, 3]].</p><p><strong>Latihan Mandiri:</strong> Suatu bangun datar berluas 24 cm^2 mengalami dua dilatasi sepusat: pertama k_1 = 2/3, kedua k_2 = 3/4. Hitung faktor skala gabungannya dan luas bangun akhir! Kunci: k_total = (2/3)*(3/4) = 1/2; luas akhir = (1/2)^2 * 24 = 6 cm^2.</p><h4>Batas Cakupan</h4><p>Membahas komposisi berantai > 2 dilatasi sepusat beserta representasi matriksnya.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11A tentang dua dilatasi sepusat; ke: Subbab 11C tentang contoh faktor dua lalu dua. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Mengira faktor skala k_1 = 2 diikuti k_2 = 0,5 kembali ke ukuran 2 + 0,5 = 2,5, padahal 2 * 0,5 = 1 (kembali ke ukuran semula).</p>
+</details>
+<details>
+<summary><h3>C. Contoh faktor dua lalu dua</h3></summary>
+<p><strong>Catatan:</strong> perhitungan bertahap dan perbedaan hasil pertumbuhan eksponensial k^n vs penjumlahan n*k.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan hasil dilatasi berulang D(O, 2) sebanyak n kali (faktor total 2^n) dengan perbesaran linier.</p><h4>Poin bahasan</h4><ul><li>perhitungan bertahap dan perbedaan hasil pertumbuhan eksponensial k^n vs penjumlahan n*k</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Melakukan dilatasi dengan k = 2 dua kali berturut-turut menghasilkan pembesaran 2 * 2 = 4 kali (bukan 2 + 2 = 4 yang kebetulan sama secara angka, karena bila dilakukan 3 kali hasilnya 2^3 = 8 kali, bukan 2*3 = 6 kali). Pada umumnya, n kali dilatasi D(O, k) menghasilkan D(O, k^n).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung hasil tahap 1: P' = D(O, 2)(P).</li><li>Hitung hasil tahap 2: P'' = D(O, 2)(P').</li><li>Bandingkan hasil P'' dengan rumus pangkat 2^2 = 4, lalu uji kasus 3 kali (2^3 = 8).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Persegi bersisi 3 cm didilatasi D(O, 2) tiga kali berturut-turut: tahap 1 sisi = 6 cm, tahap 2 sisi = 12 cm, tahap 3 sisi = 24 cm. Faktor skala total adalah 2^3 = 8 (8 * 3 = 24 cm), dan luasnya menjadi 8^2 * 9 = 576 cm^2.</p><p><strong>Latihan Mandiri:</strong> Titik T(1, -2) mengalami dilatasi D[O(0,0), 2] sebanyak 4 kali berturut-turut. Tentukan koordinat bayangan akhirnya! Kunci: k_total = 2^4 = 16 -> T_akhir(16, -32).</p><h4>Batas Cakupan</h4><p>Studi kasus pertumbuhan eksponensial faktor skala k^n pada dilatasi berulang.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11B tentang perkalian faktor skala; ke: Subbab 11D tentang komposisi dua pusat berbeda. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Menghitung 3 kali dilatasi faktor 2 sebagai k_total = 2 * 3 = 6 alih-alih 2^3 = 8.</p>
+</details>
+<details>
+<summary><h3>D. Komposisi dua pusat berbeda</h3></summary>
+<p><strong>Catatan:</strong> komposisi dilatasi dengan dua pusat tak sama P_1(a_1, b_1) dan P_2(a_2, b_2).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung bayangan komposisi dua dilatasi berbeda pusat secara bertahap dan membuktikan bahwa urutan pengerjaannya tidak komutatif.</p><h4>Poin bahasan</h4><ul><li>komposisi dilatasi dengan dua pusat tak sama P_1(a_1, b_1) dan P_2(a_2, b_2)</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika D_1 berpusat di A(a_1, b_1) dengan faktor k_1 dan D_2 berpusat di B(a_2, b_2) dengan faktor k_2 (A != B, k_1, k_2 != 1), maka D_2 o D_1 != D_1 o D_2. Faktor skala akhirnya tetap k_1 * k_2 (selama k_1*k_2 != 1, hasil tetap berupa dilatasi dengan pusat baru C pada garis AB; jika k_1*k_2 = 1, hasilnya berupa translasi murni).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung P' dari D_1(A, k_1)(P).</li><li>Gunakan P' sebagai masukan ke D_2(B, k_2)(P') untuk mendapat P''.</li><li>Bandingkan hasilnya dengan urutan terbalik D_1 o D_2 untuk melihat pergeseran titik akhir.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P(2, 2) didilatasi oleh D_1[A(0,0), 2] menghasilkan P'(4, 4), lalu oleh D_2[B(2,0), 3] menghasilkan P'' = (2 + 3*(4-2), 0 + 3*(4-0)) = (8, 12). Jika dibalik: D_2 dulu memberi (2 + 3*0, 0 + 3*2) = (2, 6), lalu D_1 memberi (4, 12) != (8, 12).</p><p><strong>Latihan Mandiri:</strong> Titik M(3, 1) didilatasi oleh D_1[A(1,1), 2] kemudian oleh D_2[B(0,0), 0,5]. Tentukan koordinat M'' dan buktikan bahwa hasilnya sama dengan suatu translasi murni (k_1*k_2 = 1)! Kunci: M' = (1+2*2, 1+2*0) = (5, 1); M'' = (2,5, 0,5); vektor geser M'' - M = (-0,5, -0,5) berlaku untuk semua titik.</p><h4>Batas Cakupan</h4><p>Membahas sifat non-komutatif komposisi dua dilatasi berbeda pusat beserta fenomena translasi saat k_1*k_2 = 1.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11C tentang contoh faktor dua lalu dua; ke: Subbab 11E tentang verifikasi komposisi pada bangun. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Menganggap komposisi dua dilatasi selalu komutatif meskipun pusat dilatasinya berada di dua titik yang berbeda.</p>
+</details>
+<details>
+<summary><h3>E. Verifikasi komposisi pada bangun datar</h3></summary>
+<p><strong>Catatan:</strong> pemeriksaan kesebangunan dan pusat homoteti gabungan dari dua bangun hasil komposisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil komposisi dilatasi pada segitiga dengan memeriksa panjang sisi akhir dan menemukan pusat dilatasi tunggal ekuivalennya.</p><h4>Poin bahasan</h4><ul><li>pemeriksaan kesebangunan dan pusat homoteti gabungan dari dua bangun hasil komposisi</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap komposisi D_2(B, k_2) o D_1(A, k_1) dengan k_1 * k_2 != 1 setara dengan satu dilatasi tunggal D(C, k_1*k_2) di mana pusat C ditemukan dari titik potong garis-garis hubung titik asal dan bayangan akhir (PP'', QQ'').</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung koordinat bayangan akhir dua titik sudut (P'' dan Q'').</li><li>Pastikan rasio panjang |P''Q''| / |PQ| = |k_1 * k_2|.</li><li>Cari titik potong garis PP'' dan QQ'' untuk memverifikasi pusat dilatasi gabungan C.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga dengan P(2,2) dan Q(4,2) (panjang PQ = 2) dipetakan oleh D_2[B(2,0), 3] o D_1[A(0,0), 2]. Diperoleh P'(4,4), Q'(8,4), lalu P''(8,12) dan Q''(20,12). Panjang P''Q'' = 20 - 8 = 12 = 6 * 2, sesuai k_total = 2 * 3 = 6.</p><p><strong>Latihan Mandiri:</strong> Diketahui ruas garis AB dengan A(1, 0) dan B(3, 0) didilatasi oleh D_1[O(0,0), 2] lalu D_2[P(2,0), 3]. Tentukan panjang A''B'' dan cek apakah cocok dengan |k_1*k_2| * AB! Kunci: A'=(2,0), B'=(6,0); A''=(2,0), B''=(14,0); A''B'' = 12 = 6 * 2.</p><h4>Batas Cakupan</h4><p>Menutup Bab 11; dilanjutkan dengan penggabungan dilatasi dan translasi pada Bab 12.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11D tentang pusat berbeda; ke: Bab 12 tentang dilatasi dan translasi bergabung. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Keliru menghitung k_total pada dilatasi berbeda pusat atau lupa bahwa pusat gabungan C tidak sama dengan A maupun B.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Dilatasi dan translasi bergabung</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui urutan pengerjaan; Bayangan berbeda bila urutan berbeda; Contoh titik sederhana; Memeriksa dengan gambar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dilatasi dan translasi bergabung sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Urutan pengerjaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pengerjaan secara tepat dalam rangkaian dilatasi dan translasi bergabung. Pada akhir subbab, pembaca sanggup membedakan urutan pengerjaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dilatasi dan translasi bergabung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok urutan pengerjaan dalam dilatasi dan translasi bergabung</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: urutan pengerjaan dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Pembaca dikenalkan pada kosakata pokoknya — urutan pengerjaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dilatasi dan translasi bergabung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada urutan pengerjaan bertumpu pada pakem cabang ini: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal urutan pengerjaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dilatasi dan translasi bergabung diambil kasus yang memuat urutan pengerjaan, lalu urutan pengerjaan dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan pengerjaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan pengerjaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dilatasi dan translasi bergabung dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bayangan berbeda bila urutan berbeda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, urutan pengerjaan meletakkan bekal bagi seluruh rangkaian dilatasi dan translasi bergabung. Ke depan, hasilnya diteruskan ke "Bayangan berbeda bila urutan berbeda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan dilatasi dan translasi bergabung dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada urutan pengerjaan, kekeliruan khas pembaca adalah tertukar antara urutan pengerjaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bayangan berbeda bila urutan berbeda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bayangan berbeda bila urutan berbeda secara tepat dalam rangkaian dilatasi dan translasi bergabung. Pada akhir subbab, pembaca sanggup membedakan bayangan berbeda bila urutan berbeda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dilatasi dan translasi bergabung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bayangan berbeda bila urutan berbeda dalam dilatasi dan translasi bergabung</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bayangan berbeda bila urutan berbeda sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (bayangan berbeda bila urutan berbeda) diurai lebih dulu, sebab kekeliruan pada dilatasi dan translasi bergabung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bayangan berbeda bila urutan berbeda diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bayangan berbeda bila urutan berbeda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bayangan berbeda bila urutan berbeda dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada bayangan berbeda bila urutan berbeda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bayangan berbeda bila urutan berbeda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bayangan berbeda bila urutan berbeda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilatasi dan translasi bergabung. Ruang subbab sebelumnya ("Urutan pengerjaan") dan subbab berikutnya ("Contoh titik sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan pengerjaan" sebagai bekal masuk; tanpa bekal itu, bayangan berbeda bila urutan berbeda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh titik sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bayangan berbeda bila urutan berbeda sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh titik sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik sederhana secara tepat dalam rangkaian dilatasi dan translasi bergabung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh titik sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh titik sederhana dalam dilatasi dan translasi bergabung</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh titik sederhana sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — contoh titik sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dilatasi dan translasi bergabung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh titik sederhana diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh titik sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh titik sederhana dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada contoh titik sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh titik sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh titik sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilatasi dan translasi bergabung. Ruang subbab sebelumnya ("Bayangan berbeda bila urutan berbeda") dan subbab berikutnya ("Memeriksa dengan gambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bayangan berbeda bila urutan berbeda" sebagai bekal masuk; tanpa bekal itu, contoh titik sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan gambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh titik sederhana sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh titik sederhana rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dilatasi dan translasi bergabung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa dengan gambar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan gambar secara tepat dalam rangkaian dilatasi dan translasi bergabung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan gambar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dengan gambar dalam dilatasi dan translasi bergabung</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan gambar dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Unsur istilah yang menyusunnya (memeriksa dengan gambar) diurai lebih dulu, sebab kekeliruan pada dilatasi dan translasi bergabung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan gambar bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan gambar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dilatasi dan translasi bergabung diambil kasus yang memuat memeriksa dengan gambar, lalu memeriksa dengan gambar dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan gambar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan gambar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dilatasi dan translasi bergabung. Ruang subbab sebelumnya ("Contoh titik sederhana") dan subbab berikutnya ("Menuliskan kesimpulan hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh titik sederhana" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan gambar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan kesimpulan hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan dilatasi dan translasi bergabung dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa dengan gambar, kekeliruan khas pembaca adalah tertukar antara memeriksa dengan gambar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan kesimpulan hitungan secara tepat dalam rangkaian dilatasi dan translasi bergabung. Pada akhir subbab, pembaca sanggup membedakan menuliskan kesimpulan hitungan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dilatasi dan translasi bergabung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan kesimpulan hitungan dalam dilatasi dan translasi bergabung</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan kesimpulan hitungan sebagaimana dirumuskan pakem cabang Geometri: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — menuliskan kesimpulan hitungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dilatasi dan translasi bergabung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan kesimpulan hitungan diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan kesimpulan hitungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan kesimpulan hitungan dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada menuliskan kesimpulan hitungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan kesimpulan hitungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan kesimpulan hitungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dilatasi dan translasi bergabung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan gambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan gambar" sebagai bekal masuk; tanpa bekal itu, menuliskan kesimpulan hitungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dilatasi dan translasi bergabung untuk dipakai pada bab berikutnya, "Kesebangunan segitiga bersyarat". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan kesimpulan hitungan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan kesimpulan hitungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dilatasi dan translasi bergabung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas komposisi transformasi afin antara dilatasi dan translasi: penentuan urutan pengerjaan, pembuktian bahwa T o D != D o T, contoh titik sederhana, visualisasi lintasan pergeseran pusat, serta penyusunan rumus gabungan.</p>
+<details>
+<summary><h3>A. Urutan pengerjaan komposisi</h3></summary>
+<p><strong>Catatan:</strong> konvensi notasi komposisi T o D (kanan ke kiri) pada penggabungan dilatasi dan translasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membaca notasi komposisi transformasi dengan urutan eksekusi yang benar dari kanan ke kiri.</p><h4>Poin bahasan</h4><ul><li>konvensi notasi komposisi T o D (kanan ke kiri) pada penggabungan dilatasi dan translasi</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam notasi fungsi (T o D)(P) = T(D(P)), transformasi D (di sebelah kanan) dikerjakan TERLEBIH DAHULU, baru kemudian hasilnya dikenai translasi T (di sebelah kiri). Sebaliknya, (D o T)(P) = D(T(P)) mengerjakan translasi T terlebih dahulu.</p><h4>Rumus &amp; prosedur</h4><ol><li>Baca notasi komposisi dari kanan ke kiri.</li><li>Kerjakan transformasi paling kanan terhadap titik P(x, y) untuk memperoleh P'.</li><li>Substitusikan P' ke transformasi di sebelah kirinya untuk memperoleh P''.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk P(3, 4), D[O(0,0), 2], dan translasi T(5, -1): notasi (T o D)(P) berarti dilatasi dulu -> P'(6, 8), lalu translasi (5, -1) -> P''(11, 7). Sedangkan (D o T)(P) berarti translasi dulu -> P'(8, 3), lalu dilatasi 2 -> P''(16, 6).</p><p><strong>Latihan Mandiri:</strong> Diketahui D[O(0,0), 3] dan T(-2, 4). Hitung hasil (T o D)(A) untuk titik A(1, 2)! Kunci: kerjakan D dulu: A'(3, 6), lalu T(-2, 4): A''(1, 10).</p><h4>Batas Cakupan</h4><p>Fokus pada konvensi pembacaan urutan notasi T o D vs D o T.</p><h4>Keterkaitan</h4><p>Dari: Bab 11 tentang komposisi dilatasi; ke: Subbab 12B tentang ketidakkomutatifan urutan. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Mengerjakan komposisi (T o D)(P) dari kiri ke kanan (mengerjakan T dulu baru D), yang menghasilkan jawaban keliru.</p>
+</details>
+<details>
+<summary><h3>B. Bayangan berbeda bila urutan berbeda</h3></summary>
+<p><strong>Catatan:</strong> pembuktian aljabar ketidakkomutatifan antara dilatasi D(O, k) dan translasi T(p, q).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan secara aljabar kapan (T o D)(P) dan (D o T)(P) menghasilkan koordinat berbeda serta kapan keduanya bernilai sama.</p><h4>Poin bahasan</h4><ul><li>pembuktian aljabar ketidakkomutatifan antara dilatasi D(O, k) dan translasi T(p, q)</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk D[O(0,0), k] dan T(p, q): (T o D)(x, y) = (k*x + p, k*y + q), sedangkan (D o T)(x, y) = (k*(x + p), k*(y + q)) = (k*x + k*p, k*y + k*q). Selisih kedua hasil adalah vektor ((1 - k)*p, (1 - k)*q), yang hanya nol jika k = 1 atau (p, q) = (0, 0).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tulis rumus aljabar untuk (T o D)(x, y) dan (D o T)(x, y).</li><li>Hitung selisih kedua ekspresi tersebut.</li><li>Simpulkan bahwa translasi yang dilakukan sebelum dilatasi ikut terskalakan oleh k.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika T(4, -2) dan D[O(0,0), 3], maka selisih (D o T) dikurangi (T o D) adalah ((3-1)*4, (3-1)*(-2)) = (8, -4). Artinya, menggeser sebelum mendilatasi membuat pergeseran ikut membesar 3 kali lipat menjadi (12, -6) alih-alih (4, -2).</p><p><strong>Latihan Mandiri:</strong> Buktikan dengan perhitungan aljabar selisih koordinat antara (D o T)(x, y) dan (T o D)(x, y) untuk D[O(0,0), 0,5] dan T(6, 10)! Kunci: (T o D) = (0,5x + 6, 0,5y + 10); (D o T) = (0,5x + 3, 0,5y + 5); selisihnya konstan (-3, -5) untuk semua titik (x, y).</p><h4>Batas Cakupan</h4><p>Membahas perbandingan aljabar (T o D) vs (D o T).</p><h4>Keterkaitan</h4><p>Dari: Subbab 12A tentang urutan pengerjaan; ke: Subbab 12C tentang contoh titik sederhana. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Menganggap translasi T(p, q) yang dilakukan sebelum dilatasi tidak ikut dikalikan k.</p>
+</details>
+<details>
+<summary><h3>C. Contoh titik sederhana dan kurva</h3></summary>
+<p><strong>Catatan:</strong> penerapan komposisi dilatasi-translasi pada titik sudut dan persamaan garis lurus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan koordinat bayangan titik dan persamaan bayangan garis lurus di bawah komposisi dilatasi dan translasi.</p><h4>Poin bahasan</h4><ul><li>penerapan komposisi dilatasi-translasi pada titik sudut dan persamaan garis lurus</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk mencari bayangan garis a*x + b*y = c di bawah (T o D), nyatakan (x', y') dalam (x, y), lalu balikkan menjadi x = (x' - p)/k dan y = (y' - q)/k, kemudian substitusikan ke persamaan garis awal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tulis x' = k*x + p dan y' = k*y + q (untuk T o D).</li><li>Nyatakan x dan y dalam x' dan y'.</li><li>Substitusikan ke persamaan garis atau kurva asal lalu sederhanakan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Garis 2x + y = 6 didilatasi D[O(0,0), 2] lalu ditranslasi T(3, -1). Maka x' = 2x + 3 -> x = (x' - 3)/2 dan y' = 2y - 1 -> y = (y' + 1)/2. Substitusi ke garis: 2((x' - 3)/2) + (y' + 1)/2 = 6 -> 2(x' - 3) + (y' + 1) = 12 -> 2x + y = 17.</p><p><strong>Latihan Mandiri:</strong> Titik P(2, -1) dan garis x - y = 3 dikenai translasi T(1, 2) lalu dilatasi D[O(0,0), 2]. Tentukan P'' dan persamaan bayangan garisnya! Kunci: P'' = (2*(2+1), 2*(-1+2)) = (6, 2); x' = 2(x+1) -> x = x'/2 - 1, y' = 2(y+2) -> y = y'/2 - 2 -> (x'/2 - 1) - (y'/2 - 2) = 3 -> x - y = 4.</p><h4>Batas Cakupan</h4><p>Aplikasi komposisi pada titik koordinat dan garis lurus 2D.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12B tentang ketidakkomutatifan; ke: Subbab 12D tentang interpretasi visual perubahan pusat. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Lupa membalik tanda translasi saat mensubstitusi balik x = (x' - p)/k ke persamaan garis.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa pergeseran pusat pada gambar</h3></summary>
+<p><strong>Catatan:</strong> interpretasi geometris bahwa T(p, q) o D(O, k) setara dengan dilatasi tunggal berpusat baru.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menunjukkan secara grafis dan analitis bahwa gabungan dilatasi (k != 1) dan translasi ekuivalen dengan satu dilatasi tunggal pada titik pusat baru.</p><h4>Poin bahasan</h4><ul><li>interpretasi geometris bahwa T(p, q) o D(O, k) setara dengan dilatasi tunggal berpusat baru</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap komposisi T(p, q) o D(O(0,0), k) untuk k != 1 menghasilkan transformasi x' = k*x + p, y' = k*y + q, yang tepat sama dengan dilatasi tunggal D(C(a, b), k) dengan pusat tetap C memenuhi a = p / (1 - k) dan b = q / (1 - k).</p><h4>Rumus &amp; prosedur</h4><ol><li>Plot bangun asal PQR dan bayangan akhir P''Q''R''.</li><li>Tarik garis lurus PP'', QQ'', RR'' hingga berpotongan di pusat C.</li><li>Verifikasi nilai pusat C dengan rumus (p / (1 - k), q / (1 - k)).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Komposisi T(4, -2) o D[O(0,0), 3] memetakan (x, y) ke (3x + 4, 3y - 2). Titik tetapnya adalah a = 4 / (1 - 3) = -2 dan b = -2 / (1 - 3) = 1. Jadi komposisi tersebut tepat sama dengan dilatasi tunggal D[C(-2, 1), 3].</p><p><strong>Latihan Mandiri:</strong> Temukan pusat dilatasi tunggal yang ekuivalen dengan komposisi T(6, -9) o D[O(0,0), 4]! Kunci: a = 6 / (1 - 4) = -2; b = -9 / (1 - 4) = 3 -> setara D[C(-2, 3), 4].</p><h4>Batas Cakupan</h4><p>Menjelaskan reduksi komposisi dilatasi-translasi menjadi homoteti tunggal berpusat C.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12C tentang contoh titik dan garis; ke: Subbab 12E tentang ringkasan rumus gabungan. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Mengira komposisi dilatasi dan translasi selalu tidak memiliki titik tetap (fixed point), padahal selalu ada 1 titik tetap jika k != 1.</p>
+</details>
+<details>
+<summary><h3>E. Rumus gabungan dilatasi dan translasi</h3></summary>
+<p><strong>Catatan:</strong> perbandingan langsung kedua rumus gabungan dan penyelesaian masalah terbalik mencari translasi T.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan rumus gabungan (T o D) dan (D o T) untuk menentukan komponen translasi atau faktor skala yang hilang jika bayangan akhir diketahui.</p><h4>Poin bahasan</h4><ul><li>perbandingan langsung kedua rumus gabungan dan penyelesaian masalah terbalik mencari translasi T</li><li>Urutan transformasi beruntun, sifat komutatif dilatasi sepusat, dan ketidakkomutatifan dengan translasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Ringkasan dua rumus: (1) T(p, q) o D(O, k): x' = k*x + p; (2) D(O, k) o T(p, q): x' = k*(x + p). Jika A, A'', dan k diketahui, vektor translasi T dapat dicari langsung dari p = x'' - k*x (untuk T o D) atau p = (x'' / k) - x (untuk D o T).</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi urutan transformasi pada soal (T o D atau D o T).</li><li>Masukkan koordinat titik asal, bayangan akhir, dan k ke rumus yang sesuai.</li><li>Selesaikan nilai vektor translasi (p, q) atau faktor k.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik A(2, 5) didilatasi D[O(0,0), 2] lalu ditranslasi T(p, q) menghasilkan A''(7, 4). Karena urutan T o D: 7 = 2*2 + p -> p = 3, dan 4 = 2*5 + q -> q = -6. Jadi vektor translasinya T(3, -6).</p><p><strong>Latihan Mandiri:</strong> Titik B(1, -3) ditranslasi T(p, q) lalu didilatasi D[O(0,0), 3] menjadi B''(12, -3). Tentukan (p, q)! Kunci: urutan D o T -> 12 = 3*(1 + p) -> 4 = 1 + p -> p = 3; -3 = 3*(-3 + q) -> -1 = -3 + q -> q = 2 -> T(3, 2).</p><h4>Batas Cakupan</h4><p>Menutup Bab 12 tentang komposisi dilatasi dan translasi; beralih ke kriteria kesebangunan segitiga bersyarat pada Bab 13.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12D tentang pergeseran pusat; ke: Bab 13 tentang kesebangunan segitiga bersyarat. Sumber: Kemendikbudristek (2022), Komposisi Transformasi; Varsity Tutors (2025), Homothety Compositions.</p><h4>Kesalahan umum</h4><p>Menggunakan rumus p = x'' - k*x untuk urutan D o T padahal pada urutan D o T translasinya juga ikut dikali k.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Kesebangunan segitiga bersyarat</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui sudut sama besar; Sisi sebanding; Dua sisi dan sudut apit; Sudut apit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesebangunan segitiga bersyarat sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Sudut sama besar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut sama besar secara tepat dalam rangkaian kesebangunan segitiga bersyarat. Pada akhir subbab, pembaca sanggup membedakan sudut sama besar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesebangunan segitiga bersyarat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut sama besar dalam kesebangunan segitiga bersyarat</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut sama besar, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — sudut sama besar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesebangunan segitiga bersyarat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut sama besar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut sama besar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesebangunan segitiga bersyarat yang memuat sudut sama besar: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada sudut sama besar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut sama besar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut sama besar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesebangunan segitiga bersyarat. Ruang subbab berikutnya ("Sisi sebanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut sama besar meletakkan bekal bagi seluruh rangkaian kesebangunan segitiga bersyarat. Ke depan, hasilnya diteruskan ke "Sisi sebanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sudut sama besar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sisi sebanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisi sebanding secara tepat dalam rangkaian kesebangunan segitiga bersyarat. Pada akhir subbab, pembaca sanggup membedakan sisi sebanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesebangunan segitiga bersyarat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sisi sebanding dalam kesebangunan segitiga bersyarat</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sisi sebanding, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — sisi sebanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesebangunan segitiga bersyarat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sisi sebanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sisi sebanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesebangunan segitiga bersyarat yang memuat sisi sebanding: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada sisi sebanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sisi sebanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sisi sebanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesebangunan segitiga bersyarat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut sama besar") dan subbab berikutnya ("Dua sisi dan sudut apit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut sama besar" sebagai bekal masuk; tanpa bekal itu, sisi sebanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dua sisi dan sudut apit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sisi sebanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Dua sisi dan sudut apit</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua sisi dan sudut apit secara tepat dalam rangkaian kesebangunan segitiga bersyarat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua sisi dalam kesebangunan segitiga bersyarat</li>
-    <li>Pokok sudut apit pada subbab ini</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua sisi dan sudut apit, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — dua sisi; sudut apit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesebangunan segitiga bersyarat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua sisi dan sudut apit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua sisi dan sudut apit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesebangunan segitiga bersyarat yang memuat dua sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada dua sisi dan sudut apit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua sisi dan sudut apit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesebangunan segitiga bersyarat. Ruang subbab sebelumnya ("Sisi sebanding") dan subbab berikutnya ("Sudut apit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisi sebanding" sebagai bekal masuk; tanpa bekal itu, dua sisi dan sudut apit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut apit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sudut apit</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut apit secara tepat dalam rangkaian kesebangunan segitiga bersyarat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sudut apit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut apit dalam kesebangunan segitiga bersyarat</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sudut apit dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — sudut apit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesebangunan segitiga bersyarat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sudut apit bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sudut apit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesebangunan segitiga bersyarat diambil kasus yang memuat sudut apit, lalu sudut apit dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut apit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut apit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesebangunan segitiga bersyarat. Ruang subbab sebelumnya ("Dua sisi dan sudut apit") dan subbab berikutnya ("Contoh segitiga bersusun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua sisi dan sudut apit" sebagai bekal masuk; tanpa bekal itu, sudut apit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh segitiga bersusun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kesebangunan segitiga bersyarat dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh segitiga bersusun</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga bersusun secara tepat dalam rangkaian kesebangunan segitiga bersyarat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh segitiga bersusun — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segitiga bersusun dalam kesebangunan segitiga bersyarat</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh segitiga bersusun, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — contoh segitiga bersusun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesebangunan segitiga bersyarat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh segitiga bersusun.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh segitiga bersusun, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesebangunan segitiga bersyarat yang memuat contoh segitiga bersusun: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada contoh segitiga bersusun baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh segitiga bersusun diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh segitiga bersusun, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesebangunan segitiga bersyarat. Ruang subbab sebelumnya ("Sudut apit") dan subbab berikutnya ("Latihan menghitung perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut apit" sebagai bekal masuk; tanpa bekal itu, contoh segitiga bersusun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh segitiga bersusun ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Latihan menghitung perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung perbandingan secara tepat dalam rangkaian kesebangunan segitiga bersyarat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung perbandingan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung perbandingan dalam kesebangunan segitiga bersyarat</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung perbandingan sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (latihan menghitung perbandingan) diurai lebih dulu, sebab kekeliruan pada kesebangunan segitiga bersyarat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung perbandingan diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menghitung perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada latihan menghitung perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesebangunan segitiga bersyarat. Ruang subbab sebelumnya ("Contoh segitiga bersusun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segitiga bersusun" sebagai bekal masuk; tanpa bekal itu, latihan menghitung perbandingan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesebangunan segitiga bersyarat untuk dipakai pada bab berikutnya, "Penerapan dilatasi pada fotografi". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung perbandingan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesebangunan segitiga bersyarat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tripel Pythagoras pada segitiga siku-siku, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menguraikan tiga kriteria minimal kesebangunan segitiga (Postulat AA/sd-sd, Teorema SSS/ss-ss-ss, Teorema SAS/ss-sd-ss), analisis kondisi sudut apit yang wajib terjaga, contoh segitiga bersusun, serta latihan pembuktian proporsi.</p>
+<details>
+<summary><h3>A. Sudut sama besar (AA)</h3></summary>
+<p><strong>Catatan:</strong> Postulat Kesebangunan Sudut-Sudut (AA / sd-sd): dua pasang sudut sama sudah cukup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan dua segitiga sebangun cukup dengan menunjukkan kesamaan dua pasang sudut bersesuaian dan menerapkannya pada segitiga bertolak belakang atau berimpit.</p><h4>Poin bahasan</h4><ul><li>Postulat Kesebangunan Sudut-Sudut (AA / sd-sd): dua pasang sudut sama sudah cukup</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Postulat AA (Angle-Angle Similarity): jika dua sudut pada satu segitiga masing-masing sama besar dengan dua sudut pada segitiga lain, maka sudut ketiganya otomatis sama besar (karena jumlah sudut segitiga 180 derajat) dan menurut Euclid VI.4 kedua segitiga pasti sebangun.</p><h4>Rumus &amp; prosedur</h4><ol><li>Temukan dua pasang sudut yang diketahui sama besar (lewat tanda sudut, sudut berimpit, bertolak belakang, atau dalam berseberangan).</li><li>Tulis pernyataan kesebangunan dengan urutan huruf sesuai sudut yang sama.</li><li>Gunakan kesebangunan untuk menyusun perbandingan panjang sisi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada dua segitiga yang membentuk pola kupu-kupu (garis AB sejajar DE, garis AE dan BD berpotongan di C): sudut ACB = sudut DCE (bertolak belakang) dan sudut BAC = sudut DEC (dalam berseberangan). Maka segitiga ABC ~ EDC (syarat AA).</p><p><strong>Latihan Mandiri:</strong> Pada segitiga siku-siku ABC (siku-siku di B), titik D pada AC dan E pada BC sehingga DE tegak lurus BC. Buktikan segitiga ABC ~ EDC dan tentukan perbandingan sisinya! Kunci: sudut B = sudut E = 90 deg dan sudut C berimpit (sama), sehingga ABC ~ EDC oleh AA; AB/ED = BC/EC = AC/DC.</p><h4>Batas Cakupan</h4><p>Khusus syarat AA pada segitiga; syarat AA tidak berlaku untuk segi empat atau segi banyak bersisi >= 4.</p><h4>Keterkaitan</h4><p>Dari: Bab 12 tentang komposisi dilatasi-translasi; ke: Subbab 13B tentang sisi sebanding (SSS). Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Menganggap perlu memeriksa kesamaan ketiga pasang sisi setelah dua pasang sudut sudah terbukti sama pada segitiga.</p>
+</details>
+<details>
+<summary><h3>B. Sisi sebanding (SSS)</h3></summary>
+<p><strong>Catatan:</strong> Teorema Kesebangunan Sisi-Sisi-Sisi (SSS / ss-ss-ss) menurut Euclid Book VI Prop. 5.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji apakah dua segitiga sebangun hanya dari panjang ketiga sisinya menggunakan pengurutan rasio sisi terpendek, sedang, dan terpanjang.</p><h4>Poin bahasan</h4><ul><li>Teorema Kesebangunan Sisi-Sisi-Sisi (SSS / ss-ss-ss) menurut Euclid Book VI Prop. 5</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Teorema SSS Similarity (Euclid VI.5): jika ketiga pasangan sisi bersesuaian dari dua segitiga memiliki perbandingan yang sama (a_1/a_2 = b_1/b_2 = c_1/c_2 = k), maka kedua segitiga tersebut ekuangular dan sebangun.</p><h4>Rumus &amp; prosedur</h4><ol><li>Urutkan ketiga panjang sisi segitiga pertama: s_1 <= m_1 <= l_1.</li><li>Urutkan ketiga panjang sisi segitiga kedua: s_2 <= m_2 <= l_2.</li><li>Hitung ketiga rasio s_1/s_2, m_1/m_2, dan l_1/l_2; jika ketiganya sama, segitiga sebangun (SSS).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga I bersisi 6 cm, 8 cm, 10 cm dan Segitiga II bersisi 9 cm, 12 cm, 15 cm. Rasio berurutan: 6/9 = 2/3, 8/12 = 2/3, 10/15 = 2/3. Karena ketiga rasio identik 2/3, kedua segitiga sebangun berdasarkan syarat SSS.</p><p><strong>Latihan Mandiri:</strong> Uji apakah segitiga bersisi 4 cm, 5 cm, 6 cm sebangun dengan segitiga bersisi 8 cm, 10 cm, 13 cm! Kunci: 4/8 = 0,5; 5/10 = 0,5; 6/13 = 0,4615 != 0,5 -> TIDAK sebangun karena rasio sisi terpanjang berbeda.</p><h4>Batas Cakupan</h4><p>Khusus pengujian SSS pada segitiga; untuk segi-n (n >= 4), kesamaan rasio seluruh sisi saja tidak menjamin kesebangunan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13A tentang AA; ke: Subbab 13C tentang dua sisi dan sudut apit (SAS). Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Hanya mengecek dua rasio sisi tanpa mengecek rasio sisi ketiga ketika sudut tidak diketahui.</p>
+</details>
+<details>
+<summary><h3>C. Dua sisi dan sudut apit (SAS)</h3></summary>
+<p><strong>Catatan:</strong> Teorema Kesebangunan Sisi-Sudut-Sisi (SAS / ss-sd-ss) menurut Euclid Book VI Prop. 6.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan syarat SAS untuk membuktikan dua segitiga sebangun apabila dua pasang sisi sebanding dan sudut yang diapit kedua sisi tersebut sama besar.</p><h4>Poin bahasan</h4><ul><li>Teorema Kesebangunan Sisi-Sudut-Sisi (SAS / ss-sd-ss) menurut Euclid Book VI Prop. 6</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Teorema SAS Similarity (Euclid VI.6): jika satu sudut dari sebuah segitiga sama besar dengan satu sudut dari segitiga lain, dan dua pasang sisi yang mengapit sudut tersebut memiliki rasio yang sama (AB/DE = AC/DF dan sudut A = sudut D), maka segitiga ABC ~ DEF.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi satu pasang sudut yang sama besar.</li><li>Identifikasi dua sisi yang mengapit sudut tersebut pada masing-masing segitiga.</li><li>Uji apakah rasio dua pasang sisi pengapit bernilai sama.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC dan PQR, sudut A = sudut P = 55 deg, AB = 6 cm, AC = 9 cm, PQ = 10 cm, PR = 15 cm. Karena sudut A diapit AB-AC dan sudut P diapit PQ-PR dengan rasio AB/PQ = 6/10 = 0,6 dan AC/PR = 9/15 = 0,6, maka ABC ~ PQR (syarat SAS).</p><p><strong>Latihan Mandiri:</strong> Pada segitiga KLM dan XYZ: KL = 8 cm, KM = 12 cm, sudut K = 40 deg; XY = 12 cm, XZ = 18 cm, sudut X = 40 deg. Buktikan kesebangunannya dan hitung YZ jika LM = 10 cm! Kunci: KL/XY = 8/12 = 2/3 = KM/XZ = 12/18 dan sudut K = X -> SAS terpenuhi; YZ = (3/2)*10 = 15 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada teorema SAS untuk kesebangunan segitiga.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13B tentang SSS; ke: Subbab 13D tentang syarat mutlak posisi sudut apit. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Menganggap dua segitiga sebangun padahal rasio sisi terpendek dipasangkan dengan sisi terpanjang pengapit sudut.</p>
+</details>
+<details>
+<summary><h3>D. Peran sudut apit pada SAS</h3></summary>
+<p><strong>Catatan:</strong> analisis kasus gagal (SSA/ASS) ketika sudut yang sama bukan merupakan sudut apit kedua sisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa kesamaan rasio dua sisi dan satu sudut yang BUKAN sudut apit (SSA) tidak menjamin kesebangunan segitiga.</p><h4>Poin bahasan</h4><ul><li>analisis kasus gagal (SSA/ASS) ketika sudut yang sama bukan merupakan sudut apit kedua sisi</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Syarat SAS mewajibkan sudut berada DI ANTARA dua sisi yang dibandingkan. Jika sudut sama terletak di depan salah satu sisi (kasus SSA), dua segitiga yang berbeda bentuk (satu lancip dan satu tumpul) dapat memiliki rasio dua sisi dan sudut non-apit yang sama (kasus ambigu).</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa letak sudut yang diketahui sama terhadap dua sisi yang dibandingkan.</li><li>Jika sudut terletak di ujung salah satu sisi (bukan di titik temu kedua sisi), nyatakan syarat SAS tidak terpenuhi.</li><li>Uji dengan sketsa lingkaran busur sisi depan untuk melihat apakah muncul dua solusi sudut.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga 1 memiliki AB = 10 cm, BC = 6 cm, sudut A = 30 deg (sudut tumpul di C). Segitiga 2 memiliki PQ = 20 cm, QR = 12 cm, sudut P = 30 deg (sudut lancip di R). Meski AB/PQ = BC/QR = 1/2 dan sudut A = P = 30 deg, keduanya TIDAK sebangun karena sudut 30 deg bukan sudut apit (B dan Q berbeda).</p><p><strong>Latihan Mandiri:</strong> Diketahui AB = 9 cm, BC = 12 cm, sudut C = 50 deg dan DE = 3 cm, EF = 4 cm, sudut F = 50 deg. Apakah segitiga ABC dan DEF pasti sebangun? Kunci: tidak pasti sebangun, karena sudut 50 deg berada di titik C dan F (sudut C mengapit BC-AC, bukan AB-BC; ini kasus SSA/ASS).</p><h4>Batas Cakupan</h4><p>Membahas kasus pengecualian SSA pada uji kesebangunan segitiga.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13C tentang SAS; ke: Subbab 13E tentang contoh segitiga bersusun. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Menganggap pola Sisi-Sisi-Sudut (SSA) setara dengan SAS dalam membuktikan kesebangunan.</p>
+</details>
+<details>
+<summary><h3>E. Contoh segitiga bersusun</h3></summary>
+<p><strong>Catatan:</strong> analisis segitiga yang bertumpuk/bersarang (berbagi satu sudut puncak) dalam berbagai aplikasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memisahkan gambar segitiga kecil dan segitiga besar pada konfigurasi bersusun (nested triangles) untuk menghitung jarak tak langsung.</p><h4>Poin bahasan</h4><ul><li>analisis segitiga yang bertumpuk/bersarang (berbagi satu sudut puncak) dalam berbagai aplikasi</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Konfigurasi segitiga bersusun memiliki satu sudut persekutuan (misal sudut A bersama) sehingga memicu syarat AA (jika ada sudut sejajar/sama lain) atau SAS (jika panjang sisi dari puncak A terukur sebanding). Pemisahan menjadi dua gambar segitiga terpisah mencegah kesalahan menjumlahkan segmen sisi.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar ulang segitiga kecil dan segitiga besar secara terpisah dengan orientasi sama.</li><li>Jumlahkan panjang segmen samping (misal AB = AD + DB) untuk sisi segitiga besar.</li><li>Susun proporsi dan hitung panjang ruas yang ditanyakan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Untuk mengukur lebar sungai BC, pengamat mematok titik A, D, E dengan AD = 6 m, DB = 18 m (sehingga AB = 24 m), dan DE sejajar BC berukuran 5 m. Karena segitiga ADE ~ ABC (AA), lebar sungai BC = (24 / 6) * 5 = 20 m.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga bersusun PQR dengan S pada PQ (PS = 5 cm, SQ = 10 cm) dan T pada PR (PT = 4 cm, TR = 8 cm), buktikan PST ~ PQR dan hitung ST jika QR = 18 cm! Kunci: PS/PQ = 5/15 = 1/3, PT/PR = 4/12 = 1/3, sudut P berimpit -> SAS terpenuhi; ST = (1/3)*18 = 6 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada metode pemisahan segitiga bersusun pada soal pengukuran jarak tak langsung.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13D tentang syarat sudut apit; ke: Subbab 13F tentang latihan pembuktian kesebangunan bertahap. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Memasukkan panjang segmen DB = 18 m sebagai panjang sisi segitiga besar AB, padahal AB = 6 + 18 = 24 m.</p>
+</details>
+<details>
+<summary><h3>F. Latihan pembuktian kesebangunan bertahap</h3></summary>
+<p><strong>Catatan:</strong> pembuktian dua langkah (membuktikan kesebangunan lebih dulu baru menurunkan persamaan perkalian silang).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menulis bukti formal dua kolom atau paragraf terstruktur untuk membuktikan identitas perkalian ruas garis melalui kesebangunan segitiga.</p><h4>Poin bahasan</h4><ul><li>pembuktian dua langkah (membuktikan kesebangunan lebih dulu baru menurunkan persamaan perkalian silang)</li><li>Pengujian syarat AA, SSS, dan SAS serta penyusunan proporsi sisi bersesuaian.</li></ul><h4>Definisi &amp; notasi</h4><p>Banyak identitas geometri klasik (seperti teorema tali busur berpotongan PA*PB = PC*PD atau identitas segitiga siku-siku) dibuktikan dalam dua langkah: (1) buktikan dua segitiga sebangun lewat AA/SAS/SSS; (2) tulis kesamaan rasio sisi bersesuaian dan lakukan perkalian silang.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi dua segitiga yang memuat keempat ruas garis pada identitas target.</li><li>Buktikan kesebangunan kedua segitiga tersebut beserta alasan sudut/sisinya.</li><li>Tulis proporsi sisi bersesuaian lalu kalikan silang hingga memperoleh identitas yang diminta.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada trapesium ABCD dengan AB sejajar CD dan diagonal AC, BD berpotongan di O: sudut AOB = COD (bertolak belakang) dan sudut OAB = OCD (dalam berseberangan), sehingga AOB ~ COD (AA). Akibatnya OA/OC = OB/OD, sehingga terbukti OA * OD = OB * OC.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC, garis tinggi AD ke BC dan garis tinggi BE ke AC berpotongan di H. Pada segitiga siku-siku AHE dan ADC, sudut E = sudut D = 90 deg dan sudut HAE = sudut DAC (berimpit), sehingga AHE ~ ADC (AA). Susun proporsi untuk membuktikan AE * AC = AH * AD! Kunci: dari AHE ~ ADC diperoleh AE/AD = AH/AC -> AE * AC = AH * AD (terbukti).</p><h4>Batas Cakupan</h4><p>Menutup Bab 13 tentang kesebangunan segitiga bersyarat; beralih ke aplikasi fotografi dan digital di Bab 14-15.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13E tentang segitiga bersusun; ke: Bab 14 tentang penerapan dilatasi pada fotografi. Sumber: K12 LibreTexts (2020), Ch. 7 Similarity (AA, SAS, SSS); Euclid Elements Book VI.</p><h4>Kesalahan umum</h4><p>Mengasumsikan dua segitiga sebangun tanpa menuliskan syarat sudut atau sisi yang mendasarinya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Penerapan dilatasi pada fotografi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui pembesaran gambar; Mempertahankan perbandingan sisi; Contoh cetak foto; Memeriksa ketajaman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penerapan dilatasi pada fotografi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pembesaran gambar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembesaran gambar secara tepat dalam rangkaian penerapan dilatasi pada fotografi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembesaran gambar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembesaran gambar dalam penerapan dilatasi pada fotografi</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembesaran gambar dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — pembesaran gambar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penerapan dilatasi pada fotografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembesaran gambar bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembesaran gambar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penerapan dilatasi pada fotografi diambil kasus yang memuat pembesaran gambar, lalu pembesaran gambar dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembesaran gambar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembesaran gambar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penerapan dilatasi pada fotografi. Ruang subbab berikutnya ("Mempertahankan perbandingan sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembesaran gambar meletakkan bekal bagi seluruh rangkaian penerapan dilatasi pada fotografi. Ke depan, hasilnya diteruskan ke "Mempertahankan perbandingan sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan penerapan dilatasi pada fotografi dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mempertahankan perbandingan sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mempertahankan perbandingan sisi secara tepat dalam rangkaian penerapan dilatasi pada fotografi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mempertahankan perbandingan sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mempertahankan perbandingan sisi dalam penerapan dilatasi pada fotografi</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mempertahankan perbandingan sisi sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Unsur istilah yang menyusunnya (mempertahankan perbandingan sisi) diurai lebih dulu, sebab kekeliruan pada penerapan dilatasi pada fotografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mempertahankan perbandingan sisi diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mempertahankan perbandingan sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mempertahankan perbandingan sisi dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada mempertahankan perbandingan sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mempertahankan perbandingan sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mempertahankan perbandingan sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penerapan dilatasi pada fotografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembesaran gambar") dan subbab berikutnya ("Contoh cetak foto") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembesaran gambar" sebagai bekal masuk; tanpa bekal itu, mempertahankan perbandingan sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh cetak foto", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mempertahankan perbandingan sisi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh cetak foto</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh cetak foto secara tepat dalam rangkaian penerapan dilatasi pada fotografi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh cetak foto tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh cetak foto dalam penerapan dilatasi pada fotografi</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh cetak foto sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Unsur istilah yang menyusunnya (contoh cetak foto) diurai lebih dulu, sebab kekeliruan pada penerapan dilatasi pada fotografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh cetak foto diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh cetak foto pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh cetak foto dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada contoh cetak foto, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh cetak foto yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh cetak foto dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penerapan dilatasi pada fotografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mempertahankan perbandingan sisi") dan subbab berikutnya ("Memeriksa ketajaman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mempertahankan perbandingan sisi" sebagai bekal masuk; tanpa bekal itu, contoh cetak foto kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketajaman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh cetak foto sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh cetak foto rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penerapan dilatasi pada fotografi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa ketajaman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketajaman secara tepat dalam rangkaian penerapan dilatasi pada fotografi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa ketajaman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketajaman dalam penerapan dilatasi pada fotografi</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa ketajaman dipahami mengikuti pakem cabang Geometri — konstruksi berjangka-penggaris serta GPS trilaterasi. Unsur istilah yang menyusunnya (memeriksa ketajaman) diurai lebih dulu, sebab kekeliruan pada penerapan dilatasi pada fotografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa ketajaman bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa ketajaman dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penerapan dilatasi pada fotografi diambil kasus yang memuat memeriksa ketajaman, lalu memeriksa ketajaman dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa ketajaman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa ketajaman harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penerapan dilatasi pada fotografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh cetak foto") dan subbab berikutnya ("Memeriksa hasil dengan penggaris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh cetak foto" sebagai bekal masuk; tanpa bekal itu, memeriksa ketajaman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan penggaris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan penerapan dilatasi pada fotografi dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa ketajaman, kekeliruan khas pembaca adalah tertukar antara memeriksa ketajaman dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan penggaris secara tepat dalam rangkaian penerapan dilatasi pada fotografi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil dengan penggaris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan penggaris dalam penerapan dilatasi pada fotografi</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil dengan penggaris, dibaca persis dalam pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Istilah penyusunnya — memeriksa hasil dengan penggaris — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penerapan dilatasi pada fotografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil dengan penggaris.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil dengan penggaris, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penerapan dilatasi pada fotografi yang memuat memeriksa hasil dengan penggaris: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada memeriksa hasil dengan penggaris baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil dengan penggaris diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil dengan penggaris, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penerapan dilatasi pada fotografi. Ruang subbab sebelumnya ("Memeriksa ketajaman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketajaman" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan penggaris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penerapan dilatasi pada fotografi untuk dipakai pada bab berikutnya, "Pembesaran gambar digital". Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil dengan penggaris ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menghubungkan dilatasi dengan dunia fotografi: pembesaran dan pengecilan cetak foto, penjagaan rasio aspek (aspect ratio) agar gambar tidak gepeng, contoh ukuran cetak standar, pemeriksaan ketajaman DPI/PPI, serta pemotongan (cropping) vs penskalaan.</p>
+<details>
+<summary><h3>A. Pembesaran gambar foto</h3></summary>
+<p><strong>Catatan:</strong> penerapan faktor skala linier k pada pencetakan dan pembesaran ukuran fisik foto.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran cetak baru foto dan kebutuhan luas kertas foto menggunakan faktor skala linier k dan luas k^2.</p><h4>Poin bahasan</h4><ul><li>penerapan faktor skala linier k pada pencetakan dan pembesaran ukuran fisik foto</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Pembesaran cetak foto merupakan dilatasi murni terhadap gambar asal jika seluruh sisi dikalikan faktor k yang sama: L_cetak = k * L_asal dan T_cetak = k * T_asal, sementara luas kertas cetak yang terpakai bertambah k^2 kali lipat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Catat ukuran awal foto (L_0 x T_0) dan ukuran target.</li><li>Hitung faktor skala k = L_baru / L_0.</li><li>Kalikan T_0 dengan k untuk mendapat tinggi cetak proporsional dan k^2 untuk luas foto baru.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah foto paspor berukuran 4 cm x 6 cm diperbesar dengan faktor k = 2,5 untuk dipajang di meja. Ukuran cetaknya menjadi (2,5*4) cm x (2,5*6) cm = 10 cm x 15 cm (ukuran standar 4R). Luas fotonya membesar 2,5^2 = 6,25 kali dari 24 cm^2 menjadi 150 cm^2.</p><p><strong>Latihan Mandiri:</strong> Foto berukuran 6 cm x 9 cm diperbesar menjadi lebar 24 cm secara proporsional. Berapa tinggi foto hasil pembesaran dan berapa kali lipat luasnya bertambah? Kunci: k = 24/6 = 4; tinggi = 4 * 9 = 36 cm; luas bertambah 4^2 = 16 kali lipat.</p><h4>Batas Cakupan</h4><p>Khusus aspek geometri pembesaran cetak foto proporsional.</p><h4>Keterkaitan</h4><p>Dari: Bab 13 tentang kesebangunan segitiga; ke: Subbab 14B tentang mempertahankan perbandingan sisi. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menambah angka sentimeter yang sama pada lebar dan tinggi (misal +4 cm pada lebar dan +4 cm pada tinggi) yang merusak kesebangunan foto.</p>
+</details>
+<details>
+<summary><h3>B. Mempertahankan perbandingan sisi</h3></summary>
+<p><strong>Catatan:</strong> konsep rasio aspek (aspect ratio w : h) sebagai invarian kesebangunan pada fotografi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung rasio aspek berbagai format foto (3:2, 4:3, 16:9) serta mendeteksi pemotongan (cropping) atau distorsi (stretching) jika rasio berubah.</p><h4>Poin bahasan</h4><ul><li>konsep rasio aspek (aspect ratio w : h) sebagai invarian kesebangunan pada fotografi</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Rasio aspek (w : h) adalah perbandingan tetap antara lebar dan tinggi bingkai foto. Dua ukuran cetak sebangun jika dan hanya jika rasio aspeknya sama (w_1/h_1 = w_2/h_2). Jika foto 3:2 dipaksa dicetak penuh pada kertas 4:3 tanpa dipotong, gambar akan mengalami regangan tak seragam (bukan dilatasi).</p><h4>Rumus &amp; prosedur</h4><ol><li>Sederhanakan rasio lebar : tinggi foto asal (misal 15:10 = 3:2).</li><li>Bandingkan dengan rasio ukuran kertas cetak tujuan.</li><li>Jika berbeda, tentukan lebar atau tinggi maksimal yang muat tanpa distorsi (letterboxing) atau bagian yang harus di-crop.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kamera DSLR menghasilkan foto dengan rasio aspek 3 : 2 (misal 30 cm x 20 cm). Jika ingin dicetak pada kertas A4 berukuran 29,7 cm x 21 cm tanpa memotong gambar (fit), sesuaikan sisi panjang 29,7 cm -> tinggi gambar = (2/3) * 29,7 = 19,8 cm, menyisakan margin putih 21 - 19,8 = 1,2 cm.</p><p><strong>Latihan Mandiri:</strong> Foto berasio 4 : 3 dicetak pada kanvas berlebar 40 cm. Jika kanvas tersebut memiliki tinggi 25 cm, apakah foto bisa memenuhi kanvas tanpa pemotongan dan tanpa distorsi? Kunci: tinggi proporsional 4:3 untuk lebar 40 cm adalah 30 cm (> 25 cm), sehingga tidak bisa memenuhi kanvas tanpa memotong bagian atas/bawah sebesar 5 cm (atau mengecilkan lebar menjadi (4/3)*25 = 33,33 cm).</p><h4>Batas Cakupan</h4><p>Fokus pada invarian rasio aspek dalam kesebangunan cetak foto.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14A tentang pembesaran gambar; ke: Subbab 14C tentang contoh ukuran cetak foto standar. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memaksa menarik salah satu sisi foto pada editor gambar agar pas dengan ukuran bingkai, yang merusak bentuk objek (wajah tampak lonjong/pipih).</p>
+</details>
+<details>
+<summary><h3>C. Contoh cetak foto standar</h3></summary>
+<p><strong>Catatan:</strong> pemetaan ukuran cetak foto komersial (2R, 3R, 4R, 5R, 8R) dalam kerangka kesebangunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji pasangan ukuran cetak foto standar mana yang benar-benar sebangun dan mana yang hanya mendekati sebangun.</p><h4>Poin bahasan</h4><ul><li>pemetaan ukuran cetak foto komersial (2R, 3R, 4R, 5R, 8R) dalam kerangka kesebangunan</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Ukuran cetak foto standar di pasaran (dalam inci atau cm, misal 4R = 4x6 inci ~ 10,2x15,2 cm, 5R = 5x7 inci ~ 12,7x17,8 cm, 8R = 8x10 inci ~ 20,3x25,4 cm) tidak semuanya sebangun satu sama lain: 4R berasio 3:2 (1,5), 5R berasio 7:5 (1,4), sedangkan 8R berasio 5:4 (1,25).</p><h4>Rumus &amp; prosedur</h4><ol><li>Konversi ukuran standar ke rasio desimal panjang/lebar.</li><li>Kelompokkan ukuran yang memiliki rasio sama persis (misal 4x6 inci dan 8x12 inci sama-sama 1,5).</li><li>Hitung persentase bagian terpotong bila mengonversi antar-ukuran yang berbeda rasio.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Membandingkan 4R (4x6 inci, rasio 1,5) dan 8R (8x10 inci, rasio 1,25): jika foto 4R diperbesar dua kali lipat menjadi 8x12 inci untuk dicetak ke 8R (8x10 inci), maka panjang 12 inci harus dipotong 2 inci (16,7% panjangnya) agar pas dengan 10 inci.</p><p><strong>Latihan Mandiri:</strong> Ukuran cetak 2R adalah 2,5 x 3,5 inci (rasio 1,4) dan 5R adalah 5 x 7 inci. Apakah 2R dan 5R saling sebangun, dan berapa faktor skalanya? Kunci: rasio 3,5/2,5 = 1,4 dan 7/5 = 1,4 -> sebangun sempurna dengan faktor skala k = 2.</p><h4>Batas Cakupan</h4><p>Studi kasus ukuran cetak fotografi komersial.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14B tentang rasio aspek; ke: Subbab 14D tentang memeriksa ketajaman DPI. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira seluruh seri cetak 3R, 4R, 5R, 8R bersifat sebangun satu sama lain.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa ketajaman cetak (DPI)</h3></summary>
+<p><strong>Catatan:</strong> hubungan antara faktor pembesaran cetak k, resolusi piksel, dan kerapatan cetak (PPI/DPI).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung penurunan kerapatan piksel (PPI) saat foto digital diperbesar k kali serta menentukan ukuran cetak maksimal untuk standar ketajaman tertentu.</p><h4>Poin bahasan</h4><ul><li>hubungan antara faktor pembesaran cetak k, resolusi piksel, dan kerapatan cetak (PPI/DPI)</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Jumlah piksel suatu file foto (W_px x H_px) adalah tetap. Ketika ukuran fisik cetak diperbesar k kali, jumlah piksel per inci (PPI) menyusut berbanding terbalik dengan k: PPI_baru = PPI_awal / k, atau ukuran cetak maksimal = W_px / PPI_target (dalam inci).</p><h4>Rumus &amp; prosedur</h4><ol><li>Catat resolusi piksel foto (W_px x H_px) dan standar ketajaman target (umumnya 300 PPI untuk cetak dekat).</li><li>Hitung lebar cetak maksimal (inci) = W_px / 300 (kalikan 2,54 untuk cm).</li><li>Jika ukuran cetak diperbesar k kali melampaui batas itu, hitung PPI barunya = PPI_lama / k.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Foto beresolusi 3.000 x 2.000 piksel dicetak pada standar tajam 300 PPI menghasilkan ukuran optimal 10 x 6,67 inci (25,4 x 16,9 cm). Jika foto yang sama diperbesar k = 2 kali menjadi 20 x 13,3 inci, kerapatan pikselnya turun menjadi 300 / 2 = 150 PPI.</p><p><strong>Latihan Mandiri:</strong> Sebuah file foto berukuran 2.400 x 1.800 piksel ingin dicetak dengan ketajaman minimal 200 PPI. Berapa ukuran lebar dan tinggi maksimalnya dalam inci? Kunci: lebar = 2.400 / 200 = 12 inci; tinggi = 1.800 / 200 = 9 inci.</p><h4>Batas Cakupan</h4><p>Fokus pada hubungan berbalik nilai antara skala pembesaran fisik dan kerapatan piksel cetak.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14C tentang cetak standar; ke: Subbab 14E tentang pemotongan vs penskalaan. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap pembesaran foto fisik tidak memengaruhi ketajaman piksel tanpa interpolasi.</p>
+</details>
+<details>
+<summary><h3>E. Perbandingan pemotongan dan penskalaan</h3></summary>
+<p><strong>Catatan:</strong> perbedaan geometris antara scaling (mengubah k tanpa membuang isi) dan cropping (mengubah batas bingkai).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan efek penskalaan (dilatasi) dan pemotongan (cropping) terhadap bidang pandang dan rasio aspek foto.</p><h4>Poin bahasan</h4><ul><li>perbedaan geometris antara scaling (mengubah k tanpa membuang isi) dan cropping (mengubah batas bingkai)</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Penskalaan (scaling) adalah dilatasi yang menjaga 100% isi foto namun mengubah ukuran fisik atau resolusinya dengan faktor k. Pemotongan (cropping) membuang sebagian tepi foto untuk mengubah komposisi atau menyesuaikan rasio aspek ke ukuran bingkai baru.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan rasio aspek asal dan target.</li><li>Untuk menyesuaikan rasio tanpa distorsi, hitung dimensi jendela potong maksimal di dalam foto asal.</li><li>Hitung persentase luas area foto yang hilang akibat cropping.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Foto beresolusi 1.600 x 1.200 piksel (rasio 4:3) ingin diubah menjadi banner rasio 16:9 dengan lebar tetap 1.600 piksel. Tinggi jendela potongnya = (9/16) * 1.600 = 900 piksel. Bagian atas-bawah setinggi 1.200 - 900 = 300 piksel terbuang (25% luas foto hilang).</p><p><strong>Latihan Mandiri:</strong> Sebuah foto 1.800 x 1.200 piksel (3:2) dipotong menjadi persegi 1:1 sebesar mungkin. Tentukan ukuran piksel persegi tersebut dan persentase luas yang terbuang! Kunci: sisi maksimal = 1.200 x 1.200 piksel; luas terbuang = (600*1.200)/(1.800*1.200) = 1/3 = 33,33%.</p><h4>Batas Cakupan</h4><p>Menutup Bab 14 tentang fotografi cetak; dilanjutkan ke pembesaran gambar digital di Bab 15.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14D tentang ketajaman DPI; ke: Bab 15 tentang pembesaran gambar digital. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap cropping dengan memotong 20% panjang sisi hanya membuang 20% luas bila kedua sisi dipotong proporsional (padahal luas sisa 0,8^2 = 64%, terbuang 36%).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Pembesaran gambar digital</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui piksel dan perbandingan; Memperbesar ikon; Menjaga proporsi; Menilai hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembesaran gambar digital sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Piksel dan perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan piksel dan perbandingan secara tepat dalam rangkaian pembesaran gambar digital. Pada akhir subbab, pembaca sanggup membedakan piksel dari perbandingan dan memilih pendekatan yang tepat untuk masing-masing di dalam pembesaran gambar digital.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok piksel dalam pembesaran gambar digital</li>
-    <li>Pokok perbandingan pada subbab ini</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: piksel dan perbandingan dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Istilah penyusunnya — piksel; perbandingan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembesaran gambar digital. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada piksel dan perbandingan bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal piksel dan perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembesaran gambar digital diambil kasus yang memuat piksel, lalu piksel dan perbandingan dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data piksel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga piksel dan perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembesaran gambar digital. Ruang subbab berikutnya ("Memperbesar ikon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, piksel dan perbandingan meletakkan bekal bagi seluruh rangkaian pembesaran gambar digital. Ke depan, hasilnya diteruskan ke "Memperbesar ikon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pembesaran gambar digital dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada piksel dan perbandingan, kekeliruan khas pembaca adalah tertukar antara piksel dan perbandingan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memperbesar ikon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memperbesar ikon secara tepat dalam rangkaian pembesaran gambar digital. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memperbesar ikon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memperbesar ikon dalam pembesaran gambar digital</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memperbesar ikon dipahami mengikuti pakem cabang Geometri — translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Pembaca dikenalkan pada kosakata pokoknya — memperbesar ikon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembesaran gambar digital, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memperbesar ikon bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memperbesar ikon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembesaran gambar digital diambil kasus yang memuat memperbesar ikon, lalu memperbesar ikon dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memperbesar ikon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memperbesar ikon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembesaran gambar digital. Ruang subbab sebelumnya ("Piksel dan perbandingan") dan subbab berikutnya ("Menjaga proporsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Piksel dan perbandingan" sebagai bekal masuk; tanpa bekal itu, memperbesar ikon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjaga proporsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pembesaran gambar digital dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menjaga proporsi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjaga proporsi secara tepat dalam rangkaian pembesaran gambar digital. Pada akhir subbab, pembaca sanggup membedakan menjaga proporsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembesaran gambar digital.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menjaga proporsi dalam pembesaran gambar digital</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjaga proporsi, dibaca persis dalam pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Istilah penyusunnya — menjaga proporsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembesaran gambar digital. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjaga proporsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjaga proporsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembesaran gambar digital yang memuat menjaga proporsi: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada menjaga proporsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjaga proporsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjaga proporsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembesaran gambar digital. Ruang subbab sebelumnya ("Memperbesar ikon") dan subbab berikutnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memperbesar ikon" sebagai bekal masuk; tanpa bekal itu, menjaga proporsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjaga proporsi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menilai hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai hasil secara tepat dalam rangkaian pembesaran gambar digital. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai hasil dalam pembesaran gambar digital</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai hasil sebagaimana dirumuskan pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (menilai hasil) diurai lebih dulu, sebab kekeliruan pada pembesaran gambar digital umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai hasil diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai hasil dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada menilai hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pembesaran gambar digital dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjaga proporsi") dan subbab berikutnya ("Menuliskan kesimpulan hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjaga proporsi" sebagai bekal masuk; tanpa bekal itu, menilai hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan kesimpulan hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menilai hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pembesaran gambar digital. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan kesimpulan hitungan secara tepat dalam rangkaian pembesaran gambar digital. Pada akhir subbab, pembaca sanggup membedakan menuliskan kesimpulan hitungan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembesaran gambar digital.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan kesimpulan hitungan dalam pembesaran gambar digital</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan kesimpulan hitungan dipahami mengikuti pakem cabang Geometri — syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Istilah penyusunnya — menuliskan kesimpulan hitungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembesaran gambar digital. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan kesimpulan hitungan bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan kesimpulan hitungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembesaran gambar digital diambil kasus yang memuat menuliskan kesimpulan hitungan, lalu menuliskan kesimpulan hitungan dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan kesimpulan hitungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan kesimpulan hitungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pembesaran gambar digital dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan kesimpulan hitungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pembesaran gambar digital untuk dipakai pada bab berikutnya, "Model skala maket". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan pembesaran gambar digital dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan kesimpulan hitungan, kekeliruan khas pembaca adalah tertukar antara menuliskan kesimpulan hitungan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengkaji konsep dilatasi pada grafis digital: kisi piksel diskret dan penskalaan bilangan bulat (nearest-neighbor), pembesaran ikon antarmuka (1x, 2x, 3x), penjagaan proporsi pada CSS/UI, evaluasi artefak pembesaran, serta perbandingan gambar vektor vs raster.</p>
+<details>
+<summary><h3>A. Piksel dan perbandingan</h3></summary>
+<p><strong>Catatan:</strong> pemetaan kisi piksel diskret (lebar_px x tinggi_px) di bawah dilatasi faktor k.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran piksel baru dan total jumlah piksel (megapiksel) gambar raster setelah didilatasi dengan faktor skala k.</p><h4>Poin bahasan</h4><ul><li>pemetaan kisi piksel diskret (lebar_px x tinggi_px) di bawah dilatasi faktor k</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Gambar raster digital tersusun atas kisi diskret W x H piksel (total piksel N = W * H). Di bawah penskalaan seragam dengan faktor k, dimensi piksel menjadi (k*W) x (k*H) dan total jumlah piksel (serta ukuran file mentah tanpa kompresi) meningkat sebesar k^2 kali.</p><h4>Rumus &amp; prosedur</h4><ol><li>Catat dimensi awal piksel W x H.</li><li>Kalikan lebar dan tinggi dengan faktor skala k.</li><li>Hitung total piksel baru = k^2 * (W * H).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Gambar raster berukuran 640 x 480 piksel (307.200 piksel) diperbesar dengan faktor skala k = 2 menjadi 1.280 x 960 piksel, sehingga jumlah pikselnya meningkat 2^2 = 4 kali lipat menjadi 1.228.800 piksel.</p><p><strong>Latihan Mandiri:</strong> Sebuah sprite gim berukuran 32 x 32 piksel diperbesar dengan faktor skala k = 3. Hitung dimensi baru dan rasio pertambahan jumlah pikselnya! Kunci: 96 x 96 piksel; pertambahan jumlah piksel = 3^2 = 9 kali lipat (dari 1.024 menjadi 9.216 piksel).</p><h4>Batas Cakupan</h4><p>Fokus pada dimensi piksel dan pertumbuhan kuadratik piksel pada gambar digital.</p><h4>Keterkaitan</h4><p>Dari: Bab 14 tentang fotografi; ke: Subbab 15B tentang memperbesar ikon. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira memperbesar resolusi gambar 2 kali hanya menggandakan jumlah pikselnya menjadi 2 kali lipat (padahal 4 kali lipat).</p>
+</details>
+<details>
+<summary><h3>B. Memperbesar ikon antarmuka</h3></summary>
+<p><strong>Catatan:</strong> penskalaan ikon UI kelipatan bulat (1x, 2x, 3x, 4x) agar tepi piksel tetap tajam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan ukuran aset ikon multi-kerapatan layar (mdpi, hdpi, xhdpi, xxhdpi) dengan faktor skala bulat atau pecahan baku.</p><h4>Poin bahasan</h4><ul><li>penskalaan ikon UI kelipatan bulat (1x, 2x, 3x, 4x) agar tepi piksel tetap tajam</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam desain antarmuka perangkat lunak, ikon dasar (1x, misal 24x24 px atau 48x48 px) diskalakan pada berbagai kerapatan layar: 1,5x, 2x, 3x, hingga 4x. Pemilihan faktor skala bulat pada pixel-art menjaga setiap 1 piksel asal terpetakan tepat ke blok k x k piksel tanpa pecah (blur).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan ukuran dasar ikon 1x (misal w_0 x h_0 px).</li><li>Kalikan kedua dimensi dengan faktor kerapatan layar (1,5x, 2x, 3x, atau 4x).</li><li>Pastikan hasil piksel berupa bilangan bulat agar tidak terjadi pecahan sub-piksel.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ikon aplikasi berukuran dasar 1x sebesar 48 x 48 piksel disiapkan untuk layar 2x (96 x 96 piksel), 3x (144 x 144 piksel), dan 4x (192 x 192 piksel). Jika disiapkan untuk faktor 1,5x, ukurannya 72 x 72 piksel.</p><p><strong>Latihan Mandiri:</strong> Jika sebuah ikon toolbar berukuran dasar 1x adalah 24 x 24 piksel, tentukan ukurannya pada skala 1,5x, 2x, dan 3x! Kunci: 1,5x = 36x36 px; 2x = 48x48 px; 3x = 72x72 px.</p><h4>Batas Cakupan</h4><p>Khusus perhitungan ukuran aset ikon UI dan pixel-art.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15A tentang piksel dan perbandingan; ke: Subbab 15C tentang menjaga proporsi pada tata letak. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memakai ukuran dasar berangka ganjil seperti 25x25 px lalu menskalakan dengan 1,5x sehingga menghasilkan 37,5 px yang terpotong/kabur di layar.</p>
+</details>
+<details>
+<summary><h3>C. Menjaga proporsi tata letak digital</h3></summary>
+<p><strong>Catatan:</strong> perhitungan dimensi otomatis (aspect-ratio lock) saat hanya lebar atau tinggi kontainer yang ditentukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran pasangan sisi pada komponen antarmuka digital (video player, thumbnail) dengan mengunci rasio aspek.</p><h4>Poin bahasan</h4><ul><li>perhitungan dimensi otomatis (aspect-ratio lock) saat hanya lebar atau tinggi kontainer yang ditentukan</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada perancangan tata letak digital (seperti CSS aspect-ratio atau responsive container), jika lebar baru W_baru ditetapkan, tinggi harus dihitung otomatis sebagai H_baru = W_baru * (H_asal / W_asal) agar faktor skala kedua sumbu tetap sama k = W_baru / W_asal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan rasio aspek awal H_asal / W_asal.</li><li>Hitung faktor skala k = W_baru / W_asal.</li><li>Tentukan H_baru = k * H_asal dan bulatkan ke piksel terdekat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah video Full HD 1.920 x 1.080 piksel (rasio 16:9) ditampilkan pada jendela pemutar selebar 640 piksel. Faktor skalanya k = 640 / 1.920 = 1/3, sehingga tingginya wajib diatur menjadi (1/3) * 1.080 = 360 piksel.</p><p><strong>Latihan Mandiri:</strong> Sebuah thumbnail berukuran asli 1.200 x 800 piksel akan diperkecil ke dalam kartu antarmuka bertinggi tetap 200 piksel. Berapa lebar yang harus diatur agar gambar tidak gepeng? Kunci: k = 200 / 800 = 0,25 -> lebar = 0,25 * 1.200 = 300 piksel.</p><h4>Batas Cakupan</h4><p>Membahas penskalaan proporsional elemen antarmuka 2D tanpa masuk ke detail kode CSS/HTML.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15B tentang memperbesar ikon; ke: Subbab 15D tentang menilai artefak pembesaran. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengisi lebar dan tinggi tetap secara acak (misal 300x300 px untuk gambar 3:2) tanpa mengaktifkan kunci rasio aspek.</p>
+</details>
+<details>
+<summary><h3>D. Menilai hasil pembesaran dan artefak</h3></summary>
+<p><strong>Catatan:</strong> perbandingan metode nearest-neighbor (kotak-kotak) vs interpolasi (kabur) saat memperbesar gambar raster.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan efek visual antara penskalaan raster (pixelation/blur) dan penskalaan koordinat matematis murni.</p><h4>Poin bahasan</h4><ul><li>perbandingan metode nearest-neighbor (kotak-kotak) vs interpolasi (kabur) saat memperbesar gambar raster</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Secara matematis, dilatasi selalu mempertahankan ketajaman garis. Namun pada gambar raster beresolusi terbatas, pembesaran k > 1 menampakkan kisi piksel kotak-kotak (pixelation pada nearest-neighbor) atau pinggiran kabur (blur pada interpolasi bilinear/bikubik) karena jumlah informasi piksel asli tidak bertambah.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa faktor skala pembesaran yang diterapkan pada gambar raster.</li><li>Bandingkan metode nearest-neighbor (menggandakan piksel menjadi blok k x k) dengan interpolasi halus.</li><li>Evaluasi apakah garis miring mengalami efek bergerigi (aliasing/staircase effect).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Memperbesar ikon 16 x 16 px menjadi 64 x 64 px (k = 4) dengan metode nearest-neighbor mengubah setiap 1 piksel menjadi blok 4 x 4 piksel yang tajam namun bergerigi pada garis diagonal. Metode bilinear menghaluskan tangga piksel tersebut dengan warna rata-rata, tetapi membuat tepi tampak kabur.</p><p><strong>Latihan Mandiri:</strong> Jika sebuah kotak hitam berukuran 2 x 2 piksel diperbesar dengan k = 3 memakai metode nearest-neighbor, berapa banyak piksel hitam pada hasil akhirnya? Kunci: menjadi kotak hitam 6 x 6 piksel = 36 piksel (dari semula 4 piksel).</p><h4>Batas Cakupan</h4><p>Fokus pada evaluasi efek diskritisasi kisi piksel akibat dilatasi raster.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15C tentang menjaga proporsi; ke: Subbab 15E tentang grafis vektor vs raster. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira metode interpolasi bikubik benar-benar menciptakan detail nyata baru pada gambar raster yang diperbesar ekstrem.</p>
+</details>
+<details>
+<summary><h3>E. Grafis vektor vs raster pada dilatasi</h3></summary>
+<p><strong>Catatan:</strong> keunggulan grafis vektor (SVG/kurva matematis) yang invarian terhadap faktor skala k berapapun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan perilaku penskalaan grafis vektor berbasis koordinat matematis terhadap grafis raster berbasis kisi piksel.</p><h4>Poin bahasan</h4><ul><li>keunggulan grafis vektor (SVG/kurva matematis) yang invarian terhadap faktor skala k berapapun</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Grafis vektor (seperti SVG) menyimpan bentuk sebagai persamaan titik sudut dan kurva (misal lingkaran berpusat (100,100) berjari-jari 40). Saat didilatasi dengan faktor skala k = 100 sekalipun, komputer cukup mengalikan koordinat vektor dengan k dan merender ulang pada resolusi layar sehingga tepinya tetap tajam sempurna tanpa pecah.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi apakah aset berupa vektor (persamaan matematis) atau raster (matriks piksel).</li><li>Pada vektor, terapkan dilatasi koordinat (k*x, k*y) lalu rasterisasi pada tahap akhir.</li><li>Pilih format vektor untuk logo dan ikon yang membutuhkan rentang skala lebar.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah logo lingkaran dan segitiga pada SVG berukuran tampilan 50 x 50 px diperbesar ke baliho selebar 5.000 x 5.000 px (k = 100). Ukuran file vektor tidak membesar 10.000 kali (cukup koordinatnya dikali 100) dan tepi segitiganya tetap lurus tanpa gerigi.</p><p><strong>Latihan Mandiri:</strong> Mengapa sebuah logo perusahaan berukuran 200 x 200 px sebaiknya disimpan dalam format vektor (SVG) dibanding PNG sebelum diperbesar k = 10 kali untuk spanduk? Kunci: pada PNG (raster), pembesaran k = 10 membuat 1 piksel membesar menjadi blok 10x10 sehingga pecah/kabur; pada SVG (vektor), koordinat dikalikan 10 secara eksak dan dirender tajam pada resolusi cetak penuh.</p><h4>Batas Cakupan</h4><p>Menutup Bab 15 tentang grafis digital; beralih ke model skala fisik maket pada Bab 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15D tentang artefak pembesaran; ke: Bab 16 tentang model skala maket. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira mengubah ekstensi file dari .png menjadi .svg otomatis mengubah gambar raster menjadi vektor yang tahan pecah.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Model skala maket</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui skala satu banding seratus; Menghitung ukuran maket; Contoh maket rumah; Memeriksa ketepatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model skala maket sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Skala satu banding seratus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala satu banding seratus secara tepat dalam rangkaian model skala maket. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala satu banding seratus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok skala satu banding seratus dalam model skala maket</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala satu banding seratus, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — skala satu banding seratus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model skala maket. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala satu banding seratus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala satu banding seratus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model skala maket yang memuat skala satu banding seratus: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada skala satu banding seratus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala satu banding seratus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala satu banding seratus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model skala maket. Ruang subbab berikutnya ("Menghitung ukuran maket") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala satu banding seratus meletakkan bekal bagi seluruh rangkaian model skala maket. Ke depan, hasilnya diteruskan ke "Menghitung ukuran maket", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung ukuran maket</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung ukuran maket secara tepat dalam rangkaian model skala maket. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung ukuran maket tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung ukuran maket dalam model skala maket</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung ukuran maket, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — menghitung ukuran maket — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model skala maket. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung ukuran maket.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung ukuran maket, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model skala maket yang memuat menghitung ukuran maket: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada menghitung ukuran maket baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung ukuran maket diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung ukuran maket, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model skala maket dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Skala satu banding seratus") dan subbab berikutnya ("Contoh maket rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Skala satu banding seratus" sebagai bekal masuk; tanpa bekal itu, menghitung ukuran maket kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh maket rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ukuran maket ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh maket rumah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh maket rumah secara tepat dalam rangkaian model skala maket. Pada akhir subbab, pembaca sanggup membedakan contoh maket rumah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model skala maket.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh maket rumah dalam model skala maket</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh maket rumah dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — contoh maket rumah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model skala maket, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh maket rumah bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh maket rumah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model skala maket diambil kasus yang memuat contoh maket rumah, lalu contoh maket rumah dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh maket rumah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh maket rumah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model skala maket. Ruang subbab sebelumnya ("Menghitung ukuran maket") dan subbab berikutnya ("Memeriksa ketepatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung ukuran maket" sebagai bekal masuk; tanpa bekal itu, contoh maket rumah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketepatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan model skala maket dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa ketepatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketepatan secara tepat dalam rangkaian model skala maket. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa ketepatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketepatan dalam model skala maket</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa ketepatan sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — memeriksa ketepatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model skala maket. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa ketepatan diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa ketepatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa ketepatan dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada memeriksa ketepatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa ketepatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa ketepatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model skala maket. Ruang subbab sebelumnya ("Contoh maket rumah") dan subbab berikutnya ("Latihan menghitung perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh maket rumah" sebagai bekal masuk; tanpa bekal itu, memeriksa ketepatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa ketepatan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menghitung perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung perbandingan secara tepat dalam rangkaian model skala maket. Pada akhir subbab, pembaca sanggup membedakan latihan menghitung perbandingan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model skala maket.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung perbandingan dalam model skala maket</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung perbandingan dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — latihan menghitung perbandingan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model skala maket. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung perbandingan bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menghitung perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model skala maket diambil kasus yang memuat latihan menghitung perbandingan, lalu latihan menghitung perbandingan dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model skala maket. Ruang subbab sebelumnya ("Memeriksa ketepatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketepatan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung perbandingan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model skala maket untuk dipakai pada bab berikutnya, "Kajian kasus maket rumah". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan model skala maket dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung perbandingan, kekeliruan khas pembaca adalah tertukar antara latihan menghitung perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas perancangan model skala tiga dimensi (maket arsitektur/lingkungan): penggunaan skala 1 : 100, konversi ukuran bangunan ke ukuran maket dalam cm/mm, contoh maket rumah, evaluasi ketepatan rasio luas-volume maket, serta perbandingan beberapa skala maket.</p>
+<details>
+<summary><h3>A. Skala satu banding seratus</h3></summary>
+<p><strong>Catatan:</strong> penggunaan skala standar arsitektur 1 : 100 (1 cm di maket = 1 meter di dunia nyata).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengonversi dengan cepat ukuran meter bangunan nyata menjadi ukuran sentimeter pada maket berskala 1 : 100 maupun skala arsitektur lazim lainnya (1 : 50, 1 : 200).</p><h4>Poin bahasan</h4><ul><li>penggunaan skala standar arsitektur 1 : 100 (1 cm di maket = 1 meter di dunia nyata)</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Skala 1 : 100 sangat populer dalam arsitektur karena 1 meter = 100 cm, sehingga 1 cm pada maket tepat mewakili 1 meter pada bangunan asli (k = 1/100). Pada skala 1 : 50, 2 cm di maket mewakili 1 meter asli; pada skala 1 : 200, 0,5 cm di maket mewakili 1 meter asli.</p><h4>Rumus &amp; prosedur</h4><ol><li>Nyatakan ukuran bangunan asli dalam meter.</li><li>Untuk skala 1 : 100, baca langsung angka meter sebagai sentimeter pada maket.</li><li>Untuk skala umum 1 : N, hitung U_maket(cm) = (U_asli(m) * 100) / N.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah ruang tamu berukuran asli 5 m x 4 m dengan tinggi plafon 3,2 m dibuat maket berskala 1 : 100. Ukuran pada maket langsung terbaca 5 cm x 4 cm dengan tinggi 3,2 cm (32 mm). Pada skala 1 : 50, ukurannya menjadi dua kalinya yakni 10 cm x 8 cm x 6,4 cm.</p><p><strong>Latihan Mandiri:</strong> Jika sebuah aula berukuran asli 24 m x 15 m x 6 m dibuat maket berskala 1 : 100 dan 1 : 200, tentukan ukuran maket untuk kedua skala tersebut dalam cm! Kunci: 1:100 -> 24 x 15 x 6 cm; 1:200 -> 12 x 7,5 x 3 cm.</p><h4>Batas Cakupan</h4><p>Khusus teknik konversi skala maket standar arsitektur (1:50, 1:100, 1:200).</p><h4>Keterkaitan</h4><p>Dari: Bab 15 tentang gambar digital; ke: Subbab 16B tentang menghitung ukuran maket. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira skala 1 : 100 membuat ukuran maket 100 kali lebih kecil dalam satuan yang berbeda tanpa menyamakan meter ke sentimeter.</p>
+</details>
+<details>
+<summary><h3>B. Menghitung ukuran maket</h3></summary>
+<p><strong>Catatan:</strong> konversi ukuran detail kecil (pintu, jendela, ketebalan dinding) ke milimeter pada maket.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran komponen detail arsitektural dalam satuan milimeter serta mengidentifikasi detail mana yang terlalu kecil untuk dibuat di skala tertentu.</p><h4>Poin bahasan</h4><ul><li>konversi ukuran detail kecil (pintu, jendela, ketebalan dinding) ke milimeter pada maket</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk komponen kecil (lebar pintu 90 cm, tebal dinding 15 cm, tinggi anak tangga 18 cm), konversi skala 1 : N sering menghasilkan nilai di bawah 1 cm sehingga lebih praktis dinyatakan dalam milimeter: U_maket(mm) = (U_asli(cm) * 10) / N.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ubah ukuran komponen asli ke sentimeter atau milimeter.</li><li>Bagi dengan penyebut skala N.</li><li>Periksa batas ketebalan bahan maket (misal papan busa/karton 1-2 mm) untuk menghindari detail yang lebih tipis dari bahannya.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada skala 1 : 100, pintu selebar 90 cm dan tinggi 210 cm berukuran (90*10)/100 = 9 mm x 21 mm pada maket. Dinding setebal 15 cm berukuran 1,5 mm pada maket (cocok memakai karton tebal 1,5 mm).</p><p><strong>Latihan Mandiri:</strong> Sebuah jendela asli berukuran lebar 120 cm dan tinggi 150 cm dibuat pada maket berskala 1 : 50. Tentukan ukuran jendela di maket dalam cm dan mm! Kunci: lebar = 120/50 = 2,4 cm (24 mm); tinggi = 150/50 = 3,0 cm (30 mm).</p><h4>Batas Cakupan</h4><p>Terbatas pada konversi detail komponen maket ke satuan mm/cm.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16A tentang skala 1:100; ke: Subbab 16C tentang contoh maket rumah. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggambar ukuran pintu 0,9 cm sebagai 9 cm karena salah menggeser koma desimal saat konversi cm ke mm.</p>
+</details>
+<details>
+<summary><h3>C. Contoh maket rumah</h3></summary>
+<p><strong>Catatan:</strong> pemetaan seluruh komponen maket rumah (lantai, dinding, atap pelana/limas) berskala seragam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung dimensi seluruh bagian rumah (lantai, ketinggian dinding, tinggi bubungan, panjang kaso miring atap) pada skala maket yang dipilih.</p><h4>Poin bahasan</h4><ul><li>pemetaan seluruh komponen maket rumah (lantai, dinding, atap pelana/limas) berskala seragam</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Seluruh dimensi linier pada maket rumah harus mengikuti faktor skala yang sama, termasuk komponen miring (seperti panjang sisi miring atap dan diagonal ruang). Dengan kesebangunan, panjang miring pada maket = panjang miring asli / N.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung ukuran tapak lantai dan tinggi dinding pada skala 1 : N.</li><li>Hitung tinggi puncak atap pada skala 1 : N.</li><li>Gunakan Teorema Pythagoras pada ukuran maket untuk mencari tinggi/panjang lembaran atap.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rumah bertapak 8 m x 6 m, tinggi dinding 3 m, dan atap pelana simetris dengan puncak bubungan 4 m di atas plafon dibuat maket skala 1 : 50. Ukuran maket: tapak 16 cm x 12 cm, dinding tinggi 6 cm, tinggi atap 8 cm. Karena setengah lebar maket = 6 cm, panjang miring atap pada maket = sqrt(6^2 + 8^2) = 10 cm (mewakili 5 m asli).</p><p><strong>Latihan Mandiri:</strong> Sebuah rumah tapak 10 m x 8 m memiliki atap limas persegi panjang dengan tinggi puncak atap 3 m di atas dinding setinggi 3 m. Pada skala maket 1 : 100, hitung ukuran tapak, tinggi dinding, tinggi atap, dan tinggi total maket! Kunci: tapak 10 cm x 8 cm, tinggi dinding 3 cm, tinggi atap 3 cm, tinggi total 6 cm.</p><h4>Batas Cakupan</h4><p>Studi kasus terintegrasi maket rumah sederhana.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16B tentang menghitung ukuran maket; ke: Subbab 16D tentang memeriksa ketepatan luas dan volume maket. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengukur tinggi miring atap pada maket sama dengan tinggi vertikal atap, bukan sisi miring segitiga siku-siku.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa ketepatan luas dan volume maket</h3></summary>
+<p><strong>Catatan:</strong> audit proporsionalitas luas lantai (1 : N^2) dan kapasitas ruang (1 : N^3) pada maket.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan hukum kuadrat dan kubik skala maket untuk memverifikasi kebutuhan luas bahan papan alas dan kapasitas ruang maket.</p><h4>Poin bahasan</h4><ul><li>audit proporsionalitas luas lantai (1 : N^2) dan kapasitas ruang (1 : N^3) pada maket</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika maket dibuat dengan skala 1 : N, maka luas lantai/dinding pada maket adalah 1 / N^2 kali luas bangunan asli, dan volume udara dalam maket adalah 1 / N^3 kali volume bangunan asli. Untuk maket 1 : 100, 1 cm^2 di maket = 1 m^2 di lapangan, dan 1 cm^3 di maket = 1 m^3 di lapangan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas lantai asli (m^2) dan bandingkan dengan luas lantai maket (cm^2).</li><li>Untuk skala 1 : N, verifikasi rasio L_asli / L_maket = N^2.</li><li>Untuk volume, verifikasi rasio V_asli / V_maket = N^3.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lahan rumah seluas 120 m^2 (= 1.200.000 cm^2) pada maket berskala 1 : 100 memiliki luas tepat 1.200.000 / 100^2 = 120 cm^2 (misal 12 cm x 10 cm). Jika tangki air rumah berkapasitas 2 m^3 (= 2.000.000 cm^3), pada maket 1 : 100 volumenya = 2.000.000 / 100^3 = 2 cm^3.</p><p><strong>Latihan Mandiri:</strong> Sebuah kolam renang pada maket berskala 1 : 50 berluas permukaan air 24 cm^2 dan bervolume 48 cm^3. Hitung luas permukaan air (m^2) dan volume air (m^3) kolam renang aslinya! Kunci: L_asli = 24 * 50^2 = 60.000 cm^2 = 6 m^2; V_asli = 48 * 50^3 = 6.000.000 cm^3 = 6 m^3.</p><h4>Batas Cakupan</h4><p>Fokus pada verifikasi skala luas dan volume pada maket 3D.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16C tentang maket rumah; ke: Subbab 16E tentang perbandingan berbagai skala maket. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengira luas maket pada skala 1 : 50 adalah dua kali luas maket pada skala 1 : 100 (padahal (100/50)^2 = 4 kali lebih luas).</p>
+</details>
+<details>
+<summary><h3>E. Perbandingan skala antar-maket</h3></summary>
+<p><strong>Catatan:</strong> konversi ukuran dan luas bahan antara dua maket yang dibuat pada skala berbeda (misal 1:100 ke 1:50).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung faktor pengali ukuran dan luas bahan jika suatu desain maket diubah skalanya dari 1 : N_1 menjadi 1 : N_2.</p><h4>Poin bahasan</h4><ul><li>konversi ukuran dan luas bahan antara dua maket yang dibuat pada skala berbeda (misal 1:100 ke 1:50)</li><li>Konversi skala linier k ke rasio luas k^2 dan rasio volume k^3 serta konversi satuan.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika maket berskala 1 : N_1 dibuat ulang menjadi skala 1 : N_2, faktor skala transformasi antar-kedua maket adalah k = N_1 / N_2. Jika N_2 < N_1 (misal dari 1:100 ke 1:50), maket baru membesar k = 100/50 = 2 kali panjangnya dan 2^2 = 4 kali kebutuhan luas bahannya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung faktor skala antar-maket: k = N_lama / N_baru.</li><li>Kalikan seluruh panjang komponen maket lama dengan k.</li><li>Kalikan kebutuhan luas papan/karton maket lama dengan k^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Maket gedung sekolah berskala 1 : 200 memiliki tinggi 8 cm dan membutuhkan karton seluas 300 cm^2. Jika dibuat ulang dengan skala lebih detail 1 : 50, faktor pembesarannya k = 200 / 50 = 4. Tinggi maket baru = 4 * 8 = 32 cm, dan kebutuhan kartonnya = 4^2 * 300 = 4.800 cm^2.</p><p><strong>Latihan Mandiri:</strong> Maket jembatan berskala 1 : 100 memiliki panjang bentang 45 cm. Berapa panjang bentangnya jika dibuat ulang dengan skala 1 : 150? Kunci: k = 100/150 = 2/3 -> panjang baru = (2/3) * 45 = 30 cm.</p><h4>Batas Cakupan</h4><p>Menutup Bab 16 tentang teori maket skala; kajian kasus maket rumah utuh dibahas pada Bab 17.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16D tentang ketepatan luas-volume; ke: Bab 17 tentang kajian kasus maket rumah. Sumber: Euclid Book VI Prop. 19-20; OpenStax (2023), Similar Triangles & Scaling; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menulis faktor perubahan skala dari 1:200 ke 1:50 sebagai 50/200 = 0,25 (terbalik antara mengecilkan angka skala dan membesarkan ukuran fisik maket).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Kajian kasus maket rumah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui mengukur rumah asli; Memilih skala; Menghitung ukuran bagian; Memeriksa hasil maket. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus maket rumah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengukur rumah asli</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur rumah asli secara tepat dalam rangkaian kajian kasus maket rumah. Pada akhir subbab, pembaca sanggup membedakan mengukur rumah asli dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus maket rumah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur rumah asli dalam kajian kasus maket rumah</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengukur rumah asli dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — mengukur rumah asli — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus maket rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur rumah asli bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengukur rumah asli dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus maket rumah diambil kasus yang memuat mengukur rumah asli, lalu mengukur rumah asli dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengukur rumah asli dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengukur rumah asli harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus maket rumah. Ruang subbab berikutnya ("Memilih skala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengukur rumah asli meletakkan bekal bagi seluruh rangkaian kajian kasus maket rumah. Ke depan, hasilnya diteruskan ke "Memilih skala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kajian kasus maket rumah dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengukur rumah asli, kekeliruan khas pembaca adalah tertukar antara mengukur rumah asli dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilih skala</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih skala secara tepat dalam rangkaian kajian kasus maket rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih skala tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih skala dalam kajian kasus maket rumah</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih skala dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — memilih skala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus maket rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih skala bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih skala dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus maket rumah diambil kasus yang memuat memilih skala, lalu memilih skala dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih skala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih skala harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus maket rumah. Ruang subbab sebelumnya ("Mengukur rumah asli") dan subbab berikutnya ("Menghitung ukuran bagian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur rumah asli" sebagai bekal masuk; tanpa bekal itu, memilih skala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung ukuran bagian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kajian kasus maket rumah dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung ukuran bagian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung ukuran bagian secara tepat dalam rangkaian kajian kasus maket rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung ukuran bagian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung ukuran bagian dalam kajian kasus maket rumah</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung ukuran bagian, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (menghitung ukuran bagian) diurai lebih dulu, sebab kekeliruan pada kajian kasus maket rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung ukuran bagian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung ukuran bagian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus maket rumah yang memuat menghitung ukuran bagian: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada menghitung ukuran bagian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung ukuran bagian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung ukuran bagian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus maket rumah. Ruang subbab sebelumnya ("Memilih skala") dan subbab berikutnya ("Memeriksa hasil maket") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih skala" sebagai bekal masuk; tanpa bekal itu, menghitung ukuran bagian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil maket", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ukuran bagian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil maket</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil maket secara tepat dalam rangkaian kajian kasus maket rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil maket dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil maket dalam kajian kasus maket rumah</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil maket, dibaca persis dalam pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil maket — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus maket rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil maket.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil maket, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus maket rumah yang memuat memeriksa hasil maket: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada memeriksa hasil maket baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil maket diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil maket, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus maket rumah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung ukuran bagian") dan subbab berikutnya ("Memeriksa hasil dengan penggaris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung ukuran bagian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil maket kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan penggaris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil maket ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan penggaris secara tepat dalam rangkaian kajian kasus maket rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil dengan penggaris tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dengan penggaris dalam kajian kasus maket rumah</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil dengan penggaris sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (memeriksa hasil dengan penggaris) diurai lebih dulu, sebab kekeliruan pada kajian kasus maket rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil dengan penggaris diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil dengan penggaris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dengan penggaris dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada memeriksa hasil dengan penggaris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil dengan penggaris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dengan penggaris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus maket rumah. Ruang subbab sebelumnya ("Memeriksa hasil maket") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil maket" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan penggaris kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kajian kasus maket rumah untuk dipakai pada bab berikutnya, "Proyek mini skala peta kelas". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil dengan penggaris sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memandu langkah demi langkah kajian kasus pembuatan maket rumah nyata: pengukuran denah rumah asli, pemilihan skala optimal meja kerja, perhitungan seluruh ukuran komponen, evaluasi hasil maket terhadap denah, serta analisis selisih skala antar-ruangan.</p>
+<details>
+<summary><h3>A. Mengukur rumah asli</h3></summary>
+<p><strong>Catatan:</strong> pengumpulan data dimensi ruang rumah (luas lahan, ukuran kamar, tinggi plafon, bukaan) secara terstruktur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mencatat tabel ukuran ruang-ruang utama rumah asli dalam meter beserta verifikasi penjumlahan lebar ruangan terhadap lebar total bangunan.</p><h4>Poin bahasan</h4><ul><li>pengumpulan data dimensi ruang rumah (luas lahan, ukuran kamar, tinggi plafon, bukaan) secara terstruktur</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Sebelum menskalakan, seluruh dimensi denah rumah harus konsisten secara aditif: jumlah lebar kamar dan koridor pada satu sumbu harus tepat sama dengan panjang total sisi luar bangunan. Satuan dicatat seragam dalam meter hingga dua angka desimal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur panjang dan lebar total bangunan serta masing-masing ruangan.</li><li>Verifikasi bahwa jumlah lebar ruangan sejajar sama dengan lebar total bangunan.</li><li>Catat tinggi dinding, tinggi kusen pintu/jendela, dan tinggi puncak atap.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Sebuah rumah tipe 45 memiliki panjang 9,0 m dan lebar 5,0 m (luas 45 m^2). Sisi panjang 9,0 m terbagi atas teras 1,5 m, ruang tamu 3,5 m, dan dua kamar tidur masing-masing 2,0 m (jumlah 1,5 + 3,5 + 2,0 + 2,0 = 9,0 m, konsisten). Tinggi dinding 3,0 m.</p><p><strong>Latihan Mandiri:</strong> Suatu denah rumah selebar 6,0 m memiliki kamar tidur 3,0 m, kamar mandi 1,5 m, dan lorong sisa. Berapa lebar lorong tersebut agar jumlah lebar ruangan konsisten? Kunci: 6,0 - (3,0 + 1,5) = 1,5 m.</p><h4>Batas Cakupan</h4><p>Khusus penyusunan data ukuran awal rumah tinggal sederhana untuk studi maket.</p><h4>Keterkaitan</h4><p>Dari: Bab 16 tentang model skala maket; ke: Subbab 17B tentang memilih skala maket rumah. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengukur ukuran dalam ruangan tanpa memperhitungkan konsistensi jumlah lebarnya terhadap lebar total luar bangunan.</p>
+</details>
+<details>
+<summary><h3>B. Memilih skala</h3></summary>
+<p><strong>Catatan:</strong> kriteria pemilihan skala optimal agar maket muat pada alas kerja (misal papan 30x40 cm) dan tetap detail.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan skala bulat standar (1:25, 1:50, 1:75, 1:100) yang memaksimalkan ukuran maket di atas papan alas kerja yang tersedia.</p><h4>Poin bahasan</h4><ul><li>kriteria pemilihan skala optimal agar maket muat pada alas kerja (misal papan 30x40 cm) dan tetap detail</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Skala optimal dipilih dengan membagi dimensi bangunan asli (dalam cm) oleh dimensi maksimum papan alas (dikurangi margin keliling). Hasil pembulatan ke atas menuju penyebut skala standar terdekat (misal 25, 50, 100) memastikan seluruh maket muat rapi dengan ruang margin.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur ukuran papan alas tersedia (misal 40 cm x 30 cm, sisakan margin 3 cm tiap sisi -> area efektif 34 x 24 cm).</li><li>Hitung batas minimum penyebut skala: N_min = max(P_asli_cm / P_alas_efektif, L_asli_cm / L_alas_efektif).</li><li>Pilih penyebut skala standar bulat >= N_min.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rumah berukuran 9,0 m x 6,0 m (900 cm x 600 cm) akan dibuat maket di atas papan alas efektif 24 cm x 18 cm. Dihitung N_min = max(900/24, 600/18) = max(37,5; 33,3) = 37,5. Skala standar terdekat >= 37,5 adalah 1 : 50, yang menghasilkan ukuran maket 18 cm x 12 cm (muat rapi di papan).</p><p><strong>Latihan Mandiri:</strong> Sebuah rumah berukuran 12 m x 8 m akan diletakkan pada alas kerja efektif berukuran 30 cm x 20 cm. Tentukan skala bulat standar yang tepat antara 1:25, 1:50, dan 1:100! Kunci: N_min = max(1200/30, 800/20) = 40; pilihan standar >= 40 adalah 1 : 50 (menghasilkan 24 cm x 16 cm).</p><h4>Batas Cakupan</h4><p>Fokus pada algoritma pemilihan skala terhadap kendala ukuran papan alas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17A tentang mengukur rumah asli; ke: Subbab 17C tentang menghitung ukuran bagian. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memilih penyebut skala lebih kecil dari N_min (misal 1:25 saat N_min = 40) sehingga maket meluber keluar dari papan alas.</p>
+</details>
+<details>
+<summary><h3>C. Menghitung ukuran bagian</h3></summary>
+<p><strong>Catatan:</strong> penyusunan daftar potong (cutting list) komponen dinding, sekat, atap, dan bukaan pada skala terpilih.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengonversi seluruh elemen denah dan elevasi rumah menjadi daftar ukuran potong komponen maket dalam sentimeter.</p><h4>Poin bahasan</h4><ul><li>penyusunan daftar potong (cutting list) komponen dinding, sekat, atap, dan bukaan pada skala terpilih</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap bagian pada daftar potong harus dicek jumlahnya agar tidak terlewat: dinding luar, sekat dalam, alas lantai, dan bidang atap. Untuk memotong jendela dan pintu pada dinding, hitung jarak posisi tepinya dari sudut dinding dalam skala maket.</p><h4>Rumus &amp; prosedur</h4><ol><li>Buat tabel konversi seluruh ruangan, dinding, dan bukaan menggunakan pembagi N.</li><li>Periksa ulang penjumlahan panjang sekat terhadap panjang dinding luar pada skala maket.</li><li>Cantumkan luas potongan jendela yang dilubangi untuk evaluasi material.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada rumah 9 m x 6 m berskala 1 : 50 (18 cm x 12 cm), dinding setinggi 3 m menjadi 6 cm. Jendela depan selebar 1,5 m x tinggi 1,2 m berjarak 1,0 m dari sudut kiri dan 0,9 m dari lantai dikonversi menjadi lubang 3,0 cm x 2,4 cm berjarak 2,0 cm dari tepi kiri dan 1,8 cm dari dasar dinding.</p><p><strong>Latihan Mandiri:</strong> Pada skala 1 : 50, sebuah dinding sepanjang 6 m dan tinggi 3 m memiliki pintu selebar 1 m dan tinggi 2,1 m. Berapa ukuran dinding di maket dan luas sisa dinding setelah dilubangi pintu tersebut? Kunci: dinding 12 cm x 6 cm (72 cm^2); lubang pintu 2 cm x 4,2 cm (8,4 cm^2); sisa dinding = 63,6 cm^2.</p><h4>Batas Cakupan</h4><p>Membahas penyusunan daftar potong komponen maket rumah.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17B tentang memilih skala; ke: Subbab 17D tentang memeriksa hasil maket. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memotong ukuran jendela di luar dinding tanpa mengurangkan posisinya dari tinggi dinding total.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil maket</h3></summary>
+<p><strong>Catatan:</strong> verifikasi kesebangunan antar-komponen maket jadi terhadap denah rumah asli (uji rasio silang).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji ketepatan perakitan maket dengan mengukur panjang diagonal lantai dan memeriksa kesamaan proporsi ruangan terhadap denah asli.</p><h4>Poin bahasan</h4><ul><li>verifikasi kesebangunan antar-komponen maket jadi terhadap denah rumah asli (uji rasio silang)</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Selain mengukur panjang dan lebar, pemeriksaan diagonal lantai persegi panjang (d_maket = sqrt(p_maket^2 + l_maket^2)) memastikan keempat sudut rumah maket benar-benar siku-siku 90 derajat (tidak miring menjadi jajar genjang).</p><h4>Rumus &amp; prosedur</h4><ol><li>Ukur panjang, lebar, dan kedua diagonal lantai maket setelah dirakit.</li><li>Pastikan diagonal 1 dan diagonal 2 sama panjang serta cocok dengan hasil Pythagoras.</li><li>Hitung rasio skala aktual pada tiap ruangan: N_aktual = U_asli_cm / U_maket_cm.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Lantai maket target berukuran 18,0 cm x 12,0 cm memiliki diagonal teoritis sqrt(18^2 + 12^2) = sqrt(468) = 21,63 cm. Jika pengukuran kedua diagonal menghasilkan 21,6 cm dan 21,7 cm (selisih <= 1 mm), maka lantai terakit siku-siku dengan baik.</p><p><strong>Latihan Mandiri:</strong> Sebuah maket ruang keluarga target berukuran 10 cm x 8 cm setelah dirakit memiliki dua diagonal masing-masing 12,5 cm dan 13,2 cm. Apa arti perbedaan panjang diagonal tersebut? Kunci: sudut lantai tidak siku-siku (terdistorsi menjadi jajar genjang), padahal diagonal persegi panjang 10x8 seharusnya sama yaitu sqrt(164) = 12,81 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada uji kesikuan dan ketepatan skala maket hasil rakitan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17C tentang daftar potong; ke: Subbab 17E tentang evaluasi kesalahan skala dan perbaikannya. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Hanya mengukur sisi panjang dan lebar maket tanpa mengukur diagonalnya sehingga kemiringan sudut tidak terdeteksi.</p>
+</details>
+<details>
+<summary><h3>E. Evaluasi kesalahan skala dan perbaikannya</h3></summary>
+<p><strong>Catatan:</strong> analisis sumber galat skala pada maket (ketebalan dinding, potongan miring) dan perhitungannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi penyebab selisih ukuran antara bagian dalam dan luar maket serta menghitung koreksi potong agar dimensi akhir tepat.</p><h4>Poin bahasan</h4><ul><li>analisis sumber galat skala pada maket (ketebalan dinding, potongan miring) dan perhitungannya</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada perakitan dinding berketebalan t_d (misal foamboard 3 mm), menempelkan dinding secara langsung dari ujung luar akan mengurangi ruang dalam sebesar 2*t_d, atau sebaliknya menambah lebar luar sebesar 2*t_d. Koreksi potong memotong dua dinding berhadapan lebih pendek sebesar 2*t_d.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan apakah ukuran acuan maket adalah dimensi luar atau dimensi dalam.</li><li>Kurangkan 2 * t_d dari panjang sepasang dinding yang terjepit di antara dua dinding lainnya.</li><li>Hitung galat persentase sisa setelah koreksi dilakukan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Maket kamar ukuran luar target 10,0 cm x 8,0 cm dibuat dari papan tebal t_d = 0,3 cm. Jika dinding panjang 10,0 cm dipasang di luar, maka dua dinding lebar yang terjepit di antaranya harus dipotong sepanjang 8,0 - 2*(0,3) = 7,4 cm agar ukuran luar tetap tepat 10,0 cm x 8,0 cm.</p><p><strong>Latihan Mandiri:</strong> Untuk membuat kotak maket ukuran luar 12 cm x 12 cm dengan papan karton tebal 0,2 cm yang dipasang bersilangan simetris (dinding depan-belakang menumpu di luar dinding kiri-kanan), berapa panjang potong dinding kiri dan kanan? Kunci: 12 - 2*(0,2) = 11,6 cm.</p><h4>Batas Cakupan</h4><p>Menutup kajian kasus maket rumah; dilanjutkan dengan proyek mini peta ruang kelas pada Bab 18.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17D tentang memeriksa hasil maket; ke: Bab 18 tentang proyek mini skala peta kelas. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memotong keempat dinding sama persis dengan ukuran luar lalu menempelkannya berimpit di sudut sehingga ukuran luar bertambah 2*t_d.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Proyek mini skala peta kelas</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini memandu proyek mini pembuatan denah ruang kelas berskala: pengukuran langsung ruang kelas dan perabotan, pemilihan skala kecil untuk kertas A4/A3, penggambaran denah presisi beserta legenda skala, verifikasi pengukuran jarak di denah, serta penyusunan laporan kesebangunan.</p>
+<details>
+<summary><h3>A. Mengukur ruang kelas</h3></summary>
+<p><strong>Catatan:</strong> pengukuran lapangan dimensi ruang kelas, posisi pintu/jendela, dan ukuran meja-kursi siswa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merencanakan dan mencatat pengukuran ruang kelas lengkap dengan jarak posisi perabotan terhadap dua dinding acuan (koordinat lokal).</p><h4>Poin bahasan</h4><ul><li>pengukuran lapangan dimensi ruang kelas, posisi pintu/jendela, dan ukuran meja-kursi siswa</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Pengukuran denah kelas memerlukan ukuran batas ruangan (panjang P, lebar L), posisi bukaan (jarak dari sudut dinding ke tepi pintu/jendela), serta ukuran rata-rata perabot (meja, kursi, papan tulis, lemari) dan jarak lorong antar-baris.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan satu pojok kelas sebagai titik asal koordinat (0, 0).</li><li>Ukur panjang dan lebar ruangan, lebar pintu, serta jaraknya dari titik asal.</li><li>Ukur ukuran meja siswa (misal 60 cm x 50 cm), meja guru, dan jarak antar-baris meja.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ruang kelas terukur memiliki panjang 8,0 m dan lebar 7,0 m. Di dinding depan terdapat papan tulis selebar 2,4 m di tengah dinding, dan di dinding kiri terdapat pintu selebar 0,9 m berjarak 0,5 m dari sudut depan. Meja siswa berukuran 0,6 m x 0,5 m tersusun dalam 4 kolom x 5 baris.</p><p><strong>Latihan Mandiri:</strong> Jika lebar ruang kelas 7,0 m memuat 4 kolom meja masing-masing lebar 0,6 m, dan jarak dari dinding kiri ke kolom 1 sama dengan jarak dari kolom 4 ke dinding kanan yaitu 0,8 m, berapa lebar rata-rata tiap lorong di antara ke-4 kolom meja tersebut? Kunci: sisa untuk 3 lorong = 7,0 - 4*(0,6) - 2*(0,8) = 7,0 - 2,4 - 1,6 = 3,0 m -> tiap lorong = 3,0 / 3 = 1,0 m.</p><h4>Batas Cakupan</h4><p>Khusus pengukuran denah 2D ruang kelas beserta tata letak perabotannya.</p><h4>Keterkaitan</h4><p>Dari: Bab 17 tentang kajian kasus maket rumah; ke: Subbab 18B tentang memilih skala kecil untuk kertas gambar. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengukur ukuran meja saja tanpa mencatat jarak antar-baris dan jarak ke dinding sehingga penempatan di denah menjadi menebak-nebak.</p>
+</details>
+<details>
+<summary><h3>B. Memilih skala kecil</h3></summary>
+<p><strong>Catatan:</strong> pemilihan skala peta kelas (misal 1 : 40 atau 1 : 50) agar pas di kertas gambar A4 (21 x 29,7 cm).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung skala yang sesuai untuk kertas gambar A4 atau A3 serta membandingkan keterbacaan ukuran simbol meja pada skala tersebut.</p><h4>Poin bahasan</h4><ul><li>pemilihan skala peta kelas (misal 1 : 40 atau 1 : 50) agar pas di kertas gambar A4 (21 x 29,7 cm)</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Kertas A4 berukuran 29,7 cm x 21,0 cm (dengan margin 2 cm tiap sisi, area gambar efektif 25,7 cm x 17,0 cm). Untuk kelas 800 cm x 700 cm, batas skala adalah max(800/25,7; 700/17,0) = max(31,1; 41,2) = 41,2, sehingga skala bulat 1 : 50 sangat ideal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan area gambar efektif kertas (setelah dikurangi margin dan kolom judul/legenda).</li><li>Hitung penyebut skala minimum N_min = max(P_kelas_cm / P_kertas, L_kelas_cm / L_kertas).</li><li>Pilih skala standar >= N_min (1 : 50 untuk A4, atau 1 : 25 untuk A3).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dengan skala 1 : 50 pada kertas A4, kelas 8 m x 7 m tergambar seluas 16,0 cm x 14,0 cm (pas di area efektif 25,7 x 17,0 cm, menyisakan ruang untuk legenda di kanan). Meja siswa 60 cm x 50 cm tergambar sebesar 1,2 cm x 1,0 cm (cukup jelas digambar dengan penggaris milimeter).</p><p><strong>Latihan Mandiri:</strong> Jika denah kelas 9 m x 7,5 m digambar pada kertas A3 (area gambar efektif 36 cm x 25 cm), tentukan skala optimal antara 1 : 20, 1 : 25, dan 1 : 50! Kunci: N_min = max(900/36, 750/25) = max(25, 30) = 30 -> pilih skala 1 : 50 (menghasilkan 18 cm x 15 cm; pada 1:25 lebarnya 30 cm > 25 cm).</p><h4>Batas Cakupan</h4><p>Terbatas pada pemilihan skala kertas gambar standar A4/A3 untuk denah kelas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18A tentang mengukur ruang kelas; ke: Subbab 18C tentang menggambar denah presisi. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memakai skala terlalu kecil (misal 1 : 200) pada A4 sehingga seluruh gambar kelas hanya berukuran 4 cm x 3,5 cm dan meja siswa sulit digambar.</p>
+</details>
+<details>
+<summary><h3>C. Menggambar denah</h3></summary>
+<p><strong>Catatan:</strong> teknik menggambar denah 2D dengan simbol bukaan pintu, skala batang (scale bar), dan orientasi arah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar denah ruang kelas lengkap dengan garis dinding, busur ayunan pintu, tata letak meja berskala, serta skala batang grafis.</p><h4>Poin bahasan</h4><ul><li>teknik menggambar denah 2D dengan simbol bukaan pintu, skala batang (scale bar), dan orientasi arah</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Denah teknis dilengkapi simbol arsitektur sederhana: dinding dengan garis ganda tipis, pintu dengan garis daun pintu dan busur seperempat lingkaran arah bukaan, serta skala batang (graphic scale bar) agar pembacaan jarak tetap valid meski denah difotokopi.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar persegi panjang batas ruang kelas dengan sudut siku-siku menggunakan penggaris segitiga.</li><li>Plot posisi pintu (lengkap dengan busur bukaannya), jendela, dan papan tulis.</li><li>Gambar kisi koordinat posisi meja siswa serta cantumkan skala numerik (1:50) dan skala batang (0 - 1 - 2 m).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada denah skala 1 : 50, skala batang sepanjang 4 cm diberi tanda 0 m, 1 m (pada 2 cm), dan 2 m (pada 4 cm). Pintu selebar 90 cm digambar dengan garis daun pintu sepanjang 1,8 cm dan busur seperempat lingkaran berjari-jari 1,8 cm.</p><p><strong>Latihan Mandiri:</strong> Jika pada denah berskala 1 : 50 panjang sebuah skala batang digambar 6 cm, berapa meter jarak nyata yang diwakili oleh keseluruhan skala batang tersebut? Kunci: 6 * 50 = 300 cm = 3 meter.</p><h4>Batas Cakupan</h4><p>Fokus pada kaidah penggambaran denah 2D manual yang akurat dan informatif.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18B tentang memilih skala kecil; ke: Subbab 18D tentang memeriksa hasil ukur pada denah. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mencantumkan skala numerik saja tanpa skala batang sehingga saat gambar dicetak ulang tidak sesuai ukuran asli, skalanya menjadi salah.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil ukur denah</h3></summary>
+<p><strong>Catatan:</strong> audit akurasi gambar denah dengan membandingkan jarak silang antar-perabot di denah vs di kelas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji keakuratan denah yang telah digambar menggunakan pengukuran jarak diagonal kelas dan jarak antar-objek di denah.</p><h4>Poin bahasan</h4><ul><li>audit akurasi gambar denah dengan membandingkan jarak silang antar-perabot di denah vs di kelas</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk memvalidasi denah, ukur jarak miring (diagonal) di kelas nyata atau jarak lurus dari meja guru ke meja siswa terjauh, lalu bandingkan dengan hasil ukur penggaris pada denah dikalikan N. Kesesuaian di bawah galat 2% membuktikan denah sebangun akurat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih minimal dua jarak silang (diagonal ruangan dan jarak meja guru ke pojok belakang).</li><li>Ukur panjang jarak tersebut di denah dalam cm, lalu kalikan dengan N.</li><li>Bandingkan dengan nilai hitung Pythagoras atau pengukuran langsung di kelas.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Kelas 8,0 m x 7,0 m memiliki diagonal teoritis sqrt(8^2 + 7^2) = sqrt(113) = 10,63 m. Pada denah skala 1 : 50, panjang diagonal terukur penggaris adalah 21,2 cm, yang mewakili 21,2 * 50 = 1.060 cm = 10,60 m (selisih hanya 0,03 m atau galat 0,28%).</p><p><strong>Latihan Mandiri:</strong> Pada denah skala 1 : 50, jarak lurus dari sudut papan tulis ke meja siswa paling belakang terukur 14,4 cm. Hitung jarak sebenarnya di kelas dan bandingkan jika pengukuran langsung di kelas adalah 7,25 m! Kunci: jarak versi denah = 14,4 * 50 = 720 cm = 7,20 m; selisih 0,05 m (galat = 0,05/7,25 = 0,69%).</p><h4>Batas Cakupan</h4><p>Membahas verifikasi silang denah jadi terhadap ukuran kelas nyata.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18C tentang menggambar denah; ke: Subbab 18E tentang kesimpulan proyek dan kesebangunan. Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Hanya memeriksa ukuran panjang sisi yang sejajar dinding tanpa memverifikasi jarak diagonal antar-objek.</p>
+</details>
+<details>
+<summary><h3>E. Laporan kesebangunan denah kelas</h3></summary>
+<p><strong>Catatan:</strong> penyusunan laporan kuantitatif proyek mini: tabel perbandingan dimensi, luas, dan refleksi kesalahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun ringkasan kuantitatif hasil proyek peta kelas yang membuktikan kesebangunan (rasio panjang k, rasio luas k^2) dan merumuskan perbaikan prosedur ukur.</p><h4>Poin bahasan</h4><ul><li>penyusunan laporan kuantitatif proyek mini: tabel perbandingan dimensi, luas, dan refleksi kesalahan</li><li>Penerapan rasio aspek, resolusi piksel, penskalaan maket, dan evaluasi ketepatan denah.</li></ul><h4>Definisi &amp; notasi</h4><p>Laporan akhir proyek menyatukan bukti kesebangunan: (1) tabel dimensi asli vs denah untuk membuktikan rasio k = 1/N konstan; (2) perbandingan luas kelas asli vs luas denah untuk membuktikan rasio k^2 = 1/N^2; (3) analisis galat ukur dan rekomendasi perbaikan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Susun tabel perbandingan semua objek (panjang, lebar, jarak, luas).</li><li>Hitung rata-rata galat relatif skala dari seluruh sampel ukur.</li><li>Tulis kesimpulan hubungan antara faktor dilatasi 1/N, kesebangunan denah, dan keakuratan tata letak.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada denah kelas 8 m x 7 m (luas 56 m^2 = 560.000 cm^2) berskala 1 : 50 (k = 1/50), ukuran denah 16 cm x 14 cm memiliki luas 224 cm^2. Perbandingan luasnya = 224 / 560.000 = 1 / 2.500 = (1/50)^2, membuktikan bahwa denah adalah bayangan dilatasi sebangun sempurna dari ruang kelas nyata.</p><p><strong>Latihan Mandiri:</strong> Sebuah denah kelas berskala 1 : 40 memiliki luas gambar 350 cm^2. Hitunglah luas ruang kelas sesungguhnya dalam meter persegi untuk laporan akhir! Kunci: L_asli = 350 * 40^2 = 350 * 1.600 = 560.000 cm^2 = 56 m^2.</p><h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian Buku 20 Dilatasi dan Kesebangunan; pembaca siap melanjutkan ke Buku 21 Inversi dan Proyeksi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18D tentang memeriksa hasil ukur; ke: Buku 21 tentang Inversi dan Proyeksi (rumpun 05). Sumber: OpenStax (2023), Scaling Applications; Mathnasium (2024); Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengabaikan verifikasi rasio luas k^2 dalam laporan kesebangunan denah kelas.</p>
+</details>
+</details>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Dilatasi dan Kesebangunan" (Bidang Matematika, cabang Geometri, kelompok 05. Transformasi, Inversi &amp; Proyeksi). Isi bab bergerak melalui mengukur ruang kelas; Memilih skala kecil; Menggambar denah; Memeriksa hasil ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek mini skala peta kelas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengukur ruang kelas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur ruang kelas secara tepat dalam rangkaian proyek mini skala peta kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengukur ruang kelas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur ruang kelas dalam proyek mini skala peta kelas</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengukur ruang kelas, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (mengukur ruang kelas) diurai lebih dulu, sebab kekeliruan pada proyek mini skala peta kelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengukur ruang kelas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengukur ruang kelas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek mini skala peta kelas yang memuat mengukur ruang kelas: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada mengukur ruang kelas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengukur ruang kelas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengukur ruang kelas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyek mini skala peta kelas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memilih skala kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengukur ruang kelas meletakkan bekal bagi seluruh rangkaian proyek mini skala peta kelas. Ke depan, hasilnya diteruskan ke "Memilih skala kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur ruang kelas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilih skala kecil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih skala kecil secara tepat dalam rangkaian proyek mini skala peta kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih skala kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih skala kecil dalam proyek mini skala peta kelas</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih skala kecil sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — memilih skala kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek mini skala peta kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih skala kecil diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih skala kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih skala kecil dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada memilih skala kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih skala kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih skala kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek mini skala peta kelas. Ruang subbab sebelumnya ("Mengukur ruang kelas") dan subbab berikutnya ("Menggambar denah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur ruang kelas" sebagai bekal masuk; tanpa bekal itu, memilih skala kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar denah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih skala kecil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih skala kecil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek mini skala peta kelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menggambar denah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar denah secara tepat dalam rangkaian proyek mini skala peta kelas. Pada akhir subbab, pembaca sanggup membedakan menggambar denah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek mini skala peta kelas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar denah dalam proyek mini skala peta kelas</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar denah dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — menggambar denah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek mini skala peta kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar denah bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar denah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini skala peta kelas diambil kasus yang memuat menggambar denah, lalu menggambar denah dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar denah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar denah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek mini skala peta kelas. Ruang subbab sebelumnya ("Memilih skala kecil") dan subbab berikutnya ("Memeriksa hasil ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih skala kecil" sebagai bekal masuk; tanpa bekal itu, menggambar denah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini skala peta kelas dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menggambar denah, kekeliruan khas pembaca adalah tertukar antara menggambar denah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil ukur secara tepat dalam rangkaian proyek mini skala peta kelas. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil ukur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek mini skala peta kelas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil ukur dalam proyek mini skala peta kelas</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil ukur dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil ukur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek mini skala peta kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil ukur bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil ukur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini skala peta kelas diambil kasus yang memuat memeriksa hasil ukur, lalu memeriksa hasil ukur dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil ukur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil ukur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek mini skala peta kelas. Ruang subbab sebelumnya ("Menggambar denah") dan subbab berikutnya ("Menuliskan kesimpulan hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar denah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil ukur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan kesimpulan hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini skala peta kelas dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil ukur, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil ukur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan kesimpulan hitungan secara tepat dalam rangkaian proyek mini skala peta kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan kesimpulan hitungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan kesimpulan hitungan dalam proyek mini skala peta kelas</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan kesimpulan hitungan dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — menuliskan kesimpulan hitungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek mini skala peta kelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan kesimpulan hitungan bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan kesimpulan hitungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek mini skala peta kelas diambil kasus yang memuat menuliskan kesimpulan hitungan, lalu menuliskan kesimpulan hitungan dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan kesimpulan hitungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan kesimpulan hitungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek mini skala peta kelas. Ruang subbab sebelumnya ("Memeriksa hasil ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil ukur" sebagai bekal masuk; tanpa bekal itu, menuliskan kesimpulan hitungan kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Transformasi, Inversi &amp; Proyeksi. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan proyek mini skala peta kelas dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan kesimpulan hitungan, kekeliruan khas pembaca adalah tertukar antara menuliskan kesimpulan hitungan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Rujukan primer dan buku teks otoritatif berikut digunakan untuk memverifikasi definisi dilatasi (homoteti), sifat matriks penskalaan, kriteria kesebangunan AA/SSS/SAS, rasio luas-volume, dan contoh terhitung pada Bab 1 hingga Bab 18.</p>
+<ul>
+  <li>Euclid. <em>The Thirteen Books of Euclid&#39;s Elements</em> (Book VI: Similar Figures, Prop. 2, 4, 5, 6, 19, 20). Edisi digital Clark University &amp; Euclids-Elements.org. <a href="http://aleph0.clarku.edu/~djoyce/elements/bookVI/propVI19.html">http://aleph0.clarku.edu/~djoyce/elements/bookVI/propVI19.html</a></li>
+  <li>K12 LibreTexts. (2020). <em>Geometry, Chapter 7: Similarity (AA, SAS, SSS Similarity &amp; Dilation)</em>. LibreTexts Mathematics. <a href="https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/07%3A_Similarity/7.09%3A_SAS_Similarity">https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/07%3A_Similarity/7.09%3A_SAS_Similarity</a></li>
+  <li>Kemendikbudristek. (2022). <em>Matematika untuk SMP/MTs Kelas IX dan SMA/MA Kelas XI: Kesebangunan dan Transformasi Geometri (Dilatasi)</em>. Jakarta: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI. <a href="https://repositori.kemendikdasmen.go.id/33742/">https://repositori.kemendikdasmen.go.id/33742/</a></li>
+  <li>Mathnasium. (2024). <em>What Is Dilation in Math? Definition, Scale Factor &amp; Coordinate Rules</em>. <a href="https://www.mathnasium.com/blog/what-is-dilation-in-math">https://www.mathnasium.com/blog/what-is-dilation-in-math</a></li>
+  <li>OpenStax. (2023). <em>Contemporary Mathematics &amp; College Physics: Similar Triangles and Scaling Applications</em>. Houston: OpenStax, Rice University.</li>
+  <li>Varsity Tutors. (2025). <em>Dilations: How Scale Factor Changes Segment Lengths, Coordinates, and Areas</em>. <a href="https://www.varsitytutors.com/learner/subjects/geometry/lessons/dilations-change-length-by-scale-factor">https://www.varsitytutors.com/learner/subjects/geometry/lessons/dilations-change-length-by-scale-factor</a></li>
+</ul>
 </details>
