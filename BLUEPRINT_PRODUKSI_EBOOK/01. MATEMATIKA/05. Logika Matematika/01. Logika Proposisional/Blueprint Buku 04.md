@@ -6,6 +6,16 @@
 
 <p><strong>Konvensi Notasi:</strong> Proposisi atomik ditulis $p, q, r$. Nilai kebenaran dinyatakan dalam pasangan <strong>B</strong> (Benar) dan <strong>S</strong> (Salah). Simbol implikasi adalah $\to$ dan simbol biimplikasi adalah $\leftrightarrow$.</p>
 
+<p><strong>Daftar Sumber Utama:</strong></p>
+<ul>
+  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed.). McGraw-Hill. (<a href="https://cis.temple.edu/~latecki/Courses/CIS2166-Fall25/RosenDiscreteMath8Ed.pdf">PDF</a>)</li>
+  <li>Stanford Encyclopedia of Philosophy. <em>Propositional Logic</em> &amp; <em>Classical Logic</em>. (<a href="https://plato.stanford.edu/entries/logic-propositional/">SEP Propositional</a>, <a href="https://plato.stanford.edu/entries/logic-classical/">SEP Classical</a>)</li>
+  <li>University of Portland (Wootton). <em>Section 1.2: Conditional Statements</em>. (<a href="http://faculty.up.edu/wootton/discrete/section1.2.pdf">PDF</a>)</li>
+  <li>Philadelphia University (Taye). <em>Chapter 1: Logic and Proofs</em>. (<a href="https://www.philadelphia.edu.jo/academics/mtaye/uploads/Ch%201-Logic%20and%20Proofs.pdf">PDF</a>)</li>
+  <li>Stanford CS103. <em>Mathematical Logic Lecture 05</em>. (<a href="https://web.stanford.edu/class/archive/cs/cs103/cs103.1156/lectures/05/Slides05.pdf">PDF</a>)</li>
+  <li>Lumen Learning. <em>DeMorgan's Laws</em>. (<a href="https://courses.lumenlearning.com/waymakermath4libarts/chapter/demorgans-laws/">Web</a>)</li>
+</ul>
+
 <details>
 <summary><h2>Bab 1: Implikasi dan arahnya</h2></summary>
 <p><strong>Catatan:</strong> Bab pembuka ini memperkenalkan pernyataan kondisional (implikasi $p \to q$), peran anteseden dan konsekuen, sifat tidak komutatif (arah panah menentukan makna), serta alasan implikasi dipakai untuk memodelkan janji, aturan, dan pernyataan 'jika–maka'.</p>
@@ -26,7 +36,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membedah kalimat bersyarat: pisahkan klausa pengantar syarat (anteseden $p$) dari klausa akibat/janji yang dijanjikan (konsekuen $q$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada 'Jika hari hujan, maka jalan basah', $p$ = 'hari hujan' (anteseden) dan $q$ = 'jalan basah' (konsekuen), ditulis $p \to q$. Latihan: Tentukan anteseden dan konsekuen dari kalimat 'Budi lulus ujian jika ia belajar tekun'!</p>
+  <p>Contoh: Pada 'Jika saklar ditutup, maka lampu menyala', $p$ = 'saklar ditutup' (anteseden) dan $q$ = 'lampu menyala' (konsekuen), ditulis $p \to q$. Latihan: Tentukan anteseden dan konsekuen dari kalimat 'Budi lulus ujian jika ia belajar tekun'!</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas implikasi material klasik, bukan hubungan sebab-akibat fisik/kausalitas.</p>
   <h4>Keterkaitan</h4>
@@ -173,8 +183,8 @@
   <p>Pembaca dapat menjelaskan alasan logis setiap baris tabel kebenaran implikasi tanpa sekadar menghafal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Skenario janji: 'Jika hujan, saya membawa payung'.</li>
-    <li>Kapan pembuat janji terbukti berbohong? Hanya saat hujan tapi tidak membawa payung.</li>
+    <li>Skenario janji: 'Jika nilai ulangan di atas 90, saya mentraktir makan siang'.</li>
+    <li>Kapan pembuat janji terbukti berbohong? Hanya saat nilai ulangan di atas 90 tetapi tidak mentraktir makan siang.</li>
     <li>Ketiga keadaan lain tidak melanggar janji sehingga tetap dianggap Benar.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -211,7 +221,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan keluarga ekuivalensi lengkap berada di Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>menentukan menurunkan hukum negasi implikasi di Bab 10. (Sumber: Stanford Encyclopedia of Philosophy, Propositional Logic, Sec. 2.1.4).</p>
+  <p>Menjadi dasar penurunan hukum negasi implikasi di Bab 10. (Sumber: Stanford Encyclopedia of Philosophy, Propositional Logic, Sec. 2.1.4).</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membalik tanda bagian kiri sehingga menulis $p \to q \equiv p \lor q$.</p>
   </details>
@@ -417,7 +427,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: identifikasi $p$ (sebelum panah) dan $q$ (sesudah panah), lalu tukar posisinya menjadi '$q \to p$'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Asal: 'Jika hujan turun, maka halaman basah' ($p \to q$). Konvers: 'Jika halaman basah, maka hujan turun' ($q \to p$). Konvers ini bisa S jika halaman basah karena disiram. Latihan: Tuliskan konvers dari 'Jika suatu bilangan habis dibagi $4$, maka ia genap' dan tentukan apakah konversnya B atau S!</p>
+  <p>Contoh: Asal: 'Jika bilangan bulat habis dibagi 6, maka bilangan itu genap' ($p \to q$). Konvers: 'Jika bilangan itu genap, maka habis dibagi 6' ($q \to p$). Konvers ini S pada contoh $n=4$ (genap tetapi tidak habis dibagi 6). Latihan: Tuliskan konvers dari 'Jika suhu air $100^\circ\text{C}$ pada tekanan 1 atm, maka air mendidih' dan tentukan apakah konversnya B atau S!</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konvers pada pernyataan biimplikasi (yang otomatis selalu sama).</p>
   <h4>Keterkaitan</h4>
@@ -638,9 +648,9 @@
   <p>Pembaca mampu membedakan pasangan aturan ekuivalen ($\neg q \to \neg p$) dari pasangan tidak ekuivalen ($q \to p$).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Skenario aturan: 'Jika hujan, jalan basah'.</li>
-    <li>Sah: 'Jika jalan tidak basah, maka tidak hujan' (kontraposisi).</li>
-    <li>Tidak sah: 'Jika jalan basah, maka hujan' (konvers) atau 'Jika tidak hujan, maka jalan tidak basah' (invers).</li>
+    <li>Skenario aturan: 'Jika bangun datar adalah persegi, maka keempat sisinya sama panjang'.</li>
+    <li>Sah: 'Jika keempat sisi suatu bangun tidak sama panjang, maka ia bukan persegi' (kontraposisi).</li>
+    <li>Tidak sah: 'Jika keempat sisinya sama panjang, maka pasti persegi' (konvers; bisa belah ketupat) atau 'Jika bukan persegi, maka keempat sisinya tidak sama panjang' (invers).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Mengganti $p \to q$ dengan $q \to p$ atau $\neg p \to \neg q$ dalam sebuah argumen adalah kesalahan logika (fallacy).</p>
@@ -653,7 +663,7 @@
   <h4>Keterkaitan</h4>
   <p>Melengkapi Bab 4.D dan menjadi bahan koreksi Bab 15. (Sumber: Rosen, Discrete Mathematics and Its Applications, 8th ed., Ch. 1.1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Tertukar menamakan 'Jika tidak hujan maka tidak basah' sebagai kontraposisi.</p>
+  <p>Tertukar menamakan 'Jika bukan persegi maka keempat sisinya tidak sama panjang' sebagai kontraposisi.</p>
   </details>
   <details>
   <summary><h3>E. Latihan transformasi cepat ke kontraposisi berulang</h3></summary>
@@ -1221,7 +1231,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus wajib: $\neg(p \to q) \equiv p \land \neg q$. Verifikasi tabel 4 baris: $\neg$(B, S, B, B) = (S, B, S, S), identik dengan kolom $p \land \neg q$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Negasi dari 'Jika hari hujan, maka saya membawa payung' adalah 'Hari hujan dan saya <em>tidak</em> membawa payung'. Latihan: Tuliskan negasi dari 'Jika $n$ habis dibagi $4$, maka $n$ habis dibagi $8$'!</p>
+  <p>Contoh: Negasi dari 'Jika baterai penuh, maka ponsel menyala' adalah 'Baterai penuh dan ponsel <em>tidak</em> menyala'. Latihan: Tuliskan negasi dari 'Jika $n$ habis dibagi $4$, maka $n$ habis dibagi $8$'!</p>
   <h4>Batas Cakupan</h4>
   <p>Hukum De Morgan yang dipakai merujuk langsung ke Buku 03 Bab 11.</p>
   <h4>Keterkaitan</h4>
@@ -1321,13 +1331,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk satu kalimat '$p \to q$', tuliskan tabel 3 baris: `Negasi | Invers | Kontraposisi` dan cek baris BS sebagai penguji cepat (asal=S, negasi=B, kontraposisi=S, invers=B).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk 'Jika hujan, jalan basah': Negasi = 'Hujan dan jalan tidak basah'; Invers = 'Jika tidak hujan, jalan tidak basah'; Kontraposisi = 'Jika jalan tidak basah, tidak hujan'. Latihan: Susun ketiga bentuk tersebut untuk kalimat 'Jika $x = 3$, maka $x^2 = 9$'!</p>
+  <p>Contoh: Untuk 'Jika logam dipanaskan, maka ia memuai': Negasi = 'Logam dipanaskan dan tidak memuai'; Invers = 'Jika logam tidak dipanaskan, maka tidak memuai'; Kontraposisi = 'Jika logam tidak memuai, maka tidak dipanaskan'. Latihan: Susun ketiga bentuk tersebut untuk kalimat 'Jika $x = 3$, maka $x^2 = 9$'!</p>
   <h4>Batas Cakupan</h4>
   <p>Merangkum tuntas perbandingan dari Bab 4 dan Bab 10.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi poin kunci pencegahan salah kaprah di Bab 15. (Sumber: Philadelphia University, Ch 1: Logic and Proofs, p. 24).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis 'Jika tidak hujan, maka jalan tidak basah' ketika diminta negasi dari 'Jika hujan, maka jalan basah'.</p>
+  <p>Menulis 'Jika logam tidak dipanaskan, maka tidak memuai' ketika diminta negasi dari 'Jika logam dipanaskan, maka ia memuai'.</p>
   </details>
   <details>
   <summary><h3>F. Pengantar negasi biimplikasi: $\neg(p \leftrightarrow q)$</h3></summary>
@@ -1895,7 +1905,7 @@ eg p 	o q$)</h3></summary>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membuktikan $q \to p$ tidak selalu benar meski $p \to q$ benar, cukup berikan satu contoh penyangkal (<em>counterexample</em>) dengan $q = \text{B}$ dan $p = \text{S}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Jika hujan, jalanan basah' benar, tetapi melihat jalanan basah tidak memastikan baru saja hujan (bisa jadi disiram petugas). Latihan: Berikan satu contoh penyangkal untuk konvers dari 'Jika suatu bilangan habis dibagi 4, maka bilangan itu genap'!</p>
+  <p>Contoh: 'Jika server mati, maka situs tidak dapat diakses' benar, tetapi situs tidak dapat diakses belum memastikan server mati (bisa jadi jaringan pengguna terputus). Latihan: Berikan satu contoh penyangkal untuk konvers dari 'Jika suatu bilangan habis dibagi 4, maka bilangan itu genap'!</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada ketidakekuivalenan tabel kebenaran; nama dan analisis sesat pikir formal (<em>affirming the consequent</em>) menjadi cakupan Buku 31.</p>
   <h4>Keterkaitan</h4>
@@ -1970,7 +1980,7 @@ eg p 	o q$)</h3></summary>
   <h4>Rumus &amp; prosedur</h4>
   <p>Saat mengevaluasi implikasi dalam soal logika formal, abaikan apakah kedua klausa 'nyambung' secara topik; cukup tentukan nilai B/S masing-masing lalu baca baris tabel kebenaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Jika Jakarta di Pulau Kalimantan, maka air mendidih pada $100^\circ\text{C}$' bernilai B karena antesedennya S dan konsekuennya B. Latihan: Tentukan nilai kebenaran 'Jika $3 > 5$, maka Jakarta ibu kota Jepang'!</p>
+  <p>Contoh: 'Jika $7$ adalah bilangan genap, maka air membeku pada $0^\circ\text{C}$' bernilai B karena antesedennya S dan konsekuennya B. Latihan: Tentukan nilai kebenaran 'Jika $3 > 5$, maka segitiga memiliki empat sisi'!</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas logika relevansi atau logika kondisional non-klasik secara mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -2050,7 +2060,7 @@ eg p 	o q$)</h3></summary>
   <h4>Rumus &amp; prosedur</h4>
   <p>Identifikasi operator paling luar (terakhir dievaluasi), lalu bangun kolom dari komponen terkecil menuju operator utama tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $\neg p \land q \to r$, evaluasi diartikan $((\neg p) \land q) \to r$, bukan $\neg(p \land (q \to r))$. Latihan: Susun tabel kebenaran untuk $(p \lor q) \to (p \land q)$ dan bandingkan hasilnya dengan $p \leftrightarrow q$!</p>
+  <p>Contoh: Pada $\neg p \land q \to r$, evaluasi diartikan $((\neg p) \land q) \to r$, bukan $\neg(p \land (q \to r))$. Pada baris $(p, q, r) = (\text{S}, \text{B}, \text{S})$, diperoleh $\neg p = \text{B}$, lalu $\neg p \land q = \text{B} \land \text{B} = \text{B}$, dan hasil akhir $\text{B} \to \text{S} = \text{S}$; sedangkan pada $(p, q, r) = (\text{B}, \text{B}, \text{S})$, diperoleh $\neg p \land q = \text{S}$ sehingga $\text{S} \to \text{S} = \text{B}$. Latihan: Susun tabel kebenaran untuk $(p \lor q) \to (p \land q)$ dan bandingkan hasilnya dengan $p \leftrightarrow q$!</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas notasi Polandia atau parsing pohon sintaksis abstrak.</p>
   <h4>Keterkaitan</h4>
@@ -2255,7 +2265,7 @@ eg p 	o q$)</h3></summary>
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun konteks $\to$ tulis variabel $\to$ susun aturan dalam kalimat alami $\to$ rumuskan pertanyaan (validitas/negasi/pelanggaran) $\to$ lampirkan verifikasi tabel atau pemalsuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rancang aturan akses ruang laboratorium dengan variabel: $K$ (membawa kartu), $I$ (ada instruktur), $J$ (memakai jas lab), $A$ (boleh masuk). Latihan: Tulis 3 kalimat aturan menggunakan 'jika', 'hanya jika', dan 'kecuali', lalu uji apakah mahasiswa tanpa jas lab tetap bisa masuk!</p>
+  <p>Contoh: Untuk akses ruang laboratorium ($K$: membawa kartu, $I$: ada instruktur, $J$: memakai jas lab, $A$: boleh masuk), aturan jadi adalah $(K \land I \land J) \to A$. Bila Dinda membawa kartu ($K=\text{B}$), ada instruktur ($I=\text{B}$), memakai jas lab ($J=\text{B}$), tetapi dilarang masuk ($A=\text{S}$), maka $((K \land I \land J) \to A)$ bernilai S (petugas melanggar aturan). Bila Dinda lupa jas lab ($J=\text{S}$) lalu ditolak masuk ($A=\text{S}$), maka implikasi bernilai B. Latihan: Tambahkan aturan 'dilarang masuk kecuali sudah menandatangani tata tertib ($T$)' lalu uji kasus $K=\text{B}, I=\text{B}, J=\text{B}, T=\text{S}$!</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada latihan penulis/pembaca mandiri; rubrik penilaian formal kelas berada di luar buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2403,14 +2413,14 @@ eg p 	o q$)</h3></summary>
   <ul>
     <li>Daftar periksa: memahami arah $p \to q$, baris tunggal S pada $(B, S)$, serta prinsip anteseden salah.</li>
     <li>Daftar periksa: membedakan konvers, invers, kontraposisi; menguasai biimplikasi $p \leftrightarrow q$, syarat perlu vs. cukup, dan negasi $p \land \neg q$.</li>
-    <li>Gambaran jembatan menuju Buku 05 (ekuivalensi logis lanjutan / penyederhanaan ekspresi) dan Buku 12 (aturan inferensi).</li>
+    <li>Gambaran jembatan menuju Buku 06 (ekuivalensi logis menyeluruh dan penyederhanaan ekspresi) dan Buku 12 (aturan inferensi).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penguasaan Buku 04 dinyatakan tuntas bila pembaca dapat membedakan nilai kebenaran seluruh variasi $(p \to q, q \to p, \neg p \to \neg q, \neg q \to \neg p, p \leftrightarrow q, \neg(p \to q))$ tanpa tertukar pada 4 baris standar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kerjakan uji diagnostik singkat 4 pertanyaan (satu translasi 'hanya jika', satu kontraposisi, satu negasi implikasi, satu evaluasi anteseden salah); jika ada salah, kembali ke bab rujukannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rangkuman mini kasus garansi akhir: satu paragraf 3 aturan diuji dengan 2 profil pelanggan berbeda. Latihan: Tulis dalam satu lembar catatan pribadi perbandingan rumus $p \to q$, $\neg p \lor q$, $\neg q \to \neg p$, $p \leftrightarrow q$, dan $\neg(p \to q)$!</p>
+  <p>Contoh: Kasus mini garansi blender: (1) Jika motor cacat ($C$) dalam 12 bulan ($W$) dan ada nota ($N$), maka unit diganti ($G$): $(C \land W \land N) \to G$; (2) klaim diterima hanya jika segel utuh ($U$): $G \to U$. Profil 1 (Raka): $C=\text{B}, W=\text{B}, N=\text{B}, U=\text{B}, G=\text{S}$ melanggar aturan (1) karena $\text{B} \to \text{S} = \text{S}$. Profil 2 (Sari): $C=\text{B}, W=\text{B}, N=\text{S}, U=\text{B}, G=\text{S}$ tidak melanggar aturan (1) maupun (2) karena anteseden aturan (1) bernilai S ($\text{S} \to \text{S} = \text{B}$) dan $G \to U$ bernilai $\text{S} \to \text{B} = \text{B}$. Latihan: Tulis dalam satu lembar catatan pribadi perbandingan rumus $p \to q$, $\neg p \lor q$, $\neg q \to \neg p$, $p \leftrightarrow q$, dan $\neg(p \to q)$!</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup Rumpun 01 bagian implikasi & biimplikasi; tidak mendahului materi aturan inferensi (Buku 12) atau katalog sesat pikir (Buku 31).</p>
   <h4>Keterkaitan</h4>
