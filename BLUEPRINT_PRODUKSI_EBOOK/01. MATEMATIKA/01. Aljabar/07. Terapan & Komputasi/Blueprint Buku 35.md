@@ -1044,7 +1044,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Kelompokkan tiga masalah yang setara: memfaktorkan n, menghitung φ(n), dan menghitung d dari (n, e). 2) Pisahkan Masalah RSA: diberikan (n, e, c), temukan m sehingga m<sup>e</sup> ≡ c (mod n). 3) Hindari klaim berlebihan bahwa 'keamanan RSA terbukti setara 100% dengan pemfaktoran'.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Pada (n, e, d) = (143, 7, 103), mengetahui ed − 1 = 720 = 2<sup>4</sup> × 45 memungkinkan algoritma acak menguji akar tak-trivial dari 1 mod 143 (misalnya 12<sup>45</sup> mod 143 = 12, lalu dikuadratkan menjadi 1 → gcd(0, 143) = 143) untuk langsung memfaktorkan 143. Sebaliknya, hanya mengetahui satu pasang (m = 2, c = 128) belum membongkar 11 dan 13. Latihan: sebutkan dua besaran kunci yang ekuivalen komputasional dengan memfaktorkan n. Kunci: φ(n) dan eksponen privat d.</p>
+  <p>Pada (n, e, d) = (143, 7, 103), mengetahui ed − 1 = 720 = 2<sup>4</sup> × 45 memungkinkan algoritma acak menguji akar tak-trivial dari 1 mod 143 (misalnya 12<sup>45</sup> mod 143 = 12, yang kuadratnya 12<sup>2</sup> ≡ 1 (mod 143) sedangkan 12 ≢ ±1 (mod 143), sehingga gcd(12 − 1, 143) = 11 dan gcd(12 + 1, 143) = 13 langsung memfaktorkan 143). Sebaliknya, hanya mengetahui satu pasang (m = 2, c = 128) belum membongkar 11 dan 13. Latihan: sebutkan dua besaran kunci yang ekuivalen komputasional dengan memfaktorkan n. Kunci: φ(n) dan eksponen privat d.</p>
 <h4>Batas Cakupan</h4>
   <p>Bukti probabilistik lengkap algoritma pemfaktoran dari ed − 1 dengan peluang sukses minimal 1/2 per iterasi dirujuk ke buku Katz &amp; Lindell Bab 9.</p>
 <h4>Keterkaitan</h4>
@@ -1144,7 +1144,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Audit setiap implementasi yang langsung memanggil pow(m, e, n) tanpa bantalan. 2) Tandai sebagai tidak layak produksi untuk enkripsi pesan maupun tanda tangan. 3) Arahkan ke skema standar RFC 8017 (RSAES-OAEP atau RSASSA-PSS) atau enkripsi hibrida.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah aplikasi yang mengenkripsi kunci simetris pendek K = 5 memakai (n, e) = (437, 5) menghasilkan c = 5<sup>5</sup> mod 437 = 66? Tunggu: 5<sup>5</sup> = 3125, 3125 mod 437 = 66; pada modulus besar n (mis. 2048 bit), 5<sup>5</sup> = 3125 &lt; n sehingga penyerang cukup mengambil akar pangkat 5 bilangan bulat <sup>5</sup>√3125 = 5 tanpa perlu memfaktorkan n! Latihan: jika e = 3, m = 4, dan n = 1147, mengapa c = 4<sup>3</sup> = 64 mudah dibongkar meski n tidak difaktorkan? Kunci: karena 64 &lt; 1147, reduksi modulo tidak terjadi dan <sup>3</sup>√64 = 4.</p>
+  <p>Sebuah aplikasi yang mengenkripsi kunci simetris pendek K = 5 memakai (n, e) = (437, 5) menghasilkan c = 5<sup>5</sup> mod 437 = 3125 mod 437 = 66; pada modulus besar n (mis. 2048 bit), 5<sup>5</sup> = 3125 &lt; n sehingga penyerang cukup mengambil akar pangkat 5 bilangan bulat <sup>5</sup>√3125 = 5 tanpa perlu memfaktorkan n! Latihan: jika e = 3, m = 4, dan n = 1147, mengapa c = 4<sup>3</sup> = 64 mudah dibongkar meski n tidak difaktorkan? Kunci: karena 64 &lt; 1147, reduksi modulo tidak terjadi dan <sup>3</sup>√64 = 4.</p>
 <h4>Batas Cakupan</h4>
   <p>Mekanisme enkripsi hibrida (membungkus kunci AES/ChaCha20 dengan RSA-OAEP) hanya disebut sebagai rujukan praktik standar, bukan dibangun di buku ini.</p>
 <h4>Keterkaitan</h4>
@@ -1487,7 +1487,7 @@
 <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa 0 ≤ s &lt; n; tolak segera bila di luar rentang. 2) Hitung m' = s<sup>e</sup> mod n menggunakan kunci publik (n, e). 3) Terima tanda tangan sebagai sah hanya jika m' == m.</p>
 <h4>Contoh &amp; latihan</h4>
-  <p>Melanjutkan contoh Subbab 15.A dengan (n, e) = (323, 5), m = 45, dan s = 296: verifikator menghitung m' = 296<sup>5</sup> mod 323 = 45. Karena m' == 45, tanda tangan dinyatakan sah. Jika penyerang mengubah s menjadi 297, maka m' = 179 ≠ 45 sehingga ditolak. Latihan: verifikasi apakah s = 100 sah untuk m = 18 pada kunci publik (n, e) = (221, 77? bukan, e = 5). Kunci: 100<sup>5</sup> mod 221 = 172 ≠ 18, tidak sah.</p>
+  <p>Melanjutkan contoh Subbab 15.A dengan (n, e) = (323, 5), m = 45, dan s = 296: verifikator menghitung m' = 296<sup>5</sup> mod 323 = 45. Karena m' == 45, tanda tangan dinyatakan sah. Jika penyerang mengubah s menjadi 297, maka m' = 179 ≠ 45 sehingga ditolak. Latihan: verifikasi apakah s = 100 sah untuk m = 18 pada kunci publik (n, e) = (221, 5). Kunci: 100<sup>5</sup> mod 221 = 172 ≠ 18, tidak sah.</p>
 <h4>Batas Cakupan</h4>
   <p>Pada skema dengan lampiran (seperti PSS), verifikator tidak memulihkan pesan dari s<sup>e</sup> mod n secara langsung, melainkan memeriksa kecocokan hash melalui fungsi verifikasi pengodean.</p>
 <h4>Keterkaitan</h4>
