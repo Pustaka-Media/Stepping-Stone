@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 12</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Lingkaran pada Bidang Koordinat" menguraikan rangkaian bab berikut: persamaan lingkaran pusat titik asal; persamaan lingkaran pusat sembarang; bentuk umum persamaan lingkaran; menentukan pusat dan jari-jari; kedudukan titik terhadap lingkaran; garis singgung di satu titik; garis singgung bergradien tertentu; garis singgung dari titik luar — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 03. Geometri Analitik yang sama — Buku 10 ("Titik dan Garis pada Bidang Koordinat"); Buku 11 ("Persamaan Garis Lurus") — membahas pokoknya masing-masing dan tidak diulang di sini. Pembahasan di luar rangkaian itu tetap berada di luar cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Lingkaran pada Bidang Koordinat" membahas secara menyeluruh geometri analitik lingkaran pada bidang Cartesius R²: persamaan pusat titik asal dan pusat sembarang, bentuk umum serta konversi ke bentuk baku dan parametrik, kedudukan titik, garis singgung di satu titik, garis singgung bergradien tertentu, garis singgung dari titik luar, kuasa titik, garis kuasa dan titik kuasa, kedudukan dua lingkaran beserta garis singgung persekutuan, titik potong garis dan lingkaran, titik potong dua lingkaran, berkas lingkaran, lingkaran melalui tiga titik, lingkaran dalam segitiga di koordinat, serta pemodelan terapan pada radar dan jangkauan sinyal seluler. Materi prasyarat koordinat titik dan jarak dari Buku 10 ("Titik dan Garis pada Bidang Koordinat"), persamaan garis lurus dari Buku 11 ("Persamaan Garis Lurus"), serta pembahasan irisan kerucut non-lingkaran pada Buku 13 ("Irisan Kerucut") tidak diulang di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Persamaan lingkaran pusat titik asal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui definisi sebagai tempat kedudukan; Jarak titik ke pusat; Bentuk x kuadrat tambah y kuadrat; Jari-jari dari persamaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan lingkaran pusat titik asal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membangun persamaan lingkaran berpusat di O(0,0) langsung dari definisi jarak Euklides, mengeksplorasi sifat simetri empat kuadran, serta menafsirkan jari-jari dan pemodelan lintasan melingkar.</p>
 
   <details>
   <summary><h3>A. Definisi sebagai tempat kedudukan</h3></summary>
@@ -15,43 +15,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definisi sebagai tempat kedudukan secara tepat dalam rangkaian persamaan lingkaran pusat titik asal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definisi sebagai tempat kedudukan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan lingkaran sebagai himpunan titik berjarak konstan terhadap satu pusat tetap O(0,0) dan menguji keanggotaan suatu titik pada kurva tersebut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok definisi sebagai tempat kedudukan dalam persamaan lingkaran pusat titik asal</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Konsep tempat kedudukan (locus) pada bidang Cartesius dua dimensi</li>
+    <li>Peran titik pusat O(0,0) sebagai acuan tetap dan jari-jari r lebih dari 0 sebagai jarak konstan</li>
+    <li>Pembedaan antara keliling lingkaran (kurva satu dimensi) dan cakram lingkaran (daerah dua dimensi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definisi sebagai tempat kedudukan, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — definisi sebagai tempat kedudukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan lingkaran pusat titik asal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lingkaran berpusat di O(0,0) dengan jari-jari r lebih dari 0 didefinisikan secara formal sebagai himpunan L = {(x, y) ∈ R² | d((x, y), (0, 0)) = r}. Titik pusat O(0,0) bukan merupakan anggota himpunan L.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definisi sebagai tempat kedudukan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definisi sebagai tempat kedudukan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Syarat domain: jari-jari r harus bernilai real positif (r lebih dari 0); bila r = 0 hanya diperoleh satu titik tunggal {(0,0)}.</li>
+    <li>Gunakan notasi himpunan {(x,y) | jarak ke O = r} untuk membedakan kurva keliling dari daerah dalam (cakram).</li>
+    <li>Uji keanggotaan titik P(x0, y0) dengan membandingkan jaraknya ke O(0,0) terhadap nilai r.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan lingkaran pusat titik asal yang memuat definisi sebagai tempat kedudukan: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada definisi sebagai tempat kedudukan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definisi sebagai tempat kedudukan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definisi sebagai tempat kedudukan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Misalkan pusat lingkaran di O(0,0) dan jari-jari r = 5. Untuk menguji apakah titik A(-3, 4) dan B(2, 4) termasuk dalam tempat kedudukan tersebut, hitung jarak masing-masing ke O(0,0). Jarak OA = √((-3)² + 4²) = √(9 + 16) = √25 = 5 = r, sehingga A terletak pada lingkaran. Jarak OB = √(2² + 4²) = √20 ≈ 4,47 ≠ 5, sehingga B bukan anggota tempat kedudukan lingkaran. Latihan: tentukan nilai k agar titik C(k, -2√6) berjarak 5 satuan dari O(0,0); jawabannya k² + 24 = 25 menghasilkan k = 1 atau k = -1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan lingkaran pusat titik asal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Jarak titik ke pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan dibatasi pada definisi geometris dan himpunan titik berpusat di titik asal O(0,0); pergeseran pusat ke (a,b) dibahas pada Bab 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definisi sebagai tempat kedudukan meletakkan bekal bagi seluruh rangkaian persamaan lingkaran pusat titik asal. Ke depan, hasilnya diteruskan ke "Jarak titik ke pusat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggunakan rumus jarak Euklides dari Buku 10 sebagai fondasi menurunkan persamaan aljabar kurva. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 99–101.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada definisi sebagai tempat kedudukan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Sering kali siswa menganggap titik pusat O(0,0) ikut menjadi bagian dari himpunan titik lingkaran, padahal jarak pusat ke dirinya sendiri adalah 0 ≠ r.</p>
 
   </details>
 
@@ -61,43 +54,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak titik ke pusat secara tepat dalam rangkaian persamaan lingkaran pusat titik asal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jarak titik ke pusat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan persamaan aljabar lingkaran pusat asal melalui pengkuadratan rumus jarak Euklides dan membuktikan kesetaraan kedua bentuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak titik ke pusat dalam persamaan lingkaran pusat titik asal</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penerapan teorema Pythagoras pada segitiga siku-siku yang dibentuk proyeksi titik P(x,y) ke sumbu X</li>
+    <li>Penghilangan tanda akar kuadrat melalui pengkuadratan kedua ruas secara ekuivalen</li>
+    <li>Verifikasi bahwa tidak ada solusi palsu (extraneous root) saat r lebih dari 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak titik ke pusat dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (jarak titik ke pusat) diurai lebih dulu, sebab kekeliruan pada persamaan lingkaran pusat titik asal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk sembarang titik P(x,y) di bidang Cartesius, jarak Euklides ke pusat asal O(0,0) dinyatakan oleh d(P, O) = √((x - 0)² + (y - 0)²) = √(x² + y²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak titik ke pusat bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal jarak titik ke pusat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Mulai dari persamaan jarak √(x² + y²) = r dengan syarat r lebih dari 0.</li>
+    <li>Kuadratkan kedua ruas untuk memperoleh x² + y² = r².</li>
+    <li>Karena √(x² + y²) ≥ 0 dan r lebih dari 0, implikasi berlaku dua arah (ekuivalen): titik memenuhi persamaan kuadrat jika dan hanya jika jaraknya tepat r.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan lingkaran pusat titik asal diambil kasus yang memuat jarak titik ke pusat, lalu jarak titik ke pusat dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak titik ke pusat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak titik ke pusat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diketahui sebuah titik bergerak P(x,y) selalu menjaga jarak 7 satuan dari titik pangkal O(0,0). Dari definisi jarak, √((x - 0)² + (y - 0)²) = 7. Pengkuadratan kedua ruas memberikan x² + y² = 49. Verifikasi balik pada titik (0, -7): √(0² + (-7)²) = √49 = 7, terpenuhi. Latihan: turunkan persamaan tempat kedudukan titik yang jaraknya ke O(0,0) adalah 2√3 satuan; diperoleh x² + y² = (2√3)² = 12.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan lingkaran pusat titik asal. Ruang subbab sebelumnya ("Definisi sebagai tempat kedudukan") dan subbab berikutnya ("Bentuk x kuadrat tambah y kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus hanya pada penurunan persamaan dari pusat (0,0); belum membahas penguraian bentuk umum Ax + By + C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Definisi sebagai tempat kedudukan" sebagai bekal masuk; tanpa bekal itu, jarak titik ke pusat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bentuk x kuadrat tambah y kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan persamaan lingkaran pusat titik asal dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjembatani jarak dua titik pada Buku 10 dengan bentuk aljabar baku lingkaran pada subbab C. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 35.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada jarak titik ke pusat, kekeliruan khas pembaca adalah tertukar antara jarak titik ke pusat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Keliru menuliskan ruas kanan tetap r alih-alih r² setelah menghilangkan tanda akar kuadrat, misalnya menulis x² + y² = 7 untuk jari-jari 7.</p>
 
   </details>
 
@@ -107,43 +93,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk x kuadrat tambah y kuadrat secara tepat dalam rangkaian persamaan lingkaran pusat titik asal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bentuk x kuadrat tambah y kuadrat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis sifat simetri persamaan x² + y² = r² terhadap sumbu X, sumbu Y, garis y = x, serta titik asal O(0,0).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk x kuadrat tambah y kuadrat dalam persamaan lingkaran pusat titik asal</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji simetri aljabar dengan mengganti x menjadi -x dan y menjadi -y</li>
+    <li>Penentuan titik potong lingkaran dengan sumbu X dan sumbu Y</li>
+    <li>Pemanfaatan simetri delapan bagian (oktan) untuk membangkitkan pasangan titik bulat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bentuk x kuadrat tambah y kuadrat sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (bentuk x kuadrat tambah y kuadrat) diurai lebih dulu, sebab kekeliruan pada persamaan lingkaran pusat titik asal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bentuk baku x² + y² = r² adalah persamaan berderajat dua dalam x dan y tanpa suku campuran xy serta berkoefisien kuadratik identik bernilai 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bentuk x kuadrat tambah y kuadrat diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi bentuk x kuadrat tambah y kuadrat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Simetri sumbu X: mengganti y → -y menghasilkan x² + (-y)² = r² (persamaan tak berubah).</li>
+    <li>Simetri sumbu Y: mengganti x → -x menghasilkan (-x)² + y² = r² (persamaan tak berubah).</li>
+    <li>Titik potong sumbu X (set y = 0): (±r, 0); titik potong sumbu Y (set x = 0): (0, ±r).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bentuk x kuadrat tambah y kuadrat dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada bentuk x kuadrat tambah y kuadrat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bentuk x kuadrat tambah y kuadrat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bentuk x kuadrat tambah y kuadrat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Diberikan lingkaran x² + y² = 100. Titik potongnya dengan sumbu koordinat adalah (10,0), (-10,0), (0,10), dan (0,-10). Karena (6,8) memenuhi 6² + 8² = 36 + 64 = 100, sifat simetri oktan langsung menjamin bahwa (±6, ±8) dan (±8, ±6) semuanya terletak pada lingkaran yang sama—total 8 titik berkoordinat bulat tambahan selain 4 titik potong sumbu. Latihan: daftarkan seluruh titik berkoordinat bulat pada x² + y² = 25 (terdapat 12 titik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan lingkaran pusat titik asal. Ruang subbab sebelumnya ("Jarak titik ke pusat") dan subbab berikutnya ("Jari-jari dari persamaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis simetri hanya berlaku bila pusat tepat di (0,0); lingkaran tergeser tidak simetris terhadap kedua sumbu koordinat secara bersamaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak titik ke pusat" sebagai bekal masuk; tanpa bekal itu, bentuk x kuadrat tambah y kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jari-jari dari persamaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bentuk x kuadrat tambah y kuadrat sebagai bahan mentahnya.</p>
+  <p>Sifat simetri ini mempercepat sketsa kurva dan menjadi dasar koordinat trigonometris (r cos θ, r sin θ) di Bab 4. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 90–92.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bentuk x kuadrat tambah y kuadrat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan lingkaran pusat titik asal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap bahwa persamaan 2x² + 3y² = 12 juga lingkaran karena tidak memiliki suku xy; padahal koefisien x² dan y² berbeda (elips).</p>
 
   </details>
 
@@ -153,43 +132,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari dari persamaan secara tepat dalam rangkaian persamaan lingkaran pusat titik asal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jari-jari dari persamaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan panjang jari-jari r, diameter d, dan keliling dari persamaan bentuk ax² + ay² = k dengan menormalisasi koefisien kuadratik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jari-jari dari persamaan dalam persamaan lingkaran pusat titik asal</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Normalisasi persamaan ax² + ay² = k menjadi x² + y² = k/a dengan syarat a ≠ 0 dan k/a lebih dari 0</li>
+    <li>Ekstraksi akar kuadrat positif r = √(k/a) serta penyederhanaan bentuk radikal</li>
+    <li>Identifikasi kasus tidak terdefinisi ketika k/a ≤ 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jari-jari dari persamaan, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — jari-jari dari persamaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan lingkaran pusat titik asal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dari persamaan terstandardisasi x² + y² = k/a (a ≠ 0), nilai r² = k/a menyatakan kuadrat jari-jari, sedangkan jari-jari fisik selalu diambil akar prinsipal positif r = √(k/a).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jari-jari dari persamaan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jari-jari dari persamaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Bagi kedua ruas persamaan ax² + ay² = k dengan a (pastikan a ≠ 0).</li>
+    <li>Periksa tanda ruas kanan: jika k/a lebih dari 0 maka lingkaran nyata dengan r = √(k/a); jika k/a = 0 hanya berupa titik (0,0); jika k/a kurang dari 0 tidak ada tempat kedudukan real.</li>
+    <li>Hitung diameter d = 2r dan batas domain variabel: -r ≤ x ≤ r serta -r ≤ y ≤ r.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan lingkaran pusat titik asal yang memuat jari-jari dari persamaan: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada jari-jari dari persamaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jari-jari dari persamaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jari-jari dari persamaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan jari-jari dan batas nilai x serta y dari lingkaran 3x² + 3y² = 147. Pertama, bagi kedua ruas dengan 3 sehingga menjadi x² + y² = 49. Karena 49 lebih dari 0, diperoleh r = √49 = 7, diameter d = 14, serta domain -7 ≤ x ≤ 7 dan -7 ≤ y ≤ 7. Sebagai pembanding, persamaan 4x² + 4y² = 72 memberi x² + y² = 18 sehingga r = √18 = 3√2. Latihan: tentukan r untuk 5x² + 5y² - 80 = 0 (hasil: r = 4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan lingkaran pusat titik asal. Ruang subbab sebelumnya ("Bentuk x kuadrat tambah y kuadrat") dan subbab berikutnya ("Contoh jari-jari tiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada persamaan yang tidak memuat suku linear x maupun y; suku linear dipelajari mulai Bab 2 dan 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk x kuadrat tambah y kuadrat" sebagai bekal masuk; tanpa bekal itu, jari-jari dari persamaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh jari-jari tiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan kemampuan aljabar normalisasi koefisien sebelum menangani bentuk umum Ax² + Ay² + Bx + Cy + D = 0 pada Bab 3. Sumber: Purcell, E. J., Varberg, D., &amp; Rigdon, S. E. (2007), Calculus, Bab 0.4 hlm. 22–24.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jari-jari dari persamaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa membagi ruas kanan dengan koefisien a saat menyederhanakan ax² + ay² = k, sehingga keliru menyimpulkan r = √k.</p>
 
   </details>
 
@@ -199,43 +171,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jari-jari tiga secara tepat dalam rangkaian persamaan lingkaran pusat titik asal. Pada akhir subbab, pembaca sanggup membedakan contoh jari-jari tiga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan lingkaran pusat titik asal.</p>
+  <p>Menyelesaikan soal kontekstual lintasan dan daerah aman berjari-jari 3 satuan pada pusat O(0,0) serta menyusun pertidaksamaan batasnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh jari-jari tiga dalam persamaan lingkaran pusat titik asal</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penerjemahan deskripsi fisik ke model persamaan x² + y² = 9</li>
+    <li>Menentukan koordinat absis atau ordinat yang belum diketahui pada lingkaran r = 3</li>
+    <li>Menginterpretasikan nilai x² + y² kurang dari 9 sebagai daerah interior</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh jari-jari tiga sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh jari-jari tiga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan lingkaran pusat titik asal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lingkaran berjari-jari 3 satuan di pusat asal memiliki persamaan x² + y² = 9, dengan cakram tertutup x² + y² ≤ 9 merepresentasikan seluruh titik berjarak paling jauh 3 satuan dari pusat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh jari-jari tiga diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh jari-jari tiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Substitusi r = 3 ke bentuk baku menghasilkan x² + y² = 9.</li>
+    <li>Jika absis x0 diketahui (dengan |x0| ≤ 3), ordinat titik pada lingkaran adalah y = ±√(9 - x0²).</li>
+    <li>Uji posisi titik uji (xp, yp): bandingkan xp² + yp² terhadap 9.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh jari-jari tiga dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada contoh jari-jari tiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh jari-jari tiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh jari-jari tiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah penyiram air taman berputar di pusat O(0,0) dengan jangkauan tepat 3 meter. Persamaan batas siramannya adalah x² + y² = 9. Jika sebuah pot bunga diletakkan pada garis x = 2 meter tepat di batas siraman pada kuadran I, maka 2² + y² = 9 memberi y² = 5 sehingga y = √5 ≈ 2,236 m. Sementara pot lain di titik (-2, 2) memiliki (-2)² + 2² = 8 kurang dari 9, artinya berada di dalam area siraman (terbasahi). Latihan: tentukan koordinat titik pada lingkaran x² + y² = 9 yang absisnya sama dengan dua kali ordinatnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan lingkaran pusat titik asal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jari-jari dari persamaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh ini berfokus pada satu pusat stasioner di (0,0) dan satu radius tunggal; konfigurasi multi-sumber dibahas pada Bab 17–18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari dari persamaan" sebagai bekal masuk; tanpa bekal itu, contoh jari-jari tiga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan lingkaran pusat titik asal untuk dipakai pada bab berikutnya, "Persamaan lingkaran pusat sembarang". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh jari-jari tiga sebagai bahan mentahnya.</p>
+  <p>Mengaitkan konsep persamaan keliling dengan pertidaksamaan cakram yang diperdalam di Bab 5. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.1 hlm. 53–55.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh jari-jari tiga rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan lingkaran pusat titik asal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya mengambil akar positif y = √(9 - x0²) saat soal tidak membatasi kuadran tertentu, padahal ada dua titik simetris.</p>
 
   </details>
 
@@ -244,7 +209,7 @@
 <details>
 <summary><h2>Bab 2: Persamaan lingkaran pusat sembarang</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui rumus jarak ke pusat baru; Bentuk kurung kuadrat; Menentukan jari-jari; Contoh pusat di kuadran dua. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan lingkaran pusat sembarang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas persamaan lingkaran dari titik asal ke pusat sembarang P(a,b) melalui pergeseran sumbu koordinat, konstruksi dari diameter, hingga kondisi menyinggung sumbu.</p>
 
   <details>
   <summary><h3>A. Rumus jarak ke pusat baru</h3></summary>
@@ -252,43 +217,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus jarak ke pusat baru secara tepat dalam rangkaian persamaan lingkaran pusat sembarang. Pada akhir subbab, pembaca sanggup membedakan rumus jarak ke pusat baru dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan lingkaran pusat sembarang.</p>
+  <p>Menurunkan persamaan lingkaran berpusat di P(a,b) dengan menggeser sumbu koordinat atau menerapkan rumus jarak antara dua titik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok rumus jarak ke pusat baru dalam persamaan lingkaran pusat sembarang</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Konsep translasi sumbu x' = x - a dan y' = y - b menuju pusat baru P(a,b)</li>
+    <li>Penerapan jarak antara titik sembarang Q(x,y) dan pusat tetap P(a,b)</li>
+    <li>Keabsahan rumus untuk semua nilai real a dan b di seluruh kuadran</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rumus jarak ke pusat baru dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — rumus jarak ke pusat baru — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan lingkaran pusat sembarang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lingkaran berpusat di P(a,b) dengan jari-jari r lebih dari 0 adalah tempat kedudukan titik Q(x,y) yang memenuhi √((x - a)² + (y - b)²) = r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rumus jarak ke pusat baru bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal rumus jarak ke pusat baru dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tetapkan koordinat pusat P(a,b) dan jari-jari r lebih dari 0.</li>
+    <li>Gunakan transformasi translasi x' = x - a dan y' = y - b sehingga (x')² + (y')² = r².</li>
+    <li>Substitusikan kembali untuk mendapatkan (x - a)² + (y - b)² = r².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan lingkaran pusat sembarang diambil kasus yang memuat rumus jarak ke pusat baru, lalu rumus jarak ke pusat baru dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rumus jarak ke pusat baru dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rumus jarak ke pusat baru harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan persamaan lingkaran yang berpusat di P(3, -4) dengan jari-jari r = 6. Jarak dari titik sembarang Q(x,y) ke P(3, -4) adalah √((x - 3)² + (y - (-4))²) = 6. Mengkuadratkan kedua ruas menghasilkan (x - 3)² + (y + 4)² = 36. Uji dengan titik (3, 2): (3 - 3)² + (2 + 4)² = 0 + 36 = 36, benar. Latihan: susun persamaan lingkaran berpusat di (-5, 1) dengan jari-jari √10.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan lingkaran pusat sembarang. Ruang subbab berikutnya ("Bentuk kurung kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada penurunan bentuk baku terfaktor dari informasi pusat dan jari-jari yang sudah diketahui.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus jarak ke pusat baru meletakkan bekal bagi seluruh rangkaian persamaan lingkaran pusat sembarang. Ke depan, hasilnya diteruskan ke "Bentuk kurung kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan persamaan lingkaran pusat sembarang dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas Bab 1 melalui prinsip translasi bidang pada sistem koordinat Cartesius. Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.1 hlm. 136–138.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada rumus jarak ke pusat baru, kekeliruan khas pembaca adalah tertukar antara rumus jarak ke pusat baru dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah tanda saat menyubstitusikan koordinat pusat negatif, misalnya menulis (y - 4)² alih-alih (y + 4)² untuk b = -4.</p>
 
   </details>
 
@@ -298,43 +256,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk kurung kuadrat secara tepat dalam rangkaian persamaan lingkaran pusat sembarang. Pada akhir subbab, pembaca sanggup membedakan bentuk kurung kuadrat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan lingkaran pusat sembarang.</p>
+  <p>Membaca koordinat pusat (a,b) dan jari-jari r secara langsung dari persamaan bentuk baku (x - a)² + (y - b)² = r².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk kurung kuadrat dalam persamaan lingkaran pusat sembarang</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Identifikasi tanda berlawanan antara suku di dalam kurung (x - a) dan nilai absis pusat a</li>
+    <li>Penanganan kasus khusus ketika a = 0 atau b = 0 (pusat pada salah satu sumbu)</li>
+    <li>Penentuan titik-titik ekstrem utara, selatan, timur, dan barat pada lingkaran</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bentuk kurung kuadrat, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — bentuk kurung kuadrat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan lingkaran pusat sembarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bentuk baku (standar) persamaan lingkaran adalah (x - a)² + (y - b)² = r², di mana (a,b) adalah pusat dan r = √(r²) lebih dari 0 adalah jari-jari.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bentuk kurung kuadrat.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bentuk kurung kuadrat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Samakan bagian dalam kurung dengan nol: x - a = 0 → x = a dan y - b = 0 → y = b untuk memperoleh pusat (a,b).</li>
+    <li>Ambil akar kuadrat positif dari konstanta ruas kanan untuk memperoleh r.</li>
+    <li>Empat titik ekstrem lingkaran adalah (a ± r, b) dan (a, b ± r).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan lingkaran pusat sembarang yang memuat bentuk kurung kuadrat: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada bentuk kurung kuadrat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bentuk kurung kuadrat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bentuk kurung kuadrat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dari persamaan (x + 7)² + (y - 2)² = 64, tuliskan ulang menjadi (x - (-7))² + (y - 2)² = 8². Jadi pusatnya adalah P(-7, 2) dan jari-jarinya r = 8. Empat titik ekstremnya adalah (1, 2), (-15, 2), (-7, 10), dan (-7, -6). Nilai x terbentang pada [-15, 1] dan y pada [-6, 10]. Latihan: baca pusat, jari-jari, dan rentang nilai x serta y dari x² + (y + 5)² = 20.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan lingkaran pusat sembarang. Ruang subbab sebelumnya ("Rumus jarak ke pusat baru") dan subbab berikutnya ("Menentukan jari-jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk persamaan yang sudah berbentuk penjumlahan dua kuadrat sempurna; teknik melengkapkan kuadrat dibahas di Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus jarak ke pusat baru" sebagai bekal masuk; tanpa bekal itu, bentuk kurung kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menentukan jari-jari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi bentuk acuan utama saat mempelajari rumus bagi adil garis singgung berpusat (a,b) pada Bab 6. Sumber: Thomas, G. B., Weir, M. D., &amp; Hass, J. (2014), Thomas' Calculus, Bab 1.2 hlm. 16–18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bentuk kurung kuadrat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membaca pusat dari (x + 7)² + (y - 2)² = 64 sebagai (7, -2) karena langsung menyalin angka tanpa membalik tanda.</p>
 
   </details>
 
@@ -344,43 +295,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan jari-jari secara tepat dalam rangkaian persamaan lingkaran pusat sembarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menentukan jari-jari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun persamaan lingkaran apabila koordinat pusat P(a,b) dan satu titik Q(x1,y1) yang dilalui lingkaran diketahui.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan jari-jari dalam persamaan lingkaran pusat sembarang</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung nilai kuadrat jari-jari r² langsung dari jarak P ke Q tanpa harus menyederhanakan akar terlebih dahulu</li>
+    <li>Menguji konsistensi bahwa Q ≠ P agar r lebih dari 0</li>
+    <li>Menyusun bentuk baku setelah r² ditemukan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menentukan jari-jari sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — menentukan jari-jari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan lingkaran pusat sembarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika titik Q(x1, y1) terletak pada lingkaran berpusat P(a,b), maka kuadrat jari-jarinya ditentukan secara tunggal oleh r² = (x1 - a)² + (y1 - b)² lebih dari 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menentukan jari-jari diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi menentukan jari-jari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung r² = (x1 - a)² + (y1 - b)² dengan syarat (x1, y1) ≠ (a, b).</li>
+    <li>Masukkan a, b, dan r² ke dalam bentuk (x - a)² + (y - b)² = r².</li>
+    <li>Jika diminta panjang jari-jari, barulah ambil r = √r².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menentukan jari-jari dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada menentukan jari-jari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menentukan jari-jari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menentukan jari-jari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Susunlah persamaan lingkaran berpusat di P(-2, 5) yang melalui titik Q(4, -3). Hitung kuadrat jari-jarinya: r² = (4 - (-2))² + (-3 - 5)² = 6² + (-8)² = 36 + 64 = 100. Jadi jari-jarinya r = 10, dan persamaan bakunya adalah (x + 2)² + (y - 5)² = 100. Verifikasi: substitusi Q(4,-3) menghasilkan 6² + (-8)² = 100, tepat. Latihan: tentukan persamaan lingkaran berpusat di (1, 1) yang melalui titik asal O(0,0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan lingkaran pusat sembarang. Ruang subbab sebelumnya ("Bentuk kurung kuadrat") dan subbab berikutnya ("Contoh pusat di kuadran dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan fokus pada kasus pusat diketahui dan satu titik keliling diketahui; kasus tiga titik keliling tanpa pusat dibahas di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk kurung kuadrat" sebagai bekal masuk; tanpa bekal itu, menentukan jari-jari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pusat di kuadran dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menentukan jari-jari sebagai bahan mentahnya.</p>
+  <p>Menghubungkan jarak dua titik dengan konstruksi persamaan lingkaran baku serta dipakai lagi pada syarat titik luar di Bab 5. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 102.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menentukan jari-jari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan lingkaran pusat sembarang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghitung r = √100 = 10 lalu lupa mengkuadratkannya kembali saat menulis ruas kanan persamaan baku, sehingga tertulis = 10 bukan = 100.</p>
 
   </details>
 
@@ -390,43 +334,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pusat di kuadran dua secara tepat dalam rangkaian persamaan lingkaran pusat sembarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pusat di kuadran dua — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan persamaan lingkaran melalui ujung-ujung diameter atau berpusat di kuadran II beserta verifikasi letaknya terhadap sumbu koordinat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pusat di kuadran dua dalam persamaan lingkaran pusat sembarang</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menentukan pusat P(a,b) sebagai titik tengah ruas garis diameter AB</li>
+    <li>Menghitung r sebagai setengah panjang diameter AB</li>
+    <li>Memeriksa apakah lingkaran berpusat di kuadran II memotong sumbu X atau sumbu Y</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pusat di kuadran dua, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh pusat di kuadran dua) diurai lebih dulu, sebab kekeliruan pada persamaan lingkaran pusat sembarang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika segmen AB dengan A(x1, y1) dan B(x2, y2) merupakan diameter lingkaran, maka pusatnya adalah P((x1+x2)/2, (y1+y2)/2) dan r² = ((x2-x1)² + (y2-y1)²)/4.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pusat di kuadran dua.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pusat di kuadran dua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung pusat P(a,b) = ((x1+x2)/2, (y1+y2)/2); pastikan a kurang dari 0 dan b lebih dari 0 untuk kuadran II.</li>
+    <li>Hitung r² = (x1 - a)² + (y1 - b)².</li>
+    <li>Cek perpotongan sumbu: memotong sumbu Y jika |a| ≤ r, dan memotong sumbu X jika |b| ≤ r.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan lingkaran pusat sembarang yang memuat contoh pusat di kuadran dua: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada contoh pusat di kuadran dua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pusat di kuadran dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pusat di kuadran dua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah lingkaran memiliki diameter dengan titik ujung A(-8, 1) dan B(0, 7). Titik pusatnya P((-8+0)/2, (1+7)/2) = (-4, 4), yang berada di kuadran II (a = -4 kurang dari 0, b = 4 lebih dari 0). Kuadrat jari-jarinya r² = (0 - (-4))² + (7 - 4)² = 16 + 9 = 25, sehingga r = 5. Persamaannya adalah (x + 4)² + (y - 4)² = 25. Karena |-4| = 4 kurang dari 5 dan |4| = 4 kurang dari 5, lingkaran ini memotong kedua sumbu koordinat. Latihan: cari persamaan lingkaran berdiameter C(-6, 2) dan D(-2, 8).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan lingkaran pusat sembarang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menentukan jari-jari") dan subbab berikutnya ("Memeriksa dengan gambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan sifat sudut keliling 90° untuk diameter ((x-x1)(x-x2)+(y-y1)(y-y2)=0) hanya dikenalkan sekilas; perluasannya tidak menggantikan fokus bentuk baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan jari-jari" sebagai bekal masuk; tanpa bekal itu, contoh pusat di kuadran dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan gambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memakai rumus titik tengah dari Buku 10 dan menyiapkan analisis posisi lingkaran terhadap sumbu pada subbab E. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 36–37.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pusat di kuadran dua ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan panjang diameter AB penuh sebagai jari-jari r, sehingga ruas kanan menjadi 4 kali lebih besar dari semestinya.</p>
 
   </details>
 
@@ -436,43 +373,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan gambar secara tepat dalam rangkaian persamaan lingkaran pusat sembarang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dengan gambar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun persamaan lingkaran yang menyinggung sumbu X, sumbu Y, atau kedua sumbu koordinat sekaligus dan memeriksa kewajaran sketsanya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan gambar dalam persamaan lingkaran pusat sembarang</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hubungan r = |b| bila lingkaran menyinggung sumbu X di titik (a, 0)</li>
+    <li>Hubungan r = |a| bila lingkaran menyinggung sumbu Y di titik (0, b)</li>
+    <li>Kasus lingkaran menyinggung kedua sumbu koordinat sehingga |a| = |b| = r</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dengan gambar, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — memeriksa dengan gambar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan lingkaran pusat sembarang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lingkaran berpusat P(a,b) menyinggung sumbu X jika jarak pusat ke sumbu X sama dengan jari-jari (r = |b|), dan menyinggung sumbu Y jika r = |a|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dengan gambar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dengan gambar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Menyinggung sumbu X: r = |b| dengan b ≠ 0, titik singgungnya di (a, 0).</li>
+    <li>Menyinggung sumbu Y: r = |a| dengan a ≠ 0, titik singgungnya di (0, b).</li>
+    <li>Menyinggung kedua sumbu di kuadran tertentu: pusat berbentuk (±r, ±r) sesuai tanda kuadran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan lingkaran pusat sembarang yang memuat memeriksa dengan gambar: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada memeriksa dengan gambar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dengan gambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dengan gambar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan persamaan lingkaran di kuadran IV yang berjari-jari 4 dan menyinggung sumbu X maupun sumbu Y. Di kuadran IV, absis positif dan ordinat negatif, sehingga pusatnya harus P(4, -4) dengan r = 4. Persamaannya adalah (x - 4)² + (y + 4)² = 16. Titik singgung pada sumbu X adalah (4, 0) dan pada sumbu Y adalah (0, -4). Uji: (4-4)² + (0+4)² = 16, tepat. Latihan: tentukan persamaan lingkaran berpusat di (-3, 5) yang menyinggung sumbu X.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan lingkaran pusat sembarang. Ruang subbab sebelumnya ("Contoh pusat di kuadran dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau singgungan terhadap sumbu koordinat x = 0 dan y = 0; singgungan terhadap garis miring y = mx + c dibahas pada Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pusat di kuadran dua" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan gambar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan lingkaran pusat sembarang untuk dipakai pada bab berikutnya, "Bentuk umum persamaan lingkaran". Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi jembatan intuitif antara konsep jarak tegak lurus ke garis lurus (Buku 11) dan garis singgung lingkaran (Bab 6–7). Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.1 hlm. 56–58.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa dengan gambar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tertukar antara r = |a| dan r = |b|: saat menyinggung sumbu X, siswa kerap menyamakan jari-jari dengan absis |a| bukan ordinat |b|.</p>
 
   </details>
 
@@ -481,7 +411,7 @@
 <details>
 <summary><h2>Bab 3: Bentuk umum persamaan lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui menguraikan bentuk kuadrat; Koefisien x dan y; Syarat lingkaran nyata; Menentukan pusat dari bentuk umum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bentuk umum persamaan lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan bentuk baku menjadi bentuk umum polinomial berderajat dua x² + y² + Ax + By + C = 0, menguji syarat eksistensi lingkaran nyata, dan menormalisasi koefisien tak tunggal.</p>
 
   <details>
   <summary><h3>A. Menguraikan bentuk kuadrat</h3></summary>
@@ -489,43 +419,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguraikan bentuk kuadrat secara tepat dalam rangkaian bentuk umum persamaan lingkaran. Pada akhir subbab, pembaca sanggup membedakan menguraikan bentuk kuadrat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bentuk umum persamaan lingkaran.</p>
+  <p>Mengubah persamaan baku (x - a)² + (y - b)² = r² menjadi bentuk umum x² + y² + Ax + By + C = 0 secara tepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguraikan bentuk kuadrat dalam bentuk umum persamaan lingkaran</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ekspansi aljabar (x - a)² = x² - 2ax + a² dan (y - b)² = y² - 2by + b²</li>
+    <li>Pengelompokan suku-suku sejenis dan pemindahan r² ke ruas kiri</li>
+    <li>Pemetaan parameter A = -2a, B = -2b, dan C = a² + b² - r²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menguraikan bentuk kuadrat dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — menguraikan bentuk kuadrat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk umum persamaan lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bentuk umum persamaan lingkaran pada bidang Cartesius adalah x² + y² + Ax + By + C = 0 dengan A, B, C ∈ R yang memenuhi A² + B² - 4C lebih dari 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menguraikan bentuk kuadrat bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal menguraikan bentuk kuadrat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jabarkan (x - a)² + (y - b)² - r² = 0.</li>
+    <li>Susun ulang menurut derajat variabel: x² + y² - 2ax - 2by + (a² + b² - r²) = 0.</li>
+    <li>Tetapkan A = -2a, B = -2b, dan C = a² + b² - r².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bentuk umum persamaan lingkaran diambil kasus yang memuat menguraikan bentuk kuadrat, lalu menguraikan bentuk kuadrat dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menguraikan bentuk kuadrat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menguraikan bentuk kuadrat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Ubah (x - 5)² + (y + 3)² = 16 ke bentuk umum. Penjabaran memberikan (x² - 10x + 25) + (y² + 6y + 9) = 16, lalu x² + y² - 10x + 6y + 34 - 16 = 0, sehingga diperoleh x² + y² - 10x + 6y + 18 = 0. Di sini A = -10, B = 6, dan C = 18. Cek balik: (-10)² + 6² - 4(18) = 100 + 36 - 72 = 64 lebih dari 0. Latihan: nyatakan lingkaran berpusat di (-1, -4) berjari-jari 3√2 dalam bentuk umum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk umum persamaan lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Koefisien x dan y") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konversi hanya dilakukan dari bentuk baku ke bentuk umum; kebalikannya (melengkapkan kuadrat) dibahas pada Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menguraikan bentuk kuadrat meletakkan bekal bagi seluruh rangkaian bentuk umum persamaan lingkaran. Ke depan, hasilnya diteruskan ke "Koefisien x dan y", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan bentuk umum persamaan lingkaran dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan bentuk aljabar polinomial L(x,y) = 0 yang digunakan untuk menghitung kuasa titik (Bab 9) dan garis kuasa (Bab 10). Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 103–104.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menguraikan bentuk kuadrat, kekeliruan khas pembaca adalah tertukar antara menguraikan bentuk kuadrat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa suku tengah -2ax atau 2by saat menjabarkan kuadrat suku dua, atau keliru memindahkan r² tanpa mengubah tanda.</p>
 
   </details>
 
@@ -535,43 +458,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien x dan y secara tepat dalam rangkaian bentuk umum persamaan lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koefisien x dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi ciri khas aljabar persamaan lingkaran di antara persamaan kuadrat dua variabel umum ax² + bxy + cy² + dx + ey + f = 0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok koefisien x dalam bentuk umum persamaan lingkaran</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Syarat mutlak koefisien x² sama dengan koefisien y² (a = c ≠ 0)</li>
+    <li>Syarat mutlak tidak adanya suku perkalian silang xy (b = 0)</li>
+    <li>Peran koefisien linear A dan B dalam menentukan posisi pergeseran pusat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koefisien x dan y dipahami mengikuti pakem cabang Geometri — unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — koefisien x — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk umum persamaan lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Persamaan derajat dua ax² + bxy + cy² + dx + ey + f = 0 hanya dapat merepresentasikan lingkaran apabila a = c ≠ 0, b = 0, dan setelah dibagi a syarat jari-jari nyata terpenuhi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koefisien x dan y bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal koefisien x dan y dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa apakah suku xy absen (b = 0).</li>
+    <li>Periksa apakah koefisien x² dan y² bernilai sama dan tak nol (a = c ≠ 0).</li>
+    <li>Jika A = 0 pada x² + y² + Ax + By + C = 0, pusat berada di sumbu Y; jika B = 0, pusat berada di sumbu X.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bentuk umum persamaan lingkaran diambil kasus yang memuat koefisien x, lalu koefisien x dan y dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koefisien x dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koefisien x dan y harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Periksa keempat persamaan berikut: (1) 2x² + 2y² - 8x + 4y - 10 = 0, (2) x² + y² + xy - 4 = 0, (3) 3x² - 3y² + 6x = 0, (4) x² + 4y² - 2x = 0. Persamaan (1) memenuhi syarat koefisien x² dan y² sama (2 = 2 ≠ 0) tanpa suku xy, dengan pusat (2, -1) dan r² = 4 + 1 + 5 = 10 lebih dari 0, sehingga merupakan lingkaran. Persamaan (2) bukan lingkaran karena ada suku xy; (3) tanda koefisien berlawanan (hiperbola); (4) koefisien berbeda (elips). Latihan: tentukan nilai p agar px² + (2p - 3)y² + 6x - 8y = 0 berpeluang menjadi lingkaran (p = 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk umum persamaan lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menguraikan bentuk kuadrat") dan subbab berikutnya ("Syarat lingkaran nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Identifikasi mendalam mengenai elips, parabola, dan hiperbola berada di Buku 13; di sini cukup membedakan mana yang termasuk lingkaran dan mana yang bukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguraikan bentuk kuadrat" sebagai bekal masuk; tanpa bekal itu, koefisien x dan y kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Syarat lingkaran nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan bentuk umum persamaan lingkaran dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menegaskan batas klasifikasi kurva kuadratik antara Buku 12 (Lingkaran) dan Buku 13 (Irisan Kerucut). Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.2 hlm. 59–60.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada koefisien x dan y, kekeliruan khas pembaca adalah tertukar antara koefisien x dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya melihat pangkat dua pada x dan y tanpa memeriksa apakah tanda kedua koefisien sama dan apakah suku xy bernilai nol.</p>
 
   </details>
 
@@ -581,43 +497,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat lingkaran nyata secara tepat dalam rangkaian bentuk umum persamaan lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai syarat lingkaran nyata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengklasifikasikan persamaan x² + y² + Ax + By + C = 0 menjadi lingkaran nyata, lingkaran titik, atau himpunan kosong berdasarkan nilai diskriminan jari-jari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok syarat lingkaran nyata dalam bentuk umum persamaan lingkaran</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penurunan nilai D_L = A²/4 + B²/4 - C = (A² + B² - 4C)/4</li>
+    <li>Tiga kasus: D_L lebih dari 0 (lingkaran nyata), D_L = 0 (lingkaran titik), D_L kurang dari 0 (lingkaran imajiner)</li>
+    <li>Menentukan batas parameter C agar persamaan menghasilkan lingkaran nyata</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah syarat lingkaran nyata, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (syarat lingkaran nyata) diurai lebih dulu, sebab kekeliruan pada bentuk umum persamaan lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk x² + y² + Ax + By + C = 0, besaran r² = (A² + B²)/4 - C menentukan eksistensi geometris kurva pada bidang real R².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks syarat lingkaran nyata.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada syarat lingkaran nyata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung nilai Δ_R = A² + B² - 4C.</li>
+    <li>Jika Δ_R lebih dari 0, kurva berupa lingkaran nyata dengan jari-jari r = ½√(A² + B² - 4C).</li>
+    <li>Jika Δ_R = 0, hanya satu titik (-A/2, -B/2) yang memenuhi; jika Δ_R kurang dari 0, himpunan penyelesaian di R² adalah kosong.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk umum persamaan lingkaran yang memuat syarat lingkaran nyata: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada syarat lingkaran nyata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada syarat lingkaran nyata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada syarat lingkaran nyata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan rentang nilai k agar persamaan x² + y² - 6x + 8y + k = 0 merepresentasikan lingkaran nyata. Dengan A = -6, B = 8, dan C = k, syarat Δ_R lebih dari 0 memberi (-6)² + 8² - 4k lebih dari 0, yakni 36 + 64 - 4k lebih dari 0, atau 100 lebih dari 4k sehingga k kurang dari 25. Pada k = 25, persamaan menjadi (x - 3)² + (y + 4)² = 0 yang hanya dipenuhi oleh titik tunggal (3, -4). Untuk k = 30, tidak ada pasangan bilangan real (x, y) yang memenuhi. Latihan: uji jenis kurva dari x² + y² + 4x - 2y + 5 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk umum persamaan lingkaran. Ruang subbab sebelumnya ("Koefisien x dan y") dan subbab berikutnya ("Menentukan pusat dari bentuk umum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Lingkaran imajiner (r² kurang dari 0) tidak digambar di bidang real dan tidak dibahas dalam konteks geometri kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koefisien x dan y" sebagai bekal masuk; tanpa bekal itu, syarat lingkaran nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menentukan pusat dari bentuk umum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Syarat A² + B² - 4C lebih dari 0 menjadi prasyarat wajib sebelum menerapkan rumus garis singgung atau kuasa titik. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 36.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada syarat lingkaran nyata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat berpenyiku 90 derajat dan berpelurus 180 derajat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengasumsikan bahwa konstanta C selalu berbanding lurus dengan jari-jari atau harus bernilai negatif; padahal C bisa positif selama C kurang dari (A² + B²)/4.</p>
 
   </details>
 
@@ -627,43 +536,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan pusat dari bentuk umum secara tepat dalam rangkaian bentuk umum persamaan lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menentukan pusat dari bentuk umum dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengekstrak koordinat pusat (-A/2, -B/2) dari bentuk umum x² + y² + Ax + By + C = 0 secara langsung dan memahami asal rumusnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan pusat dari bentuk umum dalam bentuk umum persamaan lingkaran</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembuktian bahwa A = -2a dan B = -2b menghasilkan a = -A/2 dan b = -B/2</li>
+    <li>Kemandirian letak pusat terhadap konstanta C</li>
+    <li>Kasus lingkaran yang melalui titik asal O(0,0) ketika C = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menentukan pusat dari bentuk umum sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — menentukan pusat dari bentuk umum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk umum persamaan lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada persamaan x² + y² + Ax + By + C = 0, koordinat titik pusat lingkaran adalah P(-A/2, -B/2) selama A² + B² - 4C lebih dari 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menentukan pusat dari bentuk umum diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi menentukan pusat dari bentuk umum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pastikan koefisien x² dan y² sudah bernilai 1.</li>
+    <li>Ambil koefisien x yaitu A dan koefisien y yaitu B (perhatikan tanda positif/negatifnya).</li>
+    <li>Hitung koordinat pusat P(-A/2, -B/2).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menentukan pusat dari bentuk umum dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada menentukan pusat dari bentuk umum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menentukan pusat dari bentuk umum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menentukan pusat dari bentuk umum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tentukan pusat lingkaran x² + y² + 12x - 14y + 21 = 0. Diperoleh A = 12 dan B = -14, sehingga pusatnya P(-12/2, -(-14)/2) = (-6, 7). Cek syarat nyata: (-6)² + 7² - 21 = 36 + 49 - 21 = 64 lebih dari 0, jadi pusat (-6, 7) sah dengan r = 8. Sebagai kasus khusus, x² + y² - 8x + 6y = 0 memiliki C = 0, berpusat di (4, -3) dan pasti melalui O(0,0) dengan r = 5. Latihan: tentukan pusat lingkaran x² + y² - 5x + 7y - 1 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk umum persamaan lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Syarat lingkaran nyata") dan subbab berikutnya ("Contoh koefisien bukan satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus (-A/2, -B/2) tidak boleh langsung diterapkan sebelum koefisien x² dan y² dinormalisasi menjadi 1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat lingkaran nyata" sebagai bekal masuk; tanpa bekal itu, menentukan pusat dari bentuk umum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh koefisien bukan satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menentukan pusat dari bentuk umum sebagai bahan mentahnya.</p>
+  <p>Koordinat pusat ini menjadi input langsung untuk menghitung jarak antar-pusat pada Bab 11 dan garis sentral pada Bab 10. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 93.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menentukan pusat dari bentuk umum rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bentuk umum persamaan lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa memberi tanda minus di depan A/2 dan B/2 sehingga pusat terbalik kuadrannya.</p>
 
   </details>
 
@@ -673,43 +575,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh koefisien bukan satu secara tepat dalam rangkaian bentuk umum persamaan lingkaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh koefisien bukan satu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menormalisasi persamaan lingkaran berbentuk kx² + ky² + Dx + Ey + F = 0 (k ≠ 0, k ≠ 1) sebelum menentukan pusat, jari-jari, dan titik potong.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh koefisien bukan satu dalam bentuk umum persamaan lingkaran</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Langkah pembagian seluruh suku dengan k (termasuk suku konstanta F)</li>
+    <li>Penentuan A = D/k, B = E/k, C = F/k dengan operasi pecahan yang cermat</li>
+    <li>Penerapan pada persamaan dengan koefisien pecahan atau bilangan bulat besar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh koefisien bukan satu, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — contoh koefisien bukan satu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk umum persamaan lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk persamaan kx² + ky² + Dx + Ey + F = 0 dengan k ≠ 0, bentuk umum terstandardisasi diperoleh dengan membagi seluruh persamaan oleh k sehingga A = D/k, B = E/k, dan C = F/k.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh koefisien bukan satu.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh koefisien bukan satu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Verifikasi bahwa koefisien x² dan y² sama-sama k ≠ 0.</li>
+    <li>Bagi semua suku dengan k: x² + y² + (D/k)x + (E/k)y + (F/k) = 0.</li>
+    <li>Hitung pusat (-D/(2k), -E/(2k)) dan r = √((D² + E² - 4kF)/(4k²)).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk umum persamaan lingkaran yang memuat contoh koefisien bukan satu: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada contoh koefisien bukan satu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh koefisien bukan satu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh koefisien bukan satu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan pusat dan jari-jari lingkaran 4x² + 4y² - 16x + 24y - 44 = 0. Bagi seluruh suku dengan 4 sehingga menjadi x² + y² - 4x + 6y - 11 = 0. Dari sini A = -4, B = 6, dan C = -11. Pusatnya adalah (-(-4)/2, -6/2) = (2, -3), sedangkan r² = 2² + (-3)² - (-11) = 4 + 9 + 11 = 24, sehingga r = √24 = 2√6. Latihan: normalisasi dan cari pusat serta jari-jari dari 2x² + 2y² + 6x - 10y + 9 = 0 (pusat (-3/2, 5/2), r = 2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bentuk umum persamaan lingkaran. Ruang subbab sebelumnya ("Menentukan pusat dari bentuk umum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada persamaan dua variabel berkoefisien seragam k; kasus koefisien berbeda bukan lingkaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan pusat dari bentuk umum" sebagai bekal masuk; tanpa bekal itu, contoh koefisien bukan satu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bentuk umum persamaan lingkaran untuk dipakai pada bab berikutnya, "Menentukan pusat dan jari-jari". Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sangat penting saat mengerjakan berkas lingkaran L1 + λL2 = 0 pada Bab 14 karena hasil penjumlahannya memiliki koefisien (1 + λ) di depan x² dan y². Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.1 hlm. 139–140.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh koefisien bukan satu ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung mengambil pusat (-D/2, -E/2) tanpa membagi D dan E dengan k terlebih dahulu, yang menghasilkan pusat meleset sebesar faktor k.</p>
 
   </details>
 
@@ -718,7 +613,7 @@
 <details>
 <summary><h2>Bab 4: Menentukan pusat dan jari-jari</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui melengkapkan kuadrat sempurna; Membaca pusat; Menghitung jari-jari; Memeriksa jari-jari positif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan pusat dan jari-jari sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pengubahan bentuk umum menjadi bentuk baku melalui teknik melengkapkan kuadrat sempurna, ekstraksi jari-jari radikal, uji parameter eksistensi, dan konversi ke bentuk parametrik.</p>
 
   <details>
   <summary><h3>A. Melengkapkan kuadrat sempurna</h3></summary>
@@ -726,40 +621,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melengkapkan kuadrat sempurna secara tepat dalam rangkaian menentukan pusat dan jari-jari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok melengkapkan kuadrat sempurna tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengubah persamaan umum lingkaran ke bentuk baku menggunakan teknik melengkapkan kuadrat sempurna secara aljabar tanpa bergantung pada hafalan rumus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melengkapkan kuadrat sempurna dalam menentukan pusat dan jari-jari</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengelompokan suku x bersama x dan suku y bersama y di ruas kiri</li>
+    <li>Penambahan (A/2)² dan (B/2)² secara seimbang pada kedua ruas persamaan</li>
+    <li>Pemfaktoran menjadi (x + A/2)² + (y + B/2)² = r²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti melengkapkan kuadrat sempurna sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (melengkapkan kuadrat sempurna) diurai lebih dulu, sebab kekeliruan pada menentukan pusat dan jari-jari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Melengkapkan kuadrat sempurna mengubah ekspresi x² + Ax menjadi (x + A/2)² - (A/2)² sehingga dua kuadrat sempurna dalam x dan y dapat dibentuk secara simultan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur melengkapkan kuadrat sempurna diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi melengkapkan kuadrat sempurna pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pindahkan konstanta C ke ruas kanan: (x² + Ax) + (y² + By) = -C.</li>
+    <li>Tambahkan (A/2)² + (B/2)² pada kedua ruas agar keseimbangan persamaan terjaga.</li>
+    <li>Faktorkan ruas kiri menjadi (x + A/2)² + (y + B/2)² = (A/2)² + (B/2)² - C.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus melengkapkan kuadrat sempurna dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada melengkapkan kuadrat sempurna, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data melengkapkan kuadrat sempurna yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang melengkapkan kuadrat sempurna dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ubah x² + y² + 10x - 8y + 5 = 0 ke bentuk baku. Kelompokkan: (x² + 10x) + (y² - 8y) = -5. Setengah dari 10 adalah 5 (kuadratnya 25) dan setengah dari -8 adalah -4 (kuadratnya 16). Tambahkan 25 + 16 ke kedua ruas: (x² + 10x + 25) + (y² - 8y + 16) = -5 + 25 + 16, sehingga (x + 5)² + (y - 4)² = 36. Diperoleh pusat (-5, 4) dan jari-jari r = 6. Latihan: lengkapkan kuadrat untuk x² + y² - 3x + 5y - 1/2 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan pusat dan jari-jari. Ruang subbab berikutnya ("Membaca pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik hanya diterapkan pada bentuk polinomial lingkaran terstandardisasi (koefisien x² dan y² bernilai 1).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, melengkapkan kuadrat sempurna meletakkan bekal bagi seluruh rangkaian menentukan pusat dan jari-jari. Ke depan, hasilnya diteruskan ke "Membaca pusat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil melengkapkan kuadrat sempurna sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar pembuktian rumus (-A/2, -B/2) di Bab 3 sekaligus teknik aljabar yang dipakai kembali untuk parabola dan elips di Buku 13. Sumber: Purcell, E. J., Varberg, D., &amp; Rigdon, S. E. (2007), Calculus, Bab 0.4 hlm. 23.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan (A/2)² dan (B/2)² di ruas kiri tetapi lupa menambahkannya di ruas kanan, sehingga nilai r² salah.</p>
 
   </details>
 
@@ -769,43 +660,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca pusat secara tepat dalam rangkaian menentukan pusat dan jari-jari. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca pusat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan letak kuadran atau posisi pada sumbu dari pusat lingkaran setelah pengubahan bentuk umum, termasuk untuk koefisien pecahan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca pusat dalam menentukan pusat dan jari-jari</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Membaca pusat (a,b) dari hasil pemfaktoran (x - a)² + (y - b)² = r²</li>
+    <li>Penentuan kuadran I, II, III, IV atau sumbu koordinat berdasarkan tanda a dan b</li>
+    <li>Penanganan pusat berkoordinat rasional pecahan ketika A atau B bernilai ganjil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca pusat sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (membaca pusat) diurai lebih dulu, sebab kekeliruan pada menentukan pusat dan jari-jari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pusat lingkaran (a,b) adalah titik tetap yang berjarak sama terhadap seluruh titik pada kurva; letaknya terhadap kuadran ditentukan oleh tanda (a, b).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca pusat diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi membaca pusat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jika diperoleh (x + p)² + (y - q)² = r², maka a = -p dan b = q.</li>
+    <li>Cek kuadran: I (+,+), II (-,+), III (-,-), IV (+,-); jika salah satu nol maka berada pada sumbu.</li>
+    <li>Periksa ulang dengan menyubstitusikan A = -2a dan B = -2b ke persamaan awal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca pusat dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada membaca pusat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca pusat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca pusat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Diketahui persamaan x² + y² - 7x + 3y - 10 = 0. Melengkapkan kuadrat memberi (x - 7/2)² + (y + 3/2)² = 10 + 49/4 + 9/4 = 98/4 = 49/2. Pusat lingkaran adalah P(7/2, -3/2) = (3,5; -1,5), yang terletak di kuadran IV karena x lebih dari 0 dan y kurang dari 0. Jarak pusat ke sumbu X adalah 1,5 dan ke sumbu Y adalah 3,5. Latihan: tentukan posisi kuadran pusat dari 3x² + 3y² + 15x - 12y - 6 = 0 (pusat (-5/2, 2), kuadran II).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan pusat dan jari-jari dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Melengkapkan kuadrat sempurna") dan subbab berikutnya ("Menghitung jari-jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rotasi sumbu karena persamaan lingkaran tidak mengandung suku xy.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melengkapkan kuadrat sempurna" sebagai bekal masuk; tanpa bekal itu, membaca pusat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung jari-jari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca pusat sebagai bahan mentahnya.</p>
+  <p>Memanfaatkan sistem kuadran dari Buku 10 untuk memvalidasi lokasi pusat hasil aljabar. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 93–94.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca pusat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menentukan pusat dan jari-jari. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah membagi koefisien ganjil, misalnya menganggap setengah dari -7 adalah -3,5 tetapi mengkuadratkannya menjadi -12,25 alih-alih +49/4.</p>
 
   </details>
 
@@ -815,43 +699,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung jari-jari secara tepat dalam rangkaian menentukan pusat dan jari-jari. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung jari-jari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung jari-jari lingkaran secara eksak dalam bentuk bilangan bulat, pecahan, maupun bentuk akar paling sederhana.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung jari-jari dalam menentukan pusat dan jari-jari</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Evaluasi r = √(a² + b² - C) maupun r = ½√(A² + B² - 4C)</li>
+    <li>Penyederhanaan bentuk akar √(m·k²) = k√m</li>
+    <li>Perhitungan luas L = πr² dan keliling K = 2πr dalam bentuk eksak π</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung jari-jari sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — menghitung jari-jari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan pusat dan jari-jari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jari-jari r adalah bilangan real positif yang kuadratnya sama dengan ruas kanan bentuk baku, yakni r = √(a² + b² - C).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung jari-jari diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung jari-jari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pilih metode tercepat: gunakan r = √(a² + b² - C) bila pusat (a,b) sudah diketahui bulat.</li>
+    <li>Gunakan r = ½√(A² + B² - 4C) bila A atau B ganjil agar terhindar dari pecahan berulang.</li>
+    <li>Sederhanakan akar dengan mengekstrak faktor kuadrat sempurna terbesar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung jari-jari dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada menghitung jari-jari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung jari-jari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung jari-jari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung jari-jari dan luas lingkaran x² + y² + 6x - 10y - 14 = 0. Pusatnya adalah (-3, 5). Dengan rumus r = √((-3)² + 5² - (-14)) = √(9 + 25 + 14) = √48. Faktorkan 48 = 16 × 3, sehingga r = 4√3 satuan. Luas lingkaran adalah πr² = 48π satuan luas dan kelilingnya 8π√3 satuan panjang. Sebagai pembanding untuk A ganjil, x² + y² + 3x - 4y - 2 = 0 memberi r = ½√(9 + 16 - 4(-2)) = ½√33. Latihan: hitung jari-jari eksak 2x² + 2y² - 4x + 8y - 14 = 0 (r = √12 = 2√3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan pusat dan jari-jari. Ruang subbab sebelumnya ("Membaca pusat") dan subbab berikutnya ("Memeriksa jari-jari positif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Semua perhitungan tetap mempertahankan bentuk eksak radikal dan π kecuali soal meminta pendekatan desimal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca pusat" sebagai bekal masuk; tanpa bekal itu, menghitung jari-jari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jari-jari positif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung jari-jari sebagai bahan mentahnya.</p>
+  <p>Nilai jari-jari eksak ini dibutuhkan untuk memeriksa kedudukan titik (Bab 5) dan dua lingkaran (Bab 11). Sumber: Thomas, G. B., Weir, M. D., &amp; Hass, J. (2014), Thomas' Calculus, Bab 1.2 hlm. 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung jari-jari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menentukan pusat dan jari-jari. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa mengalikan faktor ½ saat memakai rumus r = ½√(A² + B² - 4C), sehingga jari-jari terhitung dua kali lipat lebih besar.</p>
 
   </details>
 
@@ -861,43 +738,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jari-jari positif secara tepat dalam rangkaian menentukan pusat dan jari-jari. Pada akhir subbab, pembaca sanggup membedakan memeriksa jari-jari positif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan pusat dan jari-jari.</p>
+  <p>Menentukan himpunan nilai parameter bebas (seperti m atau k) agar persamaan lingkaran memiliki jari-jari r lebih dari 0 atau memenuhi batas jari-jari tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jari-jari positif dalam menentukan pusat dan jari-jari</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pertidaksamaan kuadrat atau linear dari syarat a² + b² - C lebih dari 0</li>
+    <li>Penentuan nilai minimum jari-jari lingkaran yang bergantung pada satu parameter</li>
+    <li>Pemeriksaan tanda pada koefisien x² dan y² bila ikut mengandung parameter</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jari-jari positif dipahami mengikuti pakem cabang Geometri — unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (memeriksa jari-jari positif) diurai lebih dulu, sebab kekeliruan pada menentukan pusat dan jari-jari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sebuah keluarga persamaan berparameter t merepresentasikan lingkaran nyata jika dan hanya jika koefisien kuadratiknya tak nol dan sama serta fungsi kuadrat jari-jari r²(t) lebih dari 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jari-jari positif bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa jari-jari positif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Ekspresikan pusat (a(t), b(t)) dan C(t) dalam parameter t.</li>
+    <li>Susun pertidaksamaan r²(t) = a(t)² + b(t)² - C(t) lebih dari 0.</li>
+    <li>Selesaikan pertidaksamaan kuadrat/linear untuk mendapatkan interval nilai t yang sah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan pusat dan jari-jari diambil kasus yang memuat memeriksa jari-jari positif, lalu memeriksa jari-jari positif dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jari-jari positif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jari-jari positif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan semua nilai real m agar x² + y² - 2mx + 4(m - 1)y + 5m² - 4 = 0 merupakan lingkaran nyata, lalu cari jari-jari maksimumnya. Pusatnya adalah (m, -2m + 2). Maka r²(m) = m² + (-2m + 2)² - (5m² - 4) = m² + 4m² - 8m + 4 - 5m² + 4 = -8m + 8. Syarat r²(m) lebih dari 0 menghasilkan -8m + 8 lebih dari 0, sehingga m kurang dari 1. Tidak ada batas atas untuk r saat m menuju -∞. Untuk contoh kuadratik, jika C = 2m² + 12, maka r²(m) = 3m² - 8m - 8 lebih dari 0. Latihan: tentukan nilai p agar x² + y² + 2px - 4py + 6p - 3 = 0 berjari-jari 3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan pusat dan jari-jari. Ruang subbab sebelumnya ("Menghitung jari-jari") dan subbab berikutnya ("Contoh bentuk umum berkurung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis fungsi r²(t) terbatas pada pertidaksamaan aljabar polinomial derajat satu dan dua tanpa kalkulus diferensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung jari-jari" sebagai bekal masuk; tanpa bekal itu, memeriksa jari-jari positif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh bentuk umum berkurung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan menentukan pusat dan jari-jari dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pertidaksamaan parameter ini muncul kembali saat menyaring nilai λ yang valid pada berkas lingkaran Bab 14. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 38.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa jari-jari positif, kekeliruan khas pembaca adalah tertukar antara memeriksa jari-jari positif dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menuliskan syarat r² ≥ 0 alih-alih r² lebih dari 0 saat soal menuntut lingkaran nyata (tidak termasuk lingkaran titik).</p>
 
   </details>
 
@@ -907,43 +777,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bentuk umum berkurung secara tepat dalam rangkaian menentukan pusat dan jari-jari. Pada akhir subbab, pembaca sanggup membedakan contoh bentuk umum berkurung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan pusat dan jari-jari.</p>
+  <p>Mengonversi persamaan lingkaran antara bentuk umum, bentuk baku berkurung, dan persamaan parametrik trigonometris x = a + r cos θ, y = b + r sin θ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh bentuk umum berkurung dalam menentukan pusat dan jari-jari</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Konversi bentuk baku (x - a)² + (y - b)² = r² ke persamaan parametrik</li>
+    <li>Eliminasi parameter θ dengan identitas cos²θ + sin²θ = 1 untuk kembali ke bentuk baku</li>
+    <li>Menentukan koordinat titik pada sudut tertentu θ pada lingkaran berpusat sembarang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh bentuk umum berkurung dipahami mengikuti pakem cabang Geometri — unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — contoh bentuk umum berkurung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan pusat dan jari-jari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Persamaan parametrik lingkaran berpusat P(a,b) dan jari-jari r lebih dari 0 adalah x(θ) = a + r cos θ, y(θ) = b + r sin θ untuk parameter sudut 0 ≤ θ kurang dari 2π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bentuk umum berkurung bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal contoh bentuk umum berkurung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Untuk mengubah bentuk umum ke parametrik: cari pusat (a,b) dan r terlebih dahulu.</li>
+    <li>Tuliskan x = a + r cos θ dan y = b + r sin θ.</li>
+    <li>Untuk kembali ke bentuk Kartesius: tulis cos θ = (x - a)/r, sin θ = (y - b)/r, lalu kuadratkan dan jumlahkan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan pusat dan jari-jari diambil kasus yang memuat contoh bentuk umum berkurung, lalu contoh bentuk umum berkurung dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh bentuk umum berkurung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh bentuk umum berkurung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Nyatakan lingkaran x² + y² - 4x + 6y - 3 = 0 dalam bentuk baku dan parametrik, lalu tentukan titik pada θ = 60°. Melengkapkan kuadrat memberi (x - 2)² + (y + 3)² = 4 + 9 + 3 = 16, sehingga pusat (2, -3) dan r = 4. Persamaan parametriknya adalah x = 2 + 4 cos θ dan y = -3 + 4 sin θ. Pada θ = 60°: x = 2 + 4(1/2) = 4 dan y = -3 + 4(√3/2) = -3 + 2√3. Verifikasi: (4 - 2)² + (-3 + 2√3 + 3)² = 4 + 12 = 16, tepat. Latihan: ubah x = -1 + 5 cos θ, y = 4 + 5 sin θ menjadi bentuk umum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan pusat dan jari-jari. Ruang subbab sebelumnya ("Memeriksa jari-jari positif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Parameter sudut θ dibatasi pada lingkaran penuh [0, 2π) tanpa membahas lintasan gerak bergantung waktu t yang kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jari-jari positif" sebagai bekal masuk; tanpa bekal itu, contoh bentuk umum berkurung kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan pusat dan jari-jari untuk dipakai pada bab berikutnya, "Kedudukan titik terhadap lingkaran". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan menentukan pusat dan jari-jari dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan geometri analitik lingkaran dengan trigonometri dasar (Bab 14 Trigonometri di bidang yang sama) dan menjadi pengantar bentuk parametrik irisan kerucut di Buku 13. Sumber: Leithold, L. (1996), The Calculus 7, Bab 10.1 hlm. 752–754.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh bentuk umum berkurung, kekeliruan khas pembaca adalah tertukar antara contoh bentuk umum berkurung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menukar posisi cos θ dan sin θ (x = a + r sin θ) yang mengubah orientasi sudut acuan sumbu X positif tanpa disadari.</p>
 
   </details>
 
@@ -952,7 +815,7 @@
 <details>
 <summary><h2>Bab 5: Kedudukan titik terhadap lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui titik di dalam; Titik tepat pada lingkaran; Titik di luar; Uji dengan jarak ke pusat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kedudukan titik terhadap lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menetapkan kriteria aljabar dan geometris untuk menentukan posisi titik di dalam, pada, atau di luar lingkaran, serta menghitung jarak ekstrem titik ke keliling.</p>
 
   <details>
   <summary><h3>A. Titik di dalam</h3></summary>
@@ -960,43 +823,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik di dalam secara tepat dalam rangkaian kedudukan titik terhadap lingkaran. Pada akhir subbab, pembaca sanggup membedakan titik di dalam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kedudukan titik terhadap lingkaran.</p>
+  <p>Menentukan apakah suatu titik berada di interior (di dalam) lingkaran melalui uji jarak ke pusat maupun uji substitusi ruas kiri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok titik di dalam dalam kedudukan titik terhadap lingkaran</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kriteria geometris: jarak titik Q ke pusat P lebih kecil daripada jari-jari (d(Q,P) kurang dari r)</li>
+    <li>Kriteria aljabar baku: (x1 - a)² + (y1 - b)² kurang dari r²</li>
+    <li>Kriteria aljabar umum: x1² + y1² + Ax1 + By1 + C kurang dari 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik di dalam, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — titik di dalam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kedudukan titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Titik Q(x1, y1) dikatakan berada di dalam (interior) lingkaran berpusat P(a,b) berjari-jari r jika 0 ≤ d(Q, P) kurang dari r, atau ekuivalen dengan nilai bentuk umum L(x1, y1) kurang dari 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik di dalam.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik di dalam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Substitusikan (x1, y1) ke L(x,y) = (x - a)² + (y - b)² - r² atau x² + y² + Ax + By + C.</li>
+    <li>Pastikan koefisien x² dan y² sudah bernilai +1 sebelum menilai tanda.</li>
+    <li>Jika L(x1, y1) kurang dari 0, maka titik terletak di dalam lingkaran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kedudukan titik terhadap lingkaran yang memuat titik di dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada titik di dalam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik di dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik di dalam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Uji apakah titik Q(1, -2) berada di dalam lingkaran x² + y² - 4x + 2y - 11 = 0. Substitusikan x = 1 dan y = -2 ke ruas kiri: L(1, -2) = 1² + (-2)² - 4(1) + 2(-2) - 11 = 1 + 4 - 4 - 4 - 11 = -14 kurang dari 0. Karena hasilnya negatif, Q(1, -2) terletak di dalam lingkaran. Verifikasi geometris: pusat P(2, -1) dan r = √(4 + 1 + 11) = 4; jarak PQ = √((1-2)² + (-2+1)²) = √2 ≈ 1,414 kurang dari 4, konsisten. Latihan: tentukan batas nilai m agar titik (m, 1) berada di dalam lingkaran (x - 2)² + (y + 1)² = 13.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kedudukan titik terhadap lingkaran. Ruang subbab berikutnya ("Titik tepat pada lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada titik interior; tidak mencakup penghitungan panjang garis singgung karena titik di dalam lingkaran tidak memiliki garis singgung real.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titik di dalam meletakkan bekal bagi seluruh rangkaian kedudukan titik terhadap lingkaran. Ke depan, hasilnya diteruskan ke "Titik tepat pada lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Nilai L(x1, y1) kurang dari 0 langsung berhubungan dengan kuasa titik negatif yang dirumuskan pada Bab 9. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 105.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada titik di dalam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menguji tanda pada persamaan yang koefisien x² dan y²-nya negatif (misalnya -x² - y² + 4 = 0), sehingga tanda pertidaksamaan menjadi terbalik.</p>
 
   </details>
 
@@ -1006,43 +862,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik tepat pada lingkaran secara tepat dalam rangkaian kedudukan titik terhadap lingkaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titik tepat pada lingkaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memverifikasi keanggotaan titik pada keliling lingkaran dan menentukan koordinat tak diketahui pada titik yang dijamin berada pada lingkaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok titik tepat pada lingkaran dalam kedudukan titik terhadap lingkaran</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kriteria kesamaan tepat: (x1 - a)² + (y1 - b)² = r² atau L(x1, y1) = 0</li>
+    <li>Menentukan nilai absis atau ordinat yang hilang dari titik pada keliling</li>
+    <li>Verifikasi syarat titik singgung sebelum menyusun persamaan garis singgung</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titik tepat pada lingkaran dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — titik tepat pada lingkaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kedudukan titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Titik Q(x1, y1) terletak tepat pada lingkaran apabila memenuhi L(x1, y1) = 0, yang berarti jaraknya ke pusat P(a,b) persis sama dengan jari-jari r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titik tepat pada lingkaran bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal titik tepat pada lingkaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Substitusikan koordinat titik Q(x1, y1) ke persamaan lingkaran.</li>
+    <li>Jika ruas kiri bernilai 0 (pada bentuk = 0) atau sama dengan r² (pada bentuk baku), titik berada pada lingkaran.</li>
+    <li>Jika terdapat satu koordinat tak diketahui (misalnya y1), selesaikan persamaan kuadrat yang muncul.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kedudukan titik terhadap lingkaran diambil kasus yang memuat titik tepat pada lingkaran, lalu titik tepat pada lingkaran dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titik tepat pada lingkaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titik tepat pada lingkaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diketahui lingkaran L: x² + y² + 6x - 4y - 12 = 0. Titik T(1, k) terletak pada lingkaran L. Substitusikan x = 1 dan y = k: 1² + k² + 6(1) - 4k - 12 = 0, yang menyederhanakan diri menjadi k² - 4k - 5 = 0. Pemfaktoran (k - 5)(k + 1) = 0 menghasilkan k = 5 atau k = -1. Verifikasi: untuk T1(1, 5), 1 + 25 + 6 - 20 - 12 = 0; untuk T2(1, -1), 1 + 1 + 6 + 4 - 12 = 0. Latihan: periksa apakah titik (-7, 2) tepat pada lingkaran (x + 3)² + (y - 5)² = 25.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kedudukan titik terhadap lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Titik di dalam") dan subbab berikutnya ("Titik di luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menentukan apakah titik berada pada kurva atau mencari koordinat titik tersebut; garis singgung di titik ini dibahas pada Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik di dalam" sebagai bekal masuk; tanpa bekal itu, titik tepat pada lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik di luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kedudukan titik terhadap lingkaran dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pengecekan L(x1, y1) = 0 adalah langkah verifikasi wajib di Bab 6 sebelum memakai rumus bagi adil garis singgung. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.1 hlm. 55.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada titik tepat pada lingkaran, kekeliruan khas pembaca adalah tertukar antara titik tepat pada lingkaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langsung menggunakan rumus garis singgung di satu titik tanpa memeriksa terlebih dahulu apakah L(x1, y1) benar-benar nol.</p>
 
   </details>
 
@@ -1052,43 +901,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik di luar secara tepat dalam rangkaian kedudukan titik terhadap lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai titik di luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengidentifikasi titik di luar (eksterior) lingkaran serta menghitung selisih kuadrat jarak yang menjadi dasar panjang garis singgung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok titik di luar dalam kedudukan titik terhadap lingkaran</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kriteria geometris d(Q, P) lebih dari r dan kriteria aljabar L(x1, y1) lebih dari 0</li>
+    <li>Hubungan d(Q, P)² - r² lebih dari 0 dengan segitiga siku-siku pusat–titik singgung–titik luar</li>
+    <li>Penentuan himpunan parameter agar suatu titik tetap berada di luar lingkaran</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik di luar, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — titik di luar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kedudukan titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Titik Q(x1, y1) terletak di luar (eksterior) lingkaran L apabila jarak d(Q, P) lebih dari r, atau secara aljabar L(x1, y1) lebih dari 0 pada persamaan terstandardisasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik di luar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik di luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Evaluasi L(x1, y1) = (x1 - a)² + (y1 - b)² - r².</li>
+    <li>Jika L(x1, y1) lebih dari 0, titik Q berada di luar lingkaran.</li>
+    <li>Nilai positif √L(x1, y1) menyatakan panjang ruas garis singgung dari Q ke lingkaran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kedudukan titik terhadap lingkaran yang memuat titik di luar: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada titik di luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik di luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik di luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Uji posisi titik R(8, -1) terhadap lingkaran (x - 2)² + (y - 3)² = 25. Hitung L(8, -1) = (8 - 2)² + (-1 - 3)² - 25 = 36 + 16 - 25 = 27 lebih dari 0. Karena L lebih dari 0, titik R berada di luar lingkaran dengan jarak ke pusat PR = √52 = 2√13 lebih dari 5. Lebih jauh, panjang segmen garis singgung dari R ke lingkaran adalah √27 = 3√3 satuan. Latihan: tentukan nilai p agar titik (p, 2) terletak di luar lingkaran x² + y² - 2x + 4y - 4 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kedudukan titik terhadap lingkaran. Ruang subbab sebelumnya ("Titik tepat pada lingkaran") dan subbab berikutnya ("Uji dengan jarak ke pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengidentifikasi posisi eksterior dan panjang jarak kuadrat; konstruksi dua persamaan garis singgung dibahas di Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik tepat pada lingkaran" sebagai bekal masuk; tanpa bekal itu, titik di luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji dengan jarak ke pusat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi prasyarat mutlak untuk eksistensi dua garis singgung pada Bab 8 dan kuasa titik positif pada Bab 9. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 39.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada titik di luar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira nilai L(x1, y1) = 27 adalah panjang garis singgung itu sendiri, padahal 27 adalah kuadrat panjangnya (panjang sebenarnya √27).</p>
 
   </details>
 
@@ -1098,43 +940,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji dengan jarak ke pusat secara tepat dalam rangkaian kedudukan titik terhadap lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji dengan jarak ke pusat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung jarak terdekat dan jarak terjauh antara suatu titik sembarang Q(x1,y1) dengan titik-titik pada keliling lingkaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok uji dengan jarak ke pusat dalam kedudukan titik terhadap lingkaran</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Garis hubung pusat P ke titik Q yang memotong keliling pada dua titik ekstrem</li>
+    <li>Jarak terdekat |d(P,Q) - r| dan jarak terjauh d(P,Q) + r</li>
+    <li>Menentukan koordinat titik pada lingkaran yang terdekat dan terjauh dari Q</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji dengan jarak ke pusat sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — uji dengan jarak ke pusat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kedudukan titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk lingkaran berpusat P(a,b) berjari-jari r dan titik sembarang Q(x1, y1) ≠ P, jarak terdekat dari Q ke keliling adalah |PQ - r| dan jarak terjauhnya adalah PQ + r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji dengan jarak ke pusat diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi uji dengan jarak ke pusat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan pusat P(a,b) dan jari-jari r, lalu hitung jarak PQ = √((x1 - a)² + (y1 - b)²).</li>
+    <li>Jarak terdekat = |PQ - r| (berlaku baik untuk Q di dalam maupun di luar lingkaran).</li>
+    <li>Jarak terjauh = PQ + r; koordinat titik ekstrem diperoleh dengan vektor satuan (Q - P)/PQ.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji dengan jarak ke pusat dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada uji dengan jarak ke pusat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji dengan jarak ke pusat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji dengan jarak ke pusat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Diketahui lingkaran (x - 1)² + (y - 2)² = 9 (pusat P(1,2), r = 3) dan titik Q(7, 10). Jarak PQ = √((7 - 1)² + (10 - 2)²) = √(36 + 64) = 10. Karena PQ = 10 lebih dari 3, titik Q berada di luar lingkaran. Jarak terdekat Q ke lingkaran adalah 10 - 3 = 7 satuan, sedangkan jarak terjauhnya adalah 10 + 3 = 13 satuan. Vektor satuan arah PQ adalah (6/10, 8/10) = (0,6; 0,8), sehingga titik terdekat pada keliling adalah (1 + 3(0,6), 2 + 3(0,8)) = (2,8; 4,4). Latihan: hitung jarak terdekat dan terjauh titik (3, 5) ke lingkaran (x - 1)² + (y - 2)² = 25 (di dalam lingkaran).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kedudukan titik terhadap lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Titik di luar") dan subbab berikutnya ("Contoh titik pada sumbu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika Q berimpit dengan pusat P, maka semua titik keliling berjarak sama yaitu r (tidak ada titik tunggal terdekat/terjauh).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik di luar" sebagai bekal masuk; tanpa bekal itu, uji dengan jarak ke pusat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh titik pada sumbu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji dengan jarak ke pusat sebagai bahan mentahnya.</p>
+  <p>Penerapan pertidaksamaan segitiga pada jarak titik yang berguna untuk pemodelan jarak minimum/maksimum radar di Bab 17. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.1 hlm. 27–28.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada uji dengan jarak ke pusat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kedudukan titik terhadap lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menulis jarak terdekat selalu PQ - r tanpa tanda nilai mutlak; bila titik Q di dalam lingkaran (PQ kurang dari r), hasilnya menjadi negatif.</p>
 
   </details>
 
@@ -1144,43 +979,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik pada sumbu secara tepat dalam rangkaian kedudukan titik terhadap lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh titik pada sumbu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis irisan lingkaran dengan sumbu X dan sumbu Y serta menggambar daerah himpunan penyelesaian pertidaksamaan cakram pada bidang koordinat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh titik pada sumbu dalam kedudukan titik terhadap lingkaran</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menentukan titik potong lingkaran dengan sumbu X (y = 0) dan sumbu Y (x = 0)</li>
+    <li>Uji posisi titik-titik uji pada sumbu untuk menentukan arsiran daerah dalam atau luar lingkaran</li>
+    <li>Irisan dua pertidaksamaan daerah lingkaran sederhana (cincin/annulus sepusat)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh titik pada sumbu sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh titik pada sumbu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kedudukan titik terhadap lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Titik potong lingkaran dengan sumbu X diperoleh dengan menyubstitusikan y = 0 ke persamaan lingkaran, sedangkan daerah cincin (annulus) didefinisikan oleh r1² ≤ (x - a)² + (y - b)² ≤ r2².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh titik pada sumbu diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh titik pada sumbu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Untuk sumbu X (y = 0): selesaikan x² + Ax + C = 0; diskriminan A² - 4C menentukan banyak titik potong (2, 1, atau 0).</li>
+    <li>Untuk sumbu Y (x = 0): selesaikan y² + By + C = 0; diskriminan B² - 4C menentukan banyak titik potong.</li>
+    <li>Gunakan titik uji (0,0) atau titik pada sumbu untuk mengarsir daerah pertidaksamaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh titik pada sumbu dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada contoh titik pada sumbu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh titik pada sumbu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh titik pada sumbu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Diberikan lingkaran L: x² + y² - 6x - 8y + 9 = 0. Pada sumbu X (y = 0): x² - 6x + 9 = 0 → (x - 3)² = 0, sehingga lingkaran menyinggung sumbu X tepat di (3, 0). Pada sumbu Y (x = 0): y² - 8y + 9 = 0 memberi y = (8 ± √(64 - 36))/2 = 4 ± √7, sehingga memotong sumbu Y di dua titik (0, 4 + √7) dan (0, 4 - √7). Uji titik (0,0): L(0,0) = 9 lebih dari 0, berarti (0,0) berada di luar lingkaran, dan arsiran x² + y² - 6x - 8y + 9 kurang dari 0 berada di dalam kurva. Latihan: tentukan panjang segmen sumbu X yang terletak di dalam lingkaran x² + y² - 2x - 8 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kedudukan titik terhadap lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Uji dengan jarak ke pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis pertidaksamaan dibatasi pada satu lingkaran atau dua lingkaran sepusat; irisan cakram tak sepusat dibahas pada Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji dengan jarak ke pusat" sebagai bekal masuk; tanpa bekal itu, contoh titik pada sumbu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kedudukan titik terhadap lingkaran untuk dipakai pada bab berikutnya, "Garis singgung di satu titik". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh titik pada sumbu sebagai bahan mentahnya.</p>
+  <p>Menjembatani kedudukan titik dengan penyelesaian persamaan kuadrat yang menjadi inti Bab 12 (titik potong garis dan lingkaran). Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 94–95.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh titik pada sumbu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kedudukan titik terhadap lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menyimpulkan lingkaran tidak memotong sumbu Y hanya karena tidak ada faktor bulat pada y² + By + C = 0, padahal akar irasional tetap merupakan titik potong nyata selama diskriminan positif.</p>
 
   </details>
 
@@ -1189,7 +1017,7 @@
 <details>
 <summary><h2>Bab 6: Garis singgung di satu titik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui jari-jari tegak lurus garis singgung; Menyusun persamaan singgung; Contoh titik di kuadran satu; Memeriksa kemiringan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis singgung di satu titik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan persamaan garis singgung tepat di satu titik pada keliling lingkaran menggunakan sifat tegak lurus jari-jari dan metode bagi adil, dilengkapi garis normal serta verifikasi kuadran.</p>
 
   <details>
   <summary><h3>A. Jari-jari tegak lurus garis singgung</h3></summary>
@@ -1197,43 +1025,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari tegak lurus garis singgung secara tepat dalam rangkaian garis singgung di satu titik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jari-jari tegak lurus garis singgung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan dan menerapkan sifat ortogonalitas antara jari-jari ke titik singgung dan garis singgung lingkaran menggunakan gradien.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jari-jari tegak lurus garis singgung dalam garis singgung di satu titik</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hubungan gradien jari-jari m_r = (y1 - b)/(x1 - a) dengan gradien garis singgung m_g</li>
+    <li>Syarat tegak lurus m_r · m_g = -1 pada garis tidak vertikal maupun tidak horizontal</li>
+    <li>Penanganan khusus saat jari-jari vertikal (garis singgung horizontal) atau jari-jari horizontal (garis singgung vertikal)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jari-jari tegak lurus garis singgung dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (jari-jari tegak lurus garis singgung) diurai lebih dulu, sebab kekeliruan pada garis singgung di satu titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Garis singgung g di titik T(x1, y1) pada lingkaran berpusat P(a,b) adalah garis tunggal yang melalui T dan tegak lurus terhadap segmen jari-jari PT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jari-jari tegak lurus garis singgung bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal jari-jari tegak lurus garis singgung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pastikan T(x1, y1) berada pada lingkaran.</li>
+    <li>Jika x1 ≠ a dan y1 ≠ b, hitung m_r = (y1 - b)/(x1 - a), lalu m_g = -1/m_r = -(x1 - a)/(y1 - b).</li>
+    <li>Jika x1 = a (jari-jari vertikal), garis singgung adalah y = y1; jika y1 = b (jari-jari horizontal), garis singgung adalah x = x1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis singgung di satu titik diambil kasus yang memuat jari-jari tegak lurus garis singgung, lalu jari-jari tegak lurus garis singgung dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jari-jari tegak lurus garis singgung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jari-jari tegak lurus garis singgung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diketahui lingkaran berpusat di P(2, -1) dengan titik singgung T(5, 3) pada kelilingnya (r² = 3² + 4² = 25). Gradien jari-jari PT adalah m_r = (3 - (-1))/(5 - 2) = 4/3. Karena tegak lurus, gradien garis singgungnya m_g = -3/4. Persamaan garis singgung melalui T(5, 3) adalah y - 3 = (-3/4)(x - 5), atau 3x + 4y = 27. Jika titik singgungnya adalah S(2, 4), maka x1 = a = 2 sehingga garis singgungnya langsung y = 4. Latihan: tentukan persamaan garis singgung di titik (0, 3) pada lingkaran x² + (y - 1)² = 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis singgung di satu titik. Ruang subbab berikutnya ("Menyusun persamaan singgung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku bila titik T(x1, y1) dijamin terletak tepat pada keliling lingkaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jari-jari tegak lurus garis singgung meletakkan bekal bagi seluruh rangkaian garis singgung di satu titik. Ke depan, hasilnya diteruskan ke "Menyusun persamaan singgung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan garis singgung di satu titik dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan rumus gradien dan syarat garis tegak lurus dari Buku 11 secara langsung pada geometri lingkaran. Sumber: Purcell, E. J., Varberg, D., &amp; Rigdon, S. E. (2007), Calculus, Bab 0.4 hlm. 24.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada jari-jari tegak lurus garis singgung, kekeliruan khas pembaca adalah tertukar antara jari-jari tegak lurus garis singgung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membagi dengan nol ketika mencoba menghitung m_g = -(x1 - a)/(y1 - b) pada kasus y1 = b (seharusnya langsung x = x1).</p>
 
   </details>
 
@@ -1243,43 +1064,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun persamaan singgung secara tepat dalam rangkaian garis singgung di satu titik. Pada akhir subbab, pembaca sanggup membedakan menyusun persamaan singgung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis singgung di satu titik.</p>
+  <p>Menurunkan dan menggunakan rumus bagi adil x·x1 + y·y1 = r² untuk lingkaran berpusat di titik asal O(0,0).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun persamaan singgung dalam garis singgung di satu titik</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penurunan rumus x·x1 + y·y1 = r² dari y - y1 = (-x1/y1)(x - x1) dengan substitusi x1² + y1² = r²</li>
+    <li>Keberlakuan rumus bagi adil sekaligus untuk kasus vertikal dan horizontal</li>
+    <li>Penafsiran vektor normal (x1, y1) yang tegak lurus terhadap garis singgung</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun persamaan singgung dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (menyusun persamaan singgung) diurai lebih dulu, sebab kekeliruan pada garis singgung di satu titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk lingkaran x² + y² = r² dan titik singgung T(x1, y1) pada lingkaran, persamaan garis singgungnya adalah x1·x + y1·y = r².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun persamaan singgung bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal menyusun persamaan singgung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Verifikasi dahulu bahwa x1² + y1² = r².</li>
+    <li>Ganti x² menjadi x1·x dan y² menjadi y1·y.</li>
+    <li>Sederhanakan ke bentuk standar ax + by + c = 0 atau y = mx + c.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis singgung di satu titik diambil kasus yang memuat menyusun persamaan singgung, lalu menyusun persamaan singgung dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun persamaan singgung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun persamaan singgung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan persamaan garis singgung pada lingkaran x² + y² = 169 di titik T(-5, 12). Pertama cek keanggotaan titik: (-5)² + 12² = 25 + 144 = 169, benar terletak pada lingkaran. Gunakan rumus bagi adil: (-5)x + 12y = 169, atau 5x - 12y + 169 = 0. Periksa titik potong garis dengan sumbu Y: (0, 169/12), dan jarak O(0,0) ke garis = |169|/√(5² + (-12)²) = 169/13 = 13 = r, tepat. Latihan: tentukan garis singgung x² + y² = 20 di titik (2, -4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis singgung di satu titik. Ruang subbab sebelumnya ("Jari-jari tegak lurus garis singgung") dan subbab berikutnya ("Contoh titik di kuadran satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus x1·x + y1·y = r² khusus untuk pusat O(0,0); bila pusat bukan (0,0), harus menggunakan bentuk tergeser pada subbab C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari tegak lurus garis singgung" sebagai bekal masuk; tanpa bekal itu, menyusun persamaan singgung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh titik di kuadran satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan garis singgung di satu titik dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bentuk dasar bagi rumus garis kutub (polar) untuk titik di luar lingkaran pada Bab 8. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 39–40.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun persamaan singgung, kekeliruan khas pembaca adalah tertukar antara menyusun persamaan singgung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai rumus x1·x + y1·y = r² padahal titik (x1, y1) bukan di lingkaran; dalam kasus titik di luar, persamaan itu menghasilkan tali busur singgung, bukan garis singgung.</p>
 
   </details>
 
@@ -1289,40 +1103,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik di kuadran satu secara tepat dalam rangkaian garis singgung di satu titik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh titik di kuadran satu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun persamaan garis singgung di titik T(x1, y1) pada lingkaran berpusat sembarang maupun bentuk umum menggunakan metode bagi adil tergeneralisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh titik di kuadran satu dalam garis singgung di satu titik</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rumus bagi adil bentuk baku: (x1 - a)(x - a) + (y1 - b)(y - b) = r²</li>
+    <li>Rumus bagi adil bentuk umum: x1·x + y1·y + ½A(x + x1) + ½B(y + y1) + C = 0</li>
+    <li>Penyelesaian contoh nyata titik singgung di kuadran I dan penyederhanaannya</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh titik di kuadran satu dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh titik di kuadran satu) diurai lebih dulu, sebab kekeliruan pada garis singgung di satu titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Aturan bagi adil pada polinomial derajat dua mengganti x² → x1·x, y² → y1·y, x → ½(x + x1), dan y → ½(y + y1) untuk memperoleh persamaan garis singgung di T(x1, y1) pada kurva.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh titik di kuadran satu bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal contoh titik di kuadran satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pastikan L(x1, y1) = 0.</li>
+    <li>Pada bentuk baku: tulis (x1 - a)(x - a) + (y1 - b)(y - b) = r².</li>
+    <li>Pada bentuk umum: tulis x1·x + y1·y + (A/2)(x + x1) + (B/2)(y + y1) + C = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis singgung di satu titik diambil kasus yang memuat contoh titik di kuadran satu, lalu contoh titik di kuadran satu dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh titik di kuadran satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh titik di kuadran satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan persamaan garis singgung lingkaran L: x² + y² - 4x - 6y - 12 = 0 di titik kuadran I yaitu T(6, 6). Verifikasi titik: 6² + 6² - 4(6) - 6(6) - 12 = 36 + 36 - 24 - 36 - 12 = 0, tepat pada lingkaran. Terapkan aturan bagi adil bentuk umum (A = -4, B = -6, C = -12): 6x + 6y - 2(x + 6) - 3(y + 6) - 12 = 0. Jabarkan: 6x + 6y - 2x - 12 - 3y - 18 - 12 = 0 → 4x + 3y - 42 = 0. Cek pusat P(2, 3), r = 5: jarak P ke 4x + 3y - 42 = 0 adalah |8 + 9 - 42|/5 = 25/5 = 5 = r, terbukti menyinggung. Latihan: cari garis singgung (x + 1)² + (y - 2)² = 25 di titik (2, 6).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis singgung di satu titik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun persamaan singgung") dan subbab berikutnya ("Memeriksa kemiringan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penyusunan aljabar garis singgung dari bentuk baku dan umum untuk titik singgung yang sudah diketahui.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun persamaan singgung" sebagai bekal masuk; tanpa bekal itu, contoh titik di kuadran satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kemiringan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan garis singgung di satu titik dengan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Aturan bagi adil ini berlaku pula pada irisan kerucut lainnya di Buku 13 (parabola, elips, hiperbola). Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 107–108.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa faktor ½ di depan A dan B pada suku linear sehingga menulis A(x + x1) bukan ½A(x + x1).</p>
 
   </details>
 
@@ -1332,40 +1142,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kemiringan secara tepat dalam rangkaian garis singgung di satu titik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kemiringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan persamaan garis normal di titik singgung T(x1, y1) serta memverifikasi hubungan kemiringan garis singgung dan garis normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kemiringan dalam garis singgung di satu titik</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi garis normal sebagai garis yang melalui titik singgung dan tegak lurus garis singgung</li>
+    <li>Fakta bahwa setiap garis normal lingkaran selalu melewati titik pusat P(a,b)</li>
+    <li>Uji hasil kali gradien m_g · m_n = -1 dan jarak pusat ke garis singgung = r</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kemiringan dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (memeriksa kemiringan) diurai lebih dulu, sebab kekeliruan pada garis singgung di satu titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Garis normal lingkaran di titik T(x1, y1) adalah garis yang melalui T dan pusat lingkaran P(a,b), sehingga memiliki kemiringan m_n = (y1 - b)/(x1 - a) untuk x1 ≠ a.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kemiringan bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa kemiringan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan pusat lingkaran P(a,b) dan titik singgung T(x1, y1).</li>
+    <li>Susun persamaan garis normal melalui P(a,b) dan T(x1, y1): (y - b)/(y1 - b) = (x - a)/(x1 - a) (bila x1 ≠ a dan y1 ≠ b).</li>
+    <li>Periksa bahwa m_n · m_g = -1 dan T memenuhi kedua persamaan garis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis singgung di satu titik diambil kasus yang memuat memeriksa kemiringan, lalu memeriksa kemiringan dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kemiringan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kemiringan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari contoh sebelumnya pada lingkaran x² + y² - 4x - 6y - 12 = 0 dengan pusat P(2, 3) dan titik singgung T(6, 6), garis singgungnya adalah 4x + 3y - 42 = 0 (bergradien m_g = -4/3). Garis normalnya melalui P(2, 3) dan T(6, 6), sehingga gradiennya m_n = (6 - 3)/(6 - 2) = 3/4. Persamaan garis normal: y - 3 = (3/4)(x - 2) atau 3x - 4y + 6 = 0. Cek: m_g · m_n = (-4/3)(3/4) = -1, dan T(6,6) memenuhi 3(6) - 4(6) + 6 = 0. Latihan: tentukan garis normal dan garis singgung x² + y² = 50 di titik (-1, 7).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis singgung di satu titik. Ruang subbab sebelumnya ("Contoh titik di kuadran satu") dan subbab berikutnya ("Contoh titik di kuadran tiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep garis normal dibatasi pada geometri lingkaran; garis normal pada kurva non-lingkaran memerlukan turunan kalkulus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh titik di kuadran satu" sebagai bekal masuk; tanpa bekal itu, memeriksa kemiringan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh titik di kuadran tiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan garis singgung di satu titik dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sifat garis normal selalu lewat pusat menjadi dasar menentukan titik potong garis normal dengan sumbu dan konstruksi lingkaran singgung di Bab 11. Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.1 hlm. 142.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap garis normal memiliki gradien yang sama dengan garis singgung, padahal keduanya saling tegak lurus.</p>
 
   </details>
 
@@ -1375,40 +1181,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik di kuadran tiga secara tepat dalam rangkaian garis singgung di satu titik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh titik di kuadran tiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyelesaikan kasus garis singgung di titik kuadran III dengan tanda koordinat negatif ganda dan memeriksa kelayakan hasil dengan substitusi ganda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh titik di kuadran tiga dalam garis singgung di satu titik</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ketelitian operasi bilangan bertanda negatif pada rumus bagi adil</li>
+    <li>Penafsiran tanda gradien garis singgung di kuadran III terhadap letak pusat</li>
+    <li>Verifikasi tiga tahap: titik pada lingkaran, titik pada garis, dan jarak pusat ke garis = r</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh titik di kuadran tiga, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh titik di kuadran tiga) diurai lebih dulu, sebab kekeliruan pada garis singgung di satu titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Titik singgung T(x1, y1) di kuadran III memiliki x1 kurang dari 0 dan y1 kurang dari 0; bila pusat lingkaran berada di O(0,0), garis singgung di kuadran III selalu memiliki gradien negatif dan memotong sumbu X serta sumbu Y negatif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh titik di kuadran tiga.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh titik di kuadran tiga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tulis (x1 - a) dan (y1 - b) dengan tanda negatif secara eksplisit dalam tanda kurung.</li>
+    <li>Jabarkan dan kumpulkan seluruh konstanta di satu sisi dengan cermat.</li>
+    <li>Lakukan uji jarak pusat ke garis |ax_p + by_p + c|/√(a² + b²) = r untuk validasi akhir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis singgung di satu titik yang memuat contoh titik di kuadran tiga: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada contoh titik di kuadran tiga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh titik di kuadran tiga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh titik di kuadran tiga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan persamaan garis singgung lingkaran (x + 2)² + (y + 1)² = 52 di titik T(-6, -7) pada kuadran III. Cek titik: (-6 + 2)² + (-7 + 1)² = (-4)² + (-6)² = 16 + 36 = 52, valid. Gunakan rumus bagi adil: (-6 + 2)(x + 2) + (-7 + 1)(y + 1) = 52, yakni -4(x + 2) - 6(y + 1) = 52. Jabarkan: -4x - 8 - 6y - 6 = 52 → -4x - 6y = 66, dibagi -2 menjadi 2x + 3y + 33 = 0. Verifikasi jarak pusat P(-2, -1) ke garis: |2(-2) + 3(-1) + 33|/√(4 + 9) = |26|/√13 = 2√13 = √52 = r, tepat! Latihan: cari garis singgung x² + y² + 8x + 6y = 0 di titik (-7, -7).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis singgung di satu titik. Ruang subbab sebelumnya ("Memeriksa kemiringan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tetap terbatas pada titik singgung yang diketahui pada lingkaran; kasus titik singgung belum diketahui dibahas pada Bab 7 dan 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kemiringan" sebagai bekal masuk; tanpa bekal itu, contoh titik di kuadran tiga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis singgung di satu titik untuk dipakai pada bab berikutnya, "Garis singgung bergradien tertentu". Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup bahasan garis singgung di satu titik dengan uji ketelitian tanda sebelum beralih ke garis singgung bergradien m di Bab 7. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.2 hlm. 61–62.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menyederhanakan tanda negatif ganda ketika mengalikan koefisien negatif dengan (x + 2) atau saat memindahkan konstanta.</p>
 
   </details>
 
@@ -1417,7 +1219,7 @@
 <details>
 <summary><h2>Bab 7: Garis singgung bergradien tertentu</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui kemiringan singgung dan jari-jari; Jari-jari; Dua kemungkinan garis; Menyusun persamaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis singgung bergradien tertentu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan persamaan sepasang garis singgung bergradien m melalui syarat jarak pusat ke garis sama dengan jari-jari, mencakup garis sejajar, tegak lurus, dan kasus gradien tak terdefinisi.</p>
 
   <details>
   <summary><h3>A. Kemiringan singgung dan jari-jari</h3></summary>
@@ -1425,90 +1227,75 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kemiringan singgung dan jari-jari secara tepat dalam rangkaian garis singgung bergradien tertentu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kemiringan singgung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merumuskan syarat jarak tegak lurus dari pusat P(a,b) ke garis g: mx - y + c = 0 agar garis tersebut menyinggung lingkaran berjari-jari r.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kemiringan singgung dalam garis singgung bergradien tertentu</li>
-    <li>Pokok jari-jari pada subbab ini</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rumus jarak titik P(a,b) ke garis Ax + By + C = 0 yakni |Aa + Bb + C|/√(A² + B²)</li>
+    <li>Penyamaan jarak ke pusat dengan jari-jari r (d = r)</li>
+    <li>Kesetaraan metode jarak pusat-garis dengan metode diskriminan Δ = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kemiringan singgung dan jari-jari, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — kemiringan singgung; jari-jari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis singgung bergradien tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Garis g: y = mx + c menyinggung lingkaran berpusat P(a,b) dan jari-jari r jika dan hanya jika jarak tegak lurus dari P ke g tepat sama dengan r: |ma - b + c|/√(m² + 1) = r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kemiringan singgung dan jari-jari.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kemiringan singgung dan jari-jari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Ubahlah garis y = mx + c ke bentuk implisit mx - y + c = 0.</li>
+    <li>Substitusikan koordinat pusat (a,b) ke rumus jarak: |ma - b + c|/√(m² + 1) = r.</li>
+    <li>Selesaikan persamaan nilai mutlak untuk memperoleh dua nilai intersep c.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis singgung bergradien tertentu yang memuat kemiringan singgung: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada kemiringan singgung dan jari-jari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kemiringan singgung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kemiringan singgung dan jari-jari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan nilai c agar garis y = 2x + c menyinggung lingkaran (x - 1)² + (y + 3)² = 20. Di sini pusat P(1, -3), r = √20 = 2√5, dan garis berbentuk 2x - y + c = 0. Syarat d = r memberi |2(1) - (-3) + c|/√(2² + (-1)²) = √20, yaitu |5 + c|/√5 = 2√5. Kalikan silang sehingga |5 + c| = 10, yang menghasilkan 5 + c = 10 (c = 5) atau 5 + c = -10 (c = -15). Jadi terdapat dua garis singgung: y = 2x + 5 dan y = 2x - 15. Latihan: cari nilai k agar 3x + 4y = k menyinggung x² + y² = 25 (k = ±25).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis singgung bergradien tertentu. Ruang subbab berikutnya ("Jari-jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode jarak garis ke pusat terbatas pada garis bergradien real m terhingga; garis vertikal x = k dibahas pada subbab D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kemiringan singgung dan jari-jari meletakkan bekal bagi seluruh rangkaian garis singgung bergradien tertentu. Ke depan, hasilnya diteruskan ke "Jari-jari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggunakan langsung rumus jarak titik ke garis dari Buku 11 dan menyiapkannya untuk penurunan rumus cepat di subbab B–C. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 108–109.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kemiringan singgung dan jari-jari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa tanda nilai mutlak |ma - b + c| ketika menyelesaikan persamaan jarak, sehingga kehilangan garis singgung kedua.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Jari-jari</h3></summary>
+  <summary><h3>B. Garis singgung bergradien m di pusat asal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari secara tepat dalam rangkaian garis singgung bergradien tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jari-jari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan dan menggunakan rumus y = mx ± r√(1 + m²) untuk lingkaran x² + y² = r² secara tepat beserta koordinat kedua titik singgungnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jari-jari dalam garis singgung bergradien tertentu</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penurunan y = mx ± r√(1 + m²) dari |c|/√(m² + 1) = r maupun dari Δ = 0</li>
+    <li>Makna tanda ± yang merepresentasikan dua garis singgung sejajar berlawanan sisi</li>
+    <li>Menentukan koordinat titik singgung (±mr/√(1+m²), ∓r/√(1+m²))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jari-jari, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — jari-jari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis singgung bergradien tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk lingkaran x² + y² = r² dan gradien real m yang diberikan, terdapat tepat dua garis singgung sejajar bergradien m dengan persamaan y = mx ± r√(1 + m²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jari-jari.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jari-jari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi jari-jari r dari x² + y² = r² dan gradien m.</li>
+    <li>Hitung faktor √(1 + m²) dan kalikan dengan r.</li>
+    <li>Tulis kedua garis: g1: y = mx + r√(1 + m²) dan g2: y = mx - r√(1 + m²).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis singgung bergradien tertentu yang memuat jari-jari: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada jari-jari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jari-jari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jari-jari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Carilah persamaan garis singgung lingkaran x² + y² = 25 yang bergradien m = 3/4. Diperoleh r = 5 dan √(1 + m²) = √(1 + 9/16) = √(25/16) = 5/4. Dengan rumus y = mx ± r√(1 + m²), didapat y = (3/4)x ± 5(5/4) = (3/4)x ± 25/4, atau dalam bentuk implisit 3x - 4y + 25 = 0 dan 3x - 4y - 25 = 0. Titik singgungnya masing-masing (-3, 4) dan (3, -4); cek (-3)² + 4² = 25 dan 3(-3) - 4(4) + 25 = 0, tepat. Latihan: tentukan garis singgung x² + y² = 13 bergradien m = -2/3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis singgung bergradien tertentu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kemiringan singgung dan jari-jari") dan subbab berikutnya ("Dua kemungkinan garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus y = mx ± r√(1 + m²) hanya berlaku untuk pusat tepat di (0,0); tidak boleh dipakai langsung untuk pusat (a,b) ≠ (0,0).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kemiringan singgung dan jari-jari" sebagai bekal masuk; tanpa bekal itu, jari-jari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dua kemungkinan garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menurunkan formula cepat yang langsung digeneralisasi ke pusat (a,b) pada subbab berikutnya. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 40.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jari-jari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah menuliskan akar menjadi √(1 - m²) atau lupa mengakarkan 1 + m², serta memaksa memakai rumus pusat asal pada lingkaran berpusat di (a,b).</p>
 
   </details>
 
@@ -1518,40 +1305,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua kemungkinan garis secara tepat dalam rangkaian garis singgung bergradien tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua kemungkinan garis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggeneralisasi rumus garis singgung bergradien m untuk pusat sembarang (a,b) menjadi (y - b) = m(x - a) ± r√(1 + m²) melalui translasi sumbu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dua kemungkinan garis dalam garis singgung bergradien tertentu</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penerapan translasi x' = x - a, y' = y - b pada y' = mx' ± r√(1 + m²)</li>
+    <li>Identifikasi dua garis paralel yang mengapit lingkaran di kedua sisi pusat</li>
+    <li>Penentuan intersep sumbu Y dari kedua garis hasil penjabaran</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua kemungkinan garis dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — dua kemungkinan garis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis singgung bergradien tertentu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk lingkaran (x - a)² + (y - b)² = r² dengan gradien m ∈ R, pasangan garis singgungnya dinyatakan oleh y - b = m(x - a) ± r√(1 + m²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua kemungkinan garis bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal dua kemungkinan garis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan pusat (a,b) dan jari-jari r dari persamaan lingkaran.</li>
+    <li>Substitusikan a, b, r, dan m ke y - b = m(x - a) ± r√(1 + m²).</li>
+    <li>Uraikan masing-masing tanda + dan - menjadi dua persamaan linear terpisah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis singgung bergradien tertentu diambil kasus yang memuat dua kemungkinan garis, lalu dua kemungkinan garis dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua kemungkinan garis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua kemungkinan garis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan persamaan garis singgung lingkaran x² + y² - 4x + 6y - 3 = 0 yang bergradien m = -1. Ubah dahulu ke bentuk baku: (x - 2)² + (y + 3)² = 16, sehingga pusat P(2, -3) dan r = 4. Hitung r√(1 + m²) = 4√(1 + (-1)²) = 4√2. Substitusi ke rumus memberi y - (-3) = -1(x - 2) ± 4√2, yakni y + 3 = -x + 2 ± 4√2, sehingga diperoleh dua garis: x + y + 1 - 4√2 = 0 dan x + y + 1 + 4√2 = 0. Verifikasi jarak pusat (2, -3) ke garis pertama: |2 - 3 + 1 - 4√2|/√2 = 4√2/√2 = 4 = r, valid. Latihan: tentukan garis singgung (x + 3)² + (y - 1)² = 10 bergradien m = 3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis singgung bergradien tertentu. Ruang subbab sebelumnya ("Jari-jari") dan subbab berikutnya ("Menyusun persamaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika persamaan lingkaran berbentuk umum, konversi ke pusat (a,b) dan r adalah langkah pendahulu yang wajib.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari" sebagai bekal masuk; tanpa bekal itu, dua kemungkinan garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun persamaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan garis singgung bergradien tertentu dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyempurnakan rumus translasi dari Bab 2 ke dalam konstruksi garis singgung dan menjadi dasar menentukan kedudukan garis sejajar di Bab 12. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.2 hlm. 63.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan y - b = mx ± r√(1 + m²) tanpa menggeser x menjadi (x - a), sehingga mengabaikan komponen absis pusat a.</p>
 
   </details>
 
@@ -1561,43 +1344,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun persamaan secara tepat dalam rangkaian garis singgung bergradien tertentu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun persamaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun garis singgung yang sejajar atau tegak lurus dengan suatu garis acuan Ax + By + C = 0, termasuk kasus garis singgung vertikal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun persamaan dalam garis singgung bergradien tertentu</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menentukan gradien m dari garis acuan yang sejajar (m1 = m2) atau tegak lurus (m1·m2 = -1)</li>
+    <li>Penanganan garis acuan horizontal (y = k) dan garis acuan vertikal (x = k) yang tegak lurusnya bergradien tak terdefinisi</li>
+    <li>Uji kecocokan hasil dengan dua syarat: hubungan gradien dan jarak ke pusat = r</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun persamaan, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — menyusun persamaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis singgung bergradien tertentu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Garis singgung sejajar garis ax + by + c = 0 berbentuk ax + by + k = 0 dengan |a·x_p + b·y_p + k|/√(a² + b²) = r, sedangkan yang tegak lurus berbentuk bx - ay + k = 0 dengan jarak yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun persamaan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun persamaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Ekstrak vektor arah/normal dari garis acuan ax + by + c = 0.</li>
+    <li>Jika b ≠ 0 dan diminta sejajar: m = -a/b; jika diminta tegak lurus dan a ≠ 0: m = b/a.</li>
+    <li>Jika garis singgung vertikal (tegak lurus sumbu X atau garis horizontal): persamaannya langsung x = x_p ± r.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis singgung bergradien tertentu yang memuat menyusun persamaan: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada menyusun persamaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun persamaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun persamaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Carilah persamaan garis singgung lingkaran (x - 4)² + (y - 1)² = 9 yang tegak lurus terhadap garis 5x - 12y + 7 = 0. Gradien garis acuan adalah m1 = 5/12, sehingga garis singgung yang tegak lurus memiliki m2 = -12/5. Dengan pusat (4, 1) dan r = 3, hitung r√(1 + m2²) = 3√(1 + 144/25) = 3(13/5) = 39/5. Persamaannya: y - 1 = (-12/5)(x - 4) ± 39/5. Kalikan 5: 5y - 5 = -12x + 48 ± 39, menghasilkan 12x + 5y - 92 = 0 dan 12x + 5y - 14 = 0. Bandingkan dengan garis singgung yang tegak lurus garis horizontal y = 4: garisnya vertikal yakni x = 4 ± 3, yaitu x = 7 dan x = 1. Latihan: cari garis singgung x² + y² + 2x - 6y + 5 = 0 yang sejajar garis 2x - y + 9 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis singgung bergradien tertentu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua kemungkinan garis") dan subbab berikutnya ("Contoh jalan menyentuh taman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sudut lancip sembarang selain sejajar (0°) dan tegak lurus (90°) terhadap garis acuan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua kemungkinan garis" sebagai bekal masuk; tanpa bekal itu, menyusun persamaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh jalan menyentuh taman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan konsep pasangan garis sejajar/tegak lurus dari Buku 11 dengan metode jarak ke pusat. Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.1 hlm. 143–144.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun persamaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memaksakan rumus y - b = m(x - a) ± r√(1 + m²) saat garis singgung ternyata vertikal (sejajar sumbu Y), yang seharusnya langsung ditulis x = a ± r.</p>
 
   </details>
 
@@ -1607,86 +1383,75 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jalan menyentuh taman secara tepat dalam rangkaian garis singgung bergradien tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh jalan menyentuh taman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan persoalan pemodelan jalan lurus atau lintasan tangensial berarah tertentu yang menyentuh batas taman berbentuk lingkaran pada bidang peta koordinat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh jalan menyentuh taman dalam garis singgung bergradien tertentu</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemodelan batas taman bundar sebagai persamaan lingkaran dan arah jalan sebagai gradien m</li>
+    <li>Pemilihan satu dari dua garis singgung berdasarkan syarat kuadran atau posisi melewati sisi tertentu</li>
+    <li>Penentuan titik singgung sebagai koordinat gerbang atau titik kontak jalan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh jalan menyentuh taman sebagaimana dirumuskan pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Unsur istilah yang menyusunnya (contoh jalan menyentuh taman) diurai lebih dulu, sebab kekeliruan pada garis singgung bergradien tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dalam masalah tata letak koordinat, pemilihan satu garis singgung dari pasangan sejajar ditentukan oleh pertidaksamaan sisi (misalnya memotong sumbu Y positif atau lebih dekat ke titik acuan tertentu).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh jalan menyentuh taman diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh jalan menyentuh taman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tetapkan pusat taman (a,b), radius R, dan gradien arah jalan m.</li>
+    <li>Hitung kedua garis singgung menggunakan y - b = m(x - a) ± R√(1 + m²).</li>
+    <li>Seleksi garis yang memenuhi syarat posisi tambahan, lalu cari titik singgungnya melalui garis normal yang tegak lurus.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh jalan menyentuh taman dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada contoh jalan menyentuh taman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh jalan menyentuh taman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh jalan menyentuh taman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah taman kota berbentuk lingkaran berpusat di P(3, 2) berjari-jari 50 meter (1 satuan = 10 m, sehingga r = 5, persamaan (x - 3)² + (y - 2)² = 25). Jalan lurus dibangun dengan gradien m = 4/3 dan disyaratkan berada di sisi atas-kiri taman (memotong sumbu Y di atas titik (0, 2)). Rumus memberi y - 2 = (4/3)(x - 3) ± 5√(1 + 16/9) = (4/3)(x - 3) ± 25/3. Untuk tanda +: y = (4/3)x - 2 + 25/3 = (4/3)x + 19/3 (memotong sumbu Y di y = 6,33 lebih dari 2, memenuhi). Untuk tanda -: y = (4/3)x - 31/3 (di sisi bawah-kanan, ditolak). Titik singgung jalan adalah perpotongan y = (4/3)x + 19/3 dan garis normal y - 2 = (-3/4)(x - 3), menghasilkan (-1, 5). Latihan: tentukan koordinat titik kontak jika jalan bergradien m = -3/4 di sisi kanan taman.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis singgung bergradien tertentu. Ruang subbab sebelumnya ("Menyusun persamaan") dan subbab berikutnya ("Jarak garis ke pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Permukaan jalan dimodelkan sebagai garis lurus berketebalan nol dan taman sebagai lingkaran ideal pada bidang datar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun persamaan" sebagai bekal masuk; tanpa bekal itu, contoh jalan menyentuh taman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jarak garis ke pusat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh jalan menyentuh taman sebagai bahan mentahnya.</p>
+  <p>Menjadi contoh pemodelan spasial yang mempersiapkan aplikasi radar dan sinyal pada Bab 17–18. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 96.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh jalan menyentuh taman rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis singgung bergradien tertentu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyajikan kedua persamaan garis sebagai jawaban akhir tanpa menyaring syarat posisi fisik yang diminta soal.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Jarak garis ke pusat</h3></summary>
+  <summary><h3>F. Jarak garis ke pusat dan verifikasi titik singgung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak garis ke pusat secara tepat dalam rangkaian garis singgung bergradien tertentu. Pada akhir subbab, pembaca sanggup membedakan jarak garis ke pusat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis singgung bergradien tertentu.</p>
+  <p>Menentukan koordinat titik singgung tepat dari garis singgung bergradien m yang telah ditemukan dan memverifikasi jarak pusat ke garis sama dengan jari-jari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak garis ke pusat dalam garis singgung bergradien tertentu</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menyusun garis normal melalui pusat P(a,b) dengan gradien -1/m</li>
+    <li>Memotongkan garis singgung dan garis normal untuk menemukan titik singgung T</li>
+    <li>Verifikasi bahwa T memenuhi persamaan lingkaran sekaligus persamaan garis singgung</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jarak garis ke pusat, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — jarak garis ke pusat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis singgung bergradien tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Titik singgung T pada garis singgung bergradien m ≠ 0 adalah proyeksi ortogonal pusat P(a,b) ke garis singgung tersebut, yakni perpotongan dengan garis normal y - b = (-1/m)(x - a).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jarak garis ke pusat.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jarak garis ke pusat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Susun persamaan garis normal melalui P(a,b) bergradien m_n = -1/m (bila m ≠ 0).</li>
+    <li>Selesaikan sistem dua persamaan linear antara garis singgung dan garis normal.</li>
+    <li>Uji titik T yang diperoleh ke persamaan lingkaran (x - a)² + (y - b)² = r².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis singgung bergradien tertentu yang memuat jarak garis ke pusat: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada jarak garis ke pusat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jarak garis ke pusat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jarak garis ke pusat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dari Bab 7A untuk lingkaran (x - 1)² + (y + 3)² = 20 (pusat P(1, -3), r = 2√5) dan garis singgung y = 2x + 5, tentukan titik singgungnya. Gradien garis singgung adalah m = 2, sehingga garis normal melalui P(1, -3) memiliki gradien m_n = -1/2: y + 3 = (-1/2)(x - 1) → y = -½x - 5/2. Potongkan dengan y = 2x + 5: 2x + 5 = -½x - 5/2 → (5/2)x = -15/2 → x = -3, dan y = 2(-3) + 5 = -1. Jadi titik singgungnya T(-3, -1). Cek ke lingkaran: (-3 - 1)² + (-1 + 3)² = 16 + 4 = 20, tepat! Latihan: tentukan koordinat titik singgung pada garis kedua y = 2x - 15 (hasil: (5, -5)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis singgung bergradien tertentu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh jalan menyentuh taman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika m = 0 (garis singgung horizontal y = b ± r), titik singgungnya langsung (a, b ± r) tanpa perlu menyelesaikan sistem linear.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jalan menyentuh taman" sebagai bekal masuk; tanpa bekal itu, jarak garis ke pusat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis singgung bergradien tertentu untuk dipakai pada bab berikutnya, "Garis singgung dari titik luar". Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 7 dengan menghubungkan kembali rumus jarak ke pusat dengan titik singgung eksak pada Bab 6. Sumber: Thomas, G. B., Weir, M. D., &amp; Hass, J. (2014), Thomas' Calculus, Bab 1.2 hlm. 17–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyubstitusikan garis singgung langsung ke persamaan kuadrat lingkaran yang berisiko salah hitung aljabar kuadrat, padahal memotongkan dengan garis normal jauh lebih sederhana karena linear.</p>
 
   </details>
 
@@ -1695,7 +1460,7 @@
 <details>
 <summary><h2>Bab 8: Garis singgung dari titik luar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui panjang singgung dari titik luar; Kuasa titik; Menentukan dua garis singgung; Contoh dua tali penarik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis singgung dari titik luar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas konstruksi sepasang garis singgung yang ditarik dari titik eksterior P(x1,y1), baik melalui syarat jarak ke pusat, metode garis kutub (polar), panjang segmen singgung, maupun kasus garis singgung vertikal.</p>
 
   <details>
   <summary><h3>A. Panjang singgung dari titik luar</h3></summary>
@@ -1703,86 +1468,75 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang singgung dari titik luar secara tepat dalam rangkaian garis singgung dari titik luar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil panjang singgung dari titik luar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung panjang segmen garis singgung dari titik eksterior T(x1,y1) ke titik singgung S pada lingkaran menggunakan teorema Pythagoras.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok panjang singgung dari titik luar dalam garis singgung dari titik luar</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembentukan segitiga siku-siku PST dengan sudut siku-siku di titik singgung S</li>
+    <li>Penurunan panjang segmen singgung d_s = √((x1 - a)² + (y1 - b)² - r²)</li>
+    <li>Kesamaan panjang kedua segmen garis singgung TS1 = TS2 dari titik luar yang sama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah panjang singgung dari titik luar, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — panjang singgung dari titik luar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis singgung dari titik luar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk titik luar T(x1, y1) dengan L(x1, y1) lebih dari 0 terhadap lingkaran L: x² + y² + Ax + By + C = 0, panjang ruas garis singgung dari T ke titik singgung S adalah TS = √(x1² + y1² + Ax1 + By1 + C).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks panjang singgung dari titik luar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada panjang singgung dari titik luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pastikan titik T(x1, y1) berada di luar lingkaran (L(x1, y1) lebih dari 0).</li>
+    <li>Pada bentuk baku: TS = √((x1 - a)² + (y1 - b)² - r²).</li>
+    <li>Pada bentuk umum terstandardisasi: TS = √(x1² + y1² + Ax1 + By1 + C).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis singgung dari titik luar yang memuat panjang singgung dari titik luar: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada panjang singgung dari titik luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada panjang singgung dari titik luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada panjang singgung dari titik luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung panjang garis singgung yang ditarik dari titik T(7, 5) ke lingkaran x² + y² - 2x + 4y - 20 = 0. Pertama uji posisi T: L(7, 5) = 7² + 5² - 2(7) + 4(5) - 20 = 49 + 25 - 14 + 20 - 20 = 60 lebih dari 0, jadi T di luar lingkaran. Panjang segmen singgungnya adalah TS = √60 = 2√15 satuan. Verifikasi dengan pusat P(1, -2) dan r² = 1 + 4 + 20 = 25 (r = 5): jarak TP² = (7 - 1)² + (5 - (-2))² = 36 + 49 = 85; oleh Pythagoras TS = √(TP² - r²) = √(85 - 25) = √60 = 2√15, konsisten. Latihan: tentukan panjang segmen singgung dari (-4, 3) ke x² + y² = 9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis singgung dari titik luar. Ruang subbab berikutnya ("Kuasa titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus hanya bermakna real jika T di luar lingkaran; jika T di dalam lingkaran nilai di bawah akar negatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, panjang singgung dari titik luar meletakkan bekal bagi seluruh rangkaian garis singgung dari titik luar. Ke depan, hasilnya diteruskan ke "Kuasa titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Nilai TS² = L(x1, y1) ini merupakan definisi langsung kuasa titik eksterior yang dibahas menyeluruh di Bab 9. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 41.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan r alih-alih r² di dalam tanda akar (menulis √(TP² - r)), atau lupa memeriksa apakah koefisien x² dan y² sudah 1 pada bentuk umum.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kuasa titik</h3></summary>
+  <summary><h3>B. Menentukan gradien dari titik luar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuasa titik secara tepat dalam rangkaian garis singgung dari titik luar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kuasa titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan persamaan kedua garis singgung dari titik luar T(x1,y1) dengan memisalkan y - y1 = m(x - x1) dan mengenakan syarat jarak ke pusat sama dengan r.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kuasa titik dalam garis singgung dari titik luar</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penyusunan berkas garis melalui T(x1,y1) berbentuk mx - y + (y1 - mx1) = 0</li>
+    <li>Persamaan kuadrat dalam m dari syarat |m(a - x1) - (b - y1)|/√(m² + 1) = r</li>
+    <li>Interpretasi bila koefisien m² menjadi nol (munculnya satu garis singgung vertikal)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuasa titik sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — kuasa titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis singgung dari titik luar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Garis yang melalui titik luar T(x1, y1) bergradien m memiliki persamaan mx - y + (y1 - mx1) = 0 dan menyinggung lingkaran berpusat P(a,b) berjari-jari r jika |m(a - x1) + (y1 - b)| = r√(m² + 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuasa titik diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kuasa titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tulis persamaan garis sementara: y - y1 = m(x - x1), ubah ke mx - y + (y1 - mx1) = 0.</li>
+    <li>Terapkan syarat jarak P(a,b) ke garis = r dan kuadratkan kedua ruas menjadi persamaan kuadrat dalam m.</li>
+    <li>Jika diperoleh dua akar m1, m2, substitusikan ke y - y1 = m(x - x1); jika hanya satu akar m1, periksa garis vertikal x = x1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuasa titik dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada kuasa titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuasa titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuasa titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Carilah persamaan garis singgung lingkaran x² + y² = 10 yang ditarik dari titik T(4, 2). Cek posisi T: 4² + 2² = 20 lebih dari 10 (di luar). Misalkan garis: y - 2 = m(x - 4) → mx - y + (2 - 4m) = 0. Jarak O(0,0) ke garis = √10 memberi |2 - 4m|/√(m² + 1) = √10. Kuadratkan: (2 - 4m)² = 10(m² + 1) → 4 - 16m + 16m² = 10m² + 10 → 6m² - 16m - 6 = 0 → 3m² - 8m - 3 = 0. Faktorkan: (3m + 1)(m - 3) = 0, sehingga m = -1/3 atau m = 3. Kedua garis singgungnya adalah y - 2 = (-1/3)(x - 4) (atau x + 3y - 10 = 0) dan y - 2 = 3(x - 4) (atau 3x - y - 10 = 0). Latihan: tentukan kedua garis singgung (x - 1)² + (y - 2)² = 5 dari titik (4, 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis singgung dari titik luar. Ruang subbab sebelumnya ("Panjang singgung dari titik luar") dan subbab berikutnya ("Menentukan dua garis singgung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode ini selalu menghasilkan persamaan kuadrat paling tinggi derajat dua untuk m; kasus koefisien m² nol dibahas khusus di subbab E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang singgung dari titik luar" sebagai bekal masuk; tanpa bekal itu, kuasa titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menentukan dua garis singgung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuasa titik sebagai bahan mentahnya.</p>
+  <p>Memanfaatkan rumus jarak titik ke garis dari Buku 11 dan teknik penyusunan berkas garis melalui satu titik. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 110.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kuasa titik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis singgung dari titik luar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira hanya ada satu garis singgung ketika persamaan kuadrat dalam m tereduksi menjadi persamaan linear (mengabaikan garis vertikal x = x1).</p>
 
   </details>
 
@@ -1792,43 +1546,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan dua garis singgung secara tepat dalam rangkaian garis singgung dari titik luar. Pada akhir subbab, pembaca sanggup membedakan menentukan dua garis singgung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis singgung dari titik luar.</p>
+  <p>Menentukan kedua garis singgung dari titik luar T(x1,y1) menggunakan garis kutub (polar) dan tali busur singgung yang memotong lingkaran di dua titik singgung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan dua garis singgung dalam garis singgung dari titik luar</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Konsep garis kutub (polar): x1·x + y1·y = r² atau (x1 - a)(x - a) + (y1 - b)(y - b) = r² untuk T di luar lingkaran</li>
+    <li>Pembuktian bahwa garis kutub melewati kedua titik singgung S1 dan S2 (tali busur singgung)</li>
+    <li>Langkah memotongkan garis kutub dengan lingkaran lalu menyusun garis singgung di S1 dan S2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menentukan dua garis singgung dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — menentukan dua garis singgung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis singgung dari titik luar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk titik luar T(x1, y1), persamaan bagi adil (x1 - a)(x - a) + (y1 - b)(y - b) = r² mendefinisikan garis kutub (polar) yang berimpit dengan tali busur penghubung kedua titik singgung S1 dan S2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menentukan dua garis singgung bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal menentukan dua garis singgung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Susun persamaan garis kutub dari T(x1, y1) terhadap lingkaran menggunakan rumus bagi adil.</li>
+    <li>Cari dua titik potong S1 dan S2 antara garis kutub dan lingkaran dengan substitusi.</li>
+    <li>Susun persamaan garis melalui T dan S1 serta garis melalui T dan S2 (atau rumus bagi adil di S1 dan S2).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis singgung dari titik luar diambil kasus yang memuat menentukan dua garis singgung, lalu menentukan dua garis singgung dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menentukan dua garis singgung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menentukan dua garis singgung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Gunakan metode garis kutub untuk mencari kedua garis singgung lingkaran x² + y² = 25 dari titik T(7, 1). Garis kutubnya adalah 7x + y = 25, sehingga y = 25 - 7x. Substitusikan ke lingkaran: x² + (25 - 7x)² = 25 → 50x² - 350x + 600 = 0 → x² - 7x + 12 = 0 → (x - 3)(x - 4) = 0. Diperoleh dua titik singgung: untuk x = 3 → y = 4, yaitu S1(3, 4); untuk x = 4 → y = -3, yaitu S2(4, -3). Persamaan garis singgung di S1 dan S2 dengan rumus bagi adil adalah 3x + 4y = 25 dan 4x - 3y = 25. Keduanya melewati T(7,1): 3(7)+4(1)=25 dan 4(7)-3(1)=25. Latihan: gunakan metode garis kutub pada x² + y² = 13 dari T(5, 1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis singgung dari titik luar. Ruang subbab sebelumnya ("Kuasa titik") dan subbab berikutnya ("Contoh dua tali penarik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode garis kutub juga berlaku untuk irisan kerucut lain di Buku 13, namun pembahasannya di sini dibatasi pada lingkaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kuasa titik" sebagai bekal masuk; tanpa bekal itu, menentukan dua garis singgung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua tali penarik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan garis singgung dari titik luar dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan kesatuan aljabar antara rumus bagi adil di Bab 6 dan perpotongan garis-lingkaran di Bab 12. Sumber: Salmon, G. (1879/2005), A Treatise on Conic Sections, Bab VI hlm. 93–95.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menentukan dua garis singgung, kekeliruan khas pembaca adalah tertukar antara menentukan dua garis singgung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira persamaan garis kutub 7x + y = 25 itu sendiri adalah garis singgungnya, padahal ia adalah garis yang menghubungkan kedua titik singgung.</p>
 
   </details>
 
@@ -1838,43 +1585,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua tali penarik secara tepat dalam rangkaian garis singgung dari titik luar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua tali penarik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung sudut antara dua garis singgung dari titik luar, panjang tali busur singgung S1S2, serta luas layang-layang singgung PS1TS2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua tali penarik dalam garis singgung dari titik luar</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Geometri layang-layang siku-siku PS1TS2 dengan ∠PS1T = ∠PS2T = 90°</li>
+    <li>Menentukan sudut θ antara dua garis singgung via sin(θ/2) = r / PT atau tan(θ/2) = r / TS</li>
+    <li>Luas layang-layang PS1TS2 = r · TS dan panjang tali busur singgung S1S2 = (2·r·TS) / PT</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua tali penarik dipahami mengikuti pakem cabang Geometri — unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — contoh dua tali penarik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis singgung dari titik luar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Layang-layang singgung PS1TS2 dibentuk oleh pusat P, titik luar T, dan dua titik singgung S1, S2; segmen PT menjadi sumbu simetri dan tali busur S1S2 tegak lurus terhadap PT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua tali penarik bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal contoh dua tali penarik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung PT = √((x1 - a)² + (y1 - b)²) dan panjang segmen singgung TS = √(PT² - r²).</li>
+    <li>Luas layang-layang PS1TS2 = 2 × (½ · r · TS) = r · TS.</li>
+    <li>Panjang tali busur singgung S1S2 = (2 · r · TS) / PT dan sudut apit dua garis singgung memenuhi tan(θ/2) = r / TS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis singgung dari titik luar diambil kasus yang memuat contoh dua tali penarik, lalu contoh dua tali penarik dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua tali penarik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua tali penarik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua tali penarik lurus dipasang dari tiang tambat T(10, 0) menyinggung tangki bundar x² + y² = 36 (pusat P(0,0), r = 6). Jarak PT = 10, sehingga panjang masing-masing tali penarik TS = √(10² - 6²) = √64 = 8 meter. Luas layang-layang PS1TS2 = r · TS = 6 × 8 = 48 satuan luas. Karena dua kali luas layang-layang sama dengan hasil kali diagonalnya (PT · S1S2), diperoleh S1S2 = (2 × 48)/10 = 9,6 meter. Sudut antara kedua tali penarik memenuhi tan(θ/2) = 6/8 = 3/4, sehingga sin θ = 2(3/5)(4/5) = 24/25 (θ ≈ 73,74°). Latihan: hitung luas layang-layang singgung dari titik (5, 5) ke lingkaran x² + y² = 10.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis singgung dari titik luar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menentukan dua garis singgung") dan subbab berikutnya ("Contoh titik jauh di luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis sudut dibatasi pada satu titik luar dan satu lingkaran; tidak membahas sudut antara dua garis singgung persekutuan dua lingkaran (Bab 11).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan dua garis singgung" sebagai bekal masuk; tanpa bekal itu, contoh dua tali penarik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh titik jauh di luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan garis singgung dari titik luar dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan geometri analitik koordinat dengan sifat segitiga siku-siku klasik dan fungsi trigonometri sudut ganda. Sumber: Posamentier, A. S., &amp; Salkind, C. T. (1996), Challenging Problems in Geometry, Bab 1 hlm. 45–47.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh dua tali penarik, kekeliruan khas pembaca adalah tertukar antara contoh dua tali penarik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan panjang PT sebagai panjang tali singgung TS, atau keliru menulis sin(θ/2) = r/TS padahal r adalah sisi depan dan TS adalah sisi samping sehingga r/TS = tan(θ/2).</p>
 
   </details>
 
@@ -1884,43 +1624,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik jauh di luar secara tepat dalam rangkaian garis singgung dari titik luar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh titik jauh di luar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menangani kasus khusus titik luar T(x1,y1) di mana salah satu garis singgungnya vertikal (gradien tak terdefinisi) saat diselesaikan dengan metode gradien.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh titik jauh di luar dalam garis singgung dari titik luar</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ciri khas titik luar sejajar secara vertikal dengan titik ekstrem kiri/kanan lingkaran (|x1 - a| = r)</li>
+    <li>Hilangnya suku m² pada persamaan kuadrat gradien sehingga hanya muncul satu nilai m</li>
+    <li>Mengapa garis vertikal x = x1 selalu harus diuji secara eksplisit saat akar m hanya satu</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh titik jauh di luar sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh titik jauh di luar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis singgung dari titik luar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Apabila absis titik luar T(x1, y1) memenuhi |x1 - a| = r sementara |y1 - b| lebih dari 0, maka salah satu dari dua garis singgung dari T adalah garis vertikal x = x1 yang tidak memiliki gradien terhingga m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh titik jauh di luar diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh titik jauh di luar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Periksa terlebih dahulu apakah |x1 - a| = r; jika ya, x = x1 pasti merupakan salah satu garis singgung.</li>
+    <li>Dalam metode gradien |m(a - x1) + (y1 - b)| = r√(m² + 1), suku m² akan saling menghilangkan karena (a - x1)² = r².</li>
+    <li>Selesaikan persamaan linear sisa untuk memperoleh gradien garis singgung kedua.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh titik jauh di luar dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada contoh titik jauh di luar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh titik jauh di luar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh titik jauh di luar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tentukan kedua garis singgung lingkaran (x - 2)² + (y - 1)² = 9 dari titik T(5, 7). Di sini pusat P(2, 1) dan r = 3. Perhatikan bahwa T berada di luar karena (5 - 2)² + (7 - 1)² = 9 + 36 = 45 lebih dari 9. Dengan memisalkan y - 7 = m(x - 5) atau mx - y + (7 - 5m) = 0, syarat jarak ke (2, 1) = 3 memberi |2m - 1 + 7 - 5m|/√(m² + 1) = 3, yaitu |6 - 3m| = 3√(m² + 1). Kuadratkan: 36 - 36m + 9m² = 9m² + 9 → 36 - 36m = 9 → 36m = 27 → m = 3/4. Mengapa hanya satu nilai m? Karena x1 - a = 5 - 2 = 3 = r! Garis singgung kedua adalah garis vertikal x = 5, sedangkan garis pertama adalah y - 7 = (3/4)(x - 5) atau 3x - 4y + 13 = 0. Latihan: cari kedua garis singgung (x + 1)² + (y - 3)² = 16 dari titik (-5, -2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis singgung dari titik luar. Ruang subbab sebelumnya ("Contoh dua tali penarik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjelaskan lengkap jebakan aljabar gradien tak terhingga pada garis singgung vertikal untuk menghindari hilangnya solusi kedua.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua tali penarik" sebagai bekal masuk; tanpa bekal itu, contoh titik jauh di luar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis singgung dari titik luar untuk dipakai pada bab berikutnya, "Kuasa titik terhadap lingkaran". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh titik jauh di luar sebagai bahan mentahnya.</p>
+  <p>Menyelesaikan teka-teki klasik metode gradien sekaligus mengonfirmasi keunggulan metode garis kutub (subbab C) yang tidak pernah kehilangan garis vertikal. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.2 hlm. 64.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh titik jauh di luar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis singgung dari titik luar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melaporkan hanya satu garis singgung (3x - 4y + 13 = 0) karena persamaan kuadrat dalam m menyusut menjadi persamaan linear, padahal dari titik luar selalu ada tepat dua garis singgung.</p>
 
   </details>
 
@@ -1929,7 +1662,7 @@
 <details>
 <summary><h2>Bab 9: Kuasa titik terhadap lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui definisi kuasa titik; Nilai kuasa di dalam dan luar; Kuasa pada garis potong; Contoh perhitungan kuasa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuasa titik terhadap lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan kuasa titik terhadap lingkaran K(T) = d² - r², membuktikan invariansi hasil kali segmen garis potong, serta menghubungkannya dengan panjang garis singgung dan bentuk umum.</p>
 
   <details>
   <summary><h3>A. Definisi kuasa titik</h3></summary>
@@ -1937,43 +1670,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definisi kuasa titik secara tepat dalam rangkaian kuasa titik terhadap lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai definisi kuasa titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendefinisikan kuasa titik T(x1,y1) terhadap lingkaran L(P,r) sebagai K(T) = TP² - r² dan membuktikan kesamaannya dengan hasil kali ruas garis sekan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok definisi kuasa titik dalam kuasa titik terhadap lingkaran</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi aljabar dan geometris kuasa titik K(T) = d² - r²</li>
+    <li>Teorema Sekan-Sekan: TA · TB = konstan untuk setiap garis potong yang melalui T</li>
+    <li>Penurunan K(T) = TA · TB pada garis khusus yang melewati pusat P</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definisi kuasa titik dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — definisi kuasa titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuasa titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kuasa titik T terhadap lingkaran berpusat P dengan jari-jari r adalah bilangan real K(T) = PT² - r², di mana PT adalah jarak titik T ke pusat P.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definisi kuasa titik bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal definisi kuasa titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung kuadrat jarak PT² = (x1 - a)² + (y1 - b)².</li>
+    <li>Kurangkan dengan r²: K(T) = PT² - r².</li>
+    <li>Untuk garis melalui T yang memotong lingkaran di A dan B, berlaku hasil kali berarah TA · TB = K(T).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuasa titik terhadap lingkaran diambil kasus yang memuat definisi kuasa titik, lalu definisi kuasa titik dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definisi kuasa titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definisi kuasa titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diketahui lingkaran berpusat di P(3, -1) dengan jari-jari r = 4, dan titik T(8, 11). Hitung kuasa titik T terhadap lingkaran tersebut. Jarak kuadrat PT² = (8 - 3)² + (11 - (-1))² = 5² + 12² = 25 + 144 = 169. Maka kuasa titik T adalah K(T) = 169 - 4² = 169 - 16 = 153. Jika sebuah garis melalui T memotong lingkaran di A dan B dengan TA = 9, maka menurut teorema kuasa titik, TB = 153 / 9 = 17, sehingga panjang tali busur AB = 17 - 9 = 8 satuan. Latihan: tentukan kuasa titik (-2, 4) terhadap lingkaran berpusat (1, 0) berjari-jari 6.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuasa titik terhadap lingkaran. Ruang subbab berikutnya ("Nilai kuasa di dalam dan luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan kuasa titik dibatasi pada lingkaran di bidang Euklides dua dimensi (R²), tidak mencakup kuasa titik terhadap bola di R³.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definisi kuasa titik meletakkan bekal bagi seluruh rangkaian kuasa titik terhadap lingkaran. Ke depan, hasilnya diteruskan ke "Nilai kuasa di dalam dan luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kuasa titik terhadap lingkaran dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyediakan landasan teoretis bagi garis kuasa dua lingkaran (Bab 10) dan titik kuasa tiga lingkaran. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.1 hlm. 27–30.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada definisi kuasa titik, kekeliruan khas pembaca adalah tertukar antara definisi kuasa titik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap nilai kuasa titik bergantung pada kemiringan garis potong yang ditarik dari T, padahal nilai TA · TB selalu invarian (konstan) untuk segala arah garis.</p>
 
   </details>
 
@@ -1983,44 +1709,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai kuasa di dalam dan luar secara tepat dalam rangkaian kuasa titik terhadap lingkaran. Pada akhir subbab, pembaca sanggup membedakan nilai kuasa di dalam dari luar dan memilih pendekatan yang tepat untuk masing-masing di dalam kuasa titik terhadap lingkaran.</p>
+  <p>Menafsirkan tanda nilai kuasa titik (positif, nol, negatif) terhadap kedudukan titik di luar, pada, atau di dalam lingkaran serta nilai minimumnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nilai kuasa di dalam dalam kuasa titik terhadap lingkaran</li>
-    <li>Pokok luar pada subbab ini</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>K(T) lebih dari 0 jika dan hanya jika T di luar lingkaran</li>
+    <li>K(T) = 0 jika dan hanya jika T tepat pada keliling lingkaran</li>
+    <li>K(T) kurang dari 0 jika dan hanya jika T di dalam lingkaran dengan batas bawah -r²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nilai kuasa di dalam dan luar, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — nilai kuasa di dalam; luar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuasa titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tanda kuasa titik K(T) = PT² - r² merupakan fungsi posisi: positif pada eksterior, nol pada keliling, dan negatif pada interior dengan interval nilai [-r², +∞).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nilai kuasa di dalam dan luar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nilai kuasa di dalam dan luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>K(T) lebih dari 0 ⟺ PT lebih dari r (titik di luar lingkaran).</li>
+    <li>K(T) = 0 ⟺ PT = r (titik pada lingkaran).</li>
+    <li>-r² ≤ K(T) kurang dari 0 ⟺ 0 ≤ PT kurang dari r (titik di dalam lingkaran).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuasa titik terhadap lingkaran yang memuat nilai kuasa di dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada nilai kuasa di dalam dan luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nilai kuasa di dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nilai kuasa di dalam dan luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diberikan lingkaran (x - 1)² + (y + 2)² = 36 (pusat P(1, -2), r = 6). Evaluasi tiga titik: A(7, 6) memiliki K(A) = (7-1)² + (6+2)² - 36 = 36 + 64 - 36 = 64 lebih dari 0 (di luar); B(1, 4) memiliki K(B) = 0² + 6² - 36 = 0 (tepat pada lingkaran); C(3, -1) memiliki K(C) = 2² + 1² - 36 = -31 kurang dari 0 (di dalam). Nilai kuasa terkecil yang mungkin terjadi adalah di pusat P(1, -2) yaitu K(P) = 0 - 36 = -36 = -r². Latihan: tentukan apakah ada titik yang memiliki kuasa -40 terhadap lingkaran tersebut (tidak ada karena -40 kurang dari -36).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kuasa titik terhadap lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Definisi kuasa titik") dan subbab berikutnya ("Kuasa pada garis potong") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membandingkan kuasa terhadap dua lingkaran berbeda (itu topik garis kuasa pada Bab 10).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Definisi kuasa titik" sebagai bekal masuk; tanpa bekal itu, nilai kuasa di dalam dan luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kuasa pada garis potong", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan uji posisi titik di Bab 5 dalam satu fungsi skalar tunggal K(T) yang kontinu. Sumber: Posamentier, A. S., &amp; Salkind, C. T. (1996), Challenging Problems in Geometry, Bab 1 hlm. 49.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nilai kuasa di dalam dan luar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Berpikir kuasa titik bisa bernilai negatif tak terbatas; kenyataannya nilai kuasa memiliki batas minimum mutlak sebesar -r².</p>
 
   </details>
 
@@ -2030,43 +1748,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuasa pada garis potong secara tepat dalam rangkaian kuasa titik terhadap lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kuasa pada garis potong dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan hubungan kuasa titik terhadap perpotongan dua tali busur di dalam lingkaran (TA · TB = TC · TD) dan garis singgung-sekan di luar lingkaran (TS² = TA · TB).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kuasa pada garis potong dalam kuasa titik terhadap lingkaran</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kasus T di dalam: TA · TB = r² - PT² = |K(T)|</li>
+    <li>Kasus T di luar: TS² = TA · TB = K(T)</li>
+    <li>Menentukan panjang tali busur atau jarak titik potong pada tali busur dalam sistem koordinat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuasa pada garis potong sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — kuasa pada garis potong — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuasa titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk dua tali busur AB dan CD yang berpotongan di T di dalam lingkaran, berlaku TA · TB = TC · TD = -K(T); sedangkan dari titik luar T dengan garis singgung TS dan sekan TAB berlaku TS² = TA · TB = K(T).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuasa pada garis potong diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kuasa pada garis potong pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jika T di dalam lingkaran dan garis melalui T memotong lingkaran di A, B: hitung |K(T)| = r² - PT², lalu TA · TB = |K(T)|.</li>
+    <li>Jika T di luar lingkaran dengan garis singgung S dan sekan A, B: TS² = TA · TB = K(T).</li>
+    <li>Tali busur terpendek melalui titik dalam T tegak lurus terhadap diameter PT dan panjangnya 2√|K(T)|.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuasa pada garis potong dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada kuasa pada garis potong, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuasa pada garis potong yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuasa pada garis potong dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Titik T(2, 1) terletak di dalam lingkaran x² + y² = 25 (r = 5). Kuasa titik T adalah K(T) = 2² + 1² - 25 = -20, sehingga |K(T)| = 20. Setiap tali busur AB yang melewati T(2,1) memenuhi TA · TB = 20. Jika satu tali busur terbagi dengan TA = 4, maka TB = 20/4 = 5 (panjang tali busur 9). Tali busur terpendek yang melalui T(2,1) terbagi dua sama panjang oleh T dengan TA = TB = √20 = 2√5, sehingga panjang minimumnya adalah 4√5. Sebaliknya, dari titik luar U(10, 0), garis singgung memiliki TS² = K(U) = 100 - 25 = 75, sehingga setiap sekan UAB memenuhi UA · UB = 75. Latihan: cari panjang tali busur terpendek melalui (1, -1) pada lingkaran (x - 2)² + (y + 3)² = 16.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuasa titik terhadap lingkaran. Ruang subbab sebelumnya ("Nilai kuasa di dalam dan luar") dan subbab berikutnya ("Contoh perhitungan kuasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis tali busur terpendek/terpanjang hanya bergantung pada jarak pusat ke tali busur tanpa memakai kalkulus optimasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai kuasa di dalam dan luar" sebagai bekal masuk; tanpa bekal itu, kuasa pada garis potong kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh perhitungan kuasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuasa pada garis potong sebagai bahan mentahnya.</p>
+  <p>Menghubungkan geometri sintetik tali busur dengan koordinat Cartesius serta menjadi dasar panjang garis singgung persekutuan dan tali busur di Bab 12. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.1 hlm. 28–29.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kuasa pada garis potong rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kuasa titik terhadap lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengalikan TA · TB menjadi bernilai positif tanpa tanda minus saat menyamakannya dengan K(T) di dalam lingkaran; secara aljabar TA dan TB berlawanan arah sehingga hasil kali berarahnya negatif = K(T).</p>
 
   </details>
 
@@ -2076,43 +1787,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh perhitungan kuasa secara tepat dalam rangkaian kuasa titik terhadap lingkaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh perhitungan kuasa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kuasa titik langsung menggunakan bentuk umum L(x,y) = x² + y² + Ax + By + C beserta syarat normalisasi koefisien kuadratik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh perhitungan kuasa dalam kuasa titik terhadap lingkaran</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembuktian K(x1, y1) = x1² + y1² + Ax1 + By1 + C dengan melengkapkan kuadrat</li>
+    <li>Kewajiban membagi koefisien k pada kx² + ky² + Dx + Ey + F = 0 sebelum substitusi</li>
+    <li>Perhitungan kuasa suatu titik terhadap dua lingkaran berbeda</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh perhitungan kuasa dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — contoh perhitungan kuasa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuasa titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk lingkaran dalam bentuk umum terstandardisasi L(x,y) = x² + y² + Ax + By + C = 0, kuasa titik T(x1, y1) terhadap L adalah K(T) = L(x1, y1) = x1² + y1² + Ax1 + By1 + C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh perhitungan kuasa bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal contoh perhitungan kuasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pastikan persamaan lingkaran memiliki koefisien x² dan y² sama dengan +1.</li>
+    <li>Substitusikan x = x1 dan y = y1 ke ruas kiri bentuk umum.</li>
+    <li>Hasil numerik tersebut adalah kuasa titik K(T) tanpa perlu mencari pusat dan jari-jari terlebih dahulu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuasa titik terhadap lingkaran diambil kasus yang memuat contoh perhitungan kuasa, lalu contoh perhitungan kuasa dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh perhitungan kuasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh perhitungan kuasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung kuasa titik T(-2, 3) terhadap lingkaran 2x² + 2y² - 8x + 12y - 14 = 0. Langkah wajib pertama adalah membagi persamaan dengan 2 sehingga menjadi bentuk terstandardisasi: x² + y² - 4x + 6y - 7 = 0. Sekarang substitusikan T(-2, 3): K(T) = (-2)² + 3² - 4(-2) + 6(3) - 7 = 4 + 9 + 8 + 18 - 7 = 32. Karena 32 lebih dari 0, T berada di luar lingkaran dan panjang garis singgungnya √32 = 4√2. Bila lupa membagi 2, hasilnya keliru menjadi 64! Latihan: hitung kuasa titik (1, -4) terhadap 3x² + 3y² + 6x - 12y + 3 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuasa titik terhadap lingkaran. Ruang subbab sebelumnya ("Kuasa pada garis potong") dan subbab berikutnya ("Kuasa titik di pusat lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku bila persamaan sudah dinormalisasi menjadi +1(x² + y²); jika tandanya -1 atau koefisiennya bukan 1, nilai skalarnya terskala oleh faktor koefisien.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kuasa pada garis potong" sebagai bekal masuk; tanpa bekal itu, contoh perhitungan kuasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kuasa titik di pusat lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kuasa titik terhadap lingkaran dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Normalisasi koefisien sebelum evaluasi L(x1, y1) ini adalah syarat mutlak saat mengurangkan L1 - L2 = 0 untuk garis kuasa di Bab 10. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 112.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh perhitungan kuasa, kekeliruan khas pembaca adalah tertukar antara contoh perhitungan kuasa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langsung menyubstitusikan (x1, y1) ke persamaan 2x² + 2y² + ... tanpa menormalisasi koefisien menjadi 1, menghasilkan kuasa yang salah sebesar faktor pengali.</p>
 
   </details>
 
@@ -2122,43 +1826,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kuasa titik di pusat lingkaran secara tepat dalam rangkaian kuasa titik terhadap lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kuasa titik di pusat lingkaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis sifat ekstrem kuasa titik di pusat lingkaran P(a,b), nilai kuadrat jari-jari dari kuasa pusat, serta masalah variasi kuasa titik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kuasa titik di pusat lingkaran dalam kuasa titik terhadap lingkaran</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Evaluasi K(P) = -r² tepat di pusat lingkaran P(a,b)</li>
+    <li>Menggunakan nilai K(P) sebagai verifikasi cepat kuadrat jari-jari dari bentuk umum</li>
+    <li>Menentukan titik berkuasa tertentu pada suatu garis lurus atau sumbu koordinat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kuasa titik di pusat lingkaran sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — kuasa titik di pusat lingkaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuasa titik terhadap lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Di titik pusat P(a,b), jarak PT = 0 sehingga kuasa titik mencapai nilai minimum globalnya yakni K(P) = -r², yang selalu bernilai negatif untuk setiap lingkaran nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kuasa titik di pusat lingkaran diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kuasa titik di pusat lingkaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Substitusi pusat P(-A/2, -B/2) ke bentuk umum menghasilkan L(P) = -r².</li>
+    <li>Sebaliknya, r² = -K(P) untuk lingkaran nyata.</li>
+    <li>Untuk mencari titik pada sumbu X dengan kuasa bernilai k, set y = 0 lalu selesaikan x² + Ax + C = k.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kuasa titik di pusat lingkaran dari awal sampai akhir: rumusan soal, penerapan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat pada kuasa titik di pusat lingkaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kuasa titik di pusat lingkaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kuasa titik di pusat lingkaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Diketahui lingkaran L: x² + y² - 10x + 4y + 13 = 0. Pusatnya adalah P(5, -2). Evaluasi L(5, -2) = 25 + 4 - 50 - 8 + 13 = -16. Nilai -16 ini adalah kuasa titik di pusat P, sekaligus mengonfirmasi r² = 16 sehingga r = 4. Selanjutnya, tentukan titik-titik pada sumbu X yang memiliki kuasa 20 terhadap lingkaran L. Set y = 0 dan L(x, 0) = 20: x² - 10x + 13 = 20 → x² - 10x - 7 = 0, memberi x = 5 ± √32 = 5 ± 4√2. Latihan: tentukan koordinat titik pada garis y = x yang memiliki kuasa 0 terhadap x² + y² - 6x - 2y + 2 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuasa titik terhadap lingkaran. Ruang subbab sebelumnya ("Contoh perhitungan kuasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas gradien medan skalar K(x,y) menggunakan kalkulus multivariabel; cukup analisis aljabar pada garis lurus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh perhitungan kuasa" sebagai bekal masuk; tanpa bekal itu, kuasa titik di pusat lingkaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuasa titik terhadap lingkaran untuk dipakai pada bab berikutnya, "Garis kuasa dua lingkaran". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kuasa titik di pusat lingkaran sebagai bahan mentahnya.</p>
+  <p>Menutup bab kuasa titik sekaligus membuka konsep tempat kedudukan titik berkuasa sama pada dua lingkaran di Bab 10. Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.2 hlm. 146.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kuasa titik di pusat lingkaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kuasa titik terhadap lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira kuasa titik di pusat lingkaran adalah 0; nilai 0 hanya terjadi di keliling lingkaran, sedangkan di pusat nilainya adalah -r².</p>
 
   </details>
 
@@ -2167,7 +1864,7 @@
 <details>
 <summary><h2>Bab 10: Garis kuasa dua lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui titik-titik berkuasa sama; Menyusun garis kuasa; Sifat tegak lurus garis pusat; Contoh dua lingkaran berpotongan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis kuasa dua lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan persamaan garis kuasa L1 - L2 = 0 sebagai tempat kedudukan titik berkuasa sama terhadap dua lingkaran, membuktikan ketegaklurusannya terhadap garis sentral, serta menentukan titik kuasa tiga lingkaran.</p>
 
   <details>
   <summary><h3>A. Titik-titik berkuasa sama</h3></summary>
@@ -2175,43 +1872,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik-titik berkuasa sama secara tepat dalam rangkaian garis kuasa dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan titik-titik berkuasa sama dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis kuasa dua lingkaran.</p>
+  <p>Merumuskan syarat kesamaan kuasa suatu titik T(x,y) terhadap dua lingkaran tak sepusat L1 dan L2 serta membuktikan bahwa tempat kedudukannya berupa garis lurus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok titik-titik berkuasa sama dalam garis kuasa dua lingkaran</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Persamaan kesamaan kuasa K1(T) = K2(T) pada bidang koordinat</li>
+    <li>Hilangnya suku kuadrat x² dan y² saat kedua bentuk umum terstandardisasi disamakan</li>
+    <li>Syarat dua lingkaran tidak sepusat (A1 ≠ A2 atau B1 ≠ B2) agar garis kuasa eksis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik-titik berkuasa sama sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — titik-titik berkuasa sama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis kuasa dua lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Garis kuasa (radical axis) dari dua lingkaran tak sepusat L1 dan L2 adalah tempat kedudukan semua titik P(x,y) di bidang yang memiliki kuasa sama terhadap L1 dan L2: L1(x,y) = L2(x,y).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik-titik berkuasa sama diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi titik-titik berkuasa sama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tuliskan L1: x² + y² + A1x + B1y + C1 = 0 dan L2: x² + y² + A2x + B2y + C2 = 0.</li>
+    <li>Samakan K1(x,y) = K2(x,y).</li>
+    <li>Eliminasi x² + y² menghasilkan persamaan linear (A1 - A2)x + (B1 - B2)y + (C1 - C2) = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik-titik berkuasa sama dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada titik-titik berkuasa sama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik-titik berkuasa sama yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik-titik berkuasa sama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tentukan persamaan tempat kedudukan titik-titik P(x,y) yang berkuasa sama terhadap L1: x² + y² - 4x + 2y - 4 = 0 dan L2: x² + y² + 6x - 8y + 9 = 0. Samakan kuasa keduanya: x² + y² - 4x + 2y - 4 = x² + y² + 6x - 8y + 9. Suku x² + y² saling meniadakan, menyisakan -10x + 10y - 13 = 0 atau 10x - 10y + 13 = 0. Uji pada titik (0, 1,3): K1(0, 1,3) = 1,69 + 2,6 - 4 = 0,29 dan K2(0, 1,3) = 1,69 - 10,4 + 9 = 0,29, sama persis! Latihan: cari garis kuasa x² + y² = 9 dan (x - 4)² + y² = 1 (hasil: x = 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis kuasa dua lingkaran. Ruang subbab berikutnya ("Menyusun garis kuasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika dua lingkaran sepusat (A1 = A2 dan B1 = B2) dengan jari-jari berbeda (C1 ≠ C2), persamaan menyusut menjadi C1 - C2 = 0 (kontradiksi) sehingga tidak ada garis kuasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titik-titik berkuasa sama meletakkan bekal bagi seluruh rangkaian garis kuasa dua lingkaran. Ke depan, hasilnya diteruskan ke "Menyusun garis kuasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik-titik berkuasa sama sebagai bahan mentahnya.</p>
+  <p>Menggeneralisasi konsep kuasa satu lingkaran di Bab 9 ke relasi dua lingkaran serta menjadi tulang punggung berkas lingkaran di Bab 14. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.2 hlm. 31–33.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada titik-titik berkuasa sama rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis kuasa dua lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencoba mencari garis kuasa dari dua lingkaran konsentris dan menyimpulkan garisnya adalah 0 = C1 - C2.</p>
 
   </details>
 
@@ -2221,43 +1911,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun garis kuasa secara tepat dalam rangkaian garis kuasa dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan menyusun garis kuasa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis kuasa dua lingkaran.</p>
+  <p>Menyusun persamaan garis kuasa L1 - L2 = 0 dengan terlebih dahulu menormalisasi koefisien kuadratik kedua lingkaran agar bernilai 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun garis kuasa dalam garis kuasa dua lingkaran</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Langkah normalisasi L1 dan L2 sebelum pengurangan L1 - L2 = 0</li>
+    <li>Penentuan titik kuasa tertentu pada sumbu X, sumbu Y, atau garis lain yang memotong garis kuasa</li>
+    <li>Uji kesamaan kuasa pada titik yang dipilih di sepanjang garis kuasa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun garis kuasa sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — menyusun garis kuasa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis kuasa dua lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bila lingkaran diberikan sebagai k1(x² + y²) + D1x + E1y + F1 = 0 dan k2(x² + y²) + D2x + E2y + F2 = 0, garis kuasa wajib disusun setelah membagi masing-masing oleh k1 dan k2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun garis kuasa diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi menyusun garis kuasa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Normalisasi L1 sehingga koefisien x² dan y² menjadi 1.</li>
+    <li>Normalisasi L2 sehingga koefisien x² dan y² menjadi 1.</li>
+    <li>Kurangkan L1 - L2 = 0 untuk mendapatkan garis kuasa g_k.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun garis kuasa dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada menyusun garis kuasa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun garis kuasa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun garis kuasa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Diketahui L1: x² + y² + 2x - 2y - 6 = 0 dan L2: 2x² + 2y² - 24x - 8y + 72 = 0. Bagi L2 dengan 2 terlebih dahulu: L2_norm: x² + y² - 12x - 4y + 36 = 0. Kurangkan L1 - L2_norm = 0: (2 - (-12))x + (-2 - (-4))y + (-6 - 36) = 0 → 14x + 2y - 42 = 0 → 7x + y - 21 = 0. Untuk mencari titik kuasa pada sumbu X (y = 0): 7x = 21 → x = 3, titiknya (3, 0). Kuasa titik (3, 0) terhadap L1 adalah 9 + 0 + 6 - 0 - 6 = 9, dan terhadap L2_norm adalah 9 + 0 - 36 - 0 + 36 = 9, identik! Latihan: cari garis kuasa 3x² + 3y² - 6x + 12y - 9 = 0 dan x² + y² + 4x - 2y + 1 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis kuasa dua lingkaran. Ruang subbab sebelumnya ("Titik-titik berkuasa sama") dan subbab berikutnya ("Sifat tegak lurus garis pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengurangan L1 - L2 = 0 tetap menghasilkan garis lurus yang sah meskipun kedua lingkaran tidak berpotongan (terpisah).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik-titik berkuasa sama" sebagai bekal masuk; tanpa bekal itu, menyusun garis kuasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat tegak lurus garis pusat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun garis kuasa sebagai bahan mentahnya.</p>
+  <p>Menekankan kembali aturan normalisasi dari Bab 3E dan Bab 9D; tanpa normalisasi, x² dan y² tidak akan tereliminasi dengan benar. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 113–114.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun garis kuasa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis kuasa dua lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Langsung mengurangkan L1 - L2 saat L2 masih memiliki koefisien 2 di depan x² dan y², sehingga suku x² + y² masih tersisa dan keliru menghasilkan lingkaran alih-alih garis lurus.</p>
 
   </details>
 
@@ -2267,43 +1950,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat tegak lurus garis pusat secara tepat dalam rangkaian garis kuasa dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan sifat tegak lurus garis pusat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis kuasa dua lingkaran.</p>
+  <p>Membuktikan secara aljabar bahwa garis kuasa selalu tegak lurus terhadap garis sentral (garis hubung pusat kedua lingkaran) menggunakan hasil kali gradien.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sifat tegak lurus garis pusat dalam garis kuasa dua lingkaran</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gradien garis sentral m_s = (b2 - b1)/(a2 - a1) = (B1 - B2)/(A1 - A2)</li>
+    <li>Gradien garis kuasa m_k = -(A1 - A2)/(B1 - B2)</li>
+    <li>Pembuktian m_s · m_k = -1 dan kasus khusus pusat sejajar sumbu koordinat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat tegak lurus garis pusat, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (sifat tegak lurus garis pusat) diurai lebih dulu, sebab kekeliruan pada garis kuasa dua lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Garis sentral adalah garis lurus yang menghubungkan pusat P1(a1, b1) dan P2(a2, b2); untuk setiap pasangan lingkaran tak sepusat, garis kuasa selalu tegak lurus terhadap garis sentral.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat tegak lurus garis pusat.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat tegak lurus garis pusat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan pusat P1(-A1/2, -B1/2) dan P2(-A2/2, -B2/2).</li>
+    <li>Hitung gradien garis sentral m_s = (-B2/2 + B1/2)/(-A2/2 + A1/2) = (B1 - B2)/(A1 - A2) (jika A1 ≠ A2).</li>
+    <li>Hitung gradien garis kuasa dari (A1 - A2)x + (B1 - B2)y + (C1 - C2) = 0 yakni m_k = -(A1 - A2)/(B1 - B2), sehingga m_s · m_k = -1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis kuasa dua lingkaran yang memuat sifat tegak lurus garis pusat: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik diterapkan pada sifat tegak lurus garis pusat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat tegak lurus garis pusat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat tegak lurus garis pusat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diberikan L1: (x - 1)² + (y - 2)² = 4 (pusat P1(1, 2)) dan L2: (x - 5)² + (y - 4)² = 9 (pusat P2(5, 4)). Garis sentral P1P2 memiliki gradien m_s = (4 - 2)/(5 - 1) = 2/4 = 1/2. Jabarkan kedua lingkaran: L1: x² + y² - 2x - 4y + 1 = 0 dan L2: x² + y² - 10x - 8y + 32 = 0. Garis kuasanya L1 - L2 = 0 memberi 8x + 4y - 31 = 0, dengan gradien m_k = -8/4 = -2. Cek perkalian gradien: m_s · m_k = (1/2)(-2) = -1, terbukti tegak lurus! Jika pusat sejajar horizontal (y1 = y2), maka garis kuasa menjadi vertikal (x = konstan). Latihan: buktikan garis kuasa x² + y² - 4x = 0 dan x² + y² + 6y - 7 = 0 tegak lurus garis sentralnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis kuasa dua lingkaran. Ruang subbab sebelumnya ("Menyusun garis kuasa") dan subbab berikutnya ("Contoh dua lingkaran berpotongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembagian rasio jarak antara perpotongan garis kuasa dan garis sentral secara mendalam selain ketegaklurusannya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun garis kuasa" sebagai bekal masuk; tanpa bekal itu, sifat tegak lurus garis pusat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua lingkaran berpotongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan syarat dua garis tegak lurus dari Buku 11 sebagai alat verifikasi otomatis garis kuasa. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 42.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sifat tegak lurus garis pusat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah menyimpulkan gradien garis sentral dan garis kuasa sama karena hanya melihat komponen selisih A1 - A2 dan B1 - B2 tanpa memperhatikan tanda.</p>
 
   </details>
 
@@ -2313,43 +1989,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua lingkaran berpotongan secara tepat dalam rangkaian garis kuasa dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan contoh dua lingkaran berpotongan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis kuasa dua lingkaran.</p>
+  <p>Menafsirkan makna geometris garis kuasa pada tiga konfigurasi kedudukan dua lingkaran: berpotongan, bersinggungan, dan saling lepas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua lingkaran berpotongan dalam garis kuasa dua lingkaran</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pada dua lingkaran berpotongan: garis kuasa adalah perpanjangan tali busur persekutuan</li>
+    <li>Pada dua lingkaran bersinggungan: garis kuasa adalah garis singgung persekutuan di titik singgung</li>
+    <li>Pada dua lingkaran terpisah: garis kuasa berada di antara keduanya dan memuat titik berpanjang garis singgung sama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua lingkaran berpotongan sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — contoh dua lingkaran berpotongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis kuasa dua lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada dua lingkaran yang berpotongan di titik A dan B, kuasa titik A dan B terhadap kedua lingkaran bernilai 0 = 0, sehingga garis kuasa wajib melewati A dan B sebagai tali busur persekutuan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua lingkaran berpotongan diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh dua lingkaran berpotongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Susun garis kuasa L1 - L2 = 0.</li>
+    <li>Jika L1 dan L2 berpotongan di dua titik, garis kuasa melewati kedua titik potong tersebut.</li>
+    <li>Jika L1 dan L2 bersinggungan di satu titik, garis kuasa menyinggung kedua lingkaran tepat di titik singgung itu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua lingkaran berpotongan dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada contoh dua lingkaran berpotongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua lingkaran berpotongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua lingkaran berpotongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tinjau dua lingkaran berpotongan L1: x² + y² = 25 dan L2: (x - 4)² + (y - 3)² = 16 (atau x² + y² - 8x - 6y + 9 = 0). Garis kuasanya adalah L1 - L2 = 0 → 8x + 6y - 34 = 0 → 4x + 3y = 17. Substitusi y = (17 - 4x)/3 ke x² + y² = 25 menghasilkan 25x² - 136x + 64 = 0 yang berakar dua titik nyata, keduanya dilalui 4x + 3y = 17. Bandingkan dengan dua lingkaran terpisah x² + y² = 1 dan (x - 6)² + y² = 4: garis kuasanya x = 11/4 = 2,75 yang tidak memotong lingkaran mana pun, namun dari setiap titik pada x = 2,75 panjang garis singgung ke L1 dan L2 sama besar. Latihan: tentukan garis kuasa dua lingkaran bersinggungan luar x² + y² = 4 dan (x - 5)² + y² = 9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis kuasa dua lingkaran. Ruang subbab sebelumnya ("Sifat tegak lurus garis pusat") dan subbab berikutnya ("Contoh dua lingkaran terpisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis titik potong secara lengkap (koordinat eksak dan panjang tali busur) dikhususkan pada Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sifat tegak lurus garis pusat" sebagai bekal masuk; tanpa bekal itu, contoh dua lingkaran berpotongan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua lingkaran terpisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua lingkaran berpotongan sebagai bahan mentahnya.</p>
+  <p>Menjembatani garis kuasa dengan klasifikasi kedudukan dua lingkaran pada Bab 11 dan metode reduksi titik potong pada Bab 13. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.2 hlm. 32–34.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh dua lingkaran berpotongan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis kuasa dua lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira garis kuasa hanya ada jika dua lingkaran berpotongan atau bersinggungan; padahal dua lingkaran yang terpisah pun tetap memiliki garis kuasa yang terdefinisi jelas.</p>
 
   </details>
 
@@ -2359,43 +2028,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua lingkaran terpisah secara tepat dalam rangkaian garis kuasa dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan contoh dua lingkaran terpisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis kuasa dua lingkaran.</p>
+  <p>Menentukan titik kuasa (radical center) dari tiga lingkaran tak segaris pusatnya dan menangani kasus ketika ketiga garis kuasa sejajar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua lingkaran terpisah dalam garis kuasa dua lingkaran</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Definisi titik kuasa sebagai perpotongan ketiga garis kuasa L1 - L2 = 0, L2 - L3 = 0, dan L1 - L3 = 0</li>
+    <li>Pembuktian bahwa tiga garis kuasa berpotongan di satu titik (konkuren) bila ketiga pusat tidak segaris</li>
+    <li>Kasus degenerasi ketika ketiga pusat segaris sehingga garis kuasanya saling sejajar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua lingkaran terpisah, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Pembaca dikenalkan pada kosakata pokoknya — contoh dua lingkaran terpisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis kuasa dua lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Titik kuasa (radical center) tiga lingkaran L1, L2, L3 dengan pusat tidak kolinear adalah titik tunggal T yang memiliki kuasa sama terhadap ketiganya: K1(T) = K2(T) = K3(T).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua lingkaran terpisah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua lingkaran terpisah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Normalisasi ketiga persamaan lingkaran L1, L2, L3.</li>
+    <li>Bentuk dua garis kuasa: g12: L1 - L2 = 0 dan g23: L2 - L3 = 0.</li>
+    <li>Cari perpotongan g12 dan g23 dengan eliminasi/substitusi (pastikan tidak sejajar), lalu verifikasi titik potong tersebut memenuhi g13: L1 - L3 = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis kuasa dua lingkaran yang memuat contoh dua lingkaran terpisah: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada contoh dua lingkaran terpisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua lingkaran terpisah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua lingkaran terpisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan titik kuasa dari tiga lingkaran terpisah: L1: x² + y² + x + y - 14 = 0, L2: x² + y² - 1 = 0, dan L3: x² + y² + 3x - 2y - 26 = 0. Garis kuasa I (L1 - L2 = 0): x + y = 13? Cek konstanta: -14 - (-1) = -13, jadi x + y - 13 = 0 → x + y = 13. Garis kuasa II (L2 - L3 = 0): -3x + 2y + 25 = 0 → 3x - 2y = 25. Eliminasi: dari x + y = 13 kalikan 2 → 2x + 2y = 26; jumlahkan dengan 3x - 2y = 25 menghasilkan 5x = 51 → x = 51/5 = 10,2 dan y = 13 - 10,2 = 2,8. Cek pada L1 - L3 = 0 (-2x + 3y + 12 = 0): -2(10,2) + 3(2,8) + 12 = -20,4 + 8,4 + 12 = 0, tepat! Latihan: cari titik kuasa dari x²+y²=4, (x-4)²+y²=1, dan x²+(y-6)²=9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis kuasa dua lingkaran. Ruang subbab sebelumnya ("Contoh dua lingkaran berpotongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas konstruksi lingkaran ortogonal terhadap tiga lingkaran dari titik kuasa positif secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua lingkaran berpotongan" sebagai bekal masuk; tanpa bekal itu, contoh dua lingkaran terpisah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis kuasa dua lingkaran untuk dipakai pada bab berikutnya, "Kedudukan dua lingkaran". Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyelesaikan konsep kuasa tiga lingkaran dengan memanfaatkan sistem persamaan linear dua variabel dari Buku 11. Sumber: Salmon, G. (1879/2005), A Treatise on Conic Sections, Bab VI hlm. 98–99.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua lingkaran terpisah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap titik kuasa selalu memiliki kuasa positif; jika ketiga lingkaran berpotongan atau saling melingkupi di satu area, titik kuasa bisa berada di dalam ketiga lingkaran (kuasa negatif).</p>
 
   </details>
 
@@ -2404,7 +2066,7 @@
 <details>
 <summary><h2>Bab 11: Kedudukan dua lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui berpotongan di dua titik; Bersinggungan luar; Bersinggungan dalam; Terpisah tanpa titik bersama. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kedudukan dua lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengklasifikasikan seluruh posisi relatif dua lingkaran berdasarkan perbandingan jarak antar-pusat d terhadap jumlah dan selisih jari-jari, menguji keortogonalan, serta menghitung panjang garis singgung persekutuan.</p>
 
   <details>
   <summary><h3>A. Berpotongan di dua titik</h3></summary>
@@ -2412,43 +2074,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berpotongan di dua titik secara tepat dalam rangkaian kedudukan dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan berpotongan di dua titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kedudukan dua lingkaran.</p>
+  <p>Mengidentifikasi dan membuktikan syarat dua lingkaran berpotongan di dua titik nyata serta menguji syarat dua lingkaran berpotongan tegak lurus (ortogonal).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berpotongan di dua titik dalam kedudukan dua lingkaran</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pertidaksamaan segitiga antar-pusat: |r1 - r2| kurang dari d kurang dari r1 + r2</li>
+    <li>Penentuan sudut perpotongan dua lingkaran melalui sudut antara dua jari-jari ke titik potong</li>
+    <li>Syarat dua lingkaran saling ortogonal: d² = r1² + r2² atau A1A2 + B1B2 = 2(C1 + C2)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: berpotongan di dua titik dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (berpotongan di dua titik) diurai lebih dulu, sebab kekeliruan pada kedudukan dua lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dua lingkaran berpusat P1, P2 berjari-jari r1, r2 berpotongan di dua titik berbeda jika dan hanya jika jarak pusat d = P1P2 memenuhi |r1 - r2| kurang dari d kurang dari r1 + r2; keduanya berpotongan ortogonal jika sudut antar garis singgung di titik potong adalah 90°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada berpotongan di dua titik bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal berpotongan di dua titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan pusat P1, P2 dan jari-jari r1, r2 masing-masing lingkaran.</li>
+    <li>Hitung d = √((a2 - a1)² + (b2 - b1)²), lalu cek apakah |r1 - r2| kurang dari d kurang dari r1 + r2.</li>
+    <li>Untuk uji ortogonalitas, periksa apakah d² = r1² + r2² (ekuivalen dengan ½(A1A2 + B1B2) = C1 + C2).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kedudukan dua lingkaran diambil kasus yang memuat berpotongan di dua titik, lalu berpotongan di dua titik dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data berpotongan di dua titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga berpotongan di dua titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Uji kedudukan dan keortogonalan L1: x² + y² = 9 (P1(0,0), r1 = 3) dan L2: x² + y² - 10x + 16 = 0 (P2(5,0), r2 = √(25 - 16) = 3). Jarak kedua pusat d = 5. Cek selisih dan jumlah jari-jari: |3 - 3| = 0 kurang dari 5 kurang dari 3 + 3 = 6, sehingga kedua lingkaran berpotongan di dua titik. Apakah ortogonal? Cek d² = 25 sedangkan r1² + r2² = 9 + 9 = 18 ≠ 25, jadi tidak ortogonal. Bandingkan dengan L3: (x - 5)² + y² = 16 (r3 = 4): d² = 25 = 3² + 4², maka L1 dan L3 berpotongan ortogonal! Latihan: tentukan nilai c agar x² + y² - 4x + 2y + c = 0 memotong tegak lurus x² + y² = 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kedudukan dua lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bersinggungan luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menguji status perpotongan dan sudut istimewa 90°; koordinat kedua titik potong dihitung pada Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, berpotongan di dua titik meletakkan bekal bagi seluruh rangkaian kedudukan dua lingkaran. Ke depan, hasilnya diteruskan ke "Bersinggungan luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kedudukan dua lingkaran dengan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar klasifikasi kedudukan dua cakram radar (Bab 17) dan area tumpang tindih sinyal (Bab 18). Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 115–116.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada berpotongan di dua titik, kekeliruan khas pembaca adalah tertukar antara berpotongan di dua titik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya memeriksa d kurang dari r1 + r2 tanpa memeriksa batas bawah |r1 - r2| kurang dari d, sehingga lingkaran kecil yang berada seluruhnya di dalam lingkaran besar keliru dianggap berpotongan.</p>
 
   </details>
 
@@ -2458,43 +2113,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu bersinggungan luar secara tepat dalam rangkaian kedudukan dua lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bersinggungan luar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan syarat dua lingkaran bersinggungan luar (d = r1 + r2), koordinat titik singgungnya, dan persamaan garis singgung persekutuan pada titik kontak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bersinggungan luar dalam kedudukan dua lingkaran</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kriteria jarak pusat d = r1 + r2 dengan ketiga titik P1, T, P2 kolinear</li>
+    <li>Penentuan titik singgung T dengan rumus pembagian ruas garis berbanding r1 : r2</li>
+    <li>Garis kuasa L1 - L2 = 0 sebagai garis singgung persekutuan dalam di T</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bersinggungan luar, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — bersinggungan luar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kedudukan dua lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dua lingkaran bersinggungan luar apabila memiliki tepat satu titik persekutuan T dan masing-masing interiornya saling lepas, yang terjadi jika dan hanya jika d = r1 + r2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bersinggungan luar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bersinggungan luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung d = P1P2 dan bandingkan dengan r1 + r2.</li>
+    <li>Jika d = r1 + r2, koordinat titik singgung T adalah ((r2·P1 + r1·P2)/(r1 + r2)).</li>
+    <li>Garis singgung persekutuan di titik T langsung diperoleh dari L1 - L2 = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kedudukan dua lingkaran yang memuat bersinggungan luar: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada bersinggungan luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bersinggungan luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bersinggungan luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Buktikan bahwa L1: (x + 1)² + (y - 2)² = 9 dan L2: (x - 5)² + (y - 10)² = 49 bersinggungan luar, lalu tentukan titik singgungnya. Diperoleh P1(-1, 2), r1 = 3 dan P2(5, 10), r2 = 7. Jarak pusat d = √((5 - (-1))² + (10 - 2)²) = √(36 + 64) = 10. Jumlah jari-jari r1 + r2 = 3 + 7 = 10 = d, terbukti bersinggungan luar. Titik singgung T membagi P1P2 dengan rasio 3 : 7: x_T = (7(-1) + 3(5))/10 = 8/10 = 0,8 dan y_T = (7(2) + 3(10))/10 = 44/10 = 4,4. Verifikasi: (0,8 + 1)² + (4,4 - 2)² = 1,8² + 2,4² = 3,24 + 5,76 = 9, tepat! Latihan: cari jari-jari lingkaran berpusat di (6, 8) yang bersinggungan luar dengan x² + y² = 16.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kedudukan dua lingkaran. Ruang subbab sebelumnya ("Berpotongan di dua titik") dan subbab berikutnya ("Bersinggungan dalam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Titik singgung hanya untuk persinggungan luar di mana T berada di antara P1 dan P2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berpotongan di dua titik" sebagai bekal masuk; tanpa bekal itu, bersinggungan luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bersinggungan dalam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan rumus pembagian segmen garis dari Buku 10 dan menghubungkannya dengan contoh dua radar bersinggungan pada Bab 17D. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 37.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bersinggungan luar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tertukar bobot r1 dan r2 dalam rumus pembagian segmen: titik singgung lebih dekat ke pusat lingkaran yang berjari-jari lebih kecil, bukan sebaliknya.</p>
 
   </details>
 
@@ -2504,43 +2152,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu bersinggungan dalam secara tepat dalam rangkaian kedudukan dua lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bersinggungan dalam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguji kondisi bersinggungan dalam (d = |r1 - r2| ≠ 0) serta menentukan koordinat titik singgungnya melalui pembagian eksternal ruas garis pusat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bersinggungan dalam dalam kedudukan dua lingkaran</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kriteria jarak pusat d = |r1 - r2| dengan syarat r1 ≠ r2</li>
+    <li>Posisi kolinear P1, P2, T di mana pusat lingkaran kecil berada di antara pusat besar dan T</li>
+    <li>Rumus titik singgung eksternal T = (r2·P1 - r1·P2)/(r2 - r1)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bersinggungan dalam, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — bersinggungan dalam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kedudukan dua lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dua lingkaran dengan jari-jari berbeda (r1 ≠ r2) bersinggungan dalam jika lingkaran yang lebih kecil seluruhnya berada di dalam atau pada lingkaran yang lebih besar dengan tepat satu titik persekutuan, yakni d = |r1 - r2|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bersinggungan dalam.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bersinggungan dalam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pastikan r1 ≠ r2 dan hitung d = P1P2.</li>
+    <li>Jika d = |r1 - r2|, keduanya bersinggungan dalam.</li>
+    <li>Jika r1 lebih dari r2, vektor posisi T adalah P1 + (r1/d)(P2 - P1).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kedudukan dua lingkaran yang memuat bersinggungan dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada bersinggungan dalam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bersinggungan dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bersinggungan dalam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Periksa kedudukan L1: x² + y² = 100 (P1(0,0), r1 = 10) dan L2: (x - 3)² + (y - 4)² = 25 (P2(3,4), r2 = 5). Jarak pusat d = √(3² + 4²) = 5. Selisih jari-jari |r1 - r2| = |10 - 5| = 5 = d, sehingga L2 menyinggung L1 di sebelah dalam. Karena r1 lebih dari r2, titik singgung T terletak di perpanjangan P1P2 searah vektor P2 - P1 = (3, 4) sejauh r1 = 10: T = (0,0) + (10/5)(3, 4) = (6, 8). Cek: 6² + 8² = 100 (pada L1) dan (6 - 3)² + (8 - 4)² = 25 (pada L2), tepat. Latihan: tentukan persamaan lingkaran berpusat di (2, 1) yang menyinggung dalam lingkaran (x + 1)² + (y - 5)² = 64.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kedudukan dua lingkaran. Ruang subbab sebelumnya ("Bersinggungan luar") dan subbab berikutnya ("Terpisah tanpa titik bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika r1 = r2 dan d = 0, kedua lingkaran berimpit (identik), bukan bersinggungan dalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bersinggungan luar" sebagai bekal masuk; tanpa bekal itu, bersinggungan dalam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Terpisah tanpa titik bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyempurnakan analisis kasus persinggungan sebelum membahas dua lingkaran saling lepas di subbab D. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.2 hlm. 65.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bersinggungan dalam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai pembagian internal (r2·P1 + r1·P2)/(r1 + r2) pada kasus bersinggungan dalam, sehingga titik yang ditemukan justru berada di antara P1 dan P2 bukan pada keliling.</p>
 
   </details>
 
@@ -2550,89 +2191,75 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan terpisah tanpa titik bersama secara tepat dalam rangkaian kedudukan dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan terpisah tanpa titik bersama dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kedudukan dua lingkaran.</p>
+  <p>Membedakan dua konfigurasi lingkaran yang tidak memiliki titik potong: saling lepas di luar (d lebih dari r1 + r2) dan lingkaran kecil di dalam lingkaran besar (d kurang dari |r1 - r2|), termasuk kasus konsentris.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok terpisah tanpa titik bersama dalam kedudukan dua lingkaran</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kondisi saling lepas eksterior: d lebih dari r1 + r2 dengan jarak terpendek antarkeliling d - r1 - r2</li>
+    <li>Kondisi interior penuh (tidak berpotongan di dalam): 0 ≤ d kurang dari |r1 - r2| dengan jarak terpendek |r1 - r2| - d</li>
+    <li>Kasus khusus konsentris (sepusat): d = 0 dan r1 ≠ r2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti terpisah tanpa titik bersama sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — terpisah tanpa titik bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kedudukan dua lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dua lingkaran tidak memiliki titik persekutuan apabila d lebih dari r1 + r2 (terpisah eksterior) atau 0 ≤ d kurang dari |r1 - r2| (satu berada sepenuhnya di interior yang lain).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur terpisah tanpa titik bersama diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi terpisah tanpa titik bersama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung d, r1 + r2, dan |r1 - r2|.</li>
+    <li>Jika d lebih dari r1 + r2: saling lepas di luar; jarak terpendek = d - (r1 + r2), jarak terjauh = d + r1 + r2.</li>
+    <li>Jika d kurang dari |r1 - r2|: satu di dalam yang lain tanpa memotong; jarak terpendek antarkeliling = |r1 - r2| - d.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus terpisah tanpa titik bersama dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada terpisah tanpa titik bersama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data terpisah tanpa titik bersama yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang terpisah tanpa titik bersama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bandingkan dua pasangan lingkaran berikut. Pasangan I: L1 berpusat (0,0), r1 = 2 dan L2 berpusat (6, 8), r2 = 3. Jarak pusat d = 10 lebih dari 2 + 3 = 5, berarti saling lepas di luar; jarak terdekat antarkeliling = 10 - 5 = 5 satuan. Pasangan II: L3 berpusat (1, 1), r3 = 8 dan L4 berpusat (2, -1), r4 = 3. Jarak pusat d = √(1² + (-2)²) = √5 ≈ 2,236. Karena d = √5 kurang dari |8 - 3| = 5, L4 seluruhnya berada di dalam L3 tanpa menyentuh; jarak terdekat antarkelilingnya adalah 5 - √5 ≈ 2,764 satuan. Latihan: tentukan jarak terdekat antara x² + y² = 4 dan (x - 5)² + (y - 12)² = 9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kedudukan dua lingkaran. Ruang subbab sebelumnya ("Bersinggungan dalam") dan subbab berikutnya ("Jarak pusat sebagai penentu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau relasi geometris keliling dua lingkaran; daerah irisan atau selisih cakram dibahas di Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bersinggungan dalam" sebagai bekal masuk; tanpa bekal itu, terpisah tanpa titik bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jarak pusat sebagai penentu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil terpisah tanpa titik bersama sebagai bahan mentahnya.</p>
+  <p>Menuntaskan kelima kategori kedudukan dua lingkaran yang nanti menjadi kunci penentuan panjang garis singgung persekutuan pada subbab E. Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.2 hlm. 147–148.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada terpisah tanpa titik bersama rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kedudukan dua lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira bila d kurang dari r1 + r2 pasti berpotongan atau bersinggungan dalam, padahal jika d kurang dari |r1 - r2| kedua lingkaran sama sekali tidak berpotongan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Jarak pusat sebagai penentu</h3></summary>
+  <summary><h3>E. Jarak pusat dan garis singgung persekutuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak pusat sebagai penentu secara tepat dalam rangkaian kedudukan dua lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jarak pusat sebagai penentu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung banyaknya garis singgung persekutuan serta panjang ruas garis singgung persekutuan luar (GSPL) dan persekutuan dalam (GSPD) dari jarak antar-pusat d.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak pusat sebagai penentu dalam kedudukan dua lingkaran</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Banyak garis singgung persekutuan pada tiap kategori kedudukan (4, 3, 2, 1, atau 0 garis)</li>
+    <li>Penurunan rumus GSPL = √(d² - (r1 - r2)²) untuk d ≥ |r1 - r2|</li>
+    <li>Penurunan rumus GSPD = √(d² - (r1 + r2)²) yang hanya ada saat d ≥ r1 + r2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak pusat sebagai penentu dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — jarak pusat sebagai penentu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kedudukan dua lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Garis singgung persekutuan luar (GSPL) menyentuh kedua lingkaran di sisi yang sama terhadap garis sentral dengan panjang √(d² - (r1 - r2)²), sedangkan garis singgung persekutuan dalam (GSPD) memotong garis sentral di antara kedua pusat dengan panjang √(d² - (r1 + r2)²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak pusat sebagai penentu bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal jarak pusat sebagai penentu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan jumlah garis singgung persekutuan: terpisah luar (4: 2 GSPL + 2 GSPD), singgung luar (3: 2 GSPL + 1 GSPD berimpit titik), berpotongan (2: 2 GSPL), singgung dalam (1: 1 GSPL), di dalam (0).</li>
+    <li>Hitung GSPL = √(d² - (r1 - r2)²).</li>
+    <li>Jika d lebih dari r1 + r2, hitung GSPD = √(d² - (r1 + r2)²).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kedudukan dua lingkaran diambil kasus yang memuat jarak pusat sebagai penentu, lalu jarak pusat sebagai penentu dikerjakan mengikuti pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak pusat sebagai penentu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak pusat sebagai penentu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua roda gigi melingkar berpusat di P1(0, 0) dengan r1 = 8 dan P2(15, 20) dengan r2 = 3. Jarak kedua pusat d = √(15² + 20²) = √625 = 25. Karena d = 25 lebih dari 8 + 3 = 11, kedua lingkaran terpisah di luar dan memiliki 4 garis singgung persekutuan. Panjang garis singgung persekutuan luar (GSPL) = √(25² - (8 - 3)²) = √(625 - 25) = √600 = 10√6 ≈ 24,49. Panjang garis singgung persekutuan dalam (GSPD) = √(25² - (8 + 3)²) = √(625 - 121) = √504 = 6√14 ≈ 22,45. Latihan: hitung GSPL dan banyak garis singgung persekutuan dari x² + y² = 16 dan (x - 5)² + y² = 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kedudukan dua lingkaran. Ruang subbab sebelumnya ("Terpisah tanpa titik bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada jumlah dan panjang segmen antara kedua titik singgung; mencari persamaan garis singgung persekutuan via pusat kesebangunan (homoteti) bersifat lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Terpisah tanpa titik bersama" sebagai bekal masuk; tanpa bekal itu, jarak pusat sebagai penentu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kedudukan dua lingkaran untuk dipakai pada bab berikutnya, "Titik potong garis dan lingkaran". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kedudukan dua lingkaran dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan jarak antar-pusat dengan perhitungan panjang sabuk/tali penghubung dua lingkaran pada geometri terapan. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.2 hlm. 33.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada jarak pusat sebagai penentu, kekeliruan khas pembaca adalah tertukar antara jarak pusat sebagai penentu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tertukar rumus GSPL dan GSPD: GSPL memakai selisih jari-jari (r1 - r2)² sedangkan GSPD memakai jumlah jari-jari (r1 + r2)².</p>
 
   </details>
 
@@ -2641,7 +2268,7 @@
 <details>
 <summary><h2>Bab 12: Titik potong garis dan lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui substitusi persamaan garis; Diskriminan penentu jumlah titik; Kasus garis singgung; Contoh jalan memotong taman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan titik potong garis dan lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyelesaikan perpotongan garis lurus dan lingkaran melalui substitusi aljabar, menganalisis diskriminan persamaan kuadrat yang muncul, menghitung panjang tali busur beserta apotema, dan menangani garis sejajar sumbu.</p>
 
   <details>
   <summary><h3>A. Substitusi persamaan garis</h3></summary>
@@ -2649,43 +2276,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan substitusi persamaan garis secara tepat dalam rangkaian titik potong garis dan lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil substitusi persamaan garis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengeliminasi salah satu variabel dari sistem persamaan garis lurus dan lingkaran untuk memperoleh persamaan kuadrat satu variabel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok substitusi persamaan garis dalam titik potong garis dan lingkaran</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pemilihan variabel yang paling mudah disubstitusikan (y dalam x, atau x dalam y) untuk menghindari pecahan</li>
+    <li>Penjabaran bentuk kuadrat (mx + c)² secara cermat</li>
+    <li>Penyusunan persamaan kuadrat baku px² + qx + r_0 = 0 sebelum pencarian akar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah substitusi persamaan garis, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — substitusi persamaan garis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titik potong garis dan lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Titik potong antara garis g: ax + by + c = 0 dan lingkaran L(x,y) = 0 adalah himpunan penyelesaian simultan sistem linear-kuadratik {(x, y) ∈ R² | ax + by + c = 0 dan L(x, y) = 0}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks substitusi persamaan garis.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada substitusi persamaan garis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Nyatakan y = -(ax + c)/b (bila b ≠ 0) atau x = -(by + c)/a (bila a ≠ 0 dan koefisiennya lebih sederhana).</li>
+    <li>Substitusikan ke persamaan lingkaran L(x,y) = 0 dan jabarkan seluruh suku.</li>
+    <li>Sederhanakan dengan membagi faktor persekutuan terbesar sebelum difaktorkan atau memakai rumus abc.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titik potong garis dan lingkaran yang memuat substitusi persamaan garis: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada substitusi persamaan garis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada substitusi persamaan garis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada substitusi persamaan garis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan titik potong garis x - y + 1 = 0 dengan lingkaran x² + y² - 4x - 2y - 4 = 0. Dari garis, nyatakan y = x + 1 (menghindari pecahan). Substitusikan ke lingkaran: x² + (x + 1)² - 4x - 2(x + 1) - 4 = 0 → x² + (x² + 2x + 1) - 4x - 2x - 2 - 4 = 0 → 2x² - 4x - 5 = 0. Menggunakan rumus kuadratik: x = (4 ± √(16 - 4(2)(-5)))/4 = (4 ± √56)/4 = 1 ± ½√14. Karena y = x + 1, kedua titik potongnya adalah (1 + ½√14, 2 + ½√14) dan (1 - ½√14, 2 - ½√14). Latihan: cari titik potong garis x + y = 7 dan lingkaran x² + y² = 25 (hasil: (3,4) dan (4,3)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik potong garis dan lingkaran. Ruang subbab berikutnya ("Diskriminan penentu jumlah titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya untuk sistem satu persamaan linear dan satu persamaan lingkaran; perpotongan dua lingkaran dibahas di Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, substitusi persamaan garis meletakkan bekal bagi seluruh rangkaian titik potong garis dan lingkaran. Ke depan, hasilnya diteruskan ke "Diskriminan penentu jumlah titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan penyelesaian sistem linear-kuadratik yang juga dipakai pada metode garis kutub (Bab 8C) dan perpotongan dua lingkaran (Bab 13B). Sumber: Purcell, E. J., Varberg, D., &amp; Rigdon, S. E. (2007), Calculus, Bab 0.4 hlm. 25.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada substitusi persamaan garis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa menyubstitusikan kembali kedua nilai x yang ditemukan ke persamaan garis untuk mendapatkan pasangannya y, atau memasukkannya ke persamaan lingkaran yang justru memunculkan akar palsu.</p>
 
   </details>
 
@@ -2695,89 +2315,75 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diskriminan penentu jumlah titik secara tepat dalam rangkaian titik potong garis dan lingkaran. Pada akhir subbab, pembaca sanggup membedakan diskriminan penentu jumlah titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik potong garis dan lingkaran.</p>
+  <p>Menentukan kedudukan garis terhadap lingkaran (memotong di dua titik, menyinggung di satu titik, atau tidak memotong) menggunakan uji diskriminan Δ = b² - 4ac.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok diskriminan penentu jumlah titik dalam titik potong garis dan lingkaran</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tiga status diskriminan: Δ lebih dari 0 (memotong di 2 titik), Δ = 0 (menyinggung di 1 titik), Δ kurang dari 0 (lepas/tidak memotong)</li>
+    <li>Menentukan batas parameter k pada persamaan garis y = mx + k agar memotong atau lepas</li>
+    <li>Perbandingan efisiensi metode diskriminan vs metode jarak pusat ke garis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diskriminan penentu jumlah titik, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — diskriminan penentu jumlah titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titik potong garis dan lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setelah substitusi garis ke lingkaran menghasilkan persamaan kuadrat Ax² + Bx + C = 0 (A lebih dari 0), tanda diskriminan Δ = B² - 4AC menentukan kardinalitas irisan: 2 titik jika Δ lebih dari 0, 1 titik jika Δ = 0, dan 0 titik jika Δ kurang dari 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diskriminan penentu jumlah titik.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diskriminan penentu jumlah titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Substitusi garis berparameter ke lingkaran hingga berbentuk Ax² + Bx + C = 0.</li>
+    <li>Hitung Δ = B² - 4AC.</li>
+    <li>Cocokkan dengan syarat soal: Δ lebih dari 0 (memotong), Δ = 0 (menyinggung), Δ ≥ 0 (bertemu paling sedikit satu titik), Δ kurang dari 0 (tidak bertemu).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titik potong garis dan lingkaran yang memuat diskriminan penentu jumlah titik: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada diskriminan penentu jumlah titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diskriminan penentu jumlah titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diskriminan penentu jumlah titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan nilai k agar garis y = x + k memotong lingkaran x² + y² = 18 di dua titik berbeda. Substitusi memberi x² + (x + k)² = 18 → 2x² + 2kx + (k² - 18) = 0. Diskriminannya Δ = (2k)² - 4(2)(k² - 18) = 4k² - 8k² + 144 = 144 - 4k². Syarat memotong di dua titik adalah Δ lebih dari 0 → 144 - 4k² lebih dari 0 → k² kurang dari 36 → -6 kurang dari k kurang dari 6. Untuk k = ±6, Δ = 0 (garis menyinggung); untuk |k| lebih dari 6, Δ kurang dari 0 (garis berada di luar lingkaran). Latihan: tentukan batas nilai m agar y = mx tidak memotong lingkaran (x - 5)² + y² = 9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik potong garis dan lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Substitusi persamaan garis") dan subbab berikutnya ("Kasus garis singgung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koefisien x² dalam persamaan kuadrat hasil substitusi selalu bernilai 1 + m² lebih dari 0 (tak pernah nol), sehingga derajat kuadrat selalu terjamin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Substitusi persamaan garis" sebagai bekal masuk; tanpa bekal itu, diskriminan penentu jumlah titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kasus garis singgung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyediakan pembuktian aljabar alternatif bagi syarat garis singgung pada Bab 7A–B. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 95.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada diskriminan penentu jumlah titik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah mengenali koefisien A, B, C saat masih ada suku konstan dari jari-jari r² yang belum dipindahkan ke ruas kiri.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Kasus garis singgung</h3></summary>
+  <summary><h3>C. Kasus garis singgung dan tali busur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kasus garis singgung secara tepat dalam rangkaian titik potong garis dan lingkaran. Pada akhir subbab, pembaca sanggup membedakan kasus garis singgung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik potong garis dan lingkaran.</p>
+  <p>Menghitung panjang tali busur yang terbentuk ketika suatu garis memotong lingkaran di dua titik, baik melalui koordinat akar maupun rumus Vieta.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kasus garis singgung dalam titik potong garis dan lingkaran</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Panjang tali busur dari dua titik potong A(x1,y1) dan B(x2,y2): AB = √((x2 - x1)² + (y2 - y1)²)</li>
+    <li>Rumus cepat menggunakan selisih akar Vieta: |x2 - x1| = √Δ / |A| sehingga AB = √(1 + m²) · (√Δ / |A|)</li>
+    <li>Verifikasi syarat tali busur terpanjang adalah diameter (panjang = 2r)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kasus garis singgung sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — kasus garis singgung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titik potong garis dan lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tali busur adalah segmen garis lurus yang kedua titik ujungnya A(x1,y1) dan B(x2,y2) terletak pada lingkaran; panjangnya pada garis y = mx + c adalah AB = |x2 - x1|√(1 + m²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kasus garis singgung diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kasus garis singgung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jika akar x1, x2 mudah dihitung, cari titik A dan B lalu hitung jarak AB.</li>
+    <li>Jika akar irasional rumit, gunakan sifat kuadrat: (x2 - x1)² = (x1 + x2)² - 4x1x2 = Δ/A².</li>
+    <li>Kalikan |x2 - x1| dengan √(1 + m²) untuk memperoleh panjang tali busur AB.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kasus garis singgung dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada kasus garis singgung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kasus garis singgung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kasus garis singgung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung panjang tali busur yang dipotong oleh garis y = 2x - 1 pada lingkaran x² + y² = 13. Substitusi: x² + (2x - 1)² = 13 → 5x² - 4x - 12 = 0. Diskriminannya Δ = (-4)² - 4(5)(-12) = 16 + 240 = 256. Dengan rumus Vieta: |x2 - x1| = √256 / 5 = 16/5. Karena gradien garis m = 2, panjang tali busur adalah AB = (16/5)√(1 + 2²) = (16/5)√5 satuan. Cek akar langsung: (5x + 6)(x - 2) = 0 memberi A(-6/5, -17/5) dan B(2, 3), jaraknya √((16/5)² + (32/5)²) = (16/5)√(1 + 4) = (16/5)√5, cocok! Latihan: cari panjang tali busur garis x + 2y = 5 pada x² + y² = 10.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik potong garis dan lingkaran. Ruang subbab sebelumnya ("Diskriminan penentu jumlah titik") dan subbab berikutnya ("Contoh jalan memotong taman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panjang tali busur tidak terdefinisi untuk Δ ≤ 0 (menyinggung atau lepas); pada Δ = 0 panjangnya 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diskriminan penentu jumlah titik" sebagai bekal masuk; tanpa bekal itu, kasus garis singgung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh jalan memotong taman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kasus garis singgung sebagai bahan mentahnya.</p>
+  <p>Rumus panjang tali busur ini dipakai langsung dalam menghitung panjang tali busur persekutuan dua lingkaran di Bab 13C. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 43.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kasus garis singgung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam titik potong garis dan lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa mengalikan |x2 - x1| dengan √(1 + m²), sehingga hanya menghitung proyeksi horizontal tali busur pada sumbu X.</p>
 
   </details>
 
@@ -2787,43 +2393,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jalan memotong taman secara tepat dalam rangkaian titik potong garis dan lingkaran. Pada akhir subbab, pembaca sanggup membedakan contoh jalan memotong taman dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik potong garis dan lingkaran.</p>
+  <p>Menghitung panjang apotema (jarak pusat ke garis) dan menghubungkannya dengan panjang tali busur melalui teorema Pythagoras L_tb = 2√(r² - d²).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh jalan memotong taman dalam titik potong garis dan lingkaran</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi apotema sebagai jarak tegak lurus d dari pusat lingkaran ke garis tali busur</li>
+    <li>Pembuktian bahwa apotema membagi dua tali busur sama panjang di titik tengah M</li>
+    <li>Menentukan koordinat titik tengah tali busur sebagai proyeksi pusat P ke garis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh jalan memotong taman sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — contoh jalan memotong taman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik potong garis dan lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Apotema adalah ruas garis tegak lurus dari pusat lingkaran P ke tali busur AB; panjangnya d = |ax_p + by_p + c|/√(a² + b²) memenuhi d² + (AB/2)² = r².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh jalan memotong taman diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh jalan memotong taman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung jarak pusat P(a,b) ke garis pemotong: d = |Ax_p + By_p + C|/√(A² + B²).</li>
+    <li>Jika d kurang dari r, garis memotong lingkaran dan panjang tali busur AB = 2√(r² - d²).</li>
+    <li>Titik tengah tali busur M adalah perpotongan garis AB dan garis tegak lurusnya yang melalui pusat P.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh jalan memotong taman dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada contoh jalan memotong taman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh jalan memotong taman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh jalan memotong taman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah jalur setapak lurus 3x + 4y - 24 = 0 memotong taman bundar (x - 1)² + (y - 2)² = 25 (pusat P(1, 2), r = 5). Hitung panjang jalur yang berada di dalam taman tanpa harus mencari kedua titik potongnya! Jarak pusat P(1, 2) ke garis (apotema) adalah d = |3(1) + 4(2) - 24|/√(3² + 4²) = |3 + 8 - 24|/5 = 13/5 = 2,6. Karena d = 2,6 kurang dari 5, jalur memotong taman. Panjang segmen jalur di dalam taman (tali busur) adalah 2√(5² - 2,6²) = 2√(25 - 6,76) = 2√18,24 = (2/5)√456 = (4/5)√114 ≈ 8,54 satuan. Latihan: tentukan panjang tali busur garis 5x - 12y + 26 = 0 pada x² + y² = 9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik potong garis dan lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kasus garis singgung") dan subbab berikutnya ("Contoh garis mendatar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode apotema sangat cepat untuk panjang tali busur, namun jika soal meminta koordinat kedua titik potong, substitusi pada subbab A tetap diperlukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kasus garis singgung" sebagai bekal masuk; tanpa bekal itu, contoh jalan memotong taman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh garis mendatar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh jalan memotong taman sebagai bahan mentahnya.</p>
+  <p>Menunjukkan efisiensi rumus jarak titik ke garis (Buku 11) untuk menyelesaikan soal geometri lingkaran secara ringkas. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.1 hlm. 58.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh jalan memotong taman rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam titik potong garis dan lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa mengalikan √(r² - d²) dengan 2 saat menghitung panjang tali busur penuh, sehingga yang dihitung hanyalah setengah tali busur.</p>
 
   </details>
 
@@ -2833,43 +2432,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh garis mendatar secara tepat dalam rangkaian titik potong garis dan lingkaran. Pada akhir subbab, pembaca sanggup membedakan contoh garis mendatar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik potong garis dan lingkaran.</p>
+  <p>Menyelesaikan perpotongan lingkaran dengan garis horizontal y = c dan garis vertikal x = k beserta analisis batas irisan sumbu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh garis mendatar dalam titik potong garis dan lingkaran</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Substitusi langsung y = c ke (x - a)² + (y - b)² = r² menghasilkan (x - a)² = r² - (c - b)²</li>
+    <li>Syarat memotong untuk garis mendatar: |c - b| kurang dari r dan untuk garis tegak: |k - a| kurang dari r</li>
+    <li>Koordinat titik potong simetris (a ± √(r² - (c - b)²), c)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh garis mendatar, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (contoh garis mendatar) diurai lebih dulu, sebab kekeliruan pada titik potong garis dan lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Garis horizontal y = c memotong lingkaran (x - a)² + (y - b)² = r² jika |c - b| kurang dari r dengan titik potong (a ± √(r² - (c - b)²), c), menyinggung jika |c - b| = r, dan lepas jika |c - b| lebih dari r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh garis mendatar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh garis mendatar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk garis mendatar y = c: hitung Δy = |c - b| dan bandingkan dengan r.</li>
+    <li>Jika Δy kurang dari r, absis titik potong adalah x = a ± √(r² - Δy²) dengan panjang tali busur 2√(r² - Δy²).</li>
+    <li>Simetris untuk garis vertikal x = k: hitung Δx = |k - a| dan ordinat y = b ± √(r² - Δx²).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titik potong garis dan lingkaran yang memuat contoh garis mendatar: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada contoh garis mendatar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh garis mendatar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh garis mendatar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan titik potong dan panjang tali busur garis mendatar y = -1 terhadap lingkaran (x - 3)² + (y - 2)² = 25. Di sini pusat (3, 2) dan r = 5. Jarak vertikal garis ke pusat adalah |-1 - 2| = 3 kurang dari 5. Substitusi y = -1 memberi (x - 3)² + (-3)² = 25 → (x - 3)² = 16 → x - 3 = ±4. Jadi titik potongnya adalah (7, -1) dan (-1, -1), dengan panjang tali busur mendatar 7 - (-1) = 8 satuan (cek: 2√(25 - 9) = 8). Untuk garis vertikal x = 8, jaraknya ke pusat |8 - 3| = 5 = r, sehingga menyinggung tepat di (8, 2). Latihan: tentukan semua titik potong garis y = 4 dengan x² + y² - 6x - 2y - 15 = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam titik potong garis dan lingkaran. Ruang subbab sebelumnya ("Contoh jalan memotong taman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada garis bergradien 0 (y = c) dan tak terdefinisi (x = k); garis miring ditangani pada subbab A–D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jalan memotong taman" sebagai bekal masuk; tanpa bekal itu, contoh garis mendatar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal titik potong garis dan lingkaran untuk dipakai pada bab berikutnya, "Titik potong dua lingkaran". Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 12 dan menjadi analog langsung dari penentuan titik potong dengan sumbu X (y = 0) dan sumbu Y (x = 0) pada Bab 5E. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 92.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh garis mendatar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menulis x - 3 = 4 saja ketika menyelesaikan (x - 3)² = 16, sehingga kehilangan titik potong sebelah kiri (-1, -1).</p>
 
   </details>
 
@@ -2878,7 +2470,7 @@
 <details>
 <summary><h2>Bab 13: Titik potong dua lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui mengurangi dua persamaan; Memakai garis kuasa; Menghitung titik potong; Contoh dua menara pemancar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan titik potong dua lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyelesaikan sistem dua persamaan lingkaran dengan mereduksi suku kuadratik ke persamaan garis kuasa, menghitung koordinat titik potong dan tali busur persekutuan, memverifikasi hasil, serta menerapkannya pada trilaterasi dua pemancar.</p>
 
   <details>
   <summary><h3>A. Mengurangi dua persamaan</h3></summary>
@@ -2886,43 +2478,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurangi dua persamaan secara tepat dalam rangkaian titik potong dua lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengurangi dua persamaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengeliminasi suku kuadratik x² dan y² dari dua persamaan lingkaran terstandardisasi untuk memperoleh persamaan linear penghubung titik potong.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurangi dua persamaan dalam titik potong dua lingkaran</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Syarat normalisasi koefisien x² dan y² menjadi 1 sebelum pengurangan</li>
+    <li>Pengurangan suku demi suku L1 - L2 = 0 menghasilkan persamaan linear</li>
+    <li>Mengapa penyelesaian sistem dua lingkaran ekuivalen dengan sistem garis linear dan satu lingkaran</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengurangi dua persamaan, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — mengurangi dua persamaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik potong dua lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk dua lingkaran tak sepusat L1(x,y) = 0 dan L2(x,y) = 0 dengan koefisien kuadratik 1, setiap titik persekutuan (x,y) memenuhi L1 - L2 = 0 sehingga sistem non-linear tereduksi menjadi sistem linear-kuadratik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengurangi dua persamaan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengurangi dua persamaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Jabarkan kedua lingkaran ke bentuk umum x² + y² + A_i x + B_i y + C_i = 0.</li>
+    <li>Kurangkan L1 - L2 = 0 untuk memperoleh (A1 - A2)x + (B1 - B2)y + (C1 - C2) = 0.</li>
+    <li>Pastikan paling sedikit satu koefisien A1 - A2 atau B1 - B2 tidak nol (lingkaran tidak sepusat).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titik potong dua lingkaran yang memuat mengurangi dua persamaan: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada mengurangi dua persamaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengurangi dua persamaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengurangi dua persamaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diketahui L1: x² + y² = 10 dan L2: (x - 2)² + (y - 2)² = 2. Jabarkan L2: x² + y² - 4x - 4y + 6 = 0, dan tulis L1: x² + y² - 10 = 0. Pengurangan L1 - L2 = 0 memberi 4x + 4y - 16 = 0, disederhanakan menjadi x + y = 4 atau y = 4 - x. Sekarang sistem {L1 = 0, L2 = 0} tepat setara dengan {y = 4 - x, x² + y² = 10}. Substitusi y = 4 - x menghasilkan x² + (4 - x)² = 10 → 2x² - 8x + 6 = 0 → x² - 4x + 3 = 0 → (x - 1)(x - 3) = 0, sehingga titik potongnya (1, 3) dan (3, 1). Latihan: kurangkan x² + y² = 25 dan (x - 5)² + y² = 10 untuk mendapatkan persamaan linearnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam titik potong dua lingkaran. Ruang subbab berikutnya ("Memakai garis kuasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika kedua lingkaran sepusat (pusat sama), pengurangan menghasilkan konstanta bukan nol = 0 yang berarti tidak ada titik potong.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengurangi dua persamaan meletakkan bekal bagi seluruh rangkaian titik potong dua lingkaran. Ke depan, hasilnya diteruskan ke "Memakai garis kuasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggunakan operasi L1 - L2 = 0 dari Bab 10 sebagai alat aljabar utama penyelesaian sistem dua lingkaran. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 114–115.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengurangi dua persamaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa menjabarkan bentuk baku (x - a)² + (y - b)² = r² menjadi bentuk umum sebelum mengurangkan, atau salah mengurangkan tanda negatif konstanta.</p>
 
   </details>
 
@@ -2932,43 +2517,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai garis kuasa secara tepat dalam rangkaian titik potong dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan memakai garis kuasa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik potong dua lingkaran.</p>
+  <p>Memanfaatkan garis kuasa L1 - L2 = 0 untuk mendeteksi jumlah titik potong dua lingkaran (2, 1, atau 0) tanpa harus menghitung jarak pusat secara terpisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai garis kuasa dalam titik potong dua lingkaran</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemotongan garis kuasa g_k dengan lingkaran L1 melalui substitusi</li>
+    <li>Tanda diskriminan Δ dari persamaan kuadrat hasil substitusi: Δ lebih dari 0 (2 titik), Δ = 0 (1 titik singgung), Δ kurang dari 0 (tak berpotongan)</li>
+    <li>Keuntungan memakai lingkaran dengan persamaan paling sederhana saat substitusi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai garis kuasa dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — memakai garis kuasa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik potong dua lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena setiap titik potong dua lingkaran L1 dan L2 pasti terletak pada garis kuasanya g_k: L1 - L2 = 0, maka L1 ∩ L2 = g_k ∩ L1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai garis kuasa bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal memakai garis kuasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Susun persamaan garis kuasa g_k: L1 - L2 = 0.</li>
+    <li>Pilih salah satu lingkaran (L1 atau L2) yang bentuknya paling ringkas, lalu substitusikan g_k.</li>
+    <li>Evaluasi diskriminan Δ: jika Δ kurang dari 0, langsung simpulkan kedua lingkaran tidak berpotongan di R².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik potong dua lingkaran diambil kasus yang memuat memakai garis kuasa, lalu memakai garis kuasa dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai garis kuasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai garis kuasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Periksa apakah L1: x² + y² = 4 dan L2: x² + y² - 8x - 6y + 24 = 0 berpotongan menggunakan garis kuasa. Kurangkan L1 - L2 = 0: 8x + 6y - 28 = 0 → 4x + 3y = 14 → y = (14 - 4x)/3. Substitusi ke lingkaran paling sederhana L1 (x² + y² = 4): x² + ((14 - 4x)/3)² = 4 → 9x² + 196 - 112x + 16x² = 36 → 25x² - 112x + 160 = 0. Cek diskriminan: Δ = (-112)² - 4(25)(160) = 12544 - 16000 = -3456 kurang dari 0. Karena Δ kurang dari 0, tidak ada penyelesaian real—kedua lingkaran tidak berpotongan (terpisah). Latihan: uji dengan cara yang sama L1: x² + y² = 10 dan L2: x² + y² - 4x - 2y = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik potong dua lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengurangi dua persamaan") dan subbab berikutnya ("Menghitung titik potong") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Saat Δ kurang dari 0, metode ini membuktikan tidak ada titik potong namun tidak langsung membedakan apakah lingkaran terpisah di luar atau satu di dalam yang lain (untuk itu cek jarak pusat di Bab 11).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurangi dua persamaan" sebagai bekal masuk; tanpa bekal itu, memakai garis kuasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung titik potong", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan titik potong dua lingkaran dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan secara langsung konsep garis kuasa Bab 10 dengan analisis diskriminan Bab 12B. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 42–43.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memakai garis kuasa, kekeliruan khas pembaca adalah tertukar antara memakai garis kuasa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah menyimpulkan bahwa garis kuasa tidak ada ketika Δ kurang dari 0; garis kuasanya tetap ada (4x + 3y = 14), hanya saja garis itu tidak memotong kedua lingkaran.</p>
 
   </details>
 
@@ -2978,135 +2556,114 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung titik potong secara tepat dalam rangkaian titik potong dua lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung titik potong — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung koordinat eksak kedua titik potong dua lingkaran beserta panjang tali busur persekutuan yang menghubungkan keduanya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung titik potong dalam titik potong dua lingkaran</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penyelesaian akar kuadrat (rasional maupun irasional) untuk koordinat titik potong</li>
+    <li>Menghitung panjang tali busur persekutuan AB = √((x2-x1)² + (y2-y1)²)</li>
+    <li>Metode alternatif panjang tali busur persekutuan via apotema pusat P1 ke garis kuasa: 2√(r1² - d1²)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung titik potong dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — menghitung titik potong — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titik potong dua lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tali busur persekutuan (common chord) dua lingkaran yang berpotongan di A dan B adalah ruas garis AB yang terletak pada garis kuasa dengan panjang L_AB = 2√(r1² - d(P1, g_k)²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung titik potong bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal menghitung titik potong dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Temukan garis kuasa g_k: L1 - L2 = 0 dan substitusikan ke L1 untuk mendapatkan dua titik A(x1,y1) dan B(x2,y2).</li>
+    <li>Hitung panjang tali busur persekutuan AB = √((x2 - x1)² + (y2 - y1)²).</li>
+    <li>Sebagai pengecekan cepat, hitung d1 = jarak P1 ke g_k lalu cek 2√(r1² - d1²) = AB.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik potong dua lingkaran diambil kasus yang memuat menghitung titik potong, lalu menghitung titik potong dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung titik potong dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung titik potong harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan koordinat titik potong dan panjang tali busur persekutuan antara L1: x² + y² = 25 dan L2: x² + y² - 14x + 24 = 0. Garis kuasanya L1 - L2 = 0 adalah 14x - 49 = 0 → x = 7/2 = 3,5. Substitusikan x = 7/2 ke L1: (7/2)² + y² = 25 → y² = 25 - 49/4 = 51/4, sehingga y = ±(√51)/2. Kedua titik potongnya adalah A(7/2, (√51)/2) dan B(7/2, -(√51)/2). Panjang tali busur persekutuan AB = (√51)/2 - (-(√51)/2) = √51 satuan. Cek apotema dari P1(0,0) ke garis x = 7/2: d1 = 7/2, sehingga 2√(25 - 49/4) = 2√(51/4) = √51, cocok! Latihan: hitung titik potong dan tali busur persekutuan x² + y² = 20 dan (x - 4)² + (y - 2)² = 10.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik potong dua lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memakai garis kuasa") dan subbab berikutnya ("Contoh dua menara pemancar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tali busur persekutuan hanya terdefinisi bila kedua lingkaran berpotongan di dua titik berbeda (Δ lebih dari 0).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai garis kuasa" sebagai bekal masuk; tanpa bekal itu, menghitung titik potong kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua menara pemancar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan titik potong dua lingkaran dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggabungkan rumus tali busur Bab 12C–D dengan sistem dua lingkaran dan menjadi input untuk menghitung luas tembereng di Bab 18E. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.2 hlm. 66.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung titik potong, kekeliruan khas pembaca adalah tertukar antara menghitung titik potong dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira jarak antara kedua titik potong selalu sama dengan jumlah atau selisih jari-jari.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Contoh dua menara pemancar</h3></summary>
+  <summary><h3>D. Verifikasi titik potong</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua menara pemancar secara tepat dalam rangkaian titik potong dua lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua menara pemancar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi keabsahan titik potong dua lingkaran melalui substitusi balik ke kedua persamaan serta menganalisis sifat simetri terhadap garis sentral.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua menara pemancar dalam titik potong dua lingkaran</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Uji substitusi ganda ke persamaan L1(x,y) = 0 dan L2(x,y) = 0</li>
+    <li>Pengecekan bahwa titik tengah M dari segmen potong AB selalu terletak tepat pada garis sentral P1P2</li>
+    <li>Pengecekan ketegaklurusan AB terhadap garis sentral P1P2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua menara pemancar, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — contoh dua menara pemancar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik potong dua lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Titik (x0, y0) sah menjadi titik potong L1 dan L2 jika dan hanya jika L1(x0, y0) = 0 dan L2(x0, y0) = 0 sekaligus; titik tengah tali busur persekutuan selalu memotong tegak lurus garis sentral.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua menara pemancar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua menara pemancar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Substitusikan A(x1,y1) dan B(x2,y2) ke persamaan L1 dan L2 masing-masing (keempat evaluasi harus nol).</li>
+    <li>Hitung titik tengah M = ((x1+x2)/2, (y1+y2)/2).</li>
+    <li>Pastikan M memenuhi persamaan garis sentral P1P2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titik potong dua lingkaran yang memuat contoh dua menara pemancar: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada contoh dua menara pemancar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua menara pemancar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua menara pemancar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Misalkan dua lingkaran L1: x² + y² - 6x - 4y + 9 = 0 (pusat P1(3,2), r1 = 2) dan L2: x² + y² - 2x - 4y + 1 = 0 (pusat P2(1,2), r2 = 2). Garis kuasa L1 - L2 = 0 menghasilkan -4x + 8 = 0 → x = 2. Substitusi x = 2 ke L1: 4 + y² - 12 - 4y + 9 = 0 → y² - 4y + 1 = 0 → y = 2 ± √3. Jadi A(2, 2 + √3) dan B(2, 2 - √3). Verifikasi pada L2 untuk A: 4 + (7 + 4√3) - 4 - (8 + 4√3) + 1 = 0, tepat! Titik tengah AB adalah M(2, 2). Garis sentral P1P2 melalui (3,2) dan (1,2) adalah y = 2; jelas M(2,2) terletak pada y = 2 dan tali busur x = 2 tegak lurus y = 2. Latihan: verifikasi titik potong (1,3) dan (3,1) pada sistem di subbab A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik potong dua lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung titik potong") dan subbab berikutnya ("Memeriksa hasil pada grafik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas plot grafik komputer; verifikasi bersifat analitik eksak dan geometris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung titik potong" sebagai bekal masuk; tanpa bekal itu, contoh dua menara pemancar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil pada grafik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menegaskan konsistensi sifat ortogonalitas garis kuasa dan garis sentral (Bab 10C) sebagai alat cek kualitas solusi. Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.2 hlm. 148.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua menara pemancar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya menguji titik potong ke satu persamaan lingkaran yang dipakai saat substitusi, sehingga kesalahan aritmetika saat menyusun garis kuasa L1 - L2 = 0 tidak terdeteksi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil pada grafik</h3></summary>
+  <summary><h3>E. Contoh dua menara pemancar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil pada grafik secara tepat dalam rangkaian titik potong dua lingkaran. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil pada grafik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik potong dua lingkaran.</p>
+  <p>Menyelesaikan masalah penentuan posisi target (trilaterasi dua dimensi) dari jarak terukur terhadap dua stasiun menara pemancar pada peta koordinat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil pada grafik dalam titik potong dua lingkaran</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pemodelan jarak terukur d1 dan d2 dari stasiun P1 dan P2 sebagai dua lingkaran</li>
+    <li>Penemuan dua kandidat lokasi target melalui perpotongan dua lingkaran</li>
+    <li>Eliminasi ambiguitas lokasi menggunakan informasi kuadran, arah kompas, atau stasiun ketiga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil pada grafik sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (memeriksa hasil pada grafik) diurai lebih dulu, sebab kekeliruan pada titik potong dua lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dalam trilaterasi 2D, pengukuran jarak tepat d1 dari stasiun P1(a1,b1) dan d2 dari P2(a2,b2) menempatkan target pada irisan dua lingkaran (x-a1)²+(y-b1)²=d1² dan (x-a2)²+(y-b2)²=d2² yang umumnya menghasilkan maksimal dua titik kandidat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil pada grafik diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada grafik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Susun persamaan lingkaran pertama L1 berpusat P1 berjari-jari d1 dan L2 berpusat P2 berjari-jari d2.</li>
+    <li>Kurangkan L1 - L2 = 0 untuk mendapatkan garis sumbu lokasi kandidat.</li>
+    <li>Selesaikan dua titik potong, lalu pilih satu lokasi aktual berdasarkan kendala wilayah atau stasiun ke-3.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil pada grafik dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada memeriksa hasil pada grafik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil pada grafik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil pada grafik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua menara pemancar berdiri di P1(0, 0) dan P2(10, 0) dalam satuan kilometer. Sebuah perangkat mengirim sinyal yang terukur berjarak r1 = 6 km dari P1 dan r2 = 8 km dari P2. Persamaan lingkarannya: L1: x² + y² = 36 dan L2: (x - 10)² + y² = 64 → x² + y² - 20x + 36 = 0. Kurangkan L1 - L2 = 0: 20x - 72 = 0 → x = 3,6 km. Substitusikan ke L1: 3,6² + y² = 36 → y² = 36 - 12,96 = 23,04 → y = ±4,8 km. Jadi perangkat berada di (3,6; 4,8) atau (3,6; -4,8). Jika diketahui perangkat berada di sebelah utara jalan raya sumbu X (y lebih dari 0), lokasi tunggalnya adalah (3,6; 4,8). Latihan: tentukan kandidat posisi jika P1(0,0) jarak 5 km dan P2(6, 2) jarak √13 km.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik potong dua lingkaran. Ruang subbab sebelumnya ("Contoh dua menara pemancar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan pengukuran jarak bebas galat (ideal); kasus zona ketidakpastian akibat galat dibahas secara kualitatif pada Bab 17–18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua menara pemancar" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil pada grafik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal titik potong dua lingkaran untuk dipakai pada bab berikutnya, "Berkas lingkaran". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil pada grafik sebagai bahan mentahnya.</p>
+  <p>Menjadi penerapan langsung perpotongan dua lingkaran ke dunia nyata yang dilanjutkan dengan pemodelan jaringan seluler di Bab 18. Sumber: Anton, H., &amp; Rorres, C. (2013), Elementary Linear Algebra / Analytic Geometry Applications, Bab 1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil pada grafik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam titik potong dua lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melaporkan salah satu titik potong saja padahal tidak ada syarat tambahan (seperti y lebih dari 0 atau stasiun ke-3) untuk menyingkirkan titik simetris satunya.</p>
 
   </details>
 
@@ -3115,7 +2672,7 @@
 <details>
 <summary><h2>Bab 14: Berkas lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui keluarga lingkaran lewat dua titik; Parameter berkas; Memilih anggota berkas; Contoh tiga lingkaran sefamili. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan berkas lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membangun keluarga berkas lingkaran L1 + λL2 = 0 melalui dua lingkaran dasar, menganalisis peran parameter λ dan kasus degenerasi λ = -1, serta menentukan anggota berkas dengan syarat titik, pusat, jari-jari, atau keanggotaan khusus.</p>
 
   <details>
   <summary><h3>A. Keluarga lingkaran lewat dua titik</h3></summary>
@@ -3123,43 +2680,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga lingkaran lewat dua titik secara tepat dalam rangkaian berkas lingkaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga lingkaran lewat dua titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merumuskan berkas lingkaran L1 + λL2 = 0 dan membuktikan bahwa setiap anggota berkas melewati titik-titik dasar (perpotongan L1 dan L2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok keluarga lingkaran lewat dua titik dalam berkas lingkaran</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Konstruksi kombinasi linear L1(x,y) + λ L2(x,y) = 0 dengan λ ∈ R, λ ≠ -1</li>
+    <li>Pembuktian bahwa setiap titik potong T di L1 ∩ L2 otomatis memenuhi L1(T) + λ L2(T) = 0 + λ·0 = 0</li>
+    <li>Alternatif penulisan berkas menggunakan satu lingkaran dan garis kuasa: L1 + k·g = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga lingkaran lewat dua titik dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — keluarga lingkaran lewat dua titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam berkas lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Berkas lingkaran (coaxal system of circles) yang dibentuk oleh dua lingkaran dasar terstandardisasi L1 = 0 dan L2 = 0 adalah keluarga kurva L1 + λL2 = 0 (λ ∈ R, λ ≠ -1) yang seluruh anggotanya berbagi garis kuasa yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga lingkaran lewat dua titik bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keluarga lingkaran lewat dua titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pastikan koefisien x² dan y² pada L1 dan L2 sudah bernilai +1.</li>
+    <li>Bentuk persamaan berkas: (x² + y² + A1x + B1y + C1) + λ(x² + y² + A2x + B2y + C2) = 0.</li>
+    <li>Dapat pula ditulis lebih ringkas sebagai L1 + μ(L1 - L2) = 0 karena garis kuasa g = L1 - L2 hanya berderajat satu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi berkas lingkaran diambil kasus yang memuat keluarga lingkaran lewat dua titik, lalu keluarga lingkaran lewat dua titik dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga lingkaran lewat dua titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga lingkaran lewat dua titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diberikan dua lingkaran berpotongan L1: x² + y² - 4 = 0 dan L2: x² + y² - 4x - 4y + 4 = 0 (berpotongan di (2,0) dan (0,2)). Berkas lingkarannya adalah (x² + y² - 4) + λ(x² + y² - 4x - 4y + 4) = 0. Ambil λ = 1: diperoleh 2x² + 2y² - 4x - 4y = 0, dibagi 2 menjadi x² + y² - 2x - 2y = 0. Periksa apakah titik dasar (2,0) dan (0,2) dilewati: (2)² + 0 - 4 - 0 = 0 dan 0 + (2)² - 0 - 4 = 0, keduanya tepat dilewati! Latihan: tuliskan persamaan umum berkas lingkaran melalui perpotongan x² + y² = 9 dan x² + y² - 6x + 5 = 0 dalam bentuk L1 + k·g = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam berkas lingkaran. Ruang subbab berikutnya ("Parameter berkas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas berkas lingkaran tiga dimensi (berkas bola) maupun anggota berkas dengan λ sehingga jari-jari menjadi imajiner.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga lingkaran lewat dua titik meletakkan bekal bagi seluruh rangkaian berkas lingkaran. Ke depan, hasilnya diteruskan ke "Parameter berkas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan berkas lingkaran dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas konsep titik potong dua lingkaran (Bab 13) menjadi tak hingga banyak lingkaran sefamili dan digunakan untuk metode cepat Bab 15D. Sumber: Salmon, G. (1879/2005), A Treatise on Conic Sections, Bab VI hlm. 100–103.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keluarga lingkaran lewat dua titik, kekeliruan khas pembaca adalah tertukar antara keluarga lingkaran lewat dua titik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa membagi hasil penjumlahan L1 + λL2 = 0 dengan (1 + λ) saat ingin membaca pusat dan jari-jari anggota berkas.</p>
 
   </details>
 
@@ -3169,43 +2719,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parameter berkas secara tepat dalam rangkaian berkas lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil parameter berkas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis peran nilai parameter λ ∈ R pada bentuk berkas L1 + λL2 = 0, termasuk kasus degenerasi λ = -1, λ = 0, serta batasan agar anggota berkas tetap berupa lingkaran nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok parameter berkas dalam berkas lingkaran</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perilaku saat λ = 0 (menghasilkan L1) dan tidak pernah menghasilkan L2 untuk λ terhingga (L2 limit λ → ±∞)</li>
+    <li>Degenerasi pada λ = -1 yang mereduksi berkas menjadi garis kuasa L1 - L2 = 0</li>
+    <li>Koefisien pusat ((A1 + λA2)/(2(1+λ)), (B1 + λB2)/(2(1+λ))) yang selalu segaris di sepanjang garis sentral</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: parameter berkas dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — parameter berkas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam berkas lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dalam berkas (1 + λ)(x² + y²) + (A1 + λA2)x + (B1 + λB2)y + (C1 + λC2) = 0, nilai λ = -1 menghilangkan suku kuadratik dan menghasilkan garis kuasa, sedangkan untuk λ ≠ -1 pusat seluruh anggota berkas terletak kolinear pada garis sentral L1 dan L2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada parameter berkas bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal parameter berkas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Selalu syaratkan λ ≠ -1 agar persamaan tetap berderajat dua (lingkaran).</li>
+    <li>Bagi seluruh persamaan dengan (1 + λ) untuk menormalisasi: A(λ) = (A1+λA2)/(1+λ), B(λ) = (B1+λB2)/(1+λ), C(λ) = (C1+λC2)/(1+λ).</li>
+    <li>Pastikan syarat lingkaran nyata A(λ)² + B(λ)² - 4C(λ) lebih dari 0 terpenuhi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi berkas lingkaran diambil kasus yang memuat parameter berkas, lalu parameter berkas dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data parameter berkas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga parameter berkas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tinjau berkas (x² + y² - 9) + λ(x² + y² - 8x + 7) = 0. Untuk λ = -1, persamaannya menjadi 8x - 16 = 0 atau x = 2, yakni garis kuasa kedua lingkaran! Untuk λ ≠ -1, bentuk normalisasinya adalah x² + y² - (8λ/(1+λ))x + (7λ - 9)/(1+λ) = 0. Pusatnya adalah (4λ/(1+λ), 0), yang semuanya terletak pada sumbu X (garis sentral). Untuk λ = 1, pusatnya (2, 0) dengan r² = 4 - (-2/2) = 5 lebih dari 0 (lingkaran nyata). Bagaimana jika nilai λ yang memenuhi tidak ada untuk L2? L2 hanya bisa dicapai jika berkas ditulis simetris αL1 + βL2 = 0 dengan (α, β) = (0, 1). Latihan: tentukan nilai λ pada berkas di atas agar lingkaran berpusat di (1, 0) (hasil: λ = 1/3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam berkas lingkaran. Ruang subbab sebelumnya ("Keluarga lingkaran lewat dua titik") dan subbab berikutnya ("Memilih anggota berkas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika berkas dibentuk dengan L1 + k·g = 0 (g = garis kuasa), keunggulannya adalah koefisien x² dan y² selalu 1 dan garis kuasa muncul saat k → ∞.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga lingkaran lewat dua titik" sebagai bekal masuk; tanpa bekal itu, parameter berkas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih anggota berkas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan berkas lingkaran dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan keistimewaan L1 - L2 = 0 dari Bab 10 sebagai anggota degenerasi berjari-jari tak hingga dari berkas lingkaran. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.3 hlm. 35–37.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada parameter berkas, kekeliruan khas pembaca adalah tertukar antara parameter berkas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membagi dengan (1 + λ) saat λ = -1, atau mengklaim L2 = 0 tidak termasuk dalam berkas hanya karena tidak ada λ berhingga yang menghasilkan L2.</p>
 
   </details>
 
@@ -3215,43 +2758,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih anggota berkas secara tepat dalam rangkaian berkas lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih anggota berkas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan anggota tunggal dari berkas lingkaran L1 + λL2 = 0 yang memenuhi syarat melalui satu titik tertentu P(x0, y0).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih anggota berkas dalam berkas lingkaran</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Substitusi koordinat titik P(x0, y0) ke L1 + λL2 = 0 untuk mencari λ tunggal</li>
+    <li>Kasus khusus jika P terletak pada L2 (L2(P) = 0 dan L1(P) ≠ 0) maka anggota berkasnya adalah L2 sendiri</li>
+    <li>Kasus terlarang jika P terletak pada garis kuasa L1 - L2 = 0 di mana L1(P) = L2(P) ≠ 0 sehingga λ = -1 (garis kuasa, bukan lingkaran)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih anggota berkas, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (memilih anggota berkas) diurai lebih dulu, sebab kekeliruan pada berkas lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Melalui satu titik P(x0, y0) yang bukan titik basis dan tidak berada pada garis kuasa, terdapat tepat satu lingkaran anggota berkas dengan λ = -L1(x0, y0) / L2(x0, y0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih anggota berkas.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih anggota berkas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung nilai skalar L1(x0, y0) dan L2(x0, y0).</li>
+    <li>Jika L2(x0, y0) = 0 dan L1(x0, y0) ≠ 0, jawabannya langsung L2 = 0.</li>
+    <li>Jika L2(x0, y0) ≠ 0, hitung λ = -L1(x0, y0)/L2(x0, y0); tolak jika λ = -1 (berarti P di garis kuasa).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang berkas lingkaran yang memuat memilih anggota berkas: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada memilih anggota berkas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih anggota berkas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih anggota berkas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Carilah persamaan lingkaran yang melalui perpotongan L1: x² + y² - 2x - 4y + 1 = 0 dan L2: x² + y² - 6x + 2y + 5 = 0 serta melalui titik P(1, 5). Bentuk berkas: L1 + λL2 = 0. Evaluasi di P(1, 5): L1(1, 5) = 1 + 25 - 2 - 20 + 1 = 5; L2(1, 5) = 1 + 25 - 6 + 10 + 5 = 35. Maka 5 + 35λ = 0 → λ = -1/7. Substitusikan λ = -1/7: (x² + y² - 2x - 4y + 1) - (1/7)(x² + y² - 6x + 2y + 5) = 0. Kalikan 7: 6x² + 6y² - 8x - 30y + 2 = 0, dibagi 2 menjadi 3x² + 3y² - 4x - 15y + 1 = 0. Verifikasi di P(1,5): 3 + 75 - 4 - 75 + 1 = 0, tepat! Latihan: cari anggota berkas x² + y² = 4 dan x² + y² - 4x + 2 = 0 yang melalui titik asal O(0,0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam berkas lingkaran. Ruang subbab sebelumnya ("Parameter berkas") dan subbab berikutnya ("Contoh tiga lingkaran sefamili") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak dapat membentuk lingkaran unik jika titik P yang diberikan adalah salah satu dari dua titik basis (perpotongan L1 dan L2) karena semua anggota berkas melewatinya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Parameter berkas" sebagai bekal masuk; tanpa bekal itu, memilih anggota berkas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh tiga lingkaran sefamili", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi teknik inti yang langsung diterapkan untuk mencari lingkaran melalui tiga titik pada Bab 15D. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 44.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih anggota berkas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba mensubstitusikan titik potong L1 dan L2 ke persamaan berkas untuk mencari λ, yang hanya menghasilkan identitas 0 + λ(0) = 0.</p>
 
   </details>
 
@@ -3261,43 +2797,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tiga lingkaran sefamili secara tepat dalam rangkaian berkas lingkaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tiga lingkaran sefamili tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan anggota berkas lingkaran yang memenuhi syarat geometris khusus: pusat terletak pada garis tertentu, menyinggung sumbu, atau memiliki jari-jari tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh tiga lingkaran sefamili dalam berkas lingkaran</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menyatakan pusat (a(λ), b(λ)) ke dalam persamaan garis syarat pusat</li>
+    <li>Menentukan nilai λ untuk memperoleh anggota berkas berjari-jari minimum atau jari-jari r tertentu</li>
+    <li>Menentukan anggota berkas yang menyinggung sumbu X atau sumbu Y</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh tiga lingkaran sefamili, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (contoh tiga lingkaran sefamili) diurai lebih dulu, sebab kekeliruan pada berkas lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Selain melalui satu titik, sebuah anggota berkas L1 + λL2 = 0 dapat dikunci secara unik oleh satu kendala linear pada koordinat pusat (a(λ), b(λ)) atau kendala kuadratik pada jari-jari r(λ) = r0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh tiga lingkaran sefamili.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh tiga lingkaran sefamili, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Normalisasi berkas menjadi x² + y² + A(λ)x + B(λ)y + C(λ) = 0 dengan λ ≠ -1.</li>
+    <li>Ekspresikan pusat a(λ) = -A(λ)/2 dan b(λ) = -B(λ)/2.</li>
+    <li>Substitusikan (a(λ), b(λ)) ke garis syarat pusat atau hitung r²(λ) = a(λ)² + b(λ)² - C(λ) = r0², lalu selesaikan untuk λ.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang berkas lingkaran yang memuat contoh tiga lingkaran sefamili: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada contoh tiga lingkaran sefamili baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh tiga lingkaran sefamili diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh tiga lingkaran sefamili, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dari berkas L1: x² + y² - 4x + 2y - 4 = 0 dan L2: x² + y² + 2x - 6y + 6 = 0, tentukan anggota berkas yang pusatnya terletak pada garis x - y = 0 (yaitu y = x). Susun berkas terstandardisasi untuk λ ≠ -1: A(λ) = (-4 + 2λ)/(1 + λ) dan B(λ) = (2 - 6λ)/(1 + λ). Maka koordinat pusatnya a(λ) = (2 - λ)/(1 + λ) dan b(λ) = (3λ - 1)/(1 + λ). Syarat a(λ) = b(λ) memberi (2 - λ)/(1 + λ) = (3λ - 1)/(1 + λ) → 2 - λ = 3λ - 1 → 4λ = 3 → λ = 3/4. Substitusi λ = 3/4 ke berkas menghasilkan 7x² + 7y² - 10x - 10y + 2 = 0, dengan pusat (5/7, 5/7) yang tepat pada garis y = x. Latihan: tentukan anggota berkas x²+y²-4=0 dan x²+y²-4x=0 yang berjari-jari 5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini berkas lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih anggota berkas") dan subbab berikutnya ("Berkas melalui satu titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kendala jari-jari tertentu dapat menghasilkan dua lingkaran anggota berkas (pada kedua sisi garis kuasa) atau tidak ada sama sekali jika lebih kecil dari jari-jari minimum berkas berpotongan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih anggota berkas" sebagai bekal masuk; tanpa bekal itu, contoh tiga lingkaran sefamili kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Berkas melalui satu titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggabungkan analisis parameter berkas (subbab B) dengan rumus pusat-jari-jari (Bab 4). Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 117–118.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh tiga lingkaran sefamili ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan (A1 + λA2)/(-2) sebagai absis pusat tanpa membaginya lagi dengan faktor (1 + λ).</p>
 
   </details>
 
@@ -3307,43 +2836,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berkas melalui satu titik secara tepat dalam rangkaian berkas lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai berkas melalui satu titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami tiga tipe geometris berkas lingkaran: berkas hiperbolik (dua titik basis), berkas parabolik (bersinggungan di satu titik), dan berkas eliptik (tanpa titik basis nyata dengan titik limit).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berkas melalui satu titik dalam berkas lingkaran</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Berkas melalui dua titik potong berbeda (hiperbolik)</li>
+    <li>Berkas lingkaran saling bersinggungan di satu titik T yang berbagi garis singgung persekutuan (parabolik)</li>
+    <li>Berkas lingkaran tak berpotongan beserta dua titik limit (limiting points) berjari-jari nol</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah berkas melalui satu titik, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — berkas melalui satu titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam berkas lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Berkas lingkaran parabolik adalah keluarga semua lingkaran yang saling bersinggungan di satu titik T(x1,y1) dengan garis singgung persekutuan g: ax+by+c=0, berbentuk (x - x1)² + (y - y1)² + k(ax + by + c) = 0 (k ∈ R).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks berkas melalui satu titik.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada berkas melalui satu titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Jika diketahui titik singgung T(x1, y1) dan garis singgung g: ax + by + c = 0, tuliskan berkas lingkaran titik T + k·g = 0: (x - x1)² + (y - y1)² + k(ax + by + c) = 0.</li>
+    <li>Setiap nilai k ≠ 0 menghasilkan lingkaran nyata yang menyinggung g tepat di T.</li>
+    <li>Untuk menentukan titik limit pada berkas tak berpotongan, cari nilai λ sehingga r²(λ) = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang berkas lingkaran yang memuat berkas melalui satu titik: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada berkas melalui satu titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada berkas melalui satu titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada berkas melalui satu titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Susunlah persamaan lingkaran yang menyinggung garis 3x + 4y - 10 = 0 tepat di titik T(2, 1) serta melalui titik P(5, 5). Gunakan berkas parabolik dengan lingkaran titik di T(2,1) dan garis kuasa g: (x - 2)² + (y - 1)² + k(3x + 4y - 10) = 0. Substitusikan P(5, 5): (5 - 2)² + (5 - 1)² + k(3(5) + 4(5) - 10) = 0 → 9 + 16 + k(25) = 0 → 25 + 25k = 0 → k = -1. Masukkan k = -1: (x² - 4x + 4) + (y² - 2y + 1) - (3x + 4y - 10) = 0 → x² + y² - 7x - 6y + 15 = 0. Cek: T(2,1) memenuhi 4 + 1 - 14 - 6 + 15 = 0, P(5,5) memenuhi 25 + 25 - 35 - 30 + 15 = 0, dan jarak pusat (3,5; 3) ke garis = |10,5 + 12 - 10|/5 = 12,5/5 = 2,5 = √(12,25 + 9 - 15) = √6,25 = 2,5, tepat! Latihan: cari lingkaran yang menyinggung sumbu X di (4, 0) dan melalui (1, 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam berkas lingkaran. Ruang subbab sebelumnya ("Contoh tiga lingkaran sefamili") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat inversi dan transformasi Möbius pada berkas eliptik berada di luar cakupan buku Geometri Analitik dasar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tiga lingkaran sefamili" sebagai bekal masuk; tanpa bekal itu, berkas melalui satu titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal berkas lingkaran untuk dipakai pada bab berikutnya, "Lingkaran melalui tiga titik". Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyediakan metode paling elegan untuk konstruksi lingkaran bersinggungan yang sangat efisien dibanding metode aljabar murni. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.3 hlm. 36–38.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada berkas melalui satu titik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan lingkaran berjari-jari 0 di titik sembarang sebagai dasar berkas parabolik; titik pusat lingkaran nol wajib tepat di titik singgung T(x1,y1).</p>
 
   </details>
 
@@ -3352,189 +2874,161 @@
 <details>
 <summary><h2>Bab 15: Lingkaran melalui tiga titik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui menyusun tiga persamaan; Menyelesaikan pusat; Menghitung jari-jari; Memeriksa ketiga titik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lingkaran melalui tiga titik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan tiga metode sistematis untuk menentukan lingkaran tunggal yang melalui tiga titik tak segaris: substitusi bentuk umum, perpotongan dua garis sumbu segmen, dan berkas lingkaran, beserta uji kolinearitas dan kasus segitiga siku-siku.</p>
 
   <details>
-  <summary><h3>A. Menyusun tiga persamaan</h3></summary>
+  <summary><h3>A. Syarat ketaksegariasan tiga titik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun tiga persamaan secara tepat dalam rangkaian lingkaran melalui tiga titik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun tiga persamaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguji apakah tiga titik A(x1,y1), B(x2,y2), C(x3,y3) tidak segaris (non-kolinear) sebagai syarat mutlak terbentuknya lingkaran luar yang unik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun tiga persamaan dalam lingkaran melalui tiga titik</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji kesamaan gradien m_AB ≠ m_BC (dengan kehati-hatian pada segmen vertikal)</li>
+    <li>Uji determinan luas segitiga bertanda: x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2) ≠ 0</li>
+    <li>Mengapa tiga titik kolinear gagal membentuk sistem persamaan lingkaran yang memiliki solusi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun tiga persamaan, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — menyusun tiga persamaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lingkaran melalui tiga titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tiga titik berbeda A(x1,y1), B(x2,y2), dan C(x3,y3) menentukan tepat satu lingkaran jika dan hanya jika ketiganya tidak segaris (non-kolinear), yakni determinan x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2) ≠ 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun tiga persamaan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun tiga persamaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung 2L_segitiga = |x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|.</li>
+    <li>Jika nilainya = 0, ketiga titik segaris sehingga tidak ada lingkaran yang melalui ketiganya (lingkaran berdegenerasi menjadi garis lurus).</li>
+    <li>Jika nilainya ≠ 0, eksistensi dan ketunggalan lingkaran luar dijamin.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lingkaran melalui tiga titik yang memuat menyusun tiga persamaan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada menyusun tiga persamaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun tiga persamaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun tiga persamaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Uji apakah tiga titik A(1, 2), B(3, 6), dan C(-1, -2) dapat dilalui sebuah lingkaran. Hitung determinan: 1(6 - (-2)) + 3(-2 - 2) + (-1)(2 - 6) = 1(8) + 3(-4) + (-1)(-4) = 8 - 12 + 4 = 0. Karena hasilnya nol (m_AB = (6-2)/(3-1) = 2 dan m_BC = (-2-6)/(-1-3) = 2), ketiga titik segaris pada y = 2x dan tidak ada lingkaran yang melalui ketiganya. Bandingkan dengan A(1, 2), B(3, 6), D(5, 4): determinannya 1(6 - 4) + 3(4 - 2) + 5(2 - 6) = 2 + 6 - 20 = -12 ≠ 0, sehingga ada lingkaran tunggal! Latihan: periksa apakah (0, 1), (2, 5), dan (-3, -5) dapat membentuk lingkaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lingkaran melalui tiga titik. Ruang subbab berikutnya ("Menyelesaikan pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menguji eksistensi lingkaran melalui tiga titik; lingkaran melalui empat titik (segiempat tali busur) memerlukan syarat tambahan uji keanggotaan titik ke-4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun tiga persamaan meletakkan bekal bagi seluruh rangkaian lingkaran melalui tiga titik. Ke depan, hasilnya diteruskan ke "Menyelesaikan pusat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memakai konsep kolinearitas dari Buku 10–11 sebagai gerbang validasi sebelum menjalankan algoritma konstruksi pada subbab B–D. Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.1 hlm. 57.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun tiga persamaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung menyusun sistem tiga persamaan untuk tiga titik yang ternyata kolinear, lalu bingung saat eliminasi menghasilkan kontradiksi atau pembagian dengan nol.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyelesaikan pusat</h3></summary>
+  <summary><h3>B. Menyusun tiga persamaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan pusat secara tepat dalam rangkaian lingkaran melalui tiga titik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyelesaikan pusat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan persamaan lingkaran x² + y² + Ax + By + C = 0 melalui tiga titik dengan menyusun dan menyelesaikan sistem persamaan linear tiga variabel (SPLTV) untuk A, B, dan C.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyelesaikan pusat dalam lingkaran melalui tiga titik</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Substitusi masing-masing (x_i, y_i) ke x² + y² + Ax + By + C = 0 menghasilkan tiga persamaan linear dalam A, B, C</li>
+    <li>Eliminasi variabel C secara langsung dengan mengurangkan Persamaan (1) - (2) dan Persamaan (2) - (3)</li>
+    <li>Substitusi balik untuk memperoleh C, lalu pengecekan syarat nyata A² + B² - 4C lebih dari 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyelesaikan pusat dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (menyelesaikan pusat) diurai lebih dulu, sebab kekeliruan pada lingkaran melalui tiga titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan mensubstitusikan tiga titik tak segaris (x_i, y_i) ke bentuk umum x² + y² + Ax + By + C = 0, masalah penentuan lingkaran berubah menjadi sistem linear 3×3: x_i A + y_i B + C = -(x_i² + y_i²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyelesaikan pusat bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal menyelesaikan pusat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tulis tiga persamaan linear: (1) x1 A + y1 B + C = -(x1² + y1²), dan seterusnya untuk titik 2 dan 3.</li>
+    <li>Eliminasi C dari pasangan (1)-(2) dan (2)-(3) sehingga tersisa SPLDV dalam A dan B.</li>
+    <li>Selesaikan A dan B, lalu substitusi ke salah satu persamaan awal untuk memperoleh C.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lingkaran melalui tiga titik diambil kasus yang memuat menyelesaikan pusat, lalu menyelesaikan pusat dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyelesaikan pusat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyelesaikan pusat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Carilah persamaan lingkaran yang melalui A(1, 0), B(0, 1), dan C(3, 4). Substitusikan ke x² + y² + Ax + By + C = 0: (1) 1 + A + C = 0 → A + C = -1; (2) 1 + B + C = 0 → B + C = -1; (3) 25 + 3A + 4B + C = 0 → 3A + 4B + C = -25. Kurangkan (1) - (2): A - B = 0 → A = B. Substitusi B = A dan C = -1 - A ke (3): 3A + 4A + (-1 - A) = -25 → 6A = -24 → A = -4. Jadi B = -4 dan C = -1 - (-4) = 3. Persamaan lingkarannya adalah x² + y² - 4x - 4y + 3 = 0, berpusat di (2, 2) dengan r = √(4 + 4 - 3) = √5. Latihan: gunakan metode SPLTV untuk titik (2, -1), (-1, -2), dan (3, 2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lingkaran melalui tiga titik. Ruang subbab sebelumnya ("Menyusun tiga persamaan") dan subbab berikutnya ("Menghitung jari-jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>SPLTV efisien jika koordinat titik berupa bilangan bulat kecil; bila koordinatnya besar atau pecahan, metode garis sumbu atau berkas sering lebih cepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun tiga persamaan" sebagai bekal masuk; tanpa bekal itu, menyelesaikan pusat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung jari-jari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan lingkaran melalui tiga titik dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengubah masalah geometri kuadratik menjadi aljabar linear murni yang selalu memiliki solusi tunggal bila tiga titik tak segaris. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 37.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyelesaikan pusat, kekeliruan khas pembaca adalah tertukar antara menyelesaikan pusat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah memindahkan konstanta x_i² + y_i² ke ruas kanan tanpa membalik tanda menjadi negatif.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menghitung jari-jari</h3></summary>
+  <summary><h3>C. Menyelesaikan pusat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung jari-jari secara tepat dalam rangkaian lingkaran melalui tiga titik. Pada akhir subbab, pembaca sanggup membedakan menghitung jari-jari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lingkaran melalui tiga titik.</p>
+  <p>Menentukan pusat lingkaran luar segitiga (circumcenter) sebagai perpotongan dua garis sumbu (perpendicular bisector) dari segmen AB dan BC, lalu menghitung jari-jarinya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung jari-jari dalam lingkaran melalui tiga titik</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Konstruksi titik tengah M_AB dan gradien tegak lurus -1/m_AB untuk garis sumbu segmen AB</li>
+    <li>Konstruksi garis sumbu kedua dari segmen BC (atau AC)</li>
+    <li>Perpotongan kedua garis sumbu sebagai pusat P(a,b) dan perhitungan r² = PA²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung jari-jari sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — menghitung jari-jari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lingkaran melalui tiga titik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pusat lingkaran yang melalui A, B, dan C adalah titik perpotongan garis-garis sumbu (garis yang tegak lurus membagi dua sama panjang) sisi-sisi segitiga ABC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung jari-jari diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung jari-jari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung titik tengah M1 = (A+B)/2 dan gradien AB; susun garis sumbu g1 tegak lurus AB melalui M1.</li>
+    <li>Hitung titik tengah M2 = (B+C)/2 dan gradien BC; susun garis sumbu g2 tegak lurus BC melalui M2.</li>
+    <li>Potongkan g1 dan g2 untuk mendapat pusat P(a,b), lalu hitung r² = (x1 - a)² + (y1 - b)².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung jari-jari dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada menghitung jari-jari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung jari-jari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung jari-jari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Gunakan metode garis sumbu untuk mencari lingkaran melalui A(-1, 1), B(3, 1), dan C(3, 5). Perhatikan segmen AB horizontal (y = 1): titik tengahnya M1(1, 1), sehingga garis sumbu g1 adalah garis vertikal x = 1! Segmen BC vertikal (x = 3): titik tengahnya M2(3, 3), sehingga garis sumbu g2 adalah garis horizontal y = 3! Perpotongan g1 dan g2 langsung menghasilkan pusat P(1, 3). Jari-jarinya r = PA = √((-1 - 1)² + (1 - 3)²) = √(4 + 4) = √8. Persamaannya (x - 1)² + (y - 3)² = 8. Untuk kasus umum miring, cara menyusun garis sumbu tetap sama menggunakan y - y_M = (-1/m)(x - x_M). Latihan: cari pusat dan jari-jari melalui (0,0), (4,2), dan (2,4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lingkaran melalui tiga titik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyelesaikan pusat") dan subbab berikutnya ("Memeriksa ketiga titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sangat cepat secara geometris bila salah satu atau dua segmen sejajar sumbu koordinat; tetap berlaku umum untuk setiap segitiga tak degenerasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan pusat" sebagai bekal masuk; tanpa bekal itu, menghitung jari-jari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketiga titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung jari-jari sebagai bahan mentahnya.</p>
+  <p>Menghubungkan geometri klasik segitiga (circumcenter) dengan persamaan garis tegak lurus dari Buku 11. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 104–105.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung jari-jari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lingkaran melalui tiga titik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuat garis sumbu yang melalui salah satu titik sudut segitiga (itu garis tinggi atau garis berat), bukan melalui titik tengah segmen.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa ketiga titik</h3></summary>
+  <summary><h3>D. Menghitung dengan berkas lingkaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketiga titik secara tepat dalam rangkaian lingkaran melalui tiga titik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa ketiga titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan persamaan lingkaran melalui tiga titik menggunakan metode berkas lingkaran yang dibentuk dari lingkaran berdiameter AB dan garis AB.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa ketiga titik dalam lingkaran melalui tiga titik</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Persamaan lingkaran berdiameter AB: (x - x1)(x - x2) + (y - y1)(y - y2) = 0</li>
+    <li>Persamaan garis lurus penghubung AB: g_AB(x,y) = 0</li>
+    <li>Penyusunan berkas ((x - x1)(x - x2) + (y - y1)(y - y2)) + k · g_AB(x,y) = 0 dan substitusi titik C</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa ketiga titik sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — memeriksa ketiga titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lingkaran melalui tiga titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap lingkaran yang melalui A(x1,y1) dan B(x2,y2) dapat dinyatakan sebagai anggota berkas L_AB + k·g_AB = 0, di mana L_AB berdiameter AB dan g_AB adalah garis AB; nilai k dikunci oleh titik ketiga C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa ketiga titik diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa ketiga titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tulis L_AB: (x - x1)(x - x2) + (y - y1)(y - y2) = 0.</li>
+    <li>Tulis g_AB: (y2 - y1)(x - x1) - (x2 - x1)(y - y1) = 0.</li>
+    <li>Substitusikan koordinat C(x3, y3) ke L_AB + k·g_AB = 0 untuk mendapatkan nilai tunggal k.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa ketiga titik dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada memeriksa ketiga titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa ketiga titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa ketiga titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tentukan persamaan lingkaran yang melalui A(1, 2), B(5, 0), dan C(3, 6) dengan metode berkas. Lingkaran berdiameter AB adalah L_AB: (x - 1)(x - 5) + (y - 2)(y - 0) = 0 → x² + y² - 6x - 2y + 5 = 0. Garis melalui A(1,2) dan B(5,0) bergradien -1/2, yakni g_AB: x + 2y - 5 = 0. Bentuk berkasnya: (x² + y² - 6x - 2y + 5) + k(x + 2y - 5) = 0. Substitusikan C(3, 6): (9 + 36 - 18 - 12 + 5) + k(3 + 12 - 5) = 0 → 20 + 10k = 0 → k = -2. Masukkan k = -2: x² + y² - 6x - 2y + 5 - 2x - 4y + 10 = 0 → x² + y² - 8x - 6y + 15 = 0. Cek: A(1,2) → 1+4-8-12+15=0; B(5,0) → 25-40+15=0; C(3,6) → 9+36-24-36+15=0, semua tepat! Latihan: selesaikan ulang contoh subbab B menggunakan metode berkas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lingkaran melalui tiga titik. Ruang subbab sebelumnya ("Menghitung jari-jari") dan subbab berikutnya ("Contoh titik pada sumbu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada tiga titik tak segaris; jika C berada di garis g_AB (kolinear), koefisien k akan menjadi 0 tidak dapat menyelesaikan L_AB(C) ≠ 0 (pembagian oleh nol).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung jari-jari" sebagai bekal masuk; tanpa bekal itu, memeriksa ketiga titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh titik pada sumbu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa ketiga titik sebagai bahan mentahnya.</p>
+  <p>Menunjukkan aplikasi langsung berkas lingkaran Bab 14 untuk meniadakan kebutuhan menyelesaikan SPLTV 3×3. Sumber: Salmon, G. (1879/2005), A Treatise on Conic Sections, Bab VI hlm. 101.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa ketiga titik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lingkaran melalui tiga titik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menyusun persamaan lingkaran diameter AB karena tertukar tanda + menjadi - antara suku x dan y.</p>
 
   </details>
 
@@ -3544,43 +3038,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik pada sumbu secara tepat dalam rangkaian lingkaran melalui tiga titik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh titik pada sumbu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyelesaikan kasus cepat lingkaran melalui tiga titik yang membentuk segitiga siku-siku (termasuk titik asal dan titik pada sumbu koordinat) dan memverifikasi ketiganya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh titik pada sumbu dalam lingkaran melalui tiga titik</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Sifat segitiga siku-siku: hipotenusa selalu menjadi diameter lingkaran luar (teorema Thales)</li>
+    <li>Kasus khusus titik (0,0), (p,0), dan (0,q) yang langsung memberikan x² + y² - px - qy = 0</li>
+    <li>Verifikasi ketiga titik dan pembacaan pusat ((p/2, q/2)) serta jari-jari ½√(p² + q²)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh titik pada sumbu dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh titik pada sumbu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lingkaran melalui tiga titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika tiga titik A, B, C membentuk segitiga siku-siku dengan sudut 90° di A (misalnya dua titik pada sumbu X dan Y serta titik ketiga di asal (0,0)), maka sisi miring BC adalah diameter dan pusatnya adalah titik tengah BC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh titik pada sumbu bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal contoh titik pada sumbu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa apakah dua sisi saling tegak lurus (m1·m2 = -1 atau hasil kali titik vektor AB·AC = 0).</li>
+    <li>Jika siku-siku di A, pusat lingkaran adalah titik tengah hipotenusa BC dan r = ½ BC.</li>
+    <li>Khusus untuk (0,0), (p,0), (0,q) dengan p,q ≠ 0, persamaan langsung x² + y² - px - qy = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lingkaran melalui tiga titik diambil kasus yang memuat contoh titik pada sumbu, lalu contoh titik pada sumbu dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh titik pada sumbu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh titik pada sumbu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan persamaan lingkaran yang melalui titik O(0,0), A(6, 0), dan B(0, -8). Karena OA terletak pada sumbu X dan OB pada sumbu Y, ∠AOB = 90°, sehingga AB adalah diameter! Titik tengah AB adalah pusat P((6+0)/2, (0-8)/2) = (3, -4). Kuadrat jari-jarinya r² = 3² + (-4)² = 25 (r = 5). Persamaan bakunya (x - 3)² + (y + 4)² = 25, atau bentuk umum x² + y² - 6x + 8y = 0 (persis pola x² + y² - px - qy = 0 untuk p = 6, q = -8). Verifikasi: (0,0) → 0; (6,0) → 36 - 36 = 0; (0,-8) → 64 - 64 = 0, semua lolos. Latihan: cari lingkaran yang melalui (1, 2), (5, 2), dan (5, 5) dengan uji siku-siku terlebih dahulu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lingkaran melalui tiga titik. Ruang subbab sebelumnya ("Memeriksa ketiga titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pintasan diameter ini hanya sah bila ketiga titik terbukti membentuk sudut 90°; pada segitiga sembarang tetap harus memakai subbab B, C, atau D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketiga titik" sebagai bekal masuk; tanpa bekal itu, contoh titik pada sumbu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lingkaran melalui tiga titik untuk dipakai pada bab berikutnya, "Lingkaran dalam segitiga di koordinat". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan lingkaran melalui tiga titik dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan teorema Thales dari geometri dasar dengan koordinat Cartesius dan menjadi jembatan ke Bab 16D. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 96.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh titik pada sumbu, kekeliruan khas pembaca adalah tertukar antara contoh titik pada sumbu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap setiap segitiga yang memiliki satu titik di (0,0) pasti siku-siku di (0,0); syarat siku-siku hanya berlaku jika dua titik lainnya tepat pada sumbu X dan Y atau vektor sisinya ortogonal.</p>
 
   </details>
 
@@ -3589,7 +3076,7 @@
 <details>
 <summary><h2>Bab 16: Lingkaran dalam segitiga di koordinat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui pusat dalam dari titik sudut; Jari-jari dalam; Contoh segitiga siku-siku; Memeriksa singgungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lingkaran dalam segitiga di koordinat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan koordinat pusat lingkaran dalam (incenter) dan jari-jari dalam r = L/s suatu segitiga pada bidang koordinat, menentukan titik-titik singgung pada ketiga sisi, serta membandingkan lingkaran dalam dan lingkaran luar pada segitiga khusus.</p>
 
   <details>
   <summary><h3>A. Pusat dalam dari titik sudut</h3></summary>
@@ -3597,40 +3084,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pusat dalam dari titik sudut secara tepat dalam rangkaian lingkaran dalam segitiga di koordinat. Pada akhir subbab, pembaca sanggup membedakan pusat dalam dari titik sudut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lingkaran dalam segitiga di koordinat.</p>
+  <p>Menghitung koordinat pusat lingkaran dalam (incenter) segitiga ABC pada bidang koordinat menggunakan rumus rata-rata berbobot panjang sisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pusat dalam dari titik sudut dalam lingkaran dalam segitiga di koordinat</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penghitungan panjang ketiga sisi a = BC, b = AC, dan c = AB dari koordinat titik sudut</li>
+    <li>Rumus pusat dalam I = ((a·x_A + b·x_B + c·x_C)/(a+b+c), (a·y_A + b·y_B + c·y_C)/(a+b+c))</li>
+    <li>Bukti konseptual bahwa I adalah perpotongan garis bagi sudut dalam dan selalu berada di interior segitiga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pusat dalam dari titik sudut dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — pusat dalam dari titik sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lingkaran dalam segitiga di koordinat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pusat lingkaran dalam (incenter) I segitiga ABC berpusat di titik potong ketiga garis bagi sudut dalam, yang koordinatnya adalah kombinasi cembung titik sudut berbobot panjang sisi di hadapannya: I = (aA + bB + cC)/(a + b + c).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pusat dalam dari titik sudut bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pusat dalam dari titik sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung panjang sisi-sisi: a = d(B,C), b = d(A,C), c = d(A,B), pastikan a, b, c membentuk segitiga nyata.</li>
+    <li>Hitung keliling K = a + b + c.</li>
+    <li>Hitung x_I = (a·x_A + b·x_B + c·x_C)/K dan y_I = (a·y_A + b·y_B + c·y_C)/K.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lingkaran dalam segitiga di koordinat diambil kasus yang memuat pusat dalam dari titik sudut, lalu pusat dalam dari titik sudut dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pusat dalam dari titik sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pusat dalam dari titik sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan koordinat pusat lingkaran dalam segitiga dengan titik sudut A(0, 0), B(4, 0), dan C(0, 3). Panjang sisi di depan A adalah a = BC = √(4² + 3²) = 5; di depan B adalah b = AC = 3; di depan C adalah c = AB = 4. Keliling K = 5 + 3 + 4 = 12. Koordinat pusat dalam I adalah x_I = (5(0) + 3(4) + 4(0))/12 = 12/12 = 1 dan y_I = (5(0) + 3(0) + 4(3))/12 = 12/12 = 1. Jadi pusat lingkaran dalamnya tepat di I(1, 1). Latihan: hitung pusat lingkaran dalam segitiga dengan titik sudut P(0, 0), Q(8, 0), dan R(0, 6).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lingkaran dalam segitiga di koordinat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Jari-jari dalam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada lingkaran dalam (incircle) yang selalu di dalam segitiga; lingkaran singgung luar (excircle) tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pusat dalam dari titik sudut meletakkan bekal bagi seluruh rangkaian lingkaran dalam segitiga di koordinat. Ke depan, hasilnya diteruskan ke "Jari-jari dalam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan lingkaran dalam segitiga di koordinat dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memanfaatkan rumus jarak dua titik (Buku 10) dan membedakannya secara tegas dari pusat lingkaran luar (circumcenter, Bab 15C). Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 1.1 hlm. 11–13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar pembobotan panjang sisi: mengalikan x_A dengan panjang sisi c (AB) alih-alih panjang sisi a (BC) yang berhadapan dengan sudut A.</p>
 
   </details>
 
@@ -3640,40 +3123,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari dalam secara tepat dalam rangkaian lingkaran dalam segitiga di koordinat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jari-jari dalam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung jari-jari lingkaran dalam r = L/s dari luas segitiga L dan setengah keliling s, serta menyusun persamaan lingkaran dalamnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jari-jari dalam dalam lingkaran dalam segitiga di koordinat</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung luas segitiga koordinat L = ½|x_A(y_B - y_C) + x_B(y_C - y_A) + x_C(y_A - y_B)|</li>
+    <li>Menghitung setengah keliling s = (a + b + c)/2 dan jari-jari dalam r = L/s</li>
+    <li>Verifikasi bahwa jarak dari I ke ketiga garis sisi segitiga bernilai sama dengan r</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jari-jari dalam dipahami mengikuti pakem cabang Geometri — unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (jari-jari dalam) diurai lebih dulu, sebab kekeliruan pada lingkaran dalam segitiga di koordinat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jari-jari lingkaran dalam r adalah jarak tegak lurus yang sama dari pusat dalam I ke ketiga sisi segitiga, dirumuskan sebagai r = L / s dengan L luas segitiga dan s = ½(a + b + c).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jari-jari dalam bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal jari-jari dalam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung luas segitiga L menggunakan rumus determinan koordinat (shoelace formula).</li>
+    <li>Hitung setengah keliling s = (a + b + c)/2, lalu tentukan r = L/s.</li>
+    <li>Susun persamaan lingkaran dalam: (x - x_I)² + (y - y_I)² = r².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lingkaran dalam segitiga di koordinat diambil kasus yang memuat jari-jari dalam, lalu jari-jari dalam dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jari-jari dalam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jari-jari dalam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Melanjutkan segitiga A(0, 0), B(4, 0), C(0, 3) dengan I(1, 1), a = 5, b = 3, c = 4. Setengah keliling s = (5 + 3 + 4)/2 = 6. Luas segitiga L = ½|0(0-3) + 4(3-0) + 0(0-0)| = ½(12) = 6 satuan luas. Maka jari-jari dalam r = L/s = 6/6 = 1. Persamaan lingkaran dalamnya adalah (x - 1)² + (y - 1)² = 1. Cek jarak dari I(1, 1) ke sisi miring BC (3x + 4y - 12 = 0): d = |3(1) + 4(1) - 12|/√(3² + 4²) = |-5|/5 = 1 = r, tepat! Latihan: tentukan persamaan lingkaran dalam segitiga dengan titik sudut (-3, 0), (3, 0), dan (0, 4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lingkaran dalam segitiga di koordinat. Ruang subbab sebelumnya ("Pusat dalam dari titik sudut") dan subbab berikutnya ("Contoh segitiga siku-siku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk setiap segitiga tak degenerasi (L lebih dari 0); bila L = 0 (tiga titik segaris), lingkaran dalam tidak eksis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pusat dalam dari titik sudut" sebagai bekal masuk; tanpa bekal itu, jari-jari dalam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh segitiga siku-siku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan lingkaran dalam segitiga di koordinat dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan rumus luas determinan dan jarak titik ke garis (Buku 11) untuk memvalidasi persamaan lingkaran. Sumber: Posamentier, A. S., &amp; Salkind, C. T. (1996), Challenging Problems in Geometry, Bab 1 hlm. 32–34.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan keliling penuh K = a + b + c sebagai pembagi alih-alih setengah keliling s = (a + b + c)/2, menghasilkan jari-jari setengah dari nilai sebenarnya.</p>
 
   </details>
 
@@ -3683,43 +3162,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga siku-siku secara tepat dalam rangkaian lingkaran dalam segitiga di koordinat. Pada akhir subbab, pembaca sanggup membedakan contoh segitiga siku-siku dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lingkaran dalam segitiga di koordinat.</p>
+  <p>Menerapkan rumus khusus jari-jari dalam segitiga siku-siku r = (a + b - c)/2 pada bidang koordinat dan menguji persinggungan ketiga sisinya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh segitiga siku-siku dalam lingkaran dalam segitiga di koordinat</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembuktian geometris r = (a + b - c)/2 (dengan c hipotenusa) dari kesamaan dua garis singgung dari titik sudut</li>
+    <li>Penentuan cepat pusat dalam segitiga siku-siku yang dua sisinya sejajar sumbu koordinat</li>
+    <li>Perhitungan koordinat ketiga titik singgung pada sisi-sisi segitiga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh segitiga siku-siku dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — contoh segitiga siku-siku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lingkaran dalam segitiga di koordinat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada segitiga siku-siku dengan panjang kaki siku-siku a, b dan hipotenusa c, jari-jari lingkaran dalam adalah r = (a + b - c)/2, dan jarak titik singgung dari sudut siku-siku tepat sebesar r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh segitiga siku-siku bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal contoh segitiga siku-siku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Verifikasi bahwa segitiga siku-siku (misal dengan uji Pythagoras a² + b² = c²).</li>
+    <li>Hitung r = (a + b - c)/2.</li>
+    <li>Tentukan titik singgung pada tiap sisi sebagai proyeksi tegak lurus pusat I atau dengan jarak (s - a), (s - b), (s - c) dari sudut terkait.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lingkaran dalam segitiga di koordinat diambil kasus yang memuat contoh segitiga siku-siku, lalu contoh segitiga siku-siku dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh segitiga siku-siku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh segitiga siku-siku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diketahui segitiga siku-siku dengan titik sudut P(2, 1), Q(14, 1), dan R(2, 6). Panjang sisi horizontal PQ = 12, sisi vertikal PR = 5, dan hipotenusa QR = √(12² + 5²) = 13. Jari-jari dalamnya r = (12 + 5 - 13)/2 = 4/2 = 2. Karena siku-siku di P(2, 1) dengan sisi sejajar sumbu X ke kanan dan sumbu Y ke atas, pusat dalam I terletak pada jarak r = 2 dari kedua kaki siku-siku: I(2 + 2, 1 + 2) = (4, 3). Persamaan lingkaran dalamnya (x - 4)² + (y - 3)² = 4. Titik singgungnya pada PQ adalah (4, 1), pada PR adalah (2, 3), dan pada QR (garis 5x + 12y - 82 = 0) adalah perpotongan dengan garis normal 12x - 5y - 33 = 0, yaitu (796/169, 417/169). Latihan: tentukan persamaan lingkaran dalam dan titik singgung pada kaki siku-siku segitiga (-1, -2), (7, -2), dan (-1, 4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lingkaran dalam segitiga di koordinat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jari-jari dalam") dan subbab berikutnya ("Memeriksa singgungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pintasan r = (a + b - c)/2 khusus hanya untuk segitiga siku-siku; segitiga lancip atau tumpul wajib memakai r = L/s.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari dalam" sebagai bekal masuk; tanpa bekal itu, contoh segitiga siku-siku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa singgungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan lingkaran dalam segitiga di koordinat dengan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan kesamaan panjang dua segmen singgung dari sudut segitiga (Bab 8A) dalam konteks lingkaran dalam segitiga. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 1.1 hlm. 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh segitiga siku-siku, kekeliruan khas pembaca adalah tertukar antara contoh segitiga siku-siku dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai rumus r = (a + b - c)/2 pada segitiga sembarang yang bukan siku-siku, atau lupa menggeser koordinat pusat dari titik sudut siku-siku yang bukan di (0,0).</p>
 
   </details>
 
@@ -3729,43 +3201,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa singgungan secara tepat dalam rangkaian lingkaran dalam segitiga di koordinat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa singgungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan dan menghitung jarak antara pusat lingkaran dalam (I) dan pusat lingkaran luar (O) pada segitiga di koordinat, serta memverifikasi teorema Euler d² = R(R - 2r).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa singgungan dalam lingkaran dalam segitiga di koordinat</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perhitungan serentak pusat dalam I(x_I, y_I), r dan pusat luar O(x_O, y_O), R pada segitiga koordinat</li>
+    <li>Pembuktian verifikasi jarak IO = √(R(R - 2r)) dan ketidaksamaan Euler R ≥ 2r</li>
+    <li>Kasus segitiga siku-siku di mana pusat luar O adalah titik tengah hipotenusa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa singgungan, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — memeriksa singgungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lingkaran dalam segitiga di koordinat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Teorema Euler pada geometri segitiga menyatakan bahwa jarak d antara pusat lingkaran luar (berjari-jari R) dan pusat lingkaran dalam (berjari-jari r) memenuhi d² = R² - 2Rr, yang menyiratkan R ≥ 2r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa singgungan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa singgungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan (x_I, y_I) dan r (dari Bab 16A–B) serta (x_O, y_O) dan R (dari Bab 15).</li>
+    <li>Hitung jarak IO = √((x_O - x_I)² + (y_O - y_I)²).</li>
+    <li>Verifikasi bahwa IO² tepat sama dengan R(R - 2r).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lingkaran dalam segitiga di koordinat yang memuat memeriksa singgungan: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada memeriksa singgungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa singgungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa singgungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada segitiga siku-siku A(0, 0), B(6, 0), C(0, 8): panjang sisi a = 10, b = 8, c = 6. Pusat lingkaran dalamnya I(2, 2) dengan r = (6 + 8 - 10)/2 = 2. Sementara pusat lingkaran luarnya O adalah titik tengah hipotenusa BC, yakni O(3, 4) dengan jari-jari luar R = ½(10) = 5. Hitung jarak antara kedua pusat: IO = √((3 - 2)² + (4 - 2)²) = √(1 + 4) = √5. Cek rumus Euler: √(R(R - 2r)) = √(5(5 - 2(2))) = √(5 × 1) = √5, sama persis! Ini juga mengonfirmasi syarat keabsahan R = 5 ≥ 2r = 4. Latihan: uji teorema Euler untuk segitiga sama kaki (-4, 0), (4, 0), dan (0, 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lingkaran dalam segitiga di koordinat. Ruang subbab sebelumnya ("Contoh segitiga siku-siku") dan subbab berikutnya ("Contoh segitiga sama sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi berfokus pada pasangan lingkaran dalam dan luar; garis Euler (hubungan O, G, H) di luar fokus utama buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segitiga siku-siku" sebagai bekal masuk; tanpa bekal itu, memeriksa singgungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh segitiga sama sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan Bab 15 (lingkaran luar) dan Bab 16 (lingkaran dalam) dalam satu kesatuan verifikasi teoretis yang ketat. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 1.5 hlm. 19–20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa singgungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira pusat lingkaran dalam dan pusat lingkaran luar selalu berimpit; keduanya hanya berimpit (d = 0 ⟺ R = 2r) pada segitiga sama sisi.</p>
 
   </details>
 
@@ -3775,43 +3240,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga sama sisi secara tepat dalam rangkaian lingkaran dalam segitiga di koordinat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh segitiga sama sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis posisi dan persamaan lingkaran dalam serta lingkaran luar pada segitiga sama sisi dan segitiga sama kaki di bidang Cartesius.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh segitiga sama sisi dalam lingkaran dalam segitiga di koordinat</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Berimpitnya pusat dalam, pusat luar, dan titik berat pada segitiga sama sisi (I = O = G)</li>
+    <li>Hubungan tepat R = 2r dan r = (s√3)/6 pada segitiga sama sisi bersisi s</li>
+    <li>Penentuan simetri sumbu pada segitiga sama kaki di bidang koordinat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh segitiga sama sisi, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — contoh segitiga sama sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lingkaran dalam segitiga di koordinat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada segitiga sama sisi dengan panjang sisi s, titik berat (A+B+C)/3 sekaligus merupakan pusat lingkaran dalam dan lingkaran luar, dengan jari-jari dalam r = (s√3)/6 dan jari-jari luar R = (s√3)/3 = 2r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh segitiga sama sisi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh segitiga sama sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Verifikasi ketiga panjang sisi sama: AB = BC = AC = s.</li>
+    <li>Hitung pusat tunggal I = O = ((x_A+x_B+x_C)/3, (y_A+y_B+y_C)/3).</li>
+    <li>Susun persamaan lingkaran dalam dengan r² = s²/12 dan lingkaran luar dengan R² = s²/3.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lingkaran dalam segitiga di koordinat yang memuat contoh segitiga sama sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada contoh segitiga sama sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh segitiga sama sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh segitiga sama sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diketahui segitiga sama sisi dengan titik sudut A(-3, 0), B(3, 0), dan C(0, 3√3). Cek panjang sisi: AB = 6, AC = √(3² + (3√3)²) = √(9 + 27) = 6, BC = 6 (terbukti sama sisi s = 6). Pusat dalam sekaligus pusat luarnya adalah titik berat G = ((-3+3+0)/3, (0+0+3√3)/3) = (0, √3). Jari-jari lingkaran dalamnya r = (6√3)/6 = √3, sehingga persamaan lingkaran dalamnya adalah x² + (y - √3)² = 3. Jari-jari lingkaran luarnya R = 2√3, sehingga persamaan lingkaran luarnya x² + (y - √3)² = 12. Latihan: tentukan persamaan lingkaran dalam segitiga sama kaki dengan titik sudut (-5, 0), (5, 0), dan (0, 12).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lingkaran dalam segitiga di koordinat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa singgungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koordinat segitiga sama sisi di bidang rasional selalu melibatkan paling sedikit satu titik berkoordinat irasional (mengandung √3) jika dua titiknya bulat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa singgungan" sebagai bekal masuk; tanpa bekal itu, contoh segitiga sama sisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lingkaran dalam segitiga di koordinat untuk dipakai pada bab berikutnya, "Penerapan lingkaran pada radar". Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup bahasan lingkaran segitiga dengan kasus simetri maksimal R = 2r sebelum masuk ke aplikasi radar dan sinyal di Bab 17–18. Sumber: Posamentier, A. S., &amp; Salkind, C. T. (1996), Challenging Problems in Geometry, Bab 1 hlm. 35.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh segitiga sama sisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan (A+B+C)/3 sebagai pusat lingkaran dalam pada segitiga sama kaki yang bukan sama sisi; pada segitiga sama kaki pusat dalam dan titik berat hanya berada pada sumbu simetri yang sama namun koordinatnya berbeda.</p>
 
   </details>
 
@@ -3820,7 +3278,7 @@
 <details>
 <summary><h2>Bab 17: Penerapan lingkaran pada radar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui jangkauan sebagai jari-jari; Posisi pusat pemancar; Titik terdeteksi; Contoh dua radar bersinggungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penerapan lingkaran pada radar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memodelkan sistem radar 2D pada bidang Cartesius dengan jangkauan sebagai jari-jari dan posisi pemancar sebagai pusat, mencakup uji deteksi target bergerak, konfigurasi dua radar bersinggungan, serta analisis zona buta.</p>
 
   <details>
   <summary><h3>A. Jangkauan sebagai jari-jari</h3></summary>
@@ -3828,43 +3286,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan sebagai jari-jari secara tepat dalam rangkaian penerapan lingkaran pada radar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jangkauan sebagai jari-jari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memodelkan cakupan radar isotropik sebagai cakram lingkaran (x - a)² + (y - b)² ≤ R² dengan skala satuan koordinat yang konsisten.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jangkauan sebagai jari-jari dalam penerapan lingkaran pada radar</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penerjemahan radius sapuan maksimum R menjadi parameter jari-jari lingkaran</li>
+    <li>Konversi skala peta (misal 1 satuan koordinat = 10 km) sebelum menyusun persamaan</li>
+    <li>Pembedaan batas jangkauan efektif (keliling) dan seluruh zona deteksi (cakram tertutup)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jangkauan sebagai jari-jari sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — jangkauan sebagai jari-jari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penerapan lingkaran pada radar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jangkauan sapuan sebuah stasiun radar omnidireksional di posisi P(a, b) dengan radius maksimum R dimodelkan oleh cakram tertutup D = {(x, y) ∈ R² | (x - a)² + (y - b)² ≤ R²}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jangkauan sebagai jari-jari diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi jangkauan sebagai jari-jari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Konversikan seluruh jarak fisik ke satuan grid peta yang seragam.</li>
+    <li>Tetapkan pusat P(a,b) dan radius R lebih dari 0.</li>
+    <li>Tuliskan pertidaksamaan cakupan (x - a)² + (y - b)² ≤ R².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jangkauan sebagai jari-jari dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada jangkauan sebagai jari-jari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jangkauan sebagai jari-jari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jangkauan sebagai jari-jari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah radar pengawas maritim ditempatkan di pelabuhan pada koordinat P(4, -2) pada peta bergrid 1 satuan = 5 km. Jika radar memiliki jangkauan maksimum 65 km, maka jari-jari dalam satuan grid adalah R = 65 / 5 = 13 satuan. Persamaan batas jangkauannya adalah (x - 4)² + (y + 2)² = 169, dan daerah cakupan penuhnya (x - 4)² + (y + 2)² ≤ 169. Luas wilayah laut yang dipantau radar adalah π(65)² = 4225π ≈ 13.273,2 km². Latihan: susun pertidaksamaan cakupan radar di (-3, 5) dengan radius 40 km pada skala 1 satuan = 10 km.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penerapan lingkaran pada radar. Ruang subbab berikutnya ("Posisi pusat pemancar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model mengasumsikan gelombang radar merambat bebas hambatan (tanpa efek kelengkungan bumi maupun penghalang topografi) di bidang datar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jangkauan sebagai jari-jari meletakkan bekal bagi seluruh rangkaian penerapan lingkaran pada radar. Ke depan, hasilnya diteruskan ke "Posisi pusat pemancar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jangkauan sebagai jari-jari sebagai bahan mentahnya.</p>
+  <p>Menerapkan model pertidaksamaan cakram dari Bab 1E dan Bab 5 ke dalam skenario pemantauan spasial nyata. Sumber: Anton, H., &amp; Rorres, C. (2013), Elementary Linear Algebra / Analytic Geometry Applications, Bab 1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada jangkauan sebagai jari-jari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penerapan lingkaran pada radar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencampuradukkan satuan fisik (km) dengan satuan grid peta (misalnya memasukkan R = 65 langsung ke persamaan padahal koordinat pusat dalam grid 5 km).</p>
 
   </details>
 
@@ -3874,43 +3325,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan posisi pusat pemancar secara tepat dalam rangkaian penerapan lingkaran pada radar. Pada akhir subbab, pembaca sanggup membedakan posisi pusat pemancar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penerapan lingkaran pada radar.</p>
+  <p>Menentukan koordinat optimal stasiun radar agar mampu menjangkau sejumlah titik pengamatan kritis atau menyentuh batas wilayah tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok posisi pusat pemancar dalam penerapan lingkaran pada radar</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menentukan lokasi stasiun radar di antara dua titik batas menggunakan lingkaran berdiameter</li>
+    <li>Menentukan posisi pusat radar yang berjarak sama terhadap tiga pos pantau (circumcenter)</li>
+    <li>Menghitung radius minimum yang diperlukan dari pusat tetap agar seluruh titik target tercakup</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: posisi pusat pemancar dipahami mengikuti pakem cabang Geometri — unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (posisi pusat pemancar) diurai lebih dulu, sebab kekeliruan pada penerapan lingkaran pada radar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Radius minimum R_min dari radar berpusat tetap P(a,b) agar seluruh titik target T_1, ..., T_n terpantau adalah R_min = max_i d(P, T_i); jika posisi P boleh dipilih untuk 3 titik tak segaris, pusat optimal berimpit dengan pusat lingkaran luar atau setengah diameter terpanjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada posisi pusat pemancar bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal posisi pusat pemancar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Untuk pusat tetap P(a,b), hitung d(P, T_i) untuk setiap titik target T_i dan ambil nilai maksimumnya sebagai R_min.</li>
+    <li>Untuk mencari pusat P yang berjarak sama ke tiga pos pantau A, B, C, gunakan metode Bab 15.</li>
+    <li>Pastikan setiap titik target memenuhi (x_i - a)² + (y_i - b)² ≤ R².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penerapan lingkaran pada radar diambil kasus yang memuat posisi pusat pemancar, lalu posisi pusat pemancar dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data posisi pusat pemancar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga posisi pusat pemancar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah radar akan dipasang di titik P pada garis jalan raya y = 2 agar berjarak sama dari dua pulau kecil A(1, 5) dan B(7, -1), lalu jangkauannya harus mencakup pos C(6, 6). Pertama, pusat P(a, 2) berjarak sama ke A dan B: (a - 1)² + (2 - 5)² = (a - 7)² + (2 + 1)² → a² - 2a + 10 = a² - 14a + 58 → 12a = 48 → a = 4, sehingga P(4, 2). Jarak PA = √((4-1)² + (2-5)²) = √18 = 3√2 ≈ 4,24. Jarak PC = √((6-4)² + (6-2)²) = √(4 + 16) = √20 = 2√5 ≈ 4,47. Agar ketiganya tercakup, radius minimum radar harus R_min = √20 satuan. Latihan: tentukan posisi radar di sumbu X yang mencakup (2, 4) dan (8, 2) dengan radius minimum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penerapan lingkaran pada radar. Ruang subbab sebelumnya ("Jangkauan sebagai jari-jari") dan subbab berikutnya ("Titik terdeteksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi dibatasi pada maksimum 3 titik atau pusat pada garis kendala linear sederhana (tanpa pemrograman non-linear umum).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jangkauan sebagai jari-jari" sebagai bekal masuk; tanpa bekal itu, posisi pusat pemancar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik terdeteksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan penerapan lingkaran pada radar dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggunakan konstruksi jarak ke titik (Bab 2C) dan lingkaran luar tiga titik (Bab 15) untuk perancangan lokasi infrastruktur. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 96.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada posisi pusat pemancar, kekeliruan khas pembaca adalah tertukar antara posisi pusat pemancar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memilih R_min dari rata-rata jarak ke target bukan nilai maksimumnya, sehingga target terjauh tidak terjangkau.</p>
 
   </details>
 
@@ -3920,43 +3364,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik terdeteksi secara tepat dalam rangkaian penerapan lingkaran pada radar. Pada akhir subbab, pembaca sanggup membedakan titik terdeteksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penerapan lingkaran pada radar.</p>
+  <p>Menguji deteksi objek diam maupun menentukan selang waktu/segmen lintasan objek bergerak lurus yang masuk ke dalam jangkauan radar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok titik terdeteksi dalam penerapan lingkaran pada radar</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji posisi objek diam terhadap cakram radar (terdeteksi kuat, di ambang batas, atau di luar jangkauan)</li>
+    <li>Pemodelan lintasan kapal/pesawat sebagai garis lurus atau lintasan parametrik x(t), y(t)</li>
+    <li>Menentukan titik masuk, titik keluar, serta durasi waktu target berada di dalam jangkauan radar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik terdeteksi, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — titik terdeteksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penerapan lingkaran pada radar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Target bergerak sepanjang lintasan parametrik (x(t), y(t)) terdeteksi oleh radar P(a,b) berjari-jari R pada himpunan waktu t yang memenuhi (x(t) - a)² + (y(t) - b)² ≤ R².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik terdeteksi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik terdeteksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk target diam Q(x0, y0), hitung nilai uji (x0 - a)² + (y0 - b)² dan bandingkan dengan R².</li>
+    <li>Untuk target bergerak lurus dengan kecepatan konstan (x0 + vx·t, y0 + vy·t), substitusikan ke (x - a)² + (y - b)² = R² untuk mendapat t_masuk dan t_keluar.</li>
+    <li>Hitung lama deteksi Δt = t_keluar - t_masuk dan panjang lintasan terpantau.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penerapan lingkaran pada radar yang memuat titik terdeteksi: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada titik terdeteksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik terdeteksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik terdeteksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah radar di O(0, 0) memiliki jangkauan R = 10 km. Sebuah kapal bergerak lurus dari titik awal A(-12, 6) menuju timur sejajar sumbu X dengan kecepatan 4 km/jam, sehingga posisinya pada waktu t jam (t ≥ 0) adalah x(t) = -12 + 4t dan y(t) = 6. Kapal terdeteksi saat (-12 + 4t)² + 6² ≤ 100 → (-12 + 4t)² ≤ 64 → -8 ≤ -12 + 4t ≤ 8 → 4 ≤ 4t ≤ 20 → 1 ≤ t ≤ 5. Jadi kapal masuk radar pada t = 1 jam di (-8, 6), mencapai jarak terdekat di (0, 6) pada t = 3 jam (jarak 6 km), dan keluar radar pada t = 5 jam di (8, 6). Total durasi deteksi = 4 jam sepanjang tali busur 16 km. Latihan: tentukan jarak terdekat dan durasi deteksi jika kapal bergerak sepanjang garis y = x + 2 dari (-10, -8) berkecepatan √2 km/jam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penerapan lingkaran pada radar. Ruang subbab sebelumnya ("Posisi pusat pemancar") dan subbab berikutnya ("Contoh dua radar bersinggungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Lintasan target dimodelkan bergerak lurus beraturan pada bidang datar tanpa manuver belok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Posisi pusat pemancar" sebagai bekal masuk; tanpa bekal itu, titik terdeteksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua radar bersinggungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem konstruksi berjangka-penggaris serta GPS trilaterasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan secara langsung perpotongan garis dan lingkaran serta panjang tali busur (Bab 12) dalam bentuk kinematika linear sederhana. Sumber: Kindle, J. H. (1950), Schaum's Outline of Plane and Solid Analytic Geometry, Bab 4 hlm. 43.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada titik terdeteksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengambil akar negatif dari waktu t ketika lintasan dimulai sudah di dalam lingkaran (jika t_masuk kurang dari 0, maka durasi sejak t = 0 adalah t_keluar - 0).</p>
 
   </details>
 
@@ -3966,43 +3403,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua radar bersinggungan secara tepat dalam rangkaian penerapan lingkaran pada radar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua radar bersinggungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merancang konfigurasi dua stasiun radar yang saling bersinggungan luar maupun beririsan agar membentuk koridor pantau kontinu tanpa celah pada garis penghubungnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua radar bersinggungan dalam penerapan lingkaran pada radar</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Syarat dua radar bersinggungan luar: jarak stasiun d = R1 + R2 untuk kesinambungan di garis sentral</li>
+    <li>Koordinat titik transisi (handoff) tepat di titik singgung antara kedua cakupan radar</li>
+    <li>Konfigurasi irisan dua radar untuk menjaga lebar koridor pengawasan minimum w di sepanjang jalur</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua radar bersinggungan sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (contoh dua radar bersinggungan) diurai lebih dulu, sebab kekeliruan pada penerapan lingkaran pada radar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dua radar P1(R1) dan P2(R2) bersinggungan luar membentuk cakupan berkesinambungan sepanjang garis P1P2 dengan tepat satu titik serah-terima T di mana d(P1, P2) = R1 + R2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua radar bersinggungan diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi contoh dua radar bersinggungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tetapkan posisi P1, P2 dan periksa apakah d(P1, P2) = R1 + R2.</li>
+    <li>Tentukan titik serah-terima T = (R2·P1 + R1·P2)/(R1 + R2).</li>
+    <li>Jika disyaratkan lebar zona pantau minimal 2h tegak lurus garis sentral, maka d(P1, P2) harus diperpendek hingga √(R1² - h²) + √(R2² - h²).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua radar bersinggungan dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada contoh dua radar bersinggungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua radar bersinggungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua radar bersinggungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua radar dipasang di P1(-3, 1) dengan radius R1 = 5 satuan dan P2(9, 6) dengan radius R2 = 8 satuan. Jarak kedua radar adalah d = √((9 - (-3))² + (6 - 1)²) = √(12² + 5²) = √169 = 13 satuan. Karena d = 13 = 5 + 8 = R1 + R2, kedua radar bersinggungan luar! Titik kontak serah-terima sinyalnya adalah T = ((8(-3) + 5(9))/13, (8(1) + 5(6))/13) = (21/13, 38/13). Persamaan garis singgung persekutuan (batas serah-terima) di T adalah L1 - L2 = 0: dari L1: x² + y² + 6x - 2y - 15 = 0 dan L2: x² + y² - 18x - 12y + 53 = 0, didapat 24x + 10y - 68 = 0 → 12x + 5y - 34 = 0. Latihan: tentukan jarak maksimum dua radar berjari-jari 10 km agar koridor di antara keduanya memiliki lebar irisan paling sedikit 12 km (hasil: d = 16 km).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penerapan lingkaran pada radar. Ruang subbab sebelumnya ("Titik terdeteksi") dan subbab berikutnya ("Daerah jangkauan lemah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dua radar hanya pada konfigurasi stasioner; pengaturan jaringan banyak radar dibahas di Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik terdeteksi" sebagai bekal masuk; tanpa bekal itu, contoh dua radar bersinggungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Daerah jangkauan lemah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua radar bersinggungan sebagai bahan mentahnya.</p>
+  <p>Penerapan langsung Bab 11B (bersinggungan luar) dan Bab 10 (garis kuasa sebagai garis batas handoff). Sumber: Fuller, G., &amp; Tarwater, D. (1992), Analytic Geometry, Bab 2.2 hlm. 65.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh dua radar bersinggungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penerapan lingkaran pada radar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap dua radar bersinggungan luar sudah cukup menutup jalur berlebar tertentu; padahal di sebelah kiri-kanan titik singgung T langsung muncul celah berbentuk baji yang tak terpantau.</p>
 
   </details>
 
@@ -4012,43 +3442,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan daerah jangkauan lemah secara tepat dalam rangkaian penerapan lingkaran pada radar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai daerah jangkauan lemah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memodelkan zona cincin (annulus) jangkauan lemah di tepi radar dan zona buta (blind zone) di dekat pusat akibat sudut elevasi minimum antena.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok daerah jangkauan lemah dalam penerapan lingkaran pada radar</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemodelan zona buta dekat pusat (cone of silence) dengan pertidaksamaan (x - a)² + (y - b)² kurang dari r_min²</li>
+    <li>Pemodelan zona jangkauan optimal r_min ≤ d ≤ r_opt dan zona sinyal lemah r_opt kurang dari d ≤ R_maks sebagai annulus</li>
+    <li>Menghitung luas masing-masing zona dan menguji posisi titik ke dalam tiga kategori zona</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah daerah jangkauan lemah, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (daerah jangkauan lemah) diurai lebih dulu, sebab kekeliruan pada penerapan lingkaran pada radar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Daerah cincin (annulus) di sekitar pusat P(a,b) antara radius dalam r1 dan radius luar r2 (0 kurang dari r1 kurang dari r2) didefinisikan sebagai A = {(x, y) ∈ R² | r1² ≤ (x - a)² + (y - b)² ≤ r2²} dengan luas π(r2² - r1²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks daerah jangkauan lemah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada daerah jangkauan lemah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan radius zona buta r_0, batas sinyal kuat r_1, dan batas sinyal maksimum r_2.</li>
+    <li>Evaluasi kuadrat jarak d² = (x - a)² + (y - b)² untuk titik uji.</li>
+    <li>Klasifikasikan: d kurang dari r_0 (zona buta), r_0 ≤ d ≤ r_1 (kuat), r_1 kurang dari d ≤ r_2 (lemah), d lebih dari r_2 (tak terdeteksi).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penerapan lingkaran pada radar yang memuat daerah jangkauan lemah: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada daerah jangkauan lemah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada daerah jangkauan lemah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada daerah jangkauan lemah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah radar di pusat P(2, -3) memiliki zona buta radius r_0 = 2 km, zona deteksi kuat hingga r_1 = 8 km, dan zona deteksi lemah antara 8 km hingga r_2 = 10 km. Wilayah jangkauan lemah memenuhi 64 kurang dari (x - 2)² + (y + 3)² ≤ 100. Luas zona kuat adalah π(8² - 2²) = 60π km², sedangkan luas zona lemah adalah π(10² - 8²) = 36π km². Uji tiga kapal: kapal K1(3, -2) memiliki d² = 1 + 1 = 2 kurang dari 4 (berada di zona buta!); kapal K2(7, 2) memiliki d² = 25 + 25 = 50 ∈ [4, 64] (deteksi kuat); kapal K3(11, -3) memiliki d² = 81 ∈ (64, 100] (jangkauan lemah). Latihan: tentukan batas koordinat pada sumbu X yang masuk ke zona jangkauan lemah radar tersebut (y = 0 → (x-2)² + 9 ∈ (64, 100]).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penerapan lingkaran pada radar. Ruang subbab sebelumnya ("Contoh dua radar bersinggungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Zona lemah dimodelkan sebagai cincin konsentris ideal tanpa mempertimbangkan redaman arah (directional gain).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua radar bersinggungan" sebagai bekal masuk; tanpa bekal itu, daerah jangkauan lemah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penerapan lingkaran pada radar untuk dipakai pada bab berikutnya, "Kajian kasus jangkauan sinyal". Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 17 dengan menggabungkan sistem pertidaksamaan lingkaran konsentris dan klasifikasi posisi titik Bab 5. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 105.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada daerah jangkauan lemah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung luas zona lemah sebagai π(r_2 - r_1)² alih-alih π(r_2² - r_1²); pada contoh di atas π(10 - 8)² = 4π sangat keliru dibanding 36π.</p>
 
   </details>
 
@@ -4057,7 +3480,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus jangkauan sinyal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran pada Bidang Koordinat" (Bidang Matematika, cabang Geometri, kelompok 03. Geometri Analitik). Isi bab bergerak melalui memetakan menara pemancar; Menentukan wilayah terlayani; Titik potong jangkauan; Menafsirkan peta sinyal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus jangkauan sinyal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini mengintegrasikan seluruh konsep lingkaran koordinat ke dalam kajian kasus jaringan menara pemancar seluler: pemetaan grid, klasifikasi wilayah layanan tunggal/tumpang tindih, titik potong batas jangkauan, garis kuasa pembatas sel, dan penaksiran luas irisan.</p>
 
   <details>
   <summary><h3>A. Memetakan menara pemancar</h3></summary>
@@ -4065,40 +3488,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memetakan menara pemancar secara tepat dalam rangkaian kajian kasus jangkauan sinyal. Pada akhir subbab, pembaca sanggup membedakan memetakan menara pemancar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus jangkauan sinyal.</p>
+  <p>Memetakan jaringan beberapa menara pemancar seluler (BTS) berjari-jari berbeda ke dalam sistem koordinat Cartesius dan menyusun persamaan masing-masing sel layanan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memetakan menara pemancar dalam kajian kasus jangkauan sinyal</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penetapan titik acuan asal O(0,0) dan sumbu arah mata angin (Timur = +X, Utara = +Y)</li>
+    <li>Penyusunan persamaan baku dan bentuk umum untuk setiap menara M_i(a_i, b_i) beradius R_i</li>
+    <li>Pemeriksaan jarak antar-menara d_ij untuk menentukan pasangan sel yang saling tumpang tindih</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memetakan menara pemancar sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — memetakan menara pemancar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jangkauan sinyal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Peta sel layanan jaringan terdiri atas sekumpulan cakram C_i = {(x,y) | (x - a_i)² + (y - b_i)² ≤ R_i²}; dua sel saling tumpang tindih bila d(M_i, M_j) kurang dari R_i + R_j dan sel tidak saling melingkupi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memetakan menara pemancar diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi memetakan menara pemancar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tetapkan pusat O(0,0) dan tuliskan koordinat setiap menara M_i(a_i, b_i) serta radius R_i.</li>
+    <li>Susun persamaan batas sel L_i: (x - a_i)² + (y - b_i)² = R_i².</li>
+    <li>Buat matriks/daftar jarak antar-menara d_ij = √((a_j - a_i)² + (b_j - b_i)²) untuk memetakan pasangan sel yang berpotongan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memetakan menara pemancar dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada memetakan menara pemancar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memetakan menara pemancar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memetakan menara pemancar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah kawasan kota dipetakan dengan pusat kota O(0,0) (1 satuan = 1 km). Tiga menara pemancar dipasang di M1(0, 0) dengan radius R1 = 5 km, M2(6, 0) dengan radius R2 = 5 km, dan M3(3, 6) dengan radius R3 = 4 km. Persamaan batasnya: L1: x² + y² = 25; L2: (x - 6)² + y² = 25; L3: (x - 3)² + (y - 6)² = 16. Cek jarak antar-menara: d12 = 6 kurang dari 5 + 5 = 10 (M1 dan M2 tumpang tindih); d13 = √(9 + 36) = √45 ≈ 6,71 kurang dari 5 + 4 = 9 (M1 dan M3 tumpang tindih); d23 = √(9 + 36) = √45 ≈ 6,71 kurang dari 5 + 4 = 9 (M2 dan M3 tumpang tindih). Latihan: jika menara keempat M4(-7, 0) beradius 2 km ditambahkan, periksa apakah M4 tumpang tindih dengan M1 (d14 = 7 = 5 + 2, tepat bersinggungan luar!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus jangkauan sinyal. Ruang subbab berikutnya ("Menentukan wilayah terlayani") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan pemodelan sel melingkar ideal (bukan poligon Voronoi atau heksagonal beraturan) sebagai representasi analitik dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memetakan menara pemancar meletakkan bekal bagi seluruh rangkaian kajian kasus jangkauan sinyal. Ke depan, hasilnya diteruskan ke "Menentukan wilayah terlayani", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memetakan menara pemancar sebagai bahan mentahnya.</p>
+  <p>Menggabungkan Bab 2 (persamaan pusat sembarang) dan Bab 11 (jarak antar-pusat) untuk membangun model jaringan multi-menara. Sumber: Riddle, D. F. (1996), Analytic Geometry, Bab 4.2 hlm. 147.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa batas bawah |R_i - R_j| kurang dari d_ij sebelum menyimpulkan dua sel berpotongan, padahal salah satu sel kecil bisa saja seluruhnya di dalam sel besar.</p>
 
   </details>
 
@@ -4108,43 +3527,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan wilayah terlayani secara tepat dalam rangkaian kajian kasus jangkauan sinyal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menentukan wilayah terlayani dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengklasifikasikan titik pengguna pada peta jaringan ke dalam daerah tanpa sinyal, layanan tunggal, irisan dua sel (handover), atau irisan tiga sel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan wilayah terlayani dalam kajian kasus jangkauan sinyal</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Evaluasi simultan tanda L_i(x_u, y_u) untuk semua menara pada lokasi pengguna U(x_u, y_u)</li>
+    <li>Penerjemahan operasi himpunan (gabungan C1 ∪ C2, irisan C1 ∩ C2, selisih C1 \ C2) ke dalam sistem pertidaksamaan</li>
+    <li>Penentuan segmen batas wilayah terlayani pada jalan utama (misalnya sepanjang sumbu X atau garis lurus)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menentukan wilayah terlayani sebagaimana dirumuskan pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Istilah penyusunnya — menentukan wilayah terlayani — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus jangkauan sinyal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Titik pengguna U(x_u, y_u) masuk ke wilayah layanan tunggal menara M1 saja jika L1(U) ≤ 0 dan L_i(U) lebih dari 0 untuk semua i ≠ 1; masuk ke wilayah tumpang tindih dua menara jika L1(U) ≤ 0 dan L2(U) ≤ 0 sekaligus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menentukan wilayah terlayani diringkas oleh pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi menentukan wilayah terlayani pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung nilai L_i(U) = (x_u - a_i)² + (y_u - b_i)² - R_i² untuk setiap menara i.</li>
+    <li>Hitung banyaknya indeks i yang memenuhi L_i(U) ≤ 0 (0 = blank spot, 1 = tunggal, ≥ 2 = tumpang tindih).</li>
+    <li>Untuk mengecek sepanjang jalan g: y = mx + c, potongkan g dengan setiap L_i untuk melihat interval cakupan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menentukan wilayah terlayani dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada menentukan wilayah terlayani, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menentukan wilayah terlayani yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menentukan wilayah terlayani dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menggunakan jaringan tiga menara pada subbab A: M1(0,0) R1=5, M2(6,0) R2=5, M3(3,6) R3=4. Uji empat pengguna: U1(-2, 2) memberi L1 = 4+4-25 = -17 ≤ 0, L2 = 64+4-25 = 43 lebih dari 0, L3 = 25+16-16 = 25 lebih dari 0 → dilayani M1 saja. U2(3, 1) memberi L1 = 9+1-25 = -15 ≤ 0, L2 = 9+1-25 = -15 ≤ 0, L3 = 0+25-16 = 9 lebih dari 0 → wilayah handover M1 ∩ M2. U3(3, 3) memberi L1 = 9+9-25 = -7 ≤ 0, L2 = -7 ≤ 0, L3 = 0+9-16 = -7 ≤ 0 → terlayani ketiga menara sekaligus! U4(-5, 4) memberi L1 = 16 lebih dari 0, L2 = 112 lebih dari 0, L3 = 52 lebih dari 0 → blank spot (tanpa sinyal). Latihan: uji lokasi (1, 4) dan (7, 3) pada peta jaringan yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus jangkauan sinyal. Ruang subbab sebelumnya ("Memetakan menara pemancar") dan subbab berikutnya ("Titik potong jangkauan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memodelkan kekuatan sinyal bertingkat (dBm) selain indikator biner terlayani (≤ R²) dan tidak terlayani (lebih dari R²).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memetakan menara pemancar" sebagai bekal masuk; tanpa bekal itu, menentukan wilayah terlayani kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik potong jangkauan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menentukan wilayah terlayani sebagai bahan mentahnya.</p>
+  <p>Menerapkan uji posisi titik Bab 5 secara kolektif dalam sistem pertidaksamaan multi-lingkaran. Sumber: Stewart, J., Redlin, L., &amp; Watson, S. (2016), Precalculus: Mathematics for Calculus, Bab 1.8 hlm. 95.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menentukan wilayah terlayani rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus jangkauan sinyal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fraktal Sierpinski dan Koch serta isometri determinan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menafsirkan L1 ≤ 0 atau L2 ≤ 0 (gabungan seluruh wilayah terlayani) sebagai L1 ≤ 0 dan L2 ≤ 0 (irisan wilayah tumpang tindih).</p>
 
   </details>
 
@@ -4154,40 +3566,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik potong jangkauan secara tepat dalam rangkaian kajian kasus jangkauan sinyal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titik potong jangkauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan koordinat sudut-sudut wilayah irisan (titik potong batas jangkauan dua menara) dan panjang zona serah-terima sinyal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok titik potong jangkauan dalam kajian kasus jangkauan sinyal</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengurangkan dua persamaan batas cakupan L_i - L_j = 0 untuk mendapatkan garis pembatas irisan</li>
+    <li>Menyelesaikan koordinat kedua titik potong batas jangkauan secara eksak</li>
+    <li>Mengukur lebar maksimum dan panjang tali busur persekutuan zona tumpang tindih</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik potong jangkauan, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — titik potong jangkauan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus jangkauan sinyal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Zona irisan dua menara M1 dan M2 berbentuk lensa bikonveks yang dibatasi oleh dua busur lingkaran dan dua titik sudut simetris P_atas dan P_bawah hasil perpotongan L1 = 0 dan L2 = 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik potong jangkauan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik potong jangkauan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Bentuk garis kuasa L1 - L2 = 0 dari dua batas sel menara.</li>
+    <li>Substitusikan ke salah satu persamaan batas untuk menemukan dua titik sudut lensa P_atas dan P_bawah.</li>
+    <li>Hitung lebar lensa sepanjang garis sentral yakni (R1 + R2) - d12, dan panjang tali busur P_atas P_bawah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus jangkauan sinyal yang memuat titik potong jangkauan: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada titik potong jangkauan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik potong jangkauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik potong jangkauan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan koordinat titik sudut zona tumpang tindih antara menara M1(0,0) R1 = 5 dan M2(6,0) R2 = 5. Persamaan batasnya L1: x² + y² - 25 = 0 dan L2: x² + y² - 12x + 11 = 0. Kurangkan L1 - L2 = 0: 12x - 36 = 0 → x = 3. Substitusi x = 3 ke L1: 9 + y² = 25 → y² = 16 → y = ±4. Jadi kedua titik sudut lensa jangkauan adalah (3, 4) dan (3, -4). Panjang tali busur pembatasnya adalah 4 - (-4) = 8 km, sedangkan lebar lensa sepanjang sumbu X adalah dari x = 6 - 5 = 1 hingga x = 5, yakni 4 km (sama dengan R1 + R2 - d12 = 10 - 6 = 4 km). Latihan: tentukan kedua titik potong batas jangkauan M1(0,0) R1=5 dengan M3(3,6) R3=4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus jangkauan sinyal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menentukan wilayah terlayani") dan subbab berikutnya ("Menafsirkan peta sinyal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada irisan sepasang menara; batas lensa tiga menara sekaligus hanya diidentifikasi batas luarnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan wilayah terlayani" sebagai bekal masuk; tanpa bekal itu, titik potong jangkauan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan peta sinyal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penerapan langsung Bab 13 (titik potong dua lingkaran) untuk memetakan titik kritis batas sel komunikasi. Sumber: Lehmann, C. H. (1942), Analytic Geometry, Bab IV hlm. 115.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menghitung lebar irisan sebagai d12 - |R1 - R2| alih-alih R1 + R2 - d12.</p>
 
   </details>
 
@@ -4197,43 +3605,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan peta sinyal secara tepat dalam rangkaian kajian kasus jangkauan sinyal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menafsirkan peta sinyal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan garis kuasa dan kuasa titik untuk menentukan sel mana yang paling kuat menjangkau suatu posisi pengguna dan memetakan garis batas perpindahan sel (handover).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menafsirkan peta sinyal dalam kajian kasus jangkauan sinyal</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penafsiran garis kuasa L_i - L_j = 0 sebagai batas di mana selisih kuadrat jarak ke M_i dan M_j dikompensasi selisih R_i² dan R_j²</li>
+    <li>Kasus R1 = R2 di mana garis kuasa berimpit tepat dengan garis sumbu (perpendicular bisector) M1M2</li>
+    <li>Menentukan menara yang paling dominan di titik U(x_u, y_u) melalui perbandingan nilai kuasa ternormalisasi atau jarak ke pusat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menafsirkan peta sinyal dipahami mengikuti pakem cabang Geometri — fraktal Sierpinski dan Koch serta isometri determinan. Istilah penyusunnya — menafsirkan peta sinyal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus jangkauan sinyal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk dua menara beradius sama R, batas wilayah terdekat adalah garis sumbu M1M2 yang identik dengan garis kuasa L1 - L2 = 0; bila radius berbeda (R1 ≠ R2), titik pada garis kuasa memiliki selisih kuadrat jarak d1² - d2² = R1² - R2² (kuasa sama).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menafsirkan peta sinyal bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal menafsirkan peta sinyal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung nilai kuasa L_i(U) = d_i² - R_i² untuk tiap menara (semakin negatif berarti semakin dalam di jangkauan sel i).</li>
+    <li>Susun garis kuasa L1 - L2 = 0 sebagai garis batas keseimbangan dua sel.</li>
+    <li>Pada kondisi R1 = R2, sisi garis kuasa yang dekat ke M1 memenuhi L1(U) kurang dari L2(U) (sinyal M1 lebih dekat).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus jangkauan sinyal diambil kasus yang memuat menafsirkan peta sinyal, lalu menafsirkan peta sinyal dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menafsirkan peta sinyal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menafsirkan peta sinyal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tinjau dua menara dengan radius berbeda: M1(0, 0) beradius R1 = 6 dan M2(8, 0) beradius R2 = 4. Garis kuasa kedua lingkaran adalah (x² + y² - 36) - ((x - 8)² + y² - 16) = 0 → 16x - 84 = 0 → x = 5,25. Perhatikan bahwa meskipun titik tengah M1M2 adalah x = 4, garis batas keseimbangan jangkauan bergeser ke x = 5,25 mendekati menara beradius lebih kecil M2! Untuk pengguna di U(5, 1), jarak ke M1 adalah √26 ≈ 5,10 (85% dari R1, L1 = -10) sedangkan ke M2 adalah √10 ≈ 3,16 (79% dari R2, L2 = -6). Jadi menurut nilai kuasa L1 kurang dari L2 (-10 kurang dari -6), U lebih dalam masuk ke sel M1 secara absolut, sementara garis sumbu jarak fisik tetap di x = 4. Latihan: tentukan garis batas keseimbangan kuasa antara M1(1, 2) R1 = 5 dan M2(5, 6) R2 = 3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus jangkauan sinyal. Ruang subbab sebelumnya ("Titik potong jangkauan") dan subbab berikutnya ("Menaksir luas wilayah terlayani") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model mengasumsikan perambatan sinyal isotropik homogen tanpa penghalang gedung (shadowing).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik potong jangkauan" sebagai bekal masuk; tanpa bekal itu, menafsirkan peta sinyal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir luas wilayah terlayani", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kajian kasus jangkauan sinyal dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan makna fisik garis kuasa (Bab 10) dan kuasa titik (Bab 9) sebagai fungsi skor kedekatan dalam pemetaan spasial. Sumber: Coxeter, H. S. M., &amp; Greitzer, S. L. (1967), Geometry Revisited, Bab 2.2 hlm. 31–33.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menafsirkan peta sinyal, kekeliruan khas pembaca adalah tertukar antara menafsirkan peta sinyal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira garis kuasa L1 - L2 = 0 selalu membagi dua jarak M1M2 sama panjang; hal itu hanya benar jika R1 = R2.</p>
 
   </details>
 
@@ -4243,43 +3644,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir luas wilayah terlayani secara tepat dalam rangkaian kajian kasus jangkauan sinyal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir luas wilayah terlayani tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung luas eksak daerah irisan dua jangkauan pemancar berbentuk lensa menggunakan selisih luas juring (sektor) dan segitiga, serta luas gabungan total dua menara.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir luas wilayah terlayani dalam kajian kasus jangkauan sinyal</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menentukan sudut pusat θ1 dan θ2 pada masing-masing lingkaran dari panjang tali busur persekutuan AB</li>
+    <li>Luas tembereng (segmen lingkaran) i: L_seg,i = ½ R_i² (θ_i - sin θ_i) dalam radian (atau (θ_i°/360°)πR_i² - ½ R_i² sin θ_i)</li>
+    <li>Luas irisan L_irisan = L_seg,1 + L_seg,2 dan prinsip inklusi-eksklusi luas gabungan = πR1² + πR2² - L_irisan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir luas wilayah terlayani dipahami mengikuti pakem cabang Geometri — syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — menaksir luas wilayah terlayani — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jangkauan sinyal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Luas irisan dua cakram berpusat M1, M2 yang berpotongan di A dan B adalah jumlah luas dua tembereng lingkaran, L_irisan = ½ R1²(θ1 - sin θ1) + ½ R2²(θ2 - sin θ2), di mana θ_i = 2 arcsin(AB / (2 R_i)) dalam radian untuk kasus pusat di luar tali busur lawan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir luas wilayah terlayani bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal menaksir luas wilayah terlayani dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cari panjang tali busur persekutuan AB dan jarak masing-masing pusat ke tali busur (d1, d2) sehingga d1 + d2 = d12 (atau |d1 - d2| = d12 bila satu pusat melewati tali busur).</li>
+    <li>Hitung sudut pusat θ1 = 2 arccos(d1 / R1) dan θ2 = 2 arccos(d2 / R2) (atau θ = 2π - 2 arccos(...) jika pusat berada di sisi seberang).</li>
+    <li>Hitung L_irisan = L_seg,1 + L_seg,2, lalu luas total layanan gabungan = πR1² + πR2² - L_irisan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus jangkauan sinyal diambil kasus yang memuat menaksir luas wilayah terlayani, lalu menaksir luas wilayah terlayani dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir luas wilayah terlayani dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir luas wilayah terlayani harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung luas wilayah irisan dan total luas terlayani oleh menara M1(0,0) R1 = 5 dan M2(6,0) R2 = 5 (dari subbab C). Diketahui garis kuasa x = 3 memotong di A(3, 4) dan B(3, -4), sehingga d1 = 3 dan d2 = 3. Karena kedua lingkaran simetris, θ1 = θ2 = θ = 2 arccos(3/5) ≈ 2(0,9273 rad) = 1,8546 rad (106,26°). Juga sin θ = 2(3/5)(4/5) = 24/25 = 0,96. Luas satu tembereng adalah ½(5²)(1,8546 - 0,96) = 12,5(0,8946) ≈ 11,182 km². Maka luas irisan kedua menara adalah 2 × 11,182 = 22,364 km². Luas total wilayah yang terlayani oleh sekurang-kurangnya satu menara adalah π(25) + π(25) - 22,364 = 50π - 22,364 ≈ 157,080 - 22,364 = 134,716 km². Latihan: hitung luas irisan jika jarak dua menara beradius 5 km diperpendek menjadi 5√2 km (θ1 = θ2 = 90° = π/2 rad).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus jangkauan sinyal. Ruang subbab sebelumnya ("Menafsirkan peta sinyal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk penaksiran luas irisan tiga lingkaran sekaligus tanpa simetri khusus memerlukan integrasi numerik atau metode Monte Carlo (di luar lingkup analitik dasar).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan peta sinyal" sebagai bekal masuk; tanpa bekal itu, menaksir luas wilayah terlayani kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Geometri Analitik. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kajian kasus jangkauan sinyal dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup seluruh rangkaian Buku 12 dengan mengintegrasikan koordinat titik potong, jarak apotema, sudut trigonometris, dan luas gabungan wilayah. Sumber: Thomas, G. B., Weir, M. D., &amp; Hass, J. (2014), Thomas' Calculus, Bab 1.2–1.3; Posamentier, A. S., &amp; Salkind, C. T. (1996), Challenging Problems in Geometry, Bab 1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir luas wilayah terlayani, kekeliruan khas pembaca adalah tertukar antara menaksir luas wilayah terlayani dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan sudut derajat langsung di dalam rumus ½R²(θ - sin θ) tanpa mengonversi θ ke radian terlebih dahulu, atau lupa menjumlahkan kedua tembereng saat menghitung luas irisan.</p>
 
   </details>
 
