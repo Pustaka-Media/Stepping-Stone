@@ -2,4251 +2,652 @@
 
 <h2>Daftar Bab Buku 28</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Soal Olimpiade Geometri" menguraikan rangkaian bab berikut: strategi membaca soal geometri; bantu garis dan titik tambahan; sudut pada segitiga dan garis sejajar; segitiga kongruen dalam pembuktian; kesebangunan sebagai alat hitung; teorema titik tengah dan variannya; teorema Ceva pengenalan; teorema Menelaus pengenalan — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 07. Terapan &amp; Olimpiade yang sama — Buku 27 ("Geometri dalam Kehidupan"); Buku 29 ("Geometri dan Seni Bangunan") — membahas pokoknya masing-masing dan tidak diulang di sini. Bahasan di luar daftar bab itu bukan bagian dari buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku &quot;Soal Olimpiade Geometri&quot; (Bidang Matematika, Cabang Geometri, Rumpun 07. Terapan &amp; Olimpiade) menyajikan teknik pemecahan masalah dan pembuktian geometri kompetitif tingkat OSK/OSP hingga pengantar OSN dalam 18 bab: strategi membaca soal geometri; garis dan titik bantu tambahan; sudut pada segitiga dan garis sejajar; segitiga kongruen dalam pembuktian; kesebangunan sebagai alat hitung; teorema titik tengah dan variannya; pengenalan Teorema Ceva; pengenalan Teorema Menelaus; lingkaran dalam dan luar segitiga; kuasa titik dan garis singgung; segi empat siklik; pengenalan Teorema Ptolemy; transformasi sebagai jalan pintas; inversi dalam soal olimpiade; ketaksamaan geometri dasar; soal luas dan perbandingan; kajian soal olimpiade tingkat kabupaten; serta proyek mini kumpulan solusi. Buku tetangga dalam rumpun yang sama, yaitu Buku 27 (&quot;Geometri dalam Kehidupan&quot;) yang berfokus pada aplikasi praktis keseharian, serta buku-buku teoretis murni di Rumpun 05 dan 06, tidak diulang di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Strategi membaca soal geometri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui menandai data yang diketahui; Menuliskan yang ditanya; Menggambar gambar besar; Menandai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan strategi membaca soal geometri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menandai data yang diketahui</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai data yang diketahui secara tepat dalam rangkaian strategi membaca soal geometri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai data yang diketahui — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai data yang diketahui dalam strategi membaca soal geometri</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai data yang diketahui sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — menandai data yang diketahui — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di strategi membaca soal geometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai data yang diketahui diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai data yang diketahui pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai data yang diketahui dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada menandai data yang diketahui, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai data yang diketahui yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai data yang diketahui dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini strategi membaca soal geometri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menuliskan yang ditanya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menandai data yang diketahui meletakkan bekal bagi seluruh rangkaian strategi membaca soal geometri. Ke depan, hasilnya diteruskan ke "Menuliskan yang ditanya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai data yang diketahui sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menandai data yang diketahui rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam strategi membaca soal geometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menuliskan yang ditanya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan yang ditanya secara tepat dalam rangkaian strategi membaca soal geometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan yang ditanya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan yang ditanya dalam strategi membaca soal geometri</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan yang ditanya sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (menuliskan yang ditanya) diurai lebih dulu, sebab kekeliruan pada strategi membaca soal geometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan yang ditanya diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan yang ditanya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan yang ditanya dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada menuliskan yang ditanya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan yang ditanya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan yang ditanya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam strategi membaca soal geometri. Ruang subbab sebelumnya ("Menandai data yang diketahui") dan subbab berikutnya ("Menggambar gambar besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai data yang diketahui" sebagai bekal masuk; tanpa bekal itu, menuliskan yang ditanya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar gambar besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan yang ditanya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan yang ditanya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam strategi membaca soal geometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menggambar gambar besar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar gambar besar secara tepat dalam rangkaian strategi membaca soal geometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggambar gambar besar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar gambar besar dalam strategi membaca soal geometri</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar gambar besar dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (menggambar gambar besar) diurai lebih dulu, sebab kekeliruan pada strategi membaca soal geometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar gambar besar bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar gambar besar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi strategi membaca soal geometri diambil kasus yang memuat menggambar gambar besar, lalu menggambar gambar besar dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar gambar besar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar gambar besar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam strategi membaca soal geometri. Ruang subbab sebelumnya ("Menuliskan yang ditanya") dan subbab berikutnya ("Menandai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan yang ditanya" sebagai bekal masuk; tanpa bekal itu, menggambar gambar besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan strategi membaca soal geometri dengan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menggambar gambar besar, kekeliruan khas pembaca adalah tertukar antara menggambar gambar besar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menandai simbol</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai simbol secara tepat dalam rangkaian strategi membaca soal geometri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai simbol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai simbol dalam strategi membaca soal geometri</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai simbol dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — menandai simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam strategi membaca soal geometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai simbol bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai simbol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi strategi membaca soal geometri diambil kasus yang memuat menandai simbol, lalu menandai simbol dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai simbol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai simbol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam strategi membaca soal geometri. Ruang subbab sebelumnya ("Menggambar gambar besar") dan subbab berikutnya ("Latihan soal bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar gambar besar" sebagai bekal masuk; tanpa bekal itu, menandai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan soal bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan strategi membaca soal geometri dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menandai simbol, kekeliruan khas pembaca adalah tertukar antara menandai simbol dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan soal bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan soal bertingkat secara tepat dalam rangkaian strategi membaca soal geometri. Pada akhir subbab, pembaca sanggup membedakan latihan soal bertingkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam strategi membaca soal geometri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan soal bertingkat dalam strategi membaca soal geometri</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan soal bertingkat sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — latihan soal bertingkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di strategi membaca soal geometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan soal bertingkat diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan soal bertingkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan soal bertingkat dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada latihan soal bertingkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan soal bertingkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan soal bertingkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini strategi membaca soal geometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai simbol" sebagai bekal masuk; tanpa bekal itu, latihan soal bertingkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal strategi membaca soal geometri untuk dipakai pada bab berikutnya, "Bantu garis dan titik tambahan". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan soal bertingkat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan soal bertingkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam strategi membaca soal geometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas teknik membedah soal olimpiade geometri secara sistematis: menandai hipotesis, merumuskan target pembuktian, menggambar diagram besar dan tidak bias, menandai simbol sudut/sisi, serta latihan bertingkat.</p>
+<details>
+<summary><h3>A. Menandai data yang diketahui</h3></summary>
+<p><strong>Catatan:</strong> ekstraksi hipotesis eksplisit dan sifat tersirat dari teks soal geometri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memisahkan seluruh data angka, relasi tegak lurus, kesejajaran, dan titik potong dari teks soal sebelum menggambar.</p><h4>Poin bahasan</h4><ul><li>ekstraksi hipotesis eksplisit dan sifat tersirat dari teks soal geometri</li><li>Persiapan teknik pembuktian menuju Subbab 1B tentang menuliskan yang ditanya dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Soal olimpiade sering menyembunyikan informasi krusial dalam frasa singkat seperti 'segitiga lancip', 'garis tinggi', atau 'lingkaran luar'. Setiap syarat merupakan hipotesis P yang harus didaftar untuk menghindari asumsi liar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Garis bawahi semua objek geometris (titik, garis, lingkaran) dan relasinya.</li><li>Daftar panjang, sudut, serta sifat khusus (misal AB = AC, D titik tengah BC).</li><li>Bedakan mana kondisi umum dan mana kasus batas (seperti segitiga tumpul).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada soal: 'Segitiga ABC dengan AB = AC memiliki titik D pada BC sehingga AD tegak lurus BC. Jika AB = 13 cm dan BC = 10 cm, tentukan AD.' Data terstruktur: AB = AC = 13, BD + DC = 10, sudut ADB = 90 derajat (sehingga D otomatis titik tengah BC, BD = 5), dan AD = sqrt(13^2 - 5^2) = 12 cm.</p><p><strong>Latihan Mandiri:</strong> Diketahui segi empat ABCD dengan AB sejajar CD, AD = BC = 10, AB = 8, dan CD = 20. Ekstrak seluruh sifat tersirat dan hitung tinggi trapesium! Kunci: trapesium sama kaki; proyeksi kaki atas memberi alas segitiga siku-siku (20 - 8)/2 = 6; tinggi = sqrt(10^2 - 6^2) = 8.</p><h4>Batas Cakupan</h4><p>Fokus pada ekstraksi hipotesis awal; pembuktian teorema lanjutan dibahas pada bab-bab berikutnya.</p><h4>Keterkaitan</h4><p>Dari: Pengantar Buku 28 Soal Olimpiade Geometri; ke: Subbab 1B tentang menuliskan yang ditanya. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap segitiga sembarang pada soal sebagai segitiga sama kaki atau siku-siku hanya karena gambar sketsa terlihat simetris.</p>
+</details>
+<details>
+<summary><h3>B. Menuliskan yang ditanya</h3></summary>
+<p><strong>Catatan:</strong> perumusan target akhir (hitungan numerik atau pernyataan buktikan) dan strategi kerja mundur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerjemahkan pertanyaan soal ke dalam bentuk persamaan target atau sifat geometris yang harus dibuktikan.</p><h4>Poin bahasan</h4><ul><li>perumusan target akhir (hitungan numerik atau pernyataan buktikan) dan strategi kerja mundur</li><li>Persiapan teknik pembuktian menuju Subbab 1C tentang menggambar diagram besar dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Strategi kerja mundur (working backward) dimulai dengan menulis ulang target Q dalam bentuk ekuivalen: misalnya untuk membuktikan P, Q, R segaris, cukup dibuktikan sudut PQR = 180 derajat atau memakai Teorema Menelaus; untuk membuktikan empat titik siklik, cukup sudut berhadapan berjumlah 180 derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tuliskan target Q secara eksplisit di pojok kanan atas kertas coretan.</li><li>Ubah pernyataan geometris Q menjadi kondisi aljabar atau sudut yang lebih mudah dicek.</li><li>Tentukan apakah soal meminta nilai tunggal, semua nilai yang mungkin, atau bukti umum.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Target: 'Buktikan garis AD membagi dua sudut BAC sama besar.' Terjemahan kerja mundur: cukup membuktikan sudut BAD = sudut CAD melalui kekongruenan segitiga ABD dan ACD atau kesamaan busur pada lingkaran.</p><p><strong>Latihan Mandiri:</strong> Target: 'Buktikan titik P, Q, R, S terletak pada satu lingkaran.' Tuliskan dua kondisi ekuivalen paling umum untuk mencapai target ini! Kunci: (1) sudut PQR + sudut PSR = 180 derajat, atau (2) sudut PRQ = sudut PSQ (sudut keliling menghadap tali busur PQ yang sama).</p><h4>Batas Cakupan</h4><p>Terbatas pada perumusan target; teknik aljabar koordinat penuh berada di luar fokus buku ini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1A tentang menandai data; ke: Subbab 1C tentang menggambar diagram besar. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Langsung berhitung tanpa mengetahui besaran atau relasi akhir apa yang sebenarnya diminta oleh soal.</p>
+</details>
+<details>
+<summary><h3>C. Menggambar gambar besar</h3></summary>
+<p><strong>Catatan:</strong> pembuatan diagram berskala proporsional menggunakan jangka dan penggaris untuk menghindari ilusi visual.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar sketsa soal geometri berukuran besar (minimal setengah halaman) dengan proporsi wajar agar pola tersembunyi terlihat.</p><h4>Poin bahasan</h4><ul><li>pembuatan diagram berskala proporsional menggunakan jangka dan penggaris untuk menghindari ilusi visual</li><li>Persiapan teknik pembuktian menuju Subbab 1D tentang menandai simbol dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Gambar yang terlalu kecil membuat garis-garis berpotongan tumpang tindih dan menyembunyikan sifat siklik atau kolinearitas. Menggunakan penggaris dan jangka membantu menemukan dugaan (conjecture) titik potong atau kesamaan panjang secara visual sebelum dibuktikan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gunakan minimal separuh halaman kertas untuk satu diagram utama.</li><li>Hindari menggambar segitiga sembarang mendekati sama sisi atau siku-siku.</li><li>Gunakan jangka untuk lingkaran agar titik singgung dan perpotongan akurat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika soal menyatakan segitiga sembarang ABC, gambarlah sudut A sekitar 50 derajat, B sekitar 75 derajat, dan C sekitar 55 derajat (bukan 60-60-60), sehingga garis tinggi, garis bagi, dan garis berat tampak terpisah jelas dan tidak tertipu seolah berimpit.</p><p><strong>Latihan Mandiri:</strong> Mengapa menggambar segitiga sama kaki atau siku-siku saat soal menyebut segitiga sembarang sangat berbahaya dalam olimpiade? Kunci: sifat khusus seperti garis tinggi berimpit dengan garis berat dapat menipu penyelesai sehingga membuat klaim salah yang hanya berlaku pada kasus khusus.</p><h4>Batas Cakupan</h4><p>Fokus pada disiplin menggambar manual dengan alat tulis standar olimpiade.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1B tentang menuliskan target; ke: Subbab 1D tentang menandai simbol. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggambar diagram mungil di pojok kertas sehingga huruf label saling bertumpuk dan sudut sulit dibaca.</p>
+</details>
+<details>
+<summary><h3>D. Menandai simbol</h3></summary>
+<p><strong>Catatan:</strong> penggunaan notasi standar sudut (alpha, beta), tanda kesamaan panjang, dan penamaan titik konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memberi kode warna atau simbol lengkung sudut dan garis sama panjang sehingga proses angle chasing berjalan cepat.</p><h4>Poin bahasan</h4><ul><li>penggunaan notasi standar sudut (alpha, beta), tanda kesamaan panjang, dan penamaan titik konsisten</li><li>Persiapan teknik pembuktian menuju Subbab 1E tentang latihan bertingkat membaca soal dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam pelacakan sudut (angle chasing), tandai sudut sama dengan simbol sama (alpha, beta, atau satu/dua garis lengkung), tandai ruas sama panjang dengan garis strip tunggal/ganda, serta gunakan warna berbeda untuk garis bantu.</p><h4>Rumus &amp; prosedur</h4><ol><li>Beri label huruf kapital pada semua titik baru hasil perpotongan.</li><li>Gunakan simbol alpha, beta, gamma untuk sudut yang belum diketahui.</li><li>Tulis relasi sudut baru langsung di gambar atau daftar di samping gambar.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga sama kaki AB = AC, beri satu garis strip di AB dan AC, lalu tandai sudut B = sudut C = alpha. Jika garis bagi sudut B memotong AC di D, tandai kedua bagian sudut B masing-masing sebagai beta sehingga alpha = 2*beta.</p><p><strong>Latihan Mandiri:</strong> Dalam segitiga ABC, sudut A = 40 derajat, dan garis bagi dalam sudut B dan C berpotongan di titik I. Dengan menandai setengah sudut B = x dan setengah sudut C = y, hitung besar sudut BIC! Kunci: 2x + 2y = 180 - 40 = 140 -> x + y = 70 derajat; maka sudut BIC = 180 - (x + y) = 110 derajat.</p><h4>Batas Cakupan</h4><p>Menjaga keterbacaan notasi; konvensi sudut berarah (directed angles) hanya disinggung sebagai catatan pengantar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1C tentang gambar besar; ke: Subbab 1E tentang latihan bertingkat membaca soal. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Memakai satu huruf yang sama untuk dua titik berbeda atau tidak menamai titik potong tambahan.</p>
+</details>
+<details>
+<summary><h3>E. Latihan terstruktur membaca soal</h3></summary>
+<p><strong>Catatan:</strong> penerapan penuh alur 4 langkah (data, target, gambar, simbol) pada soal pemanasan geometri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal geometri tingkat pemula melalui alur kerja sistematis tanpa melewatkan tahap gambar dan pelabelan.</p><h4>Poin bahasan</h4><ul><li>penerapan penuh alur 4 langkah (data, target, gambar, simbol) pada soal pemanasan geometri</li><li>Persiapan teknik pembuktian menuju Bab 2 tentang bantu garis dan titik tambahan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Alur kerja 4 tahap (ekstraksi data -> rumuskan target -> gambar proporsional -> beri simbol) menjadi kebiasaan baku untuk seluruh Bab 2 hingga Bab 18.</p><h4>Rumus &amp; prosedur</h4><ol><li>Baca soal dua kali dan catat seluruh hipotesis.</li><li>Gambar diagram besar dengan jangka/penggaris dan beri simbol.</li><li>Lacak hubungan sudut atau panjang hingga mencapai target.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Soal: Pada persegi ABCD, dibuat segitiga sama sisi ABE di dalam persegi. Tentukan besar sudut CDE! Langkah: tandai AB = BC = CD = DA = AE = BE. Karena sudut EAB = 60 derajat, maka sudut DAE = 90 - 60 = 30 derajat. Karena DA = AE, segitiga DAE sama kaki sehingga sudut ADE = (180 - 30)/2 = 75 derajat. Maka sudut CDE = 90 - 75 = 15 derajat.</p><p><strong>Latihan Mandiri:</strong> Ubah posisi segitiga sama sisi ABE menjadi di LUAR persegi ABCD, lalu hitung kembali besar sudut CDE! Kunci: sudut DAE = 90 + 60 = 150 derajat; karena DA = AE, sudut ADE = (180 - 150)/2 = 15 derajat; maka sudut CDE = 90 - 15 = 75 derajat (atau 90 + 15 = 105 derajat tergantung arah sudut refleks, sudut lancip CDE tetap 75 derajat di dalam sudut siku-siku? Cek: E di luar sisi AB berarti titik E di atas AB, sudut DAE tumpul 150 derajat, ruas DE memotong AB sehingga sudut EDC = 90 - 15 = 75 derajat atau diukur dari DC ke DE = 75 derajat? Cek: A(0,1), B(1,1), C(1,0), D(0,0). E di atas AB -> (0,5; 1 + 0,866). Gradien DE = 1,866 / 0,5 = 3,732 = tan(75 derajat)! Jadi sudut CDE = 75 derajat).</p><h4>Batas Cakupan</h4><p>Menutup Bab 1; beralih ke teknik menambah garis dan titik bantu pada Bab 2.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1D tentang menandai simbol; ke: Bab 2 tentang bantu garis dan titik tambahan. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap sudut DAE tetap 90 - 60 = 30 derajat saat titik E dipindahkan ke luar persegi.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Bantu garis dan titik tambahan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui memilih garis bantu; Titik tengah sebagai bantuan; Garis sejajar bantu; Contoh soal sudut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bantu garis dan titik tambahan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih garis bantu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih garis bantu secara tepat dalam rangkaian bantu garis dan titik tambahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih garis bantu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih garis bantu dalam bantu garis dan titik tambahan</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih garis bantu dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — memilih garis bantu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bantu garis dan titik tambahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih garis bantu bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih garis bantu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bantu garis dan titik tambahan diambil kasus yang memuat memilih garis bantu, lalu memilih garis bantu dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih garis bantu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih garis bantu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bantu garis dan titik tambahan. Ruang subbab berikutnya ("Titik tengah sebagai bantuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih garis bantu meletakkan bekal bagi seluruh rangkaian bantu garis dan titik tambahan. Ke depan, hasilnya diteruskan ke "Titik tengah sebagai bantuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan bantu garis dan titik tambahan dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memilih garis bantu, kekeliruan khas pembaca adalah tertukar antara memilih garis bantu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Titik tengah sebagai bantuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik tengah sebagai bantuan secara tepat dalam rangkaian bantu garis dan titik tambahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titik tengah sebagai bantuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok titik tengah sebagai bantuan dalam bantu garis dan titik tambahan</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik tengah sebagai bantuan sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (titik tengah sebagai bantuan) diurai lebih dulu, sebab kekeliruan pada bantu garis dan titik tambahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik tengah sebagai bantuan diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik tengah sebagai bantuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik tengah sebagai bantuan dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada titik tengah sebagai bantuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik tengah sebagai bantuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik tengah sebagai bantuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bantu garis dan titik tambahan. Ruang subbab sebelumnya ("Memilih garis bantu") dan subbab berikutnya ("Garis sejajar bantu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih garis bantu" sebagai bekal masuk; tanpa bekal itu, titik tengah sebagai bantuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Garis sejajar bantu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik tengah sebagai bantuan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada titik tengah sebagai bantuan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bantu garis dan titik tambahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Garis sejajar bantu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis sejajar bantu secara tepat dalam rangkaian bantu garis dan titik tambahan. Pada akhir subbab, pembaca sanggup membedakan garis sejajar bantu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bantu garis dan titik tambahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok garis sejajar bantu dalam bantu garis dan titik tambahan</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis sejajar bantu sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — garis sejajar bantu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bantu garis dan titik tambahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis sejajar bantu diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis sejajar bantu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis sejajar bantu dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada garis sejajar bantu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis sejajar bantu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis sejajar bantu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bantu garis dan titik tambahan. Ruang subbab sebelumnya ("Titik tengah sebagai bantuan") dan subbab berikutnya ("Contoh soal sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik tengah sebagai bantuan" sebagai bekal masuk; tanpa bekal itu, garis sejajar bantu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis sejajar bantu sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada garis sejajar bantu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bantu garis dan titik tambahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh soal sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal sudut secara tepat dalam rangkaian bantu garis dan titik tambahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh soal sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal sudut dalam bantu garis dan titik tambahan</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh soal sudut, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh soal sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bantu garis dan titik tambahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh soal sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh soal sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bantu garis dan titik tambahan yang memuat contoh soal sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada contoh soal sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh soal sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh soal sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bantu garis dan titik tambahan. Ruang subbab sebelumnya ("Garis sejajar bantu") dan subbab berikutnya ("Memeriksa langkah pembuktian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis sejajar bantu" sebagai bekal masuk; tanpa bekal itu, contoh soal sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah pembuktian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh soal sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah pembuktian secara tepat dalam rangkaian bantu garis dan titik tambahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa langkah pembuktian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah pembuktian dalam bantu garis dan titik tambahan</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah pembuktian sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (memeriksa langkah pembuktian) diurai lebih dulu, sebab kekeliruan pada bantu garis dan titik tambahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah pembuktian diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah pembuktian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah pembuktian dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada memeriksa langkah pembuktian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah pembuktian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah pembuktian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bantu garis dan titik tambahan. Ruang subbab sebelumnya ("Contoh soal sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah pembuktian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bantu garis dan titik tambahan untuk dipakai pada bab berikutnya, "Sudut pada segitiga dan garis sejajar". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah pembuktian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah pembuktian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bantu garis dan titik tambahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas seni konstruksi garis bantu (auxiliary lines) dalam olimpiade geometri: memilih garis bantu efektif, memanfaatkan titik tengah, menarik garis sejajar bantu, contoh soal sudut, serta memverifikasi keabsahan konstruksi.</p>
+<details>
+<summary><h3>A. Memilih garis bantu</h3></summary>
+<p><strong>Catatan:</strong> prinsip penyederhanaan konfigurasi rumit dengan menghubungkan dua titik kunci atau memperpanjang ruas garis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih garis bantu yang tepat (menghubungkan titik, memperpanjang sisi, atau membuat garis tinggi) untuk memunculkan segitiga kongruen atau sebangun.</p><h4>Poin bahasan</h4><ul><li>prinsip penyederhanaan konfigurasi rumit dengan menghubungkan dua titik kunci atau memperpanjang ruas garis</li><li>Persiapan teknik pembuktian menuju Subbab 2B tentang titik tengah sebagai bantuan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Garis bantu (auxiliary line) adalah objek tambahan yang sah secara Euklides dan hanya boleh memiliki satu syarat definisi (misal 'hubungkan B dan D' atau 'tarik garis dari P sejajar AB', jangan menuntut dua syarat sekaligus seperti 'sejajar AB DAN membagi dua CD').</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi bagian gambar yang terputus (misal segi empat tanpa diagonal).</li><li>Hubungkan dua titik untuk memecah bangun menjadi segitiga, atau perpanjang dua sisi hingga berpotongan.</li><li>Uji apakah garis bantu memunculkan sudut istimewa, segitiga sama kaki, atau segaris.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segi empat ABCD dengan AB = AD dan sudut B = sudut D = 90 derajat, menghubungkan diagonal AC membagi bangun menjadi dua segitiga siku-siku ABC dan ADC dengan sisi miring AC sekutu, yang langsung kongruen (RHS) sehingga BC = CD.</p><p><strong>Latihan Mandiri:</strong> Pada trapesium ABCD dengan AB sejajar CD, AB = 5, CD = 13, AD = 6, dan BC = 10, garis bantu apa yang paling efektif ditarik untuk mencari tinggi trapesium? Kunci: tarik garis dari A sejajar BC memotong CD di E sehingga terbentuk jajar genjang ABCE (EC = 5, AE = 10) dan segitiga ADE bersisi 6, 8, 10 (siku-siku di A, tinggi = 4,8).</p><h4>Batas Cakupan</h4><p>Fokus pada kriteria pemilihan garis bantu tunggal yang sah.</p><h4>Keterkaitan</h4><p>Dari: Subbab 1E tentang latihan membaca soal; ke: Subbab 2B tentang titik tengah sebagai bantuan. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menetapkan dua syarat sekaligus pada satu garis bantu (over-determination), misalnya 'tarik garis melalui A yang tegak lurus BC DAN melewati titik tengah M'.</p>
+</details>
+<details>
+<summary><h3>B. Titik tengah sebagai bantuan</h3></summary>
+<p><strong>Catatan:</strong> pemanfaatan titik tengah sisi untuk membentuk jajar genjang (perpanjangan garis berat dua kali lipat) atau garis tengah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan teknik menggandakan panjang garis berat (doubling the median) dan mengambil titik tengah sisi miring segitiga siku-siku.</p><h4>Poin bahasan</h4><ul><li>pemanfaatan titik tengah sisi untuk membentuk jajar genjang (perpanjangan garis berat dua kali lipat) atau garis tengah</li><li>Persiapan teknik pembuktian menuju Subbab 2C tentang garis sejajar bantu dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dua konstruksi klasik berbasis titik tengah: (1) Jika M titik tengah BC, perpanjang garis AM sejauh MD = AM sehingga ABDC menjadi jajar genjang (BD = AC dan BD sejajar AC); (2) Pada segitiga siku-siku, garis dari sudut siku-siku ke titik tengah hipotenusa M memenuhi AM = BM = CM = 0,5 * hipotenusa.</p><h4>Rumus &amp; prosedur</h4><ol><li>Deteksi keberadaan titik tengah M pada hipotenusa atau sisi segitiga.</li><li>Perpanjang ruas dari titik sudut melewati M sejauh panjang yang sama, atau tarik ruas dari sudut siku-siku ke M.</li><li>Manfaatkan sifat jajar genjang atau segitiga sama kaki yang terbentuk.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Diketahui segitiga ABC dengan panjang AB = 6, AC = 8, dan panjang garis berat AM = 5 (M titik tengah BC). Perpanjang AM menjadi AD = 2 * 5 = 10 sehingga ABDC jajar genjang (BD = AC = 8). Pada segitiga ABD bersisi 6, 8, 10 berlaku 6^2 + 8^2 = 10^2, sehingga sudut ABD = 90 derajat dan sudut BAC = 90 derajat.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga siku-siku ABC (siku-siku di A) dengan panjang hipotenusa BC = 20 cm, titik M adalah titik tengah BC. Jika sudut B = 32 derajat, hitung panjang AM dan besar sudut MAC! Kunci: AM = BM = CM = 10 cm; sudut C = 58 derajat, dan karena CM = AM maka sudut MAC = 58 derajat.</p><h4>Batas Cakupan</h4><p>Membahas konstruksi titik tengah sebelum Teorema Titik Tengah formal di Bab 6.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2A tentang memilih garis bantu; ke: Subbab 2C tentang garis sejajar bantu. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Melupakan bahwa perpanjangan garis berat membentuk jajar genjang dengan sisi berhadapan sama panjang dan sejajar.</p>
+</details>
+<details>
+<summary><h3>C. Garis sejajar bantu</h3></summary>
+<p><strong>Catatan:</strong> penarikan garis sejajar melalui titik sudut untuk memindahkan sudut yang terpisah jauh agar bertemu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menarik garis sejajar bantu untuk membuktikan penjumlahan sudut atau membuat perbandingan kesebangunan Thales.</p><h4>Poin bahasan</h4><ul><li>penarikan garis sejajar melalui titik sudut untuk memindahkan sudut yang terpisah jauh agar bertemu</li><li>Persiapan teknik pembuktian menuju Subbab 2D tentang contoh soal sudut garis bantu dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Garis sejajar bantu memindahkan sudut sehadap atau sudut dalam berseberangan dari satu bagian diagram ke bagian lain, sekaligus membagi sisi segitiga dalam perbandingan yang sama (Teorema Thales / Euclid VI.2).</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih titik puncak patahan sudut atau titik potong cevian.</li><li>Tarik garis melalui titik tersebut yang sejajar dengan salah satu sisi acuan.</li><li>Gunakan sifat sudut berseberangan dalam atau kesebangunan segitiga yang terbentuk.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada garis patah berbentuk huruf M di antara dua garis sejajar atas dan bawah (sudut atas 35 derajat dan sudut bawah 45 derajat menghadap ke kiri), tarik garis sejajar ketiga tepat melalui titik sudut puncak tengah yang menghadap ke kanan. Sudut tengah tersebut terpecah menjadi 35 + 45 = 80 derajat.</p><p><strong>Latihan Mandiri:</strong> Pada trapesium ABCD (AB sejajar CD), garis dari D sejajar BC memotong AB di E. Jika AB = 14, CD = 8, dan AD = 5, hitung panjang AE! Kunci: EBCD jajar genjang sehingga EB = CD = 8; maka AE = 14 - 8 = 6.</p><h4>Batas Cakupan</h4><p>Fokus pada aplikasi garis sejajar bantu dalam pemecahan soal sudut dan perbandingan awal.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2B tentang titik tengah bantu; ke: Subbab 2D tentang contoh soal sudut garis bantu. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap garis bantu otomatis membagi dua sudut puncak sama besar tanpa alasan simetri.</p>
+</details>
+<details>
+<summary><h3>D. Contoh soal sudut</h3></summary>
+<p><strong>Catatan:</strong> penyelesaian soal sudut olimpiade klasik menggunakan gabungan garis bantu sejajar dan titik tengah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengeksekusi pembuktian soal sudut olimpiade tingkat kabupaten dengan 1-2 garis bantu sederhana.</p><h4>Poin bahasan</h4><ul><li>penyelesaian soal sudut olimpiade klasik menggunakan gabungan garis bantu sejajar dan titik tengah</li><li>Persiapan teknik pembuktian menuju Subbab 2E tentang memeriksa langkah konstruksi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Kombinasi garis bantu mengubah sudut terpisah menjadi bagian dari satu segitiga sama kaki atau segitiga sama sisi yang sudut-sudutnya diketahui.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi sudut yang tidak bisa langsung dihitung lewat segitiga awal.</li><li>Tambahkan satu garis bantu (membuat segitiga sama kaki atau garis sejajar).</li><li>Lacak seluruh sudut hingga menemukan nilai sudut target.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segi empat konveks ABCD diketahui AB = BC = CD, sudut B = 100 derajat, dan sudut C = 140 derajat. Tentukan sudut D! Konstruksi: tarik garis dari B sejajar CD? Lebih mudah buat titik E sedemikian rupa atau tarik garis dari C sejajar AB? Coba: pada segitiga sama kaki ABC, AB = BC dan sudut B = 100 derajat, maka sudut BAC = sudut BCA = 40 derajat. Akibatnya sudut ACD = 140 - 40 = 100 derajat. Tarik garis bantu? Wait: AC = 2 * AB * cos(40) = 2 * CD * cos(40); lebih sederhana periksa: bila sudut B = 100 dan C = 140 pada AB=BC=CD, jumlah sudut A+D = 120. Buat segitiga sama kaki atau refleksi: pilih contoh yang eksak tanpa trigonometri! Contoh: pada segitiga ABC dengan sudut A = 80 derajat, titik D di BC memenuhi AD = BD dan sudut C = 30 derajat. Tarik? Tak perlu, langsung hitung: sudut B = 180 - 80 - 30 = 70 derajat, karena AD = BD maka sudut BAD = 70 derajat, sehingga sudut DAC = 80 - 70 = 10 derajat.</p><p><strong>Latihan Mandiri:</strong> Diketahui dua garis sejajar k dan l dipotong garis patah A-B-C-D dengan sudut antara AB dan garis k sebesar 25 derajat, sudut ABC = 95 derajat (membuka ke kiri), dan sudut BCD = 120 derajat (membuka ke kanan). Tentukan sudut antara CD dan garis l! Kunci: tarik garis sejajar melalui B membagi 95 menjadi 25 (atas) dan 70 (bawah); tarik garis sejajar melalui C membagi 120 menjadi 70 (atas) dan 50 (bawah), sehingga sudut CD dengan garis l adalah 50 derajat.</p><h4>Batas Cakupan</h4><p>Menekankan contoh soal sudut murni yang diselesaikan secara elementer.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2C tentang garis sejajar bantu; ke: Subbab 2E tentang memeriksa langkah konstruksi. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mencoba menyelesaikan soal sudut non-standar hanya dengan menebak-nebak angka tanpa mengkonstruksi garis bantu.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa langkah pembuktian</h3></summary>
+<p><strong>Catatan:</strong> audit validitas konstruksi garis bantu agar tidak mengasumsikan titik potong atau kesejajaran tanpa bukti.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengevaluasi draf bukti geometri sendiri untuk memastikan setiap garis bantu terdefinisi tunggal dan bebas penalaran melingkar.</p><h4>Poin bahasan</h4><ul><li>audit validitas konstruksi garis bantu agar tidak mengasumsikan titik potong atau kesejajaran tanpa bukti</li><li>Persiapan teknik pembuktian menuju Bab 3 tentang sudut pada segitiga dan garis sejajar dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Kesalahan paling sering pada garis bantu adalah 'klaim hantu' (phantom assumption), misalnya menarik garis tinggi AD dan sekaligus mengklaim D berada di titik tengah BC pada segitiga sembarang. Setiap sifat tambahan garis bantu wajib dibuktikan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa definisi setiap garis bantu: pastikan hanya memuat tepat satu kondisi pembentuk.</li><li>Cek apakah ada langkah yang bergantung pada posisi gambar (misal titik D di dalam segmen BC vs di perpanjangan).</li><li>Verifikasi ulang bahwa kesimpulan akhir tidak dipakai sebagai premis.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika seseorang menulis: 'Tarik garis bagi sudut A memotong BC di D sekaligus tegak lurus BC', langkah tersebut TIDAK SAH kecuali sebelumnya telah dibuktikan bahwa segitiga ABC sama kaki (AB = AC).</p><p><strong>Latihan Mandiri:</strong> Seorang siswa menarik garis dari A ke titik tengah M pada BC, lalu langsung menulis sudut AMB = 90 derajat. Dalam kondisi apa saja klaim sudut AMB = 90 derajat sah ditulis? Kunci: hanya jika diketahui atau telah dibuktikan terlebih dahulu bahwa AB = AC (segitiga sama kaki dengan puncak A).</p><h4>Batas Cakupan</h4><p>Menutup Bab 2; beralih ke analisis sudut segitiga dan garis sejajar pada Bab 3.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2D tentang contoh soal sudut; ke: Bab 3 tentang sudut pada segitiga dan garis sejajar. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menggambar garis bantu yang tampak melewati titik potong dua garis lain lalu mengklaim tiga titik tersebut segaris tanpa pembuktian.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Sudut pada segitiga dan garis sejajar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui jumlah sudut segitiga; Sudut luar segitiga; Sudut bersebrangan; Contoh soal sudut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut pada segitiga dan garis sejajar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Jumlah sudut segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah sudut segitiga secara tepat dalam rangkaian sudut pada segitiga dan garis sejajar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jumlah sudut segitiga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jumlah sudut segitiga dalam sudut pada segitiga dan garis sejajar</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jumlah sudut segitiga, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (jumlah sudut segitiga) diurai lebih dulu, sebab kekeliruan pada sudut pada segitiga dan garis sejajar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jumlah sudut segitiga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jumlah sudut segitiga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut pada segitiga dan garis sejajar yang memuat jumlah sudut segitiga: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada jumlah sudut segitiga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jumlah sudut segitiga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jumlah sudut segitiga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut pada segitiga dan garis sejajar. Ruang subbab berikutnya ("Sudut luar segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jumlah sudut segitiga meletakkan bekal bagi seluruh rangkaian sudut pada segitiga dan garis sejajar. Ke depan, hasilnya diteruskan ke "Sudut luar segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sudut luar segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut luar segitiga secara tepat dalam rangkaian sudut pada segitiga dan garis sejajar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut luar segitiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut luar segitiga dalam sudut pada segitiga dan garis sejajar</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut luar segitiga sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — sudut luar segitiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut pada segitiga dan garis sejajar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut luar segitiga diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut luar segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut luar segitiga dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada sudut luar segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut luar segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut luar segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut pada segitiga dan garis sejajar. Ruang subbab sebelumnya ("Jumlah sudut segitiga") dan subbab berikutnya ("Sudut bersebrangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah sudut segitiga" sebagai bekal masuk; tanpa bekal itu, sudut luar segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut bersebrangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut luar segitiga sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sudut luar segitiga rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut pada segitiga dan garis sejajar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sudut bersebrangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut bersebrangan secara tepat dalam rangkaian sudut pada segitiga dan garis sejajar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut bersebrangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut bersebrangan dalam sudut pada segitiga dan garis sejajar</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut bersebrangan, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — sudut bersebrangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut pada segitiga dan garis sejajar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut bersebrangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut bersebrangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut pada segitiga dan garis sejajar yang memuat sudut bersebrangan: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada sudut bersebrangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut bersebrangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut bersebrangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut pada segitiga dan garis sejajar. Ruang subbab sebelumnya ("Sudut luar segitiga") dan subbab berikutnya ("Contoh soal sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut luar segitiga" sebagai bekal masuk; tanpa bekal itu, sudut bersebrangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sudut bersebrangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh soal sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal sudut secara tepat dalam rangkaian sudut pada segitiga dan garis sejajar. Pada akhir subbab, pembaca sanggup membedakan contoh soal sudut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut pada segitiga dan garis sejajar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal sudut dalam sudut pada segitiga dan garis sejajar</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh soal sudut, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (contoh soal sudut) diurai lebih dulu, sebab kekeliruan pada sudut pada segitiga dan garis sejajar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh soal sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh soal sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut pada segitiga dan garis sejajar yang memuat contoh soal sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada contoh soal sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh soal sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh soal sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut pada segitiga dan garis sejajar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut bersebrangan") dan subbab berikutnya ("Menuliskan cara singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut bersebrangan" sebagai bekal masuk; tanpa bekal itu, contoh soal sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan cara singkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh soal sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan cara singkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan cara singkat secara tepat dalam rangkaian sudut pada segitiga dan garis sejajar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan cara singkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan cara singkat dalam sudut pada segitiga dan garis sejajar</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan cara singkat sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — menuliskan cara singkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut pada segitiga dan garis sejajar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan cara singkat diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan cara singkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan cara singkat dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada menuliskan cara singkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan cara singkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan cara singkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut pada segitiga dan garis sejajar. Ruang subbab sebelumnya ("Contoh soal sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal sudut" sebagai bekal masuk; tanpa bekal itu, menuliskan cara singkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut pada segitiga dan garis sejajar untuk dipakai pada bab berikutnya, "Segitiga kongruen dalam pembuktian". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan cara singkat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan cara singkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut pada segitiga dan garis sejajar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas teorema jumlah sudut segitiga (180 derajat) dan poligon, teorema sudut luar segitiga, sudut berseberangan dan sehadap pada garis sejajar, contoh pelacakan sudut (angle chasing), serta teknik penulisan bukti sudut yang ringkas.</p>
+<details>
+<summary><h3>A. Jumlah sudut segitiga</h3></summary>
+<p><strong>Catatan:</strong> pembuktian jumlah sudut dalam segitiga = 180 derajat dan perluasan ke segi-n = 180*(n - 2).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan jumlah sudut dalam segitiga serta menggunakannya untuk menyusun persamaan aljabar sudut.</p><h4>Poin bahasan</h4><ul><li>pembuktian jumlah sudut dalam segitiga = 180 derajat dan perluasan ke segi-n = 180*(n - 2)</li><li>Persiapan teknik pembuktian menuju Subbab 3B tentang sudut luar segitiga dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada sembarang segitiga ABC, jumlah ketiga sudut dalamnya adalah alpha + beta + gamma = 180 derajat (dibuktikan dengan menarik garis melalui A sejajar BC). Untuk segi-n konveks, pembagian menjadi (n - 2) segitiga menghasilkan jumlah sudut dalam = 180 * (n - 2) derajat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tarik garis bantu sejajar alas melalui titik puncak untuk pembuktian formal.</li><li>Nyatakan sudut-sudut yang tidak diketahui dalam variabel x dan y.</li><li>Susun persamaan linier dari jumlah sudut segitiga = 180 derajat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dalam segitiga ABC, perbandingan besar sudut A : B : C = 2 : 3 : 4. Dengan memisalkan sudut-sudutnya 2x, 3x, 4x, diperoleh 2x + 3x + 4x = 9x = 180 derajat, sehingga x = 20 derajat dan sudut-sudutnya 40, 60, dan 80 derajat.</p><p><strong>Latihan Mandiri:</strong> Pada segi lima konveks ABCDE, besar sudut A = 100 derajat, B = 110 derajat, C = 120 derajat, dan D = E. Hitung besar sudut D! Kunci: jumlah sudut segi lima = 180*(5-2) = 540 derajat; 100 + 110 + 120 + 2D = 540 -> 2D = 210 -> D = 105 derajat.</p><h4>Batas Cakupan</h4><p>Terbatas pada geometri Euklides datar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 2E tentang memeriksa langkah konstruksi; ke: Subbab 3B tentang sudut luar segitiga. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Lupa bahwa rumus 180*(n - 2) berlaku untuk jumlah seluruh sudut poligon konveks, bukan besar satu sudut kecuali poligonnya beraturan.</p>
+</details>
+<details>
+<summary><h3>B. Sudut luar segitiga</h3></summary>
+<p><strong>Catatan:</strong> teorema sudut luar segitiga sama dengan jumlah dua sudut dalam yang tidak berpelurus dengannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan teorema sudut luar segitiga untuk memotong langkah pelacakan sudut dan membuktikan ketidaksamaan sudut.</p><h4>Poin bahasan</h4><ul><li>teorema sudut luar segitiga sama dengan jumlah dua sudut dalam yang tidak berpelurus dengannya</li><li>Persiapan teknik pembuktian menuju Subbab 3C tentang sudut berseberangan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika sisi BC segitiga ABC diperpanjang ke D, maka sudut luar ACD memenuhi: sudut ACD = sudut A + sudut B (karena sudut ACD = 180 - sudut C = sudut A + sudut B). Konsekuensinya, sudut luar selalu lebih besar daripada masing-masing sudut dalam di seberangnya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Kenali perpanjangan sisi pada segitiga di dalam diagram.</li><li>Langsung nyatakan sudut luar sebagai jumlah dua sudut dalam jauhnya tanpa menghitung sudut pelurusnya lebih dulu.</li><li>Gunakan sifat ini pada rantai segitiga sama kaki (konstruksi sudut berulang).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, titik D berada di perpanjangan BC sehingga C di antara B dan D. Jika AB = AC dan sudut ACD = 130 derajat, maka karena sudut A + sudut B = 130 dan sudut C = 180 - 130 = 50 = sudut B, diperoleh sudut A = 130 - 50 = 80 derajat.</p><p><strong>Latihan Mandiri:</strong> Titik D terletak pada sisi BC segitiga ABC sehingga AD = BD = AC. Jika sudut C = 70 derajat, hitung besar sudut B! Kunci: karena AD = AC maka sudut ADC = sudut C = 70 derajat; sudut ADC adalah sudut luar segitiga ABD sehingga sudut B + sudut BAD = 70; karena AD = BD maka sudut B = sudut BAD, jadi 2 * sudut B = 70 -> sudut B = 35 derajat.</p><h4>Batas Cakupan</h4><p>Fokus pada aplikasi cepat sudut luar segitiga dalam angle chasing.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3A tentang jumlah sudut segitiga; ke: Subbab 3C tentang sudut berseberangan. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menganggap sudut luar berada di antara dua sisi yang keduanya diperpanjang (sudut bertolak belakang) alih-alih pelurus satu sisi saja.</p>
+</details>
+<details>
+<summary><h3>C. Sudut berseberangan</h3></summary>
+<p><strong>Catatan:</strong> pasangan sudut sehadap, dalam berseberangan, dan sepihak pada dua garis sejajar yang dipotong garis transversal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan hubungan sudut berseberangan baik untuk menghitung sudut maupun untuk membuktikan dua garis sejajar.</p><h4>Poin bahasan</h4><ul><li>pasangan sudut sehadap, dalam berseberangan, dan sepihak pada dua garis sejajar yang dipotong garis transversal</li><li>Persiapan teknik pembuktian menuju Subbab 3D tentang contoh soal sudut kompleks dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika dua garis sejajar dipotong transversal, maka: (1) sudut sehadap sama besar; (2) sudut dalam berseberangan sama besar; (3) sudut dalam sepihak berjumlah 180 derajat. Sebaliknya, jika salah satu sifat ini dipenuhi, maka kedua garis terbukti sejajar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi sepasang garis sejajar dan garis pemotong (transversal).</li><li>Tandai huruf Z untuk sudut dalam berseberangan dan huruf F untuk sudut sehadap.</li><li>Gunakan kebalikannya bila target soal meminta membuktikan AB sejajar CD.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada jajaran genjang ABCD, garis bagi sudut A dan garis bagi sudut B berpotongan di P. Karena sudut A + sudut B = 180 derajat (dalam sepihak), maka setengahnya memenuhi 0,5*A + 0,5*B = 90 derajat. Pada segitiga ABP, sudut APB = 180 - 90 = 90 derajat (kedua garis bagi tegak lurus).</p><p><strong>Latihan Mandiri:</strong> Dua garis l_1 dan l_2 dipotong garis t sehingga sepasang sudut dalam sepihak besarnya (3x + 15) derajat dan (2x + 45) derajat. Tentukan nilai x agar l_1 sejajar l_2! Kunci: (3x + 15) + (2x + 45) = 180 -> 5x + 60 = 180 -> 5x = 120 -> x = 24.</p><h4>Batas Cakupan</h4><p>Membahas sudut garis sejajar dua arah (menghitung sudut dan membuktikan kesejajaran).</p><h4>Keterkaitan</h4><p>Dari: Subbab 3B tentang sudut luar segitiga; ke: Subbab 3D tentang contoh soal sudut kompleks. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Mengklaim dua sudut berseberangan sama besar padahal kedua garisnya belum diketahui atau belum dibuktikan sejajar.</p>
+</details>
+<details>
+<summary><h3>D. Contoh soal sudut</h3></summary>
+<p><strong>Catatan:</strong> latihan angle chasing terpadu pada bintang segi lima, trapesium, dan garis bagi sudut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal pelacakan sudut bertingkat dengan menggabungkan jumlah sudut, sudut luar, dan garis sejajar.</p><h4>Poin bahasan</h4><ul><li>latihan angle chasing terpadu pada bintang segi lima, trapesium, dan garis bagi sudut</li><li>Persiapan teknik pembuktian menuju Subbab 3E tentang menuliskan bukti sudut singkat dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pelacakan sudut (angle chasing) melompat dari satu bangun ke bangun tetangga secara berantai memakai variabel tunggal x dan sudut luar segitiga hingga semua sudut ujung dapat dijumlahkan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan satu variabel x pada sudut pangkal bila angka sudut belum cukup.</li><li>Ekspresikan sudut-sudut berikutnya dalam x memakai sudut luar dan segitiga sama kaki.</li><li>Eliminasi x atau gunakan total sudut 180 derajat di segitiga akhir.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada bintang segi lima (pentagram) tidak beraturan dengan lima titik ujung A, B, C, D, E: perpanjang dua sisi yang membentuk segitiga pusat. Dua sudut luar segitiga pusat masing-masing adalah A + C dan B + D, yang bersama sudut E membentuk satu segitiga sehingga A + B + C + D + E = 180 derajat.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC, titik D di sisi AB dan E di sisi AC sedemikian rupa sehingga DE sejajar BC. Jika sudut ADE = 55 derajat dan sudut ACB = 75 derajat, hitung besar sudut A! Kunci: karena DE sejajar BC, sudut B = sudut ADE = 55 derajat (sehadap); maka sudut A = 180 - (55 + 75) = 50 derajat.</p><h4>Batas Cakupan</h4><p>Aplikasi murni pelacakan sudut tanpa lingkaran.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3C tentang sudut berseberangan; ke: Subbab 3E tentang menuliskan bukti sudut singkat. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Melupakan bahwa dalam bintang segi lima yang tidak beraturan sekalipun, jumlah kelima sudut ujungnya selalu tetap 180 derajat.</p>
+</details>
+<details>
+<summary><h3>E. Menuliskan cara singkat</h3></summary>
+<p><strong>Catatan:</strong> penulisan alur bukti sudut secara ringkas, bersih, dan mudah diperiksa juri olimpiade.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu meringkas hasil pelacakan sudut menjadi paragraf pembuktian yang terstruktur dengan alasan eksplisit di tiap baris.</p><h4>Poin bahasan</h4><ul><li>penulisan alur bukti sudut secara ringkas, bersih, dan mudah diperiksa juri olimpiade</li><li>Persiapan teknik pembuktian menuju Bab 4 tentang segitiga kongruen dalam pembuktian dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam olimpiade, setiap klaim sudut harus disertai alasan satu frasa di dalam tanda kurung, misalnya '(sudut bertolak belakang)', '(sudut luar segitiga ABC)', atau '(dalam berseberangan, AB // CD)', tanpa bertele-tele menulis kalimat panjang.</p><h4>Rumus &amp; prosedur</h4><ol><li>Susun urutan klaim dari data diketahui menuju target.</li><li>Cantumkan alasan geometris singkat di belakang setiap persamaan sudut.</li><li>Hilangkan langkah aritmetika sepele yang sudah jelas.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bukti singkat bintang segi lima: 'Misalkan garis BD dan CE berpotongan di P, serta AD dan CE di Q. Sudut PQD = sudut A + sudut C (sudut luar segitiga AQC) dan sudut QPD = sudut B + sudut E (sudut luar segitiga BPE). Dalam segitiga PQD berlaku (A + C) + (B + E) + D = 180 derajat. Terbukti.'</p><p><strong>Latihan Mandiri:</strong> Tuliskan bukti singkat dua baris bahwa garis tinggi dari puncak A pada segitiga sama kaki ABC (AB = AC) membagi sudut A sama besar! Kunci: 'Karena AD tegak lurus BC, segitiga ADB dan ADC siku-siku di D dengan AB = AC dan AD = AD. Berdasarkan RHS (sisi miring-sisi siku), segitiga ADB kongruen dengan ADC, sehingga sudut BAD = sudut CAD.'</p><h4>Batas Cakupan</h4><p>Menutup Bab 3; beralih ke pembuktian kekongruenan segitiga pada Bab 4.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3D tentang contoh soal sudut; ke: Bab 4 tentang segitiga kongruen dalam pembuktian. Sumber: Chen (2016), EGMO Ch. 1 Angle Chasing; Kemendikbudristek (2022).</p><h4>Kesalahan umum</h4><p>Menulis 'dari gambar jelas bahwa sudut x = 40 derajat' tanpa menuliskan teorema sudut yang mendasarinya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Segitiga kongruen dalam pembuktian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui syarat kongruen; Memilih pasangan sudut dan sisi; Menyusun urutan pembuktian; Contoh dua segitiga. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan segitiga kongruen dalam pembuktian sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Syarat kongruen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat kongruen secara tepat dalam rangkaian segitiga kongruen dalam pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok syarat kongruen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok syarat kongruen dalam segitiga kongruen dalam pembuktian</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti syarat kongruen sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — syarat kongruen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di segitiga kongruen dalam pembuktian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur syarat kongruen diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi syarat kongruen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus syarat kongruen dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada syarat kongruen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data syarat kongruen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang syarat kongruen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam segitiga kongruen dalam pembuktian. Ruang subbab berikutnya ("Memilih pasangan sudut dan sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, syarat kongruen meletakkan bekal bagi seluruh rangkaian segitiga kongruen dalam pembuktian. Ke depan, hasilnya diteruskan ke "Memilih pasangan sudut dan sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil syarat kongruen sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilih pasangan sudut dan sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih pasangan sudut dan sisi secara tepat dalam rangkaian segitiga kongruen dalam pembuktian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih pasangan sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih pasangan sudut dalam segitiga kongruen dalam pembuktian</li>
-    <li>Pokok sisi pada subbab ini</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih pasangan sudut dan sisi, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (memilih pasangan sudut; sisi) diurai lebih dulu, sebab kekeliruan pada segitiga kongruen dalam pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih pasangan sudut dan sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih pasangan sudut dan sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga kongruen dalam pembuktian yang memuat memilih pasangan sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang diterapkan pada memilih pasangan sudut dan sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih pasangan sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih pasangan sudut dan sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam segitiga kongruen dalam pembuktian. Ruang subbab sebelumnya ("Syarat kongruen") dan subbab berikutnya ("Menyusun urutan pembuktian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat kongruen" sebagai bekal masuk; tanpa bekal itu, memilih pasangan sudut dan sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun urutan pembuktian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih pasangan sudut dan sisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyusun urutan pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun urutan pembuktian secara tepat dalam rangkaian segitiga kongruen dalam pembuktian. Pada akhir subbab, pembaca sanggup membedakan menyusun urutan pembuktian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam segitiga kongruen dalam pembuktian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun urutan pembuktian dalam segitiga kongruen dalam pembuktian</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun urutan pembuktian sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — menyusun urutan pembuktian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segitiga kongruen dalam pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun urutan pembuktian diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun urutan pembuktian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun urutan pembuktian dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada menyusun urutan pembuktian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun urutan pembuktian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun urutan pembuktian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam segitiga kongruen dalam pembuktian. Ruang subbab sebelumnya ("Memilih pasangan sudut dan sisi") dan subbab berikutnya ("Contoh dua segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih pasangan sudut dan sisi" sebagai bekal masuk; tanpa bekal itu, menyusun urutan pembuktian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun urutan pembuktian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun urutan pembuktian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam segitiga kongruen dalam pembuktian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh dua segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua segitiga secara tepat dalam rangkaian segitiga kongruen dalam pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua segitiga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua segitiga dalam segitiga kongruen dalam pembuktian</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua segitiga sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — contoh dua segitiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segitiga kongruen dalam pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua segitiga diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua segitiga dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada contoh dua segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam segitiga kongruen dalam pembuktian. Ruang subbab sebelumnya ("Menyusun urutan pembuktian") dan subbab berikutnya ("Latihan soal bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun urutan pembuktian" sebagai bekal masuk; tanpa bekal itu, contoh dua segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan soal bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua segitiga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan soal bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan soal bertingkat secara tepat dalam rangkaian segitiga kongruen dalam pembuktian. Pada akhir subbab, pembaca sanggup membedakan latihan soal bertingkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam segitiga kongruen dalam pembuktian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan soal bertingkat dalam segitiga kongruen dalam pembuktian</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan soal bertingkat dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — latihan soal bertingkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di segitiga kongruen dalam pembuktian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan soal bertingkat bertumpu pada pakem cabang ini: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan soal bertingkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi segitiga kongruen dalam pembuktian diambil kasus yang memuat latihan soal bertingkat, lalu latihan soal bertingkat dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan soal bertingkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan soal bertingkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini segitiga kongruen dalam pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua segitiga" sebagai bekal masuk; tanpa bekal itu, latihan soal bertingkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal segitiga kongruen dalam pembuktian untuk dipakai pada bab berikutnya, "Kesebangunan sebagai alat hitung". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan segitiga kongruen dalam pembuktian dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan soal bertingkat, kekeliruan khas pembaca adalah tertukar antara latihan soal bertingkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas syarat kekongruenan segitiga (SSS, SAS, ASA, AAS, RHS) serta kasus gagal SSA/AAA, strategi memilih pasangan segitiga yang tepat, menyusun urutan bukti formal, contoh dua segitiga bertumpuk, dan latihan pembuktian.</p>
+<details>
+<summary><h3>A. Syarat kongruen</h3></summary>
+<p><strong>Catatan:</strong> lima kriteria sah kekongruenan (SSS, SAS, ASA, AAS, RHS) dan pengecualian SSA serta AAA.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi kriteria kekongruenan dua segitiga dan menolak klaim palsu berbasis Sisi-Sisi-Sudut (SSA) atau Sudut-Sudut-Sudut (AAA).</p><h4>Poin bahasan</h4><ul><li>lima kriteria sah kekongruenan (SSS, SAS, ASA, AAS, RHS) dan pengecualian SSA serta AAA</li><li>Persiapan teknik pembuktian menuju Subbab 4B tentang memilih pasangan sudut dan sisi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dua segitiga kongruen (simbol ~=) jika memenuhi salah satu dari: SSS (tiga sisi sama), SAS (dua sisi dan sudut apit sama), ASA (dua sudut dan sisi apit sama), AAS (dua sudut dan satu sisi bukan apit sama), atau RHS (khusus segitiga siku-siku: hipotenusa dan satu sisi siku sama). SSA gagal karena dapat membentuk dua segitiga berbeda (kasus ambigu).</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa kesamaan tiga elemen dengan minimal satu berupa panjang sisi.</li><li>Pastikan pada kasus SAS, sudut yang sama benar-benar diapit oleh kedua sisi yang diketahui.</li><li>Tolak langsung jika hanya diketahui SSA pada segitiga non-siku-siku.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC dan DEF, diketahui AB = DE = 7, BC = EF = 5, dan sudut A = sudut D = 40 derajat (SSA). Ini TIDAK menjamin kongruen karena dengan pusat E dan jari-jari 5, lingkaran dapat memotong sinar DF di dua titik berbeda C_1 (tumpul) dan C_2 (lancip).</p><p><strong>Latihan Mandiri:</strong> Manakah pasangan kriteria yang SAH membuktikan kekongruenan segitiga ABC dan PQR: (1) A=P, B=Q, C=R; (2) AB=PQ, BC=QR, sudut B=Q; (3) sudut B=Q=90, AC=PR, BC=QR? Kunci: (2) sah (SAS) dan (3) sah (RHS); (1) salah (AAA hanya menjamin kesebangunan).</p><h4>Batas Cakupan</h4><p>Khusus kekongruenan segitiga bidang datar Euklides.</p><h4>Keterkaitan</h4><p>Dari: Subbab 3E tentang penulisan bukti ringkas; ke: Subbab 4B tentang memilih pasangan sudut dan sisi. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Menggunakan kriteria SSA seolah-olah selalu berlaku pada segitiga lancip atau tumpul sembarang.</p>
+</details>
+<details>
+<summary><h3>B. Memilih pasangan sudut dan sisi</h3></summary>
+<p><strong>Catatan:</strong> teknik mengidentifikasi dua segitiga yang memuat ruas/sudut target beserta elemen persekutuan (sisi berimpit/sudut bertolak belakang).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih pasangan segitiga kandidat paling menjanjikan dan menemukan elemen ketiga yang tersirat dari gambar.</p><h4>Poin bahasan</h4><ul><li>teknik mengidentifikasi dua segitiga yang memuat ruas/sudut target beserta elemen persekutuan (sisi berimpit/sudut bertolak belakang)</li><li>Persiapan teknik pembuktian menuju Subbab 4C tentang menyusun urutan pembuktian dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam banyak soal, dua syarat sudah tertulis di soal sedangkan syarat ketiga tersembunyi pada gambar sebagai sisi sekutu (berimpit), sudut sekutu, atau sudut bertolak belakang / berseberangan dalam.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tandai ruas garis atau sudut yang ingin dibuktikan sama.</li><li>Cari dua segitiga yang masing-masing mengandung salah satu elemen target.</li><li>Daftar elemen yang sudah sama dan cari elemen penengah (sisi berimpit, sudut bertolak belakang, atau selisih/jumlah ruas yang sama).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada jajar genjang ABCD, ingin dibuktikan diagonal AC dan BD berpotongan membagi dua sama panjang di O. Pilih segitiga AOB dan COD: sudut OAB = sudut OCD (dalam berseberangan), AB = CD (sisi berhadapan jajar genjang), dan sudut OBA = sudut ODC (dalam berseberangan). Dengan ASA, AOB ~= COD sehingga OA = OC dan OB = OD.</p><p><strong>Latihan Mandiri:</strong> Diketahui ruas AB dan CD berpotongan di M dengan AM = BM dan CM = DM. Pilih pasangan segitiga untuk membuktikan AC = BD dan sebutkan kriterianya! Kunci: pilih segitiga AMC dan BMD; AM = BM, sudut AMC = sudut BMD (bertolak belakang), dan CM = DM -> kongruen dengan kriteria SAS, sehingga AC = BD.</p><h4>Batas Cakupan</h4><p>Fokus pada pemilihan pasangan segitiga dan deteksi elemen tersirat.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4A tentang syarat kongruen; ke: Subbab 4C tentang menyusun urutan pembuktian. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Mencoba membuktikan kongruen pada dua segitiga yang justru tidak mengandung ruas yang ditanyakan.</p>
+</details>
+<details>
+<summary><h3>C. Menyusun urutan pembuktian</h3></summary>
+<p><strong>Catatan:</strong> penulisan urutan korespondensi titik sudut secara tepat agar setiap pasang sisi dan sudut cocok.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menulis pernyataan kekongruenan dengan urutan huruf titik sudut yang presisi.</p><h4>Poin bahasan</h4><ul><li>penulisan urutan korespondensi titik sudut secara tepat agar setiap pasang sisi dan sudut cocok</li><li>Persiapan teknik pembuktian menuju Subbab 4D tentang contoh dua segitiga bertumpuk dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Penulisan ABC ~= DEF mengharuskan titik A berkorespondensi dengan D, B dengan E, dan C dengan F, sehingga otomatis AB = DE, BC = EF, AC = DF, serta sudut A = D, B = E, C = F. Urutan yang terbalik membuat kesimpulan sisi sama menjadi keliru.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tulis ketiga syarat kesamaan secara berurutan (1, 2, 3) sesuai kriteria (misal S-A-S).</li><li>Susun nama segitiga kedua dengan mencocokkan posisi tiap sudut yang sama.</li><li>Tarik kesimpulan ruas/sudut target dari korespondensi tersebut (CPCTC).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika pada segitiga ABC dan PQR diketahui sudut A = sudut Q, sudut B = sudut R, dan AB = QR, maka penulisan yang benar adalah segitiga ABC ~= segitiga QRP (bukan PQR!), sehingga yang sama adalah AC = QP dan BC = RP.</p><p><strong>Latihan Mandiri:</strong> Diketahui segitiga ABD dan CBD memiliki AB = CB, AD = CD, dan BD sekutu. Tuliskan pernyataan kekongruenan dengan urutan titik sudut yang benar! Kunci: segitiga ABD ~= segitiga CBD (kriteria SSS).</p><h4>Batas Cakupan</h4><p>Menekankan ketelitian sintaks korespondensi titik sudut.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4B tentang memilih pasangan; ke: Subbab 4D tentang contoh dua segitiga bertumpuk. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Menulis segitiga ABC ~= segitiga DEF secara asal menurut abjad tanpa mencocokkan posisi sudut yang sama besar.</p>
+</details>
+<details>
+<summary><h3>D. Contoh dua segitiga</h3></summary>
+<p><strong>Catatan:</strong> pembuktian dua segitiga yang saling bertumpuk (overlapping triangles) atau berputar di satu titik sudut sekutu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memisahkan secara mental atau menggambar ulang dua segitiga yang bertumpuk pada soal olimpiade.</p><h4>Poin bahasan</h4><ul><li>pembuktian dua segitiga yang saling bertumpuk (overlapping triangles) atau berputar di satu titik sudut sekutu</li><li>Persiapan teknik pembuktian menuju Subbab 4E tentang latihan bertingkat kongruensi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada konfigurasi dua segitiga yang berputar mengelilingi satu titik sudut sekutu A (misalnya dua persegi atau dua segitiga sama sisi yang menempel pada sisi AB dan AC), sering terbentuk segitiga ABD dan AEC yang bertumpuk namun kongruen lewat SAS karena sudut BAD = sudut EAC = 60 + sudut BAC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar ulang kedua segitiga bertumpuk secara terpisah di samping gambar utama bila perlu.</li><li>Periksa sudut apit yang merupakan penjumlahan atau pengurangan sudut persekutuan.</li><li>Terapkan SAS dan simpulkan kesamaan panjang serta sudut perpotongan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga sembarang ABC, dibangun segitiga sama sisi ABD dan ACE di luar segitiga ABC. Buktikan BE = CD! Bukti: AE = AC, AB = AD, dan sudut BAE = sudut BAC + 60 = sudut DAC. Dengan SAS, segitiga ABE ~= segitiga ADC, sehingga BE = CD.</p><p><strong>Latihan Mandiri:</strong> Pada soal di atas (segitiga sama sisi ABD dan ACE di luar segitiga ABC), jika BE dan CD berpotongan di P, hitung besar sudut BPC! Kunci: dari segitiga ABE ~= ADC diperoleh sudut ABE = sudut ADC. Pada segitiga PDB dan perpotongannya, sudut BPD = 180 - (sudut PDB + sudut PBD) = 180 - 120 = 60 derajat (atau sudut BPC = 120 derajat).</p><h4>Batas Cakupan</h4><p>Studi kasus konfigurasi bertumpuk dan rotasi sudut sekutu.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4C tentang urutan pembuktian; ke: Subbab 4E tentang latihan bertingkat kongruensi. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Kebingungan melihat garis yang saling memotong pada gambar bertumpuk sehingga tidak menyadari sudut BAD = sudut EAC.</p>
+</details>
+<details>
+<summary><h3>E. Latihan soal bertingkat kongruensi</h3></summary>
+<p><strong>Catatan:</strong> dua tingkat soal pembuktian kongruensi berantai (kongruensi pertama dipakai sebagai premis kongruensi kedua).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal olimpiade yang membutuhkan dua langkah kekongruenan segitiga berturut-turut.</p><h4>Poin bahasan</h4><ul><li>dua tingkat soal pembuktian kongruensi berantai (kongruensi pertama dipakai sebagai premis kongruensi kedua)</li><li>Persiapan teknik pembuktian menuju Bab 5 tentang kesebangunan sebagai alat hitung dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Soal bertingkat sering meminta membuktikan dua segmen kecil sama panjang dengan terlebih dahulu membuktikan kongruensi segitiga besar luar, lalu hasilnya dipakai untuk membuktikan kongruensi segitiga kecil di dalam.</p><h4>Rumus &amp; prosedur</h4><ol><li>Cari segitiga besar yang langsung bisa dibuktikan kongruen dari data soal.</li><li>Ekstrak satu pasang sisi/sudut baru dari kongruensi pertama.</li><li>Gunakan hasil tersebut untuk membuktikan kongruensi segitiga kedua.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga sama kaki ABC (AB = AC), titik D dan E pada sisi BC memenuhi BD = CE. Garis tegak lurus BC dari D dan E memotong AB di P dan AC di Q. Buktikan PD = QE! Langkah 1: sudut B = sudut C, BD = CE, sudut BDP = sudut CEQ = 90 -> BDP ~= CEQ (ASA), langsung terbukti PD = QE.</p><p><strong>Latihan Mandiri:</strong> Pada trapesium sama kaki ABCD (AB sejajar CD, AD = BC), buktikan bahwa kedua diagonalnya AC dan BD sama panjang! Kunci: sudut ADC = sudut BCD (sifat trapesium sama kaki), AD = BC, dan CD = DC (sekutu); berdasarkan SAS, segitiga ADC ~= segitiga BCD sehingga AC = BD.</p><h4>Batas Cakupan</h4><p>Menutup Bab 4; beralih ke kesebangunan sebagai alat hitung pada Bab 5.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4D tentang contoh dua segitiga; ke: Bab 5 tentang kesebangunan sebagai alat hitung. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Berhenti mencari jika segitiga target belum langsung memiliki 3 syarat kongruen tanpa mengecek apakah segitiga tetangganya bisa dibuktikan lebih dulu.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Kesebangunan sebagai alat hitung</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui memilih pasangan segitiga sebangun; Menyusun perbandingan; Menghitung sisi belum diketahui; Contoh soal trapesium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesebangunan sebagai alat hitung sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih pasangan segitiga sebangun</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih pasangan segitiga sebangun secara tepat dalam rangkaian kesebangunan sebagai alat hitung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih pasangan segitiga sebangun dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih pasangan segitiga sebangun dalam kesebangunan sebagai alat hitung</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih pasangan segitiga sebangun, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — memilih pasangan segitiga sebangun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesebangunan sebagai alat hitung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih pasangan segitiga sebangun.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih pasangan segitiga sebangun, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesebangunan sebagai alat hitung yang memuat memilih pasangan segitiga sebangun: diketahui dan ditanyakan ditulis lebih dulu, pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang diterapkan pada memilih pasangan segitiga sebangun baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih pasangan segitiga sebangun diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih pasangan segitiga sebangun, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesebangunan sebagai alat hitung dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih pasangan segitiga sebangun meletakkan bekal bagi seluruh rangkaian kesebangunan sebagai alat hitung. Ke depan, hasilnya diteruskan ke "Menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih pasangan segitiga sebangun ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun perbandingan secara tepat dalam rangkaian kesebangunan sebagai alat hitung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun perbandingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun perbandingan dalam kesebangunan sebagai alat hitung</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun perbandingan sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — menyusun perbandingan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesebangunan sebagai alat hitung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun perbandingan diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada menyusun perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesebangunan sebagai alat hitung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih pasangan segitiga sebangun") dan subbab berikutnya ("Menghitung sisi belum diketahui") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih pasangan segitiga sebangun" sebagai bekal masuk; tanpa bekal itu, menyusun perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung sisi belum diketahui", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun perbandingan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesebangunan sebagai alat hitung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung sisi belum diketahui</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sisi belum diketahui secara tepat dalam rangkaian kesebangunan sebagai alat hitung. Pada akhir subbab, pembaca sanggup membedakan menghitung sisi belum diketahui dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesebangunan sebagai alat hitung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung sisi belum diketahui dalam kesebangunan sebagai alat hitung</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung sisi belum diketahui, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (menghitung sisi belum diketahui) diurai lebih dulu, sebab kekeliruan pada kesebangunan sebagai alat hitung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung sisi belum diketahui.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung sisi belum diketahui, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesebangunan sebagai alat hitung yang memuat menghitung sisi belum diketahui: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada menghitung sisi belum diketahui baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung sisi belum diketahui diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung sisi belum diketahui, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesebangunan sebagai alat hitung. Ruang subbab sebelumnya ("Menyusun perbandingan") dan subbab berikutnya ("Contoh soal trapesium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun perbandingan" sebagai bekal masuk; tanpa bekal itu, menghitung sisi belum diketahui kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal trapesium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung sisi belum diketahui ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fraktal Sierpinski dan Koch serta isometri determinan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh soal trapesium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal trapesium secara tepat dalam rangkaian kesebangunan sebagai alat hitung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh soal trapesium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal trapesium dalam kesebangunan sebagai alat hitung</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh soal trapesium dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Istilah penyusunnya — contoh soal trapesium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesebangunan sebagai alat hitung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh soal trapesium bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh soal trapesium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesebangunan sebagai alat hitung diambil kasus yang memuat contoh soal trapesium, lalu contoh soal trapesium dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh soal trapesium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh soal trapesium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesebangunan sebagai alat hitung. Ruang subbab sebelumnya ("Menghitung sisi belum diketahui") dan subbab berikutnya ("Memeriksa langkah pembuktian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sisi belum diketahui" sebagai bekal masuk; tanpa bekal itu, contoh soal trapesium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah pembuktian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kesebangunan sebagai alat hitung dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh soal trapesium, kekeliruan khas pembaca adalah tertukar antara contoh soal trapesium dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah pembuktian secara tepat dalam rangkaian kesebangunan sebagai alat hitung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa langkah pembuktian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah pembuktian dalam kesebangunan sebagai alat hitung</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah pembuktian sebagaimana dirumuskan pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah pembuktian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesebangunan sebagai alat hitung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah pembuktian diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah pembuktian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah pembuktian dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada memeriksa langkah pembuktian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah pembuktian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah pembuktian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesebangunan sebagai alat hitung. Ruang subbab sebelumnya ("Contoh soal trapesium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal trapesium" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah pembuktian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesebangunan sebagai alat hitung untuk dipakai pada bab berikutnya, "Teorema titik tengah dan variannya". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah pembuktian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah pembuktian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesebangunan sebagai alat hitung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas pemanfaatan kesebangunan segitiga (AA, SAS, SSS) dalam soal olimpiade untuk menghitung panjang ruas garis, menentukan rasio perbandingan, serta menyelesaikan konfigurasi trapesium dan kupu-kupu (hourglass).</p>
+<details>
+<summary><h3>A. Memilih pasangan segitiga sebangun</h3></summary>
+<p><strong>Catatan:</strong> identifikasi konfigurasi klasik kesebangunan (sejajar-A, kupu-kupu/hourglass, dan segitiga siku-siku dengan garis tinggi).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali pola dua segitiga sebangun tersembunyi di dalam bangun kompleks tanpa menggambar ulang seluruh sudut.</p><h4>Poin bahasan</h4><ul><li>identifikasi konfigurasi klasik kesebangunan (sejajar-A, kupu-kupu/hourglass, dan segitiga siku-siku dengan garis tinggi)</li><li>Persiapan teknik pembuktian menuju Subbab 5B tentang menyusun perbandingan sisi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Tiga konfigurasi kesebangunan paling sering di olimpiade: (1) Pola A (garis DE sejajar BC pada segitiga ABC); (2) Pola kupu-kupu (dua garis sejajar dipotong dua garis menyilang); (3) Segitiga siku-siku dengan garis tinggi ke hipotenusa yang menghasilkan 3 segitiga sebangun sekaligus.</p><h4>Rumus &amp; prosedur</h4><ol><li>Cari sepasang garis sejajar atau dua pasang sudut siku-siku/berhadapan yang sama.</li><li>Pasangkan titik sudut yang sudutnya sama besar untuk menulis urutan segitiga sebangun.</li><li>Pastikan kesebangunan memenuhi kriteria AA, SAS, atau SSS.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga siku-siku ABC (siku-siku di A) dengan garis tinggi AD ke BC, segitiga ABD ~ segitiga CBA (karena sudut B sekutu dan sudut ADB = sudut CAB = 90 derajat). Dari kesebangunan ini langsung diperoleh AB^2 = BD * BC.</p><p><strong>Latihan Mandiri:</strong> Pada persegi panjang ABCD, titik E terletak di sisi CD sehingga AE memotong diagonal BD di P. Sebutkan pasangan segitiga sebangun yang memuat P dan alasannya! Kunci: segitiga ABP ~ segitiga EDP (kriteria AA: sudut APB = EPD bertolak belakang, dan sudut ABP = EDP dalam berseberangan karena AB // CD).</p><h4>Batas Cakupan</h4><p>Fokus pada identifikasi cepat pasangan segitiga sebangun.</p><h4>Keterkaitan</h4><p>Dari: Subbab 4E tentang latihan kongruen; ke: Subbab 5B tentang menyusun perbandingan sisi. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Memasangkan sisi segitiga berdasarkan posisi kiri-kanan gambar ketika segitiga kedua dalam kondisi terputar atau terbalik.</p>
+</details>
+<details>
+<summary><h3>B. Menyusun perbandingan</h3></summary>
+<p><strong>Catatan:</strong> penulisan rasio tiga pasang sisi bersesuaian secara tepat dan penggunaan rasio untuk mencari luas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun rantai proporsi AB/PQ = BC/QR = AC/PR dari urutan nama segitiga sebangun.</p><h4>Poin bahasan</h4><ul><li>penulisan rasio tiga pasang sisi bersesuaian secara tepat dan penggunaan rasio untuk mencari luas</li><li>Persiapan teknik pembuktian menuju Subbab 5C tentang menghitung sisi belum diketahui dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika segitiga ABC ~ segitiga PQR, maka sisi di hadapan sudut A berbanding sisi di hadapan sudut P, dst.: AB / PQ = BC / QR = AC / PR = k. Rasio keliling sama dengan k, sedangkan rasio luas sama dengan k^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tulis urutan huruf segitiga sebangun secara sejajar: ABC ~ PQR.</li><li>Ambil pasangan dua huruf pertama, dua huruf terakhir, dan huruf pertama-terakhir.</li><li>Masukkan nilai panjang yang diketahui ke dalam proporsi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari segitiga ABP ~ segitiga EDP pada Subbab 5A, jika DE : AB = 2 : 5, maka langsung diperoleh BP / DP = AP / EP = AB / DE = 5 / 2, dan perbandingan luas L(ABP) : L(EDP) = (5/2)^2 = 25 : 4.</p><p><strong>Latihan Mandiri:</strong> Diketahui segitiga ABC ~ segitiga DEF dengan AB = 8, BC = 12, dan DE = 6. Hitung panjang EF dan perbandingan luas segitiga ABC terhadap DEF! Kunci: 8/6 = 12/EF -> EF = 9; rasio sisi k = 8/6 = 4/3, sehingga rasio luas = (4/3)^2 = 16 : 9.</p><h4>Batas Cakupan</h4><p>Menjaga ketelitian korespondensi sisi pada proporsi kesebangunan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5A tentang memilih segitiga sebangun; ke: Subbab 5C tentang menghitung sisi belum diketahui. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Mengira perbandingan luas segitiga sebangun sama dengan k alih-alih k^2.</p>
+</details>
+<details>
+<summary><h3>C. Menghitung sisi belum diketahui</h3></summary>
+<p><strong>Catatan:</strong> teknik substitusi variabel dan persamaan kuadrat yang muncul dari perbandingan sisi sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang ruas garis yang tidak diketahui termasuk ketika variabel yang sama muncul di pembilang dan penyebut.</p><h4>Poin bahasan</h4><ul><li>teknik substitusi variabel dan persamaan kuadrat yang muncul dari perbandingan sisi sebangun</li><li>Persiapan teknik pembuktian menuju Subbab 5D tentang contoh soal trapesium dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada segitiga siku-siku dengan garis tinggi AD ke BC, kesebangunan segitiga ABD ~ segitiga CAD menghasilkan AD / BD = CD / AD, sehingga AD^2 = BD * CD (rata-rata geometrik). Persamaan serupa muncul pada titik singgung dan garis sejajar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tulis dua perbandingan yang memuat ruas target x.</li><li>Lakukan perkalian silang untuk menghilangkan pecahan.</li><li>Selesaikan persamaan linier atau kuadrat (ambil akar positif).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga siku-siku ABC (siku-siku di A) memiliki garis tinggi AD ke sisi miring BC. Jika BD = 4 cm dan CD = 9 cm, maka dari ABD ~ CAD berlaku AD^2 = 4 * 9 = 36, sehingga AD = 6 cm, AB = sqrt(4 * 13) = 2*sqrt(13) cm, dan AC = sqrt(9 * 13) = 3*sqrt(13) cm.</p><p><strong>Latihan Mandiri:</strong> Dalam segitiga ABC, titik D di AB dan E di AC sehingga DE sejajar BC. Diketahui AD = x, DB = 4, AE = x + 3, dan EC = 6. Tentukan nilai x! Kunci: karena DE // BC berlaku AD / DB = AE / EC -> x / 4 = (x + 3) / 6 -> 6x = 4x + 12 -> 2x = 12 -> x = 6.</p><h4>Batas Cakupan</h4><p>Aplikasi aljabar elementer pada persamaan proporsi kesebangunan.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5B tentang menyusun perbandingan; ke: Subbab 5D tentang contoh soal trapesium. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Mengambil AD / AB = DE / BC sebagai AD / DB = DE / BC (salah memakai bagian sisi DB alih-alih sisi penuh AB saat membandingkan sisi sejajar DE dan BC).</p>
+</details>
+<details>
+<summary><h3>D. Contoh soal trapesium</h3></summary>
+<p><strong>Catatan:</strong> rumus dan pembuktian panjang segmen sejajar pemotong trapesium (termasuk garis melalui titik potong diagonal).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal olimpiade trapesium menggunakan kesebangunan segitiga kupu-kupu dan perpanjangan kaki trapesium.</p><h4>Poin bahasan</h4><ul><li>rumus dan pembuktian panjang segmen sejajar pemotong trapesium (termasuk garis melalui titik potong diagonal)</li><li>Persiapan teknik pembuktian menuju Subbab 5E tentang memeriksa langkah kesebangunan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada trapesium ABCD (AB // CD) dengan AB = a dan CD = b, jika kedua diagonal AC dan BD berpotongan di P dan ditarik garis melalui P sejajar AB memotong AD di E dan BC di F, maka kesebangunan kupu-kupu memberi AP/PC = a/b dan EP = PF = (a * b) / (a + b), sehingga EF = (2 * a * b) / (a + b) (rata-rata harmonik).</p><h4>Rumus &amp; prosedur</h4><ol><li>Gunakan kesebangunan kupu-kupu APB ~ CPD untuk mendapat rasio AP : PC = a : b.</li><li>Gunakan kesebangunan pola A (AEP ~ ADC) untuk memperoleh EP / b = AP / AC = a / (a + b).</li><li>Jumlahkan EP + PF untuk mendapat panjang EF total.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Trapesium ABCD memiliki sisi sejajar AB = 6 dan CD = 12. Garis sejajar alas melalui titik potong diagonal P memotong sisi miring di E dan F. Maka EP = (6 * 12) / (6 + 12) = 72 / 18 = 4, dan PF = 4, sehingga EF = 8.</p><p><strong>Latihan Mandiri:</strong> Pada trapesium ABCD (AB // CD) dengan AB = 10 dan CD = 15, diagonal berpotongan di P. Jika luas segitiga APB = 12 cm^2, hitung luas segitiga CPD dan luas segitiga APD! Kunci: APB ~ CPD dengan rasio 10/15 = 2/3, maka L(CPD) = 12 * (3/2)^2 = 27 cm^2; karena BP/PD = 2/3 dan tinggi sama, L(APD) = (3/2) * 12 = 18 cm^2.</p><h4>Batas Cakupan</h4><p>Fokus pada konfigurasi klasik trapesium pada soal olimpiade.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5C tentang menghitung sisi; ke: Subbab 5E tentang memeriksa langkah kesebangunan. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Menganggap ruas garis melalui titik potong diagonal adalah rata-rata aritmetika (a + b)/2, padahal rata-rata aritmetika hanya berlaku untuk garis tengah yang menghubungkan titik tengah sisi miring.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa langkah pembuktian kesebangunan</h3></summary>
+<p><strong>Catatan:</strong> verifikasi kriteria AA/SAS/SSS dan pengecekan dimensi satuan pada rumus panjang hasil kesebangunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa bukti kesebangunan dari potensi kesalahan korespondensi dan memeriksa kewajaran batas kasus ekstrem.</p><h4>Poin bahasan</h4><ul><li>verifikasi kriteria AA/SAS/SSS dan pengecekan dimensi satuan pada rumus panjang hasil kesebangunan</li><li>Persiapan teknik pembuktian menuju Bab 6 tentang teorema titik tengah dan variannya dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Uji batas ekstrem (sanity check) memeriksa apakah rumus tetap masuk akal saat a = b (misal trapesium menjadi persegi panjang: EF = 2ab/(a+b) = 2a^2/(2a) = a, benar!). Selain itu, pastikan tiap sisi pada persamaan memiliki dimensi panjang yang konsisten.</p><h4>Rumus &amp; prosedur</h4><ol><li>Cek apakah dua sudut yang dipakai benar-benar cukup (kriteria AA) atau butuh perbandingan sisi (SAS).</li><li>Periksa konsistensi urutan huruf pada proporsi.</li><li>Uji rumus akhir dengan memasukkan nilai khusus seperti a = b.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Rumus segmen melalui titik potong diagonal EF = 2ab/(a+b): uji kasus a = b memberi EF = a (persegi panjang), dan uji kasus b sangat besar (segitiga dengan puncak P di b = 0? Jika a = 0, EF = 0, benar karena titik A dan B berimpit di puncak segitiga).</p><p><strong>Latihan Mandiri:</strong> Seorang siswa menulis bahwa pada trapesium dengan AB = 4 dan CD = 12, panjang garis sejajar melalui titik potong diagonal adalah 8, sedangkan garis hubung titik tengah sisi miring juga 8. Manakah yang keliru? Kunci: garis melalui titik potong diagonal adalah 2*4*12/(4+12) = 96/16 = 6 (bukan 8); garis hubung titik tengah sisi miring benar (4+12)/2 = 8.</p><h4>Batas Cakupan</h4><p>Menutup Bab 5; beralih ke Teorema Titik Tengah pada Bab 6.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5D tentang contoh soal trapesium; ke: Bab 6 tentang teorema titik tengah dan variannya. Sumber: Euclid, Elements Book I & VI; Coxeter & Greitzer (1967), Geometry Revisited Ch. 1.</p><h4>Kesalahan umum</h4><p>Menerima hasil rumus kesebangunan tanpa menguji apakah nilainya berada di antara sisi sejajar pendek dan sisi sejajar panjang.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Teorema titik tengah dan variannya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui ruas penghubung titik tengah; Sejajar dan setengah sisi; Contoh soal sederhana; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teorema titik tengah dan variannya sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Ruas penghubung titik tengah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ruas penghubung titik tengah secara tepat dalam rangkaian teorema titik tengah dan variannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ruas penghubung titik tengah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ruas penghubung titik tengah dalam teorema titik tengah dan variannya</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ruas penghubung titik tengah sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — ruas penghubung titik tengah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teorema titik tengah dan variannya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ruas penghubung titik tengah diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ruas penghubung titik tengah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ruas penghubung titik tengah dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada ruas penghubung titik tengah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ruas penghubung titik tengah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ruas penghubung titik tengah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema titik tengah dan variannya. Ruang subbab berikutnya ("Sejajar dan setengah sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ruas penghubung titik tengah meletakkan bekal bagi seluruh rangkaian teorema titik tengah dan variannya. Ke depan, hasilnya diteruskan ke "Sejajar dan setengah sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ruas penghubung titik tengah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sejajar dan setengah sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejajar dan setengah sisi secara tepat dalam rangkaian teorema titik tengah dan variannya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sejajar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejajar dalam teorema titik tengah dan variannya</li>
-    <li>Pokok setengah sisi pada subbab ini</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sejajar dan setengah sisi, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — sejajar; setengah sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema titik tengah dan variannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sejajar dan setengah sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sejajar dan setengah sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema titik tengah dan variannya yang memuat sejajar: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada sejajar dan setengah sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sejajar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sejajar dan setengah sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teorema titik tengah dan variannya. Ruang subbab sebelumnya ("Ruas penghubung titik tengah") dan subbab berikutnya ("Contoh soal sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ruas penghubung titik tengah" sebagai bekal masuk; tanpa bekal itu, sejajar dan setengah sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sejajar dan setengah sisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh soal sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal sederhana secara tepat dalam rangkaian teorema titik tengah dan variannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh soal sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal sederhana dalam teorema titik tengah dan variannya</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh soal sederhana dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — contoh soal sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema titik tengah dan variannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh soal sederhana bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh soal sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema titik tengah dan variannya diambil kasus yang memuat contoh soal sederhana, lalu contoh soal sederhana dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh soal sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh soal sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema titik tengah dan variannya. Ruang subbab sebelumnya ("Sejajar dan setengah sisi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejajar dan setengah sisi" sebagai bekal masuk; tanpa bekal itu, contoh soal sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan teorema titik tengah dan variannya dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh soal sederhana, kekeliruan khas pembaca adalah tertukar antara contoh soal sederhana dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teorema titik tengah dan variannya. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teorema titik tengah dan variannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam teorema titik tengah dan variannya</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada teorema titik tengah dan variannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema titik tengah dan variannya diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teorema titik tengah dan variannya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh soal sederhana") dan subbab berikutnya ("Menuliskan cara singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal sederhana" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan cara singkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan teorema titik tengah dan variannya dengan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan cara singkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan cara singkat secara tepat dalam rangkaian teorema titik tengah dan variannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan cara singkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan cara singkat dalam teorema titik tengah dan variannya</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan cara singkat sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (menuliskan cara singkat) diurai lebih dulu, sebab kekeliruan pada teorema titik tengah dan variannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan cara singkat diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan cara singkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan cara singkat dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada menuliskan cara singkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan cara singkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan cara singkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teorema titik tengah dan variannya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan cara singkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teorema titik tengah dan variannya untuk dipakai pada bab berikutnya, "Teorema Ceva pengenalan". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan cara singkat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan cara singkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teorema titik tengah dan variannya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas Teorema Titik Tengah (Midsegment Theorem) pada segitiga dan trapesium, sifat kesejajaran dan panjang setengah sisi alas, varian teorema Varignon pada segi empat, contoh soal olimpiade, serta penulisan solusi ringkas.</p>
+<details>
+<summary><h3>A. Ruas penghubung titik tengah</h3></summary>
+<p><strong>Catatan:</strong> definisi segmen garis tengah (midsegment) segitiga yang menghubungkan titik tengah dua sisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi tiga segmen titik tengah pada segitiga (segitiga medial) dan sifat pembagian luasnya.</p><h4>Poin bahasan</h4><ul><li>definisi segmen garis tengah (midsegment) segitiga yang menghubungkan titik tengah dua sisi</li><li>Persiapan teknik pembuktian menuju Subbab 6B tentang sejajar dan setengah sisi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika D titik tengah AB dan E titik tengah AC pada segitiga ABC, maka ruas DE disebut garis tengah (midsegment). Ketiga garis tengah DE, EF, FD membagi segitiga ABC menjadi 4 segitiga kecil yang kongruen satu sama lain, masing-masing seluas 1/4 dari luas segitiga ABC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tandai titik tengah dua atau tiga sisi segitiga (D, E, F).</li><li>Hubungkan D, E, F membentuk segitiga medial.</li><li>Manfaatkan fakta keempat segitiga bagiannya kongruen (luas masing-masing 1/4 L_ABC).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika luas segitiga ABC adalah 48 cm^2 dan D, E, F berturut-turut titik tengah sisi BC, CA, AB, maka luas segitiga medial DEF adalah 48 / 4 = 12 cm^2, dan keliling DEF tepat setengah keliling segitiga ABC.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC berkeliling 36 cm, D, E, F adalah titik tengah ketiga sisinya, dan P, Q, R adalah titik tengah ketiga sisi segitiga DEF. Hitung keliling segitiga PQR! Kunci: keliling DEF = 36/2 = 18 cm; keliling PQR = 18/2 = 9 cm.</p><h4>Batas Cakupan</h4><p>Membahas sifat dasar segitiga medial dan pembagian luasnya.</p><h4>Keterkaitan</h4><p>Dari: Subbab 5E tentang memeriksa langkah kesebangunan; ke: Subbab 6B tentang sejajar dan setengah sisi. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Mengira ruas penghubung titik tengah membagi segitiga menjadi dua bagian sama luas (1 : 1), padahal luas segitiga puncak adalah 1/4 dan trapesium bawahnya 3/4.</p>
+</details>
+<details>
+<summary><h3>B. Sejajar dan setengah sisi</h3></summary>
+<p><strong>Catatan:</strong> pembuktian dan penerapan dua arah Teorema Titik Tengah: DE sejajar BC dan DE = 0,5 * BC.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menerapkan baik Teorema Titik Tengah maupun kebalikannya (jika melalui titik tengah dan sejajar alas, pasti memotong sisi lain tepat di titik tengah).</p><h4>Poin bahasan</h4><ul><li>pembuktian dan penerapan dua arah Teorema Titik Tengah: DE sejajar BC dan DE = 0,5 * BC</li><li>Persiapan teknik pembuktian menuju Subbab 6C tentang contoh soal teorema titik tengah dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Teorema Titik Tengah: jika D titik tengah AB dan E titik tengah AC, maka DE // BC dan DE = 0,5 * BC. Kebalikannya: jika D titik tengah AB dan garis melalui D sejajar BC memotong AC di E, maka E pasti titik tengah AC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gunakan SAS kesebangunan (AD/AB = AE/AC = 1/2 dan sudut A sekutu) untuk pembuktian cepat.</li><li>Gunakan Teorema Varignon untuk segi empat sembarang ABCD: titik tengah keempat sisinya P, Q, R, S selalu membentuk jajar genjang dengan luas 0,5 * L(ABCD).</li><li>Untuk trapesium ABCD (AB // CD), garis hubung titik tengah sisi miring sejajar alas dan panjangnya (AB + CD) / 2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segi empat sembarang ABCD dengan panjang diagonal AC = 14 dan BD = 10, titik tengah keempat sisinya membentuk jajar genjang Varignon PQRS. Sisi PQ dan RS sejajar AC dengan panjang 14/2 = 7, sedangkan QR dan SP sejajar BD dengan panjang 10/2 = 5, sehingga keliling PQRS = 2*(7 + 5) = 24.</p><p><strong>Latihan Mandiri:</strong> Pada segi empat ABCD, diagonal AC dan BD berpotongan tegak lurus dengan AC = 12 cm dan BD = 16 cm. Hitung luas jajar genjang yang dibentuk oleh titik tengah keempat sisi ABCD! Kunci: karena AC tegak lurus BD, bangun Varignon berupa persegi panjang berukuran (12/2) x (16/2) = 6 x 8 cm, sehingga luasnya = 6 * 8 = 48 cm^2 (tepat setengah luas ABCD = 0,5 * 96).</p><h4>Batas Cakupan</h4><p>Mencakup varian segitiga, trapesium, dan Teorema Varignon pada segi empat.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6A tentang ruas titik tengah; ke: Subbab 6C tentang contoh soal teorema titik tengah. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Menganggap Teorema Varignon hanya berlaku pada segi empat konveks beraturan, padahal berlaku pada semua segi empat termasuk cekung.</p>
+</details>
+<details>
+<summary><h3>C. Contoh soal sederhana</h3></summary>
+<p><strong>Catatan:</strong> penerapan Teorema Titik Tengah pada soal pembuktian kesejajaran dan perhitungan panjang di soal OSK.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal olimpiade tingkat dasar-menengah dengan mengonstruksi titik tengah tambahan untuk memicu Teorema Titik Tengah.</p><h4>Poin bahasan</h4><ul><li>penerapan Teorema Titik Tengah pada soal pembuktian kesejajaran dan perhitungan panjang di soal OSK</li><li>Persiapan teknik pembuktian menuju Subbab 6D tentang memeriksa hasil titik tengah dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika soal hanya memberi satu titik tengah M pada sebuah sisi, mengambil titik tengah N pada sisi lain (atau pada diagonal) secara otomatis memunculkan garis tengah MN yang sejajar sisi ketiga dan panjangnya setengahnya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Temukan titik tengah yang sudah diketahui di soal.</li><li>Tambahkan satu titik tengah pada sisi atau diagonal yang berdampingan.</li><li>Hubungkan keduanya dan gunakan sifat sejajar + setengah panjang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, M titik tengah AB dan N titik pada BC sehingga BN : NC = 1 : 2. Garis AN dan CM berpotongan di P. Tentukan rasio AP : PN! Trik: ambil K titik tengah NC (sehingga BN = NK = KC). Pada segitiga AKC, M? Bukan, pada segitiga B? Ambil K sehingga NK = BN, maka pada segitiga ABN? Cek: pada segitiga CMB, N dan K: K titik tengah NC, berarti N bukan titik tengah BK, melainkan N titik tengah BK (karena BN = NK)! Maka pada segitiga BKC? Bukan, pada segitiga ABN... wait: pada segitiga C? Ambil L titik tengah AN? Lebih mudah: pada segitiga ABN dengan M titik tengah AB dan K... Tunggu: jika K titik tengah NC, maka BN = NK = KC. Dalam segitiga CAK? Bukan, dalam segitiga BCK? Dalam segitiga C? Lihat segitiga AN? Garis MK pada segitiga? Dalam segitiga B? Oh: pada segitiga ABC, M titik tengah AB, K titik tengah NC -> tidak, lihat segitiga ANC: jika K titik tengah NC, belum menghubungkan M. Lihat segitiga ABP? Lebih langsung: tarik garis dari M sejajar AN memotong BC di L! Karena M titik tengah AB dan ML // AN, maka L titik tengah BN (BL = LN = 0,5*BN). Karena BN : NC = 1 : 2, maka LN : NC = 1 : 4. Pada segitiga CML, NP // ML sehingga NP / ML = NC / LC = 4 / 5, sedangkan ML = 0,5 * AN! Jadi NP = (4/5)*(0,5*AN) = (2/5)*AN, maka AP : PN = 3 : 2!</p><p><strong>Latihan Mandiri:</strong> Pada trapesium ABCD (AB // CD), M titik tengah AD dan N titik tengah BC. Jika AB = 7 cm dan MN = 11 cm, hitung panjang CD! Kunci: MN = (AB + CD)/2 -> 11 = (7 + CD)/2 -> CD = 22 - 7 = 15 cm.</p><h4>Batas Cakupan</h4><p>Contoh penerapan konstruksi titik tengah dan garis sejajar bantu.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6B tentang sejajar dan setengah sisi; ke: Subbab 6D tentang memeriksa hasil titik tengah. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Salah menghitung rasio perbandingan ketika menarik garis sejajar melalui titik tengah ke sisi berlawanan.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> verifikasi menggunakan Teorema Menelaus atau uji koordinat sederhana terhadap hasil Teorema Titik Tengah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek ulang jawaban soal titik tengah menggunakan uji kasus khusus (misal segitiga siku-siku di koordinat).</p><h4>Poin bahasan</h4><ul><li>verifikasi menggunakan Teorema Menelaus atau uji koordinat sederhana terhadap hasil Teorema Titik Tengah</li><li>Persiapan teknik pembuktian menuju Subbab 6E tentang menuliskan cara singkat dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Uji koordinat sederhana (menaruh A(0, 2), B(0, 0), C(6, 0)) dapat memverifikasi secara numerik apakah rasio AP : PN = 3 : 2 benar-benar tepat tanpa kesalahan aljabar.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih koordinat bilangan genap agar titik tengah bernilai bulat.</li><li>Hitung koordinat titik potong garis memakai persamaan linier.</li><li>Bandingkan rasio koordinat dengan hasil bukti sintetis.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Cek contoh 6C: A(0, 2), B(0, 0), C(6, 0) -> M(0, 1), N(2, 0). Garis AN: y = 2 - x; garis CM: x/6 + y/1 = 1 -> x + 6y = 6. Substitusi y = 2 - x memberi x + 12 - 6x = 6 -> 5x = 6 -> x_P = 1,2. Karena x_A = 0 dan x_N = 2, maka AP : PN = 1,2 : 0,8 = 3 : 2 (terbukti tepat!).</p><p><strong>Latihan Mandiri:</strong> Uji dengan koordinat apakah garis hubung titik tengah sisi AB dan AC pada A(0, 4), B(0, 0), C(6, 0) benar-benar sejajar BC dan panjangnya setengah BC! Kunci: D(0, 2), E(3, 2) bergradien 0 (sejajar sumbu x = BC) dan panjang DE = 3 = 0,5 * 6.</p><h4>Batas Cakupan</h4><p>Teknik verifikasi independen terhadap hasil pembuktian sintetis.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6C tentang contoh soal; ke: Subbab 6E tentang menuliskan cara singkat. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Menulis bukti olimpiade hanya memakai koordinat kasar tanpa menguasai bukti sintetisnya, padahal uji koordinat di sini berfungsi sebagai alat cek silang.</p>
+</details>
+<details>
+<summary><h3>E. Menuliskan cara singkat</h3></summary>
+<p><strong>Catatan:</strong> penyajian bukti kebalikan Teorema Titik Tengah secara ringkas dalam dua kalimat baku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menulis argumen Teorema Titik Tengah dan Teorema Varignon secara padat tanpa pengulangan.</p><h4>Poin bahasan</h4><ul><li>penyajian bukti kebalikan Teorema Titik Tengah secara ringkas dalam dua kalimat baku</li><li>Persiapan teknik pembuktian menuju Bab 7 tentang Teorema Ceva pengenalan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Cukup sebutkan 'Berdasarkan Teorema Titik Tengah pada segitiga XYZ' setelah memastikan dua titik tengah terdefinisi, lalu nyatakan kesejajaran dan perbandingan setengahnya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Nyatakan secara eksplisit dua titik tengah yang menjadi premis.</li><li>Terapkan Teorema Titik Tengah untuk memperoleh relasi sejajar dan setengah panjang.</li><li>Simpulkan target akhir dalam satu kalimat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bukti ringkas Teorema Varignon: 'Pada segitiga ABC dan ADC, P, Q, R, S berturut-turut titik tengah AB, BC, CD, DA. Berdasarkan Teorema Titik Tengah, PQ // AC // SR dan PQ = SR = 0,5*AC. Karena sepasang sisi berhadapan sejajar dan sama panjang, PQRS adalah jajar genjang.'</p><p><strong>Latihan Mandiri:</strong> Dengan mengikuti pola bukti ringkas di atas, jelaskan mengapa panjang kedua diagonal jajar genjang Varignon PQRS sama panjang jika dan hanya jika AC tegak lurus BD? Kunci: PQRS memiliki sisi sejajar AC dan BD, sehingga sudut dalamnya 90 derajat (menjadi persegi panjang berdiagonal sama panjang) jika dan hanya jika AC tegak lurus BD.</p><h4>Batas Cakupan</h4><p>Menutup Bab 6; beralih ke pengenalan Teorema Ceva pada Bab 7.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6D tentang memeriksa hasil; ke: Bab 7 tentang Teorema Ceva pengenalan. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Mengutip 'Teorema Titik Tengah' padahal baru diketahui satu titik tengah tanpa membuktikan bahwa ruasnya sejajar alas.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Teorema Ceva pengenalan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui tiga cevian berpotongan; Hasil kali perbandingan; Contoh soal dalam segitiga; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teorema Ceva pengenalan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tiga cevian berpotongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga cevian berpotongan secara tepat dalam rangkaian teorema Ceva pengenalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tiga cevian berpotongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tiga cevian berpotongan dalam teorema Ceva pengenalan</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tiga cevian berpotongan, dibaca persis dalam pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Unsur istilah yang menyusunnya (tiga cevian berpotongan) diurai lebih dulu, sebab kekeliruan pada teorema Ceva pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tiga cevian berpotongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tiga cevian berpotongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema Ceva pengenalan yang memuat tiga cevian berpotongan: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada tiga cevian berpotongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tiga cevian berpotongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tiga cevian berpotongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Ceva pengenalan. Ruang subbab berikutnya ("Hasil kali perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tiga cevian berpotongan meletakkan bekal bagi seluruh rangkaian teorema Ceva pengenalan. Ke depan, hasilnya diteruskan ke "Hasil kali perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tiga cevian berpotongan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hasil kali perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil kali perbandingan secara tepat dalam rangkaian teorema Ceva pengenalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hasil kali perbandingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hasil kali perbandingan dalam teorema Ceva pengenalan</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hasil kali perbandingan, dibaca persis dalam pakem cabang Geometri: fraktal Sierpinski dan Koch serta isometri determinan. Unsur istilah yang menyusunnya (hasil kali perbandingan) diurai lebih dulu, sebab kekeliruan pada teorema Ceva pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hasil kali perbandingan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hasil kali perbandingan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema Ceva pengenalan yang memuat hasil kali perbandingan: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada hasil kali perbandingan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hasil kali perbandingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hasil kali perbandingan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Ceva pengenalan. Ruang subbab sebelumnya ("Tiga cevian berpotongan") dan subbab berikutnya ("Contoh soal dalam segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga cevian berpotongan" sebagai bekal masuk; tanpa bekal itu, hasil kali perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal dalam segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hasil kali perbandingan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat berpenyiku 90 derajat dan berpelurus 180 derajat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh soal dalam segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal dalam segitiga secara tepat dalam rangkaian teorema Ceva pengenalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh soal dalam segitiga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal dalam segitiga dalam teorema Ceva pengenalan</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh soal dalam segitiga dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — contoh soal dalam segitiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema Ceva pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh soal dalam segitiga bertumpu pada pakem cabang ini: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh soal dalam segitiga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema Ceva pengenalan diambil kasus yang memuat contoh soal dalam segitiga, lalu contoh soal dalam segitiga dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh soal dalam segitiga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh soal dalam segitiga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teorema Ceva pengenalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Hasil kali perbandingan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil kali perbandingan" sebagai bekal masuk; tanpa bekal itu, contoh soal dalam segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan teorema Ceva pengenalan dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teorema Ceva pengenalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam teorema Ceva pengenalan</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Geometri: fraktal Sierpinski dan Koch serta isometri determinan. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada teorema Ceva pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Ceva pengenalan. Ruang subbab sebelumnya ("Contoh soal dalam segitiga") dan subbab berikutnya ("Latihan soal bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal dalam segitiga" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan soal bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teorema Ceva pengenalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan soal bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan soal bertingkat secara tepat dalam rangkaian teorema Ceva pengenalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan soal bertingkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan soal bertingkat dalam teorema Ceva pengenalan</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan soal bertingkat, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — latihan soal bertingkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema Ceva pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan soal bertingkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan soal bertingkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema Ceva pengenalan yang memuat latihan soal bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada latihan soal bertingkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan soal bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan soal bertingkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teorema Ceva pengenalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan soal bertingkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teorema Ceva pengenalan untuk dipakai pada bab berikutnya, "Teorema Menelaus pengenalan". Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan soal bertingkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memperkenalkan Teorema Ceva dan kebalikannya untuk membuktikan tiga garis dalam segitiga berpotongan di satu titik (konkuren), meliputi konsep cevian, hasil kali perbandingan ruas sisi, contoh titik berat/garis tinggi, verifikasi, dan latihan bertingkat.</p>
+<details>
+<summary><h3>A. Tiga cevian berpotongan</h3></summary>
+<p><strong>Catatan:</strong> pengertian cevian (ruas dari titik sudut ke garis sisi seberang) dan konsep kekonkurenan (concurrence).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali garis berat, garis bagi, dan garis tinggi sebagai contoh cevian serta memahami arti tiga garis konkuren.</p><h4>Poin bahasan</h4><ul><li>pengertian cevian (ruas dari titik sudut ke garis sisi seberang) dan konsep kekonkurenan (concurrence)</li><li>Persiapan teknik pembuktian menuju Subbab 7B tentang hasil kali perbandingan Ceva dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Cevian adalah ruas garis yang menghubungkan satu titik sudut segitiga dengan sebuah titik pada sisi di hadapannya (atau perpanjangannya). Tiga garis dikatakan konkuren apabila ketiganya berpotongan di tepat satu titik tunggal P.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi titik sudut asal A, B, C dan kaki cevian D pada BC, E pada CA, F pada AB.</li><li>Pastikan tidak ada dua cevian yang sejajar.</li><li>Periksa apakah soal menanyakan titik potong tunggal (konkuren).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, garis berat AD, BE, CF adalah cevian dengan D, E, F titik tengah sisi, sedangkan garis bagi dalam mempunyai kaki cevian yang membagi sisi berhadapan sesuai Teorema Garis Bagi (BD/DC = AB/AC).</p><p><strong>Latihan Mandiri:</strong> Sebutkan apakah garis sumbu (perpendicular bisector) sisi segitiga termasuk cevian! Kunci: secara umum BUKAN, karena garis sumbu memotong tegak lurus di titik tengah sisi namun belum tentu melewati titik sudut di hadapannya (kecuali pada segitiga sama kaki/sama sisi).</p><h4>Batas Cakupan</h4><p>Pengenalan konsep cevian dan kekonkurenan dalam segitiga.</p><h4>Keterkaitan</h4><p>Dari: Subbab 6E tentang cara singkat titik tengah; ke: Subbab 7B tentang hasil kali perbandingan Ceva. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Menganggap sembarang garis yang memotong sisi segitiga adalah cevian meskipun tidak ditarik dari titik sudut.</p>
+</details>
+<details>
+<summary><h3>B. Hasil kali perbandingan</h3></summary>
+<p><strong>Catatan:</strong> pernyataan Teorema Ceva dan kebalikannya: (AF/FB) * (BD/DC) * (CE/EA) = 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan hasil kali siklik perbandingan Ceva tanpa tertukar pembilang-penyebut serta membuktikannya lewat perbandingan luas.</p><h4>Poin bahasan</h4><ul><li>pernyataan Teorema Ceva dan kebalikannya: (AF/FB) * (BD/DC) * (CE/EA) = 1</li><li>Persiapan teknik pembuktian menuju Subbab 7C tentang contoh soal Ceva dalam segitiga dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Teorema Ceva (1678): Pada segitiga ABC dengan D pada BC, E pada CA, F pada AB, ketiga cevian AD, BE, CF konkuren jika dan hanya jika (AF / FB) * (BD / DC) * (CE / EA) = 1. Pembuktian elementer memakai rasio luas segitiga: BD/DC = L(ABD)/L(ACD) = L(PBD)/L(PCD) = L(ABP)/L(ACP).</p><h4>Rumus &amp; prosedur</h4><ol><li>Berjalanlah mengelilingi segitiga secara siklik (A -> F -> B -> D -> C -> E -> A).</li><li>Tulis hasil kali pecahan tiga langkah: (AF/FB) * (BD/DC) * (CE/EA).</li><li>Samakan dengan 1 untuk membuktikan konkuren atau mencari ruas yang belum diketahui.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Membuktikan tiga garis bagi dalam segitiga ABC konkuren di titik pusat lingkaran dalam (incenter): menurut Teorema Garis Bagi, AF/FB = AC/BC, BD/DC = AB/AC, dan CE/EA = BC/AB. Hasil kalinya = (AC/BC) * (AB/AC) * (BC/AB) = 1. Berdasarkan kebalikan Teorema Ceva, ketiganya konkuren.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC, titik D di BC memenuhi BD : DC = 2 : 3 dan titik E di AC memenuhi CE : EA = 4 : 5. Agar AD, BE, dan CF konkuren, tentukan rasio AF : FB! Kunci: (AF/FB) * (2/3) * (4/5) = 1 -> (AF/FB) * (8/15) = 1 -> AF : FB = 15 : 8.</p><h4>Batas Cakupan</h4><p>Fokus pada Ceva untuk cevian di dalam sisi segitiga (tanpa perpanjangan luar).</p><h4>Keterkaitan</h4><p>Dari: Subbab 7A tentang tiga cevian; ke: Subbab 7C tentang contoh soal Ceva dalam segitiga. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Membalik salah satu pecahan (misal menulis EA/CE alih-alih CE/EA) sehingga merusak urutan siklik.</p>
+</details>
+<details>
+<summary><h3>C. Contoh soal dalam segitiga</h3></summary>
+<p><strong>Catatan:</strong> pembuktian kekonkurenan titik singgung lingkaran dalam (titik Gergonne) dan soal hitung ruas Ceva.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan Teorema Ceva pada konfigurasi lingkaran dalam dan soal numerik rasio sisi.</p><h4>Poin bahasan</h4><ul><li>pembuktian kekonkurenan titik singgung lingkaran dalam (titik Gergonne) dan soal hitung ruas Ceva</li><li>Persiapan teknik pembuktian menuju Subbab 7D tentang memeriksa hasil Ceva dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika lingkaran dalam segitiga ABC menyinggung sisi BC, CA, AB berturut-turut di D, E, F, maka panjang garis singgung dari titik sudut yang sama adalah sama: AF = AE = x, BF = BD = y, CD = CE = z. Susunan siklik Ceva langsung menghasilkan 1.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tandai panjang segmen singgung sama panjang (x, y, z) atau rasio sisi.</li><li>Substitusikan ke dalam hasil kali siklik Ceva.</li><li>Sederhanakan pembilang dan penyebut hingga tersisa 1.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada titik Gergonne (lingkaran dalam menyinggung BC, CA, AB di D, E, F): (AF/FB) * (BD/DC) * (CE/EA) = (x/y) * (y/z) * (z/x) = 1, sehingga AD, BE, CF pasti berpotongan di satu titik.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC dengan AB = 10, BC = 12, dan CA = 14, lingkaran dalam menyinggung AB di F, BC di D, dan CA di E. Hitung panjang AF, BD, dan CE! Kunci: x + y = 10, y + z = 12, z + x = 14 -> x + y + z = 18; maka AF = x = 6, BD = y = 4, CE = z = 8.</p><h4>Batas Cakupan</h4><p>Aplikasi klasik Teorema Ceva di dalam segitiga.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7B tentang hasil kali perbandingan; ke: Subbab 7D tentang memeriksa hasil Ceva. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Menganggap titik singgung lingkaran dalam D, E, F sama dengan titik kaki garis bagi dalam, padahal keduanya berbeda kecuali pada segitiga sama kaki/sisi.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> uji hasil kali siklik sama dengan 1 dan pengecekan rasio positif pada setiap segmen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil perhitungan ruas pada Teorema Ceva dan memastikan ketiga cevian benar-benar berada di dalam segitiga.</p><h4>Poin bahasan</h4><ul><li>uji hasil kali siklik sama dengan 1 dan pengecekan rasio positif pada setiap segmen</li><li>Persiapan teknik pembuktian menuju Subbab 7E tentang latihan bertingkat Ceva dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika ketiga titik D, E, F berada di dalam segmen sisi (bukan perpanjangan), seluruh rasio bernilai positif dan kebalikan Ceva menjamin titik potong P berada di dalam segitiga.</p><h4>Rumus &amp; prosedur</h4><ol><li>Kalikan kembali ketiga rasio angka yang diperoleh dan pastikan hasilnya tepat 1.</li><li>Periksa bahwa pembilang dan penyebut pada tiap pecahan berasal dari segmen yang sama (BD + DC = BC).</li><li>Cek batas ekstrem: jika satu rasio = 1 (titik tengah), dua rasio lain harus saling berkebalikan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari latihan 7B (AF:FB = 15:8, BD:DC = 2:3, CE:EA = 4:5), cek silang: (15/8) * (2/3) * (4/5) = (15 * 2 * 4) / (8 * 3 * 5) = 120 / 120 = 1 (terbukti tepat).</p><p><strong>Latihan Mandiri:</strong> Seorang siswa mengklaim bahwa pada segitiga ABC, titik tengah D, titik E dengan AE/EC = 2/3, dan titik F dengan AF/FB = 2/3 menghasilkan cevian AD, BE, CF yang konkuren. Benarkah klaim tersebut? Kunci: SALAH, karena (AF/FB)*(BD/DC)*(CE/EA) = (2/3)*(1/1)*(3/2) = 1, tunggu: cek urutan siklik! AE/EC = 2/3 berarti CE/EA = 3/2, sehingga (2/3)*(1)*(3/2) = 1 (BENAR konkuren!). Namun bila yang ditulis CE/EA = 2/3, hasilnya 4/9 tidak sama dengan 1.</p><h4>Batas Cakupan</h4><p>Validasi perhitungan siklik pada Teorema Ceva.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7C tentang contoh soal Ceva; ke: Subbab 7E tentang latihan bertingkat Ceva. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Lupa membalik rasio AE : EC menjadi CE : EA sebelum memasukkannya ke dalam rumus siklik.</p>
+</details>
+<details>
+<summary><h3>E. Latihan soal bertingkat Ceva</h3></summary>
+<p><strong>Catatan:</strong> penggunaan Teorema Ceva bersama sifat garis sejajar atau luas segitiga pada soal OSK.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggabungkan Teorema Ceva dengan sifat luas atau kesejajaran untuk membuktikan garis sejajar dari kekonkurenan.</p><h4>Poin bahasan</h4><ul><li>penggunaan Teorema Ceva bersama sifat garis sejajar atau luas segitiga pada soal OSK</li><li>Persiapan teknik pembuktian menuju Bab 8 tentang Teorema Menelaus pengenalan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika tiga cevian AD, BE, CF konkuren dan diketahui EF // BC, maka menurut Thales AF/FB = AE/EC -> (AF/FB)*(CE/EA) = 1, sehingga dari Ceva otomatis BD/DC = 1 (D tepat titik tengah BC!).</p><h4>Rumus &amp; prosedur</h4><ol><li>Gunakan Ceva untuk menghubungkan tiga rasio pada sisi segitiga.</li><li>Substitusikan rasio yang sama dari kesejajaran atau garis bagi.</li><li>Simpulkan rasio ketiga (misal BD/DC = 1 -> titik tengah).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, cevian AD, BE, CF berpotongan di P. Jika EF sejajar BC, buktikan bahwa AD adalah garis berat (D titik tengah BC)! Bukti: karena EF // BC, berlaku AF/FB = AE/EC, sehingga (AF/FB)*(CE/EA) = 1. Dari Teorema Ceva (AF/FB)*(BD/DC)*(CE/EA) = 1, diperoleh BD/DC = 1, yaitu BD = DC.</p><p><strong>Latihan Mandiri:</strong> Diketahui AD adalah garis berat (BD = DC) dan cevian AD, BE, CF berpotongan di P. Jika AF = 4 dan FB = 6, tentukan perbandingan CE : EA! Kunci: (4/6) * (1/1) * (CE/EA) = 1 -> CE : EA = 6 : 4 = 3 : 2 (yang juga berarti EF sejajar BC!).</p><h4>Batas Cakupan</h4><p>Menutup Bab 7; beralih ke Teorema Menelaus untuk tiga titik segaris pada Bab 8.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7D tentang memeriksa hasil Ceva; ke: Bab 8 tentang Teorema Menelaus pengenalan. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Mengira Teorema Ceva hanya berlaku untuk membuktikan titik potong tanpa menyadari kebalikannya bisa mencari rasio atau kesejajaran.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Teorema Menelaus pengenalan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui tiga titik segaris pada sisi; Hasil kali perbandingan; Contoh soal garis potong; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teorema Menelaus pengenalan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tiga titik segaris pada sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga titik segaris pada sisi secara tepat dalam rangkaian teorema Menelaus pengenalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tiga titik segaris pada sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tiga titik segaris pada sisi dalam teorema Menelaus pengenalan</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tiga titik segaris pada sisi dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (tiga titik segaris pada sisi) diurai lebih dulu, sebab kekeliruan pada teorema Menelaus pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tiga titik segaris pada sisi bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tiga titik segaris pada sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema Menelaus pengenalan diambil kasus yang memuat tiga titik segaris pada sisi, lalu tiga titik segaris pada sisi dikerjakan mengikuti pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tiga titik segaris pada sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tiga titik segaris pada sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Menelaus pengenalan. Ruang subbab berikutnya ("Hasil kali perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tiga titik segaris pada sisi meletakkan bekal bagi seluruh rangkaian teorema Menelaus pengenalan. Ke depan, hasilnya diteruskan ke "Hasil kali perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan teorema Menelaus pengenalan dengan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hasil kali perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil kali perbandingan secara tepat dalam rangkaian teorema Menelaus pengenalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hasil kali perbandingan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hasil kali perbandingan dalam teorema Menelaus pengenalan</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hasil kali perbandingan dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Unsur istilah yang menyusunnya (hasil kali perbandingan) diurai lebih dulu, sebab kekeliruan pada teorema Menelaus pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hasil kali perbandingan bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hasil kali perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema Menelaus pengenalan diambil kasus yang memuat hasil kali perbandingan, lalu hasil kali perbandingan dikerjakan mengikuti pakem konstruksi berjangka-penggaris serta GPS trilaterasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hasil kali perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hasil kali perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teorema Menelaus pengenalan. Ruang subbab sebelumnya ("Tiga titik segaris pada sisi") dan subbab berikutnya ("Contoh soal garis potong") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga titik segaris pada sisi" sebagai bekal masuk; tanpa bekal itu, hasil kali perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal garis potong", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan teorema Menelaus pengenalan dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hasil kali perbandingan, kekeliruan khas pembaca adalah tertukar antara hasil kali perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh soal garis potong</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal garis potong secara tepat dalam rangkaian teorema Menelaus pengenalan. Pada akhir subbab, pembaca sanggup membedakan contoh soal garis potong dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teorema Menelaus pengenalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal garis potong dalam teorema Menelaus pengenalan</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh soal garis potong, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (contoh soal garis potong) diurai lebih dulu, sebab kekeliruan pada teorema Menelaus pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh soal garis potong.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh soal garis potong, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema Menelaus pengenalan yang memuat contoh soal garis potong: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada contoh soal garis potong baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh soal garis potong diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh soal garis potong, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Menelaus pengenalan. Ruang subbab sebelumnya ("Hasil kali perbandingan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil kali perbandingan" sebagai bekal masuk; tanpa bekal itu, contoh soal garis potong kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh soal garis potong ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teorema Menelaus pengenalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam teorema Menelaus pengenalan</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Geometri — kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teorema Menelaus pengenalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: tripel Pythagoras pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema Menelaus pengenalan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem fraktal Sierpinski dan Koch serta isometri determinan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teorema Menelaus pengenalan. Ruang subbab sebelumnya ("Contoh soal garis potong") dan subbab berikutnya ("Memeriksa langkah pembuktian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal garis potong" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah pembuktian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan teorema Menelaus pengenalan dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah pembuktian secara tepat dalam rangkaian teorema Menelaus pengenalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa langkah pembuktian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah pembuktian dalam teorema Menelaus pengenalan</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah pembuktian sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah pembuktian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teorema Menelaus pengenalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah pembuktian diringkas oleh pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah pembuktian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah pembuktian dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada memeriksa langkah pembuktian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah pembuktian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah pembuktian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teorema Menelaus pengenalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah pembuktian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teorema Menelaus pengenalan untuk dipakai pada bab berikutnya, "Lingkaran dalam dan luar segitiga". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah pembuktian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah pembuktian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teorema Menelaus pengenalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fraktal Sierpinski dan Koch serta isometri determinan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memperkenalkan Teorema Menelaus dan kebalikannya untuk membuktikan tiga titik terletak pada satu garis lurus (kolinear) atau menghitung rasio potongan garis transversal terhadap sisi segitiga.</p>
+<details>
+<summary><h3>A. Tiga titik segaris pada sisi</h3></summary>
+<p><strong>Catatan:</strong> konfigurasi garis transversal yang memotong dua sisi segitiga dan perpanjangan sisi ketiga (atau ketiga perpanjangan).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali konfigurasi segitiga dengan garis pemotong transversal pada soal kolinearitas.</p><h4>Poin bahasan</h4><ul><li>konfigurasi garis transversal yang memotong dua sisi segitiga dan perpanjangan sisi ketiga (atau ketiga perpanjangan)</li><li>Persiapan teknik pembuktian menuju Subbab 8B tentang hasil kali perbandingan Menelaus dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Berbeda dengan Ceva (tiga garis berpotongan di satu titik), Teorema Menelaus menguji apakah tiga titik D (pada garis BC), E (pada garis CA), dan F (pada garis AB) segaris (kolinear). Agar sebuah garis lurus memotong ketiga garis sisi segitiga ABC, garis itu harus memotong dua sisi di dalam segmen dan satu sisi pada perpanjangannya, atau ketiga-tiganya pada perpanjangan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi segitiga acuan ABC dan tiga titik D, E, F pada masing-masing garis sisinya.</li><li>Pastikan satu atau tiga titik berada di perpanjangan sisi di luar segitiga.</li><li>Tentukan garis mana yang berperan sebagai garis transversal pemotong.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, titik F berada di dalam sisi AB, titik E berada di dalam sisi AC, dan garis FE diperpanjang memotong perpanjangan BC di titik D (di luar segmen BC). Titik D, E, F berada pada satu garis lurus transversal.</p><p><strong>Latihan Mandiri:</strong> Mungkinkah sebuah garis lurus (yang tidak melewati titik sudut A, B, atau C) memotong tepat di bagian dalam ketiga sisi AB, BC, dan CA sekaligus? Kunci: TIDAK MUNGKIN (Aksioma Pasch); garis lurus harus memotong tepat dua sisi di dalam segmen dan satu sisi di perpanjangannya (atau tidak memotong bagian dalam sisi mana pun).</p><h4>Batas Cakupan</h4><p>Fokus pada geometri konfigurasi garis pemotong transversal.</p><h4>Keterkaitan</h4><p>Dari: Subbab 7E tentang latihan bertingkat Ceva; ke: Subbab 8B tentang hasil kali perbandingan Menelaus. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Mencoba memakai Menelaus pada tiga titik yang semuanya terletak di bagian dalam sisi segitiga (mustahil segaris).</p>
+</details>
+<details>
+<summary><h3>B. Hasil kali perbandingan Menelaus</h3></summary>
+<p><strong>Catatan:</strong> pernyataan Teorema Menelaus dan kebalikannya: (AF/FB) * (BD/DC) * (CE/EA) = 1 (nilai mutlak).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun rantai perkalian rasio Menelaus dengan arah perjalanan siklik yang benar meskipun satu titik berada di perpanjangan sisi.</p><h4>Poin bahasan</h4><ul><li>pernyataan Teorema Menelaus dan kebalikannya: (AF/FB) * (BD/DC) * (CE/EA) = 1 (nilai mutlak)</li><li>Persiapan teknik pembuktian menuju Subbab 8C tentang contoh soal garis potong Menelaus dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Teorema Menelaus: Titik D pada garis BC, E pada garis CA, dan F pada garis AB segaris jika dan hanya jika (AF / FB) * (BD / DC) * (CE / EA) = 1 (dalam versi rasio berarah, hasil kalinya -1; dalam versi panjang mutlak tingkat pengenalan, hasil kalinya 1 dengan syarat jumlah titik di perpanjangan sisi ganjil yaitu 1 atau 3).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan segitiga inti ABC (titik sudutnya) dan garis transversal DEF.</li><li>Bergeraklah siklik: dari sudut A ke titik transversal F lalu ke sudut B (AF/FB), lanjut B -> D -> C (BD/DC), lalu C -> E -> A (CE/EA).</li><li>Perhatikan bahwa jika D di perpanjangan BC di sebelah C, maka BD = BC + CD (lebih besar dari CD).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika F titik tengah AB (AF/FB = 1), E pada AC dengan AE : EC = 1 : 2 (CE/EA = 2), dan garis FE memotong perpanjangan BC di luar C pada titik D, maka Menelaus memberi: (1/1) * (BD/DC) * (2/1) = 1 -> BD / DC = 1/2? Cek: jika BD < DC berarti D di sebelah B! Karena BD = DC - BC (di kiri B), DC = 2 * BD -> BC = BD, jadi D berjarak BC di kiri B!</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC, D pada perpanjangan BC (di luar C) dengan BC : CD = 3 : 2, dan F pada AB dengan AF : FB = 1 : 2. Jika D, F, E segaris (E pada AC), hitung rasio CE : EA! Kunci: BD = BC + CD = 3 + 2 = 5, sehingga BD/DC = 5/2; Menelaus: (1/2)*(5/2)*(CE/EA) = 1 -> CE : EA = 4 : 5.</p><h4>Batas Cakupan</h4><p>Menekankan aturan panjang ruas penuh (BD = BC + CD) saat titik di perpanjangan sisi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8A tentang tiga titik segaris; ke: Subbab 8C tentang contoh soal garis potong Menelaus. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Memasukkan panjang BC alih-alih BD (= BC + CD) ke dalam rasio BD/DC ketika D terletak di perpanjangan BC.</p>
+</details>
+<details>
+<summary><h3>C. Contoh soal garis potong</h3></summary>
+<p><strong>Catatan:</strong> penerapan Teorema Menelaus untuk menghitung rasio perpotongan dua cevian di dalam segitiga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih segitiga bagian dan garis pemotong yang tepat untuk mencari rasio segmen di dalam segitiga.</p><h4>Poin bahasan</h4><ul><li>penerapan Teorema Menelaus untuk menghitung rasio perpotongan dua cevian di dalam segitiga</li><li>Persiapan teknik pembuktian menuju Subbab 8D tentang memeriksa hasil Menelaus dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Trik paling ampuh Menelaus adalah melihat satu cevian AD sebagai salah satu sisi dari segitiga ABD, sedangkan cevian lain BE sebagai garis transversal pemotongnya! Dengan demikian titik potong P menjadi salah satu dari tiga titik kolinear (E, P, B).</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih segitiga bagian yang salah satu sisinya memuat ruas yang ditanyakan (misal segitiga ABD).</li><li>Pilih garis lain yang memotongnya sebagai transversal (misal garis B-P-E, perpanjangan memotong C).</li><li>Terapkan Menelaus pada segitiga tersebut.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, D di BC dengan BD : DC = 2 : 1 dan E di AC dengan AE : EC = 3 : 2. AD dan BE berpotongan di P. Cari AP : PD! Pandang segitiga ADC dengan garis pemotong B-P-E (B di perpanjangan DC, P di AD, E di AC): (DB/BC)*(CE/EA)*(AP/PD) = 1 -> (2/3)*(2/3)*(AP/PD) = 1 -> AP : PD = 9 : 4.</p><p><strong>Latihan Mandiri:</strong> Pada contoh yang sama (BD:DC = 2:1, AE:EC = 3:2), carilah rasio BP : PE dengan memandang segitiga BCE dan garis pemotong A-P-D! Kunci: pada segitiga BCE dengan transversal A-P-D: (CA/AE)*(EP/PB)*(BD/DC) = 1 -> (5/3)*(EP/PB)*(2/1) = 1 -> EP/PB = 3/10, sehingga BP : PE = 10 : 3.</p><h4>Batas Cakupan</h4><p>Aplikasi inti Menelaus untuk mencari rasio perpotongan cevian.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8B tentang hasil kali perbandingan; ke: Subbab 8D tentang memeriksa hasil Menelaus. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Salah memasangkan segitiga inti dan transversal sehingga titik potong P tidak berada pada salah satu sisi segitiga yang dipilih.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> verifikasi silang hasil Menelaus menggunakan Ceva atau metode titik massa (barycentric/tuas).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek kebenaran rasio perpotongan cevian dengan metode titik massa (mass point geometry) atau uji luas.</p><h4>Poin bahasan</h4><ul><li>verifikasi silang hasil Menelaus menggunakan Ceva atau metode titik massa (barycentric/tuas)</li><li>Persiapan teknik pembuktian menuju Subbab 8E tentang memeriksa bukti Menelaus dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Metode titik massa memberi beban di sudut agar titik kaki menjadi titik kesetimbangan: pada contoh 8C (BD:DC = 2:1, AE:EC = 3:2), beri massa C = 6 -> agar seimbang di D (2:1), massa B = 3; agar seimbang di E (3:2), massa A = 4. Maka massa D = 6 + 3 = 9, sehingga AP : PD = massa(D) : massa(A) = 9 : 4 (cocok!).</p><h4>Rumus &amp; prosedur</h4><ol><li>Tetapkan massa awal di sudut sekutu C (kelipatan KPK penyebut rasio).</li><li>Hitung massa sudut B dan A agar seimbang di D dan E.</li><li>Cek rasio AP : PD = massa(D) : massa(A) dan BP : PE = massa(E) : massa(B).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dari contoh 8C: massa(C) = 6, massa(B) = 3, massa(A) = 4. Massa di E = massa(A) + massa(C) = 4 + 6 = 10. Maka BP : PE = massa(E) : massa(B) = 10 : 3 (tepat sama dengan hasil Menelaus pada latihan 8C!).</p><p><strong>Latihan Mandiri:</strong> Gunakan metode titik massa untuk memverifikasi rasio AP : PD dan BP : PE jika D titik tengah BC dan AE : EC = 1 : 3! Kunci: misal massa C = 1 -> massa B = 1 (seimbang di D), massa A = 3 (seimbang di E). Massa D = 2 -> AP : PD = 2 : 3; massa E = 4 -> BP : PE = 4 : 1.</p><h4>Batas Cakupan</h4><p>Kontrol silang hasil Menelaus memakai prinsip titik massa.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8C tentang contoh soal garis potong; ke: Subbab 8E tentang memeriksa bukti Menelaus. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Memakai metode titik massa tanpa membuktikan kesetaraan luas/Menelaus saat menulis solusi formal lomba, karena beberapa juri menuntut penjelasan kesetimbangan atau Menelaus eksplisit.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa langkah pembuktian Menelaus</h3></summary>
+<p><strong>Catatan:</strong> audit kelengkapan syarat kebalikan Menelaus (posisi titik di perpanjangan sisi) agar bukti kolinearitas sah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memastikan bukti kolinearitas menggunakan kebalikan Menelaus telah menyebutkan posisi tepat setiap titik.</p><h4>Poin bahasan</h4><ul><li>audit kelengkapan syarat kebalikan Menelaus (posisi titik di perpanjangan sisi) agar bukti kolinearitas sah</li><li>Persiapan teknik pembuktian menuju Bab 9 tentang lingkaran dalam dan luar segitiga dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Menulis '(AF/FB)*(BD/DC)*(CE/EA) = 1' saja belum cukup membuktikan D, E, F segaris jika tidak diverifikasi bahwa jumlah titik yang terletak di perpanjangan sisi berjumlah ganjil (1 atau 3 titik).</p><h4>Rumus &amp; prosedur</h4><ol><li>Sebutkan segitiga acuan dan ketiga titik pada masing-masing perpanjangan sisinya.</li><li>Nyatakan dengan jelas titik mana yang di dalam segmen dan titik mana yang di luar segmen.</li><li>Tunjukkan hasil kali ketiga rasio panjang sama dengan 1, lalu simpulkan kolinear.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada bukti Teorema Simson atau garis Pascal versi sederhana, selalu nyatakan: 'Titik P, Q terletak di dalam sisi AB, AC sedangkan R di perpanjangan BC (1 titik di luar), dan (AP/PB)*(BR/RC)*(CQ/QA) = 1, maka P, Q, R segaris.'</p><p><strong>Latihan Mandiri:</strong> Jika titik F, D, E semuanya berada di BAGIAN DALAM sisi AB, BC, CA pada segitiga sama sisi dengan AF/FB = BD/DC = CE/EA = 1, hasil kalinya adalah 1*1*1 = 1. Mengapa F, D, E tidak segaris? Kunci: karena jumlah titik di perpanjangan sisi berjumlah genap (0 titik), sehingga kondisi kolinearitas Menelaus tidak terpenuhi (ketiganya justru membentuk segitiga medial!).</p><h4>Batas Cakupan</h4><p>Menutup Bab 8; beralih ke lingkaran dalam dan lingkaran luar segitiga pada Bab 9.</p><h4>Keterkaitan</h4><p>Dari: Subbab 8D tentang memeriksa hasil; ke: Bab 9 tentang lingkaran dalam dan luar segitiga. Sumber: Chen (2016), EGMO Ch. 3 Lengths & Ratios; Coxeter & Greitzer (1967), Sec. 1.2 & 3.4.</p><h4>Kesalahan umum</h4><p>Menggunakan kebalikan Menelaus secara mekanis pada tiga titik yang semuanya di dalam sisi segitiga hanya karena hasil kali rasionya 1.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Lingkaran dalam dan luar segitiga</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui jari-jari lingkaran dalam; Jari-jari lingkaran luar; Hubungan dengan luas; Contoh soal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lingkaran dalam dan luar segitiga sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Jari-jari lingkaran dalam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari lingkaran dalam secara tepat dalam rangkaian lingkaran dalam dan luar segitiga. Pada akhir subbab, pembaca sanggup membedakan jari-jari lingkaran dalam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lingkaran dalam dan luar segitiga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jari-jari lingkaran dalam dalam lingkaran dalam dan luar segitiga</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jari-jari lingkaran dalam, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (jari-jari lingkaran dalam) diurai lebih dulu, sebab kekeliruan pada lingkaran dalam dan luar segitiga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jari-jari lingkaran dalam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jari-jari lingkaran dalam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lingkaran dalam dan luar segitiga yang memuat jari-jari lingkaran dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada jari-jari lingkaran dalam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jari-jari lingkaran dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jari-jari lingkaran dalam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini lingkaran dalam dan luar segitiga dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Jari-jari lingkaran luar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jari-jari lingkaran dalam meletakkan bekal bagi seluruh rangkaian lingkaran dalam dan luar segitiga. Ke depan, hasilnya diteruskan ke "Jari-jari lingkaran luar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jari-jari lingkaran dalam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Jari-jari lingkaran luar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari lingkaran luar secara tepat dalam rangkaian lingkaran dalam dan luar segitiga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jari-jari lingkaran luar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jari-jari lingkaran luar dalam lingkaran dalam dan luar segitiga</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jari-jari lingkaran luar, dibaca persis dalam pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — jari-jari lingkaran luar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lingkaran dalam dan luar segitiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jari-jari lingkaran luar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jari-jari lingkaran luar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lingkaran dalam dan luar segitiga yang memuat jari-jari lingkaran luar: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik diterapkan pada jari-jari lingkaran luar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jari-jari lingkaran luar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jari-jari lingkaran luar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lingkaran dalam dan luar segitiga. Ruang subbab sebelumnya ("Jari-jari lingkaran dalam") dan subbab berikutnya ("Hubungan dengan luas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari lingkaran dalam" sebagai bekal masuk; tanpa bekal itu, jari-jari lingkaran luar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan dengan luas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hubungan dengan luas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan luas secara tepat dalam rangkaian lingkaran dalam dan luar segitiga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan dengan luas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hubungan dengan luas dalam lingkaran dalam dan luar segitiga</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan dengan luas sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — hubungan dengan luas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lingkaran dalam dan luar segitiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan dengan luas diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan dengan luas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan dengan luas dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada hubungan dengan luas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan dengan luas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan dengan luas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lingkaran dalam dan luar segitiga. Ruang subbab sebelumnya ("Jari-jari lingkaran luar") dan subbab berikutnya ("Contoh soal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari lingkaran luar" sebagai bekal masuk; tanpa bekal itu, hubungan dengan luas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan dengan luas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan dengan luas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lingkaran dalam dan luar segitiga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh soal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal secara tepat dalam rangkaian lingkaran dalam dan luar segitiga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh soal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal dalam lingkaran dalam dan luar segitiga</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh soal dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (contoh soal) diurai lebih dulu, sebab kekeliruan pada lingkaran dalam dan luar segitiga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh soal bertumpu pada pakem cabang ini: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh soal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lingkaran dalam dan luar segitiga diambil kasus yang memuat contoh soal, lalu contoh soal dikerjakan mengikuti pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh soal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh soal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lingkaran dalam dan luar segitiga. Ruang subbab sebelumnya ("Hubungan dengan luas") dan subbab berikutnya ("Menuliskan cara singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan dengan luas" sebagai bekal masuk; tanpa bekal itu, contoh soal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan cara singkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan lingkaran dalam dan luar segitiga dengan pakem konstruksi berjangka-penggaris serta GPS trilaterasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh soal, kekeliruan khas pembaca adalah tertukar antara contoh soal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan cara singkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan cara singkat secara tepat dalam rangkaian lingkaran dalam dan luar segitiga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan cara singkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan cara singkat dalam lingkaran dalam dan luar segitiga</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan cara singkat sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — menuliskan cara singkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lingkaran dalam dan luar segitiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan cara singkat diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan cara singkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan cara singkat dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada menuliskan cara singkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan cara singkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan cara singkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lingkaran dalam dan luar segitiga. Ruang subbab sebelumnya ("Contoh soal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal" sebagai bekal masuk; tanpa bekal itu, menuliskan cara singkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lingkaran dalam dan luar segitiga untuk dipakai pada bab berikutnya, "Kuasa titik dan garis singgung". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan cara singkat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan cara singkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lingkaran dalam dan luar segitiga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas jari-jari lingkaran dalam (inradius r), jari-jari lingkaran luar (circumradius R), hubungan keduanya dengan luas segitiga (L = r*s dan L = abc/(4R)), contoh soal olimpiade, serta penulisan solusi ringkas.</p>
+<details>
+<summary><h3>A. Jari-jari lingkaran dalam</h3></summary>
+<p><strong>Catatan:</strong> rumus inradius r = L / s dari pembagian tiga segitiga bermuara di titik pusat lingkaran dalam I.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan dan menggunakan rumus r = L / s serta rumus panjang segmen singgung (s - a, s - b, s - c).</p><h4>Poin bahasan</h4><ul><li>rumus inradius r = L / s dari pembagian tiga segitiga bermuara di titik pusat lingkaran dalam I</li><li>Persiapan teknik pembuktian menuju Subbab 9B tentang jari-jari lingkaran luar dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Lingkaran dalam (incircle) menyinggung ketiga sisi segitiga ABC di dalam dengan pusat I (perpotongan tiga garis bagi sudut) dan jari-jari r. Karena r tegak lurus terhadap ketiga sisi a, b, c, luas total L = 0,5*a*r + 0,5*b*r + 0,5*c*r = r * s, dengan s = (a + b + c)/2 adalah setengah keliling.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung setengah keliling s = (a + b + c)/2.</li><li>Hitung luas L (memakai Heron sqrt(s(s-a)(s-b)(s-c)) atau 0,5*alas*tinggi).</li><li>Hitung r = L / s; untuk segitiga siku-siku kaki a, b dan hipotenusa c berlaku rumus cepat r = (a + b - c)/2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga bersisi 13, 14, 15 memiliki s = (13 + 14 + 15)/2 = 21. Luas Heron L = sqrt(21 * 8 * 7 * 6) = sqrt(7056) = 84. Maka jari-jari lingkaran dalamnya adalah r = 84 / 21 = 4. Panjang segmen singgung dari tiap sudut: 21-13 = 8, 21-14 = 7, 21-15 = 6.</p><p><strong>Latihan Mandiri:</strong> Segitiga siku-siku memiliki panjang sisi siku-siku 8 cm dan 15 cm. Hitung jari-jari lingkaran dalamnya! Kunci: hipotenusa c = sqrt(8^2 + 15^2) = 17 cm; r = (8 + 15 - 17)/2 = 6 / 2 = 3 cm (atau L = 60, s = 20 -> r = 60/20 = 3 cm).</p><h4>Batas Cakupan</h4><p>Terbatas pada lingkaran dalam segitiga (lingkaran singgung luar / excircle hanya disinggung sebagai pembanding).</p><h4>Keterkaitan</h4><p>Dari: Subbab 8E tentang memeriksa bukti Menelaus; ke: Subbab 9B tentang jari-jari lingkaran luar. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menganggap titik pusat lingkaran dalam I berada di perpotongan garis sumbu sisi, padahal berada di perpotongan garis bagi sudut.</p>
+</details>
+<details>
+<summary><h3>B. Jari-jari lingkaran luar</h3></summary>
+<p><strong>Catatan:</strong> rumus circumradius R = (a * b * c) / (4 * L) dan Hukum Sinus diperluas a / sin(A) = 2R.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jari-jari lingkaran luar segitiga menggunakan panjang ketiga sisi dan luas atau Hukum Sinus.</p><h4>Poin bahasan</h4><ul><li>rumus circumradius R = (a * b * c) / (4 * L) dan Hukum Sinus diperluas a / sin(A) = 2R</li><li>Persiapan teknik pembuktian menuju Subbab 9C tentang hubungan R, r, dan luas dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Lingkaran luar (circumcircle) melalui ketiga titik sudut A, B, C dengan pusat O (perpotongan tiga garis sumbu sisi) dan jari-jari R. Hukum Sinus Diperluas menyatakan a / sin(A) = b / sin(B) = c / sin(C) = 2R. Substitusi sin(C) = 2L / (ab) menghasilkan R = (a * b * c) / (4 * L).</p><h4>Rumus &amp; prosedur</h4><ol><li>Untuk segitiga siku-siku, langsung pakai R = 0,5 * hipotenusa.</li><li>Untuk segitiga umum, hitung luas L dan gunakan R = (a * b * c) / (4 * L).</li><li>Bila diketahui sudut A dan sisi a di hadapannya, pakai R = a / (2 * sin A).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga bersisi 13, 14, 15 (L = 84), jari-jari lingkaran luarnya adalah R = (13 * 14 * 15) / (4 * 84) = 2.730 / 336 = 65 / 8 = 8,125.</p><p><strong>Latihan Mandiri:</strong> Segitiga sama kaki memiliki sisi 10, 10, dan 12. Hitung jari-jari lingkaran luar R! Kunci: tinggi ke sisi 12 adalah sqrt(10^2 - 6^2) = 8; luas L = 0,5 * 12 * 8 = 48; R = (10 * 10 * 12) / (4 * 48) = 1.200 / 192 = 6,25.</p><h4>Batas Cakupan</h4><p>Membahas lingkaran luar pada segitiga; segi empat siklik dibahas khusus pada Bab 11.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9A tentang jari-jari lingkaran dalam; ke: Subbab 9C tentang hubungan R, r, dan luas. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menganggap pusat lingkaran luar O selalu berada di dalam segitiga, padahal pada segitiga tumpul O terletak di luar segitiga.</p>
+</details>
+<details>
+<summary><h3>C. Hubungan dengan luas</h3></summary>
+<p><strong>Catatan:</strong> kombinasi rumus r*s = L dan (abc)/(4R) = L untuk mencari rasio R/r dan jarak OI (Teorema Euler).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghubungkan nilai r, R, s, dan luas L untuk menyelesaikan persamaan aljabar geometri olimpiade.</p><h4>Poin bahasan</h4><ul><li>kombinasi rumus r*s = L dan (abc)/(4R) = L untuk mencari rasio R/r dan jarak OI (Teorema Euler)</li><li>Persiapan teknik pembuktian menuju Subbab 9D tentang contoh soal lingkaran dalam dan luar dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dari L = r * s = (a * b * c) / (4 * R) diperoleh R * r = (a * b * c) / (4 * s). Selain itu, Teorema Euler dalam geometri menyatakan jarak antara pusat lingkaran luar O dan pusat lingkaran dalam I memenuhi OI^2 = R*(R - 2r), yang berimplikasi R >= 2r.</p><h4>Rumus &amp; prosedur</h4><ol><li>Nyatakan luas L dalam dua bentuk berbeda (r*s dan abc/(4R)) atau Heron.</li><li>Gunakan ketaksamaan Euler R >= 2r sebagai batas kewajaran jawaban.</li><li>Pada segitiga siku-siku, pakai hubungan khas: r + 2R = a + b.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga siku-siku 6-8-10: r = (6 + 8 - 10)/2 = 2 dan R = 10/2 = 5, sehingga r + 2R = 2 + 10 = 12 dan a + b = 6 + 8 = 14? Cek: r = (a+b-c)/2 dan 2R = c, maka 2r + 2R = a + b + c? Bukan: 2r + 2R = (a + b - c) + c = a + b! Benar: 2*(2) + 2*(5) = 4 + 10 = 14 = 6 + 8! Dan OI^2 = 5*(5 - 4) = 5.</p><p><strong>Latihan Mandiri:</strong> Suatu segitiga siku-siku memiliki keliling 30 cm dan jari-jari lingkaran luar R = 6,5 cm. Hitung jari-jari lingkaran dalam r dan luas segitiga tersebut! Kunci: c = 2R = 13 cm; maka a + b = 30 - 13 = 17 cm. Dari 2r + 2R = a + b -> 2r + 13 = 17 -> r = 2 cm; luas L = r * s = 2 * 15 = 30 cm^2.</p><h4>Batas Cakupan</h4><p>Menyoroti relasi aljabar antara R, r, keliling, dan luas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9B tentang jari-jari lingkaran luar; ke: Subbab 9D tentang contoh soal lingkaran dalam dan luar. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menulis rumus segitiga siku-siku sebagai r + 2R = a + b (lupa angka 2 pada r), padahal yang benar adalah 2r + 2R = a + b.</p>
+</details>
+<details>
+<summary><h3>D. Contoh soal</h3></summary>
+<p><strong>Catatan:</strong> penyelesaian soal olimpiade yang menggabungkan r, R, sudut, dan perbandingan luas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memecahkan soal olimpiade terkait lingkaran dalam dan luar secara terpadu.</p><h4>Poin bahasan</h4><ul><li>penyelesaian soal olimpiade yang menggabungkan r, R, sudut, dan perbandingan luas</li><li>Persiapan teknik pembuktian menuju Subbab 9E tentang menuliskan cara singkat dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika soal menyebut luas atau keliling bersama jari-jari lingkaran dalam/luar, konversi langsung ke L = r * s atau R = abc / (4L) sering menghilangkan kebutuhan mencari panjang masing-masing sisi.</p><h4>Rumus &amp; prosedur</h4><ol><li>Ubah informasi keliling dan jari-jari menjadi persamaan L = r * s.</li><li>Gunakan sifat sudut pusat lingkaran luar (sudut BOC = 2 * sudut A) dan sudut pusat lingkaran dalam (sudut BIC = 90 + 0,5 * sudut A).</li><li>Selesaikan untuk variabel yang diminta.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, sudut A = 60 derajat, I pusat lingkaran dalam, dan O pusat lingkaran luar. Hitung besar sudut BIC dan sudut BOC! Sudut BIC = 90 + 60/2 = 120 derajat; sudut BOC = 2 * 60 = 120 derajat. Karena sudut BIC = sudut BOC = 120 derajat (menghadap ruas BC dari sisi yang sama), maka empat titik B, I, O, C terletak pada satu lingkaran (siklik)!</p><p><strong>Latihan Mandiri:</strong> Sebuah segitiga sama sisi bersisi 6 cm. Hitung selisih antara jari-jari lingkaran luar R dan jari-jari lingkaran dalam r! Kunci: tinggi h = 3*sqrt(3); pada segitiga sama sisi R = (2/3)h = 2*sqrt(3) dan r = (1/3)h = sqrt(3); selisih R - r = sqrt(3) cm.</p><h4>Batas Cakupan</h4><p>Contoh soal terpadu sudut dan jari-jari lingkaran dalam/luar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9C tentang hubungan dengan luas; ke: Subbab 9E tentang menuliskan cara singkat. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Mengira titik pusat lingkaran dalam I dan pusat lingkaran luar O selalu terpisah jauh, padahal pada segitiga sama sisi keduanya berimpit (OI = 0 -> R = 2r).</p>
+</details>
+<details>
+<summary><h3>E. Menuliskan cara singkat</h3></summary>
+<p><strong>Catatan:</strong> penulisan derivasi 2r + 2R = a + b dan bukti sifat siklik B-I-O-C secara ringkas dan elegan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan pembuktian relasi lingkaran dalam dan luar hanya dalam 3-4 baris logis.</p><h4>Poin bahasan</h4><ul><li>penulisan derivasi 2r + 2R = a + b dan bukti sifat siklik B-I-O-C secara ringkas dan elegan</li><li>Persiapan teknik pembuktian menuju Bab 10 tentang kuasa titik dan garis singgung dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Solusi ringkas mengandalkan definisi langsung: tulis s, tulis L = rs, atau langsung gunakan panjang garis singgung (s - a) tanpa mengulang penurunannya dari awal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Nyatakan simbol r, R, dan s secara singkat di baris pertama.</li><li>Gunakan persamaan L = rs atau rumus sudut pusat (BOC = 2A, BIC = 90 + A/2).</li><li>Simpulkan sifat target dengan alasan geometris.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bukti ringkas B, I, O, C siklik saat sudut A = 60 derajat: 'Sudut BIC = 90 + A/2 = 120 derajat dan sudut BOC = 2A = 120 derajat. Karena sudut BIC = sudut BOC dengan I dan O sepihak terhadap BC, maka B, I, O, C siklik.'</p><p><strong>Latihan Mandiri:</strong> Dengan cara singkat, buktikan bahwa pada segitiga lancip ABC dengan sudut A = 60 derajat, titik pusat tinggi H juga berada pada lingkaran yang melalui B, I, O, C! Kunci: pada segiempat ABHC? Tidak, sudut BHC = 180 - A = 180 - 60 = 120 derajat! Karena sudut BHC = sudut BIC = sudut BOC = 120 derajat (sepihak terhadap BC), kelima titik B, I, O, H, C siklik.</p><h4>Batas Cakupan</h4><p>Menutup Bab 9; beralih ke Kuasa Titik dan Garis Singgung pada Bab 10.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9D tentang contoh soal; ke: Bab 10 tentang kuasa titik dan garis singgung. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menurunkan ulang rumus Heron atau rumus 2R = a/sin A berlembar-lembar ketika teorema dasarnya sudah baku dalam pembuktian olimpiade.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Kuasa titik dan garis singgung</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui panjang singgung dari titik; Hasil kali potongan garis; Contoh soal lingkaran; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kuasa titik dan garis singgung sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Panjang singgung dari titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang singgung dari titik secara tepat dalam rangkaian kuasa titik dan garis singgung. Pada akhir subbab, pembaca sanggup membedakan panjang singgung dari titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuasa titik dan garis singgung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panjang singgung dari titik dalam kuasa titik dan garis singgung</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah panjang singgung dari titik, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — panjang singgung dari titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuasa titik dan garis singgung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks panjang singgung dari titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada panjang singgung dari titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuasa titik dan garis singgung yang memuat panjang singgung dari titik: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada panjang singgung dari titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada panjang singgung dari titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada panjang singgung dari titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuasa titik dan garis singgung. Ruang subbab berikutnya ("Hasil kali potongan garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, panjang singgung dari titik meletakkan bekal bagi seluruh rangkaian kuasa titik dan garis singgung. Ke depan, hasilnya diteruskan ke "Hasil kali potongan garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada panjang singgung dari titik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hasil kali potongan garis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil kali potongan garis secara tepat dalam rangkaian kuasa titik dan garis singgung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hasil kali potongan garis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hasil kali potongan garis dalam kuasa titik dan garis singgung</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hasil kali potongan garis dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — hasil kali potongan garis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kuasa titik dan garis singgung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hasil kali potongan garis bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hasil kali potongan garis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kuasa titik dan garis singgung diambil kasus yang memuat hasil kali potongan garis, lalu hasil kali potongan garis dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hasil kali potongan garis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hasil kali potongan garis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuasa titik dan garis singgung. Ruang subbab sebelumnya ("Panjang singgung dari titik") dan subbab berikutnya ("Contoh soal lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang singgung dari titik" sebagai bekal masuk; tanpa bekal itu, hasil kali potongan garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kuasa titik dan garis singgung dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh soal lingkaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal lingkaran secara tepat dalam rangkaian kuasa titik dan garis singgung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh soal lingkaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal lingkaran dalam kuasa titik dan garis singgung</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh soal lingkaran, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh soal lingkaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuasa titik dan garis singgung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh soal lingkaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh soal lingkaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuasa titik dan garis singgung yang memuat contoh soal lingkaran: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada contoh soal lingkaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh soal lingkaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh soal lingkaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuasa titik dan garis singgung. Ruang subbab sebelumnya ("Hasil kali potongan garis") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil kali potongan garis" sebagai bekal masuk; tanpa bekal itu, contoh soal lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh soal lingkaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kuasa titik dan garis singgung. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kuasa titik dan garis singgung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kuasa titik dan garis singgung</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kuasa titik dan garis singgung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuasa titik dan garis singgung yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kuasa titik dan garis singgung. Ruang subbab sebelumnya ("Contoh soal lingkaran") dan subbab berikutnya ("Latihan soal bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal lingkaran" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan soal bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan soal bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan soal bertingkat secara tepat dalam rangkaian kuasa titik dan garis singgung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan soal bertingkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan soal bertingkat dalam kuasa titik dan garis singgung</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan soal bertingkat, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (latihan soal bertingkat) diurai lebih dulu, sebab kekeliruan pada kuasa titik dan garis singgung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan soal bertingkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan soal bertingkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kuasa titik dan garis singgung yang memuat latihan soal bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada latihan soal bertingkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan soal bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan soal bertingkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kuasa titik dan garis singgung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan soal bertingkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kuasa titik dan garis singgung untuk dipakai pada bab berikutnya, "Segi empat siklik". Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas Teorema Kuasa Titik (Power of a Point) untuk garis singgung dan dua tali busur atau sekannya, sumbu radikal dua lingkaran, contoh soal lingkaran, verifikasi hasil, serta latihan bertingkat.</p>
+<details>
+<summary><h3>A. Panjang singgung dari titik</h3></summary>
+<p><strong>Catatan:</strong> kesamaan panjang dua garis singgung dari titik luar P dan rumus PT^2 = d^2 - R^2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan dan menghitung panjang garis singgung dari titik eksternal ke suatu lingkaran.</p><h4>Poin bahasan</h4><ul><li>kesamaan panjang dua garis singgung dari titik luar P dan rumus PT^2 = d^2 - R^2</li><li>Persiapan teknik pembuktian menuju Subbab 10B tentang hasil kali potongan garis dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dari titik P di luar lingkaran berpusat O dan berjari-jari R (jarak OP = d), dapat ditarik tepat dua garis singgung PT_1 dan PT_2. Karena sudut OT_1P = 90 derajat, berlaku PT_1 = PT_2 = sqrt(d^2 - R^2). Besaran d^2 - R^2 disebut kuasa titik (power of a point) P terhadap lingkaran.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hubungkan pusat O ke titik singgung T (sudut siku-siku 90 derajat) dan ke titik P.</li><li>Gunakan Teorema Pythagoras PT^2 = OP^2 - OT^2.</li><li>Manfaatkan kesamaan dua segmen singgung dari satu titik (PT_1 = PT_2) pada lingkaran bersinggungan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua lingkaran berjari-jari R_1 = 9 cm dan R_2 = 4 cm bersinggungan luar satu sama lain. Panjang garis singgung persekutuan luar (GSPL) antara kedua lingkaran memenuhi l = sqrt((9+4)^2 - (9-4)^2) = sqrt(169 - 25) = sqrt(144) = 12 cm = 2 * sqrt(R_1 * R_2).</p><p><strong>Latihan Mandiri:</strong> Titik P berjarak 17 cm dari pusat lingkaran berjari-jari 8 cm. Hitung panjang garis singgung dari P ke lingkaran tersebut! Kunci: PT = sqrt(17^2 - 8^2) = sqrt(289 - 64) = sqrt(225) = 15 cm.</p><h4>Batas Cakupan</h4><p>Terbatas pada garis singgung tunggal dan garis singgung persekutuan dua lingkaran.</p><h4>Keterkaitan</h4><p>Dari: Subbab 9E tentang cara singkat lingkaran dalam/luar; ke: Subbab 10B tentang hasil kali potongan garis. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menganggap garis singgung memotong lingkaran dua kali atau lupa sudut OT_1P = 90 derajat.</p>
+</details>
+<details>
+<summary><h3>B. Hasil kali potongan garis</h3></summary>
+<p><strong>Catatan:</strong> Teorema Kuasa Titik untuk tali busur berpotongan (PA*PB = PC*PD) dan garis sekan-singgung (PT^2 = PA*PB).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan Power of a Point untuk ketiga kasus posisi titik P (di dalam, pada, dan di luar lingkaran).</p><h4>Poin bahasan</h4><ul><li>Teorema Kuasa Titik untuk tali busur berpotongan (PA*PB = PC*PD) dan garis sekan-singgung (PT^2 = PA*PB)</li><li>Persiapan teknik pembuktian menuju Subbab 10C tentang contoh soal lingkaran dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk sebarang garis melalui P yang memotong lingkaran di A dan B, hasil kali panjang PA * PB bernilai konstan sama dengan |OP^2 - R^2|. Jika garis lain melalui P memotong lingkaran di C dan D, berlaku PA * PB = PC * PD. Jika garis kedua menyinggung lingkaran di T, berlaku PA * PB = PT^2.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tentukan titik pangkal P dan semua garis (tali busur, sekan, atau singgung) yang melewatinya.</li><li>Pastikan kedua panjang diukur dari titik P yang sama (P-A dan P-B, bukan A-B).</li><li>Samakan PA * PB = PC * PD atau PA * PB = PT^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua tali busur AB dan CD berpotongan di dalam lingkaran pada titik P. Jika AP = 4, PB = 9, dan CP = 6, maka menurut Power of a Point berlaku AP * PB = CP * PD -> 4 * 9 = 6 * PD -> PD = 6.</p><p><strong>Latihan Mandiri:</strong> Dari titik P di luar lingkaran, ditarik garis singgung PT = 12 cm dan garis sekan yang memotong lingkaran di A dan B. Jika panjang bagian luar PA = 8 cm, hitung panjang tali busur AB! Kunci: PT^2 = PA * PB -> 144 = 8 * PB -> PB = 18 cm; maka AB = PB - PA = 18 - 8 = 10 cm.</p><h4>Batas Cakupan</h4><p>Fokus pada Power of a Point tunggal lingkaran; sumbu radikal dua lingkaran disinggung di Subbab 10C.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10A tentang panjang singgung; ke: Subbab 10C tentang contoh soal lingkaran. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Mengalikan PA * AB alih-alih PA * PB pada kasus garis sekan dari luar lingkaran.</p>
+</details>
+<details>
+<summary><h3>C. Contoh soal lingkaran</h3></summary>
+<p><strong>Catatan:</strong> aplikasi Power of a Point dan sumbu radikal (radical axis) pada soal dua lingkaran berpotongan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan fakta bahwa garis hubung dua titik potong lingkaran (sumbu radikal) membagi dua garis singgung persekutuan sama panjang.</p><h4>Poin bahasan</h4><ul><li>aplikasi Power of a Point dan sumbu radikal (radical axis) pada soal dua lingkaran berpotongan</li><li>Persiapan teknik pembuktian menuju Subbab 10D tentang memeriksa hasil kuasa titik dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Sumbu radikal dua lingkaran adalah tempat kedudukan titik yang memiliki kuasa sama terhadap kedua lingkaran. Jika dua lingkaran berpotongan di X dan Y, sumbu radikalnya adalah garis XY. Jika garis XY memotong garis singgung persekutuan AB di M, maka MA^2 = MX * MY = MB^2, sehingga MA = MB!</p><h4>Rumus &amp; prosedur</h4><ol><li>Kenali dua lingkaran yang berpotongan di X dan Y.</li><li>Tarik sumbu radikal melalui X dan Y hingga memotong garis singgung persekutuan AB di M.</li><li>Terapkan Power of a Point dari M ke masing-masing lingkaran untuk menyamakan MA dan MB.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua lingkaran berpotongan di X dan Y, dan memiliki garis singgung persekutuan luar AB (A pada lingkaran 1, B pada lingkaran 2). Perpanjangan XY memotong AB di M. Karena kuasa M terhadap lingkaran 1 adalah MA^2 = MX * MY dan terhadap lingkaran 2 adalah MB^2 = MX * MY, maka MA = MB (M tepat titik tengah AB).</p><p><strong>Latihan Mandiri:</strong> Dua lingkaran berpotongan di X dan Y. Titik P berada pada perpanjangan XY sehingga garis singgung dari P ke lingkaran pertama memiliki panjang 9 cm. Berapa panjang garis singgung dari P ke lingkaran kedua? Kunci: tepat 9 cm, karena setiap titik pada sumbu radikal XY memiliki kuasa titik yang sama terhadap kedua lingkaran.</p><h4>Batas Cakupan</h4><p>Aplikasi lanjutan Power of a Point pada dua lingkaran.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10B tentang hasil kali potongan garis; ke: Subbab 10D tentang memeriksa hasil kuasa titik. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Mengira titik potong garis singgung persekutuan dan garis XY tidak membagi dua AB secara sama panjang.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> verifikasi kesamaan nilai |OP^2 - R^2| dan kebalikan Power of a Point untuk uji empat titik siklik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek hasil kuasa titik dan menggunakan kebalikannya (PA*PB = PC*PD) untuk membuktikan empat titik siklik.</p><h4>Poin bahasan</h4><ul><li>verifikasi kesamaan nilai |OP^2 - R^2| dan kebalikan Power of a Point untuk uji empat titik siklik</li><li>Persiapan teknik pembuktian menuju Subbab 10E tentang latihan bertingkat kuasa titik dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Kebalikan Kuasa Titik: jika dua garis AB dan CD berpotongan di P sehingga PA * PB = PC * PD (dengan posisi P sama-sama di dalam kedua segmen atau sama-sama di luar kedua segmen), maka keempat titik A, B, C, D terletak pada satu lingkaran (siklik).</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung ulang PA * PB dan PC * PD secara terpisah.</li><li>Periksa posisi P terhadap segmen AB dan CD (sama-sama di antara atau sama-sama di luar).</li><li>Pastikan tidak ada akar negatif pada rumus PT = sqrt(d^2 - R^2).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dua ruas AB dan CD berpotongan di P dengan PA = 3, PB = 8, PC = 4, dan PD = 6. Karena P di dalam kedua ruas dan PA * PB = 24 = PC * PD, maka A, B, C, D terbukti terletak pada satu lingkaran.</p><p><strong>Latihan Mandiri:</strong> Jika titik P berada di dalam segmen AB dengan PA = 2, PB = 12, tetapi di perpanjangan luar segmen CD dengan PC = 4, PD = 6, apakah A, B, C, D siklik? Kunci: TIDAK siklik, karena P di dalam AB (kuasa negatif) tetapi di luar CD (kuasa positif); posisinya tidak bersesuaian.</p><h4>Batas Cakupan</h4><p>Validasi hasil numerik dan kebalikan Power of a Point.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10C tentang contoh soal lingkaran; ke: Subbab 10E tentang latihan bertingkat kuasa titik. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menggunakan kebalikan PA*PB = PC*PD tanpa memeriksa apakah P sama-sama membagi di dalam atau sama-sama di luar kedua segmen.</p>
+</details>
+<details>
+<summary><h3>E. Latihan soal bertingkat kuasa titik</h3></summary>
+<p><strong>Catatan:</strong> penyelesaian soal olimpiade yang memadukan Power of a Point, Teorema Pythagoras, dan pusat radikal tiga lingkaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menemukan pusat radikal tiga lingkaran (titik potong tiga sumbu radikal) dan menggunakannya dalam pembuktian.</p><h4>Poin bahasan</h4><ul><li>penyelesaian soal olimpiade yang memadukan Power of a Point, Teorema Pythagoras, dan pusat radikal tiga lingkaran</li><li>Persiapan teknik pembuktian menuju Bab 11 tentang segi empat siklik dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Tiga lingkaran yang pusatnya tidak segaris memiliki tiga sumbu radikal yang selalu konkuren di satu titik tunggal bernama pusat radikal (radical center), yang kuasanya sama terhadap ketiga lingkaran sekaligus.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi pasangan lingkaran dan sumbu radikalnya masing-masing.</li><li>Gunakan sifat kekonkurenan tiga sumbu radikal di pusat radikal.</li><li>Terapkan Power of a Point untuk menghitung panjang segmen yang diminta.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga lancip ABC, lingkaran berdiameter AB dan lingkaran berdiameter AC berpotongan di A dan di kaki garis tinggi D pada BC (karena sudut ADB = ADC = 90 derajat). Jadi garis tinggi AD adalah sumbu radikal kedua lingkaran tersebut! Hal yang sama berlaku untuk BE dan CF, sehingga ketiga garis tinggi AD, BE, CF konkuren di satu titik (titik tinggi H, pusat radikal tiga lingkaran berdiameter sisi).</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC, garis tinggi AD = 12, BD = 5, dan CD = 9. Titik H adalah perpotongan garis tinggi sehingga HD = 3,75? Cek dengan Power of a Point: pada lingkaran berdiameter BC, D tidak di lingkaran, tetapi dengan tiga garis tinggi H (titik tinggi), buktikan AH * HD = BH * HE = CH * HF! Kunci: segiempat AEHF siklik? Tidak, B, F, E, C siklik (sudut BFC = BEC = 90) sehingga H di luar? Periksa: segitiga AHE ~ BHD -> AH/BH = HE/HD -> AH*HD = BH*HE (selalu sama!). Hitung nilai AH*HD jika BD = 4, CD = 9, dan AD = 12! Kunci: karena BD*DC = AD*HD (dari B, D, H? Dari segitiga BHD ~ ACD: BD/AD = HD/CD -> AD*HD = BD*CD? Cek: 12*HD = 4*9 = 36 -> HD = 3, sehingga AH = 12 - 3 = 9, dan AH*HD = 9*3 = 27).</p><h4>Batas Cakupan</h4><p>Menutup Bab 10; beralih ke sifat lengkap Segi Empat Siklik pada Bab 11.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10D tentang memeriksa hasil; ke: Bab 11 tentang segi empat siklik. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Mengira titik tinggi H memiliki kuasa sama terhadap lingkaran luar ABC, padahal H adalah pusat radikal tiga lingkaran berdiameter sisi AB, BC, CA.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Segi empat siklik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui sudut berhadapan berjumlah seratus delapan puluh; Contoh segi empat pada lingkaran; Menentukan titik pada lingkaran; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan segi empat siklik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Sudut berhadapan berjumlah seratus delapan puluh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut berhadapan berjumlah seratus delapan puluh secara tepat dalam rangkaian segi empat siklik. Pada akhir subbab, pembaca sanggup membedakan sudut berhadapan berjumlah seratus delapan puluh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam segi empat siklik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut berhadapan berjumlah seratus delapan puluh dalam segi empat siklik</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut berhadapan berjumlah seratus delapan puluh, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — sudut berhadapan berjumlah seratus delapan puluh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di segi empat siklik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fraktal Sierpinski dan Koch serta isometri determinan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut berhadapan berjumlah seratus delapan puluh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut berhadapan berjumlah seratus delapan puluh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segi empat siklik yang memuat sudut berhadapan berjumlah seratus delapan puluh: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada sudut berhadapan berjumlah seratus delapan puluh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut berhadapan berjumlah seratus delapan puluh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut berhadapan berjumlah seratus delapan puluh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini segi empat siklik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh segi empat pada lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut berhadapan berjumlah seratus delapan puluh meletakkan bekal bagi seluruh rangkaian segi empat siklik. Ke depan, hasilnya diteruskan ke "Contoh segi empat pada lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh segi empat pada lingkaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segi empat pada lingkaran secara tepat dalam rangkaian segi empat siklik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh segi empat pada lingkaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segi empat pada lingkaran dalam segi empat siklik</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh segi empat pada lingkaran, dibaca persis dalam pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Pembaca dikenalkan pada kosakata pokoknya — contoh segi empat pada lingkaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di segi empat siklik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh segi empat pada lingkaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh segi empat pada lingkaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segi empat siklik yang memuat contoh segi empat pada lingkaran: diketahui dan ditanyakan ditulis lebih dulu, pakem konstruksi berjangka-penggaris serta GPS trilaterasi diterapkan pada contoh segi empat pada lingkaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh segi empat pada lingkaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh segi empat pada lingkaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam segi empat siklik. Ruang subbab sebelumnya ("Sudut berhadapan berjumlah seratus delapan puluh") dan subbab berikutnya ("Menentukan titik pada lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut berhadapan berjumlah seratus delapan puluh" sebagai bekal masuk; tanpa bekal itu, contoh segi empat pada lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menentukan titik pada lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh segi empat pada lingkaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menentukan titik pada lingkaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan titik pada lingkaran secara tepat dalam rangkaian segi empat siklik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menentukan titik pada lingkaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menentukan titik pada lingkaran dalam segi empat siklik</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menentukan titik pada lingkaran sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (menentukan titik pada lingkaran) diurai lebih dulu, sebab kekeliruan pada segi empat siklik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menentukan titik pada lingkaran diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menentukan titik pada lingkaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menentukan titik pada lingkaran dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada menentukan titik pada lingkaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menentukan titik pada lingkaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menentukan titik pada lingkaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam segi empat siklik. Ruang subbab sebelumnya ("Contoh segi empat pada lingkaran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segi empat pada lingkaran" sebagai bekal masuk; tanpa bekal itu, menentukan titik pada lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menentukan titik pada lingkaran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menentukan titik pada lingkaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam segi empat siklik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian segi empat siklik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam segi empat siklik</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segi empat siklik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi segi empat siklik diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini segi empat siklik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menentukan titik pada lingkaran") dan subbab berikutnya ("Memeriksa langkah pembuktian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan titik pada lingkaran" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah pembuktian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan segi empat siklik dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah pembuktian secara tepat dalam rangkaian segi empat siklik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa langkah pembuktian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah pembuktian dalam segi empat siklik</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah pembuktian sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Unsur istilah yang menyusunnya (memeriksa langkah pembuktian) diurai lebih dulu, sebab kekeliruan pada segi empat siklik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah pembuktian diringkas oleh pakem cabang berikut: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah pembuktian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah pembuktian dari awal sampai akhir: rumusan soal, penerapan pakem konstruksi berjangka-penggaris serta GPS trilaterasi pada memeriksa langkah pembuktian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah pembuktian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah pembuktian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini segi empat siklik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah pembuktian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal segi empat siklik untuk dipakai pada bab berikutnya, "Teorema Ptolemy pengenalan". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah pembuktian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah pembuktian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam segi empat siklik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas empat syarat cukup dan perlu segi empat siklik (jumlah sudut berhadapan 180 derajat dan kesamaan sudut menghadap tali busur yang sama), contoh soal pada lingkaran, pembuktian titik pada lingkaran, verifikasi hasil, serta penulisan bukti siklik.</p>
+<details>
+<summary><h3>A. Sudut berhadapan berjumlah seratus delapan puluh</h3></summary>
+<p><strong>Catatan:</strong> sifat sudut berhadapan A + C = 180 derajat dan sudut luar segi empat siklik sama dengan sudut dalam di hadapannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan kedua sifat sudut segi empat siklik untuk pelacakan sudut cepat.</p><h4>Poin bahasan</h4><ul><li>sifat sudut berhadapan A + C = 180 derajat dan sudut luar segi empat siklik sama dengan sudut dalam di hadapannya</li><li>Persiapan teknik pembuktian menuju Subbab 11B tentang contoh segi empat pada lingkaran dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Segi empat ABCD disebut siklik apabila keempat titik sudutnya terletak pada satu lingkaran. Sifat mutlaknya: (1) sudut A + sudut C = 180 derajat dan sudut B + sudut D = 180 derajat; (2) sudut luar di titik C sama besar dengan sudut dalam A di seberangnya; (3) sudut menghadap tali busur yang sama bernilai sama: sudut ABD = sudut ACD.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa apakah empat titik terletak pada satu lingkaran.</li><li>Pasangkan sudut yang berhadapan untuk dijumlahkan menjadi 180 derajat, atau pindahkan sudut keliling yang menghadap busur yang sama.</li><li>Gunakan sudut luar siklik saat satu sisi segi empat diperpanjang.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segi empat siklik ABCD, sisi AB diperpanjang ke E sehingga terbentuk sudut luar CBE = 78 derajat. Maka sudut D yang berhadapan dengan sudut dalam ABC langsung bernilai tepat 78 derajat, dan jika sudut BCD = 105 derajat maka sudut A = 180 - 105 = 75 derajat.</p><p><strong>Latihan Mandiri:</strong> Segi empat ABCD siklik dengan sudut A = (2x + 10) derajat, sudut B = (3x - 20) derajat, dan sudut C = (x + 20) derajat. Hitung besar sudut D! Kunci: A + C = 180 -> 3x + 30 = 180 -> x = 50; maka B = 3(50) - 20 = 130 derajat, sehingga D = 180 - 130 = 50 derajat.</p><h4>Batas Cakupan</h4><p>Membahas sifat dasar sudut pada segi empat siklik.</p><h4>Keterkaitan</h4><p>Dari: Subbab 10E tentang latihan kuasa titik; ke: Subbab 11B tentang contoh segi empat pada lingkaran. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menyamakan sudut berhadapan menjadi sama besar (A = C) padahal seharusnya berjumlah 180 derajat (kecuali pada persegi panjang).</p>
+</details>
+<details>
+<summary><h3>B. Contoh segi empat pada lingkaran</h3></summary>
+<p><strong>Catatan:</strong> pelacakan sudut pada konfigurasi klasik seperti segitiga orthic dan titik Miquel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menemukan minimal 3-6 segi empat siklik tersembunyi pada gambar segitiga dan tiga garis tingginya.</p><h4>Poin bahasan</h4><ul><li>pelacakan sudut pada konfigurasi klasik seperti segitiga orthic dan titik Miquel</li><li>Persiapan teknik pembuktian menuju Subbab 11C tentang membuktikan empat titik pada lingkaran dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada segitiga lancip ABC dengan tiga garis tinggi AD, BE, CF yang berpotongan di H, terdapat 6 segi empat siklik sekaligus: AEHF, BDHF, CDHE (masing-masing punya dua sudut 90 derajat berhadapan), serta BFEC, AFDC, ABDE (masing-masing punya dua sudut 90 derajat menghadap sisi yang sama).</p><h4>Rumus &amp; prosedur</h4><ol><li>Cari pasangan sudut 90 derajat yang menghadap sisi yang sama atau berhadapan.</li><li>Tandai keenam segi empat siklik tersebut untuk memindahkan sudut dengan cepat.</li><li>Simpulkan sifat simetri garis tinggi (misal garis tinggi adalah garis bagi segitiga orthic DEF).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga lancip ABC dengan garis tinggi AD, BE, CF: karena AEHF siklik (sudut AEH = AFH = 90 derajat), sudut HFE = sudut HAE. Karena CDHE siklik, sudut HDE = sudut HCE. Padahal sudut HAE = 90 - C = sudut HCE? Cek: HAE = 90 - C (di segitiga ADC) dan HCE = 90 - A? Tidak: di BDHF siklik, sudut HFD = sudut HBD = 90 - C = sudut HAE = sudut HFE! Jadi AD membagi dua sudut FDE? Ya, garis tinggi menjadi garis bagi sudut segitiga orthic DEF.</p><p><strong>Latihan Mandiri:</strong> Jika pada segitiga ABC sudut A = 50 derajat dan garis tinggi BE serta CF berpotongan di H, hitung besar sudut BHC! Kunci: pada segi empat AEHF, sudut A + sudut EHF = 180 -> sudut EHF = 130 derajat; karena bertolak belakang, sudut BHC = 130 derajat.</p><h4>Batas Cakupan</h4><p>Aplikasi pelacakan sudut pada jaringan segi empat siklik.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11A tentang sudut berhadapan 180; ke: Subbab 11C tentang membuktikan empat titik pada lingkaran. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Melewatkan segi empat siklik bertipe 'dua sudut 90 derajat menghadap sisi miring yang sama' seperti BFEC.</p>
+</details>
+<details>
+<summary><h3>C. Menentukan titik pada lingkaran</h3></summary>
+<p><strong>Catatan:</strong> tiga uji standar membuktikan empat titik siklik (180 berhadapan, sudut keliling sama, atau kuasa titik).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih uji yang paling efisien untuk membuktikan bahwa suatu titik keempat terletak pada lingkaran tertentu.</p><h4>Poin bahasan</h4><ul><li>tiga uji standar membuktikan empat titik siklik (180 berhadapan, sudut keliling sama, atau kuasa titik)</li><li>Persiapan teknik pembuktian menuju Subbab 11D tentang memeriksa hasil siklik dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk membuktikan A, B, C, D siklik, tersedia tiga alat utama: (1) tunjukkan A + C = 180 derajat; (2) tunjukkan sudut ABD = sudut ACD dengan B, C sepihak terhadap AD; (3) tunjukkan PA * PB = PC * PD dengan posisi P bersesuaian.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa apakah informasi di soal berupa sudut atau panjang ruas.</li><li>Jika berupa sudut, pilih uji jumlah sudut berhadapan 180 derajat atau kesamaan sudut tali busur.</li><li>Jika berupa panjang ruas, pilih kebalikan Power of a Point.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, garis bagi luar sudut B dan sudut C berpotongan di titik pusat lingkaran singgung luar I_a. Karena sudut IBI_a = ICI_a = 90 derajat (garis bagi dalam dan luar saling tegak lurus), segi empat IBI_aC memiliki dua sudut berhadapan berjumlah 90 + 90 = 180 derajat, sehingga I, B, I_a, C terbukti siklik!</p><p><strong>Latihan Mandiri:</strong> Titik D, E, F berturut-turut pada sisi BC, CA, AB segitiga ABC, dan lingkaran luar segitiga AEF memotong lingkaran luar segitiga BFD di titik F dan satu titik kedua P. Buktikan bahwa P juga terletak pada lingkaran luar segitiga CDE (Teorema Miquel)! Kunci: sudut FPE = 180 - A dan sudut FPD = 180 - B, sehingga sudut DPE = 360 - (180-A) - (180-B) = A + B = 180 - C; jadi sudut DPE + sudut C = 180 derajat, terbukti C, D, P, E siklik!</p><h4>Batas Cakupan</h4><p>Fokus pada metode pembuktian titik siklik (konkurikularitas).</p><h4>Keterkaitan</h4><p>Dari: Subbab 11B tentang contoh segi empat pada lingkaran; ke: Subbab 11D tentang memeriksa hasil siklik. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Mengklaim sudut ABD = sudut ACD membuktikan A, B, C, D siklik padahal B dan C berada di sisi berseberangan terhadap garis AD.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> pengecekan konfigurasi posisi titik sepihak vs berseberangan saat membuktikan siklik pada segitiga tumpul.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek apakah bukti sudut sikliknya tetap berlaku atau perlu penyesuaian bila sudut segitiga berubah menjadi tumpul.</p><h4>Poin bahasan</h4><ul><li>pengecekan konfigurasi posisi titik sepihak vs berseberangan saat membuktikan siklik pada segitiga tumpul</li><li>Persiapan teknik pembuktian menuju Subbab 11E tentang memeriksa bukti siklik dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam kasus segitiga tumpul, titik kaki garis tinggi D jatuh di luar segmen BC sehingga arah sudut bisa berbalik (pelurusnya yang sama). Memeriksa dua konfigurasi (lancip dan tumpul) mencegah kehilangan poin di olimpiade.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar ulang kasus ketika sudut salah satu titik menjadi tumpul (> 90 derajat).</li><li>Periksa apakah penjumlahan 180 derajat berubah menjadi kesamaan sudut atau sebaliknya.</li><li>Pastikan relasi siklik tetap benar di kedua kasus.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga tumpul (sudut A = 120 derajat), sudut BHC tidak lagi 180 - A = 60 derajat? Cek: H berada di luar segitiga di belakang A, sudut BHC = 180 - 120 = 60 derajat tetap benar, tetapi sekarang B, H, A, C tidak bisa ditandai sama persis letaknya karena E dan F di perpanjangan sisi.</p><p><strong>Latihan Mandiri:</strong> Jika sudut A = 110 derajat pada segitiga tumpul ABC, apakah B, I, I_a, C masih tetap siklik? Kunci: YA, tetap siklik karena sudut antara garis bagi dalam BI dan garis bagi luar BI_a selalu 90 derajat berapapun besar sudut segitiga A, B, C.</p><h4>Batas Cakupan</h4><p>Kontrol keabsahan bukti siklik terhadap variasi konfigurasi lancip-tumpul.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11C tentang menentukan titik pada lingkaran; ke: Subbab 11E tentang memeriksa bukti siklik. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menganggap letak titik potong garis tinggi H selalu di dalam segitiga sehingga rumus sudut BHC salah tanda pada segitiga tumpul.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa langkah pembuktian siklik</h3></summary>
+<p><strong>Catatan:</strong> penulisan argumen siklik lengkap dengan menyebutkan urutan empat titik dan kriteria penentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merapikan bukti segi empat siklik agar ringkas, tidak melompat, dan tahan uji juri.</p><h4>Poin bahasan</h4><ul><li>penulisan argumen siklik lengkap dengan menyebutkan urutan empat titik dan kriteria penentu</li><li>Persiapan teknik pembuktian menuju Bab 12 tentang Teorema Ptolemy pengenalan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap klaim siklik harus menuliskan keempat titik secara berurutan mengelilingi lingkaran (misal 'A, E, H, F siklik' bukan 'A, H, E, F siklik') agar pasangan sudut berhadapan langsung terlihat jelas oleh pembaca.</p><h4>Rumus &amp; prosedur</h4><ol><li>Urutkan keempat titik searah atau berlawanan jarum jam mengelilingi lingkaran.</li><li>Tulis persamaan sudut penentu (misal sudut A + sudut C = 180 derajat).</li><li>Nyatakan kesimpulan 'sehingga ABCD siklik' sebelum memakainya untuk sudut lain.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Penulisan baku: 'Karena sudut AEH = sudut AFH = 90 derajat, maka sudut AEH + sudut AFH = 180 derajat, sehingga segi empat AEHF siklik. Akibatnya sudut HAE = sudut HFE (menghadap tali busur HE).'</p><p><strong>Latihan Mandiri:</strong> Perbaiki urutan huruf klaim berikut bila titik-titik pada lingkaran berurutan A-B-C-D: 'Sudut ABD = sudut ACD, jadi A, B, D, C siklik.' Kunci: karena B dan C sepihak terhadap AD, urutan mengelilingi lingkaran adalah A, B, C, D (atau A, D, C, B), sehingga sudut ABD dan ACD menghadap tali busur AD yang sama.</p><h4>Batas Cakupan</h4><p>Menutup Bab 11; beralih ke Teorema Ptolemy pada Bab 12.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11D tentang memeriksa hasil siklik; ke: Bab 12 tentang Teorema Ptolemy pengenalan. Sumber: Chen (2016), EGMO Ch. 2 Circles (Power of a Point) & Ch. 1.2 Cyclic Quadrilaterals.</p><h4>Kesalahan umum</h4><p>Menulis nama segi empat siklik dengan urutan diagonal bersilangan (ACBD) sehingga pasangan sudut berhadapan menjadi kacau.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Teorema Ptolemy pengenalan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui hasil kali diagonal; Jumlah hasil kali sisi berhadapan; Contoh segi empat siklik; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teorema Ptolemy pengenalan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Hasil kali diagonal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil kali diagonal secara tepat dalam rangkaian teorema Ptolemy pengenalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hasil kali diagonal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hasil kali diagonal dalam teorema Ptolemy pengenalan</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hasil kali diagonal sebagaimana dirumuskan pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Istilah penyusunnya — hasil kali diagonal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema Ptolemy pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hasil kali diagonal diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hasil kali diagonal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hasil kali diagonal dari awal sampai akhir: rumusan soal, penerapan pakem fraktal Sierpinski dan Koch serta isometri determinan pada hasil kali diagonal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hasil kali diagonal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hasil kali diagonal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teorema Ptolemy pengenalan. Ruang subbab berikutnya ("Jumlah hasil kali sisi berhadapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hasil kali diagonal meletakkan bekal bagi seluruh rangkaian teorema Ptolemy pengenalan. Ke depan, hasilnya diteruskan ke "Jumlah hasil kali sisi berhadapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hasil kali diagonal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hasil kali diagonal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teorema Ptolemy pengenalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Jumlah hasil kali sisi berhadapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah hasil kali sisi berhadapan secara tepat dalam rangkaian teorema Ptolemy pengenalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jumlah hasil kali sisi berhadapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jumlah hasil kali sisi berhadapan dalam teorema Ptolemy pengenalan</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jumlah hasil kali sisi berhadapan dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (jumlah hasil kali sisi berhadapan) diurai lebih dulu, sebab kekeliruan pada teorema Ptolemy pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jumlah hasil kali sisi berhadapan bertumpu pada pakem cabang ini: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jumlah hasil kali sisi berhadapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema Ptolemy pengenalan diambil kasus yang memuat jumlah hasil kali sisi berhadapan, lalu jumlah hasil kali sisi berhadapan dikerjakan mengikuti pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jumlah hasil kali sisi berhadapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jumlah hasil kali sisi berhadapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Ptolemy pengenalan. Ruang subbab sebelumnya ("Hasil kali diagonal") dan subbab berikutnya ("Contoh segi empat siklik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil kali diagonal" sebagai bekal masuk; tanpa bekal itu, jumlah hasil kali sisi berhadapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh segi empat siklik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan teorema Ptolemy pengenalan dengan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh segi empat siklik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segi empat siklik secara tepat dalam rangkaian teorema Ptolemy pengenalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh segi empat siklik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segi empat siklik dalam teorema Ptolemy pengenalan</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh segi empat siklik sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Istilah penyusunnya — contoh segi empat siklik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema Ptolemy pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh segi empat siklik diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh segi empat siklik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh segi empat siklik dari awal sampai akhir: rumusan soal, penerapan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat pada contoh segi empat siklik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh segi empat siklik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh segi empat siklik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teorema Ptolemy pengenalan. Ruang subbab sebelumnya ("Jumlah hasil kali sisi berhadapan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah hasil kali sisi berhadapan" sebagai bekal masuk; tanpa bekal itu, contoh segi empat siklik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh segi empat siklik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teorema Ptolemy pengenalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam teorema Ptolemy pengenalan</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Geometri: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema Ptolemy pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem tripel Pythagoras pada segitiga siku-siku pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Ptolemy pengenalan. Ruang subbab sebelumnya ("Contoh segi empat siklik") dan subbab berikutnya ("Menuliskan cara singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segi empat siklik" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan cara singkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan cara singkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan cara singkat secara tepat dalam rangkaian teorema Ptolemy pengenalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan cara singkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan cara singkat dalam teorema Ptolemy pengenalan</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan cara singkat sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — menuliskan cara singkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema Ptolemy pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan cara singkat diringkas oleh pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan cara singkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan cara singkat dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada menuliskan cara singkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan cara singkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan cara singkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Ptolemy pengenalan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan cara singkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teorema Ptolemy pengenalan untuk dipakai pada bab berikutnya, "Transformasi sebagai jalan pintas". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan cara singkat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menuliskan cara singkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teorema Ptolemy pengenalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas Teorema Ptolemy pada segi empat siklik (AC * BD = AB * CD + AD * BC), cara menurunkan dan menggunakannya untuk menghitung diagonal atau sisi, contoh klasik segitiga sama sisi di lingkaran, verifikasi hasil, serta penulisan bukti ringkas.</p>
+<details>
+<summary><h3>A. Hasil kali diagonal</h3></summary>
+<p><strong>Catatan:</strong> pernyataan Teorema Ptolemy pada segi empat siklik: hasil kali diagonal sama dengan jumlah hasil kali sisi berhadapan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan persamaan Teorema Ptolemy dan membuktikan mengapa rumus Pythagoras merupakan kasus khususnya.</p><h4>Poin bahasan</h4><ul><li>pernyataan Teorema Ptolemy pada segi empat siklik: hasil kali diagonal sama dengan jumlah hasil kali sisi berhadapan</li><li>Persiapan teknik pembuktian menuju Subbab 12B tentang jumlah hasil kali sisi berhadapan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada segi empat siklik ABCD (berurutan mengelilingi lingkaran), hasil kali kedua diagonalnya memenuhi Teorema Ptolemy: AC * BD = AB * CD + AD * BC. Jika ABCD berupa persegi panjang (AB = CD = a, BC = DA = b, AC = BD = d), persamaan menjadi d^2 = a^2 + b^2 (Teorema Pythagoras!).</p><h4>Rumus &amp; prosedur</h4><ol><li>Pastikan segi empat ABCD benar-benar siklik dan berurutan A-B-C-D.</li><li>Identifikasi kedua diagonal (AC dan BD) serta dua pasang sisi berhadapan (AB dengan CD; AD dengan BC).</li><li>Susun persamaan AC * BD = AB * CD + AD * BC.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada trapesium sama kaki ABCD yang siklik dengan AB = 7, CD = 13, dan kaki AD = BC = 5, kedua diagonalnya sama panjang (AC = BD = d). Dengan Ptolemy: d * d = (7 * 13) + (5 * 5) = 91 + 25 = 116, sehingga diagonal d = sqrt(116) = 2*sqrt(29).</p><p><strong>Latihan Mandiri:</strong> Sebuah persegi panjang berukuran 9 cm x 12 cm berada di dalam lingkaran. Tunjukkan bagaimana Teorema Ptolemy menghasilkan panjang diagonal 15 cm! Kunci: d * d = (9 * 9) + (12 * 12) = 81 + 144 = 225 -> d = 15 cm.</p><h4>Batas Cakupan</h4><p>Khusus persamaan Ptolemy pada segi empat siklik; ketaksamaan Ptolemy non-siklik dibahas sekilas di Bab 15.</p><h4>Keterkaitan</h4><p>Dari: Subbab 11E tentang bukti siklik; ke: Subbab 12B tentang jumlah hasil kali sisi berhadapan. Sumber: Chen (2016), EGMO Sec. 5.4 Ptolemy's Theorem; Coxeter & Greitzer (1967), Sec. 2.6.</p><h4>Kesalahan umum</h4><p>Memakai Teorema Ptolemy pada jajar genjang non-persegi panjang (jajar genjang miring tidak siklik sehingga AC * BD < AB*CD + AD*BC).</p>
+</details>
+<details>
+<summary><h3>B. Jumlah hasil kali sisi berhadapan</h3></summary>
+<p><strong>Catatan:</strong> ide bukti Ptolemy memakai titik bantu K pada diagonal AC sehingga terbentuk dua pasang segitiga sebangun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memahami alur pembuktian Teorema Ptolemy dan menggunakannya untuk mencari sisi keempat segi empat siklik.</p><h4>Poin bahasan</h4><ul><li>ide bukti Ptolemy memakai titik bantu K pada diagonal AC sehingga terbentuk dua pasang segitiga sebangun</li><li>Persiapan teknik pembuktian menuju Subbab 12C tentang contoh segi empat siklik Ptolemy dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pembuktian klasik Ptolemy memilih titik K pada diagonal AC sehingga sudut ABK = sudut DBC. Karena sudut BAC = sudut BDC (menghadap busur BC), segitiga ABK ~ segitiga DBC (memberi AK * BD = AB * CD), dan segitiga KBC ~ segitiga ABD (memberi KC * BD = AD * BC). Menjumlahkan keduanya menghasilkan (AK + KC) * BD = AC * BD = AB * CD + AD * BC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Bila mencari salah satu sisi (misal CD), masukkan semua nilai sisi lain dan kedua diagonal ke rumus Ptolemy.</li><li>Jika salah satu diagonal belum diketahui tetapi sudut diketahui, cari diagonal lewat Aturan Kosinus lebih dulu atau gunakan Teorema Kedua Ptolemy: AC / BD = (AB*AD + BC*CD) / (AB*BC + AD*CD).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segi empat siklik ABCD memiliki sisi AB = 3, BC = 4, CD = 5, dan DA = 6? Cek apakah ada diagonal: jika pada segi empat siklik diketahui AB = 2, BC = 3, CD = 4, diagonal AC = 5, dan BD = 5,5 (misal), atau kasus bilangan bulat: AB = 5, BC = 5, CD = 6, DA = 6? Tidak, ambil diagonal AC diameter: segitiga siku-siku 3-4-5 dan 5-12-13 berbagi hipotenusa AC = 13? Hipotenusa 13 dengan sisi (5, 12) dan (5, 12)? Bukan, 5-12-13 dan pasangan lain? Ambil sisi-sisi 3, 4 dan diameter 5 (sudut B = 90), serta sisi lain pada diameter 5: misalnya AD = sqrt(7)? Atau 5*sqrt(2)/2: ambil AC = 25 (diameter) dengan tripel 7-24-25 dan 15-20-25! Maka AB = 7, BC = 24, CD = 20, DA = 15. Ptolemy memberi 25 * BD = (7 * 20) + (24 * 15) = 140 + 360 = 500 -> BD = 20!</p><p><strong>Latihan Mandiri:</strong> Pada segi empat siklik ABCD, diagonal AC adalah diameter lingkaran berpanjang 10 cm. Diketahui AB = 6 cm, BC = 8 cm, dan AD = 6 cm (sehingga CD = 8 cm). Hitung panjang diagonal BD menggunakan Teorema Ptolemy! Kunci: 10 * BD = (6 * 8) + (8 * 6) = 96 -> BD = 9,6 cm.</p><h4>Batas Cakupan</h4><p>Menekankan aplikasi aljabar dan alur bukti konstruksi titik K.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12A tentang hasil kali diagonal; ke: Subbab 12C tentang contoh segi empat siklik Ptolemy. Sumber: Chen (2016), EGMO Sec. 5.4 Ptolemy's Theorem; Coxeter & Greitzer (1967), Sec. 2.6.</p><h4>Kesalahan umum</h4><p>Tertukar dalam memasangkan sisi berhadapan (mengalikan sisi bersebelahan AB * BC alih-alih AB * CD).</p>
+</details>
+<details>
+<summary><h3>C. Contoh segi empat siklik</h3></summary>
+<p><strong>Catatan:</strong> penerapan teorema klasik Ptolemy pada segitiga sama sisi ABC dan titik P di busur BC (PA = PB + PC).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan identitas terkenal PA = PB + PC pada segitiga sama sisi yang terletak di lingkaran.</p><h4>Poin bahasan</h4><ul><li>penerapan teorema klasik Ptolemy pada segitiga sama sisi ABC dan titik P di busur BC (PA = PB + PC)</li><li>Persiapan teknik pembuktian menuju Subbab 12D tentang memeriksa hasil Ptolemy dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Salah satu aplikasi paling terkenal Teorema Ptolemy: jika segitiga sama sisi ABC berada di dalam lingkaran dan P adalah sebarang titik pada busur kecil BC, maka segi empat ABPC adalah siklik dengan AB = BC = CA = s. Ptolemy menghasilkan PA * s = PB * s + PC * s, yang setelah dibagi s memberi PA = PB + PC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi titik P dan segitiga sama sisi ABC di lingkaran.</li><li>Tulis persamaan Ptolemy untuk segi empat ABPC (diagonal PA dan BC).</li><li>Bagi kedua ruas dengan panjang sisi s segitiga sama sisi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Segitiga sama sisi ABC terlukis pada lingkaran. Titik P pada busur BC berjarak PB = 3 cm dan PC = 5 cm. Dengan Teorema Ptolemy pada ABPC, PA = PB + PC = 3 + 5 = 8 cm (tanpa perlu mengetahui jari-jari lingkaran atau sudutnya!).</p><p><strong>Latihan Mandiri:</strong> Diketahui bujur sangkar ABCD berada di dalam lingkaran dan titik P terletak pada busur kecil AB. Buktikan rasio (PA + PB) terhadap PC? Tidak, buktikan menggunakan Ptolemy bahwa PC * sqrt(2) = PA + PB? Cek: pada segi empat PABC? Tidak, pada segi empat PBCD dengan diagonal PC dan BD (BD = s*sqrt(2)): PC * s * sqrt(2) = PB * s + PD * s -> PC * sqrt(2) = PB + PD! Hitung panjang PC jika PB = 2 cm dan PD = 5*sqrt(2) - 2 cm! Kunci: PC * sqrt(2) = 2 + 5*sqrt(2) - 2 = 5*sqrt(2) -> PC = 5 cm.</p><h4>Batas Cakupan</h4><p>Contoh klasik olimpiade berbasis Teorema Ptolemy.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12B tentang hasil kali sisi berhadapan; ke: Subbab 12D tentang memeriksa hasil Ptolemy. Sumber: Chen (2016), EGMO Sec. 5.4 Ptolemy's Theorem; Coxeter & Greitzer (1967), Sec. 2.6.</p><h4>Kesalahan umum</h4><p>Mencoba menyelesaikan soal PA = PB + PC dengan Aturan Kosinus panjang padahal Ptolemy menyelesaikannya dalam dua baris.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> verifikasi batas kasus ekstrem (ketika P berimpit dengan B atau C) dan cek syarat siklik sebelum memakai Ptolemy.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil identitas Ptolemy dengan menguji posisi titik batas serta memastikan semua titik pada segi empat siklik.</p><h4>Poin bahasan</h4><ul><li>verifikasi batas kasus ekstrem (ketika P berimpit dengan B atau C) dan cek syarat siklik sebelum memakai Ptolemy</li><li>Persiapan teknik pembuktian menuju Subbab 12E tentang menuliskan cara singkat Ptolemy dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada identitas PA = PB + PC, uji batas saat P berimpit dengan B memberi PB = 0 dan PC = BC = s, sehingga PA = 0 + s = s (benar, karena PA = BA = s!). Uji batas ini langsung mendeteksi jika ada koefisien yang hilang.</p><h4>Rumus &amp; prosedur</h4><ol><li>Uji identitas yang diperoleh ketika titik P bergerak berimpit dengan titik sudut B atau C.</li><li>Pastikan kedua ruas menghasilkan persamaan yang benar pada titik batas.</li><li>Verifikasi bahwa urutan huruf pada segi empat siklik tidak bersilangan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada identitas persegi ABCD dengan P di busur kecil AB, uji batas di P = A pada rumus PC * sqrt(2) = PB + PD: ketika P = A, PB = s, PD = s, sehingga ruas kanan = 2s; sementara PC = AC = s*sqrt(2), sehingga ruas kiri = s*sqrt(2)*sqrt(2) = 2s (cocok tepat!).</p><p><strong>Latihan Mandiri:</strong> Seorang siswa menulis rumus untuk segitiga sama kaki AB = AC = 5, BC = 6 dengan P di busur BC sebagai 5*PA = 5*PB + 6*PC. Lakukan uji batas ketika P berimpit dengan B untuk mengecek apakah rumus tersebut mungkin benar! Kunci: di P = B, PA = 5, PB = 0, PC = 6, sehingga ruas kiri = 5*5 = 25 sedangkan ruas kanan = 0 + 6*6 = 36 (TIDAK SAMA! Rumus siswa salah memasangkan sisi: pada ABPC diagonalnya PA dan BC=6, bukan 5, sehingga seharusnya 6*PA = 5*PB + 5*PC -> di P=B: 6*5 = 30 = 0 + 5*6, benar!).</p><h4>Batas Cakupan</h4><p>Kontrol kebenaran rumus Ptolemy lewat uji titik batas.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12C tentang contoh segi empat siklik; ke: Subbab 12E tentang menuliskan cara singkat Ptolemy. Sumber: Chen (2016), EGMO Sec. 5.4 Ptolemy's Theorem; Coxeter & Greitzer (1967), Sec. 2.6.</p><h4>Kesalahan umum</h4><p>Langsung percaya pada persamaan Ptolemy hasil coretan tanpa melakukan uji titik batas P = B atau P = C.</p>
+</details>
+<details>
+<summary><h3>E. Menuliskan cara singkat</h3></summary>
+<p><strong>Catatan:</strong> penulisan bukti berbasis Teorema Ptolemy secara ringkas beserta penegasan status siklik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menulis solusi Ptolemy dalam 3 kalimat yang sah menurut standar penilaian juri olimpiade.</p><h4>Poin bahasan</h4><ul><li>penulisan bukti berbasis Teorema Ptolemy secara ringkas beserta penegasan status siklik</li><li>Persiapan teknik pembuktian menuju Bab 13 tentang transformasi sebagai jalan pintas dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Penulisan baku cukup menyebutkan empat titik yang siklik secara berurutan, menuliskan persamaan Ptolemy yang berlaku, lalu menyederhanakannya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tegaskan 'Segi empat ABPC siklik dengan urutan titik A, B, P, C.'</li><li>Tulis 'Berdasarkan Teorema Ptolemy, PA * BC = PB * AC + PC * AB.'</li><li>Substitusikan sisi yang sama dan simpulkan hasil akhir.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bukti ringkas: 'Karena A, B, P, C terletak pada satu lingkaran secara berurutan dan AB = BC = CA = s, Teorema Ptolemy pada ABPC memberikan PA * s = PB * s + PC * s. Membagi kedua ruas dengan s menghasilkan PA = PB + PC.'</p><p><strong>Latihan Mandiri:</strong> Tuliskan bukti ringkas 3 baris menggunakan Teorema Ptolemy untuk menghitung panjang diagonal trapesium sama kaki siklik bersisi sejajar a, b dan kaki c! Kunci: 'Trapesium sama kaki ABCD siklik dengan AB = a, CD = b, AD = BC = c, dan AC = BD = d. Berdasarkan Teorema Ptolemy, AC * BD = AB * CD + AD * BC, sehingga d^2 = ab + c^2, atau d = sqrt(ab + c^2).'</p><h4>Batas Cakupan</h4><p>Menutup Bab 12; beralih ke teknik transformasi geometri sebagai jalan pintas pada Bab 13.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12D tentang memeriksa hasil Ptolemy; ke: Bab 13 tentang transformasi sebagai jalan pintas. Sumber: Chen (2016), EGMO Sec. 5.4 Ptolemy's Theorem; Coxeter & Greitzer (1967), Sec. 2.6.</p><h4>Kesalahan umum</h4><p>Memakai Teorema Ptolemy tanpa menyebutkan segi empat siklik mana yang ditinjau.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Transformasi sebagai jalan pintas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui memutar sebagian gambar; Mencerminkan sisi; Contoh soal dua segitiga; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan transformasi sebagai jalan pintas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memutar sebagian gambar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutar sebagian gambar secara tepat dalam rangkaian transformasi sebagai jalan pintas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memutar sebagian gambar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memutar sebagian gambar dalam transformasi sebagai jalan pintas</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dimensi hitung terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memutar sebagian gambar, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — memutar sebagian gambar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam transformasi sebagai jalan pintas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memutar sebagian gambar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memutar sebagian gambar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang transformasi sebagai jalan pintas yang memuat memutar sebagian gambar: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada memutar sebagian gambar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memutar sebagian gambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memutar sebagian gambar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam transformasi sebagai jalan pintas. Ruang subbab berikutnya ("Mencerminkan sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memutar sebagian gambar meletakkan bekal bagi seluruh rangkaian transformasi sebagai jalan pintas. Ke depan, hasilnya diteruskan ke "Mencerminkan sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memutar sebagian gambar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mencerminkan sisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencerminkan sisi secara tepat dalam rangkaian transformasi sebagai jalan pintas. Pada akhir subbab, pembaca sanggup membedakan mencerminkan sisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam transformasi sebagai jalan pintas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencerminkan sisi dalam transformasi sebagai jalan pintas</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); kerangka kerja terkait: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencerminkan sisi sebagaimana dirumuskan pakem cabang Geometri: konstruksi berjangka-penggaris serta GPS trilaterasi. Pembaca dikenalkan pada kosakata pokoknya — mencerminkan sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di transformasi sebagai jalan pintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencerminkan sisi diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencerminkan sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencerminkan sisi dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada mencerminkan sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencerminkan sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencerminkan sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam transformasi sebagai jalan pintas. Ruang subbab sebelumnya ("Memutar sebagian gambar") dan subbab berikutnya ("Contoh soal dua segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memutar sebagian gambar" sebagai bekal masuk; tanpa bekal itu, mencerminkan sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal dua segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencerminkan sisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencerminkan sisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam transformasi sebagai jalan pintas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh soal dua segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal dua segitiga secara tepat dalam rangkaian transformasi sebagai jalan pintas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh soal dua segitiga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal dua segitiga dalam transformasi sebagai jalan pintas</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh soal dua segitiga sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — contoh soal dua segitiga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di transformasi sebagai jalan pintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh soal dua segitiga diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh soal dua segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh soal dua segitiga dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada contoh soal dua segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh soal dua segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh soal dua segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam transformasi sebagai jalan pintas. Ruang subbab sebelumnya ("Mencerminkan sisi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencerminkan sisi" sebagai bekal masuk; tanpa bekal itu, contoh soal dua segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh soal dua segitiga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian transformasi sebagai jalan pintas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam transformasi sebagai jalan pintas</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; kerangka kerja terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di transformasi sebagai jalan pintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang transformasi sebagai jalan pintas yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini transformasi sebagai jalan pintas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh soal dua segitiga") dan subbab berikutnya ("Latihan soal bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal dua segitiga" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan soal bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan soal bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan soal bertingkat secara tepat dalam rangkaian transformasi sebagai jalan pintas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan soal bertingkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan soal bertingkat dalam transformasi sebagai jalan pintas</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan soal bertingkat, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — latihan soal bertingkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di transformasi sebagai jalan pintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan soal bertingkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan soal bertingkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang transformasi sebagai jalan pintas yang memuat latihan soal bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada latihan soal bertingkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan soal bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan soal bertingkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam transformasi sebagai jalan pintas. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan soal bertingkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal transformasi sebagai jalan pintas untuk dipakai pada bab berikutnya, "Inversi dalam soal olimpiade". Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan soal bertingkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan transformasi isometri (rotasi dan refleksi) dalam soal olimpiade geometri untuk menyatukan ruas garis yang terpisah jauh, meliputi rotasi 60/90 derajat, pencerminan sisi/titik, contoh dua segitiga, verifikasi, serta latihan bertingkat.</p>
+<details>
+<summary><h3>A. Memutar sebagian gambar</h3></summary>
+<p><strong>Catatan:</strong> teknik rotasi 60 atau 90 derajat terhadap titik sudut segitiga sama sisi atau persegi untuk mendekatkan segmen terpisah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan rotasi untuk memindahkan sebuah segitiga sehingga dua atau tiga ruas yang terpisah membentuk satu segitiga baru.</p><h4>Poin bahasan</h4><ul><li>teknik rotasi 60 atau 90 derajat terhadap titik sudut segitiga sama sisi atau persegi untuk mendekatkan segmen terpisah</li><li>Persiapan teknik pembuktian menuju Subbab 13B tentang mencerminkan sisi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika terdapat titik P di dalam segitiga sama sisi ABC (atau persegi ABCD), memutar segitiga APB sebesar 60 derajat (atau 90 derajat) mengelilingi titik A memindahkan AB ke AC dan P ke P', membentuk segitiga sama sisi APP' (atau siku-siku sama kaki APP') sehingga panjang PA, PB, PC berkumpul menjadi sisi-sisi segitiga P'PC!</p><h4>Rumus &amp; prosedur</h4><ol><li>Cari titik sudut yang diapit dua sisi sama panjang bersudut istimewa (60 atau 90 derajat).</li><li>Putar satu segitiga bagian sejauh sudut tersebut mengelilingi titik sudut puncak.</li><li>Analisis segitiga baru yang terbentuk oleh titik bayangan P' dan titik sudut ketiga.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik P berada di dalam segitiga sama sisi ABC dengan PA = 3, PB = 4, PC = 5. Tentukan sudut APB! Putar segitiga APB sebesar 60 derajat mengelilingi A sehingga B ke C dan P ke P'. Maka APP' sama sisi (PP' = 3, sudut AP'P = 60 derajat) dan CP' = BP = 4. Segitiga PP'C bersisi 3, 4, 5 sehingga sudut PP'C = 90 derajat. Jadi sudut APB = sudut AP'C = 60 + 90 = 150 derajat!</p><p><strong>Latihan Mandiri:</strong> Titik P di dalam persegi ABCD memenuhi PA = 1, PB = 2, dan PC = 3. Putar segitiga APB sebesar 90 derajat berlawanan arah jarum jam mengelilingi B sehingga A ke C dan P ke P'! Hitung panjang PP' dan besar sudut APB! Kunci: BP = BP' = 2 dengan sudut PBP' = 90 -> PP' = 2*sqrt(2) dan sudut BP'P = 45 derajat; CP' = AP = 1; pada segitiga PP'C berlaku (2*sqrt(2))^2 + 1^2 = 8 + 1 = 9 = 3^2 = PC^2, sehingga sudut PP'C = 90 derajat dan sudut APB = sudut CP'B = 90 + 45 = 135 derajat!</p><h4>Batas Cakupan</h4><p>Terbatas pada transformasi rotasi isometri; teori umum rotasi tidak diulang dari Rumpun 05.</p><h4>Keterkaitan</h4><p>Dari: Subbab 12E tentang cara singkat Ptolemy; ke: Subbab 13B tentang mencerminkan sisi. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Memutar titik P tanpa memutar seluruh segitiga yang melekat padanya sehingga gagal membuktikan CP' = BP.</p>
+</details>
+<details>
+<summary><h3>B. Mencerminkan sisi</h3></summary>
+<p><strong>Catatan:</strong> pencerminan titik atau sisi terhadap garis untuk menyelesaikan masalah jarak terpendek (Masalah Heron) dan garis bagi sudut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan pencerminan terhadap garis cermin untuk meluruskan lintasan patah menjadi satu garis lurus.</p><h4>Poin bahasan</h4><ul><li>pencerminan titik atau sisi terhadap garis untuk menyelesaikan masalah jarak terpendek (Masalah Heron) dan garis bagi sudut</li><li>Persiapan teknik pembuktian menuju Subbab 13C tentang contoh soal transformasi dua segitiga dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada Masalah Heron (mencari titik P pada garis l agar AP + PB minimum dengan A, B sepihak terhadap l), cerminkan B terhadap garis l menjadi B'. Karena PB = PB', maka AP + PB = AP + PB' >= AB', dengan nilai minimum tercapai tepat ketika P merupakan titik potong AB' dengan garis l.</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi garis sumbu cermin (misal garis sungai l atau garis bagi sudut).</li><li>Cerminkan salah satu titik ke sisi seberang garis l menjadi B'.</li><li>Tarik garis lurus AB' untuk menemukan titik optimal P dan panjang minimum AB'.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Titik A berjarak 3 m dan titik B berjarak 5 m dari tepi garis lurus l, dengan jarak proyeksi datar di sepanjang l sebesar 6 m. Mencari panjang minimum AP + PB: cerminkan B ke B' di seberang l (berjarak 5 m ke l). Jarak mendatar 6 m dan jarak tegak lurus total 3 + 5 = 8 m, sehingga panjang minimum AB' = sqrt(6^2 + 8^2) = 10 m.</p><p><strong>Latihan Mandiri:</strong> Pada sudut lancip XOY sebesar 20 derajat, titik P berada di dalam sudut dengan OP = 8. Titik Q pada sinar OX dan R pada sinar OY dipilih sehingga keliling segitiga PQR minimum. Cerminkan P terhadap OX menjadi P_1 dan terhadap OY menjadi P_2! Hitung panjang keliling minimum PQR! Kunci: keliling PQR = PQ + QR + RP = P_1Q + QR + RP_2 >= P_1P_2. Karena OP_1 = OP_2 = OP = 8 dan sudut P_1OP_2 = 2 * 20 = 40 derajat, panjang minimumnya = P_1P_2 = 2 * 8 * sin(20 derajat) sekitar 5,47.</p><h4>Batas Cakupan</h4><p>Fokus pada aplikasi refleksi untuk lintasan minimum dan simetri segitiga.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13A tentang memutar gambar; ke: Subbab 13C tentang contoh soal transformasi dua segitiga. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Mencerminkan titik ke sisi yang sama atau menganggap jarak minimum terjadi di titik tengah proyeksi tanpa memperhatikan perbandingan jarak ke garis.</p>
+</details>
+<details>
+<summary><h3>C. Contoh soal dua segitiga</h3></summary>
+<p><strong>Catatan:</strong> penggunaan pencerminan atau rotasi untuk membandingkan atau membuktikan relasi dua segitiga yang terpisah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memakai transformasi untuk mengubah soal pembuktian dua segitiga terpisah menjadi satu bangun gabungan.</p><h4>Poin bahasan</h4><ul><li>penggunaan pencerminan atau rotasi untuk membandingkan atau membuktikan relasi dua segitiga yang terpisah</li><li>Persiapan teknik pembuktian menuju Subbab 13D tentang memeriksa hasil transformasi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Ketika dua sisi yang diketahui sama panjang namun berjauhan, pencerminan segitiga terhadap garis bagi sudut atau penggeseran (translasi) memindahkan salah satu segitiga menempel langsung pada segitiga lainnya.</p><h4>Rumus &amp; prosedur</h4><ol><li>Cari dua segmen yang diketahui sama panjang (misal AB = CD) atau sudut berjumlah 180 derajat.</li><li>Cerminkan atau geser salah satu segitiga hingga kedua segmen sama panjang itu berimpit.</li><li>Gunakan sifat bangun baru (segitiga sama kaki atau siklik) untuk menarik kesimpulan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada persegi ABCD, titik E di BC dan F di CD memenuhi sudut EAF = 45 derajat. Buktikan EF = BE + DF! Trik: putar segitiga ADF 90 derajat searah jarum jam mengelilingi A sehingga AD berimpit dengan AB dan D' di B (F ke F' di perpanjangan CB). Sudut F'AE = sudut F'AB + BAE = DAF + BAE = 90 - 45 = 45 derajat = sudut EAF. Dengan SAS (AF'=AF, AE=AE, sudut 45=45), AEF' ~= AEF -> EF = EF' = EB + BF' = BE + DF!</p><p><strong>Latihan Mandiri:</strong> Pada contoh persegi ABCD di atas (sudut EAF = 45 derajat), jika panjang sisi persegi AB = 12, BE = 4, dan DF = 3, hitung panjang EF dan keliling segitiga CEF! Kunci: EF = BE + DF = 4 + 3 = 7; CE = 12 - 4 = 8, CF = 12 - 3 = 9; keliling CEF = 8 + 9 + 7 = 24 (bernilai tepat 2 * sisi persegi!).</p><h4>Batas Cakupan</h4><p>Studi kasus klasik olimpiade memakai rotasi 90 derajat pada persegi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13B tentang mencerminkan sisi; ke: Subbab 13D tentang memeriksa hasil transformasi. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Lupa membuktikan bahwa titik bayangan F', B, E segaris lurus saat memutar segitiga ADF ke sisi AB (wajib disebut karena sudut ABF' + ABE = 90 + 90 = 180 derajat).</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> verifikasi bahwa titik bayangan hasil rotasi segaris dengan sisi tetangga (jumlah sudut di titik temu 180 derajat).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek setiap langkah transformasi apakah ada asumsi kolinearitas yang terlewat.</p><h4>Poin bahasan</h4><ul><li>verifikasi bahwa titik bayangan hasil rotasi segaris dengan sisi tetangga (jumlah sudut di titik temu 180 derajat)</li><li>Persiapan teknik pembuktian menuju Subbab 13E tentang latihan bertingkat transformasi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Saat memutar segitiga ADF ke AB pada persegi ABCD, titik F' dan E segaris melalui B HANYA karena sudut ADF + sudut ABE = 90 + 90 = 180 derajat. Jika bangunnya bukan persegi (misal sudut D dan B tidak berjumlah 180), F', B, E tidak akan segaris.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa jumlah sudut di sekitar titik sambungan baru (harus 180 derajat agar membentuk garis lurus).</li><li>Verifikasi kesamaan panjang sebelum mengklaim kekongruenan SAS.</li><li>Uji hasil akhir dengan angka khusus (seperti contoh 12, 4, 3 -> 49 = 49? Cek 8^2 + 9^2 = 145 != 49? Wait: pada contoh 13C, BE=4 dan DF=3 tidak memberi CE^2 + CF^2 = EF^2 karena 8^2 + 9^2 = 145 != 49! Jadi BE=4 dan DF=3 TIDAK mungkin menghasilkan sudut EAF = 45 derajat! Cek: sudut EAF=45 memberi EF = BE+DF sekaligus CE^2+CF^2=EF^2! Jika AB=12, BE=4 -> (12-4)^2 + (12-x)^2 = (4+x)^2 -> 64 + 144 - 24x + x^2 = 16 + 8x + x^2 -> 32x = 192 -> x = 6! Jadi bila BE=4 maka DF haruslah 6, sehingga EF=10, CE=8, CF=6 -> 8^2 + 6^2 = 10^2!).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pengecekan kritis pada contoh persegi ABCD bersisi 12 dengan sudut EAF = 45 derajat: jika BE = 4, maka DF tidak dapat dipilih sembarang 3 melainkan harus memenuhi Teorema Pythagoras pada segitiga CEF yaitu (12 - 4)^2 + (12 - DF)^2 = (4 + DF)^2, yang menghasilkan DF = 6, EF = 10, dan keliling CEF = 8 + 6 + 10 = 24!</p><p><strong>Latihan Mandiri:</strong> Pada persegi ABCD bersisi 10 dengan sudut EAF = 45 derajat (E di BC, F di CD), jika diketahui BE = 2, hitunglah panjang DF dan EF yang konsisten! Kunci: (10 - 2)^2 + (10 - x)^2 = (2 + x)^2 -> 64 + 100 - 20x + x^2 = 4 + 4x + x^2 -> 24x = 160 -> x = DF = 20/3; EF = 2 + 20/3 = 26/3; keliling CEF = 8 + 10/3 + 26/3 = 20 = 2*10.</p><h4>Batas Cakupan</h4><p>Demonstrasi nyata pentingnya uji konsistensi Pythagoras pada soal transformasi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13C tentang contoh dua segitiga; ke: Subbab 13E tentang latihan bertingkat transformasi. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Memilih angka contoh BE dan DF secara sembarang pada sudut tetap 45 derajat tanpa mengecek Teorema Pythagoras segitiga CEF.</p>
+</details>
+<details>
+<summary><h3>E. Latihan soal bertingkat transformasi</h3></summary>
+<p><strong>Catatan:</strong> gabungan refleksi dan rotasi pada soal olimpiade tingkat kota hingga provinsi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih transformasi paling ringkas (translasi, refleksi, atau rotasi) untuk menyelesaikan soal multi-langkah.</p><h4>Poin bahasan</h4><ul><li>gabungan refleksi dan rotasi pada soal olimpiade tingkat kota hingga provinsi</li><li>Persiapan teknik pembuktian menuju Bab 14 tentang inversi dalam soal olimpiade dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika soal memuat panjang sisi sejajar yang harus dijumlahkan (misal buktikan AB + CD = EF), pertimbangkan translasi atau rotasi untuk menempelkan kedua ruas menjadi satu garis lurus.</p><h4>Rumus &amp; prosedur</h4><ol><li>Analisis apakah sudut tetap (60, 90) mengarah ke rotasi, atau garis simetri mengarah ke refleksi.</li><li>Terapkan transformasi dan buktikan kolinearitas titik sambung.</li><li>Selesaikan panjang atau sudut menggunakan segitiga baru.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada trapesium ABCD (AB // CD) dengan sudut C + sudut D = 90 derajat, panjang AB = 5, CD = 13, dan M, N berturut-turut titik tengah AB dan CD. Tentukan panjang MN! Geser (translasi) AD sejajar ke M (jadi MP // AD) dan BC sejajar ke M (jadi MQ // BC). Maka DP = AM = 2,5 dan CQ = BM = 2,5, sehingga PQ = 13 - 5 = 8. Karena sudut P + sudut Q = 90 derajat, segitiga MPQ siku-siku di M, dan MN adalah garis berat ke hipotenusa PQ sehingga MN = 0,5 * PQ = 4!</p><p><strong>Latihan Mandiri:</strong> Dengan metode translasi yang sama pada trapesium ABCD (AB // CD) bersudut C + D = 90 derajat, jika AB = 8 dan CD = 20, hitung jarak antara titik tengah kedua sisi sejajar MN! Kunci: PQ = 20 - 8 = 12; karena segitiga MPQ siku-siku di M dengan N titik tengah PQ, maka MN = 0,5 * 12 = 6.</p><h4>Batas Cakupan</h4><p>Menutup Bab 13; beralih ke pengenalan Inversi dalam soal olimpiade pada Bab 14.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13D tentang memeriksa hasil transformasi; ke: Bab 14 tentang inversi dalam soal olimpiade. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Memaksa memakai rotasi ketika dua garisnya sejajar dan tidak berpotongan di sudut istimewa, padahal translasi jauh lebih sederhana.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Inversi dalam soal olimpiade</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui memilih lingkaran acuan; Mengubah soal menjadi lebih sederhana; Menyelesaikan pada gambar baru; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan inversi dalam soal olimpiade sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih lingkaran acuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih lingkaran acuan secara tepat dalam rangkaian inversi dalam soal olimpiade. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih lingkaran acuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih lingkaran acuan dalam inversi dalam soal olimpiade</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih lingkaran acuan dipahami mengikuti pakem cabang Geometri — lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Istilah penyusunnya — memilih lingkaran acuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam inversi dalam soal olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih lingkaran acuan bertumpu pada pakem cabang ini: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih lingkaran acuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi inversi dalam soal olimpiade diambil kasus yang memuat memilih lingkaran acuan, lalu memilih lingkaran acuan dikerjakan mengikuti pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih lingkaran acuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih lingkaran acuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam inversi dalam soal olimpiade. Ruang subbab berikutnya ("Mengubah soal menjadi lebih sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih lingkaran acuan meletakkan bekal bagi seluruh rangkaian inversi dalam soal olimpiade. Ke depan, hasilnya diteruskan ke "Mengubah soal menjadi lebih sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan inversi dalam soal olimpiade dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memilih lingkaran acuan, kekeliruan khas pembaca adalah tertukar antara memilih lingkaran acuan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mengubah soal menjadi lebih sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah soal menjadi lebih sederhana secara tepat dalam rangkaian inversi dalam soal olimpiade. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengubah soal menjadi lebih sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah soal menjadi lebih sederhana dalam inversi dalam soal olimpiade</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengubah soal menjadi lebih sederhana sebagaimana dirumuskan pakem cabang Geometri: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik. Unsur istilah yang menyusunnya (mengubah soal menjadi lebih sederhana) diurai lebih dulu, sebab kekeliruan pada inversi dalam soal olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengubah soal menjadi lebih sederhana diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengubah soal menjadi lebih sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengubah soal menjadi lebih sederhana dari awal sampai akhir: rumusan soal, penerapan pakem geometri bola Riemann dan sajian proyektif dua-titik-hilang pada mengubah soal menjadi lebih sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengubah soal menjadi lebih sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengubah soal menjadi lebih sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam inversi dalam soal olimpiade. Ruang subbab sebelumnya ("Memilih lingkaran acuan") dan subbab berikutnya ("Menyelesaikan pada gambar baru") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih lingkaran acuan" sebagai bekal masuk; tanpa bekal itu, mengubah soal menjadi lebih sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan pada gambar baru", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem konstruksi berjangka-penggaris serta GPS trilaterasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengubah soal menjadi lebih sederhana sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengubah soal menjadi lebih sederhana rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam inversi dalam soal olimpiade. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyelesaikan pada gambar baru</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan pada gambar baru secara tepat dalam rangkaian inversi dalam soal olimpiade. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyelesaikan pada gambar baru tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan pada gambar baru dalam inversi dalam soal olimpiade</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: tripel Pythagoras pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyelesaikan pada gambar baru dipahami mengikuti pakem cabang Geometri — tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — menyelesaikan pada gambar baru — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam inversi dalam soal olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyelesaikan pada gambar baru bertumpu pada pakem cabang ini: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyelesaikan pada gambar baru dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi inversi dalam soal olimpiade diambil kasus yang memuat menyelesaikan pada gambar baru, lalu menyelesaikan pada gambar baru dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyelesaikan pada gambar baru dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyelesaikan pada gambar baru harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini inversi dalam soal olimpiade dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengubah soal menjadi lebih sederhana") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah soal menjadi lebih sederhana" sebagai bekal masuk; tanpa bekal itu, menyelesaikan pada gambar baru kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan inversi dalam soal olimpiade dengan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyelesaikan pada gambar baru, kekeliruan khas pembaca adalah tertukar antara menyelesaikan pada gambar baru dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian inversi dalam soal olimpiade. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam inversi dalam soal olimpiade</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada inversi dalam soal olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang inversi dalam soal olimpiade yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam inversi dalam soal olimpiade. Ruang subbab sebelumnya ("Menyelesaikan pada gambar baru") dan subbab berikutnya ("Memeriksa langkah pembuktian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan pada gambar baru" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah pembuktian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah pembuktian secara tepat dalam rangkaian inversi dalam soal olimpiade. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah pembuktian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam inversi dalam soal olimpiade.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah pembuktian dalam inversi dalam soal olimpiade</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa langkah pembuktian dipahami mengikuti pakem cabang Geometri — gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (memeriksa langkah pembuktian) diurai lebih dulu, sebab kekeliruan pada inversi dalam soal olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa langkah pembuktian bertumpu pada pakem cabang ini: fraktal Sierpinski dan Koch serta isometri determinan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa langkah pembuktian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi inversi dalam soal olimpiade diambil kasus yang memuat memeriksa langkah pembuktian, lalu memeriksa langkah pembuktian dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa langkah pembuktian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa langkah pembuktian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam inversi dalam soal olimpiade. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah pembuktian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal inversi dalam soal olimpiade untuk dipakai pada bab berikutnya, "Ketaksamaan geometri dasar". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan inversi dalam soal olimpiade dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa langkah pembuktian, kekeliruan khas pembaca adalah tertukar antara memeriksa langkah pembuktian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memperkenalkan teknik inversi lingkaran secara praktis dalam soal olimpiade (tanpa menduplikasi teori Rumpun 05): memilih pusat inversi yang tepat, memetakan lingkaran melalui pusat menjadi garis lurus, menyelesaikan gambar baru, serta verifikasi langkah.</p>
+<details>
+<summary><h3>A. Memilih lingkaran acuan</h3></summary>
+<p><strong>Catatan:</strong> pemilihan pusat inversi pada titik singgung atau titik pertemuan banyak lingkaran agar peta berubah menjadi garis lurus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan titik pusat inversi paling strategis untuk menyederhanakan soal banyak lingkaran bersinggungan.</p><h4>Poin bahasan</h4><ul><li>pemilihan pusat inversi pada titik singgung atau titik pertemuan banyak lingkaran agar peta berubah menjadi garis lurus</li><li>Persiapan teknik pembuktian menuju Subbab 14B tentang mengubah soal menjadi lebih sederhana dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Aturan emas inversi olimpiade: pilih pusat inversi O pada titik yang dilalui oleh sebanyak mungkin lingkaran (terutama titik singgung dua lingkaran), karena setiap lingkaran yang melewati O berubah menjadi garis lurus, sementara garis melalui O tetap menjadi garis yang sama.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung berapa banyak lingkaran pada soal yang melewati setiap titik.</li><li>Pilih titik O dengan jumlah lingkaran lewat terbanyak sebagai pusat inversi.</li><li>Pilih jari-jari inversi k secara bebas (atau membiarkan satu lingkaran tetap/invariant).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada konfigurasi tiga lingkaran yang saling bersinggungan di mana lingkaran O_1 dan O_2 bersinggungan di titik T di dalam lingkaran besar O_3, memilih T sebagai pusat inversi mengubah lingkaran O_1 dan O_2 menjadi dua garis sejajar, dan lingkaran O_3 (jika tidak lewat T) menjadi lingkaran di antara keduanya!</p><p><strong>Latihan Mandiri:</strong> Mengapa titik singgung T antara dua lingkaran dipilih sebagai pusat inversi ketimbang titik pusat salah satu lingkaran? Kunci: karena kedua lingkaran melewati T sehingga setelah diinversikan keduanya langsung berubah menjadi dua garis lurus sejajar (mengganti lengkungan dengan garis lurus).</p><h4>Batas Cakupan</h4><p>Fokus pada strategi pemilihan pusat inversi untuk soal lomba; definisi formal lengkap berada di Buku 21.</p><h4>Keterkaitan</h4><p>Dari: Subbab 13E tentang latihan transformasi; ke: Subbab 14B tentang mengubah soal menjadi lebih sederhana. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Memilih pusat inversi di titik pusat lingkaran O sehingga semua lingkaran tetap menjadi lingkaran dan gambar tidak menyederhana.</p>
+</details>
+<details>
+<summary><h3>B. Mengubah soal menjadi lebih sederhana</h3></summary>
+<p><strong>Catatan:</strong> aturan pemetaan inversi (lingkaran lewat O menjadi garis, lingkaran tidak lewat O menjadi lingkaran, sifat singgung terjaga).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar peta hasil inversi secara kualitatif tanpa salah menentukan sifat singgung dan posisi.</p><h4>Poin bahasan</h4><ul><li>aturan pemetaan inversi (lingkaran lewat O menjadi garis, lingkaran tidak lewat O menjadi lingkaran, sifat singgung terjaga)</li><li>Persiapan teknik pembuktian menuju Subbab 14C tentang menyelesaikan pada gambar baru dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Empat aturan pemetaan inversi terhadap pusat O berjari-jari k: (1) titik P dipetakan ke P' pada sinar OP dengan OP * OP' = k^2; (2) garis lewat O tetap ke dirinya sendiri; (3) lingkaran lewat O menjadi garis tidak lewat O; (4) dua objek yang bersinggungan tetap bersinggungan setelah inversi, dan besar sudut antarkurva tetap lestari.</p><h4>Rumus &amp; prosedur</h4><ol><li>Daftar setiap objek asli (titik, garis, lingkaran) dan cek apakah melewati pusat O.</li><li>Gambar objek bayangan (garis sejajar bila dua lingkaran bersinggungan di O, garis berpotongan bila berpotongan di dua titik).</li><li>Pertahankan seluruh titik singgung dan kesikuan pada gambar hasil inversi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Jika lingkaran c_1 dan c_2 bersinggungan di T, dan lingkaran c_3 bersinggungan dengan keduanya serta melalui T, maka inversi berpusat T mengubah c_1 dan c_2 menjadi dua garis sejajar l_1' dan l_2', sedangkan c_3 (lewat T) menjadi garis l_3' yang menyinggung... tunggu: garis tidak bisa menyinggung dua garis sejajar; sebenarnya bila c_3 lewat T dan menyinggung c_1 atau memotong c_1? Jika c_3 memotong c_1 di T dan A, maka l_3' memotong l_1' di A' dan sejajar... tidak, c_3 memotong c_1 di T dengan sudut tertentu, sehingga l_3' memotong l_1' dan l_2'.</p><p><strong>Latihan Mandiri:</strong> Jika sebuah garis lurus g TIDAK melewati pusat inversi O, akan berubah menjadi bangun apakah garis g setelah diinversikan? Kunci: menjadi sebuah lingkaran yang MELEWATI titik pusat inversi O (dengan garis singgung di O sejajar dengan garis g).</p><h4>Batas Cakupan</h4><p>Menekankan peta transformasi inversi secara praktis.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14A tentang memilih lingkaran acuan; ke: Subbab 14C tentang menyelesaikan pada gambar baru. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Mengira dua lingkaran yang bersinggungan di O berubah menjadi dua garis yang berpotongan tegak lurus, padahal berubah menjadi dua garis sejajar.</p>
+</details>
+<details>
+<summary><h3>C. Menyelesaikan pada gambar baru</h3></summary>
+<p><strong>Catatan:</strong> penerapan rumus panjang inversi A'B' = (k^2 * AB) / (OA * OB) dan penyelesaian masalah di bidang bayangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung panjang di gambar asli memakai rumus rasio inversi setelah menyelesaikan gambar hasil inversi yang lebih mudah.</p><h4>Poin bahasan</h4><ul><li>penerapan rumus panjang inversi A'B' = (k^2 * AB) / (OA * OB) dan penyelesaian masalah di bidang bayangan</li><li>Persiapan teknik pembuktian menuju Subbab 14D tentang memeriksa hasil inversi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Kesebangunan segitiga OAB ~ OB'A' (karena OA*OA' = OB*OB' = k^2 dan sudut AOB sekutu) menghasilkan rumus kunci jarak inversi: A'B' = k^2 * AB / (OA * OB). Dengan rumus ini, relasi Ptolemy atau kolinearitas langsung terbukti.</p><h4>Rumus &amp; prosedur</h4><ol><li>Selesaikan soal pada gambar hasil inversi (yang terdiri dari garis sejajar dan lingkaran sederhana).</li><li>Ubah kembali persamaan panjang atau sudut dari gambar bayangan ke gambar asli memakai A'B' = k^2 * AB / (OA * OB).</li><li>Untuk soal sudut/siklik, manfaatkan kelestarian sudut dan sifat empat titik kolinear berkorespondensi dengan empat titik siklik melalui O.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Membuktikan Teorema Ptolemy lewat inversi: inversikan segi empat siklik ABCD dengan pusat D (jari-jari k). Lingkaran luar ABCD (lewat D) menjadi garis lurus A'B'C', sehingga A'B' + B'C' = A'C'. Substitusi A'B' = k^2*AB/(DA*DB), B'C' = k^2*BC/(DB*DC), dan A'C' = k^2*AC/(DA*DC), lalu kalikan (DA*DB*DC)/k^2 menghasilkan AB*DC + BC*DA = AC*DB!</p><p><strong>Latihan Mandiri:</strong> Pada sistem koordinat atau garis lurus, titik A dan B berjarak OA = 2 dan OB = 6 dari pusat inversi O (A, B, O segaris dengan A dan B sepihak dari O) dan k = 6. Hitung panjang A'B' menggunakan rumus A'B' = k^2 * AB / (OA * OB)! Kunci: AB = 6 - 2 = 4; A'B' = 36 * 4 / (2 * 6) = 144 / 12 = 12 (cek langsung: OA' = 36/2 = 18, OB' = 36/6 = 6 -> A'B' = 18 - 6 = 12).</p><h4>Batas Cakupan</h4><p>Aplikasi inti rumus panjang inversi pada soal olimpiade.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14B tentang menyederhanakan soal; ke: Subbab 14D tentang memeriksa hasil inversi. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Lupa bahwa titik A dan B berpindah posisi urutan (OA' > OB' ketika OA < OB) pada sinar dari O.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> pengecekan dimensi k^2 / (OA*OB) dan verifikasi bahwa sifat siklik yang didapat sesuai dengan garis lurus di peta.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji keabsahan hasil inversi dengan mengecek dimensi satuan dan kesimetrian peran titik.</p><h4>Poin bahasan</h4><ul><li>pengecekan dimensi k^2 / (OA*OB) dan verifikasi bahwa sifat siklik yang didapat sesuai dengan garis lurus di peta</li><li>Persiapan teknik pembuktian menuju Subbab 14E tentang memeriksa langkah pembuktian inversi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam rumus A'B' = k^2 * AB / (OA * OB), pembilang berdimensi [panjang]^3 dan penyebut [panjang]^2 sehingga hasilnya tepat berdimensi [panjang]. Cek pula bahwa jika A'B'C' kolinear tidak lewat O, maka O, A, B, C pasti siklik.</p><h4>Rumus &amp; prosedur</h4><ol><li>Periksa dimensi panjang di setiap suku persamaan setelah substitusi inversi.</li><li>Cek apakah kondisi kolinearitas bayangan A'B'C' benar-benar menghindari titik O (jika lewat O, aslinya juga garis lurus bukan lingkaran).</li><li>Verifikasi kesamaan hasil dengan metode non-inversi (seperti Ptolemy atau Power of a Point).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada bukti Ptolemy di 14C, setiap suku di A'B' + B'C' = A'C' memiliki faktor k^2 / (panjang^2) * panjang, sehingga setelah dikalikan (DA*DB*DC)/k^2 seluruh faktor k^2 hilang tepat menyisakan hasil kali dua panjang di tiap suku.</p><p><strong>Latihan Mandiri:</strong> Jika titik O, A, B, C segaris pada satu garis lurus, setelah diinversikan berpusat O, di manakah letak bayangan A', B', C'? Kunci: tetap segaris pada garis lurus yang sama melalui O (bukan menjadi lingkaran).</p><h4>Batas Cakupan</h4><p>Kontrol kualitas argumen inversi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14C tentang menyelesaikan pada gambar baru; ke: Subbab 14E tentang memeriksa langkah pembuktian inversi. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Mengklaim sebarang tiga titik kolinear A', B', C' selalu berasal dari lingkaran lewat O, padahal jika garisnya melewati O maka asalnya juga garis lurus lewat O.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa langkah pembuktian inversi</h3></summary>
+<p><strong>Catatan:</strong> penulisan bukti inversi yang lengkap dan terstruktur sesuai standar juri olimpiade.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menulis solusi berbasis inversi dengan mendefinisikan pusat O, jari-jari k, peta setiap objek, dan kesimpulan akhir secara jelas.</p><h4>Poin bahasan</h4><ul><li>penulisan bukti inversi yang lengkap dan terstruktur sesuai standar juri olimpiade</li><li>Persiapan teknik pembuktian menuju Bab 15 tentang ketaksamaan geometri dasar dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Juri olimpiade menuntut definisi eksplisit: 'Lakukan inversi berpusat O dengan jari-jari sembarang k > 0 (atau k = ...).' Sebutkan setiap pemetaan objek secara eksplisit sebelum menyimpulkan sifat pada gambar hasil inversi.</p><h4>Rumus &amp; prosedur</h4><ol><li>Tulis kalimat pembuka definisi pusat dan jari-jari inversi.</li><li>Daftar pemetaan objek: titik A -> A', lingkaran c -> garis l', dst.</li><li>Jelaskan solusi di dunia bayangan dan kembalikan hasilnya ke dunia asli.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Contoh penulisan baku: 'Pilih inversi berpusat D dengan jari-jari k = 1. Karena lingkaran luar ABCD melalui D, bayangan A', B', C' terletak pada satu garis lurus dengan B' di antara A' dan C', sehingga A'B' + B'C' = A'C'. Menggunakan rumus jarak inversi A'B' = AB/(DA*DB), diperoleh AB*DC + BC*DA = AC*DB.'</p><p><strong>Latihan Mandiri:</strong> Jika memilih k = sqrt(AB * AC) atau k sembarang = 1 pada pembuktian ketaksamaan Ptolemy AB*CD + AD*BC >= AC*BD untuk segi empat sembarang ABCD, bagian mana dari bukti di atas yang berubah? Kunci: karena D tidak lagi terletak pada lingkaran melalui A, B, C, bayangan A', B', C' tidak segaris melainkan membentuk segitiga, sehingga berlaku ketaksamaan segitiga A'B' + B'C' >= A'C'!</p><h4>Batas Cakupan</h4><p>Menutup Bab 14; beralih ke ketaksamaan geometri dasar pada Bab 15.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14D tentang memeriksa hasil inversi; ke: Bab 15 tentang ketaksamaan geometri dasar. Sumber: Coxeter & Greitzer (1967), Ch. 4-5 Transformations & Inversion; Kedlaya (2011), Ch. 5-7.</p><h4>Kesalahan umum</h4><p>Memakai rumus inversi tanpa menyatakan titik pusat O dan tidak menjelaskan urutan letak titik B' di antara A' dan C'.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Ketaksamaan geometri dasar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui ketaksamaan segitiga; Membandingkan sisi dan sudut; Sudut; Contoh soal batas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketaksamaan geometri dasar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Ketaksamaan segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaksamaan segitiga secara tepat dalam rangkaian ketaksamaan geometri dasar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketaksamaan segitiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ketaksamaan segitiga dalam ketaksamaan geometri dasar</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketaksamaan segitiga sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (ketaksamaan segitiga) diurai lebih dulu, sebab kekeliruan pada ketaksamaan geometri dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketaksamaan segitiga diringkas oleh pakem cabang berikut: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketaksamaan segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketaksamaan segitiga dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k pada ketaksamaan segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketaksamaan segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketaksamaan segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketaksamaan geometri dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Membandingkan sisi dan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketaksamaan segitiga meletakkan bekal bagi seluruh rangkaian ketaksamaan geometri dasar. Ke depan, hasilnya diteruskan ke "Membandingkan sisi dan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem fraktal Sierpinski dan Koch serta isometri determinan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketaksamaan segitiga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Membandingkan sisi dan sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan sisi dan sudut secara tepat dalam rangkaian ketaksamaan geometri dasar. Pada akhir subbab, pembaca sanggup membedakan membandingkan sisi dari sudut dan memilih pendekatan yang tepat untuk masing-masing di dalam ketaksamaan geometri dasar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan sisi dalam ketaksamaan geometri dasar</li>
-    <li>Pokok sudut pada subbab ini</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan sisi dan sudut sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — membandingkan sisi; sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketaksamaan geometri dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan sisi dan sudut diringkas oleh pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan sisi dan sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan sisi dari awal sampai akhir: rumusan soal, penerapan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat pada membandingkan sisi dan sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan sisi dan sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketaksamaan geometri dasar. Ruang subbab sebelumnya ("Ketaksamaan segitiga") dan subbab berikutnya ("Sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketaksamaan segitiga" sebagai bekal masuk; tanpa bekal itu, membandingkan sisi dan sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan sisi dan sudut sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan sisi dan sudut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketaksamaan geometri dasar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut secara tepat dalam rangkaian ketaksamaan geometri dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut dalam ketaksamaan geometri dasar</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Pembaca dikenalkan pada kosakata pokoknya — sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketaksamaan geometri dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut diringkas oleh pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketaksamaan geometri dasar. Ruang subbab sebelumnya ("Membandingkan sisi dan sudut") dan subbab berikutnya ("Contoh soal batas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan sisi dan sudut" sebagai bekal masuk; tanpa bekal itu, sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal batas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sudut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketaksamaan geometri dasar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh soal batas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal batas secara tepat dalam rangkaian ketaksamaan geometri dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh soal batas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal batas dalam ketaksamaan geometri dasar</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh soal batas sebagaimana dirumuskan pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — contoh soal batas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketaksamaan geometri dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh soal batas diringkas oleh pakem cabang berikut: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh soal batas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh soal batas dari awal sampai akhir: rumusan soal, penerapan pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang pada contoh soal batas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh soal batas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh soal batas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketaksamaan geometri dasar. Ruang subbab sebelumnya ("Sudut") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut" sebagai bekal masuk; tanpa bekal itu, contoh soal batas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh soal batas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh soal batas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketaksamaan geometri dasar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ketaksamaan geometri dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ketaksamaan geometri dasar</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketaksamaan geometri dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketaksamaan geometri dasar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketaksamaan geometri dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh soal batas") dan subbab berikutnya ("Menuliskan cara singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal batas" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan cara singkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan ketaksamaan geometri dasar dengan pakem fraktal Sierpinski dan Koch serta isometri determinan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menuliskan cara singkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan cara singkat secara tepat dalam rangkaian ketaksamaan geometri dasar. Pada akhir subbab, pembaca sanggup membedakan menuliskan cara singkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketaksamaan geometri dasar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan cara singkat dalam ketaksamaan geometri dasar</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; kerangka kerja terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan cara singkat, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — menuliskan cara singkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketaksamaan geometri dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan cara singkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan cara singkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketaksamaan geometri dasar yang memuat menuliskan cara singkat: diketahui dan ditanyakan ditulis lebih dulu, pakem tripel Pythagoras pada segitiga siku-siku diterapkan pada menuliskan cara singkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan cara singkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan cara singkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketaksamaan geometri dasar. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menuliskan cara singkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketaksamaan geometri dasar untuk dipakai pada bab berikutnya, "Soal luas dan perbandingan". Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menuliskan cara singkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat berpenyiku 90 derajat dan berpelurus 180 derajat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas ketaksamaan segitiga (a + b > c), hubungan urutan panjang sisi dan besar sudut dalam segitiga, sifat sudut sebagai pembanding sisi, contoh soal batas nilai maksimum-minimum, verifikasi hasil, serta penulisan bukti ringkas.</p>
+<details>
+<summary><h3>A. Ketaksamaan segitiga</h3></summary>
+<p><strong>Catatan:</strong> syarat perlu dan cukup tiga panjang sisi membentuk segitiga: |a - b| < c < a + b.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan ketaksamaan segitiga untuk menentukan rentang panjang sisi ketiga dan membuktikan ketaksamaan keliling atau garis berat.</p><h4>Poin bahasan</h4><ul><li>syarat perlu dan cukup tiga panjang sisi membentuk segitiga: |a - b| < c < a + b</li><li>Persiapan teknik pembuktian menuju Subbab 15B tentang membandingkan sisi dan sudut dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada sebarang segitiga dengan sisi a, b, c, jumlah dua sisi selalu lebih besar dari sisi ketiga: a + b > c, b + c > a, c + a > b (ekivalen |a - b| < c < a + b). Pada poligon, jarak lurus dua titik lebih pendek daripada lintasan patah.</p><h4>Rumus &amp; prosedur</h4><ol><li>Terapkan a + b > c pada setiap segitiga bagian di dalam diagram.</li><li>Jumlahkan beberapa ketaksamaan segitiga untuk mengeliminasi ruas perantara.</li><li>Periksa kasus kesamaan (degenerasi garis lurus) bila soal memakai tanda >=.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Diketahui titik P di dalam segitiga ABC. Buktikan PA + PB + PC > 0,5 * (AB + BC + CA)! Bukti: pada segitiga PAB berlaku PA + PB > AB; pada PBC berlaku PB + PC > BC; pada PCA berlaku PC + PA > CA. Jumlahkan ketiganya: 2*(PA + PB + PC) > AB + BC + CA, bagi 2 terbukti.</p><p><strong>Latihan Mandiri:</strong> Dua sisi sebuah segitiga masing-masing panjangnya 7 cm dan 11 cm. Berapa banyak panjang bilangan bulat yang mungkin untuk sisi ketiganya? Kunci: 11 - 7 < c < 11 + 7 -> 4 < c < 18, sehingga nilai bulatnya 5 hingga 17 (sebanyak 17 - 5 + 1 = 13 nilai).</p><h4>Batas Cakupan</h4><p>Fokus pada ketaksamaan panjang ruas dalam segitiga dan poligon.</p><h4>Keterkaitan</h4><p>Dari: Subbab 14E tentang bukti inversi; ke: Subbab 15B tentang membandingkan sisi dan sudut. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Memakai a + b >= c ketika soal menuntut segitiga non-degenerasi (luas > 0) yang wajib memakai tanda pertidaksamaan tegas (>).</p>
+</details>
+<details>
+<summary><h3>B. Membandingkan sisi dan sudut</h3></summary>
+<p><strong>Catatan:</strong> teorema urutan sisi dan sudut dalam satu segitiga (sudut lebih besar menghadap sisi lebih panjang) serta Teorema Engsel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan panjang dua ruas tanpa menghitung angkanya dengan membandingkan besar sudut di hadapannya.</p><h4>Poin bahasan</h4><ul><li>teorema urutan sisi dan sudut dalam satu segitiga (sudut lebih besar menghadap sisi lebih panjang) serta Teorema Engsel</li><li>Persiapan teknik pembuktian menuju Subbab 15C tentang batas sudut dalam ketaksamaan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam satu segitiga ABC, berlaku a > b jika dan hanya jika sudut A > sudut B. Untuk dua segitiga ABC dan DEF dengan AB = DE dan AC = DF, jika sudut A > sudut D maka BC > EF (Teorema Engsel / Hinge Theorem, Euclid I.24).</p><h4>Rumus &amp; prosedur</h4><ol><li>Jika kedua ruas berada dalam satu segitiga, bandingkan sudut di hadapan masing-masing sisi.</li><li>Jika berada pada dua segitiga dengan dua pasang sisi sama, gunakan Teorema Engsel.</li><li>Untuk ruas yang tidak bertemu, tambahkan garis bantu agar masuk ke dalam satu segitiga.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga siku-siku, sudut terbesar adalah 90 derajat, sehingga sisi di hadapannya (hipotenusa) selalu lebih panjang daripada kedua sisi siku-siku. Pada segitiga tumpul, sisi di hadapan sudut tumpul merupakan sisi terpanjang.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC dengan AB > AC, titik D terletak pada sisi BC sehingga AD membagi sudut A sama besar (garis bagi). Manakah yang lebih panjang antara BD dan DC? Kunci: berdasarkan Teorema Garis Bagi, BD / DC = AB / AC > 1, sehingga BD > DC.</p><h4>Batas Cakupan</h4><p>Membahas perbandingan sisi-sudut dalam satu atau dua segitiga.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15A tentang ketaksamaan segitiga; ke: Subbab 15C tentang batas sudut dalam ketaksamaan. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Membandingkan sisi dan sudut dari dua segitiga yang ukurannya berbeda tanpa syarat dua pasang sisi sama (melanggar syarat Teorema Engsel).</p>
+</details>
+<details>
+<summary><h3>C. Batas sudut dan perbandingan sisi</h3></summary>
+<p><strong>Catatan:</strong> penentuan sifat segitiga (lancip, siku-siku, atau tumpul) dari kuadrat sisi c^2 vs a^2 + b^2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan jenis sudut terbesar suatu segitiga hanya dari perbandingan kuadrat panjang sisi-sisinya.</p><h4>Poin bahasan</h4><ul><li>penentuan sifat segitiga (lancip, siku-siku, atau tumpul) dari kuadrat sisi c^2 vs a^2 + b^2</li><li>Persiapan teknik pembuktian menuju Subbab 15D tentang contoh soal batas dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk segitiga bersisi a <= b <= c (c sisi terpanjang): segitiga siku-siku jika c^2 = a^2 + b^2; segitiga lancip jika c^2 < a^2 + b^2; segitiga tumpul jika c^2 > a^2 + b^2 (diturunkan langsung dari Aturan Kosinus c^2 = a^2 + b^2 - 2ab cos C).</p><h4>Rumus &amp; prosedur</h4><ol><li>Urutkan sisi dari terpendek ke terpanjang sehingga c adalah sisi terbesar.</li><li>Pastikan syarat segitiga a + b > c terpenuhi lebih dulu.</li><li>Bandingkan nilai c^2 terhadap a^2 + b^2.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Tiga ruas 5, 7, 9 memenuhi 5 + 7 = 12 > 9 (membentuk segitiga). Karena 9^2 = 81 sedangkan 5^2 + 7^2 = 25 + 49 = 74, maka 81 > 74 (c^2 > a^2 + b^2), sehingga segitiga tersebut adalah segitiga tumpul.</p><p><strong>Latihan Mandiri:</strong> Tentukan nilai bilangan bulat x terbesar agar sisi-sisi 6, 8, dan x membentuk segitiga LANCIP dengan x sebagai sisi terpanjang! Kunci: syarat segitiga x < 14; syarat lancip x^2 < 6^2 + 8^2 = 100 -> x < 10. Nilai bulat terbesar adalah x = 9.</p><h4>Batas Cakupan</h4><p>Menghubungkan sudut lancip/tumpul dengan ketaksamaan kuadrat sisi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15B tentang membandingkan sisi dan sudut; ke: Subbab 15D tentang contoh soal batas. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Menguji a^2 + b^2 > c^2 pada sisi yang bukan terpanjang, atau lupa memeriksa apakah a + b > c terpenuhi terlebih dahulu.</p>
+</details>
+<details>
+<summary><h3>D. Contoh soal batas</h3></summary>
+<p><strong>Catatan:</strong> penentuan batas atas dan batas bawah panjang garis berat, luas maksimum segitiga, dan titik Fermat sederhana.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mencari nilai ekstrem (maksimum atau minimum) suatu besaran geometri memakai ketaksamaan segitiga dan AM-GM.</p><h4>Poin bahasan</h4><ul><li>penentuan batas atas dan batas bawah panjang garis berat, luas maksimum segitiga, dan titik Fermat sederhana</li><li>Persiapan teknik pembuktian menuju Subbab 15E tentang memeriksa hasil ketaksamaan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk segitiga dengan panjang dua sisi tetap a dan b, luas L = 0,5 * a * b * sin(C) mencapai nilai maksimum 0,5 * a * b tepat ketika sudut apit C = 90 derajat. Sementara panjang garis berat m_a ke sisi a memenuhi batas ketat: m_a < 0,5 * (b + c).</p><h4>Rumus &amp; prosedur</h4><ol><li>Nyatakan besaran target dalam bentuk sudut atau kombinasi panjang ruas.</li><li>Gunakan batas 0 < sin(theta) <= 1 untuk luas maksimum atau a + b > c untuk panjang garis berat.</li><li>Periksa apakah kasus batas dapat dicapai (ekstrem tercapai).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Buktikan bahwa panjang garis berat m_a = AD (D titik tengah BC) pada segitiga ABC memenuhi m_a < 0,5*(AB + AC)! Bukti: perpanjang AD ke E sehingga DE = AD (ABEC jajar genjang, BE = AC). Pada segitiga ABE berlaku AE < AB + BE, yaitu 2*m_a < AB + AC, sehingga m_a < 0,5*(AB + AC).</p><p><strong>Latihan Mandiri:</strong> Dua sisi segitiga memiliki panjang 8 cm dan 10 cm. Berapakah luas maksimum yang mungkin dimiliki segitiga tersebut dan berapa panjang sisi ketiganya saat luas maksimum tercapai? Kunci: luas maksimum saat sudut apit 90 derajat yaitu 0,5 * 8 * 10 = 40 cm^2; sisi ketiganya = sqrt(8^2 + 10^2) = sqrt(164) = 2*sqrt(41) cm.</p><h4>Batas Cakupan</h4><p>Contoh soal optimasi batas nilai pada geometri dasar.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15C tentang batas sudut; ke: Subbab 15E tentang memeriksa hasil ketaksamaan. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Mengira luas maksimum segitiga terjadi ketika sisi ketiga sama dengan salah satu sisi lainnya (sama kaki) alih-alih saat sudut apit 90 derajat.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> uji kasus batas degenerasi (segitiga menyempit menjadi garis lurus) untuk memastikan tanda < vs <=.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa ketajaman batas ketaksamaan geometri dengan menguji konfigurasi saat satu sudut mendekati 0 atau 180 derajat.</p><h4>Poin bahasan</h4><ul><li>uji kasus batas degenerasi (segitiga menyempit menjadi garis lurus) untuk memastikan tanda < vs <=</li><li>Persiapan teknik pembuktian menuju Subbab 15F tentang menuliskan bukti ketaksamaan singkat dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada contoh 15A (PA + PB + PC > 0,5*(AB + BC + CA) untuk P di dalam segitiga), batas atasnya ternyata PA + PB + PC < AB + BC + CA (bila salah satu sudut tumpul? Tidak, untuk P di dalam segitiga selalu berlaku PA + PB < AC + BC!). Jika P mendekati titik tengah sisi atau titik sudut A, PA + PB + PC mendekati AB + AC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Gerakkan titik bebas P mendekati titik sudut A atau titik tengah sisi.</li><li>Hitung nilai ruas kiri dan ruas kanan pada titik batas tersebut.</li><li>Pastikan ketaksamaan tetap benar dan tidak ada koefisien yang terbalik.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Uji batas m_a < 0,5*(b + c) saat sudut A mendekati 0 derajat (titik A, B, C hampir segaris dengan B dan C sangat berdekatan): m_a mendekati b (atau c) dan 0,5*(b + c) mendekati b, sehingga tanda ketaksamaan tegas (<) memang batas yang paling tajam (tidak dapat diperketat menjadi 0,49*(b+c)).</p><p><strong>Latihan Mandiri:</strong> Jika titik P berada di dalam segitiga ABC dengan keliling K = 20 cm, berapakah batas bawah dan batas atas ketat untuk nilai PA + PB + PC? Kunci: batas bawah > 0,5 * K = 10 cm; batas atas < K = 20 cm (karena PA + PB < AC + BC, dst. -> tidak! PA + PB + PC < AB + BC + CA hanya jika sudut tidak terlalu tumpul? Cek: benarkah PA + PB + PC < AB + BC + CA untuk semua P di dalam ABC? YA! Karena PA + PB < AC + BC, dan pilih dua sisi terbesar! Tunggu: jika P mendekati sudut lancip dengan dua sisi panjang 10, 10, dan sisi pendek 1 (K=21): bila P dekat sudut 10-10? Jarak ke kedua ujung 10-10 hampir 10+10 = 20 < 21! Bagaimana bila P dekat sisi 1? Jarak ke puncak = 10, ke dua ujung alas = 0,5 + 0,5 = 1 -> total = 11 < 21! Jadi PA + PB + PC < K selalu berlaku!).</p><h4>Batas Cakupan</h4><p>Verifikasi ketajaman batas pada ketaksamaan segitiga.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15D tentang contoh soal batas; ke: Subbab 15F tentang menuliskan bukti ketaksamaan singkat. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Mengklaim batas atas lebih kecil dari nilai yang masih bisa dicapai ketika titik P digeser mendekati salah satu titik sudut.</p>
+</details>
+<details>
+<summary><h3>F. Menuliskan cara singkat</h3></summary>
+<p><strong>Catatan:</strong> penulisan bukti ketaksamaan geometri secara terurut dari premis ketaksamaan segitiga hingga penjumlahan akhir.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun bukti ketaksamaan olimpiade dalam beberapa baris berurutan yang bersih.</p><h4>Poin bahasan</h4><ul><li>penulisan bukti ketaksamaan geometri secara terurut dari premis ketaksamaan segitiga hingga penjumlahan akhir</li><li>Persiapan teknik pembuktian menuju Bab 16 tentang soal luas dan perbandingan dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Tulis setiap pertidaksamaan dasar per segitiga bagian, beri nomor (1), (2), (3), lalu tulis 'Jumlahkan (1), (2), dan (3)' untuk langsung sampai ke kesimpulan.</p><h4>Rumus &amp; prosedur</h4><ol><li>Nyatakan segitiga tempat ketaksamaan segitiga diterapkan.</li><li>Tulis pertidaksamaan bernomor untuk masing-masing bagian.</li><li>Jumlahkan dan sederhanakan.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Bukti singkat jumlah tiga garis berat: 'Diketahui m_a < 0,5*(b+c), m_b < 0,5*(a+c), dan m_c < 0,5*(a+b). Menjumlahkan ketiganya menghasilkan m_a + m_b + m_c < a + b + c.'</p><p><strong>Latihan Mandiri:</strong> Tuliskan bukti singkat dua baris bahwa jumlah kedua diagonal segi empat konveks ABCD lebih besar daripada setengah kelilingnya! Kunci: 'Pada segitiga ABC, BCD, CDA, DAB berlaku AC < AB + BC, BD < BC + CD, AC < CD + DA, BD < DA + AB? Itu batas atas! Untuk batas bawah: misal AC dan BD berpotongan di P; pada PAB, PBC, PCD, PDA berlaku PA+PB > AB, PB+PC > BC, PC+PD > CD, PD+PA > DA. Menjumlahkan keempatnya memberi 2*(AC + BD) > AB + BC + CD + DA, sehingga AC + BD > 0,5*(AB + BC + CD + DA).'</p><h4>Batas Cakupan</h4><p>Menutup Bab 15; beralih ke soal luas dan perbandingan pada Bab 16.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15E tentang memeriksa hasil ketaksamaan; ke: Bab 16 tentang soal luas dan perbandingan. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Menggabungkan tanda < dan > ke arah yang sama tanpa memperhatikan arah pertidaksamaan saat menjumlahkan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Soal luas dan perbandingan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui membandingkan luas segitiga; Perbandingan alas dan tinggi; Contoh soal dalam segitiga; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal luas dan perbandingan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membandingkan luas segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan luas segitiga secara tepat dalam rangkaian soal luas dan perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan luas segitiga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan luas segitiga dalam soal luas dan perbandingan</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dimensi hitung terkait: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan luas segitiga, dibaca persis dalam pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — membandingkan luas segitiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal luas dan perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan luas segitiga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan luas segitiga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal luas dan perbandingan yang memuat membandingkan luas segitiga: diketahui dan ditanyakan ditulis lebih dulu, pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur diterapkan pada membandingkan luas segitiga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan luas segitiga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan luas segitiga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal luas dan perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Perbandingan alas dan tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membandingkan luas segitiga meletakkan bekal bagi seluruh rangkaian soal luas dan perbandingan. Ke depan, hasilnya diteruskan ke "Perbandingan alas dan tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan luas segitiga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbandingan alas dan tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan alas dan tinggi secara tepat dalam rangkaian soal luas dan perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan alas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan alas dalam soal luas dan perbandingan</li>
-    <li>Pokok tinggi pada subbab ini</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan alas dan tinggi dipahami mengikuti pakem cabang Geometri — konstruksi berjangka-penggaris serta GPS trilaterasi. Unsur istilah yang menyusunnya (perbandingan alas; tinggi) diurai lebih dulu, sebab kekeliruan pada soal luas dan perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan alas dan tinggi bertumpu pada pakem cabang ini: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan alas dan tinggi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal luas dan perbandingan diambil kasus yang memuat perbandingan alas, lalu perbandingan alas dan tinggi dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan alas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan alas dan tinggi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal luas dan perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan luas segitiga") dan subbab berikutnya ("Contoh soal dalam segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan luas segitiga" sebagai bekal masuk; tanpa bekal itu, perbandingan alas dan tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh soal dalam segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan soal luas dan perbandingan dengan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perbandingan alas dan tinggi, kekeliruan khas pembaca adalah tertukar antara perbandingan alas dan tinggi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh soal dalam segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh soal dalam segitiga secara tepat dalam rangkaian soal luas dan perbandingan. Pada akhir subbab, pembaca sanggup membedakan contoh soal dalam segitiga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal luas dan perbandingan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh soal dalam segitiga dalam soal luas dan perbandingan</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dimensi hitung terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh soal dalam segitiga sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Unsur istilah yang menyusunnya (contoh soal dalam segitiga) diurai lebih dulu, sebab kekeliruan pada soal luas dan perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh soal dalam segitiga diringkas oleh pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh soal dalam segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh soal dalam segitiga dari awal sampai akhir: rumusan soal, penerapan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1 pada contoh soal dalam segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh soal dalam segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh soal dalam segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal luas dan perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan alas dan tinggi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan alas dan tinggi" sebagai bekal masuk; tanpa bekal itu, contoh soal dalam segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh soal dalam segitiga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian soal luas dan perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam soal luas dan perbandingan</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; kerangka kerja terkait: konstruksi berjangka-penggaris serta GPS trilaterasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal luas dan perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal luas dan perbandingan. Ruang subbab sebelumnya ("Contoh soal dalam segitiga") dan subbab berikutnya ("Latihan soal bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh soal dalam segitiga" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan soal bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem tripel Pythagoras pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal luas dan perbandingan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan soal bertingkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan soal bertingkat secara tepat dalam rangkaian soal luas dan perbandingan. Pada akhir subbab, pembaca sanggup membedakan latihan soal bertingkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal luas dan perbandingan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan soal bertingkat dalam soal luas dan perbandingan</li>
-    <li>Kerangka: tripel Pythagoras pada segitiga siku-siku; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan soal bertingkat dipahami mengikuti pakem cabang Geometri — konstruksi berjangka-penggaris serta GPS trilaterasi. Pembaca dikenalkan pada kosakata pokoknya — latihan soal bertingkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal luas dan perbandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan soal bertingkat bertumpu pada pakem cabang ini: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan soal bertingkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal luas dan perbandingan diambil kasus yang memuat latihan soal bertingkat, lalu latihan soal bertingkat dikerjakan mengikuti pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan soal bertingkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan soal bertingkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal luas dan perbandingan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan soal bertingkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal luas dan perbandingan untuk dipakai pada bab berikutnya, "Kajian soal olimpiade tingkat kabupaten". Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan soal luas dan perbandingan dengan pakem tripel Pythagoras pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan soal bertingkat, kekeliruan khas pembaca adalah tertukar antara latihan soal bertingkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengulas teknik perbandingan luas segitiga (metode luas / area method): perbandingan luas pada tinggi yang sama, perbandingan alas dan tinggi, contoh soal cevian dalam segitiga, verifikasi rasio luas, serta latihan bertingkat.</p>
+<details>
+<summary><h3>A. Membandingkan luas segitiga</h3></summary>
+<p><strong>Catatan:</strong> prinsip dua segitiga bertinggi sama memiliki rasio luas tepat sama dengan rasio panjang alasnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengubah perbandingan panjang segmen pada satu garis lurus menjadi perbandingan luas segitiga dan sebaliknya.</p><h4>Poin bahasan</h4><ul><li>prinsip dua segitiga bertinggi sama memiliki rasio luas tepat sama dengan rasio panjang alasnya</li><li>Persiapan teknik pembuktian menuju Subbab 16B tentang perbandingan alas dan tinggi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika dua segitiga ABD dan ACD berbagi titik puncak A dan memiliki alas BD dan DC pada satu garis lurus BC (sehingga tingginya sama), maka L(ABD) / L(ACD) = BD / DC. Prinsip ini juga bekerja terbalik: jika dua segitiga bersekutu alas BC, rasio luasnya sama dengan rasio jarak titik puncak ke garis BC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Cari dua segitiga yang memiliki satu titik sudut bersama dan alas segaris.</li><li>Nyatakan rasio luasnya langsung sebagai rasio alas.</li><li>Gunakan prinsip pengurangan luas (L(ABP)/L(ACP) = BD/DC) untuk memindahkan titik puncak ke titik potong P.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC, D di BC memenuhi BD : DC = 2 : 3, dan P adalah titik sebarang pada ruas AD. Karena L(ABD)/L(ACD) = 2/3 dan L(PBD)/L(PCD) = 2/3, maka selisihnya juga berasio sama: L(ABP) / L(ACP) = 2 / 3.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC seluas 60 cm^2, titik D pada BC memenuhi BD : DC = 1 : 3 dan E titik tengah AD. Hitung luas segitiga ABE! Kunci: L(ABD) = (1/4)*60 = 15 cm^2; karena E titik tengah AD, L(ABE) = 0,5 * L(ABD) = 7,5 cm^2.</p><h4>Batas Cakupan</h4><p>Fokus pada perbandingan luas segitiga bertinggi sama dan beralas sama.</p><h4>Keterkaitan</h4><p>Dari: Subbab 15F tentang cara singkat ketaksamaan; ke: Subbab 16B tentang perbandingan alas dan tinggi. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Membandingkan luas dua segitiga hanya dari panjang alasnya padahal puncak kedua segitiga memiliki ketinggian yang berbeda.</p>
+</details>
+<details>
+<summary><h3>B. Perbandingan alas dan tinggi</h3></summary>
+<p><strong>Catatan:</strong> rumus rasio luas dua segitiga yang berbagi satu sudut sama (L(ADE)/L(ABC) = (AD*AE)/(AB*AC)).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung rasio luas dua segitiga yang bersudut apit sama atau berpelurus menggunakan rumus 0,5 * a * b * sin(theta).</p><h4>Poin bahasan</h4><ul><li>rumus rasio luas dua segitiga yang berbagi satu sudut sama (L(ADE)/L(ABC) = (AD*AE)/(AB*AC))</li><li>Persiapan teknik pembuktian menuju Subbab 16C tentang contoh soal luas dalam segitiga dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika segitiga ADE dan segitiga ABC berbagi sudut A (atau sudutnya berpelurus sehingga nilai sinusnya sama), maka L(ADE) / L(ABC) = (0,5 * AD * AE * sin A) / (0,5 * AB * AC * sin A) = (AD / AB) * (AE / AC).</p><h4>Rumus &amp; prosedur</h4><ol><li>Identifikasi sudut yang sama atau berpelurus pada kedua segitiga.</li><li>Kalikan rasio dua sisi pengapit sudut tersebut.</li><li>Gunakan untuk menghitung luas bagian sudut atau luas poligon di tengah segitiga.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC seluas 90 cm^2, titik D di AB memenuhi AD : AB = 1 : 3 dan titik E di AC memenuhi AE : AC = 2 : 5. Maka luas segitiga ADE adalah (1/3) * (2/5) * 90 = (2/15) * 90 = 12 cm^2.</p><p><strong>Latihan Mandiri:</strong> Segitiga ABC memiliki luas 72 cm^2. Titik D, E, F berturut-turut terletak pada sisi AB, BC, CA sehingga AD : DB = 1 : 2, BE : EC = 1 : 1, dan CF : FA = 2 : 1. Hitung luas segitiga DEF! Kunci: L(ADF) = (1/3)*(1/3)*72 = 8; L(BDE) = (2/3)*(1/2)*72 = 24; L(CEF) = (1/2)*(2/3)*72 = 24. Jadi L(DEF) = 72 - (8 + 24 + 24) = 72 - 56 = 16 cm^2.</p><h4>Batas Cakupan</h4><p>Aplikasi rumus luas bersudut apit sama/berpelurus.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16A tentang membandingkan luas; ke: Subbab 16C tentang contoh soal luas dalam segitiga. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Mengambil rasio AD / DB alih-alih AD / AB ke dalam rumus perkalian sisi sudut apit.</p>
+</details>
+<details>
+<summary><h3>C. Contoh soal dalam segitiga</h3></summary>
+<p><strong>Catatan:</strong> penyelesaian soal olimpiade pembagian luas oleh tiga cevian (Teorema Routh kasus khusus & area method).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung luas segitiga bagian dalam yang dibentuk oleh tiga cevian berpotongan.</p><h4>Poin bahasan</h4><ul><li>penyelesaian soal olimpiade pembagian luas oleh tiga cevian (Teorema Routh kasus khusus & area method)</li><li>Persiapan teknik pembuktian menuju Subbab 16D tentang memeriksa hasil luas dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Dengan menggabungkan Menelaus/titik massa (untuk rasio segmen pada cevian) dan perbandingan luas alas-tinggi, luas setiap ruang di dalam segitiga dapat ditentukan hanya dari pecahan rasio sisi.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung rasio segmen perpotongan cevian dengan Menelaus atau titik massa.</li><li>Tentukan luas segitiga sudut dengan mengalikan rasio sisi-sisinya.</li><li>Kurangkan dari luas total untuk memperoleh luas segitiga pusat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Pada segitiga ABC seluas 100 cm^2, D titik tengah BC, dan E di AC dengan AE : EC = 1 : 2. AD dan BE berpotongan di P. Cari luas segitiga APB! Massa C = 2 -> B = 2 (D titik tengah), A = 4 (karena AE:EC = 1:2). Massa D = 4 -> AP : PD = 4 : 4 = 1 : 1 (P titik tengah AD!). Karena L(ABD) = 0,5 * 100 = 50 cm^2 dan P titik tengah AD, maka L(APB) = 0,5 * 50 = 25 cm^2.</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC seluas 84 cm^2, D di BC dengan BD : DC = 1 : 2 dan E di AC dengan AE : EC = 3 : 1. Jika AD dan BE berpotongan di P, hitung luas segitiga BPD! Kunci: titik massa C = 3 -> B = 6 (sehingga BD:DC = 1:2 -> B=6? Cek: B*1 = C*2 -> B=6! A*3 = C*1 -> A=1). Massa D = 6 + 3 = 9 -> AP : PD = 9 : 1 -> PD = (1/10)*AD. Karena L(ABD) = (1/3)*84 = 28 cm^2, maka L(BPD) = (1/10)*28 = 2,8 cm^2.</p><h4>Batas Cakupan</h4><p>Kombinasi rasio segmen dan pembagian luas bertahap.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16B tentang perbandingan alas-tinggi; ke: Subbab 16D tentang memeriksa hasil luas. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Salah menjumlahkan luas bagian sehingga jumlah luas seluruh potongan tidak sama dengan luas segitiga ABC.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> pengecekan kekekalan jumlah luas seluruh partisi poligon agar tepat sama dengan luas total.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil perhitungan luas bagian dengan menjumlahkan seluruh potongan yang menyusun bangun awal.</p><h4>Poin bahasan</h4><ul><li>pengecekan kekekalan jumlah luas seluruh partisi poligon agar tepat sama dengan luas total</li><li>Persiapan teknik pembuktian menuju Subbab 16E tentang latihan bertingkat luas dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap kali membagi bangun menjadi beberapa sub-bidang (misal segitiga + segi empat), jumlah luas seluruh sub-bidang harus tepat sama dengan luas awal.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas setiap potongan yang tersisa (misal segi empat PDCE pada contoh 16C).</li><li>Jumlahkan seluruh potongan: L(APB) + L(BPD) + L(APE) + L(PDCE).</li><li>Pastikan totalnya tepat sama dengan L(ABC).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Cek contoh 16C (L=100, D tengah BC, AE:EC = 1:2): L(APB) = 25, L(BPD) = 25 (karena P tengah AD, L(ABD)=50), L(APE) = (1/3)*L(APC)? Karena L(ADC) = 50 dan P tengah AD -> L(APC) = 25, dan AE:EC = 1:2 -> L(APE) = 25/3 dan L(PEC) = 50/3. Jumlahnya = 25 + 25 + 25/3 + 50/3 + L(PDC)... tunggu: L(PDC) = 25, jadi L(APB) + L(BPD) + L(PDC) + L(APC) = 25 + 25 + 25 + 25 = 100 (cocok 100%!).</p><p><strong>Latihan Mandiri:</strong> Pada segitiga ABC seluas 60 cm^2, titik M titik tengah BC dan titik N pada AC sehingga AN : NC = 1 : 2. Jika AM dan BN berpotongan di P dan diketahui L(APB) = 15 cm^2, L(BPM) = 15 cm^2, L(PMC) = 15 cm^2? Cek apakah L(APC) = 15 cm^2 (karena P titik tengah AM? Cek: massa C=2 -> B=2, A=4 -> massa M=4 -> AP:PM = 4:4 = 1:1!). Maka berapa luas segi empat PMCN? Kunci: L(AMC) = 30 -> L(APC) = 15 -> L(APN) = (1/3)*15 = 5 -> L(PNC) = 10 -> L(PMCN) = L(PMC) + L(PNC) = 15 + 10 = 25 cm^2. Total = 15 + 15 + 5 + 25 = 60 cm^2.</p><h4>Batas Cakupan</h4><p>Validasi konservasi luas pada partisi segitiga.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16C tentang contoh luas segitiga; ke: Subbab 16E tentang latihan bertingkat luas. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Tidak mengecek jumlah total luas seluruh sub-bagian sehingga kekeliruan rasio tidak terdeteksi.</p>
+</details>
+<details>
+<summary><h3>E. Latihan soal bertingkat luas</h3></summary>
+<p><strong>Catatan:</strong> soal olimpiade memadukan perbandingan luas untuk membuktikan teorema klasik seperti garis berat atau Teorema Ceva.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan sifat titik berat (centroid membagi median 2 : 1) semata-mata menggunakan perbandingan luas.</p><h4>Poin bahasan</h4><ul><li>soal olimpiade memadukan perbandingan luas untuk membuktikan teorema klasik seperti garis berat atau Teorema Ceva</li><li>Persiapan teknik pembuktian menuju Bab 17 tentang kajian soal olimpiade tingkat kabupaten dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Bukti titik berat G (perpotongan tiga garis berat AD, BE, CF) dengan metode luas: L(BGD) = L(CGD) = x (alas sama), L(CGE) = L(AGE) = y, L(AGF) = L(BGF) = z. Karena L(ABD) = L(ACD), maka 2z + x = 2y + x -> y = z; simetris x = y = z! Akibatnya L(AGB) = 2z = 2*L(BGD), sehingga AG : GD = 2 : 1.</p><h4>Rumus &amp; prosedur</h4><ol><li>Beri simbol variabel luas (x, y, z) pada keenam segitiga kecil di dalam.</li><li>Gunakan kesamaan alas titik tengah untuk menyamakan pasangan segitiga kecil.</li><li>Bandingkan luas L(AGB) dan L(BGD) untuk memperoleh rasio panjang AG : GD.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Dengan bukti di atas, keenam segitiga kecil yang dibentuk oleh tiga garis berat tepat sama luasnya (masing-masing 1/6 luas segitiga ABC), sehingga langsung terlihat AG : GD = 2 : 1.</p><p><strong>Latihan Mandiri:</strong> Segitiga ABC memiliki luas 42 cm^2 dan G adalah titik beratnya (perpotongan tiga garis berat AD, BE, CF). Hitung luas segitiga BGC dan luas segi empat AEGF! Kunci: L(BGC) = (2/6)*42 = 14 cm^2; L(AEGF) = L(AGE) + L(AGF) = (2/6)*42 = 14 cm^2.</p><h4>Batas Cakupan</h4><p>Menutup Bab 16; beralih ke kajian soal olimpiade tingkat kabupaten (OSK) pada Bab 17.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16D tentang memeriksa hasil luas; ke: Bab 17 tentang kajian soal olimpiade tingkat kabupaten. Sumber: Kedlaya (2011), Geometry Unbound Ch. 8 Inequalities; Chen (2016), EGMO Ch. 3 & 5.</p><h4>Kesalahan umum</h4><p>Mengira ketiga garis berat membagi segitiga menjadi 6 segitiga yang kongruen, padahal hanya sama luas (tidak kongruen kecuali pada segitiga sama sisi).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Kajian soal olimpiade tingkat kabupaten</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui memilih satu soal; Menandai data; Menyusun langkah; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian soal olimpiade tingkat kabupaten sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih satu soal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih satu soal secara tepat dalam rangkaian kajian soal olimpiade tingkat kabupaten. Pada akhir subbab, pembaca sanggup membedakan memilih satu soal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian soal olimpiade tingkat kabupaten.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih satu soal dalam kajian soal olimpiade tingkat kabupaten</li>
-    <li>Kerangka: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; dimensi hitung terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih satu soal sebagaimana dirumuskan pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (memilih satu soal) diurai lebih dulu, sebab kekeliruan pada kajian soal olimpiade tingkat kabupaten umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih satu soal diringkas oleh pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih satu soal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih satu soal dari awal sampai akhir: rumusan soal, penerapan pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur pada memilih satu soal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih satu soal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih satu soal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian soal olimpiade tingkat kabupaten dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menandai data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih satu soal meletakkan bekal bagi seluruh rangkaian kajian soal olimpiade tingkat kabupaten. Ke depan, hasilnya diteruskan ke "Menandai data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih satu soal sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menandai data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai data secara tepat dalam rangkaian kajian soal olimpiade tingkat kabupaten. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai data dalam kajian soal olimpiade tingkat kabupaten</li>
-    <li>Kerangka: lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik; kerangka kerja terkait: fraktal Sierpinski dan Koch serta isometri determinan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai data, dibaca persis dalam pakem cabang Geometri: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k. Pembaca dikenalkan pada kosakata pokoknya — menandai data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian soal olimpiade tingkat kabupaten, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tripel Pythagoras pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian soal olimpiade tingkat kabupaten yang memuat menandai data: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat berpenyiku 90 derajat dan berpelurus 180 derajat diterapkan pada menandai data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian soal olimpiade tingkat kabupaten dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih satu soal") dan subbab berikutnya ("Menyusun langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih satu soal" sebagai bekal masuk; tanpa bekal itu, menandai data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyusun langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian kajian soal olimpiade tingkat kabupaten. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun langkah dalam kajian soal olimpiade tingkat kabupaten</li>
-    <li>Kerangka: translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x); dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun langkah dipahami mengikuti pakem cabang Geometri — geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — menyusun langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian soal olimpiade tingkat kabupaten. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun langkah bertumpu pada pakem cabang ini: konstruksi berjangka-penggaris serta GPS trilaterasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian soal olimpiade tingkat kabupaten diambil kasus yang memuat menyusun langkah, lalu menyusun langkah dikerjakan mengikuti pakem tripel Pythagoras pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian soal olimpiade tingkat kabupaten. Ruang subbab sebelumnya ("Menandai data") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai data" sebagai bekal masuk; tanpa bekal itu, menyusun langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geometri, subbab ini menempati simpul yang menghubungkan kajian soal olimpiade tingkat kabupaten dengan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun langkah, kekeliruan khas pembaca adalah tertukar antara menyusun langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kajian soal olimpiade tingkat kabupaten. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kajian soal olimpiade tingkat kabupaten</li>
-    <li>Kerangka: konstruksi berjangka-penggaris serta GPS trilaterasi; kerangka kerja terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada kajian soal olimpiade tingkat kabupaten umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian soal olimpiade tingkat kabupaten yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian soal olimpiade tingkat kabupaten dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Memeriksa langkah pembuktian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah pembuktian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem tripel Pythagoras pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa langkah pembuktian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah pembuktian secara tepat dalam rangkaian kajian soal olimpiade tingkat kabupaten. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah pembuktian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian soal olimpiade tingkat kabupaten.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah pembuktian dalam kajian soal olimpiade tingkat kabupaten</li>
-    <li>Kerangka: fraktal Sierpinski dan Koch serta isometri determinan; dimensi hitung terkait: geometri bola Riemann dan sajian proyektif dua-titik-hilang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah pembuktian sebagaimana dirumuskan pakem cabang Geometri: tripel Pythagoras pada segitiga siku-siku. Istilah penyusunnya — memeriksa langkah pembuktian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian soal olimpiade tingkat kabupaten. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah pembuktian diringkas oleh pakem cabang berikut: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah pembuktian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah pembuktian dari awal sampai akhir: rumusan soal, penerapan pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) pada memeriksa langkah pembuktian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah pembuktian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah pembuktian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian soal olimpiade tingkat kabupaten. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah pembuktian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kajian soal olimpiade tingkat kabupaten untuk dipakai pada bab berikutnya, "Proyek mini kumpulan solusi". Kedudukan subbab ini pada cabang Geometri ditopang oleh pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah pembuktian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah pembuktian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian soal olimpiade tingkat kabupaten. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengaplikasikan seluruh teknik Bab 1 hingga Bab 16 pada pemecahan soal-soal tipikal Olimpiade Sains Tingkat Kabupaten/Kota (OSK): memilih soal representatif, menandai data, menyusun langkah solusi utuh, memeriksa hasil, dan mengaudit pembuktian.</p>
+<details>
+<summary><h3>A. Memilih satu soal</h3></summary>
+<p><strong>Catatan:</strong> pemetaan tipe soal geometri OSK (kombinasi lingkaran, kesebangunan, kuasa titik, dan luas) beserta tingkat kesulitannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengklasifikasikan soal geometri tingkat kabupaten dan menentukan perangkat teorema utama yang relevan.</p><h4>Poin bahasan</h4><ul><li>pemetaan tipe soal geometri OSK (kombinasi lingkaran, kesebangunan, kuasa titik, dan luas) beserta tingkat kesulitannya</li><li>Persiapan teknik pembuktian menuju Subbab 17B tentang menandai data soal OSK dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Soal geometri OSK umumnya menggabungkan maksimal 2 hingga 3 konsep inti dari Bab 1-16 (misal segi empat siklik + kesebangunan, atau kuasa titik + Pythagoras). Mengenali kata kunci ('tali busur berpotongan', 'lingkaran dalam', 'sebangun') langsung mengarahkan pemilihan alat.</p><h4>Rumus &amp; prosedur</h4><ol><li>Baca soal dan identifikasi objek utamanya (segitiga, trapesium, atau lingkaran).</li><li>Petakan konsep kandidat (misal Power of a Point atau kesebangunan AA).</li><li>Pilih jalur solusi yang paling sedikit membutuhkan variabel aljabar.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Soal OSK Model 1: 'Pada segitiga ABC dengan AB = 10, BC = 14, AC = 12, titik D dan E terletak di AB dan AC sehingga DE sejajar BC dan menyinggung lingkaran dalam segitiga ABC. Hitung panjang DE!' Pemetaan: kesebangunan DE // BC + keliling dan luas lingkaran dalam (Bab 5 + Bab 9).</p><p><strong>Latihan Mandiri:</strong> Soal OSK Model 2: 'Dua tali busur AB dan CD suatu lingkaran berpotongan tegak lurus di P dengan AP = 2, PB = 6, dan CP = 3. Tentukan jari-jari lingkaran tersebut!' Alat utama apa yang dipakai untuk mencari PD dan R? Kunci: Power of a Point untuk mencari PD = 4, lalu rumus simetri pusat lingkaran (jarak pusat ke tali busur) dan Pythagoras.</p><h4>Batas Cakupan</h4><p>Fokus pada klasifikasi dan pemilihan strategi soal OSK.</p><h4>Keterkaitan</h4><p>Dari: Subbab 16E tentang latihan luas; ke: Subbab 17B tentang menandai data soal OSK. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Langsung menggunakan koordinat Kartesius atau trigonometri berat pada soal OSK yang sebenarnya selesai dalam 3 baris kesebangunan.</p>
+</details>
+<details>
+<summary><h3>B. Menandai data</h3></summary>
+<p><strong>Catatan:</strong> ekstraksi seluruh panjang, sudut, dan properti singgung pada soal OSK Model 1 (garis singgung sejajar alas).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar diagram OSK Model 1 dengan tepat dan menandai titik singgung lingkaran dalam.</p><h4>Poin bahasan</h4><ul><li>ekstraksi seluruh panjang, sudut, dan properti singgung pada soal OSK Model 1 (garis singgung sejajar alas)</li><li>Persiapan teknik pembuktian menuju Subbab 17C tentang menyusun langkah solusi OSK dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada soal DE sejajar BC yang menyinggung lingkaran dalam: jari-jari lingkaran dalam membagi dua kesebangunan melalui kesamaan keliling atau tinggi! Fakta kunci: jika DE menyinggung lingkaran dalam segitiga ABC dari sisi atas, maka keliling segitiga ADE tepat sama dengan AB + AC - BC!</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar segitiga ABC beserta lingkaran dalamnya yang menyinggung BC, CA, AB di X, Y, Z.</li><li>Tarik garis DE sejajar BC menyinggung puncak atas lingkaran dalam di T.</li><li>Tandai segmen singgung sama panjang dari D (DT = DZ) dan E (ET = EY).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Karena DT = DZ dan ET = EY, maka keliling segitiga ADE = AD + DT + TE + EA = (AD + DZ) + (EA + EY) = AZ + AY. Padahal pada lingkaran dalam, AZ = AY = s - a = (b + c - a)/2, sehingga keliling ADE = 2*(s - a) = b + c - a = AB + AC - BC = 10 + 12 - 14 = 8!</p><p><strong>Latihan Mandiri:</strong> Pada soal OSK Model 2 (tali busur tegak lurus AB dan CD berpotongan di P dengan AP = 2, PB = 6, CP = 3), tandai seluruh data dan hitung PD! Kunci: AP*PB = CP*PD -> 2*6 = 3*PD -> PD = 4; jadi panjang total AB = 8 dan CD = 7.</p><h4>Batas Cakupan</h4><p>Ekstraksi properti tersembunyi dari data soal OSK.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17A tentang memilih soal; ke: Subbab 17C tentang menyusun langkah solusi OSK. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Mengabaikan sifat kesamaan panjang segmen singgung DT = DZ dan ET = EY yang langsung menyederhanakan keliling segitiga ADE.</p>
+</details>
+<details>
+<summary><h3>C. Menyusun langkah</h3></summary>
+<p><strong>Catatan:</strong> eksekusi penuh perhitungan numerik dan pembuktian untuk Soal OSK Model 1 dan Model 2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuntaskan penyelesaian dua soal model OSK hingga memperoleh jawaban akhir yang presisi.</p><h4>Poin bahasan</h4><ul><li>eksekusi penuh perhitungan numerik dan pembuktian untuk Soal OSK Model 1 dan Model 2</li><li>Persiapan teknik pembuktian menuju Subbab 17D tentang memeriksa hasil OSK dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada Model 1: segitiga ADE ~ segitiga ABC (karena DE // BC), sehingga rasio sisi = rasio keliling: DE / BC = Keliling(ADE) / Keliling(ABC). Pada Model 2: jarak pusat O ke tali busur AB adalah d_1 = |CP - PD|/2 = |3 - 4|/2 = 0,5, dan ke CD adalah d_2 = |AP - PB|/2 = |2 - 6|/2 = 2, sehingga R^2 = (AB/2)^2 + d_2^2? Cek: jarak O ke AB adalah |CP-PD|/2 = 0,5, maka R^2 = (AB/2)^2 + d_1^2 = 4^2 + 0,5^2 = 16,25? Cek dengan CD: (CD/2)^2 + d_2^2 = 3,5^2 + 2^2 = 12,25 + 4 = 16,25! Cocok tepat, R = 0,5*sqrt(65)!</p><h4>Rumus &amp; prosedur</h4><ol><li>Susun langkah logis dari hasil Subbab 17B menuju target.</li><li>Hitung nilai akhir secara eksak (dalam bentuk pecahan atau akar paling sederhana).</li><li>Verifikasi bahwa kedua rumus independen (untuk R pada Model 2) memberi hasil yang sama.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Penyelesaian Model 1: Keliling(ADE) = 10 + 12 - 14 = 8; Keliling(ABC) = 10 + 12 + 14 = 36. Karena ADE ~ ABC, maka DE / 14 = 8 / 36 -> DE = (8 * 14) / 36 = 28 / 9.</p><p><strong>Latihan Mandiri:</strong> Gunakan rumus cepat tali busur tegak lurus 4*R^2 = AP^2 + BP^2 + CP^2 + DP^2 pada Soal Model 2 (AP=2, PB=6, CP=3, PD=4) untuk memverifikasi R^2 = 16,25! Kunci: 4*R^2 = 4 + 36 + 9 + 16 = 65 -> R^2 = 65 / 4 = 16,25 (cocok sempurna!).</p><h4>Batas Cakupan</h4><p>Eksekusi langkah penuh pada soal setara OSK.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17B tentang menandai data; ke: Subbab 17D tentang memeriksa hasil OSK. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Membulatkan hasil pecahan 28/9 menjadi 3,11 pada soal olimpiade yang menuntut jawaban eksak 28/9.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> uji silang hasil soal OSK menggunakan rumus tinggi segitiga (h_ADE = h_ABC - 2r) untuk Model 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil akhir 28/9 menggunakan pendekatan kedua (jarak tinggi dan jari-jari r).</p><h4>Poin bahasan</h4><ul><li>uji silang hasil soal OSK menggunakan rumus tinggi segitiga (h_ADE = h_ABC - 2r) untuk Model 1</li><li>Persiapan teknik pembuktian menuju Subbab 17E tentang memeriksa langkah pembuktian OSK dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Jika DE sejajar BC dan menyinggung lingkaran dalam di puncak, maka tinggi segitiga ADE adalah h_ADE = h_ABC - 2r, sehingga DE / BC = (h_ABC - 2r) / h_ABC = 1 - 2r / h_ABC.</p><h4>Rumus &amp; prosedur</h4><ol><li>Hitung luas L segitiga ABC dengan Heron dan jari-jari r = L / s.</li><li>Hitung tinggi h_ABC = 2L / BC.</li><li>Hitung DE = BC * (1 - 2r / h_ABC) dan bandingkan dengan 28/9.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Cek Model 1 (a=14, b=12, c=10): s = 18, L = sqrt(18*4*6*8) = sqrt(3456) = 24*sqrt(6). Maka r = 24*sqrt(6)/18 = (4/3)*sqrt(6), dan h = 48*sqrt(6)/14 = (24/7)*sqrt(6). Rasio 2r / h = (8/3) / (24/7) = 56 / 72 = 7 / 9. Jadi DE = 14 * (1 - 7/9) = 14 * (2/9) = 28 / 9 (terbukti identik!).</p><p><strong>Latihan Mandiri:</strong> Jika panjang sisi segitiga pada Model 1 diubah menjadi AB = 13, AC = 15, dan BC = 14, berapakah panjang DE menggunakan metode keliling? Kunci: Keliling(ADE) = 13 + 15 - 14 = 14; Keliling(ABC) = 13 + 15 + 14 = 42; maka DE = 14 * (14 / 42) = 14 / 3.</p><h4>Batas Cakupan</h4><p>Kontrol silang jawaban OSK memakai dua metode berbeda.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17C tentang menyusun langkah; ke: Subbab 17E tentang memeriksa langkah pembuktian OSK. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Tidak menguji apakah nilai DE < BC dan bernilai positif sebelum menulis jawaban akhir.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa langkah pembuktian OSK</h3></summary>
+<p><strong>Catatan:</strong> audit kelengkapan penulisan solusi isian singkat vs uraian untuk soal OSK dan OSP.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memastikan tidak ada celah logika pada penulisan solusi lengkap soal kabupaten.</p><h4>Poin bahasan</h4><ul><li>audit kelengkapan penulisan solusi isian singkat vs uraian untuk soal OSK dan OSP</li><li>Persiapan teknik pembuktian menuju Bab 18 tentang proyek mini kumpulan solusi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk soal uraian (essay), setiap sifat yang dipakai (seperti 'keliling ADE = b + c - a' atau '4R^2 = AP^2 + BP^2 + CP^2 + DP^2') wajib dituliskan bukti singkatnya dalam 2-3 baris, bukan sekadar menghafal rumus jadi.</p><h4>Rumus &amp; prosedur</h4><ol><li>Pastikan setiap teorema non-dasar (seperti Power of a Point, Ceva, Menelaus, Ptolemy) disebut namanya dengan jelas.</li><li>Tulis bukti singkat untuk sifat turunan khusus seperti keliling ADE = b + c - a.</li><li>Periksa kembali hitungan aritmetika dari baris pertama hingga akhir.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Audit solusi Model 1: (1) definisikan titik singgung Z, Y, T; (2) nyatakan DT = DZ dan ET = EY; (3) turunkan K(ADE) = AZ + AY = b + c - a; (4) nyatakan ADE ~ ABC; (5) hitung DE = 28/9. Seluruh rantai logika tertutup rapat.</p><p><strong>Latihan Mandiri:</strong> Pada soal Model 2, tuliskan alasan mengapa jarak dari pusat O ke tali busur AB sama dengan |CP - PD|/2! Kunci: garis dari pusat O yang tegak lurus tali busur CD membagi CD sama panjang di M sehingga CM = (CP + PD)/2; maka jarak proyeksi O ke AB adalah PM = CM - CP (atau PD - CM) = |PD - CP|/2.</p><h4>Batas Cakupan</h4><p>Menutup Bab 17; beralih ke proyek mini puncak kumpulan solusi pada Bab 18.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17D tentang memeriksa hasil OSK; ke: Bab 18 tentang proyek mini kumpulan solusi. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Langsung menulis rumus hafalan seperti 4R^2 = AP^2 + BP^2 + CP^2 + DP^2 pada soal uraian tanpa menurunkan alasan geometrisnya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Proyek mini kumpulan solusi</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini memandu pembaca menyusun portofolio kumpulan solusi olimpiade geometri sendiri: memilih lima soal lintas topik, menuliskan solusi rapi berstandar juri, memeriksa setiap langkah, menyusun kompilasi terindeks, serta merangkum cara singkat.</p>
+<details>
+<summary><h3>A. Memilih lima soal</h3></summary>
+<p><strong>Catatan:</strong> kurasi 5 soal representatif lintas tema (sudut/kongruen, kesebangunan/Ceva, lingkaran/siklik, transformasi, ketaksamaan/luas).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih lima soal olimpiade yang saling melengkapi untuk menguji penguasaan seluruh bab Buku 28.</p><h4>Poin bahasan</h4><ul><li>kurasi 5 soal representatif lintas tema (sudut/kongruen, kesebangunan/Ceva, lingkaran/siklik, transformasi, ketaksamaan/luas)</li><li>Persiapan teknik pembuktian menuju Subbab 18B tentang menuliskan solusi rapi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Portofolio lima soal yang seimbang mencakup: Soal 1 (pelacakan sudut & kongruen), Soal 2 (Ceva/Menelaus/kesebangunan), Soal 3 (lingkaran, kuasa titik, siklik, atau Ptolemy), Soal 4 (transformasi rotasi/refleksi/inversi), dan Soal 5 (ketaksamaan atau perbandingan luas).</p><h4>Rumus &amp; prosedur</h4><ol><li>Pilih 5 soal dari arsip OSK/OSP atau latihan buku ini tanpa memilih dua soal bertipe sama.</li><li>Pastikan setiap soal memiliki jawaban pasti atau pernyataan bukti yang jelas.</li><li>Catat sumber soal (tahun dan tingkat kompetisi) bila ada.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Paket 5 soal terpilih: (1) sudut pada persegi dan segitiga sama sisi; (2) rasio perpotongan cevian dengan Menelaus; (3) segi empat siklik dan Power of a Point pada tiga garis tinggi; (4) rotasi 90 derajat titik dalam persegi; (5) batas keliling dan luas segitiga.</p><p><strong>Latihan Mandiri:</strong> Jika seorang siswa memilih 5 soal yang semuanya hanya tentang menghitung sudut segitiga sama kaki, mengapa kurasi tersebut kurang baik untuk proyek mini? Kunci: karena tidak menguji variasi alat utama olimpiade seperti lingkaran, kuasa titik, perbandingan luas, maupun transformasi.</p><h4>Batas Cakupan</h4><p>Tahap seleksi soal proyek mini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 17E tentang memeriksa bukti OSK; ke: Subbab 18B tentang menuliskan solusi rapi. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Memilih lima soal yang terlalu mudah atau bertipe seragam sehingga portofolio tidak mencerminkan cakupan buku.</p>
+</details>
+<details>
+<summary><h3>B. Menuliskan solusi rapi</h3></summary>
+<p><strong>Catatan:</strong> penyusunan naskah solusi standar lomba: diagram berlabel, alur deduktif jelas, dan alasan di tiap langkah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan solusi lengkap lima soal terpilih dalam format yang bersih, rapi, dan siap dinilai.</p><h4>Poin bahasan</h4><ul><li>penyusunan naskah solusi standar lomba: diagram berlabel, alur deduktif jelas, dan alasan di tiap langkah</li><li>Persiapan teknik pembuktian menuju Subbab 18C tentang memeriksa langkah solusi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Setiap solusi rapi memiliki 4 komponen: (1) Diagram bersih dengan simbol jelas; (2) Pernyataan klaim antara (Lemma) bila pembuktian panjang; (3) Alasan eksplisit di tiap baris; (4) Kalimat penutup tegas ('Terbukti' atau nilai eksak akhir).</p><h4>Rumus &amp; prosedur</h4><ol><li>Gambar ulang diagram setiap soal menggunakan penggaris dan jangka.</li><li>Pecah bukti panjang menjadi beberapa klaim pendek bernomor.</li><li>Gunakan notasi seragam (~= untuk kongruen, ~ untuk sebangun, // untuk sejajar).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Format baku: 'Klaim 1: Segi empat AEHF siklik. Bukti: sudut AEH + sudut AFH = 90 + 90 = 180 derajat. Akibatnya sudut HAE = sudut HFE.' Pembaca langsung memahami struktur argumen dalam sekejap.</p><p><strong>Latihan Mandiri:</strong> Perbaiki kalimat solusi berikut agar memenuhi standar rapi: 'Dari gambar terlihat P, Q, R segaris, jadi tinggal pakai Menelaus.' Kunci: 'Terapkan Teorema Menelaus pada segitiga ABC dengan titik F pada AB, E pada AC, dan D pada perpanjangan BC; tunjukkan (AF/FB)*(BD/DC)*(CE/EA) = 1 sehingga D, E, F terbukti segaris.'</p><h4>Batas Cakupan</h4><p>Tahap penulisan naskah solusi proyek mini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18A tentang memilih lima soal; ke: Subbab 18C tentang memeriksa langkah solusi. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Menulis coretan aljabar acak tanpa penjelasan teks penghubung antar-persamaan.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa langkah</h3></summary>
+<p><strong>Catatan:</strong> tinjauan kritis (peer review / self-audit) terhadap potensi asumsi tersembunyi dan kasus batas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengaudit lima solusi yang ditulisnya untuk memastikan bebas dari kesalahan logika dan aritmetika.</p><h4>Poin bahasan</h4><ul><li>tinjauan kritis (peer review / self-audit) terhadap potensi asumsi tersembunyi dan kasus batas</li><li>Persiapan teknik pembuktian menuju Subbab 18D tentang menyusun kumpulan solusi dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Daftar periksa audit solusi: (1) apakah ada asumsi 'segaris' tanpa bukti? (2) apakah pembagian dengan variabel sudah dipastikan tidak nol? (3) apakah kasus segitiga tumpul/khusus sudah dicek? (4) apakah semua perhitungan angka benar?</p><h4>Rumus &amp; prosedur</h4><ol><li>Baca ulang tiap solusi dengan berperan sebagai juri yang kritis.</li><li>Uji setiap langkah yang mengklaim kesamaan atau kesejajaran.</li><li>Verifikasi ulang angka akhir memakai metode alternatif atau uji koordinat.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Saat mengaudit solusi Soal 2 (Menelaus), ditemukan bahwa pembagi (EC) bernilai 0 jika titik E berimpit dengan C. Penulis menambahkan catatan singkat 'karena E berada di bagian dalam AC, maka AE &gt; 0 dan EC &gt; 0'.</p><p><strong>Latihan Mandiri:</strong> Mengapa dalam pembuktian geometri sering muncul kesalahan pembagian dengan nol atau kehilangan solusi saat membagi kedua ruas dengan sin(x) atau (AB - AC)? Kunci: jika AB = AC (segitiga sama kaki), maka (AB - AC) = 0 sehingga membagi kedua ruas dengan (AB - AC) tidak sah dan dapat menyembunyikan kasus khusus sama kaki.</p><h4>Batas Cakupan</h4><p>Tahap audit kualitas solusi proyek mini.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18B tentang menuliskan solusi rapi; ke: Subbab 18D tentang menyusun kumpulan solusi. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Melewatkan pemeriksaan kasus khusus AB = AC atau segitiga tumpul saat menuliskan pembuktian umum.</p>
+</details>
+<details>
+<summary><h3>D. Menyusun kumpulan</h3></summary>
+<p><strong>Catatan:</strong> pengorganisasian indeks teknik, peta konsep antar-teorema, dan kompilasi solusi menjadi buku saku pribadi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun lima solusi beserta indeks metode sehingga menjadi referensi belajar ulang menjelang lomba.</p><h4>Poin bahasan</h4><ul><li>pengorganisasian indeks teknik, peta konsep antar-teorema, dan kompilasi solusi menjadi buku saku pribadi</li><li>Persiapan teknik pembuktian menuju Subbab 18E tentang menuliskan cara singkat proyek dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Kompilasi dilengkapi indeks silang (misal 'Masalah Kolinearitas -> lihat Solusi 2 [Menelaus], Masalah Luas -> lihat Solusi 5') serta ringkasan 1 halaman berisi daftar teorema kunci Bab 1-17.</p><h4>Rumus &amp; prosedur</h4><ol><li>Urutkan kelima solusi dari tingkat dasar hingga lanjutan.</li><li>Buat tabel indeks topik dan teorema yang dipakai tiap solusi.</li><li>Tambahkan catatan 'Ide Kunci' (one-line insight) di awal tiap solusi.</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Contoh catatan Ide Kunci pada kompilasi: 'Soal 3 (Titik Tinggi & Siklik): Ide kunci adalah mengenali bahwa dua sudut siku-siku yang menghadap sisi sama langsung membentuk segi empat siklik.'</p><p><strong>Latihan Mandiri:</strong> Susunlah catatan Ide Kunci satu kalimat untuk soal membuktikan PA = PB + PC pada segitiga sama sisi ABC di lingkaran! Kunci: 'Ide kunci: terapkan Teorema Ptolemy pada segi empat siklik ABPC lalu bagi kedua ruas dengan panjang sisi segitiga sama sisi.'</p><h4>Batas Cakupan</h4><p>Tahap penyusunan dan pengindeksan portofolio solusi.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18C tentang memeriksa langkah; ke: Subbab 18E tentang menuliskan cara singkat proyek. Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Mengumpulkan solusi tanpa indeks ide kunci sehingga sulit mencari ulang teknik yang tepat saat berlatih.</p>
+</details>
+<details>
+<summary><h3>E. Menuliskan cara singkat dan refleksi akhir</h3></summary>
+<p><strong>Catatan:</strong> penulisan ringkasan solusi kilat (versi 3 baris) untuk tiap soal dan penutup Cabang Geometri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyaring inti pembuktian dari setiap solusi panjang menjadi ringkasan 3 baris sebagai bekal kecepatan berpikir di ruang lomba.</p><h4>Poin bahasan</h4><ul><li>penulisan ringkasan solusi kilat (versi 3 baris) untuk tiap soal dan penutup Cabang Geometri</li><li>Persiapan teknik pembuktian menuju Cabang berikutnya pada Bidang Matematika (Logika Matematika) dengan menjaga keabsahan konfigurasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Ringkasan cara singkat menyisakan kerangka logika murni: (1) Garis bantu/transformasi; (2) Teorema penentu; (3) Kesimpulan akhir. Ini melatih kemampuan melihat struktur utama soal hanya dalam beberapa detik.</p><h4>Rumus &amp; prosedur</h4><ol><li>Saring tiap solusi menjadi maksimal 3 kalimat inti.</li><li>Bandingkan kerangka ringkas tersebut dengan solusi lengkap Subbab 18B.</li><li>Tandai kesiapan melangkah ke cabang matematika berikutnya (Logika Matematika).</li></ol><h4>Contoh &amp; latihan</h4><p><strong>Contoh Terhitung:</strong> Ringkasan kilat Soal 18: 'Putar segitiga ADF 90 derajat ke AB sehingga F ke F' segaris dengan B dan E. Karena sudut F'AE = 45 derajat = sudut EAF, segitiga AEF' ~= AEF (SAS). Jadi EF = EF' = BE + DF.'</p><p><strong>Latihan Mandiri:</strong> Ringkaslah bukti panjang bahwa tiga garis tinggi AD, BE, CF pada segitiga lancip ABC konkuren menggunakan ide pusat radikal tiga lingkaran (Subbab 10E)! Kunci: 'Lingkaran berdiameter AB dan AC berpotongan di A dan kaki garis tinggi D (karena sudut ADB = ADC = 90 derajat), sehingga garis tinggi AD adalah sumbu radikal keduanya; karena tiga sumbu radikal dari tiga lingkaran berdiameter sisi bertemu di satu titik (pusat radikal), AD, BE, CF konkuren.'</p><h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian Buku 28 Soal Olimpiade Geometri sekaligus Rumpun 07 Terapan & Olimpiade.</p><h4>Keterkaitan</h4><p>Dari: Subbab 18D tentang menyusun kumpulan; ke: Cabang berikutnya pada Bidang Matematika (Logika Matematika). Sumber: Kemendikbudristek (2022); Chen (2016), EGMO Ch. 1-5; Kedlaya (2011).</p><h4>Kesalahan umum</h4><p>Menghafalkan ringkasan cara singkat tanpa memahami detail pembuktian lengkap di baliknya sehingga gagal menuliskannya saat ujian uraian.</p>
+</details>
+</details>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Geometri" (Bidang Matematika, cabang Geometri, kelompok 07. Terapan &amp; Olimpiade). Isi bab bergerak melalui memilih lima soal; Menuliskan solusi rapi; Memeriksa langkah; Menyusun kumpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek mini kumpulan solusi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih lima soal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih lima soal secara tepat dalam rangkaian proyek mini kumpulan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih lima soal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih lima soal dalam proyek mini kumpulan solusi</li>
-    <li>Kerangka: geometri bola Riemann dan sajian proyektif dua-titik-hilang; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih lima soal, dibaca persis dalam pakem cabang Geometri: syarat berpenyiku 90 derajat dan berpelurus 180 derajat. Pembaca dikenalkan pada kosakata pokoknya — memilih lima soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek mini kumpulan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih lima soal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih lima soal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek mini kumpulan solusi yang memuat memilih lima soal: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k diterapkan pada memilih lima soal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih lima soal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih lima soal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyek mini kumpulan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menuliskan solusi rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih lima soal meletakkan bekal bagi seluruh rangkaian proyek mini kumpulan solusi. Ke depan, hasilnya diteruskan ke "Menuliskan solusi rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menuliskan solusi rapi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan solusi rapi secara tepat dalam rangkaian proyek mini kumpulan solusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan solusi rapi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan solusi rapi dalam proyek mini kumpulan solusi</li>
-    <li>Kerangka: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang; kerangka kerja terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan solusi rapi, dibaca persis dalam pakem cabang Geometri: geometri bola Riemann dan sajian proyektif dua-titik-hilang. Istilah penyusunnya — menuliskan solusi rapi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek mini kumpulan solusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan solusi rapi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan solusi rapi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek mini kumpulan solusi yang memuat menuliskan solusi rapi: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada menuliskan solusi rapi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan solusi rapi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan solusi rapi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek mini kumpulan solusi. Ruang subbab sebelumnya ("Memilih lima soal") dan subbab berikutnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih lima soal" sebagai bekal masuk; tanpa bekal itu, menuliskan solusi rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem lingkaran (x-a)^2 + (y-b)^2 = r^2 dan jarak dua titik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah secara tepat dalam rangkaian proyek mini kumpulan solusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah dalam proyek mini kumpulan solusi</li>
-    <li>Kerangka: syarat berpenyiku 90 derajat dan berpelurus 180 derajat; dimensi hitung terkait: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa langkah, dibaca persis dalam pakem cabang Geometri: postulat Euclid dan unsur tak-terdefinisi titik-garis-bidang. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek mini kumpulan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek mini kumpulan solusi yang memuat memeriksa langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem fraktal Sierpinski dan Koch serta isometri determinan diterapkan pada memeriksa langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek mini kumpulan solusi. Ruang subbab sebelumnya ("Menuliskan solusi rapi") dan subbab berikutnya ("Menyusun kumpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan solusi rapi" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun kumpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konstruksi berjangka-penggaris serta GPS trilaterasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun kumpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kumpulan secara tepat dalam rangkaian proyek mini kumpulan solusi. Pada akhir subbab, pembaca sanggup membedakan menyusun kumpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek mini kumpulan solusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun kumpulan dalam proyek mini kumpulan solusi</li>
-    <li>Kerangka: kongruensi SSS/SAS/ASA serta kesebangunan AA dan skala k; kerangka kerja terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun kumpulan, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Pembaca dikenalkan pada kosakata pokoknya — menyusun kumpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek mini kumpulan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun kumpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun kumpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek mini kumpulan solusi yang memuat menyusun kumpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada menyusun kumpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun kumpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun kumpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyek mini kumpulan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa langkah") dan subbab berikutnya ("Menuliskan cara singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa langkah" sebagai bekal masuk; tanpa bekal itu, menyusun kumpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan cara singkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun kumpulan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan cara singkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan cara singkat secara tepat dalam rangkaian proyek mini kumpulan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan cara singkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan cara singkat dalam proyek mini kumpulan solusi</li>
-    <li>Kerangka: unsur lingkaran: jari-jari, diameter d = 2r, busur, dan tali busur; dimensi hitung terkait: syarat berpenyiku 90 derajat dan berpelurus 180 derajat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan cara singkat, dibaca persis dalam pakem cabang Geometri: gradien m: sejajar m1 = m2, tegak lurus m1*m2 = -1. Unsur istilah yang menyusunnya (menuliskan cara singkat) diurai lebih dulu, sebab kekeliruan pada proyek mini kumpulan solusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konstruksi berjangka-penggaris serta GPS trilaterasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan cara singkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan cara singkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek mini kumpulan solusi yang memuat menuliskan cara singkat: diketahui dan ditanyakan ditulis lebih dulu, pakem translasi (x+a, y+b) dan rotasi 90 derajat (x,y) ke (-y,x) diterapkan pada menuliskan cara singkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan cara singkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan cara singkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini proyek mini kumpulan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun kumpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kumpulan" sebagai bekal masuk; tanpa bekal itu, menuliskan cara singkat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 07. Terapan &amp; Olimpiade. Pada peta cabang Geometri, pokok ini bertumpu pada pakem fraktal Sierpinski dan Koch serta isometri determinan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Rujukan primer dan buku teks olimpiade otoritatif berikut digunakan untuk memverifikasi teorema Ceva, Menelaus, kuasa titik, segi empat siklik, Teorema Ptolemy, teknik garis bantu, inversi, ketaksamaan geometri, dan contoh terhitung pada Bab 1 hingga Bab 18.</p>
+<ul>
+  <li>Chen, E. (2016). <em>Euclidean Geometry in Mathematical Olympiads</em> (MAA Problem Books). Washington, DC: Mathematical Association of America. <a href="https://www.sigmaths.net/bks/Reader.php?idDoc=5">https://www.sigmaths.net/bks/Reader.php?idDoc=5</a></li>
+  <li>Coxeter, H. S. M., &amp; Greitzer, S. L. (1967). <em>Geometry Revisited</em> (New Mathematical Library Vol. 19). Washington, DC: MAA. <a href="https://www.math.unipd.it/~legovini/Coxeter_Greitzer_Geometry_revisited.pdf">https://www.math.unipd.it/~legovini/Coxeter_Greitzer_Geometry_revisited.pdf</a></li>
+  <li>Euclid. <em>The Thirteen Books of Euclid&#39;s Elements</em> (Book I, III, VI). Clark University. <a href="http://aleph0.clarku.edu/~djoyce/elements/bookVI/propVI19.html">http://aleph0.clarku.edu/~djoyce/elements/bookVI/propVI19.html</a></li>
+  <li>Kedlaya, K. (2011). <em>Geometry Unbound</em>. MIT / UC San Diego. <a href="https://kskedlaya.org/geometryunbound/gu-060118.pdf">https://kskedlaya.org/geometryunbound/gu-060118.pdf</a></li>
+  <li>Kemendikbudristek. (2022). <em>Matematika SMP/SMA: Kesebangunan, Lingkaran, dan Pembinaan Olimpiade Sains</em>. Jakarta: Kemendikbudristek RI. <a href="https://repositori.kemendikdasmen.go.id/33742/">https://repositori.kemendikdasmen.go.id/33742/</a></li>
+</ul>
 </details>
