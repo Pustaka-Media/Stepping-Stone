@@ -2,6108 +2,1945 @@
 
 <h2>Daftar Bab Buku 25</h2>
 
-<p><strong>Batas Cakupan:</strong> Ruang lingkup getaran mekanik dan klasifikasinya (bebas/paksa, deterministik/acak, SDOF/MDOF/kontinu); besaran getaran: displacement, velocity, acceleration, satuan (µm, mm/s, m/s²), Hz, rpm, desibel, dan perbedaan RMS versus peak; standar evaluasi seri ISO 20816 (sebelumnya ISO 10816; bagian dan edisi spesifik — mis. ISO 20816-1 — masih [PERLU VERIFIKASI] dan diverifikasi saat penulisan naskah) untuk mesin berputar dan kelas-kelasnya. Interpretasi zona A/B/C/D pada pengukuran lapangan, beserta tabel zonanya, ada di Buku 33 — Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816 (Konstruksi dan Perancangan Mekanikal); buku itu acuan tunggal dan tabelnya tidak disalin di sini. Pembagian peran: buku ini pemerinci yang menyempit; acuan utamanya Buku 33 — Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816 (Konstruksi dan Perancangan Mekanikal). TIDAK membahas analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan).</p>
+<p><strong>Batas Cakupan:</strong> Ruang lingkup getaran mekanik dan klasifikasinya (bebas/paksa, deterministik/acak, SDOF/MDOF/kontinu); besaran getaran (perpindahan, kecepatan, percepatan, satuan mikrometer, mm/s, m/s^2, Hz, rpm, desibel, serta perbedaan RMS versus puncak); dan struktur keluarga standar evaluasi seri ISO 20816 (ISO 20816-1:2016 dan ISO 20816-3:2022 yang menggantikan ISO 10816-3) beserta kelas mesinnya. Interpretasi zona A/B/C/D pada pengukuran lapangan beserta tabel batas numeriknya dibahas di Buku 33 (Konstruksi dan Perancangan Mekanikal) sebagai acuan tunggal. TIDAK membahas analisis persamaan gerak SDOF/MDOF (Buku 26 dan seterusnya) dan TIDAK membahas penyusunan program pemeliharaan berbasis kondisi (rumpun Perawatan Prediktif dan Condition Monitoring).</p>
+
+<details>
+<summary>Ringkasan Daftar Bab (Bab 1 sampai Bab 22)</summary>
+<ul>
+<li>Bab 1: Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin</li>
+<li>Bab 2: Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran</li>
+<li>Bab 3: Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya</li>
+<li>Bab 4: Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat</li>
+<li>Bab 5: Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin</li>
+<li>Bab 6: Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros</li>
+<li>Bab 7: Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya</li>
+<li>Bab 8: Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya</li>
+<li>Bab 9: Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas</li>
+<li>Bab 10: Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur</li>
+<li>Bab 11: Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan</li>
+<li>Bab 12: Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33</li>
+<li>Bab 13: Studi Penutup: Membaca Lembar Data Getaran Kipas Industri</li>
+<li>Bab 14: Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis</li>
+<li>Bab 15: Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan</li>
+<li>Bab 16: Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</li>
+<li>Bab 17: Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar</li>
+<li>Bab 18: Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas</li>
+<li>Bab 19: Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas</li>
+<li>Bab 20: Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</li>
+<li>Bab 21: Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat</li>
+<li>Bab 22: Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan</li>
+</ul>
+</details>
 
 <details>
 <summary><h2>Bab 1: Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin; Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin; Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin; Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Pada akhir subbab, pembaca sanggup membedakan klasifikasi Getaran Bebas dari paksa dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk klasifikasi Getaran Bebas</li>
-    <li>Pokok paksa pada subbab ini</li>
-    <li>Pokok deterministik pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: perubahan warna permukaan, perubahan warna permukaan, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — klasifikasi Getaran Bebas; paksa; deterministik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin yang memuat klasifikasi Getaran Bebas: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi Getaran Bebas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Ke depan, hasilnya diteruskan ke "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi Getaran Bebas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk klasifikasi Getaran Bebas</li>
-    <li>Pokok paksa pada subbab ini</li>
-    <li>Pokok deterministik pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ukuran pasang dan suaian, ukuran pasang dan suaian, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi Getaran Bebas; paksa; deterministik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin diambil kasus yang memuat klasifikasi Getaran Bebas, lalu klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi Getaran Bebas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi Getaran Bebas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk klasifikasi Getaran Bebas</li>
-    <li>Pokok paksa pada subbab ini</li>
-    <li>Pokok deterministik pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: toleransi selisih persen, nama pemeriksa dan tanggal, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (klasifikasi Getaran Bebas; paksa; deterministik) diurai lebih dulu, sebab kekeliruan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin yang memuat klasifikasi Getaran Bebas: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi Getaran Bebas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (isolasi mulai efektif di atas akar 2 kali fn); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi Getaran Bebas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk klasifikasi Getaran Bebas</li>
-    <li>Pokok paksa pada subbab ini</li>
-    <li>Pokok deterministik pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: tanda tegangan terbalik, diameter dalam dan luar tertukar, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi Getaran Bebas; paksa; deterministik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin yang memuat klasifikasi Getaran Bebas: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi Getaran Bebas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi Getaran Bebas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk klasifikasi Getaran Bebas</li>
-    <li>Pokok paksa pada subbab ini</li>
-    <li>Pokok deterministik pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: margin keamanan terpilih, biaya dan ketersediaan, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi Getaran Bebas; paksa; deterministik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi Getaran Bebas dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi Getaran Bebas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Pada akhir subbab, pembaca sanggup membedakan klasifikasi Getaran Bebas dari paksa dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk klasifikasi Getaran Bebas</li>
-    <li>Pokok paksa pada subbab ini</li>
-    <li>Pokok deterministik pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: torsi terpasang (N·m), jari-jari fillet (mm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi Getaran Bebas; paksa; deterministik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin diambil kasus yang memuat klasifikasi Getaran Bebas, lalu klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi Getaran Bebas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin untuk dipakai pada bab berikutnya, "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan klasifikasi Getaran Bebas, Paksa, Deterministik, dan Acak pada Mesin dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membedakan sumber, pola waktu, dan besaran getaran mesin untuk membantu pemilihan pengukuran yang tepat.</p>
+
+<details><summary><h3>A. Getaran Bebas Teredam setelah Gangguan pada Rumah Bantalan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada gerak sisa setelah gaya pemicu dihentikan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali getaran bebas dari respons mesin yang meluruh tanpa eksitasi berulang.</p>
+<h4>Poin bahasan</h4><p>gangguan awal; peluruhan amplitudo; frekuensi alami; redaman</p>
+<h4>Definisi &amp; notasi</h4><p>Getaran bebas berlangsung setelah gangguan awal berhenti. A ialah amplitudo (µm), t waktu (s), dan τ konstanta peluruhan (s).</p>
+<h4>Rumus &amp; prosedur</h4><p>A(t)=A₀e^(−t/τ). Langkah: hentikan eksitasi; rekam respons; cocokkan amplop peluruhan.</p>
+<h4>Contoh &amp; latihan</h4><p>Rumah bantalan beramplitudo awal 80 µm dengan τ=0,20 s: setelah 0,40 s, A=80e^(−2)=10,8 µm. Latihan: ukur τ dari rekaman pelepasan rotor uji.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi pembanding bagi getaran paksa pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Respons sesaat setelah motor dimatikan tidak otomatis bebas jika gaya luar masih bekerja.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>B. Getaran Paksa Harmonik pada Pompa Sentrifugal</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada respons akibat gaya periodik yang terus bekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan frekuensi eksitasi dengan amplitudo respons mesin.</p>
+<h4>Poin bahasan</h4><p>ketakseimbangan; frekuensi putar; respons paksa; perubahan beban</p>
+<h4>Definisi &amp; notasi</h4><p>Getaran paksa dipertahankan oleh eksitasi luar. f ialah frekuensi (Hz), n putaran (r/min), dan X amplitudo (µm).</p>
+<h4>Rumus &amp; prosedur</h4><p>f=n/60. Langkah: catat putaran; hitung frekuensi putar; bandingkan dengan puncak spektrum.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa berputar pada 1.800 r/min memiliki frekuensi putar 1.800/60=30 Hz; puncak 30 Hz dapat terkait eksitasi sinkron. Latihan: ukur puncak saat putaran dinaikkan ke 2.100 r/min.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Perbedaan terhadap respons bebas dibahas pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Kecocokan frekuensi putar dan puncak tidak membuktikan penyebab tunggal.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+
+<details><summary><h3>C. Getaran Deterministik Periodik dan Harmonik pada Kipas</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada sinyal yang polanya dapat diulang dan diuraikan menurut frekuensi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan komponen harmonik teratur dari getaran acak.</p>
+<h4>Poin bahasan</h4><p>periode; harmonik; amplitudo; fase</p>
+<h4>Definisi &amp; notasi</h4><p>Getaran deterministik memiliki nilai yang dapat diperkirakan pada waktu tertentu. T ialah periode (s), f frekuensi (Hz), dan v kecepatan getaran (mm/s).</p>
+<h4>Rumus &amp; prosedur</h4><p>f=1/T. Langkah: rekam beberapa siklus; tentukan T; periksa pengulangan bentuk gelombang.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas bergetar dengan T=0,025 s, sehingga f=1/0,025=40 Hz. Latihan: tandai periode utama pada rekaman kecepatan getaran kipas.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab D membandingkan sinyal periodik dengan sinyal acak.</p>
+<h4>Kesalahan umum</h4><p>Sinyal periodik dapat memuat beberapa harmonik, bukan hanya satu frekuensi.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 13373-1 (2002).</p>
+</details>
+
+<details><summary><h3>D. Getaran Acak Pita Lebar pada Kompresor</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada sinyal tidak berulang yang diringkas secara statistik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan nilai RMS untuk menyatakan tingkat getaran acak.</p>
+<h4>Poin bahasan</h4><p>fluktuasi; nilai efektif; durasi rekaman; lebar pita</p>
+<h4>Definisi &amp; notasi</h4><p>Getaran acak tidak memiliki pola waktu yang berulang secara pasti. a ialah percepatan (m/s²), dan a_RMS nilai akar rerata kuadrat.</p>
+<h4>Rumus &amp; prosedur</h4><p>a_RMS=√[(Σaᵢ²)/N]. Langkah: rekam pada kondisi tetap; kuadratkan sampel; hitung rerata dan akarnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Empat sampel kompresor ialah 1, 2, 2, 3 m/s²: a_RMS=√(18/4)=2,12 m/s². Latihan: hitung RMS rekaman 10 s pada laju sampel yang tetap.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab C memberi pembanding berupa getaran deterministik.</p>
+<h4>Kesalahan umum</h4><p>RMS bergantung pada rentang frekuensi dan durasi pengukuran.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>E. Getaran Transien Akibat Benturan pada Mesin Press</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada respons berdurasi singkat akibat kejadian tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali transien dan menentukan nilai puncaknya secara konsisten.</p>
+<h4>Poin bahasan</h4><p>impak; waktu kejadian; nilai puncak; respons sesudah benturan</p>
+<h4>Definisi &amp; notasi</h4><p>Transien ialah perubahan getaran singkat yang terkait peristiwa terbatas. x ialah simpangan (mm), dan x_p nilai puncaknya.</p>
+<h4>Rumus &amp; prosedur</h4><p>x_p=max|xᵢ|. Langkah: rekam sebelum dan sesudah impak; cari puncak; catat waktu kejadian.</p>
+<h4>Contoh &amp; latihan</h4><p>Sensor pada mesin press merekam puncak simpangan 0,36 mm saat pukulan; x_p=0,36 mm. Latihan: rekam tiga siklus dan bandingkan puncaknya.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab A membahas respons setelah gangguan, sedangkan subbab ini menekankan kejadian terbatas.</p>
+<h4>Kesalahan umum</h4><p>Nilai puncak transien tidak dapat langsung dibandingkan dengan RMS tanpa menyamakan besaran dan metode.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018).</p>
+</details>
+
+<details><summary><h3>F. Klasifikasi Besaran Getaran Poros Turbin menurut Pengukuran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemilihan besaran dan titik ukur untuk menafsirkan getaran mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memisahkan simpangan, kecepatan, dan percepatan sebagai besaran ukur yang berbeda.</p>
+<h4>Poin bahasan</h4><p>besaran fisik; titik ukur; rentang frekuensi; kondisi operasi</p>
+<h4>Definisi &amp; notasi</h4><p>Simpangan, kecepatan, dan percepatan masing-masing menyatakan perpindahan, laju perpindahan, dan laju perubahan kecepatan. Satuannya m, m/s, dan m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinyal sinus, v_p=2πf x_p. Langkah: pilih besaran; catat satuan dan titik ukur; laporkan kondisi operasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada turbin 12 Hz dengan x_p=25 µm, v_p=2π(12)(25×10⁻⁶)=0,00188 m/s=1,88 mm/s. Latihan: hitung v_p untuk x_p=18 µm pada frekuensi terukur.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab B mengaitkan frekuensi putar dengan eksitasi, sedangkan bab ini mengaitkannya dengan besaran ukur.</p>
+<h4>Kesalahan umum</h4><p>Konversi tersebut berlaku untuk puncak sinus, bukan untuk semua sinyal.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran; Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran; Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran; Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gerak Harmonik Sederhana: Amplitudo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk gerak Harmonik Sederhana: Amplitudo</li>
-    <li>Pokok periode pada subbab ini</li>
-    <li>Pokok dan Frekuensi Lingkaran pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, satuan tertukar, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — gerak Harmonik Sederhana: Amplitudo; periode; dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gerak Harmonik Sederhana: Amplitudo dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gerak Harmonik Sederhana: Amplitudo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Ke depan, hasilnya diteruskan ke "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gerak Harmonik Sederhana: Amplitudo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk gerak Harmonik Sederhana: Amplitudo</li>
-    <li>Pokok periode pada subbab ini</li>
-    <li>Pokok dan Frekuensi Lingkaran pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: rekaman alasan teknis, syarat pembatal keputusan, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — gerak Harmonik Sederhana: Amplitudo; periode; dan Frekuensi Lingkaran: Keputusan Desain Akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gerak Harmonik Sederhana: Amplitudo dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gerak Harmonik Sederhana: Amplitudo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gerak Harmonik Sederhana: Amplitudo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk gerak Harmonik Sederhana: Amplitudo</li>
-    <li>Pokok periode pada subbab ini</li>
-    <li>Pokok dan Frekuensi Lingkaran pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: tegangan izin (MPa), diameter nominal (mm), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — gerak Harmonik Sederhana: Amplitudo; periode; dan Frekuensi Lingkaran: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran diambil kasus yang memuat gerak Harmonik Sederhana: Amplitudo, lalu gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gerak Harmonik Sederhana: Amplitudo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gerak Harmonik Sederhana: Amplitudo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk gerak Harmonik Sederhana: Amplitudo</li>
-    <li>Pokok periode pada subbab ini</li>
-    <li>Pokok dan Frekuensi Lingkaran pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: sifat material pada suhu kerja, kondisi tumpuan ujung, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (gerak Harmonik Sederhana: Amplitudo; periode; dan Frekuensi Lingkaran: Persamaan Kerja) diurai lebih dulu, sebab kekeliruan pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran yang memuat gerak Harmonik Sederhana: Amplitudo: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gerak Harmonik Sederhana: Amplitudo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gerak Harmonik Sederhana: Amplitudo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk gerak Harmonik Sederhana: Amplitudo</li>
-    <li>Pokok periode pada subbab ini</li>
-    <li>Pokok dan Frekuensi Lingkaran pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: ukuran akhir siap gambar, pencatatan hasil antara, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (gerak Harmonik Sederhana: Amplitudo; periode; dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gerak Harmonik Sederhana: Amplitudo dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gerak Harmonik Sederhana: Amplitudo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gerak Harmonik Sederhana: Amplitudo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk gerak Harmonik Sederhana: Amplitudo</li>
-    <li>Pokok periode pada subbab ini</li>
-    <li>Pokok dan Frekuensi Lingkaran pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: pembulatan ke arah aman, catatan kaki tabel, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — gerak Harmonik Sederhana: Amplitudo; periode; dan Frekuensi Lingkaran: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gerak Harmonik Sederhana: Amplitudo dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gerak Harmonik Sederhana: Amplitudo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gerak Harmonik Sederhana: Amplitudo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk gerak Harmonik Sederhana: Amplitudo</li>
-    <li>Pokok periode pada subbab ini</li>
-    <li>Pokok dan Frekuensi Lingkaran pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: syarat diterima atau ditolak, batas suhu operasi, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — gerak Harmonik Sederhana: Amplitudo; periode; dan Frekuensi Lingkaran: Kriteria Batas Aman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gerak Harmonik Sederhana: Amplitudo dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gerak Harmonik Sederhana: Amplitudo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran untuk dipakai pada bab berikutnya, "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gerak Harmonik Sederhana: Amplitudo, Periode, dan Frekuensi Lingkaran: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas hubungan matematis gerak harmonik sederhana dengan besaran getaran mesin dan pengukuran dasarnya.</p>
+
+<details><summary><h3>A. Amplitudo Perpindahan pada Getaran Poros</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada amplitudo perpindahan sebagai simpangan maksimum poros yang bergetar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi amplitudo dari model perpindahan harmonik.</p>
+<h4>Poin bahasan</h4><p>Simpangan sesaat; amplitudo puncak; garis keseimbangan; perpindahan poros</p>
+<h4>Definisi &amp; notasi</h4><p>Amplitudo X ialah simpangan maksimum dari posisi keseimbangan. Perpindahan x dan X dinyatakan dalam meter (m), atau mikrometer (µm).</p>
+<h4>Rumus &amp; prosedur</h4><p>x(t)=X sin(2πft+φ). Langkah: tentukan garis keseimbangan; ukur simpangan puncak; catat X beserta satuannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros kompresor memiliki X=8 µm pada 25 Hz, sehingga x mencapai +8 µm saat fase puncak. Latihan: ukur simpangan puncak poros pada satu putaran ukur dan catat dalam µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar bagi subbab D tentang kecepatan getar.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan amplitudo puncak dengan jarak puncak-ke-puncak, yang nilainya dua kali amplitudo.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson; ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>B. Periode Getaran dari Putaran Mesin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan periode satu siklus dengan frekuensi putar mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung periode getaran dari kecepatan putar yang diketahui.</p>
+<h4>Poin bahasan</h4><p>Satu siklus; periode; putaran per menit; konversi rpm ke Hz</p>
+<h4>Definisi &amp; notasi</h4><p>Periode T ialah waktu untuk satu siklus penuh, dengan satuan sekon (s). Frekuensi f bersatuan hertz (Hz), yaitu siklus per sekon.</p>
+<h4>Rumus &amp; prosedur</h4><p>T=60/n untuk n dalam rpm. Langkah: baca rpm; bagi dengan 60 untuk memperoleh Hz; hitung kebalikan frekuensi sebagai periode.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas industri pada 900 rpm berputar pada 15 Hz, sehingga T=1/15=0,0667 s. Latihan: gunakan takometer pada motor 1.200 rpm dan hitung periodenya.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Hasil periode menjadi masukan perhitungan frekuensi lingkaran pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai rpm langsung sebagai Hz tanpa membagi nilainya dengan 60.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson.</p>
+</details>
+
+<details><summary><h3>C. Frekuensi Lingkaran pada Eksitasi Bantalan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada frekuensi lingkaran sebagai laju perubahan fase getaran harmonik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi frekuensi siklus menjadi frekuensi lingkaran.</p>
+<h4>Poin bahasan</h4><p>Fase; radian; frekuensi lingkaran; eksitasi bantalan</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi lingkaran ω menyatakan perubahan fase per sekon. Satuannya rad/s, sedangkan f bersatuan Hz.</p>
+<h4>Rumus &amp; prosedur</h4><p>ω=2πf. Langkah: ukur frekuensi; kalikan dengan 2π; laporkan ω dalam rad/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Eksitasi bantalan pada 50 Hz menghasilkan ω=2π(50)=314,2 rad/s. Latihan: konversikan komponen getaran 37 Hz menjadi rad/s.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>ω digunakan untuk menghitung amplitudo kecepatan dan percepatan pada subbab D dan E.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut rad/s sebagai Hz karena keduanya menyatakan besaran berbeda.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson; ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>D. Kecepatan Getar Puncak pada Blower</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengaitkan amplitudo perpindahan dengan kecepatan getar harmonik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan puncak dari amplitudo perpindahan dan frekuensi.</p>
+<h4>Poin bahasan</h4><p>Turunan perpindahan; kecepatan puncak; amplitudo; satuan mm/s</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan puncak v̂ ialah nilai maksimum laju perubahan perpindahan. v̂ dinyatakan dalam m/s atau mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v̂=2πfX, dengan X dalam meter. Langkah: ubah µm ke m; hitung ω; kalikan ω dengan X.</p>
+<h4>Contoh &amp; latihan</h4><p>Blower bergetar dengan X=12 µm pada 40 Hz: v̂=2π(40)(12×10⁻⁶)=0,00302 m/s=3,02 mm/s. Latihan: hitung v̂ bila X=15 µm dan f=32 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Besaran ini menghubungkan model harmonik dengan pengukuran kecepatan dalam ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan mengubah µm menjadi mm alih-alih meter dapat membuat hasil meleset seribu kali.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+
+<details><summary><h3>E. Percepatan Puncak Getaran Pompa</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada hubungan frekuensi, perpindahan, dan percepatan harmonik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan percepatan puncak dari gerak harmonik pompa.</p>
+<h4>Poin bahasan</h4><p>Turunan kedua perpindahan; percepatan puncak; kuadrat frekuensi; m/s²</p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan puncak â ialah nilai maksimum perubahan kecepatan. Simbol â dinyatakan dalam meter per sekon kuadrat (m/s²).</p>
+<h4>Rumus &amp; prosedur</h4><p>â=(2πf)²X. Langkah: konversikan X ke meter; hitung 2πf; kuadratkan hasil dan kalikan dengan X.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa dengan X=0,08 mm pada 20 Hz memiliki â=(2π·20)²(0,00008)=1,26 m/s². Latihan: hitung percepatan puncak untuk X=0,05 mm pada 28 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Percepatan melengkapi besaran perpindahan dan kecepatan yang dibahas pada subbab A dan D.</p>
+<h4>Kesalahan umum</h4><p>Jangan menghilangkan pangkat dua pada frekuensi lingkaran.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson; ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>F. Fase Getaran pada Rotor Turbin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas posisi siklus getaran melalui sudut fase.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan fase harmonik pada waktu tertentu.</p>
+<h4>Poin bahasan</h4><p>Sudut fase; fase awal; posisi siklus; beda fase</p>
+<h4>Definisi &amp; notasi</h4><p>Fase θ menyatakan posisi dalam siklus dan diukur dalam radian. φ ialah fase awal; frekuensi menentukan laju perubahan fase.</p>
+<h4>Rumus &amp; prosedur</h4><p>θ=2πft+φ. Langkah: tentukan f dan t; hitung 2πft; tambahkan φ.</p>
+<h4>Contoh &amp; latihan</h4><p>Rotor turbin pada 18 Hz dengan φ=0 mencapai fase θ=2π(18)(0,01)=1,131 rad setelah 0,01 s. Latihan: hitung fase pada 0,02 s jika f=24 Hz dan φ=0,3 rad.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Fase melengkapi penentuan amplitudo sesaat dalam model pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Pastikan fase awal dan hasil perhitungan memakai satuan sudut yang sama.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson.</p>
+</details>
+
+<details><summary><h3>G. Nilai RMS Kecepatan Getar Mesin Industri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan hubungan nilai puncak dan RMS untuk getaran sinusoidal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah kecepatan puncak sinusoidal menjadi nilai RMS.</p>
+<h4>Poin bahasan</h4><p>Nilai efektif; sinyal sinus; kecepatan getar; pengukuran mesin</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai RMS menyatakan nilai efektif sinyal selama satu siklus. Untuk sinus murni, vRMS dinyatakan dalam mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>vRMS=v̂/√2. Langkah: pastikan sinyal sinusoidal; catat nilai puncak; bagi dengan √2 untuk memperoleh RMS.</p>
+<h4>Contoh &amp; latihan</h4><p>Kecepatan puncak motor industri 4,2 mm/s menghasilkan vRMS=4,2/√2=2,97 mm/s. Latihan: ubah nilai puncak 5,6 mm/s menjadi RMS dan catat titik ukur.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep RMS mendukung pembacaan besaran getaran menurut pedoman umum ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Hubungan puncak ke RMS ini tidak berlaku langsung bagi sinyal nonsinusoidal.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya; Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya; Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya; Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Pada akhir subbab, pembaca sanggup membedakan perpindahan dari kecepatan dan memilih pendekatan yang tepat untuk masing-masing di dalam perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk perpindahan</li>
-    <li>Pokok kecepatan pada subbab ini</li>
-    <li>Pokok dan Percepatan Getaran serta Hubungan Fasa Antaranya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — perpindahan; kecepatan; dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perpindahan dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perpindahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Ke depan, hasilnya diteruskan ke "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpindahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk perpindahan</li>
-    <li>Pokok kecepatan pada subbab ini</li>
-    <li>Pokok dan Percepatan Getaran serta Hubungan Fasa Antaranya pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan tegangan yang terjadi, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (perpindahan; kecepatan; dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya diambil kasus yang memuat perpindahan, lalu perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perpindahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara perpindahan dan kecepatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Pada akhir subbab, pembaca sanggup membedakan perpindahan dari kecepatan dan memilih pendekatan yang tepat untuk masing-masing di dalam perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk perpindahan</li>
-    <li>Pokok kecepatan pada subbab ini</li>
-    <li>Pokok dan Percepatan Getaran serta Hubungan Fasa Antaranya pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: catatan kaki tabel, skala sumbu grafik, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — perpindahan; kecepatan; dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya diambil kasus yang memuat perpindahan, lalu perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perpindahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpindahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk perpindahan</li>
-    <li>Pokok kecepatan pada subbab ini</li>
-    <li>Pokok dan Percepatan Getaran serta Hubungan Fasa Antaranya pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, tegangan kerja terbesar, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (perpindahan; kecepatan; dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya yang memuat perpindahan: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpindahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpindahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk perpindahan</li>
-    <li>Pokok kecepatan pada subbab ini</li>
-    <li>Pokok dan Percepatan Getaran serta Hubungan Fasa Antaranya pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: panas berlebih, panas berlebih, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — perpindahan; kecepatan; dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perpindahan dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perpindahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya untuk dipakai pada bab berikutnya, "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perpindahan, Kecepatan, dan Percepatan Getaran serta Hubungan Fasa Antaranya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas besaran getaran harmonik, konversinya, dan hubungan fasanya dalam konteks pengukuran mesin.</p>
+<details><summary><h3>A. Perpindahan Poros dan Amplitudo Getaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perpindahan sebagai simpangan mesin dari posisi keseimbangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan simpangan sesaat, amplitudo puncak, dan perpindahan puncak-ke-puncak.</p>
+<h4>Poin bahasan</h4><p>Simpangan terhadap keseimbangan; amplitudo puncak; puncak-ke-puncak; sensor perpindahan</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan harmonik x(t) menyatakan simpangan sesaat; x̂ adalah amplitudo puncak, dengan satuan SI meter (m).</p>
+<h4>Rumus &amp; prosedur</h4><p>x(t)=x̂ sin(2πft); 1) tentukan posisi keseimbangan; 2) ukur simpangan maksimum; 3) catat apakah nilai dilaporkan sebagai puncak atau puncak-ke-puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros pompa bergetar 18 µm puncak, sehingga nilai puncak-ke-puncaknya 2×18=36 µm. Latihan: ukur dan laporkan kedua nilai pada satu titik bantalan.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar konversi kecepatan pada subbab B dan penilaian pengukuran menurut ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan amplitudo puncak dengan nilai puncak-ke-puncak dapat menggandakan hasil secara keliru.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>B. Kecepatan Getaran Mesin dan Nilai RMS</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada kecepatan sebagai laju perubahan perpindahan dan besaran evaluasi getaran mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan getaran sinus dari amplitudo perpindahan dan frekuensi.</p>
+<h4>Poin bahasan</h4><p>Turunan perpindahan; kecepatan puncak; nilai RMS; pengukuran bantalan</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan v(t)=dx/dt; v̂ adalah nilai puncak dalam m/s, sedangkan RMS dinyatakan dalam m/s atau mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v̂=2πf x̂; 1) samakan satuan x̂ ke meter; 2) kalikan dengan 2πf; 3) untuk sinus, bagi nilai puncak dengan √2 untuk memperoleh RMS.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas 25 Hz dengan perpindahan 40 µm puncak memiliki v̂=2π×25×40×10⁻⁶=0,00628 m/s=6,28 mm/s. Latihan: hitung RMS dan periksa satuan hasil.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep ini menghubungkan perpindahan subbab A dengan percepatan subbab C serta pengukuran mesin dalam ISO 20816-3.</p>
+<h4>Kesalahan umum</h4><p>Mencampur mm dengan m sebelum menghitung menyebabkan hasil berbeda faktor seribu.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); Rao (2018).</p>
+</details>
+<details><summary><h3>C. Percepatan Getaran pada Kompresor Resiprokal</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada percepatan sebagai turunan kecepatan dalam gerak harmonik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan amplitudo perpindahan, frekuensi, dan percepatan puncak.</p>
+<h4>Poin bahasan</h4><p>Turunan kedua perpindahan; percepatan puncak; satuan m/s²; respons frekuensi tinggi</p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan a(t)=d²x/dt²; â adalah amplitudo puncak dengan satuan SI m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>â=(2πf)²x̂; 1) ubah perpindahan ke meter; 2) masukkan frekuensi dalam Hz; 3) hitung dan laporkan satuan percepatan.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor pada 30 Hz dengan x̂=12 µm menghasilkan â=(2π×30)²×12×10⁻⁶=0,426 m/s². Latihan: ulangi perhitungan untuk amplitudo terukur 9 µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Rumus ini melengkapi besaran subbab A dan B serta mendukung pemahaman istilah ISO 2041.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan frekuensi dalam rpm tanpa mengubahnya ke Hz menghasilkan percepatan yang salah.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018); ISO 13373-1 (2002).</p>
+</details>
+<details><summary><h3>D. Hubungan Fasa Perpindahan, Kecepatan, dan Percepatan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pergeseran fasa antarbesaran untuk getaran sinus ideal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan arah dan besar beda fasa antara perpindahan, kecepatan, dan percepatan.</p>
+<h4>Poin bahasan</h4><p>Turunan sinus; beda fasa 90°; percepatan berlawanan dengan perpindahan; acuan fase</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk x=x̂ sin(ωt), kecepatan mendahului perpindahan 90° dan percepatan berbeda fasa 180° dari perpindahan; ω dalam rad/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v=ωx̂ cos(ωt), a=−ω²x; 1) tetapkan perpindahan sebagai acuan; 2) turunkan sinyal sekali dan dua kali; 3) bandingkan tanda dan pergeseran waktunya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada turbin 20 Hz, beda waktu seperempat siklus ialah 1/(4×20)=0,0125 s, setara 90°. Latihan: tandai puncak perpindahan dan puncak kecepatan pada rekaman satu siklus.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Hubungan ini menjelaskan konversi besaran pada subbab B dan C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap percepatan mendahului perpindahan 90° mengabaikan tanda negatif pada turunannya.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>E. Konversi Besaran Getaran untuk Pengukuran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada konversi amplitudo sinus dan pemeriksaan konsistensi satuan data mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih konversi yang benar ketika membandingkan hasil perpindahan, kecepatan, dan percepatan.</p>
+<h4>Poin bahasan</h4><p>Puncak dan RMS; Hz dan rpm; faktor 10⁻³; konsistensi titik ukur</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinus, nilai RMS besaran adalah nilai puncak dibagi √2; frekuensi f dalam Hz dan putaran n dalam rpm terkait melalui f=n/60 untuk satu kejadian per putaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Xrms=X̂/√2; 1) pastikan jenis amplitudo; 2) ubah rpm ke Hz bila diperlukan; 3) tulis satuan dan kondisi pengukuran bersama hasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 1.200 rpm berputar pada 20 Hz; kecepatan sinus 3,0 mm/s puncak setara 3/√2=2,12 mm/s RMS. Latihan: konversikan nilai puncak akselerometer 2,8 m/s² menjadi RMS.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum notasi subbab A hingga D dan mendukung pencatatan sesuai ISO 13373-1.</p>
+<h4>Kesalahan umum</h4><p>Konversi puncak ke RMS dengan membagi √2 hanya berlaku bagi sinyal sinus.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 20816-1 (2016); ISO 2631-1 (1997).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat; Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat; Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat; Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Pada akhir subbab, pembaca sanggup membedakan satuan Getaran Milimeter per Detik dari mikrometer dan memilih pendekatan yang tepat untuk masing-masing di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk satuan Getaran Milimeter per Detik</li>
-    <li>Pokok mikrometer pada subbab ini</li>
-    <li>Pokok dan Meter per Detik Kuadrat pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: batas defleksi fungsional, kriteria kekakuan, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — satuan Getaran Milimeter per Detik; mikrometer; dan Meter per Detik Kuadrat: Kriteria Batas Aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat yang memuat satuan Getaran Milimeter per Detik: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada satuan Getaran Milimeter per Detik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Ke depan, hasilnya diteruskan ke "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai satuan Getaran Milimeter per Detik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk satuan Getaran Milimeter per Detik</li>
-    <li>Pokok mikrometer pada subbab ini</li>
-    <li>Pokok dan Meter per Detik Kuadrat pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, panas berlebih, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — satuan Getaran Milimeter per Detik; mikrometer; dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus satuan Getaran Milimeter per Detik dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data satuan Getaran Milimeter per Detik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai satuan Getaran Milimeter per Detik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk satuan Getaran Milimeter per Detik</li>
-    <li>Pokok mikrometer pada subbab ini</li>
-    <li>Pokok dan Meter per Detik Kuadrat pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: alasan kandidat gugur, perkakas pemasangan, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — satuan Getaran Milimeter per Detik; mikrometer; dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat yang memuat satuan Getaran Milimeter per Detik: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada satuan Getaran Milimeter per Detik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil satuan Getaran Milimeter per Detik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk satuan Getaran Milimeter per Detik</li>
-    <li>Pokok mikrometer pada subbab ini</li>
-    <li>Pokok dan Meter per Detik Kuadrat pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, catatan pada lembar hitung, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — satuan Getaran Milimeter per Detik; mikrometer; dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat yang memuat satuan Getaran Milimeter per Detik: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada satuan Getaran Milimeter per Detik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Pada akhir subbab, pembaca sanggup membedakan satuan Getaran Milimeter per Detik dari mikrometer dan memilih pendekatan yang tepat untuk masing-masing di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk satuan Getaran Milimeter per Detik</li>
-    <li>Pokok mikrometer pada subbab ini</li>
-    <li>Pokok dan Meter per Detik Kuadrat pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: pembacaan alat ukur, pembacaan alat ukur, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — satuan Getaran Milimeter per Detik; mikrometer; dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus satuan Getaran Milimeter per Detik dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data satuan Getaran Milimeter per Detik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Pada akhir subbab, pembaca sanggup membedakan satuan Getaran Milimeter per Detik dari mikrometer dan memilih pendekatan yang tepat untuk masing-masing di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk satuan Getaran Milimeter per Detik</li>
-    <li>Pokok mikrometer pada subbab ini</li>
-    <li>Pokok dan Meter per Detik Kuadrat pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — satuan Getaran Milimeter per Detik; mikrometer; dan Meter per Detik Kuadrat: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus satuan Getaran Milimeter per Detik dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data satuan Getaran Milimeter per Detik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat untuk dipakai pada bab berikutnya, "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil satuan Getaran Milimeter per Detik, Mikrometer, dan Meter per Detik Kuadrat: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas makna, konversi, dan penggunaan satuan perpindahan, kecepatan, serta percepatan getaran mesin.</p>
+<details><summary><h3>A. Perpindahan Poros dalam Mikrometer pada Getaran Sinusoidal</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perpindahan getaran poros dan hubungannya dengan kecepatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan amplitudo perpindahan poros dalam µm.</p>
+<h4>Poin bahasan</h4><p>Perpindahan puncak; nilai puncak-ke-puncak; frekuensi; konversi kecepatan</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan sesaat dinyatakan x dalam m, sedangkan amplitudo puncak X dapat dinyatakan dalam µm. Satu µm = 10⁻⁶ m.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk gerak sinusoidal, v_puncak = 2πfX; tentukan X dalam meter; masukkan frekuensi f dalam Hz; ubah hasil m/s menjadi mm/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros pompa bergetar pada 50 Hz dengan X = 25 µm: v_puncak = 2π(50)(25×10⁻⁶) = 0,00785 m/s = 7,85 mm/s. Latihan: hitung v_puncak bila X = 18 µm pada 40 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar konversi kecepatan pada subbab B dan pengukuran mesin dalam Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan amplitudo puncak dengan nilai puncak-ke-puncak, yang besarnya dua kali amplitudo sinusoidal.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>B. Kecepatan Getaran dalam mm/s dan Perkiraan Perpindahan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada kecepatan getaran sebagai besaran yang lazim dipakai untuk evaluasi mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi kecepatan getaran menjadi perpindahan untuk sinyal sinusoidal.</p>
+<h4>Poin bahasan</h4><p>Kecepatan RMS; mm/s; frekuensi dominan; asumsi sinusoidal</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan getaran v adalah laju perubahan perpindahan, dengan satuan SI m/s; 1 mm/s = 10⁻³ m/s. Nilai RMS menyatakan nilai efektif sinyal.</p>
+<h4>Rumus &amp; prosedur</h4><p>X_RMS = v_RMS/(2πf); ubah v ke m/s; gunakan frekuensi dalam Hz; konversi X dari meter ke µm.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas industri pada 30 Hz menunjukkan 4,2 mm/s RMS: X_RMS = 0,0042/[2π(30)] = 22,3 µm. Latihan: hitung X_RMS pada 25 Hz jika kecepatan terukur 3,6 mm/s RMS.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melengkapi pembahasan perpindahan subbab A dan membantu membaca hasil pengukuran sesuai panduan ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Konversi ini tidak tepat bila sinyal memiliki banyak komponen frekuensi yang berarti.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+<details><summary><h3>C. Percepatan Getaran dalam m/s² pada Mesin Berfrekuensi Tinggi</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada percepatan dan keterkaitannya dengan kecepatan untuk komponen frekuensi tinggi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan percepatan getaran dalam satuan SI.</p>
+<h4>Poin bahasan</h4><p>Percepatan sesaat; m/s²; RMS; frekuensi tinggi</p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan a adalah turunan kedua perpindahan terhadap waktu dan dinyatakan dalam m/s². Untuk sinyal sinusoidal, nilai RMS dapat dihitung terpisah dari nilai puncak.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = a_RMS/(2πf); catat jenis nilai RMS atau puncak; samakan jenis nilai pada perhitungan; ubah m/s menjadi mm/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Bantalan motor listrik pada 120 Hz memiliki a_RMS = 3,0 m/s²: v_RMS = 3,0/[2π(120)] = 0,00398 m/s = 3,98 mm/s. Latihan: hitung v_RMS jika a_RMS = 2,4 m/s² pada 80 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menghubungkan percepatan dengan kecepatan pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan percepatan pada frekuensi berbeda tanpa mempertimbangkan pengaruh frekuensi.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>D. Pembedaan Nilai Puncak, RMS, dan Puncak-ke-Puncak</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada bentuk pelaporan amplitudo agar hasil ukur tidak tertukar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan tiga cara menyatakan amplitudo getaran sinusoidal.</p>
+<h4>Poin bahasan</h4><p>Nilai puncak; RMS; puncak-ke-puncak; pelaporan instrumen</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinusoidal, x_RMS = X_puncak/√2 dan X_p-p = 2X_puncak. Hubungan ini tidak otomatis berlaku pada sinyal nonsinusoidal.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = v_puncak/√2; identifikasi jenis nilai pada layar; gunakan rumus sesuai bentuk sinyal; tulis jenis nilai bersama satuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Getaran rangka kompresor memiliki kecepatan puncak 6,0 mm/s: v_RMS = 6,0/√2 = 4,24 mm/s. Latihan: konversikan 5,0 mm/s RMS menjadi nilai puncak untuk sinyal sinusoidal.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pembedaan ini diperlukan saat memakai nilai kecepatan dan percepatan pada subbab B dan C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap faktor √2 berlaku untuk semua bentuk gelombang.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>E. Konversi Konsisten antara m, mm, µm, dan m/s²</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada prefiks SI dan pemeriksaan satuan dalam pencatatan getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari kesalahan faktor seribu saat mengolah data getaran.</p>
+<h4>Poin bahasan</h4><p>Prefiks SI; perpindahan; kecepatan; percepatan</p>
+<h4>Definisi &amp; notasi</h4><p>Awalan mili berarti 10⁻³ dan mikro berarti 10⁻⁶. Besaran perpindahan, kecepatan, dan percepatan masing-masing memakai m, m/s, dan m/s² sebagai satuan SI.</p>
+<h4>Rumus &amp; prosedur</h4><p>1 mm = 1000 µm; tulis satuan awal; terapkan faktor konversi; periksa dimensi hasil sebelum melaporkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Sensor perpindahan pada bantalan turbin mencatat 0,018 mm: 0,018 × 1000 = 18 µm. Latihan: ubah 0,0065 m menjadi mm dan µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konversi satuan mendukung pembacaan data di seluruh bab ini dan pelaporan menurut ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Mengubah angka tanpa mengubah satuan yang menyertainya.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>F. Frekuensi Putaran, Orde 1×, dan Kecepatan Getaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada hubungan putaran mesin dengan frekuensi getaran dan satuan kecepatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung frekuensi putaran dan kecepatan getaran dari amplitudo perpindahan.</p>
+<h4>Poin bahasan</h4><p>rpm ke Hz; orde 1×; perpindahan; kecepatan puncak</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi putaran f_r = n/60, dengan n dalam r/min dan f_r dalam Hz. Orde 1× sama dengan satu kali frekuensi putaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_puncak = 2πf_rX; bagi putaran per menit dengan 60; tetapkan frekuensi orde; hitung kecepatan dan konversi ke mm/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 1780 r/min dengan getaran 1× dan X = 12 µm: f_r = 1780/60 = 29,67 Hz; v_puncak = 2π(29,67)(12×10⁻⁶) = 2,24 mm/s. Latihan: hitung frekuensi 1× pada 1450 r/min.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan konversi subbab A untuk frekuensi yang diturunkan dari putaran mesin.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan rpm langsung sebagai Hz tanpa membaginya dengan 60.</p>
+<p><strong>Sumber:</strong> ISO 20816-3 (2022); ISO 13373-1 (2002).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin; Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin; Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin; Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nilai RMS dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk nilai RMS</li>
-    <li>Pokok puncak pada subbab ini</li>
-    <li>Pokok dan Puncak ke Puncak dalam Pembacaan Getaran Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: rumus perkiraan kasar, toleransi selisih persen, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — nilai RMS; puncak; dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai RMS dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai RMS yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Ke depan, hasilnya diteruskan ke "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem isolasi mulai efektif di atas akar 2 kali fn, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nilai RMS tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk nilai RMS</li>
-    <li>Pokok puncak pada subbab ini</li>
-    <li>Pokok dan Puncak ke Puncak dalam Pembacaan Getaran Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: arah beban terbalik, satuan tertukar, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — nilai RMS; puncak; dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai RMS dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai RMS yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nilai RMS — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk nilai RMS</li>
-    <li>Pokok puncak pada subbab ini</li>
-    <li>Pokok dan Puncak ke Puncak dalam Pembacaan Getaran Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, rekaman alasan teknis, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — nilai RMS; puncak; dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai RMS dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai RMS yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Pada akhir subbab, pembaca sanggup membedakan nilai RMS dari puncak dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk nilai RMS</li>
-    <li>Pokok puncak pada subbab ini</li>
-    <li>Pokok dan Puncak ke Puncak dalam Pembacaan Getaran Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: jari-jari fillet (mm), tegangan izin (MPa), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — nilai RMS; puncak; dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin diambil kasus yang memuat nilai RMS, lalu nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai RMS dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Pada akhir subbab, pembaca sanggup membedakan nilai RMS dari puncak dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk nilai RMS</li>
-    <li>Pokok puncak pada subbab ini</li>
-    <li>Pokok dan Puncak ke Puncak dalam Pembacaan Getaran Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: pengaruh beban kejut, kondisi tumpuan ujung, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (nilai RMS; puncak; dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja) diurai lebih dulu, sebab kekeliruan pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin yang memuat nilai RMS: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nilai RMS diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nilai RMS tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk nilai RMS</li>
-    <li>Pokok puncak pada subbab ini</li>
-    <li>Pokok dan Puncak ke Puncak dalam Pembacaan Getaran Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: data beban dan putaran, data beban dan putaran, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — nilai RMS; puncak; dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai RMS dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai RMS yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nilai RMS — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk nilai RMS</li>
-    <li>Pokok puncak pada subbab ini</li>
-    <li>Pokok dan Puncak ke Puncak dalam Pembacaan Getaran Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: skala sumbu grafik, satuan kepala kolom, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — nilai RMS; puncak; dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai RMS dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai RMS yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin untuk dipakai pada bab berikutnya, "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai RMS, Puncak, dan Puncak ke Puncak dalam Pembacaan Getaran Mesin: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membedakan nilai RMS, puncak, dan puncak ke puncak serta penggunaannya dalam pengukuran getaran mesin.</p>
+<details><summary><h3>A. RMS Kecepatan Getaran pada Mesin Berputar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan RMS sebagai ukuran efektif kecepatan getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan dan menafsirkan RMS kecepatan getaran dari sinyal terukur.</p>
+<h4>Poin bahasan</h4><p>RMS sebagai nilai efektif; jendela pengukuran; satuan mm/s; konteks pengukuran ISO 20816</p>
+<h4>Definisi &amp; notasi</h4><p>RMS adalah akar rata-rata kuadrat sinyal dalam suatu interval. Kecepatan getaran dinyatakan sebagai v_RMS dalam mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = √[(1/N)Σvᵢ²]. Ambil rekaman stabil; kuadratkan setiap sampel; hitung rata-rata lalu akar kuadratnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Sampel kecepatan 2, 4, dan 4 mm/s menghasilkan v_RMS = √12 = 3,46 mm/s. Latihan: hitung RMS dari lima sampel kecepatan kipas pada satu interval stabil.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar perbandingan dengan nilai puncak pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mencampur satuan kecepatan dengan perpindahan saat membandingkan hasil.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>B. Puncak Perpindahan pada Getaran Sinusoidal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan puncak perpindahan dengan amplitudo sinusoidal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali nilai puncak dan membedakannya dari nilai RMS.</p>
+<h4>Poin bahasan</h4><p>Amplitudo maksimum; garis acuan; perpindahan dalam µm; asumsi sinyal sinusoidal</p>
+<h4>Definisi &amp; notasi</h4><p>Puncak perpindahan, x_p, ialah simpangan maksimum dari posisi acuan. Satuan SI-nya meter; praktik mesin kerap menyajikannya dalam µm.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinus, x_RMS = x_p/√2. Identifikasi posisi acuan; cari simpangan maksimum; konversikan satuan bila diperlukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros bergetar sinusoidal pada 25 Hz dengan x_p = 18 µm, sehingga x_RMS = 12,7 µm. Latihan: ukur puncak perpindahan bantalan dan tentukan RMS jika gelombangnya sinusoidal.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Rasio sinusoidal ini menjadi pembanding bagi faktor puncak pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan hubungan puncak terhadap RMS pada sinyal yang tidak sinusoidal.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>C. Puncak ke Puncak pada Pengukuran Perpindahan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas rentang perpindahan total dari lembah ke puncak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung perpindahan puncak ke puncak dari sinyal terukur.</p>
+<h4>Poin bahasan</h4><p>Rentang puncak-ke-puncak; posisi tengah; µm dan mm; bentuk gelombang</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai puncak ke puncak, x_pp, adalah selisih antara simpangan maksimum dan minimum. Satuannya meter, µm, atau mm.</p>
+<h4>Rumus &amp; prosedur</h4><p>x_pp = x_maks − x_min. Tetapkan garis acuan; temukan maksimum dan minimum dalam rekaman; kurangkan nilai minimum dari maksimum.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada pompa 1.450 r/min, x_maks = 32 µm dan x_min = −28 µm, maka x_pp = 60 µm. Latihan: catat kedua ekstrem getaran casing gearbox lalu hitung rentangnya.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Nilai ini melengkapi RMS perpindahan yang dibahas pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menganggap x_pp sama dengan amplitudo puncak tanpa memastikan sinyal simetris terhadap acuan.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>D. Faktor Puncak untuk Menilai Bentuk Sinyal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan rasio puncak terhadap RMS untuk menggambarkan impulsivitas sinyal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung faktor puncak dan memahami batas interpretasinya.</p>
+<h4>Poin bahasan</h4><p>Rasio puncak/RMS; sinyal impulsif; akselerasi; pengaruh rentang rekaman</p>
+<h4>Definisi &amp; notasi</h4><p>Faktor puncak, CF, adalah nilai absolut puncak dibagi RMS sinyal. Untuk akselerasi, keduanya dapat dinyatakan dalam m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>CF = max|a(t)|/a_RMS. Rekam akselerasi; hitung RMS; bagi puncak absolut dengan RMS.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bantalan motor 50 Hz, a_p = 12 m/s² dan a_RMS = 3 m/s², maka CF = 4. Latihan: hitung CF dari rekaman akselerometer kompresor dan tandai durasi rekamannya.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>CF menyandingkan RMS pada subbab A dengan puncak pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menganggap CF tinggi sebagai diagnosis kerusakan tanpa pemeriksaan sinyal dan kondisi ukur.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); Rao (2018).</p>
+</details>
+<details><summary><h3>E. Konversi RMS dan Puncak pada Sinyal Kecepatan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membatasi konversi puncak-RMS pada sinyal sinusoidal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi amplitudo kecepatan tanpa mencampur jenis besaran.</p>
+<h4>Poin bahasan</h4><p>Kecepatan puncak; kecepatan RMS; asumsi sinusoidal; mm/s</p>
+<h4>Definisi &amp; notasi</h4><p>v_p adalah besar kecepatan maksimum, sedangkan v_RMS ialah nilai efektif. Keduanya dinyatakan dalam m/s atau mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_p = √2 v_RMS untuk sinus. Pastikan bentuk sinyal; samakan satuan; terapkan rasio konversi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada penggerak 2.900 r/min, v_RMS = 5,0 mm/s memberi v_p = 7,07 mm/s. Latihan: konversikan RMS ke puncak untuk sinyal sinus dari pengukuran blower.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konversi ini menerapkan pembedaan nilai pada subbab A dan B.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan faktor √2 pada sinyal terdistorsi atau campuran harmonik.</p>
+<p><strong>Sumber:</strong> ISO 20816-3 (2022); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>F. RMS dari Sampel Digital Getaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan perhitungan RMS dari sampel diskret.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung RMS sinyal digital dengan satuan dan interval yang konsisten.</p>
+<h4>Poin bahasan</h4><p>Sampel diskret; kuadrat sampel; interval rekaman; satuan akselerasi</p>
+<h4>Definisi &amp; notasi</h4><p>aᵢ adalah sampel akselerasi ke-i dan N jumlah sampel. RMS akselerasi dinyatakan dalam m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>a_RMS = √[(Σaᵢ²)/N]. Pilih interval tetap; kuadratkan sampel; hitung akar rata-rata kuadrat.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk akselerasi turbin pada 30 Hz dengan sampel −2, 1, dan 2 m/s², a_RMS = √3 = 1,73 m/s². Latihan: hitung RMS dari satu rekaman tiga sampel akselerasi mesin.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Metode diskret ini memperinci perhitungan RMS pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Menghitung rata-rata sampel bertanda, bukan rata-rata kuadratnya.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>G. Pemilihan Besaran untuk Pelaporan Getaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum pemilihan RMS, puncak, atau puncak ke puncak sesuai besaran ukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih nilai dan satuan yang tepat untuk mencatat hasil getaran mesin.</p>
+<h4>Poin bahasan</h4><p>Besaran dan satuan; jenis detektor; kondisi operasi; konsistensi laporan</p>
+<h4>Definisi &amp; notasi</h4><p>Hasil ukur harus menyebut besaran, satuan, dan jenis nilai. Contohnya v_RMS dalam mm/s atau x_pp dalam µm.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Catat putaran n dalam r/min; hitung frekuensi f dalam Hz; laporkan nilai getaran beserta besaran dan jenis nilainya.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas pada 1.200 r/min memiliki frekuensi putar 1.200/60 = 20 Hz. Latihan: susun catatan pengukuran yang mencantumkan titik ukur, besaran, satuan, dan jenis nilai.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan konsep RMS, puncak, dan puncak ke puncak dari subbab A sampai F.</p>
+<h4>Kesalahan umum</h4><p>Melaporkan angka tanpa menyebut apakah nilainya RMS, puncak, atau puncak ke puncak.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan konversi frekuensi, kecepatan poros, dan orde untuk membaca getaran mesin.</p>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros; Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros; Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros; Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Konversi Kecepatan Poros dan Frekuensi Putar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan putaran poros dengan frekuensi dasarnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah kecepatan poros dalam rpm menjadi frekuensi dalam Hz secara tepat.</p>
+<h4>Poin bahasan</h4><p>putaran per menit; siklus per detik; konversi satuan; pemeriksaan kewajaran</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi putar f ialah jumlah putaran per detik, dengan n sebagai kecepatan poros dalam rpm. Satuannya Hz, setara s⁻¹.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Langkah: catat n; bagi dengan 60; bandingkan hasil dengan frekuensi yang terukur.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa berputar pada 1.470 rpm: f = 1.470/60 = 24,5 Hz. Latihan: hitung frekuensi putar kipas pada 960 rpm.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar subbab B untuk menghitung orde terhadap putaran poros.</p>
+<h4>Kesalahan umum</h4><p>Menganggap nilai rpm sama secara numerik dengan Hz tanpa membagi 60.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
 
-  <details>
-  <summary><h3>A. Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya</h3></summary>
+<details><summary><h3>B. Orde Putaran pada Getaran Poros</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas frekuensi getaran relatif terhadap frekuensi putar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi komponen getaran sebagai kelipatan frekuensi putar.</p>
+<h4>Poin bahasan</h4><p>orde pertama; harmonik; frekuensi poros; identifikasi komponen spektrum</p>
+<h4>Definisi &amp; notasi</h4><p>Orde O adalah rasio frekuensi komponen getaran terhadap frekuensi putar poros. f dinyatakan dalam Hz dan O tidak berdimensi.</p>
+<h4>Rumus &amp; prosedur</h4><p>O = fkomponen/(n/60). Langkah: ukur n; tentukan fkomponen; bagi frekuensi komponen dengan frekuensi putar.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kipas 1.200 rpm, komponen 40 Hz memberi fputar = 20 Hz dan O = 40/20 = 2. Latihan: tentukan orde komponen 75 Hz saat poros berputar 1.500 rpm.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konversi subbab A diperlukan untuk menentukan penyebut rasio orde.</p>
+<h4>Kesalahan umum</h4><p>Menetapkan orde dari frekuensi saja tanpa memakai kecepatan poros saat pengukuran.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018), <em>Mechanical Vibrations</em>, edisi ke-6 dalam satuan SI.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Puncak Spektrum dan Frekuensi Putar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan konversi Hz dan rpm saat membaca puncak spektrum mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencocokkan frekuensi puncak spektrum dengan kecepatan poros yang tercatat.</p>
+<h4>Poin bahasan</h4><p>sumbu frekuensi; puncak spektrum; kondisi kecepatan; pencatatan satuan</p>
+<h4>Definisi &amp; notasi</h4><p>Spektrum menampilkan amplitudo getaran terhadap frekuensi. Frekuensi dinyatakan dalam Hz dan kecepatan poros n dalam rpm.</p>
+<h4>Rumus &amp; prosedur</h4><p>n ekuivalen = 60f. Langkah: baca posisi puncak; kalikan frekuensinya dengan 60; cocokkan hasil dengan rpm operasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Puncak 31,2 Hz pada bantalan motor setara dengan 31,2 × 60 = 1.872 rpm. Latihan: ubah puncak 18,6 Hz menjadi rpm ekuivalen.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan konversi A dan pembacaan orde B untuk menafsirkan puncak.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan puncak dari pengukuran berbeda tanpa memeriksa perubahan kecepatan operasi.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 20816-1 (2016).</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil frekuensi Hertz dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details><summary><h3>D. Orde Getaran saat Kecepatan Mesin Berubah</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan perubahan frekuensi komponen yang mengikuti perubahan rpm.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menilai apakah komponen spektrum tetap pada orde yang sama saat kecepatan berubah.</p>
+<h4>Poin bahasan</h4><p>kecepatan operasi; frekuensi komponen; rasio orde; perbandingan kondisi</p>
+<h4>Definisi &amp; notasi</h4><p>Komponen tersinkron mengikuti frekuensi putar dengan rasio orde yang relatif tetap. n dinyatakan dalam rpm, f dalam Hz, dan O tanpa satuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>O = 60f/n. Langkah: catat pasangan f dan n; hitung O untuk tiap kondisi; bandingkan hasilnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada blower, 12 Hz saat 720 rpm menghasilkan O = 60 × 12/720 = 1; pada 900 rpm, komponen orde satu diperkirakan 15 Hz. Latihan: hitung orde komponen 22 Hz saat putaran 1.320 rpm.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep orde subbab B diterapkan pada dua kondisi kecepatan.</p>
+<h4>Kesalahan umum</h4><p>Menganggap frekuensi komponen tetap ketika kecepatan mesin berubah.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 20816-3 (2022).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk frekuensi Hertz</li>
-    <li>Pokok putaran per Menit pada subbab ini</li>
-    <li>Pokok dan Orde Putaran Poros pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), diameter nominal (mm), putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — frekuensi Hertz; putaran per Menit; dan Orde Putaran Poros: Notasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus frekuensi Hertz dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data frekuensi Hertz yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Ke depan, hasilnya diteruskan ke "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Pada akhir subbab, pembaca sanggup membedakan frekuensi Hertz dari putaran per Menit dan memilih pendekatan yang tepat untuk masing-masing di dalam frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk frekuensi Hertz</li>
-    <li>Pokok putaran per Menit pada subbab ini</li>
-    <li>Pokok dan Orde Putaran Poros pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: kondisi tumpuan ujung, faktor beban aplikasi, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (frekuensi Hertz; putaran per Menit; dan Orde Putaran Poros: Persamaan Kerja) diurai lebih dulu, sebab kekeliruan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros yang memuat frekuensi Hertz: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada frekuensi Hertz diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Pada akhir subbab, pembaca sanggup membedakan frekuensi Hertz dari putaran per Menit dan memilih pendekatan yang tepat untuk masing-masing di dalam frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk frekuensi Hertz</li>
-    <li>Pokok putaran per Menit pada subbab ini</li>
-    <li>Pokok dan Orde Putaran Poros pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, margin terhadap batas izin, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — frekuensi Hertz; putaran per Menit; dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros yang memuat frekuensi Hertz: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada frekuensi Hertz diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Pada akhir subbab, pembaca sanggup membedakan frekuensi Hertz dari putaran per Menit dan memilih pendekatan yang tepat untuk masing-masing di dalam frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk frekuensi Hertz</li>
-    <li>Pokok putaran per Menit pada subbab ini</li>
-    <li>Pokok dan Orde Putaran Poros pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, skala sumbu grafik, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — frekuensi Hertz; putaran per Menit; dan Orde Putaran Poros: Pembacaan Tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros yang memuat frekuensi Hertz: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada frekuensi Hertz diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros. Pada akhir subbab, pembaca sanggup membedakan frekuensi Hertz dari putaran per Menit dan memilih pendekatan yang tepat untuk masing-masing di dalam frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk frekuensi Hertz</li>
-    <li>Pokok putaran per Menit pada subbab ini</li>
-    <li>Pokok dan Orde Putaran Poros pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: tegangan luluh material, batas suhu operasi, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — frekuensi Hertz; putaran per Menit; dan Orde Putaran Poros: Kriteria Batas Aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros diambil kasus yang memuat frekuensi Hertz, lalu frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data frekuensi Hertz dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros untuk dipakai pada bab berikutnya, "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan frekuensi Hertz, Putaran per Menit, dan Orde Putaran Poros dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>E. Frekuensi dan Amplitudo Getaran Sinusoidal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengaitkan frekuensi dengan besaran getaran pada gerak sinusoidal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami bahwa amplitudo perpindahan, kecepatan, dan percepatan bergantung pada frekuensi.</p>
+<h4>Poin bahasan</h4><p>perpindahan puncak; kecepatan puncak; percepatan puncak; frekuensi sudut</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk gerak sinusoidal, ω = 2πf; x ialah amplitudo perpindahan dalam m dan v ialah amplitudo kecepatan dalam m/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v = 2πfx. Langkah: ubah x ke meter; tentukan f dalam Hz; hitung v dalam m/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Perpindahan puncak 18 µm pada 50 Hz memberi v = 2π × 50 × 18 × 10⁻⁶ = 0,00565 m/s atau 5,65 mm/s. Latihan: hitung kecepatan puncak untuk x = 12 µm pada 40 Hz.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Frekuensi putar dan orde dari subbab A dan B membantu menafsirkan besaran amplitudo.</p>
+<h4>Kesalahan umum</h4><p>Mencampur amplitudo puncak dengan RMS tanpa menyatakan jenis nilai yang digunakan.</p>
+<p><strong>Sumber:</strong> Rao (2018), <em>Mechanical Vibrations</em>, edisi ke-6 dalam satuan SI; ISO 20816-1 (2016).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya; Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya; Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya; Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala Desibel Getaran Tingkat Pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk skala Desibel Getaran Tingkat Pengantar</li>
-    <li>Pokok nilai Referensinya pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kurva faktor koreksi, interpolasi antarbaris, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — skala Desibel Getaran Tingkat Pengantar; nilai Referensinya: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala Desibel Getaran Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala Desibel Getaran Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Ke depan, hasilnya diteruskan ke "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala Desibel Getaran Tingkat Pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk skala Desibel Getaran Tingkat Pengantar</li>
-    <li>Pokok nilai Referensinya pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: kriteria kekakuan, margin terhadap beban puncak, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — skala Desibel Getaran Tingkat Pengantar; nilai Referensinya: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya yang memuat skala Desibel Getaran Tingkat Pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala Desibel Getaran Tingkat Pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok skala Desibel Getaran Tingkat Pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk skala Desibel Getaran Tingkat Pengantar</li>
-    <li>Pokok nilai Referensinya pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: keausan berlebih, umur pakai tersisa, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — skala Desibel Getaran Tingkat Pengantar; nilai Referensinya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala Desibel Getaran Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala Desibel Getaran Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil skala Desibel Getaran Tingkat Pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk skala Desibel Getaran Tingkat Pengantar</li>
-    <li>Pokok nilai Referensinya pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: batas putaran katalog, ketersediaan suku cadang, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — skala Desibel Getaran Tingkat Pengantar; nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya yang memuat skala Desibel Getaran Tingkat Pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada skala Desibel Getaran Tingkat Pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala Desibel Getaran Tingkat Pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk skala Desibel Getaran Tingkat Pengantar</li>
-    <li>Pokok nilai Referensinya pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, keputusan terima atau hitung ulang, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — skala Desibel Getaran Tingkat Pengantar; nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus skala Desibel Getaran Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data skala Desibel Getaran Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem isolasi mulai efektif di atas akar 2 kali fn, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai skala Desibel Getaran Tingkat Pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk skala Desibel Getaran Tingkat Pengantar</li>
-    <li>Pokok nilai Referensinya pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, pemeriksaan sebelum rakit, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (skala Desibel Getaran Tingkat Pengantar; nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya diambil kasus yang memuat skala Desibel Getaran Tingkat Pengantar, lalu skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data skala Desibel Getaran Tingkat Pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya untuk dipakai pada bab berikutnya, "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada skala Desibel Getaran Tingkat Pengantar dan Nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara skala Desibel Getaran Tingkat Pengantar dan nilai Referensinya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini mengenalkan perhitungan desibel getaran dan membedakannya dari evaluasi getaran mesin menurut ISO 20816.</p>
+<details><summary><h3>A. Rasio Amplitudo Getaran dan Skala Logaritmik</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah hubungan rasio amplitudo dengan desibel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung tingkat desibel dari rasio amplitudo sejenis.</p>
+<h4>Poin bahasan</h4><p>Skala logaritmik; amplitudo acuan; rasio tak berdimensi; beda tingkat</p>
+<h4>Definisi &amp; notasi</h4><p>Tingkat amplitudo L = 20 log10(x/xref), dengan x dan xref berupa besaran sejenis, misalnya simpangan dalam µm.</p>
+<h4>Rumus &amp; prosedur</h4><p>L = 20 log10(x/xref). Langkah: tetapkan besaran; pilih acuan sejenis; hitung rasio lalu logaritmanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa bergetar 12 µm terhadap acuan 3 µm: L = 20 log10(4) = 12,04 dB. Latihan: hitung L untuk 18 µm terhadap 6 µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar bagi subbab B tentang pemilihan nilai referensi.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai faktor 20 untuk rasio daya, yang menggunakan faktor 10.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>B. Nilai Referensi Desibel untuk Kecepatan Getaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa nilai referensi harus dinyatakan bersama hasil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih dan melaporkan acuan kecepatan getaran secara transparan.</p>
+<h4>Poin bahasan</h4><p>Besaran sejenis; acuan konvensional; satuan SI; keterbandingan hasil</p>
+<h4>Definisi &amp; notasi</h4><p>Lv = 20 log10(v/vref), dengan v dan vref dalam mm/s RMS. Acuan 1 mm/s di sini hanya konvensi pelaporan, bukan ambang universal ISO.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lv = 20 log10(v/1 mm/s). Langkah: ukur kecepatan; nyatakan RMS; tulis acuan pada hasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas 2.5 mm/s RMS terhadap 1 mm/s: Lv = 20 log10(2.5) = 7,96 dB re 1 mm/s. Latihan: hitung tingkat untuk 0.8 mm/s RMS dengan acuan sama.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Nilai acuan ini mendukung pembacaan RMS pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Nilai dB tanpa besaran dan acuan tidak cukup untuk perbandingan.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>C. RMS Kecepatan Getaran dalam Pelaporan Desibel</h3></summary>
+<p><strong>Catatan:</strong> Fokusnya ialah RMS sinyal dan konversinya ke tingkat desibel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung RMS dari sinyal kecepatan diskret sederhana.</p>
+<h4>Poin bahasan</h4><p>RMS; nilai sampel; satuan kecepatan; tingkat relatif</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk N sampel, vRMS = √(Σvi²/N), dalam mm/s. Nilai puncak dan RMS berbeda, kecuali setelah konversi sesuai bentuk gelombang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lv = 20 log10(vRMS/vref). Langkah: kuadratkan sampel; ambil rerata dan akar; bandingkan dengan acuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor dengan sampel 3 dan 4 mm/s: vRMS = √12,5 = 3,54 mm/s; terhadap 1 mm/s, Lv = 10,98 dB. Latihan: hitung RMS sampel 2, 2, dan 5 mm/s.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan acuan kecepatan dari subbab B.</p>
+<h4>Kesalahan umum</h4><p>Rata-rata aritmetika sampel bukan pengganti RMS untuk sinyal bolak-balik.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>D. Hubungan Frekuensi, Simpangan, dan Kecepatan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan amplitudo simpangan sinusoidal dengan kecepatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi amplitudo simpangan sinusoidal menjadi kecepatan puncak.</p>
+<h4>Poin bahasan</h4><p>Frekuensi; frekuensi sudut; simpangan puncak; kecepatan puncak</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk x(t) = X sin(2πft), kecepatan puncak V = 2πfX. f dalam Hz, X dalam m, dan V dalam m/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>V = 2πfX; Lv = 20 log10(VRMS/vref). Langkah: samakan satuan; hitung V; bagi √2 untuk sinusoidal RMS lalu hitung dB.</p>
+<h4>Contoh &amp; latihan</h4><p>Rotor pada 25 Hz dengan X = 40 µm: V = 6,28 mm/s puncak, atau 4,44 mm/s RMS; terhadap 1 mm/s, Lv = 12,95 dB. Latihan: ulangi untuk X = 25 µm pada 30 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konversi ini menghubungkan pengukuran simpangan dengan kecepatan pada ISO 20816.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan amplitudo puncak dengan nilai RMS.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>E. Desibel Percepatan Getaran dan Frekuensi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan tingkat desibel percepatan dengan acuan eksplisit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung tingkat percepatan relatif untuk sinyal sinusoidal.</p>
+<h4>Poin bahasan</h4><p>Percepatan RMS; acuan; frekuensi; besaran mekanik</p>
+<h4>Definisi &amp; notasi</h4><p>La = 20 log10(aRMS/aref), dengan a dalam m/s². Acuan 1 m/s² dipakai sebagai konvensi contoh, bukan nilai batas ISO.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk simpangan puncak X, aRMS = (2πf)²X/√2. Langkah: konversi X ke m; hitung aRMS; nyatakan acuan dan tingkat.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros pada 12 Hz dengan X = 0,20 mm: aRMS = 1,28 m/s²; terhadap 1 m/s², La = 2,15 dB. Latihan: hitung La untuk X = 0,10 mm pada 20 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini melengkapi konversi simpangan-kecepatan pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Percepatan sangat bergantung pada frekuensi, sehingga tingkatnya tak dapat dibandingkan tanpa konteks frekuensi.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>F. Penggunaan Desibel sebagai Pelengkap Evaluasi ISO 20816</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah batas interpretasi tingkat desibel pada penilaian mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan pelaporan dB dari evaluasi getaran mesin menurut ISO 20816.</p>
+<h4>Poin bahasan</h4><p>Nilai RMS; kondisi pengukuran; kelas mesin; batas penerapan standar</p>
+<h4>Definisi &amp; notasi</h4><p>ISO 20816 menilai getaran dengan besaran dan prosedur yang sesuai bagian standar, bukan satu tingkat dB universal. Hasil dB hanya bermakna jika besaran, acuan, lokasi, dan kondisi ukur dicatat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lv = 20 log10(vRMS/vref). Langkah: identifikasi mesin dan bagian standar; ukur pada lokasi serta kondisi yang sesuai; laporkan nilai fisik dan dB beracuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor 1.500 r/min, 18,5 kW, terukur 3,2 mm/s RMS: terhadap 1 mm/s, Lv = 10,10 dB. Latihan: catat data mesin, lokasi ukur, dan acuan sebelum membandingkan hasil.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Bab ini merangkum subbab A-E dan mengantar pembahasan pengukuran getaran berikutnya.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyimpulkan kondisi mesin dari dB saja atau menerapkan bagian standar di luar cakupannya.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); ISO 13373-1 (2002).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya; Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya; Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya; Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar</li>
-    <li>Pokok kelas Mesinnya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: alasan kandidat gugur, perkakas pemasangan, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar; kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Ke depan, hasilnya diteruskan ke "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Pada akhir subbab, pembaca sanggup membedakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dari kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar</li>
-    <li>Pokok kelas Mesinnya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: pemeriksaan orde besaran, rumus perkiraan kasar, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar; kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya yang memuat keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar</li>
-    <li>Pokok kelas Mesinnya pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: baris tabel bergeser, tanda tegangan terbalik, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar; kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya yang memuat keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Pada akhir subbab, pembaca sanggup membedakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dari kelas Mesinnya: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar</li>
-    <li>Pokok kelas Mesinnya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, alasan kandidat gugur, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar; kelas Mesinnya: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya diambil kasus yang memuat keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar, lalu keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar</li>
-    <li>Pokok kelas Mesinnya pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: tegangan izin (MPa), putaran poros (rpm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar; kelas Mesinnya: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar</li>
-    <li>Pokok kelas Mesinnya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: beban kerja terukur, kondisi tumpuan ujung, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar; kelas Mesinnya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya diambil kasus yang memuat keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar, lalu keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar</li>
-    <li>Pokok kelas Mesinnya pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pencatatan hasil antara, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar; kelas Mesinnya: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya untuk dipakai pada bab berikutnya, "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keluarga Standar Evaluasi ISO 20816 untuk Mesin Berputar dan Kelas Mesinnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini merangkum pemilihan bagian ISO 20816, klasifikasi mesin, dan prinsip pengukuran getaran.</p>
+<details><summary><h3>A. Peta Keluarga ISO 20816 dan Batas Penerapannya</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan pedoman umum dari bagian standar yang khusus untuk jenis mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih acuan ISO 20816 sesuai mesin dan kondisi pengukurannya.</p>
+<h4>Poin bahasan</h4><p>Bagian umum ISO 20816-1; bagian khusus mesin; batas daya dan putaran; evaluasi di lokasi ukur</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi putar f dalam Hz terkait putaran n dalam r/min melalui f = n/60. Pemilihan bagian standar bergantung pada karakter mesin dan ruang lingkup yang dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Langkah: identifikasi jenis mesin; catat daya dan putaran; cocokkan data dengan ruang lingkup bagian standar.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros 1.800 r/min berputar pada 1.800/60 = 30 Hz. Latihan: tentukan frekuensi putar mesin 2.400 r/min.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar pemilihan acuan sebelum klasifikasi mesin pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan satu bagian standar kepada semua mesin tanpa memeriksa ruang lingkupnya.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>B. Kelas Mesin dan Kelayakan ISO 20816-3</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menekankan batas penerapan ISO 20816-3 dan pentingnya identifikasi mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa apakah mesin industri memenuhi ruang lingkup ISO 20816-3.</p>
+<h4>Poin bahasan</h4><p>Mesin industri; daya lebih dari 15 kW; putaran 120 hingga 30.000 r/min; identifikasi kelas dan konfigurasi</p>
+<h4>Definisi &amp; notasi</h4><p>ISO 20816-3 mencakup mesin industri dalam rentang daya dan putaran yang ditentukan. Daya P dinyatakan dalam kW dan putaran n dalam r/min.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Langkah: verifikasi daya; catat putaran operasi; pastikan jenis mesin dan kondisi masuk ruang lingkup standar.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 22 kW pada 1.480 r/min berada di atas batas daya dan dalam rentang putaran ISO 20816-3; frekuensi putarnya 24,7 Hz. Latihan: periksa kelayakan motor 11 kW pada 1.500 r/min.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan peta standar subbab A dan menyiapkan penentuan titik ukur subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap kesesuaian daya saja cukup tanpa memeriksa jenis dan putaran mesin.</p>
+<p><strong>Sumber:</strong> ISO 20816-3 (2022); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>C. Titik Ukur dan Besaran Getaran pada Rumah Bantalan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pemilihan lokasi dan arah pengukuran yang dapat diulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan pengukuran getaran yang representatif pada struktur mesin.</p>
+<h4>Poin bahasan</h4><p>Rumah bantalan; arah radial dan aksial; kekakuan permukaan; konsistensi posisi sensor</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan getaran RMS, v_RMS, dinyatakan dalam mm/s; RMS merangkum nilai efektif sinyal dalam interval ukur. Titik dan arah ukur perlu dicatat agar hasil dapat dibandingkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = √[(v₁² + v₂² + ... + vₙ²)/N]. Langkah: pilih rumah bantalan; pasang sensor pada arah yang ditetapkan; rekam sinyal pada kondisi operasi stabil.</p>
+<h4>Contoh &amp; latihan</h4><p>Sampel kecepatan 2 dan 4 mm/s memberi RMS √[(4+16)/2] = 3,16 mm/s. Latihan: ukur arah horizontal dan vertikal pada bantalan pompa, lalu catat titiknya.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pengukuran ini memasok data untuk konversi besaran pada subbab D dan E.</p>
+<h4>Kesalahan umum</h4><p>Mengubah lokasi sensor antar-pengukuran lalu menganggap hasilnya langsung sebanding.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+<details><summary><h3>D. Hubungan Perpindahan dan Kecepatan Getaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menunjukkan konversi sinusoidal antara perpindahan dan kecepatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan amplitudo perpindahan dengan kecepatan getaran pada frekuensi tertentu.</p>
+<h4>Poin bahasan</h4><p>Gerak sinusoidal; amplitudo puncak; frekuensi; keterbatasan konversi satu frekuensi</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk getaran sinusoidal, kecepatan puncak v = 2πfX, dengan X perpindahan puncak dalam m, f dalam Hz, dan v dalam m/s. Konversi ini tidak mewakili seluruh spektrum sinyal kompleks.</p>
+<h4>Rumus &amp; prosedur</h4><p>v = 2πfX. Langkah: tentukan komponen frekuensi; ubah X ke meter; hitung v dan nyatakan satuannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 50 Hz dengan X = 10 µm, v = 2π(50)(10 × 10⁻⁶) = 0,00314 m/s = 3,14 mm/s. Latihan: hitung kecepatan untuk X = 6 µm pada 25 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melengkapi penentuan besaran ukur pada subbab C sebelum konversi percepatan di subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengonversi amplitudo tanpa memastikan frekuensi dan apakah nilai yang digunakan puncak atau RMS.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>E. Percepatan, Kecepatan, dan Frekuensi Getaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan hubungan percepatan dan kecepatan untuk komponen sinusoidal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung besaran percepatan dari kecepatan pada frekuensi yang diketahui.</p>
+<h4>Poin bahasan</h4><p>Percepatan puncak; kecepatan puncak; frekuensi tinggi; konsistensi satuan SI</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinusoidal, percepatan puncak a = 2πfv. Besaran a dalam m/s², v dalam m/s, dan f dalam Hz.</p>
+<h4>Rumus &amp; prosedur</h4><p>a = 2πfv. Langkah: pilih komponen frekuensi; samakan satuan kecepatan menjadi m/s; hitung percepatan dan tulis sebagai puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas pada 75 Hz dengan v = 0,002 m/s menghasilkan a = 2π(75)(0,002) = 0,942 m/s². Latihan: hitung percepatan bila v = 0,0015 m/s pada 40 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Rumus ini melengkapi konversi besaran pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Mencampur nilai puncak dengan RMS ketika memasukkan kecepatan ke rumus.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>F. Kondisi Operasi dan Perbandingan Evaluasi Getaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menekankan kesetaraan kondisi mesin saat pengukuran dibandingkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga agar pengukuran getaran dapat ditafsirkan dalam konteks operasi mesin.</p>
+<h4>Poin bahasan</h4><p>Beban; putaran; keadaan tunak; pencatatan kondisi ukur</p>
+<h4>Definisi &amp; notasi</h4><p>Order getaran adalah rasio frekuensi komponen terhadap frekuensi putar, O = f/f_r. O tidak berdimensi; f dan f_r dinyatakan dalam Hz.</p>
+<h4>Rumus &amp; prosedur</h4><p>O = f/f_r. Langkah: ukur putaran aktual; rekam spektrum getaran; bandingkan hasil hanya dengan kondisi operasi yang terdokumentasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor berputar pada 900 r/min, sehingga f_r = 15 Hz; puncak pada 45 Hz memiliki O = 45/15 = 3. Latihan: hitung order puncak 32 Hz saat putaran 960 r/min.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Prinsip ini mendukung pemilihan kondisi ukur pada subbab C dan pelaporan pada subbab G.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan nilai getaran tanpa mencatat perubahan beban atau putaran.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+<details><summary><h3>G. Pelaporan Hasil dan Batas Interpretasi Standar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum data minimum untuk menyajikan hasil evaluasi secara tertelusur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun laporan yang mengaitkan nilai getaran dengan mesin, lokasi, dan acuan evaluasinya.</p>
+<h4>Poin bahasan</h4><p>Identitas mesin; besaran dan satuan; lokasi ukur; bagian standar yang dipakai</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai RMS adalah akar rerata kuadrat sinyal pada interval ukur. Simbol v_RMS menyatakan kecepatan getaran RMS dalam mm/s, dengan interval dan kondisi operasi tercatat.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = √[Σ(vᵢ²)/N]. Langkah: catat identitas dan putaran; tulis lokasi serta arah sensor; laporkan nilai, satuan, kondisi, dan acuan standar.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua sampel 1,2 dan 2,8 mm/s memberi v_RMS = √[(1,44 + 7,84)/2] = 2,15 mm/s. Latihan: buat catatan ukur bantalan turbin pada 3.600 r/min, mencakup arah sensor dan kondisi beban.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pelaporan merangkum pemilihan standar subbab A, klasifikasi subbab B, dan pengukuran subbab C hingga F.</p>
+<h4>Kesalahan umum</h4><p>Menyajikan angka getaran tanpa menyebut besaran, satuan, lokasi ukur, atau acuan.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengenalkan ciri getaran dari beberapa sumber mekanis dan pemeriksaan awalnya.</p>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas; Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas; Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas; Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Ketidakseimbangan Rotor dan Komponen 1× Putaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada gaya sentrifugal dan komponen getaran yang mengikuti putaran rotor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan ketidakseimbangan dengan frekuensi putaran dan gaya eksitasi.</p>
+<h4>Poin bahasan</h4><p>Massa eksentris; komponen 1×; kecepatan putar; pengaruh lokasi ukur</p>
+<h4>Definisi &amp; notasi</h4><p>Ketidakseimbangan adalah distribusi massa rotor yang tidak merata terhadap sumbu putar. Gaya F dalam N dapat diperkirakan dari massa tak seimbang m dalam kg, eksentrisitas e dalam m, dan kecepatan sudut ω dalam rad/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>F = m e ω². Langkah: 1) Catat putaran; 2) hitung frekuensi putar; 3) periksa puncak spektrum di sekitar 1×.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada rotor 1.800 rpm, f = 1.800/60 = 30 Hz. Jika m = 0,12 kg dan e = 0,08 mm, F ≈ 0,34 N. Latihan: ukur spektrum kipas dan tandai puncak 1×.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep ini menjadi dasar pembacaan spektrum pada Bab 8 dan pemeriksaan sumber getaran pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Puncak 1× saja tidak membuktikan ketidakseimbangan karena sumber lain dapat menghasilkan komponen serupa.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 
-  <details>
-  <summary><h3>A. Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+<details><summary><h3>B. Ketidaksejajaran Poros dan Komponen 2× Putaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada kemungkinan respons getaran akibat ketidaksejajaran poros atau kopling.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali komponen harmonik yang dapat menyertai ketidaksejajaran.</p>
+<h4>Poin bahasan</h4><p>Kesalahan offset; kesalahan sudut; respons radial dan aksial; harmonik putaran</p>
+<h4>Definisi &amp; notasi</h4><p>Ketidaksejajaran terjadi ketika garis sumbu poros yang terhubung tidak memenuhi kondisi keselarasan yang ditentukan. Orde getaran adalah rasio frekuensi komponen terhadap frekuensi putar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Orde = fkomponen/fputar. Langkah: 1) ukur putaran; 2) cari komponen 1× dan 2×; 3) bandingkan pengukuran radial dan aksial di sisi kopling.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros 1.480 rpm berputar pada 24,67 Hz. Puncak 49,3 Hz memberi orde 49,3/24,67 ≈ 2,00. Latihan: catat amplitudo radial dan aksial pada kedua sisi kopling.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini melengkapi pemeriksaan 1× pada subbab A dan mendukung verifikasi sumber pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Komponen 2× bukan bukti tunggal ketidaksejajaran dan perlu ditafsirkan bersama kondisi mesin.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Kelonggaran Mekanis, Harmonika, dan Benturan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada ciri getaran yang mungkin muncul saat sambungan atau dudukan mesin longgar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan kelonggaran dengan harmonika dan respons benturan tanpa menetapkan diagnosis dari satu ciri.</p>
+<h4>Poin bahasan</h4><p>Baut dudukan; sambungan longgar; harmonika; nilai puncak dan RMS</p>
+<h4>Definisi &amp; notasi</h4><p>Kelonggaran mekanis adalah gerak relatif yang tidak diinginkan pada sambungan atau penopang. Untuk gerak sinusoidal, aRMS dalam m/s² terkait dengan perpindahan puncak xpeak dalam m dan frekuensi f dalam Hz.</p>
+<h4>Rumus &amp; prosedur</h4><p>aRMS = (2πf)² xpeak/√2. Langkah: 1) inspeksi dudukan; 2) rekam sinyal waktu; 3) bandingkan harmonika dan bentuk gelombang.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada pompa 1.080 rpm, f = 18 Hz. Jika xpeak = 45 µm, aRMS ≈ (2π × 18)² × 0,000045/√2 = 0,41 m/s². Latihan: periksa kekencangan baut sesuai prosedur mesin, lalu ulangi pengukuran.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Ciri kelonggaran dibandingkan dengan komponen putaran pada subbab A dan B.</p>
+<h4>Kesalahan umum</h4><p>Harmonika dapat berasal dari beberapa kondisi, sehingga tidak boleh langsung dianggap sebagai kelonggaran.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018); ISO 13373-1 (2002).</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sumber Getaran Mesin: Ketidakseimbangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+<details><summary><h3>D. Puncak, Faktor Crest, dan Pemeriksaan Sinyal Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pembacaan sinyal untuk menilai apakah getaran halus atau mengandung kejutan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan faktor crest sebagai petunjuk awal karakter sinyal, bukan diagnosis penyebab.</p>
+<h4>Poin bahasan</h4><p>Nilai puncak; RMS; kejutan; pembandingan kondisi operasi</p>
+<h4>Definisi &amp; notasi</h4><p>Faktor crest adalah rasio nilai puncak terhadap nilai RMS pada sinyal yang sama. Keduanya harus menggunakan besaran dan satuan yang konsisten.</p>
+<h4>Rumus &amp; prosedur</h4><p>Faktor crest = nilai puncak/RMS. Langkah: 1) rekam sinyal pada kondisi stabil; 2) hitung puncak dan RMS; 3) bandingkan hasil dengan rekaman acuan mesin.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada blower 900 rpm, nilai kecepatan puncak 3,6 mm/s dan RMS 1,2 mm/s menghasilkan faktor crest 3,0. Latihan: hitung rasio yang sama dari rekaman getaran motor pada beban tetap.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan sinyal ini melengkapi analisis frekuensi pada subbab A hingga C.</p>
+<h4>Kesalahan umum</h4><p>Faktor crest yang tinggi tidak menunjukkan sumber kerusakan tertentu tanpa bukti tambahan.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk sumber Getaran Mesin: Ketidakseimbangan</li>
-    <li>Pokok ketidaksejajaran pada subbab ini</li>
-    <li>Pokok dan Kelonggaran Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: margin keamanan terpilih, margin keamanan terpilih, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — sumber Getaran Mesin: Ketidakseimbangan; ketidaksejajaran; dan Kelonggaran Sekilas: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas diambil kasus yang memuat sumber Getaran Mesin: Ketidakseimbangan, lalu sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sumber Getaran Mesin: Ketidakseimbangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Ke depan, hasilnya diteruskan ke "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sumber Getaran Mesin: Ketidakseimbangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk sumber Getaran Mesin: Ketidakseimbangan</li>
-    <li>Pokok ketidaksejajaran pada subbab ini</li>
-    <li>Pokok dan Kelonggaran Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: torsi terpasang (N·m), torsi terpasang (N·m), putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — sumber Getaran Mesin: Ketidakseimbangan; ketidaksejajaran; dan Kelonggaran Sekilas: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas diambil kasus yang memuat sumber Getaran Mesin: Ketidakseimbangan, lalu sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sumber Getaran Mesin: Ketidakseimbangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sumber Getaran Mesin: Ketidakseimbangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk sumber Getaran Mesin: Ketidakseimbangan</li>
-    <li>Pokok ketidaksejajaran pada subbab ini</li>
-    <li>Pokok dan Kelonggaran Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: beban kerja terukur, pengaruh beban kejut, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — sumber Getaran Mesin: Ketidakseimbangan; ketidaksejajaran; dan Kelonggaran Sekilas: Persamaan Kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas diambil kasus yang memuat sumber Getaran Mesin: Ketidakseimbangan, lalu sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sumber Getaran Mesin: Ketidakseimbangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sumber Getaran Mesin: Ketidakseimbangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk sumber Getaran Mesin: Ketidakseimbangan</li>
-    <li>Pokok ketidaksejajaran pada subbab ini</li>
-    <li>Pokok dan Kelonggaran Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pengulangan hitung bila margin tipis, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — sumber Getaran Mesin: Ketidakseimbangan; ketidaksejajaran; dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas yang memuat sumber Getaran Mesin: Ketidakseimbangan: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sumber Getaran Mesin: Ketidakseimbangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Pada akhir subbab, pembaca sanggup membedakan sumber Getaran Mesin: Ketidakseimbangan dari ketidaksejajaran dan memilih pendekatan yang tepat untuk masing-masing di dalam sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk sumber Getaran Mesin: Ketidakseimbangan</li>
-    <li>Pokok ketidaksejajaran pada subbab ini</li>
-    <li>Pokok dan Kelonggaran Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: satuan kepala kolom, interpolasi antarbaris, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — sumber Getaran Mesin: Ketidakseimbangan; ketidaksejajaran; dan Kelonggaran Sekilas: Pembacaan Tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas diambil kasus yang memuat sumber Getaran Mesin: Ketidakseimbangan, lalu sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sumber Getaran Mesin: Ketidakseimbangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas untuk dipakai pada bab berikutnya, "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sumber Getaran Mesin: Ketidakseimbangan, Ketidaksejajaran, dan Kelonggaran Sekilas dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>E. Verifikasi Sumber dengan Frekuensi, Arah, dan Titik Ukur</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemeriksaan silang ciri getaran dan batas penerapan pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun pemeriksaan awal yang konsisten sebelum menyimpulkan sumber getaran.</p>
+<h4>Poin bahasan</h4><p>Putaran aktual; arah pengukuran; titik ukur; kelayakan pembandingan</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan getaran RMS dapat dikonversi menjadi perpindahan RMS untuk komponen sinusoidal pada frekuensi tertentu. Pengukuran dan evaluasi perlu mempertimbangkan jenis mesin serta kondisi operasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>xRMS = vRMS/(2πf). Langkah: 1) pastikan putaran dan beban; 2) ukur pada titik serta arah yang konsisten; 3) cocokkan frekuensi dan amplitudo sebelum menilai sumber.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kompresor 3.600 rpm, f = 60 Hz. Jika vRMS = 4,0 mm/s pada 60 Hz, xRMS ≈ 0,004/(2π × 60) = 10,6 µm. Latihan: ulangi pengukuran pada titik bantalan yang sama dalam arah radial dan aksial.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum ciri pada subbab A hingga D serta mengaitkannya dengan panduan pengukuran ISO 20816.</p>
+<h4>Kesalahan umum</h4><p>Jangan membandingkan nilai dari titik, arah, beban, atau besaran ukur yang berbeda seolah-olah setara.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); ISO 13373-1 (2002).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur; Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur; Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur; Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pemeriksaan defleksi atau kekakuan, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur yang memuat rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Ke depan, hasilnya diteruskan ke "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kurva faktor koreksi, pembulatan ke arah aman, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur diambil kasus yang memuat rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel, lalu rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, kriteria kekakuan, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur yang memuat rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, keausan berlebih, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur yang memuat rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Pada akhir subbab, pembaca sanggup membedakan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: alasan kandidat gugur, syarat pelumasan awal, perkakas pemasangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur diambil kasus yang memuat rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan, lalu rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: kondisi batas idealisasi, rumus perkiraan kasar, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur untuk dipakai pada bab berikutnya, "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam rantai Pengukuran Getaran dari Sensor sampai Angka pada Alat Ukur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menelusuri perubahan getaran mekanik menjadi angka yang dapat ditafsirkan pada alat ukur.</p>
+
+<details><summary><h3>A. Sensitivitas Akselerometer untuk Getaran Bantalan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas hubungan percepatan mekanik dengan keluaran listrik sensor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan percepatan dari keluaran akselerometer dan sensitivitasnya.</p>
+<h4>Poin bahasan</h4><p>Efek piezoelektrik; sensitivitas mV/g; sumbu ukur; respons frekuensi</p>
+<h4>Definisi &amp; notasi</h4><p>Sensitivitas S adalah keluaran per satuan masukan. Percepatan a dinyatakan dalam m/s²; 1 g = 9,80665 m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>a = V/(S × 9,80665), bila S dalam V/g. Langkah: pasang sensor pada rumah bantalan; baca tegangan; hitung percepatan. Contoh: S = 100 mV/g dan V = 0,245 V, maka a = 2,45 g = 24,0 m/s².</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh numerik: keluaran 0,245 V setara 24,0 m/s². Latihan: ukur keluaran bantalan lain dan konversikan dengan sensitivitas pada sertifikat sensor.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar pemilihan transduser sebelum pembahasan pemasangan pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menganggap nilai g sama dengan m/s² tanpa faktor konversi.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 13373-1 (2002).</p>
+</details>
+
+<details><summary><h3>B. Probe Perpindahan Poros dan Celah Pemasangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pengukuran perpindahan relatif poros terhadap probe pada mesin putar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah keluaran probe menjadi perpindahan poros dengan satuan SI.</p>
+<h4>Poin bahasan</h4><p>Probe arus eddy; sensitivitas V/µm; celah awal; arah radial</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan x adalah perubahan posisi relatif terhadap acuan probe. Sensitivitas K dinyatakan dalam V/µm.</p>
+<h4>Rumus &amp; prosedur</h4><p>x = ΔV/K. Langkah: periksa celah sesuai spesifikasi; ukur tegangan dinamis terhadap acuan; bagi perubahan tegangan dengan K. Contoh: pada turbin 900 r/min, K = 8 mV/µm dan ΔV = 96 mV, sehingga x = 12 µm.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh numerik: perpindahan poros turbin adalah 12 µm. Latihan: verifikasi celah probe dan hitung x dari perubahan tegangan 64 mV dengan K yang sama.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melengkapi pengukuran percepatan pada subbab A dan mendahului pengondisian sinyal pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan perpindahan relatif poros dengan perpindahan rumah bantalan.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+
+<details><summary><h3>C. Pengondisian Sinyal pada Akselerometer Mesin Pompa</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penguatan dan penapisan sinyal sebelum masuk ke alat ukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan pengaruh pengondisian sinyal terhadap pembacaan getaran pompa.</p>
+<h4>Poin bahasan</h4><p>Penguat muatan; penguatan tegangan; tapis lolos pita; derau kabel</p>
+<h4>Definisi &amp; notasi</h4><p>Pengondisian menyesuaikan sinyal sensor agar dapat diproses alat ukur. Muatan q bersatuan C dan percepatan a bersatuan m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>a = q/Sq, dengan Sq dalam C/(m/s²). Langkah: sambungkan kabel sesuai jenis sensor; atur penguat; tetapkan rentang frekuensi. Contoh: pompa pada 30 Hz memberi q = 12 pC; jika Sq = 4 pC/(m/s²), a = 3,0 m/s².</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh numerik: percepatan pompa adalah 3,0 m/s². Latihan: hitung percepatan jika muatan terukur 20 pC dan sensitivitas tetap 4 pC/(m/s²).</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menghubungkan transduser A atau B dengan konversi digital pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Rentang tapis yang terlalu sempit dapat menghilangkan komponen getaran yang hendak diukur.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); Rao (2018), <em>Mechanical Vibrations</em>, edisi ke-6 dalam satuan SI.</p>
+</details>
+
+<details><summary><h3>D. Laju Pencuplikan untuk Getaran Gearbox</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pencuplikan digital dan risiko alias pada pengukuran gearbox.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih laju pencuplikan yang memadai untuk komponen frekuensi terukur.</p>
+<h4>Poin bahasan</h4><p>Frekuensi Nyquist; tapis anti-alias; resolusi spektrum; durasi rekam</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi pencuplikan fs adalah jumlah sampel per detik. Komponen tertinggi yang diukur harus berada di bawah fs/2 dan dibatasi tapis anti-alias.</p>
+<h4>Rumus &amp; prosedur</h4><p>fN = fs/2. Langkah: tentukan frekuensi maksimum; pasang tapis anti-alias; pilih fs lebih dari dua kali frekuensi maksimum. Contoh: gearbox dengan komponen hingga 1.200 Hz direkam pada fs = 5.120 Hz, sehingga fN = 2.560 Hz.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh numerik: frekuensi Nyquist rekaman gearbox adalah 2.560 Hz. Latihan: pilih fs minimum teoretis untuk komponen maksimum 800 Hz, lalu tentukan pilihan praktis yang lebih tinggi.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan pengondisian sinyal pada subbab C dan menyiapkan pembacaan nilai efektif pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Memenuhi syarat Nyquist saja tanpa tapis anti-alias tidak menjamin bebas alias.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); Rao (2018), <em>Mechanical Vibrations</em>, edisi ke-6 dalam satuan SI.</p>
+</details>
+
+<details><summary><h3>E. Nilai RMS Kecepatan pada Motor Kipas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menunjukkan integrasi percepatan dan perhitungan nilai efektif kecepatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan RMS dari amplitudo percepatan sinusoidal.</p>
+<h4>Poin bahasan</h4><p>Integrasi frekuensi; nilai puncak; nilai RMS; satuan mm/s</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan v adalah laju perubahan perpindahan, sedangkan RMS menyatakan nilai efektif. Untuk sinus, ω = 2πf dalam rad/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>vRMS = aP/(√2 × 2πf). Langkah: tentukan f; ukur aP; hitung vRMS dan ubah m/s menjadi mm/s. Contoh: kipas pada 25 Hz dengan aP = 0,50 m/s² menghasilkan vRMS = 0,00225 m/s = 2,25 mm/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh numerik: kecepatan RMS kipas adalah 2,25 mm/s. Latihan: hitung vRMS jika aP = 0,40 m/s² pada 20 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Hasil ini terkait dengan besaran evaluasi mesin pada ISO 20816-3 dan tampilan alat ukur pada subbab F.</p>
+<h4>Kesalahan umum</h4><p>Mencampur amplitudo puncak dengan RMS tanpa faktor √2 untuk sinyal sinus.</p>
+<p><strong>Sumber:</strong> ISO 20816-3 (2022); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>F. Pembacaan RMS dan Pemeriksaan Alat Ukur Kompresor</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas makna angka RMS pada layar dan pemeriksaan kewajaran hasil ukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan pembacaan kecepatan RMS dari sinyal perpindahan sinusoidal.</p>
+<h4>Poin bahasan</h4><p>Puncak ke RMS; frekuensi putar; satuan layar; pemeriksaan kalibrasi</p>
+<h4>Definisi &amp; notasi</h4><p>Alat ukur dapat menampilkan besaran dan satuan yang berbeda. Untuk sinyal sinus, kecepatan puncak vP = 2πf xP.</p>
+<h4>Rumus &amp; prosedur</h4><p>vRMS = 2πf xP/√2. Langkah: pastikan layar menunjukkan mm/s RMS; catat f dan xP; bandingkan hasil hitung dengan layar. Contoh: kompresor pada 60 Hz dengan xP = 18 µm memberi vRMS = 4,80 mm/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh numerik: angka yang diharapkan pada layar adalah sekitar 4,80 mm/s RMS. Latihan: periksa hasil hitung untuk xP = 10 µm pada 50 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menutup rantai ukur dari transduser subbab A sampai angka yang dapat dibandingkan menurut panduan ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan angka puncak dengan nilai RMS tanpa menyamakan besaran dan satuannya.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan; Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan; Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan; Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Satuan</li>
-    <li>Pokok pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: panas berlebih, umur pakai tersisa, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (kesalahan Satuan; pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Satuan dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Ke depan, hasilnya diteruskan ke "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Satuan</li>
-    <li>Pokok pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ketersediaan suku cadang, perkakas pemasangan, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (kesalahan Satuan; pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan diambil kasus yang memuat kesalahan Satuan, lalu kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Satuan</li>
-    <li>Pokok pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: sumber selisih utama, rumus perkiraan kasar, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (kesalahan Satuan; pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan diambil kasus yang memuat kesalahan Satuan, lalu kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara kesalahan Satuan dan pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Satuan</li>
-    <li>Pokok pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: koreksi setempat yang sah, tanda tegangan terbalik, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — kesalahan Satuan; pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan diambil kasus yang memuat kesalahan Satuan, lalu kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kesalahan Satuan dan pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Satuan</li>
-    <li>Pokok pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: rekaman alasan teknis, kemudahan pasang dan ganti, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — kesalahan Satuan; pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan diambil kasus yang memuat kesalahan Satuan, lalu kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Satuan dari pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kesalahan Satuan</li>
-    <li>Pokok pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: torsi terpasang (N·m), diameter nominal (mm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (kesalahan Satuan; pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan diambil kasus yang memuat kesalahan Satuan, lalu kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Satuan dari pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Satuan</li>
-    <li>Pokok pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, koefisien gesek permukaan kontak, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Satuan; pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan diambil kasus yang memuat kesalahan Satuan, lalu kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan untuk dipakai pada bab berikutnya, "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Satuan dan Pemilihan Besaran Ukur yang Lazim Terjadi di Lapangan dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini merangkum cara memilih, membaca, dan mengonversi besaran getaran mesin tanpa mencampur satuan atau dasar evaluasi.</p>
+
+<details><summary><h3>A. Membedakan Amplitudo Perpindahan Puncak dan Puncak-ke-Puncak</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada penulisan amplitudo perpindahan poros yang konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah kekeliruan antara nilai puncak dan puncak-ke-puncak.</p>
+<h4>Poin bahasan</h4><p>Perpindahan getaran; nilai puncak; nilai puncak-ke-puncak; satuan µm</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinus simetris, x_p adalah amplitudo puncak dan x_pp adalah rentang puncak-ke-puncak. Keduanya berdimensi panjang dan dapat dinyatakan dalam µm.</p>
+<h4>Rumus &amp; prosedur</h4><p>x_pp = 2x_p. Langkah: 1) catat jenis amplitudo; 2) samakan satuan; 3) konversikan hanya bila diperlukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros pompa menunjukkan x_p = 18 µm, sehingga x_pp = 36 µm. Latihan: periksa catatan pengukuran kipas dan tandai apakah nilainya puncak atau puncak-ke-puncak.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menjadi dasar pemilihan besaran pada subbab B dan pembacaan hasil ukur dalam Bab 10.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan nilai puncak dari satu alat dengan nilai puncak-ke-puncak dari alat lain tanpa konversi.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+
+<details><summary><h3>B. Mengubah Kecepatan Getaran RMS dari mm/s ke m/s</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada penulisan satuan kecepatan getaran untuk pengukuran casing mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari salah faktor seribu saat mengonversi kecepatan getaran.</p>
+<h4>Poin bahasan</h4><p>Kecepatan getaran; nilai RMS; konversi mm/s; titik ukur casing</p>
+<h4>Definisi &amp; notasi</h4><p>v_rms menyatakan kecepatan efektif getaran. Satuan SI-nya m/s; mm/s sama dengan 0,001 m/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v(m/s) = v(mm/s) / 1000. Langkah: 1) identifikasi satuan layar; 2) bagi angka mm/s dengan 1000; 3) tulis hasil beserta RMS bila berlaku.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 1.450 rpm menghasilkan 4,6 mm/s RMS pada casing, setara 0,0046 m/s RMS. Latihan: ubah bacaan 2,8 mm/s RMS pada rumah bantalan menjadi m/s.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan notasi satuan yang diperkenalkan pada subbab A dan mendukung pencatatan sesuai Bab 10.</p>
+<h4>Kesalahan umum</h4><p>Menuliskan 4,6 mm/s sebagai 0,046 m/s, padahal konversinya 0,0046 m/s.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
+</details>
+
+<details><summary><h3>C. Memilih Percepatan dan Memeriksa Konversi g ke m/s²</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada besaran percepatan saat mengukur getaran frekuensi tinggi pada bantalan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan percepatan dilaporkan dengan satuan dan faktor konversi yang benar.</p>
+<h4>Poin bahasan</h4><p>Percepatan getaran; m/s²; gravitasi standar; sensor akselerometer</p>
+<h4>Definisi &amp; notasi</h4><p>a adalah percepatan getaran, dengan satuan SI m/s². g adalah percepatan gravitasi standar, sekitar 9,80665 m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>a(m/s²) = a(g) × 9,80665. Langkah: 1) periksa unit keluaran; 2) kalikan nilai g; 3) laporkan rentang atau jenis nilai yang digunakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Akselerometer pada bantalan kompresor membaca 0,32 g RMS; hasil konversinya 3,14 m/s² RMS. Latihan: konversikan 0,15 g RMS pada bantalan blower.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini melengkapi pemilihan besaran pada subbab B dan merujuk konsep istilah pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Menganggap g sebagai satuan SI tanpa menyebut faktor konversinya.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018).</p>
+</details>
+
+<details><summary><h3>D. Memisahkan Nilai Puncak dan RMS pada Getaran Sinusoidal</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada hubungan nilai puncak dengan RMS agar pembacaan alat ukur tidak tertukar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi nilai puncak dan RMS secara tepat untuk sinyal sinusoidal.</p>
+<h4>Poin bahasan</h4><p>Nilai efektif; nilai puncak; sinyal sinusoidal; batas asumsi konversi</p>
+<h4>Definisi &amp; notasi</h4><p>x_rms adalah nilai akar-rata-rata-kuadrat, sedangkan x_p adalah nilai puncak. Keduanya memiliki satuan yang sama, misalnya µm.</p>
+<h4>Rumus &amp; prosedur</h4><p>x_rms = x_p / √2 untuk sinus murni. Langkah: 1) pastikan bentuk sinyal sinusoidal; 2) tentukan nilai yang tersedia; 3) hitung dan beri label hasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Getaran meja mesin 50 Hz memiliki x_p = 14 µm, sehingga x_rms = 9,90 µm. Latihan: hitung x_p bila alat menampilkan 6 µm RMS pada sinyal sinus.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan pembedaan amplitudo pada subbab A dan mendukung interpretasi besaran di Bab 10.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan faktor √2 pada sinyal impulsif atau acak tanpa memastikan bentuk sinyalnya.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>E. Menafsirkan Tingkat Getaran dalam dB dengan Referensi yang Jelas</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perhitungan tingkat kecepatan getaran dan pencantuman nilai referensi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah hasil dB dibaca tanpa mengetahui besaran referensinya.</p>
+<h4>Poin bahasan</h4><p>Rasio amplitudo; tingkat logaritmik; kecepatan RMS; referensi dB</p>
+<h4>Definisi &amp; notasi</h4><p>L_v adalah tingkat kecepatan getaran, dihitung relatif terhadap v_ref yang dinyatakan eksplisit. Rasio besaran amplitudo memakai faktor 20 logaritma basis 10.</p>
+<h4>Rumus &amp; prosedur</h4><p>L_v = 20 log10(v_rms / v_ref) dB. Langkah: 1) samakan satuan; 2) nyatakan v_ref; 3) hitung rasio dan tingkatnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk v_rms = 2 mm/s dan v_ref = 1 µm/s, rasionya 2000 dan L_v = 66,02 dB. Latihan: hitung tingkat untuk 0,5 mm/s dengan referensi sama.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memperluas disiplin satuan subbab B dengan format tingkat logaritmik.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan dua nilai dB yang memakai referensi berbeda seolah-olah setara.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+
+<details><summary><h3>F. Mengubah Putaran Mesin Menjadi Frekuensi dan Orde Getaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada hubungan putaran, frekuensi putar, dan orde untuk membaca komponen getaran mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari pertukaran satuan rpm dengan Hz saat menafsirkan frekuensi.</p>
+<h4>Poin bahasan</h4><p>Kecepatan putar; frekuensi putar; rpm ke Hz; orde getaran</p>
+<h4>Definisi &amp; notasi</h4><p>N adalah putaran per menit dalam rpm, f_r adalah frekuensi putar dalam Hz, dan k adalah orde tanpa satuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>f_r = N/60 dan f_k = kf_r. Langkah: 1) catat rpm; 2) bagi 60; 3) kalikan frekuensi putar dengan orde yang diperiksa.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros turbin pada 3.600 rpm berputar pada 60 Hz; komponen orde kedua berada pada 120 Hz. Latihan: tentukan frekuensi putar dan orde ketiga untuk kipas 1.200 rpm.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini mendukung penentuan frekuensi ukur pada Bab 10 dan penggunaan satuan yang dibahas pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menganggap angka rpm sama dengan Hz tanpa membaginya dengan 60.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+
+<details><summary><h3>G. Mencatat Besaran dan Sumbu Ukur agar Hasil Dapat Dibandingkan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pencatatan besaran, satuan, dan arah pengukuran pada mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuat hasil ukur aksial, horizontal, dan vertikal tidak tertukar saat dibandingkan.</p>
+<h4>Poin bahasan</h4><p>Arah pengukuran; titik sensor; besaran terukur; rekaman kondisi mesin</p>
+<h4>Definisi &amp; notasi</h4><p>v_H, v_V, dan v_A menandai kecepatan getaran horizontal, vertikal, dan aksial. Nilai harus menyertakan satuan, misalnya mm/s RMS, serta lokasi ukur.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_rms = √[Σ(v_i²)/n]. Langkah: 1) tetapkan titik dan arah; 2) rekam besaran serta satuan; 3) ulangi kondisi ukur yang sama saat pembandingan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bantalan motor 980 rpm, bacaan aksial 1,2 mm/s RMS dan horizontal 2,0 mm/s RMS harus dicatat terpisah. Latihan: buat format catatan tiga arah untuk satu bantalan pompa.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menyatukan pemilihan satuan dari subbab A sampai F untuk pelaporan yang konsisten.</p>
+<h4>Kesalahan umum</h4><p>Mencatat angka tanpa arah, lokasi sensor, besaran, atau satuan sehingga hasil tidak dapat dibandingkan.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 20816-1 (2016).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan besaran getaran terukur dengan pembacaan zona evaluasi tanpa menyalin batas zona.</p>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33; Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33; Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33; Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Amplitudo Perpindahan Poros pada Putaran Rendah</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perpindahan getaran dan kaitannya dengan interpretasi zona mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan perpindahan puncak dan puncak-ke-puncak saat menilai getaran.</p>
+<h4>Poin bahasan</h4><p>perpindahan poros; amplitudo puncak; nilai puncak-ke-puncak; pengaruh putaran</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan sinusoidal dinyatakan dengan x dalam m atau µm; x<sub>p-p</sub> adalah selisih posisi ekstrem dan sama dengan 2x<sub>p</sub> untuk sinyal sinus murni.</p>
+<h4>Rumus &amp; prosedur</h4><p>x<sub>p-p</sub> = 2x<sub>p</sub>. Langkah: 1) ukur sinyal; 2) pastikan bentuknya sinusoidal; 3) gandakan amplitudo puncak untuk memperoleh puncak-ke-puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros pompa 900 r/min dengan x<sub>p</sub> = 18 µm memiliki x<sub>p-p</sub> = 36 µm. Latihan: catat dua ekstrem perpindahan dan hitung x<sub>p-p</sub>.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menjadi dasar untuk membandingkan besaran terukur dengan evaluasi umum pada ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Menganggap amplitudo puncak sama dengan nilai puncak-ke-puncak dapat menggandakan hasil secara keliru.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
 
-  <details>
-  <summary><h3>A. Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+<details><summary><h3>B. Kecepatan Getaran RMS pada Rumah Bantalan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada RMS kecepatan sebagai besaran untuk mengevaluasi getaran mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung RMS sinyal kecepatan sinusoidal dan membedakannya dari nilai puncak.</p>
+<h4>Poin bahasan</h4><p>kecepatan getaran; RMS; nilai puncak; titik ukur bantalan</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan getaran v dinyatakan dalam m/s atau mm/s; RMS adalah akar nilai rata-rata kuadrat sinyal selama interval ukur.</p>
+<h4>Rumus &amp; prosedur</h4><p>v<sub>RMS</sub> = v<sub>p</sub>/√2 untuk sinus murni. Langkah: 1) rekam sinyal stabil; 2) tentukan puncak atau RMS; 3) konversikan hanya jika bentuk sinyal mendukung asumsi sinus.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada rumah bantalan kipas 1.470 r/min, v<sub>p</sub> = 4,24 mm/s menghasilkan v<sub>RMS</sub> = 3,00 mm/s. Latihan: ukur kecepatan di arah horizontal dan tandai jenis nilai yang ditampilkan instrumen.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Nilai RMS yang konsisten mendukung pembacaan evaluasi mesin menurut panduan umum ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Nilai puncak tidak boleh langsung dibandingkan dengan kriteria yang menggunakan RMS.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Konversi Perpindahan ke Kecepatan pada Frekuensi Putar</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada hubungan perpindahan, frekuensi, dan kecepatan getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah amplitudo perpindahan sinusoidal menjadi kecepatan puncak.</p>
+<h4>Poin bahasan</h4><p>frekuensi putar; amplitudo perpindahan; kecepatan puncak; konsistensi satuan</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinus, ω = 2πf dalam rad/s; x<sub>p</sub> dalam m menghasilkan v<sub>p</sub> dalam m/s melalui turunan terhadap waktu.</p>
+<h4>Rumus &amp; prosedur</h4><p>v<sub>p</sub> = 2πf x<sub>p</sub>. Langkah: 1) tentukan f dalam Hz; 2) ubah x ke meter; 3) hitung lalu ubah m/s ke mm/s bila diperlukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 2.400 r/min bergetar pada 40 Hz dengan x<sub>p</sub> = 12 µm; v<sub>p</sub> = 2π × 40 × 12 × 10<sup>-6</sup> = 0,00302 m/s atau 3,02 mm/s. Latihan: ulangi konversi untuk harmonik kedua.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konversi ini mengaitkan pengukuran perpindahan dengan besaran kecepatan untuk evaluasi mesin.</p>
+<h4>Kesalahan umum</h4><p>Memasukkan putaran per menit sebagai Hz tanpa membaginya dengan 60 menghasilkan kesalahan faktor 60.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 2041 (2018).</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Pada akhir subbab, pembaca sanggup membedakan hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33.</p>
+<details><summary><h3>D. Percepatan Getaran dan Ketergantungannya pada Frekuensi</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada percepatan harmonik dan pemaknaan satuan SI.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung percepatan puncak dari frekuensi dan perpindahan terukur.</p>
+<h4>Poin bahasan</h4><p>percepatan; frekuensi tinggi; amplitudo; m/s<sup>2</sup></p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan a adalah turunan kedua perpindahan terhadap waktu dan dinyatakan dalam m/s<sup>2</sup>; untuk sinus, amplitudonya bergantung pada kuadrat frekuensi.</p>
+<h4>Rumus &amp; prosedur</h4><p>a<sub>p</sub> = (2πf)<sup>2</sup>x<sub>p</sub>. Langkah: 1) tetapkan frekuensi komponen; 2) ubah perpindahan ke meter; 3) hitung percepatan puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Gearbox pada komponen 120 Hz dengan x<sub>p</sub> = 5 µm menghasilkan a<sub>p</sub> = (2π × 120)<sup>2</sup> × 5 × 10<sup>-6</sup> = 2,84 m/s<sup>2</sup>. Latihan: hitung a<sub>p</sub> untuk komponen 240 Hz dengan perpindahan sama.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Hubungan ini membantu menafsirkan kanal percepatan dalam pengukuran kondisi mesin.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan kuadrat frekuensi dapat membuat perbandingan percepatan antarfrekuensi tidak sah.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 13373-1 (2002).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: arah beban terbalik, arah beban terbalik, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Ke depan, hasilnya diteruskan ke "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, margin keamanan terpilih, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33 yang memuat hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: gaya tangensial (N), torsi terpasang (N·m), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33 yang memuat hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33 hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: pengaruh beban kejut, faktor beban aplikasi, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, ukuran akhir siap gambar, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33 yang memuat hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33 untuk dipakai pada bab berikutnya, "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Fondasi Besaran dengan Interpretasi Zona Buku 33: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h3>E. Penetapan Kondisi Ukur sebelum Membaca Zona Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada kesesuaian kondisi operasi dan pengukuran sebelum interpretasi zona.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan data ukur yang dapat dibandingkan dengan kriteria evaluasi yang sesuai.</p>
+<h4>Poin bahasan</h4><p>daya mesin; rentang putaran; posisi sensor; kondisi operasi</p>
+<h4>Definisi &amp; notasi</h4><p>n menyatakan putaran dalam r/min dan P daya dalam kW; kelayakan penerapan bagian standar bergantung pada kelas mesin dan kondisi ukur yang ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Langkah: 1) catat daya dan putaran; 2) pasang sensor pada posisi serta arah yang terdokumentasi; 3) cocokkan jenis mesin dan kondisi dengan lingkup standar sebelum membaca kriteria.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor 22 kW pada 1.800 r/min beroperasi pada f putar 1.800/60 = 30 Hz; catat juga nilai RMS dan posisi sensor sebelum evaluasi. Latihan: periksa apakah data mesin 12 kW pada 1.500 r/min memenuhi rentang lingkup ISO 20816-3.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Prosedur ini menghubungkan besaran dasar dengan pemilihan lingkup ISO 20816-3 sebelum interpretasi.</p>
+<h4>Kesalahan umum</h4><p>Membaca zona tanpa memastikan lingkup mesin, kondisi operasi, dan besaran ukur dapat menghasilkan evaluasi yang tidak sebanding.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Studi Penutup: Membaca Lembar Data Getaran Kipas Industri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui studi Penutup: Membaca Lembar Data Getaran Kipas Industri; Studi Penutup: Membaca Lembar Data Getaran Kipas Industri; Studi Penutup: Membaca Lembar Data Getaran Kipas Industri; Studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: batas tegangan izin, rentang putaran operasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Membaca Lembar Data Getaran Kipas Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Membaca Lembar Data Getaran Kipas Industri yang memuat studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Membaca Lembar Data Getaran Kipas Industri yang memuat studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Membaca Lembar Data Getaran Kipas Industri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: nomor tabel dan edisi standar, baris beban terdekat, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Membaca Lembar Data Getaran Kipas Industri yang memuat studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Membaca Lembar Data Getaran Kipas Industri hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, tegangan kerja terbesar, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Membaca Lembar Data Getaran Kipas Industri diambil kasus yang memuat studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman, lalu studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Membaca Lembar Data Getaran Kipas Industri dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: keausan berlebih, deformasi permanen, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Membaca Lembar Data Getaran Kipas Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Membaca Lembar Data Getaran Kipas Industri diambil kasus yang memuat studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah, lalu studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Membaca Lembar Data Getaran Kipas Industri dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, kode seri katalog, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Membaca Lembar Data Getaran Kipas Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Membaca Lembar Data Getaran Kipas Industri yang memuat studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk studi Penutup: Membaca Lembar Data Getaran Kipas Industri. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Getaran Kipas Industri: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Membaca Lembar Data Getaran Kipas Industri untuk dipakai pada bab berikutnya, "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas pembacaan data, pengukuran, dan pelaporan getaran kipas industri tanpa menggantikan kriteria standar yang berlaku.</p>
+<details><summary><h3>A. Mengurai Parameter pada Lembar Data Kipas</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada identitas mesin, kondisi operasi, besaran, dan satuan yang tercatat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi data minimum sebelum menafsirkan nilai getaran.</p>
+<h4>Poin bahasan</h4><p>daya dan putaran; titik ukur; arah pengukuran; satuan dan jenis besaran</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan putar n dinyatakan dalam r/min; frekuensi putar f dalam Hz. Catat beban dan keadaan operasi bersama hasil ukur.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Langkah: 1) cocokkan identitas kipas; 2) periksa putaran dan beban; 3) tandai satuan, titik, serta arah ukur.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas 18,5 kW pada 1.470 r/min memiliki f = 1.470/60 = 24,5 Hz. Latihan: tandai data yang belum tercatat pada lembar kipas lain.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menyiapkan pembacaan titik ukur pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan angka tanpa memastikan satuan dan kondisi operasi yang sama.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>B. Titik Ukur dan Arah Getaran pada Rumah Bantalan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada konsistensi lokasi dan orientasi sensor ketika membaca lembar pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan hasil pada kipas dapat ditelusuri ke lokasi fisik yang tepat.</p>
+<h4>Poin bahasan</h4><p>bantalan sisi penggerak; bantalan sisi kipas; arah horizontal dan vertikal; kondisi pemasangan sensor</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan getaran x diukur dalam µm; arah aksial sejajar poros. Sebutkan lokasi dan arah untuk setiap nilai.</p>
+<h4>Rumus &amp; prosedur</h4><p>x<sub>p-p</sub> = 2x<sub>p</sub> untuk getaran sinusoidal. Langkah: 1) pilih titik rumah bantalan; 2) catat arah; 3) ulangi dengan dudukan sensor yang mantap.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bantalan sisi kipas, amplitudo puncak 18 µm memberi x<sub>p-p</sub> = 36 µm. Latihan: buat sketsa empat arah ukur pada dua bantalan.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Hasil titik ukur menjadi masukan evaluasi besaran pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Mencatat nilai tanpa membedakan sisi bantalan atau arah sensor.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+<details><summary><h3>C. Membaca Kecepatan Getaran RMS</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada nilai RMS kecepatan dan pemeriksaan konversi satuan pada kipas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung RMS dari sinyal sinusoidal dan menuliskan satuannya secara benar.</p>
+<h4>Poin bahasan</h4><p>nilai puncak; nilai RMS; mm/s; kondisi sinyal</p>
+<h4>Definisi &amp; notasi</h4><p>RMS adalah akar rerata kuadrat sinyal; v<sub>RMS</sub> dinyatakan dalam mm/s. Hubungan sinusoidal ini tidak berlaku otomatis untuk sinyal sembarang.</p>
+<h4>Rumus &amp; prosedur</h4><p>v<sub>RMS</sub> = v<sub>p</sub>/√2. Langkah: 1) pastikan besaran kecepatan; 2) pastikan nilai puncak; 3) hitung dan catat RMS.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas sirkulasi mencatat v<sub>p</sub> = 4,24 mm/s; v<sub>RMS</sub> = 4,24/√2 = 3,00 mm/s. Latihan: ubah 2,83 mm/s puncak menjadi RMS dengan asumsi sinusoidal.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini melengkapi identifikasi besaran pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan nilai puncak, puncak-ke-puncak, dan RMS.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson.</p>
+</details>
+<details><summary><h3>D. Menghubungkan Frekuensi, Putaran, dan Orde</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemeriksaan frekuensi komponen terhadap putaran kipas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung frekuensi putar dan mengenali komponen pada orde tertentu.</p>
+<h4>Poin bahasan</h4><p>frekuensi putar; harmonik; orde; spektrum</p>
+<h4>Definisi &amp; notasi</h4><p>Orde adalah frekuensi komponen dibagi frekuensi putar; frekuensi dinyatakan dalam Hz. Orde 1 bertepatan dengan satu siklus per putaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>O = f<sub>komponen</sub>/f<sub>putar</sub>. Langkah: 1) ubah putaran ke Hz; 2) ambil frekuensi puncak; 3) hitung orde.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas ekstraksi 980 r/min memiliki f<sub>putar</sub> = 980/60 = 16,33 Hz; puncak 32,7 Hz memberi O = 32,7/16,33 = 2,00. Latihan: hitung orde puncak 49 Hz pada putaran 980 r/min.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Perhitungan orde membantu penafsiran catatan spektrum di subbab F.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan r/min langsung sebagai nilai frekuensi dalam Hz.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson.</p>
+</details>
+<details><summary><h3>E. Membandingkan Nilai dengan Ruang Lingkup ISO 20816-3</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemeriksaan kelayakan ruang lingkup sebelum memakai kriteria evaluasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan apakah data kipas sesuai konteks mesin yang dicakup standar.</p>
+<h4>Poin bahasan</h4><p>daya mesin; putaran; konfigurasi; kondisi operasi dan batas standar</p>
+<h4>Definisi &amp; notasi</h4><p>ISO 20816-3 mencakup mesin industri di atas 15 kW dengan putaran 120 hingga 30.000 r/min. Kesesuaian ruang lingkup bukan dengan sendirinya penetapan kondisi mesin.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Langkah: 1) verifikasi daya; 2) verifikasi rentang putaran dan jenis mesin; 3) periksa bagian standar serta kondisi ukur yang relevan.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas proses 22 kW pada 1.780 r/min: f = 1.780/60 = 29,67 Hz; daya dan putarannya berada dalam rentang umum ISO 20816-3, tetapi konfigurasi tetap harus diperiksa. Latihan: cek kelayakan ruang lingkup kipas 12 kW pada 1.500 r/min.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan data identitas mesin dari subbab A.</p>
+<h4>Kesalahan umum</h4><p>Menganggap masuk rentang daya dan putaran otomatis berarti semua ketentuan cocok.</p>
+<p><strong>Sumber:</strong> ISO 20816-3 (2022); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>F. Menyusun Kesimpulan Terukur pada Lembar Data</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada ringkasan hasil yang mempertahankan konteks pengukuran dan keterbatasannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun catatan teknis singkat yang dapat diperiksa ulang.</p>
+<h4>Poin bahasan</h4><p>identitas mesin; titik dan arah ukur; besaran dan satuan; kondisi operasi</p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan getaran a dinyatakan dalam m/s²; nilai harus disertai lokasi, arah, dan kondisi ukur. Catatan hasil bukan diagnosis tunggal.</p>
+<h4>Rumus &amp; prosedur</h4><p>a<sub>RMS</sub> = a<sub>p</sub>/√2 untuk sinyal sinusoidal. Langkah: 1) salin data beserta satuan; 2) nyatakan asumsi konversi; 3) simpulkan hanya hal yang didukung hasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas pendingin mencatat percepatan puncak 1,20 m/s²; untuk sinyal sinusoidal, a<sub>RMS</sub> = 1,20/√2 = 0,85 m/s². Latihan: tulis satu baris catatan yang mencantumkan titik, arah, putaran, dan asumsi.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum pembacaan data dari subbab A hingga E.</p>
+<h4>Kesalahan umum</h4><p>Menyatakan diagnosis pasti dari satu nilai tanpa konteks atau bukti pendukung.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 2041 (2018).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis; Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis; Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis; Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran sebagai Tanda Kondisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk getaran sebagai Tanda Kondisi</li>
-    <li>Pokok batas antara Tanda serta Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, kriteria kekakuan, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — getaran sebagai Tanda Kondisi; batas antara Tanda serta Diagnosis: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis diambil kasus yang memuat getaran sebagai Tanda Kondisi, lalu getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran sebagai Tanda Kondisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Ke depan, hasilnya diteruskan ke "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Pada akhir subbab, pembaca sanggup membedakan getaran sebagai Tanda Kondisi dari batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk getaran sebagai Tanda Kondisi</li>
-    <li>Pokok batas antara Tanda serta Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, panas berlebih, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — getaran sebagai Tanda Kondisi; batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis yang memuat getaran sebagai Tanda Kondisi: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada getaran sebagai Tanda Kondisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Pada akhir subbab, pembaca sanggup membedakan getaran sebagai Tanda Kondisi dari batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk getaran sebagai Tanda Kondisi</li>
-    <li>Pokok batas antara Tanda serta Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: alternatif merek setara, alasan kandidat gugur, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — getaran sebagai Tanda Kondisi; batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran sebagai Tanda Kondisi dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran sebagai Tanda Kondisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran sebagai Tanda Kondisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk getaran sebagai Tanda Kondisi</li>
-    <li>Pokok batas antara Tanda serta Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, nama pemeriksa dan tanggal, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — getaran sebagai Tanda Kondisi; batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran sebagai Tanda Kondisi dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran sebagai Tanda Kondisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran sebagai Tanda Kondisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk getaran sebagai Tanda Kondisi</li>
-    <li>Pokok batas antara Tanda serta Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, pembacaan alat ukur, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (getaran sebagai Tanda Kondisi; batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis diambil kasus yang memuat getaran sebagai Tanda Kondisi, lalu getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran sebagai Tanda Kondisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara getaran sebagai Tanda Kondisi dan batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil getaran sebagai Tanda Kondisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk getaran sebagai Tanda Kondisi</li>
-    <li>Pokok batas antara Tanda serta Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: perbandingan antar-kandidat, biaya dan ketersediaan, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — getaran sebagai Tanda Kondisi; batas antara Tanda serta Diagnosis: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis diambil kasus yang memuat getaran sebagai Tanda Kondisi, lalu getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran sebagai Tanda Kondisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Pada akhir subbab, pembaca sanggup membedakan getaran sebagai Tanda Kondisi dari batas antara Tanda serta Diagnosis: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk getaran sebagai Tanda Kondisi</li>
-    <li>Pokok batas antara Tanda serta Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), putaran poros (rpm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — getaran sebagai Tanda Kondisi; batas antara Tanda serta Diagnosis: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran sebagai Tanda Kondisi dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran sebagai Tanda Kondisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis untuk dipakai pada bab berikutnya, "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran sebagai Tanda Kondisi dan Batas antara Tanda serta Diagnosis: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membedakan pengukuran getaran sebagai tanda kondisi dari diagnosis penyebab kerusakan.</p>
+
+<details><summary><h3>A. Kecepatan Getaran RMS pada Rumah Bantalan</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ialah membaca kecepatan getaran sebagai besaran kondisi, bukan vonis kerusakan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung nilai RMS untuk pelaporan yang konsisten.</p>
+<h4>Poin bahasan</h4><p>Kecepatan getaran; nilai RMS; titik ukur; keterbatasan interpretasi</p>
+<h4>Definisi &amp; notasi</h4><p>RMS adalah akar rerata kuadrat sinyal pada durasi ukur tertentu. Kecepatan getaran dinyatakan v dalam mm/s RMS.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = √[(Σvᵢ²)/N]. Langkah: 1) pilih titik dan durasi; 2) rekam N sampel; 3) hitung RMS dan catat kondisi operasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Rumah bantalan pompa menghasilkan sampel 2, 4, 4 mm/s; RMS = √12 = 3,46 mm/s. Latihan: ukur titik yang sama pada beban stabil dan catat putaran.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar subbab B tentang hubungan besaran dan batas interpretasi.</p>
+<h4>Kesalahan umum</h4><p>Menganggap satu nilai RMS sebagai bukti tunggal penyebab kerusakan.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>B. Hubungan Perpindahan, Kecepatan, dan Percepatan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas konversi besaran untuk getaran harmonik sederhana.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan amplitudo perpindahan dengan kecepatan pada frekuensi tertentu.</p>
+<h4>Poin bahasan</h4><p>Getaran harmonik; amplitudo RMS; frekuensi; satuan SI</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk satu komponen harmonik, X_RMS ialah perpindahan RMS dalam µm dan f ialah frekuensi dalam Hz. Konversi berlaku untuk komponen sinusoidal, bukan seluruh sinyal kompleks.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_RMS = 2πfX_RMS. Langkah: 1) identifikasi komponen; 2) samakan satuan panjang; 3) hitung kecepatan lalu bandingkan hanya pada kondisi setara.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas pada 25 Hz dengan X_RMS = 18 µm memberi v_RMS = 2π × 25 × 18 × 10⁻⁶ = 0,00283 m/s, atau 2,83 mm/s. Latihan: hitung v_RMS untuk komponen 40 Hz dan X_RMS 12 µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melengkapi subbab A dan mendukung pembacaan spektrum di subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan konversi harmonik langsung pada sinyal yang tidak sinusoidal.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units; ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>C. Kecepatan Putar dan Frekuensi Getaran</h3></summary>
+<p><strong>Catatan:</strong> Fokusnya membedakan frekuensi putaran dari frekuensi komponen getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung frekuensi putaran sebagai acuan pembacaan tanda getaran.</p>
+<h4>Poin bahasan</h4><p>Putaran per menit; frekuensi putaran; harmonik; kondisi operasi</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan putar n dinyatakan dalam r/min dan frekuensi putaran f₁ dalam Hz. Harmonik adalah kelipatan bulat frekuensi dasar.</p>
+<h4>Rumus &amp; prosedur</h4><p>f₁ = n/60. Langkah: 1) ukur putaran; 2) konversi ke Hz; 3) tandai kelipatan sebagai acuan, bukan diagnosis otomatis.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor penggerak konveyor pada 1.470 r/min memiliki f₁ = 1.470/60 = 24,5 Hz; harmonik kedua berada pada 49 Hz. Latihan: catat putaran mesin dan hitung harmonik ketiga.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Frekuensi putaran membantu membingkai pengamatan spektrum pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan puncak pada frekuensi putaran dengan bukti pasti ketakseimbangan.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 13373-1 (2002).</p>
+</details>
+
+<details><summary><h3>D. Puncak Spektrum sebagai Tanda, Bukan Diagnosis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membatasi arti puncak spektrum pada mesin berputar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan spektrum untuk mendeskripsikan pola tanpa menetapkan penyebab tunggal.</p>
+<h4>Poin bahasan</h4><p>Frekuensi dominan; amplitudo; resolusi; faktor operasi</p>
+<h4>Definisi &amp; notasi</h4><p>Spektrum menyatakan amplitudo terhadap frekuensi. A adalah amplitudo komponen dalam mm/s RMS dan f dalam Hz.</p>
+<h4>Rumus &amp; prosedur</h4><p>Δf = 1/T, dengan T durasi rekaman dalam s. Langkah: 1) rekam sinyal stabil; 2) tentukan T dan resolusi; 3) laporkan puncak beserta titik ukur dan beban.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor dengan rekaman T = 2 s memiliki Δf = 1/2 = 0,5 Hz; puncak 31,5 Hz sebesar 1,8 mm/s RMS dicatat sebagai tanda. Latihan: ulangi rekaman selama 4 s dan bandingkan resolusinya.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan acuan putaran pada subbab C dan mendukung evaluasi tren di subbab F.</p>
+<h4>Kesalahan umum</h4><p>Menamai sumber kerusakan hanya dari posisi satu puncak spektrum.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); Rao (2018), Mechanical Vibrations, 6th ed. in SI Units.</p>
+</details>
+
+<details><summary><h3>E. Pengukuran Akselerasi pada Bantalan Gelinding</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ialah akselerasi terukur dan pengaruh pemasangan sensor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melaporkan akselerasi dengan konteks ukur yang dapat diulang.</p>
+<h4>Poin bahasan</h4><p>Akselerasi; sumbu sensor; pemasangan; pita frekuensi</p>
+<h4>Definisi &amp; notasi</h4><p>Akselerasi getaran a dinyatakan dalam m/s² RMS. Hasil bergantung pada lokasi, arah sensor, rentang frekuensi, dan keadaan operasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>a_RMS = √[(Σaᵢ²)/N]. Langkah: 1) pasang sensor kaku; 2) pilih sumbu dan pita ukur; 3) catat nilai, putaran, serta beban.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bantalan gelinding blower 18,2 Hz, sampel akselerasi 1, 2, 2 m/s² menghasilkan a_RMS = √3 = 1,73 m/s². Latihan: ukur tiga arah pada titik yang sama dan bandingkan hasilnya.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melengkapi pengukuran kecepatan pada subbab A dengan besaran akselerasi.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan akselerasi dari pita ukur atau pemasangan sensor yang berbeda.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+
+<details><summary><h3>F. Tren Getaran dan Pengaruh Kondisi Operasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menekankan perbandingan tren pada kondisi yang sebanding.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan perubahan terukur dari variasi akibat perubahan operasi.</p>
+<h4>Poin bahasan</h4><p>Nilai acuan; pengulangan; beban; ketidakpastian</p>
+<h4>Definisi &amp; notasi</h4><p>Tren adalah urutan hasil ukur pada waktu berbeda dengan metode yang konsisten. Perubahan nilai tidak dengan sendirinya memastikan penyebabnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Δv = v₂ − v₁. Langkah: 1) tetapkan titik ukur; 2) samakan putaran dan beban sebisa mungkin; 3) catat selisih serta kondisi yang berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Pengaduk pada 720 r/min naik dari 2,4 menjadi 3,0 mm/s RMS; Δv = 0,6 mm/s RMS. Latihan: ulangi pengukuran pada beban sama dan dokumentasikan suhu serta putaran.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Memperluas pencatatan spektrum subbab D menjadi perbandingan dari waktu ke waktu.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan degradasi dari dua hasil ukur tanpa memeriksa perbedaan kondisi operasi.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+
+<details><summary><h3>G. Batas Evaluasi ISO 20816 dan Diagnosis Mesin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan peran pedoman evaluasi dan batas kesimpulan yang sah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan standar sebagai kerangka evaluasi, bukan pengganti diagnosis teknis.</p>
+<h4>Poin bahasan</h4><p>Ruang lingkup mesin; titik ukur; kondisi operasi; penilaian profesional</p>
+<h4>Definisi &amp; notasi</h4><p>Evaluasi getaran mempertimbangkan jenis mesin, pengukuran, dan kondisi operasi yang berlaku. ISO 20816-3 mencakup mesin industri > 15 kW pada 120-30.000 r/min sesuai ruang lingkupnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>n = 60f₁. Langkah: 1) pastikan mesin masuk ruang lingkup bagian standar; 2) ukur sesuai metode yang relevan; 3) tafsirkan hasil bersama riwayat dan pemeriksaan lain.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa 30 kW pada 1.500 r/min memiliki f₁ = 1.500/60 = 25 Hz; nilai 4,2 mm/s RMS tetap memerlukan konteks mesin dan evaluasi sesuai standar. Latihan: verifikasi daya, putaran, dan titik ukur mesin yang tersedia.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Merangkum batas interpretasi yang digunakan pada seluruh subbab bab ini.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan ruang lingkup ISO 20816-3 pada mesin yang tidak memenuhi kriteria bagiannya.</p>
+<p><strong>Sumber:</strong> ISO 20816-3 (2022); ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum pengukuran dan dokumentasi getaran awal mesin setelah pemasangan.</p>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui pencatatan Baseline Getaran Mesin Baru setelah Pemasangan; Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan; Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan; Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Menetapkan Kondisi Operasi Baseline</h3></summary>
+<p><strong>Catatan:</strong> Baseline bermakna jika kondisi operasi saat pengukuran tercatat jelas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan kondisi mesin yang menjadi acuan pengukuran awal.</p>
+<h4>Poin bahasan</h4><p>Jenis dan daya mesin; beban dan kecepatan; suhu operasi; acuan ISO yang sesuai</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan putar n dinyatakan dalam r/min dan frekuensi putar f dalam Hz. Hubungannya adalah f = n/60.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Langkah: catat identitas mesin; stabilkan operasi; rekam beban, suhu, dan putaran.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa 1.480 r/min berputar pada f = 1.480/60 = 24,67 Hz. Latihan: catat kondisi operasi kipas pada beban normal.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Kondisi operasi ini menjadi dasar pemilihan titik ukur pada Subbab B.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan bacaan tanpa memastikan beban dan putaran sebanding dapat menyesatkan.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
+</details>
 
-  <details>
-  <summary><h3>A. Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+<details><summary><h3>B. Menetapkan Titik dan Arah Ukur pada Bantalan</h3></summary>
+<p><strong>Catatan:</strong> Titik ukur yang konsisten memudahkan perbandingan baseline berikutnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan lokasi dan arah sensor yang dapat diulang.</p>
+<h4>Poin bahasan</h4><p>Rumah bantalan; arah horizontal dan vertikal; arah aksial; permukaan pemasangan sensor</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan x dinyatakan dalam µm, kecepatan v dalam mm/s, dan percepatan a dalam m/s². Arah radial melintang terhadap sumbu poros.</p>
+<h4>Rumus &amp; prosedur</h4><p>v_rms = 2πf x_rms. Langkah: tandai titik ukur; pasang sensor rapat; catat arah dan jenis pemasangannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada bantalan motor, x_rms = 40 µm dan f = 25 Hz menghasilkan v_rms = 2π × 25 × 40 × 10⁻⁶ = 0,00628 m/s atau 6,28 mm/s. Latihan: tandai titik radial dan aksial pada rumah bantalan.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Titik ukur yang ditetapkan digunakan saat pengambilan data pada Subbab D.</p>
+<h4>Kesalahan umum</h4><p>Perubahan posisi sensor membuat hasil kurang layak dibandingkan langsung.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Memeriksa Instrumen dan Satuan Pengukuran</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan instrumen mengurangi ketidakpastian pencatatan awal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan alat dan satuan sesuai besaran yang hendak dicatat.</p>
+<h4>Poin bahasan</h4><p>Kalibrasi alat; rentang frekuensi; besaran RMS atau puncak; satuan dan resolusi</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai RMS menyatakan akar rerata kuadrat sinyal pada selang ukur. Untuk sampel aᵢ, satuannya tetap m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>a_rms = √[(a₁² + a₂² + ... + a_N²)/N]. Langkah: periksa status kalibrasi; pilih rentang ukur; catat besaran dan satuan pada alat.</p>
+<h4>Contoh &amp; latihan</h4><p>Empat sampel percepatan kipas 2, 4, 6, dan 4 m/s² memberi a_rms = √(72/4) = 4,24 m/s². Latihan: periksa satuan keluaran alat sebelum mengukur.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan alat melengkapi pemilihan titik ukur pada Subbab B.</p>
+<h4>Kesalahan umum</h4><p>Mencampur nilai puncak dengan RMS tanpa memberi label menghasilkan catatan ambigu.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+<details><summary><h3>D. Mengambil Data Getaran pada Kecepatan Stabil</h3></summary>
+<p><strong>Catatan:</strong> Pengambilan data dilakukan setelah mesin mencapai kondisi operasi yang ditetapkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghasilkan bacaan awal yang terkait dengan kondisi mesin saat diukur.</p>
+<h4>Poin bahasan</h4><p>Stabilisasi mesin; pengukuran tiga arah; durasi rekam; pengulangan bacaan</p>
+<h4>Definisi &amp; notasi</h4><p>Orde adalah rasio frekuensi getaran terhadap frekuensi putar. Frekuensi dinyatakan dalam Hz dan putaran dalam r/min.</p>
+<h4>Rumus &amp; prosedur</h4><p>Orde k = f/f_putar. Langkah: tunggu putaran stabil; ukur tiap arah pada titik tetap; rekam nilai dan waktu pengukuran.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor pada 900 r/min memiliki f_putar = 15 Hz; puncak 30 Hz berarti k = 30/15 = 2. Latihan: ukur bacaan radial dua kali pada kondisi operasi sama.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Hasil pengukuran menjadi isi lembar baseline yang dirangkum pada Subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengukur saat putaran berubah cepat dapat mencampurkan efek transien dengan bacaan stabil.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pencatatan Baseline Getaran Mesin Baru setelah Pemasangan</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, keputusan terima atau hitung ulang, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pencatatan Baseline Getaran Mesin Baru setelah Pemasangan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Ke depan, hasilnya diteruskan ke "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Pada akhir subbab, pembaca sanggup membedakan pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pencatatan Baseline Getaran Mesin Baru setelah Pemasangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pencatatan Baseline Getaran Mesin Baru setelah Pemasangan</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: daftar periksa satu halaman, diameter dalam dan luar tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencatatan Baseline Getaran Mesin Baru setelah Pemasangan yang memuat pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pencatatan Baseline Getaran Mesin Baru setelah Pemasangan hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pencatatan Baseline Getaran Mesin Baru setelah Pemasangan</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, kemudahan pasang dan ganti, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pencatatan Baseline Getaran Mesin Baru setelah Pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pencatatan Baseline Getaran Mesin Baru setelah Pemasangan diambil kasus yang memuat pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir, lalu pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pencatatan Baseline Getaran Mesin Baru setelah Pemasangan dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pencatatan Baseline Getaran Mesin Baru setelah Pemasangan</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: lebar muka (mm), gaya tangensial (N), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pencatatan Baseline Getaran Mesin Baru setelah Pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencatatan Baseline Getaran Mesin Baru setelah Pemasangan yang memuat pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pencatatan Baseline Getaran Mesin Baru setelah Pemasangan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pencatatan Baseline Getaran Mesin Baru setelah Pemasangan</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: kondisi tumpuan ujung, pengaruh beban kejut, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pencatatan Baseline Getaran Mesin Baru setelah Pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencatatan Baseline Getaran Mesin Baru setelah Pemasangan yang memuat pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pencatatan Baseline Getaran Mesin Baru setelah Pemasangan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pencatatan Baseline Getaran Mesin Baru setelah Pemasangan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pencatatan Baseline Getaran Mesin Baru setelah Pemasangan untuk dipakai pada bab berikutnya, "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>E. Menyusun Lembar Rekaman Baseline</h3></summary>
+<p><strong>Catatan:</strong> Lembar baseline menyatukan hasil ukur dengan konteks mesin dan pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuat rekaman awal yang terlacak dan dapat diulang.</p>
+<h4>Poin bahasan</h4><p>Identitas dan lokasi; kondisi operasi; titik serta arah ukur; instrumen dan hasil</p>
+<h4>Definisi &amp; notasi</h4><p>Rasio amplitudo R adalah perbandingan dua nilai sejenis tanpa satuan. Perubahan relatif dapat dinyatakan sebagai persen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perubahan (%) = 100 × (x₂ − x₁)/x₁. Langkah: isi identitas; masukkan kondisi dan bacaan beserta satuan; simpan tanggal serta identitas alat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada blower, bacaan awal 3,2 mm/s menjadi 3,6 mm/s saat verifikasi: perubahan = 100 × 0,4/3,2 = 12,5%. Latihan: lengkapi lembar baseline motor dengan titik ukur dan nomor instrumen.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Lembar ini merangkum kondisi Subbab A, titik Subbab B, serta data Subbab D.</p>
+<h4>Kesalahan umum</h4><p>Catatan tanpa tanggal, satuan, atau identitas titik ukur sulit ditelusuri.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi; Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi; Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi; Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), tegangan izin (MPa), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi yang memuat latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Ke depan, hasilnya diteruskan ke "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, faktor beban aplikasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: ukuran akhir siap gambar, pencatatan hasil antara, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi diambil kasus yang memuat latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah, lalu latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Pada akhir subbab, pembaca sanggup membedakan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi diambil kasus yang memuat latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel, lalu latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar, kekeliruan khas pembaca adalah tertukar antara latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan grafik Standar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Pada akhir subbab, pembaca sanggup membedakan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: syarat diterima atau ditolak, batas defleksi fungsional, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi diambil kasus yang memuat latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman, lalu latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan faktor Keamanannya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: perubahan warna permukaan, pitting atau skor, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi yang memuat latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi untuk dipakai pada bab berikutnya, "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Mengubah Amplitudo Perpindahan menjadi Kecepatan pada Satu Frekuensi: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini melatih konversi perpindahan sinusoidal menjadi kecepatan getaran pada frekuensi tertentu.</p>
+<details><summary><h3>A. Konversi Amplitudo Puncak pada Pompa Putar</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada hubungan amplitudo perpindahan puncak dan kecepatan puncak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan puncak dari perpindahan puncak.</p>
+<h4>Poin bahasan</h4><p>Gerak sinusoidal; frekuensi 1X; amplitudo puncak; satuan SI</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk perpindahan x = X sin(2πft), X adalah amplitudo puncak dalam m dan f dalam Hz. Kecepatan puncak V dinyatakan dalam m/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>V = 2πfX. Langkah: ubah X ke meter; kalikan dengan 2πf; ubah m/s ke mm/s bila diperlukan. Contoh: pompa 25 Hz dengan X = 40 µm menghasilkan V = 2π × 25 × 40 × 10⁻⁶ = 0,00628 m/s = 6,28 mm/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: hasil pompa adalah 6,28 mm/s puncak. Latihan: hitung V untuk kipas 30 Hz dengan X = 22 µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar latihan nilai RMS pada subbab B dan pengukuran mesin dalam ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Jangan memasukkan frekuensi dalam rpm tanpa mengubahnya menjadi Hz.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units; ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>B. Nilai RMS dari Perpindahan pada Motor Induksi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan amplitudo puncak dari nilai efektif untuk gerak sinusoidal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan RMS dari perpindahan puncak motor.</p>
+<h4>Poin bahasan</h4><p>Nilai puncak; RMS sinusoidal; konversi µm; interpretasi angka</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinus murni, V_RMS = V_puncak/√2. X adalah perpindahan puncak dalam m, f dalam Hz, dan V_RMS dalam m/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>V_RMS = 2πfX/√2. Langkah: samakan jenis amplitudo; ubah X ke m; hitung kecepatan dan satuannya. Contoh: motor 50 Hz dengan X = 18 µm memberi V_RMS = 2π × 50 × 18 × 10⁻⁶/√2 = 0,00400 m/s = 4,00 mm/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: motor menghasilkan 4,00 mm/s RMS. Latihan: tentukan V_RMS turbin kecil pada 40 Hz dengan X puncak 12 µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan konversi puncak subbab A dan mendukung pemahaman besaran dalam ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Jangan membandingkan nilai puncak dengan nilai RMS seolah-olah sama.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units; ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>C. Konversi dari Putaran Kompresor ke Frekuensi</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perubahan rpm menjadi Hz sebelum mengonversi perpindahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan frekuensi putaran untuk menghitung kecepatan getaran.</p>
+<h4>Poin bahasan</h4><p>Putaran 1X; rpm ke Hz; perpindahan puncak; kecepatan puncak</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi putaran 1X adalah putaran per detik, f = n/60. n dinyatakan dalam r/min, X dalam m, dan V dalam m/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>V = 2π(n/60)X. Langkah: tentukan komponen 1X; ubah rpm ke Hz; hitung V. Contoh: kompresor 1.800 r/min dengan X = 15 µm memiliki f = 30 Hz dan V = 2π × 30 × 15 × 10⁻⁶ = 2,83 mm/s puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kecepatan puncak kompresor adalah 2,83 mm/s. Latihan: hitung nilai puncak untuk blower 2.400 r/min dengan X = 9 µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konversi rpm ini melengkapi penggunaan frekuensi langsung pada subbab A dan B.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai n dalam r/min langsung sebagai f dalam persamaan.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-3 (2022).</p>
+</details>
+<details><summary><h3>D. Perpindahan Puncak-ke-Puncak pada Kipas Industri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengubah pembacaan puncak-ke-puncak menjadi amplitudo puncak sebelum konversi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari faktor dua yang keliru saat memakai data puncak-ke-puncak.</p>
+<h4>Poin bahasan</h4><p>Rentang puncak-ke-puncak; amplitudo; frekuensi; konversi kecepatan</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinus simetris, X_pp = 2X, dengan X amplitudo puncak. X_pp dalam m dan f dalam Hz menghasilkan kecepatan dalam m/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>V = 2πf(X_pp/2). Langkah: baca X_pp; bagi dua; kalikan 2πf. Contoh: kipas 12 Hz dengan X_pp = 0,30 mm memberi X = 0,15 mm dan V = 2π × 12 × 0,00015 = 11,31 mm/s puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kipas menghasilkan 11,31 mm/s puncak. Latihan: tentukan V untuk pengaduk 20 Hz dengan X_pp = 0,16 mm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Memperluas konversi amplitudo subbab A dengan format pembacaan perpindahan yang berbeda.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan X_pp sebagai X akan menggandakan hasil kecepatan.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units; ISO 13373-1 (2002).</p>
+</details>
+<details><summary><h3>E. Konversi pada Frekuensi Tinggi Mesin Sentrifugal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menunjukkan dampak frekuensi tinggi terhadap kecepatan untuk perpindahan kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kecepatan puncak pada frekuensi putaran tinggi.</p>
+<h4>Poin bahasan</h4><p>Kecepatan putar; amplitudo kecil; sensitivitas frekuensi; pembulatan</p>
+<h4>Definisi &amp; notasi</h4><p>X adalah amplitudo perpindahan puncak dan f frekuensi komponen yang dihitung. Kecepatan puncak V berbanding lurus dengan f untuk X tetap.</p>
+<h4>Rumus &amp; prosedur</h4><p>V = 2πfX. Langkah: ubah rpm ke Hz; ubah µm ke m; hitung V tanpa membulatkan di tengah. Contoh: mesin sentrifugal 7.200 r/min dengan X = 3,5 µm memiliki f = 120 Hz dan V = 2π × 120 × 3,5 × 10⁻⁶ = 2,64 mm/s puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: hasil mesin adalah 2,64 mm/s puncak. Latihan: hitung V untuk spindel 9.000 r/min dengan X = 2,8 µm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menegaskan konversi rpm pada subbab C dan konteks mesin industri ISO 20816-3.</p>
+<h4>Kesalahan umum</h4><p>Jangan menganggap perpindahan kecil selalu berarti kecepatan kecil tanpa memperhitungkan frekuensi.</p>
+<p><strong>Sumber:</strong> ISO 20816-3 (2022); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>F. Pemeriksaan Konsistensi Konversi pada Meja Getar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memeriksa satuan dan konsistensi hasil konversi untuk gerak sinusoidal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memvalidasi hasil kecepatan dari amplitudo perpindahan terukur.</p>
+<h4>Poin bahasan</h4><p>Konsistensi dimensi; m/s ke mm/s; frekuensi pengujian; batas interpretasi</p>
+<h4>Definisi &amp; notasi</h4><p>Dimensi 2πfX adalah s⁻¹ × m, yaitu m/s. Percepatan puncak a = (2πf)²X dinyatakan dalam m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>V = 2πfX. Langkah: konversi X ke m; hitung V; cek dimensi dan orde besar. Contoh: meja getar 8 Hz dengan X = 0,50 mm memberi V = 2π × 8 × 0,00050 = 0,0251 m/s = 25,1 mm/s puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: hasil meja adalah 25,1 mm/s puncak. Latihan: hitung V untuk dudukan uji 16 Hz dengan X = 0,12 mm.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan satuan ini mengikat latihan A hingga E dan membedakan konteks evaluasi mesin dari paparan manusia dalam ISO 2631-1.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan kecepatan getaran mesin dengan kriteria paparan seluruh tubuh.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2631-1 (1997).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar; Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar; Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar; Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok istilah Getaran dalam Bahasa Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk istilah Getaran dalam Bahasa Indonesia</li>
-    <li>Pokok padanan Inggrisnya pada Standar pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: satuan kepala kolom, pembulatan ke arah aman, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (istilah Getaran dalam Bahasa Indonesia; padanan Inggrisnya pada Standar: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar yang memuat istilah Getaran dalam Bahasa Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada istilah Getaran dalam Bahasa Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Ke depan, hasilnya diteruskan ke "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai istilah Getaran dalam Bahasa Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk istilah Getaran dalam Bahasa Indonesia</li>
-    <li>Pokok padanan Inggrisnya pada Standar pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: tegangan kerja terbesar, tegangan kerja terbesar, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (istilah Getaran dalam Bahasa Indonesia; padanan Inggrisnya pada Standar: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar diambil kasus yang memuat istilah Getaran dalam Bahasa Indonesia, lalu istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data istilah Getaran dalam Bahasa Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai istilah Getaran dalam Bahasa Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk istilah Getaran dalam Bahasa Indonesia</li>
-    <li>Pokok padanan Inggrisnya pada Standar pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, jadwal pemeriksaan berkala, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — istilah Getaran dalam Bahasa Indonesia; padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar yang memuat istilah Getaran dalam Bahasa Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada istilah Getaran dalam Bahasa Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Pada akhir subbab, pembaca sanggup membedakan istilah Getaran dalam Bahasa Indonesia dari padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk istilah Getaran dalam Bahasa Indonesia</li>
-    <li>Pokok padanan Inggrisnya pada Standar pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ketersediaan suku cadang, batas putaran katalog, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — istilah Getaran dalam Bahasa Indonesia; padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus istilah Getaran dalam Bahasa Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data istilah Getaran dalam Bahasa Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok istilah Getaran dalam Bahasa Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk istilah Getaran dalam Bahasa Indonesia</li>
-    <li>Pokok padanan Inggrisnya pada Standar pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: toleransi selisih persen, nama pemeriksa dan tanggal, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — istilah Getaran dalam Bahasa Indonesia; padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar yang memuat istilah Getaran dalam Bahasa Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada istilah Getaran dalam Bahasa Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok istilah Getaran dalam Bahasa Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk istilah Getaran dalam Bahasa Indonesia</li>
-    <li>Pokok padanan Inggrisnya pada Standar pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: tanda tegangan terbalik, arah beban terbalik, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — istilah Getaran dalam Bahasa Indonesia; padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar yang memuat istilah Getaran dalam Bahasa Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada istilah Getaran dalam Bahasa Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Pada akhir subbab, pembaca sanggup membedakan istilah Getaran dalam Bahasa Indonesia dari padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk istilah Getaran dalam Bahasa Indonesia</li>
-    <li>Pokok padanan Inggrisnya pada Standar pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: penentu akhir suku cadang, rekaman alasan teknis, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — istilah Getaran dalam Bahasa Indonesia; padanan Inggrisnya pada Standar: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar yang memuat istilah Getaran dalam Bahasa Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada istilah Getaran dalam Bahasa Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal istilah Getaran dalam Bahasa Indonesia dan Padanan Inggrisnya pada Standar untuk dipakai pada bab berikutnya, "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menyelaraskan istilah getaran mekanik, simbol, satuan, dan penggunaannya dalam konteks standar.</p>
+<details><summary><h3>A. Perpindahan Getaran (Vibration Displacement)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas perpindahan sebagai simpangan mesin dari posisi acuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali istilah perpindahan dan notasi yang lazim digunakan.</p>
+<h4>Poin bahasan</h4><p>simpangan; nilai puncak; puncak-ke-puncak; mikrometer</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan (displacement), x, menyatakan perubahan posisi; satuan SI-nya meter (m), sering dinyatakan dalam µm.</p>
+<h4>Rumus &amp; prosedur</h4><p>x<sub>p-p</sub> = 2x<sub>p</sub>. Langkah: 1) ukur simpangan; 2) tentukan puncak; 3) kalikan dua untuk nilai puncak-ke-puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros pompa menunjukkan x<sub>p</sub> = 32 µm, sehingga x<sub>p-p</sub> = 64 µm. Latihan: catat perpindahan puncak-ke-puncak pada rumah bantalan.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Istilah ini menjadi dasar pembahasan kecepatan getaran pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan nilai puncak dengan nilai puncak-ke-puncak.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>B. Kecepatan Getaran (Vibration Velocity)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengaitkan kecepatan getaran dengan perpindahan harmonik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan istilah dan satuan kecepatan getaran secara tepat.</p>
+<h4>Poin bahasan</h4><p>kecepatan; RMS; frekuensi; mm/s</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan getaran (vibration velocity), v, adalah laju perubahan perpindahan; satuannya m/s, lazim ditampilkan sebagai mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v<sub>RMS</sub> = 2πfX<sub>p</sub>/√2. Langkah: 1) ukur f dan X<sub>p</sub>; 2) samakan satuan; 3) hitung v<sub>RMS</sub>.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 3.000 r/min memiliki X<sub>p</sub> = 25 µm; f = 50 Hz, sehingga v<sub>RMS</sub> = 5,55 mm/s. Latihan: hitung kecepatan RMS dari data perpindahan kipas.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Kecepatan melengkapi perpindahan pada subbab A dan dibedakan dari percepatan pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Jangan mencampur nilai puncak dengan RMS dalam perbandingan data.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); Rao (2018).</p>
+</details>
+<details><summary><h3>C. Percepatan Getaran (Vibration Acceleration)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan percepatan sebagai besaran kinematik getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan percepatan getaran dari kecepatan dan perpindahan.</p>
+<h4>Poin bahasan</h4><p>percepatan; turunan kecepatan; m/s²; nilai RMS</p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan (acceleration), a, adalah laju perubahan kecepatan; satuan SI-nya m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>a<sub>RMS</sub> = (2πf)²X<sub>p</sub>/√2. Langkah: 1) tentukan f; 2) masukkan X<sub>p</sub> dalam meter; 3) hitung a<sub>RMS</sub>.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor listrik bergetar pada 30 Hz dengan X<sub>p</sub> = 12 µm; a<sub>RMS</sub> = 0,302 m/s². Latihan: hitung percepatan RMS dari rekaman akselerometer.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Percepatan menghubungkan istilah besaran pada subbab A dan B.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyatakan percepatan dalam mm/s, yang merupakan satuan kecepatan.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018); ISO 20816-1 (2016).</p>
+</details>
+<details><summary><h3>D. Frekuensi Putaran dan Orde (Rotational Frequency and Order)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan frekuensi putaran dari frekuensi getaran pada kelipatannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi putaran per menit menjadi frekuensi dan mengenali orde.</p>
+<h4>Poin bahasan</h4><p>r/min; Hz; frekuensi putaran; orde</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi putaran (rotational frequency), f<sub>r</sub>, dinyatakan dalam Hz; orde (order) adalah rasio frekuensi getaran terhadap f<sub>r</sub>.</p>
+<h4>Rumus &amp; prosedur</h4><p>f<sub>r</sub> = n/60; f<sub>o</sub> = of<sub>r</sub>. Langkah: 1) catat n dalam r/min; 2) bagi 60; 3) kalikan dengan orde.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas industri pada 1.480 r/min memiliki f<sub>r</sub> = 24,67 Hz; komponen orde 2 berada pada 49,33 Hz. Latihan: tentukan frekuensi orde 3 dari putaran blower 980 r/min.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Frekuensi putaran membantu menafsirkan pengukuran kecepatan pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan r/min dengan Hz tanpa konversi.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-3 (2022).</p>
+</details>
+<details><summary><h3>E. Nilai Puncak dan RMS Getaran (Peak and RMS Values)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan padanan istilah untuk dua cara menyatakan amplitudo.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung RMS untuk sinyal sinus dan membedakannya dari nilai puncak.</p>
+<h4>Poin bahasan</h4><p>nilai puncak; RMS; amplitudo; bentuk gelombang</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai puncak (peak) adalah amplitudo maksimum; RMS (root mean square) adalah akar rerata kuadrat sinyal dalam interval ukur.</p>
+<h4>Rumus &amp; prosedur</h4><p>v<sub>RMS</sub> = v<sub>p</sub>/√2 untuk sinyal sinus. Langkah: 1) pastikan sinyal sinus; 2) catat puncak; 3) bagi dengan √2.</p>
+<h4>Contoh &amp; latihan</h4><p>Nilai puncak kecepatan pada kompresor adalah 6,00 mm/s; nilai RMS = 6,00/√2 = 4,24 mm/s. Latihan: konversikan puncak 8,0 mm/s untuk sinyal sinus.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konvensi RMS penting saat membaca kecepatan pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Faktor √2 hanya berlaku untuk sinyal sinus, bukan semua bentuk gelombang.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018).</p>
+</details>
+<details><summary><h3>F. Beda Fase Getaran (Vibration Phase Difference)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas beda fase sebagai hubungan waktu antara dua sinyal periodik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah beda waktu menjadi beda fase dalam derajat.</p>
+<h4>Poin bahasan</h4><p>fase; beda waktu; periode; derajat</p>
+<h4>Definisi &amp; notasi</h4><p>Beda fase (phase difference), φ, menyatakan pergeseran sudut antara dua sinyal; satuannya radian atau derajat.</p>
+<h4>Rumus &amp; prosedur</h4><p>φ = 360°fΔt. Langkah: 1) ukur f; 2) ukur Δt dalam sekon; 3) hitung φ.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua sinyal bantalan turbin pada 100 Hz memiliki Δt = 2,5 ms; φ = 360 × 100 × 0,0025 = 90°. Latihan: hitung beda fase untuk Δt = 1 ms pada 50 Hz.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Beda fase melengkapi pengamatan frekuensi putaran dan orde pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Pastikan Δt dan f merujuk pada sinyal yang sama periodenya.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018).</p>
+</details>
+<details><summary><h3>G. Getaran Keseluruhan dan Pita Frekuensi (Overall Vibration and Frequency Band)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan nilai keseluruhan dari komponen pada pita tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan nilai getaran keseluruhan tanpa mengabaikan pita pengukuran.</p>
+<h4>Poin bahasan</h4><p>overall vibration; pita frekuensi; RMS; rentang ukur</p>
+<h4>Definisi &amp; notasi</h4><p>Getaran keseluruhan (overall vibration) merangkum sinyal dalam rentang frekuensi yang ditetapkan; pita frekuensi (frequency band) menyatakan rentang analisis.</p>
+<h4>Rumus &amp; prosedur</h4><p>V<sub>total</sub> = √(V<sub>1</sub>² + V<sub>2</sub>²) untuk komponen RMS tak berkorelasi. Langkah: 1) tetapkan pita; 2) ukur komponen; 3) gabungkan secara kuadrat.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor menunjukkan komponen RMS 2,0 dan 3,5 mm/s; total = √(2,0² + 3,5²) = 4,03 mm/s. Latihan: catat rentang frekuensi dan nilai keseluruhan pada unit pendingin.</p>
+<h4>Batas Cakupan</h4><p>Tidak menyalin tabel zona A/B/C/D milik Buku 33, tidak membahas analisis SDOF/MDOF milik Buku 26+, dan tidak membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Istilah pita frekuensi membantu membatasi pengukuran besaran pada subbab B dan C.</p>
+<h4>Kesalahan umum</h4><p>Jangan membandingkan nilai keseluruhan dari pita ukur yang berbeda tanpa mencatat rentangnya.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 20816-1 (2016).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menelusuri perkembangan alat ukur getaran dan kaitannya dengan pengukuran mesin.</p>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas; Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas; Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas; Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Pengukuran Amplitudo dengan Penunjuk Mekanis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pembacaan perpindahan getaran secara mekanis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami prinsip dasar alat mekanis untuk mengamati gerak periodik.</p>
+<h4>Poin bahasan</h4><p>Penunjuk dan skala; perpindahan puncak-ke-puncak; keterbatasan respons; pencatatan putaran mesin</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan getaran x menyatakan posisi relatif terhadap titik keseimbangan, dalam meter (m). Nilai puncak-ke-puncak adalah jarak antara simpangan maksimum dan minimum.</p>
+<h4>Rumus &amp; prosedur</h4><p>x<sub>pp</sub> = 2x<sub>p</sub>. Langkah: pasang alat tegak lurus permukaan; amati beberapa siklus; catat simpangan puncak dan hitung x<sub>pp</sub>.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros pompa menunjukkan x<sub>p</sub> = 18 µm, maka x<sub>pp</sub> = 2 × 18 = 36 µm. Latihan: ukur dan catat x<sub>p</sub> pada bantalan mesin berputar.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konsep perpindahan ini menjadi dasar pembahasan besaran getaran pada bab terkait.</p>
+<h4>Kesalahan umum</h4><p>Menganggap pembacaan puncak-ke-puncak sama dengan amplitudo puncak.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson; ISO 2041 (2018).</p>
+</details>
 
-  <details>
-  <summary><h3>A. Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+<details><summary><h3>B. Seismograf Mekanis dan Respons Inersia</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan penggunaan massa inersia untuk merekam gerak getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali cara elemen inersia menghasilkan rekaman gerak relatif.</p>
+<h4>Poin bahasan</h4><p>Massa dan pegas; gerak relatif; pencatat jejak; pengaruh frekuensi alami alat</p>
+<h4>Definisi &amp; notasi</h4><p>Seismograf mekanis merekam gerak relatif massa terhadap rangka alat. Frekuensi f dinyatakan dalam hertz (Hz), sedangkan periode T dalam sekon (s).</p>
+<h4>Rumus &amp; prosedur</h4><p>T = 1/f. Langkah: tentukan jarak antarpuncak pada rekaman; ukur waktu beberapa siklus; hitung periode dan frekuensi.</p>
+<h4>Contoh &amp; latihan</h4><p>Getaran rangka mesin tercatat 12 siklus dalam 0,60 s, sehingga f = 12/0,60 = 20 Hz. Latihan: hitung f dari 15 siklus yang terjadi dalam 0,75 s.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Respons alat ini mengantar pembahasan sensor listrik pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4><p>Frekuensi alami alat yang dekat dengan frekuensi mesin dapat mengubah rekaman.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson; ISO 2041 (2018).</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Transduser Elektrodinamik untuk Kecepatan Getaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengulas peralihan dari jejak mekanis ke sinyal listrik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami transduksi gerak mesin menjadi sinyal yang dapat dibaca instrumen.</p>
+<h4>Poin bahasan</h4><p>Induksi elektromagnetik; sinyal tegangan; keluaran sebanding kecepatan; pemasangan pada rumah bantalan</p>
+<h4>Definisi &amp; notasi</h4><p>Transduser elektrodinamik menghasilkan tegangan akibat gerak relatif kumparan dan magnet. Kecepatan getaran v diukur dalam meter per sekon (m/s), sering dinyatakan sebagai mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v<sub>p</sub> = 2πf x<sub>p</sub>. Langkah: ukur frekuensi; nyatakan perpindahan puncak dalam meter; hitung kecepatan puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas bergetar pada 25 Hz dengan x<sub>p</sub> = 40 µm, maka v<sub>p</sub> = 2π × 25 × 40 × 10<sup>-6</sup> = 0,00628 m/s atau 6,28 mm/s. Latihan: hitung v<sub>p</sub> untuk x<sub>p</sub> = 30 µm pada 16 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Kecepatan getaran merupakan besaran yang dibahas dalam panduan pengukuran ISO 20816.</p>
+<h4>Kesalahan umum</h4><p>Mencampur nilai puncak dengan nilai efektif saat membandingkan hasil ukur.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); ISO 2041 (2018).</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Pada akhir subbab, pembaca sanggup membedakan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas.</p>
+<details><summary><h3>D. Sensor Piezoelektrik dan Pengukuran Percepatan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan sensor piezoelektrik untuk menangkap percepatan mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan perubahan gaya dinamis menjadi muatan listrik pada sensor.</p>
+<h4>Poin bahasan</h4><p>Efek piezoelektrik; elemen kristal; pemasangan sensor; respons frekuensi</p>
+<h4>Definisi &amp; notasi</h4><p>Sensor piezoelektrik menghasilkan muatan saat elemen aktif mengalami gaya. Percepatan a dinyatakan dalam meter per sekon kuadrat (m/s²).</p>
+<h4>Rumus &amp; prosedur</h4><p>a<sub>p</sub> = (2πf)²x<sub>p</sub>. Langkah: tetapkan frekuensi; ubah perpindahan ke meter; hitung percepatan puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor pada 50 Hz memiliki x<sub>p</sub> = 8 µm, sehingga a<sub>p</sub> = (2π × 50)² × 8 × 10<sup>-6</sup> = 0,79 m/s². Latihan: hitung a<sub>p</sub> untuk 5 µm pada 40 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Penggunaan sensor pada mesin berkaitan dengan prinsip pengukuran dalam ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Pemasangan yang longgar dapat menurunkan mutu sinyal sensor.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002); Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: alasan kandidat gugur, alasan kandidat gugur, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas diambil kasus yang memuat sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Ke depan, hasilnya diteruskan ke "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, sumber selisih utama, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas diambil kasus yang memuat sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: koreksi setempat yang sah, baris tabel bergeser, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas diambil kasus yang memuat sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Pada akhir subbab, pembaca sanggup membedakan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: biaya dan ketersediaan, biaya dan ketersediaan, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas diambil kasus yang memuat sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir, lalu sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: tegangan izin (MPa), torsi terpasang (N·m), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas yang memuat sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah Singkat Pengukuran Getaran dari Alat Mekanis ke Sensor Piezoelektrik Sekilas untuk dipakai pada bab berikutnya, "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>E. Akuisisi Digital dan Konsistensi Pengukuran Mesin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini meninjau pembacaan sensor modern serta pentingnya kondisi ukur yang konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan keluaran sensor dengan pencatatan digital yang dapat dibandingkan.</p>
+<h4>Poin bahasan</h4><p>Pengondisi sinyal; konversi analog-digital; lokasi ukur; evaluasi sesuai lingkup standar</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai efektif (RMS) menggambarkan tingkat sinyal selama interval pengukuran. Kecepatan putar n dinyatakan dalam putaran per menit (r/min).</p>
+<h4>Rumus &amp; prosedur</h4><p>x<sub>RMS</sub> = √[Σx<sub>i</sub>²/N]. Langkah: rekam N sampel; kuadratkan dan jumlahkan; bagi dengan N lalu ambil akar.</p>
+<h4>Contoh &amp; latihan</h4><p>Tiga sampel percepatan bantalan bernilai 2, 4, dan 4 m/s², maka RMS = √[(4 + 16 + 16)/3] = √12 = 3,46 m/s². Latihan: hitung RMS dari sampel 1, 3, dan 5 m/s².</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>ISO 20816-1 memberi panduan umum, sedangkan ISO 20816-3 menetapkan lingkup mesin industri tertentu.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan data dari lokasi, arah, atau kondisi operasi yang berbeda tanpa mencatat perbedaannya.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); ISO 13373-1 (2002).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 19: Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengukuran getaran pada fondasi lentur dan perambatannya melalui tanah, tanpa analisis desain struktur.</p>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas; Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas; Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas; Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
+<details><summary><h3>A. Respons Getaran Fondasi Lentur terhadap Gaya Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perbandingan getaran mesin dan fondasi sebagai indikasi respons lokal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali gerak fondasi lentur melalui pengukuran serentak.</p>
+<h4>Poin bahasan</h4><p>Kelenturan lokal; titik ukur mesin dan fondasi; amplitudo pada frekuensi sama; perbandingan respons</p>
+<h4>Definisi &amp; notasi</h4><p>Rasio amplitudo r = Xf/Xm membandingkan simpangan fondasi Xf dengan simpangan mesin Xm. Simpangan dinyatakan dalam µm.</p>
+<h4>Rumus &amp; prosedur</h4><p>r = Xf/Xm. Langkah: ukur kedua titik serentak; pilih komponen frekuensi sama; hitung rasio.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada pompa 24 Hz, Xm = 12 µm dan Xf = 18 µm, sehingga r = 18/12 = 1,50. Latihan: ukur kedua titik pada fondasi lentur kompresor dan hitung r.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini mengantar ke pengukuran rambatan getaran tanah pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan amplitudo dari frekuensi atau kondisi operasi yang berbeda menghasilkan rasio yang menyesatkan.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); Rao (2018).</p>
+</details>
 
-  <details>
-  <summary><h3>A. Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+<details><summary><h3>B. Panjang Gelombang Getaran dalam Tanah</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada hubungan frekuensi, kecepatan rambat, dan panjang gelombang tanah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menaksir skala jarak rambat dari kecepatan gelombang terukur.</p>
+<h4>Poin bahasan</h4><p>Gelombang tanah; kecepatan rambat; panjang gelombang; frekuensi operasi</p>
+<h4>Definisi &amp; notasi</h4><p>Panjang gelombang λ adalah jarak satu siklus rambat, dengan kecepatan v dalam m/s dan frekuensi f dalam Hz.</p>
+<h4>Rumus &amp; prosedur</h4><p>λ = v/f. Langkah: tentukan f dominan; ukur atau peroleh v untuk kondisi tanah; hitung λ.</p>
+<h4>Contoh &amp; latihan</h4><p>Getaran mesin 31,5 Hz dengan v = 252 m/s memberi λ = 252/31,5 = 8,0 m. Latihan: hitung λ untuk frekuensi 20 Hz dan kecepatan rambat hasil pengukuran 180 m/s.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Hasil taksiran λ membantu memilih jarak sensor pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Kecepatan gelombang dari jenis atau kondisi tanah berbeda tidak boleh dianggap setara.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); Rao (2018).</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details><summary><h3>C. Redaman Getaran Mesin Sepanjang Jalur Tanah</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perubahan amplitudo terukur terhadap jarak dari sumber.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung perubahan tingkat kecepatan getaran antartitik tanah.</p>
+<h4>Poin bahasan</h4><p>Titik dekat dan jauh; kecepatan getaran; rasio amplitudo; pengaruh jalur rambat</p>
+<h4>Definisi &amp; notasi</h4><p>Tingkat relatif ΔL = 20 log10(v2/v1) menyatakan perubahan amplitudo. v1 dan v2 adalah kecepatan getaran dalam satuan yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>ΔL = 20 log10(v2/v1) dB. Langkah: ukur pada dua jarak; samakan pita frekuensi; hitung rasio dan tingkat relatif.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 40 Hz, kecepatan turun dari 6,3 mm/s menjadi 2,0 mm/s, sehingga ΔL = 20 log10(2,0/6,3) = −10,0 dB. Latihan: ulangi perhitungan untuk dua titik pada jalur fondasi turbin.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini melengkapi pengukuran respons fondasi pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Nilai dB relatif bukan tingkat absolut dan bergantung pada titik acuan yang dipilih.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil getaran pada Fondasi Lentur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details><summary><h3>D. Fase Getaran Antartitik pada Tanah</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada selisih fase sebagai petunjuk keterlambatan rambat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung beda fase dari jeda waktu sinyal dua sensor.</p>
+<h4>Poin bahasan</h4><p>Sinkronisasi sensor; jeda waktu; fase relatif; arah rambat</p>
+<h4>Definisi &amp; notasi</h4><p>Beda fase φ menyatakan pergeseran siklus antara dua sinyal. Jeda waktu Δt dinyatakan dalam sekon dan f dalam Hz.</p>
+<h4>Rumus &amp; prosedur</h4><p>φ = 360° f Δt. Langkah: sinkronkan pencatatan; tentukan jeda pada komponen sama; hitung fase.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 16 Hz dengan Δt = 0,0125 s, φ = 360 × 16 × 0,0125 = 72°. Latihan: ukur jeda fase antara fondasi kipas dan titik tanah terdekat.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini mendukung penentuan tata letak sensor yang dibahas pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Perbedaan waktu jam antarperekam dapat disalahartikan sebagai keterlambatan rambat.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 13373-1 (2002).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk getaran pada Fondasi Lentur</li>
-    <li>Pokok tanah sebagai Jalur Rambat Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, syarat pembatal keputusan, angka terpilih untuk gambar kerja</li>
-  </ul>
+<details><summary><h3>E. Penempatan Sensor pada Fondasi dan Permukaan Tanah</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada konsistensi titik, arah, dan pemasangan sensor untuk evaluasi getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memperoleh data yang dapat dibandingkan antara mesin, fondasi, dan tanah.</p>
+<h4>Poin bahasan</h4><p>Arah ukur; kekakuan pemasangan; jarak sensor; keseragaman kondisi operasi</p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan RMS a adalah nilai efektif percepatan pada pita ukur, dalam m/s². Untuk sinyal sinusoidal, nilai RMS berhubungan dengan kecepatan RMS.</p>
+<h4>Rumus &amp; prosedur</h4><p>vRMS = aRMS/(2πf). Langkah: pasang sensor kokoh; catat arah dan titik; rekam pada kondisi operasi stabil.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 28 Hz, aRMS = 0,85 m/s² memberi vRMS = 0,85/(2π × 28) = 0,00483 m/s atau 4,83 mm/s. Latihan: bandingkan hasil sensor pada fondasi dan tanah di arah horizontal.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Prosedur ini mendukung evaluasi pengukuran mesin sesuai prinsip ISO 20816-1.</p>
+<h4>Kesalahan umum</h4><p>Sensor yang longgar atau arah pemasangan yang berubah merusak keterbandingan data.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — getaran pada Fondasi Lentur; tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas yang memuat getaran pada Fondasi Lentur: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada getaran pada Fondasi Lentur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Ke depan, hasilnya diteruskan ke "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran pada Fondasi Lentur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk getaran pada Fondasi Lentur</li>
-    <li>Pokok tanah sebagai Jalur Rambat Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), modul atau diametral pitch, modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — getaran pada Fondasi Lentur; tanah sebagai Jalur Rambat Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran pada Fondasi Lentur dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran pada Fondasi Lentur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran pada Fondasi Lentur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk getaran pada Fondasi Lentur</li>
-    <li>Pokok tanah sebagai Jalur Rambat Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: faktor beban aplikasi, koefisien gesek permukaan kontak, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — getaran pada Fondasi Lentur; tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas yang memuat getaran pada Fondasi Lentur: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada getaran pada Fondasi Lentur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran pada Fondasi Lentur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk getaran pada Fondasi Lentur</li>
-    <li>Pokok tanah sebagai Jalur Rambat Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, margin terhadap batas izin, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (getaran pada Fondasi Lentur; tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas diambil kasus yang memuat getaran pada Fondasi Lentur, lalu getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran pada Fondasi Lentur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara getaran pada Fondasi Lentur dan tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran pada Fondasi Lentur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk getaran pada Fondasi Lentur</li>
-    <li>Pokok tanah sebagai Jalur Rambat Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kurva faktor koreksi, daerah larangan ekstrapolasi, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (getaran pada Fondasi Lentur; tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran pada Fondasi Lentur dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran pada Fondasi Lentur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran pada Fondasi Lentur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk getaran pada Fondasi Lentur</li>
-    <li>Pokok tanah sebagai Jalur Rambat Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: tegangan luluh material, faktor keamanan beban tak pasti, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (getaran pada Fondasi Lentur; tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas yang memuat getaran pada Fondasi Lentur: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada getaran pada Fondasi Lentur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal getaran pada Fondasi Lentur dan Tanah sebagai Jalur Rambat Sekilas untuk dipakai pada bab berikutnya, "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>F. Frekuensi Putaran sebagai Acuan Identifikasi Rambatan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada konversi putaran mesin menjadi frekuensi untuk pencocokan komponen getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengaitkan kecepatan putar mesin dengan frekuensi pengukuran fondasi dan tanah.</p>
+<h4>Poin bahasan</h4><p>Putaran per menit; frekuensi putar; komponen spektrum; pencatatan kondisi operasi</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi putar f1x adalah siklus putaran per sekon. Kecepatan n dinyatakan dalam r/min dan f1x dalam Hz.</p>
+<h4>Rumus &amp; prosedur</h4><p>f1x = n/60. Langkah: catat putaran aktual; konversi ke Hz; cocokkan puncak terkait pada sinyal mesin dan tanah.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor berputar 1.480 r/min memiliki f1x = 1.480/60 = 24,67 Hz. Latihan: tentukan frekuensi putar untuk blower pada 2.960 r/min dan tandai komponen itu pada spektrum.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Konversi ini menjadi acuan pemilihan komponen pada pengukuran di subbab A hingga E.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan putaran nominal alih-alih putaran aktual dapat menggeser pencocokan frekuensi.</p>
+<p><strong>Sumber:</strong> ISO 20816-3 (2022); ISO 2041 (2018).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 20: Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin; Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin; Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin; Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pengulangan hitung bila margin tipis, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin diambil kasus yang memuat paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah, lalu paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Ke depan, hasilnya diteruskan ke "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Pada akhir subbab, pembaca sanggup membedakan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: satuan kepala kolom, nomor tabel dan edisi standar, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin diambil kasus yang memuat paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel, lalu paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: tegangan kerja terbesar, tegangan kerja terbesar, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin diambil kasus yang memuat paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman, lalu paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: pitting atau skor, keausan berlebih, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin yang memuat paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kode seri katalog, kapasitas beban dinamis, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin diambil kasus yang memuat paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan, lalu paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, toleransi selisih persen, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, jejak kesalahan pada angka lain, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin diambil kasus yang memuat paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin untuk dipakai pada bab berikutnya, "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara paparan Getaran Tubuh Manusia Sekilas sebagai Batas Bukan Diagnosis Mesin: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membedakan evaluasi paparan manusia dari pengukuran dan evaluasi getaran mesin menurut ISO 20816.</p>
+
+<details><summary><h3>A. Perbedaan Besaran Paparan dan Getaran Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perbedaan tujuan pengukuran tubuh manusia dan mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan penilaian paparan pekerja dari evaluasi kondisi getaran mesin.</p>
+<h4>Poin bahasan</h4><p>Paparan seluruh tubuh; respons manusia; getaran rumah mesin; tujuan dan lokasi ukur</p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan paparan dinyatakan a dalam m/s², sedangkan kecepatan getaran mesin dinyatakan v dalam mm/s RMS. Besaran tersebut tidak dapat dipertukarkan tanpa konteks pengukuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk gerak sinusoidal, v RMS = 2πfA/√2. Langkah: 1) tentukan objek ukur; 2) pilih besaran dan sensor sesuai tujuan; 3) catat lokasi serta kondisi operasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Meja mesin bergetar dengan A = 12 µm pada 25 Hz: v RMS = 2π(25)(12 × 10⁻⁶)/√2 = 0,00133 m/s = 1,33 mm/s. Latihan: tentukan besaran yang relevan untuk mengukur getaran lantai tempat operator berdiri.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi pengantar bagi subbab B tentang pembobotan frekuensi paparan manusia.</p>
+<h4>Kesalahan umum</h4><p>Menganggap satu nilai getaran mesin otomatis menjelaskan paparan atau risiko bagi pekerja.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2631-1 (1997); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>B. Pembobotan Frekuensi pada Paparan Seluruh Tubuh</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pembobotan frekuensi untuk evaluasi paparan, bukan diagnosis mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa evaluasi paparan manusia dapat memakai percepatan berbobot frekuensi.</p>
+<h4>Poin bahasan</h4><p>Sumbu ukur; pembobotan Wk atau Wd; percepatan berbobot; posisi duduk atau berdiri</p>
+<h4>Definisi &amp; notasi</h4><p>a_w adalah percepatan berbobot frekuensi dalam m/s². Pembobotan mengikuti metode yang sesuai dengan arah dan kondisi paparan menurut ISO 2631-1.</p>
+<h4>Rumus &amp; prosedur</h4><p>a_w = √[Σ(a_wi²)/n] untuk n sampel berbobot. Langkah: 1) pasang sensor pada antarmuka tubuh; 2) pilih sumbu dan pembobotan yang sesuai; 3) hitung nilai berbobot dari rekaman.</p>
+<h4>Contoh &amp; latihan</h4><p>Nilai berbobot pada kursi operator traktor pada 4 Hz untuk tiga interval ialah 0,30; 0,40; 0,50 m/s². RMS gabungan = √[(0,30² + 0,40² + 0,50²)/3] = 0,408 m/s². Latihan: catat sumbu dan posisi sensor untuk paparan pada lantai kabin.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Berhubungan dengan subbab A melalui pemilihan besaran berdasarkan tujuan ukur.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan kurva pembobotan paparan manusia untuk menyimpulkan tingkat keparahan getaran mesin.</p>
+<p><strong>Sumber:</strong> ISO 2631-1 (1997); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>C. RMS dan Durasi Paparan Pekerja</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada RMS dan waktu paparan sebagai parameter evaluasi manusia.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung percepatan RMS berbobot dan mengaitkannya dengan durasi paparan.</p>
+<h4>Poin bahasan</h4><p>RMS berbobot; interval paparan; sumbu dominan; pencatatan waktu</p>
+<h4>Definisi &amp; notasi</h4><p>a_w,rms adalah percepatan berbobot RMS dalam m/s² selama interval T. Durasi paparan harus dicatat terpisah dari nilai getaran mesin.</p>
+<h4>Rumus &amp; prosedur</h4><p>a_w,rms = √[(1/T)∫₀ᵀ a_w²(t)dt]. Langkah: 1) ukur pada antarmuka tubuh; 2) rekam selama interval representatif; 3) hitung RMS dan catat durasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Operator forklift mengalami a_w,rms = 0,36 m/s² selama 2 jam. Nilai RMS tetap 0,36 m/s²; durasi dicatat sebagai 2 jam, bukan dikalikan langsung menjadi nilai baru. Latihan: ulangi pencatatan untuk dua giliran dengan durasi berbeda.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan subbab B dengan menambahkan interval ukur dan durasi paparan.</p>
+<h4>Kesalahan umum</h4><p>Mencampur durasi paparan dengan waktu rekaman tanpa menjelaskan cara penggabungan interval.</p>
+<p><strong>Sumber:</strong> ISO 2631-1 (1997); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>D. Nilai Puncak, Faktor Puncak, dan Guncangan</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada guncangan sesaat yang dapat luput dari nilai RMS.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali keterbatasan RMS saat paparan berisi kejutan atau puncak singkat.</p>
+<h4>Poin bahasan</h4><p>Puncak percepatan; faktor puncak; kejutan lantai; rentang rekaman</p>
+<h4>Definisi &amp; notasi</h4><p>a_peak adalah percepatan puncak dalam m/s². Faktor puncak CF adalah rasio nilai puncak terhadap RMS pada rekaman yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>CF = |a_peak|/a_rms. Langkah: 1) rekam sinyal tanpa pemotongan; 2) hitung puncak dan RMS; 3) tinjau kejutan serta durasi rekaman.</p>
+<h4>Contoh &amp; latihan</h4><p>Platform dekat mesin stamping bergetar pada 18 Hz; a_peak = 3,0 m/s² dan a_rms = 0,75 m/s², sehingga CF = 4,0. Latihan: periksa rekaman untuk menemukan apakah puncak berasal dari satu kejutan atau berulang.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melengkapi subbab C dengan informasi puncak yang tidak diringkas oleh RMS saja.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan kondisi mesin hanya dari faktor puncak paparan pekerja.</p>
+<p><strong>Sumber:</strong> ISO 2631-1 (1997); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>E. Konversi Satuan dan Batas Interpretasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada konversi percepatan yang benar tanpa menyamakan kriteria manusia dan mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan satuan konsisten saat membandingkan catatan pengukuran dengan konteksnya.</p>
+<h4>Poin bahasan</h4><p>m/s² dan mm/s; frekuensi; amplitudo; konteks sensor</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sinyal sinusoidal, a_peak dinyatakan dalam m/s², f dalam Hz, dan A dalam m. Konversi matematis tidak mengubah kriteria evaluasi yang berlaku.</p>
+<h4>Rumus &amp; prosedur</h4><p>a_peak = (2πf)²A. Langkah: 1) ubah A ke meter; 2) pastikan f dalam Hz; 3) hitung dan beri label besaran serta lokasi ukur.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa bergetar dengan A = 8 µm pada 50 Hz: a_peak = (2π × 50)² × 8 × 10⁻⁶ = 0,790 m/s². Latihan: konversikan amplitudo 5 µm pada 30 Hz menjadi percepatan puncak.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menggunakan perbedaan besaran yang diperkenalkan pada subbab A.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan angka m/s² paparan dengan mm/s mesin seolah-olah batasnya identik.</p>
+<p><strong>Sumber:</strong> Rao (2018); ISO 20816-1 (2016); ISO 2631-1 (1997).</p>
+</details>
+
+<details><summary><h3>F. Lokasi Pengukuran pada Tubuh, Lantai, dan Rumah Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemilihan titik ukur agar data paparan dan kondisi mesin tidak tertukar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memisahkan lokasi pengukuran untuk paparan operator dari titik ukur pada mesin.</p>
+<h4>Poin bahasan</h4><p>Antarmuka tubuh; bantalan sensor; bantalan mesin; arah sumbu</p>
+<h4>Definisi &amp; notasi</h4><p>Lokasi ukur adalah titik dan orientasi sensor yang ditetapkan untuk memperoleh besaran yang relevan. ISO 20816 menilai getaran mesin di lokasi pengukuran yang sesuai, bukan paparan tubuh operator.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = N/60, dengan N dalam r/min. Langkah: 1) ukur putaran; 2) tentukan titik dan sumbu sensor; 3) dokumentasikan apakah sensor berada pada mesin, lantai, atau antarmuka tubuh.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas industri berputar pada 1.470 r/min, sehingga frekuensi putar 1.470/60 = 24,5 Hz. Latihan: tandai titik ukur pada bantalan kipas dan kursi operator sebagai dua lokasi terpisah.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Mengaitkan prosedur pengukuran subbab A dengan evaluasi mesin pada ISO 20816-3.</p>
+<h4>Kesalahan umum</h4><p>Menganggap sensor di lantai sebagai pengganti pengukuran pada bantalan mesin atau antarmuka tubuh.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); ISO 2631-1 (1997).</p>
+</details>
+
+<details><summary><h3>G. Pelaporan Paparan Tanpa Diagnosis Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada laporan yang menjaga batas antara evaluasi manusia dan evaluasi mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun hasil paparan yang dapat ditafsirkan tanpa menyimpulkan kerusakan mesin.</p>
+<h4>Poin bahasan</h4><p>Besaran dan satuan; durasi; kondisi operasi; batas kesimpulan</p>
+<h4>Definisi &amp; notasi</h4><p>Laporan paparan menyatakan a_w,rms dalam m/s², sumbu, lokasi, dan durasi. Diagnosis mesin memerlukan pengukuran dan kriteria mesin yang sesuai, termasuk ruang lingkup ISO 20816.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lp = 20 log₁₀(a/a₀) dB, dengan a dan a₀ dalam satuan sama. Langkah: 1) tetapkan acuan a₀; 2) hitung rasio hanya untuk besaran sejenis; 3) laporkan konteks dan batas interpretasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk paparan 0,20 m/s² relatif terhadap acuan 0,10 m/s², Lp = 20 log₁₀(2) = 6,02 dB. Latihan: buat catatan hasil untuk pengukuran kursi operator tanpa menyatakan mesin rusak atau normal.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Merangkum pembedaan besaran, lokasi, dan konteks dari subbab A sampai F.</p>
+<h4>Kesalahan umum</h4><p>Mengubah nilai paparan menjadi vonis kondisi mesin tanpa pengukuran mesin yang relevan.</p>
+<p><strong>Sumber:</strong> ISO 2631-1 (1997); ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 21: Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat; Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat; Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat; Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat</li>
-    <li>Pokok percepatan untuk Cepat pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, retak permukaan, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat; percepatan untuk Cepat: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Ke depan, hasilnya diteruskan ke "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Pada akhir subbab, pembaca sanggup membedakan memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dari percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat</li>
-    <li>Pokok percepatan untuk Cepat pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: kapasitas beban dinamis, syarat pelumasan awal, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat; percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat diambil kasus yang memuat memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, lalu memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dan percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Pada akhir subbab, pembaca sanggup membedakan memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dari percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat</li>
-    <li>Pokok percepatan untuk Cepat pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pembanding dua kriteria, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat; percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat yang memuat memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Pada akhir subbab, pembaca sanggup membedakan memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dari percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat</li>
-    <li>Pokok percepatan untuk Cepat pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: tanda tegangan terbalik, satuan tertukar, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat; percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat diambil kasus yang memuat memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, lalu memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dan percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat</li>
-    <li>Pokok percepatan untuk Cepat pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: kemudahan pasang dan ganti, biaya dan ketersediaan, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat; percepatan untuk Cepat: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat untuk dipakai pada bab berikutnya, "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat: Keputusan Desain Akhir dan Alasan Teknisnya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memilih Besaran Ukur menurut Frekuensi: Perpindahan untuk Lambat, Percepatan untuk Cepat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini menjelaskan pemilihan perpindahan, kecepatan, atau percepatan getaran sesuai frekuensi, sensor, dan tujuan evaluasi.</p>
+<details><summary><h3>A. Perpindahan pada Getaran Lambat Poros dan Struktur</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada perpindahan untuk menilai gerak lambat beramplitudo besar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan kapan perpindahan menjadi besaran yang mudah ditafsirkan pada frekuensi rendah.</p>
+<h4>Poin bahasan</h4><p>Gerak poros lambat; amplitudo puncak dan puncak-ke-puncak; probe tanpa kontak; batas rentang sensor</p>
+<h4>Definisi &amp; notasi</h4><p>Perpindahan x menyatakan perubahan posisi terhadap acuan, dalam meter (m), lazim dilaporkan sebagai mikrometer (µm). Nilai puncak tidak sama dengan RMS.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk gerak sinus, v_p = 2πfx_p. Langkah: ukur frekuensi; catat amplitudo dan jenis nilainya; pastikan sensor mencakup frekuensi serta celah ukur.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros 8 Hz dengan x_p = 120 µm menghasilkan v_p = 2π × 8 × 120 × 10⁻⁶ = 0,00603 m/s. Latihan: ukur perpindahan puncak poros lambat dan laporkan frekuensi serta satuannya.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab B membandingkan perpindahan dengan kecepatan pada rentang frekuensi lebih tinggi.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan perpindahan puncak dengan perpindahan puncak-ke-puncak dapat menggandakan hasil.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 2041 (2018).</p>
+</details>
+<details><summary><h3>B. Kecepatan Getaran sebagai Besaran Praktis Mesin Industri</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada kecepatan RMS untuk menilai getaran mesin dalam rentang operasi yang relevan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami kegunaan kecepatan sebagai besaran evaluasi getaran mesin.</p>
+<h4>Poin bahasan</h4><p>Kecepatan RMS; rentang frekuensi; pengukuran rumah bantalan; kesesuaian kelas mesin</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan v adalah laju perubahan perpindahan dan dinyatakan dalam m/s atau mm/s. RMS merangkum tingkat efektif sinyal selama interval ukur.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinus, v_RMS = 2πf x_RMS. Langkah: tetapkan titik ukur; rekam sinyal pada kondisi operasi stabil; bandingkan besaran dengan kriteria yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa 1.500 rpm bergetar pada 25 Hz dengan x_RMS = 18 µm; v_RMS = 2π × 25 × 18 × 10⁻⁶ = 0,00283 m/s = 2,83 mm/s. Latihan: ukur v_RMS pada rumah bantalan dan catat putaran mesin.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Bab 21A memberi konteks perpindahan, sedangkan subbab C membahas respons frekuensi tinggi.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan nilai RMS dengan batas yang didefinisikan sebagai nilai puncak menghasilkan penilaian keliru.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
+</details>
+<details><summary><h3>C. Percepatan pada Getaran Cepat Komponen dan Rumah Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada percepatan untuk menangkap komponen getaran berfrekuensi tinggi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan alasan percepatan berguna saat frekuensi getaran meningkat.</p>
+<h4>Poin bahasan</h4><p>Respons frekuensi tinggi; akselerometer; pemasangan sensor; rentang dinamis</p>
+<h4>Definisi &amp; notasi</h4><p>Percepatan a adalah laju perubahan kecepatan, dengan satuan SI m/s². Untuk getaran sinus, amplitudonya meningkat sebanding kuadrat frekuensi pada perpindahan yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>a_p = (2πf)²x_p. Langkah: pasang akselerometer kaku; pilih rentang frekuensi dan amplitudo yang memadai; periksa satuan serta kondisi sinyal.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor bergetar pada 800 Hz dengan x_p = 2 µm; a_p = (2π × 800)² × 2 × 10⁻⁶ = 50,5 m/s². Latihan: rekam percepatan rumah kompresor pada titik dan arah yang ditetapkan.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab D membahas pengaruh pita frekuensi dan integrasi terhadap besaran hasil.</p>
+<h4>Kesalahan umum</h4><p>Sensor dengan pemasangan longgar dapat mengubah respons terukur, terutama pada frekuensi tinggi.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); Rao (2018).</p>
+</details>
+<details><summary><h3>D. Pita Frekuensi, Integrasi Sinyal, dan Pemilihan Sensor</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada konsistensi pengukuran saat besaran diubah melalui pemrosesan sinyal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih pita ukur dan sensor agar besaran hasil tidak menyesatkan.</p>
+<h4>Poin bahasan</h4><p>Pita frekuensi; integrasi percepatan; derau frekuensi rendah; kalibrasi dan pemasangan</p>
+<h4>Definisi &amp; notasi</h4><p>Integrasi percepatan menghasilkan kecepatan, tetapi offset dan derau dapat terakumulasi. Frekuensi f dinyatakan dalam hertz (Hz), sedangkan percepatan dalam m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinus, v_p = a_p/(2πf). Langkah: tentukan pita analisis; periksa respons sensor dan pemasangan; integrasikan hanya setelah koreksi serta pemeriksaan sinyal.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas 3.600 rpm memiliki komponen 60 Hz dengan a_p = 0,90 m/s²; v_p = 0,90/(2π × 60) = 0,00239 m/s = 2,39 mm/s. Latihan: bandingkan hasil langsung sensor kecepatan dengan hasil integrasi pada pita yang sama.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Subbab C menjelaskan percepatan, sementara subbab E menyatukan pertimbangan pemilihan besaran.</p>
+<h4>Kesalahan umum</h4><p>Mengintegrasikan sinyal tanpa memeriksa offset dapat menghasilkan kecepatan semu.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 13373-1 (2002).</p>
+</details>
+<details><summary><h3>E. Aturan Pemilihan Besaran untuk Evaluasi Menurut ISO 20816</h3></summary>
+<p><strong>Catatan:</strong> Fokus pada pemilihan besaran berdasarkan mesin, frekuensi, lokasi, dan tujuan ukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun keputusan ukur yang konsisten tanpa menganggap satu besaran cocok untuk semua kasus.</p>
+<h4>Poin bahasan</h4><p>Putaran dan frekuensi; besaran evaluasi; kondisi operasi; ruang lingkup bagian standar</p>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan sudut putaran n dapat dinyatakan dalam r/min, sedangkan frekuensi f dalam Hz. Hubungannya untuk satu putaran per siklus adalah f = n/60.</p>
+<h4>Rumus &amp; prosedur</h4><p>f = n/60. Langkah: identifikasi jenis dan daya mesin; tetapkan lokasi, arah, serta kondisi operasi ukur; pilih besaran dan kriteria sesuai bagian ISO yang berlaku.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 2.900 r/min memiliki frekuensi putar 2.900/60 = 48,3 Hz. Latihan: untuk mesin 18,5 kW, catat putaran dan tentukan bagian ISO 20816 yang relevan sebelum menetapkan evaluasi.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Bab ini melengkapi pengukuran getaran mekanik dan mengarahkan pembaca ke ISO 20816-1 serta ISO 20816-3.</p>
+<h4>Kesalahan umum</h4><p>Menganggap frekuensi putar sama dengan seluruh frekuensi komponen getaran mengabaikan harmonik dan sumber lain.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022); ISO 2041 (2018).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 22: Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan; Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan; Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan; Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fondasi getaran mekanik dan besaran ISO 20816 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, jejak kesalahan pada angka lain, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan diambil kasus yang memuat peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Ke depan, hasilnya diteruskan ke "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, rekaman alasan teknis, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan yang memuat peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), gaya tangensial (N), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan diambil kasus yang memuat peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, lalu peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Pada akhir subbab, pembaca sanggup membedakan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: faktor beban aplikasi, beban kerja terukur, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan yang memuat peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pengulangan hitung bila margin tipis, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Pada akhir subbab, pembaca sanggup membedakan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, kolom putaran atau ukuran, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan diambil kasus yang memuat peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel, lalu peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis sistem (milik Buku 26 (Konstruksi dan Perancangan Mekanikal) dan seterusnya) dan tidak membahas penyusunan program pemeliharaan berbasis kondisi (milik rumpun Perawatan Prediktif dan Condition Monitoring di cabang Rekayasa Terapan dan Keandalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Getaran Mekanik. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan peta Rujukan Rumpun Getaran: dari SDOF sampai Diagnosis Lapangan dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini memetakan besaran, pengukuran, standar, dan penalaran diagnosis getaran mesin.</p>
+
+<details><summary><h3>A. Besaran Harmonik untuk Membaca Getaran Mesin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan simpangan, kecepatan, dan percepatan getaran harmonik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali hubungan besaran getaran tanpa menganalisis model dinamik.</p>
+<h4>Poin bahasan</h4><p>Simpangan puncak; kecepatan dan percepatan; frekuensi; satuan SI</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk gerak sinusoidal, X ialah simpangan puncak dalam m dan f frekuensi dalam Hz. Kecepatan puncak v = 2πfX, dalam m/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>v = 2πfX. Langkah: ukur X; catat f; hitung v dan ubah ke mm/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kipas 25 Hz dengan X = 40 µm, v = 2π(25)(40 × 10⁻⁶) = 0,00628 m/s = 6,28 mm/s. Latihan: hitung v untuk X = 30 µm pada 20 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menjadi landasan bagi subbab B tentang nilai RMS.</p>
+<h4>Kesalahan umum</h4><p>Mencampur simpangan puncak dengan nilai RMS tanpa menyatakan konvensinya.</p>
+<p><strong>Sumber:</strong> Rao (2018), Mechanical Vibrations, 6th ed. in SI Units, Pearson; ISO 2041 (2018).</p>
 </details>
+
+<details><summary><h3>B. Nilai RMS Kecepatan dan Pembacaan Getaran Selubung Mesin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan nilai RMS sebagai ukuran efektif sinyal getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung RMS dan mencatatnya secara konsisten untuk pengukuran mesin.</p>
+<h4>Poin bahasan</h4><p>RMS sinyal; nilai puncak; satuan kecepatan; kestabilan pembacaan</p>
+<h4>Definisi &amp; notasi</h4><p>RMS adalah akar rerata kuadrat sinyal selama selang ukur. Untuk sinus, vRMS = vpuncak/√2; satuannya m/s atau mm/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>vRMS = vpuncak/√2. Langkah: pilih titik ukur; ambil sinyal stabil; catat RMS beserta rentang frekuensi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pompa dengan kecepatan sinusoidal puncak 3,0 mm/s memiliki vRMS = 3,0/√2 = 2,12 mm/s. Latihan: hitung RMS bila puncaknya 4,8 mm/s.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Melengkapi subbab A dan menyiapkan pembacaan frekuensi pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan nilai RMS dengan nilai puncak seolah-olah keduanya setara.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+
+<details><summary><h3>C. Putaran Poros, Frekuensi Dasar, dan Orde Getaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memetakan putaran mesin ke frekuensi dan orde getaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung frekuensi putaran dan mengenali komponen harmoniknya.</p>
+<h4>Poin bahasan</h4><p>rpm dan Hz; frekuensi 1×; harmonik; pencatatan kecepatan poros</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi putaran f₁ = N/60, dengan N dalam r/min dan f₁ dalam Hz. Orde k berada pada frekuensi kf₁.</p>
+<h4>Rumus &amp; prosedur</h4><p>f₁ = N/60. Langkah: ukur putaran; bagi dengan 60; tandai puncak pada 1× dan harmonik.</p>
+<h4>Contoh &amp; latihan</h4><p>Motor 1.480 r/min memiliki f₁ = 1.480/60 = 24,67 Hz; komponen 2× berada pada 49,33 Hz. Latihan: tentukan 1× dan 3× untuk poros 960 r/min.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menopang pengukuran sesuai ISO 20816 pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menganggap setiap puncak spektrum sebagai frekuensi putaran tanpa memeriksa rpm aktual.</p>
+<p><strong>Sumber:</strong> ISO 2041 (2018); ISO 20816-1 (2016).</p>
+</details>
+
+<details><summary><h3>D. Titik Ukur dan Besaran Evaluasi Menurut ISO 20816</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum prinsip pengukuran getaran mesin industri yang dapat diulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan pengukuran yang sesuai konteks mesin dan dapat dibandingkan.</p>
+<h4>Poin bahasan</h4><p>Rumah bantalan; arah radial dan aksial; kondisi operasi; besaran ukur</p>
+<h4>Definisi &amp; notasi</h4><p>Getaran rumah mesin dapat dinilai melalui kecepatan, simpangan, atau percepatan sesuai konteks dan pedoman yang berlaku. Percepatan dinyatakan dalam m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinus, X = a/(2πf)². Langkah: pilih titik dan arah; rekam kondisi operasi; catat besaran, satuan, dan rentang ukur.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada blower, a = 12 m/s² dan f = 80 Hz memberi X = 12/[2π(80)]² = 4,75 × 10⁻⁵ m = 47,5 µm. Latihan: hitung X untuk 8 m/s² pada 50 Hz.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Merujuk prinsip umum ISO 20816-1 dan ruang lingkup mesin ISO 20816-3.</p>
+<h4>Kesalahan umum</h4><p>Mengubah titik atau arah sensor sehingga hasil tidak sebanding dengan pengukuran terdahulu.</p>
+<p><strong>Sumber:</strong> ISO 20816-1 (2016); ISO 20816-3 (2022).</p>
+</details>
+
+<details><summary><h3>E. Getaran Seluruh Tubuh dan Pembobotan Frekuensi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan evaluasi paparan manusia dari evaluasi getaran mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami pemakaian percepatan berbobot untuk paparan getaran seluruh tubuh.</p>
+<h4>Poin bahasan</h4><p>Percepatan berbobot; sumbu pengukuran; paparan manusia; batas interpretasi</p>
+<h4>Definisi &amp; notasi</h4><p>aᵥ ialah percepatan RMS berbobot frekuensi, dalam m/s². ISO 2631-1 membahas paparan manusia, bukan penilaian kondisi mesin menurut ISO 20816.</p>
+<h4>Rumus &amp; prosedur</h4><p>aᵥ = √[Σ(wᵢaᵢ)²], untuk komponen ortogonal sesuai metode yang dipilih. Langkah: pasang sensor pada antarmuka tubuh; pilih pembobotan dan sumbu; rekam durasi paparan.</p>
+<h4>Contoh &amp; latihan</h4><p>Operator kendaraan industri mengalami aᵥ = 0,45 m/s² pada satu sumbu selama pengukuran. Nilai yang dilaporkan ialah 0,45 m/s² berbobot; durasi paparan dicatat terpisah. Latihan: tentukan lokasi sensor dan sumbu untuk pengukuran kursi operator.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menegaskan perbedaan tujuan ukur dengan subbab D tentang mesin.</p>
+<h4>Kesalahan umum</h4><p>Menerapkan hasil paparan manusia sebagai batas evaluasi getaran mesin.</p>
+<p><strong>Sumber:</strong> ISO 2631-1 (1997); ISO 2041 (2018).</p>
+</details>
+
+<details><summary><h3>F. Diagnosis Lapangan dari Spektrum dan Pemeriksaan Ulang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun langkah diagnosis awal tanpa memastikan kerusakan dari satu indikator.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan gejala getaran dengan pemeriksaan lapangan yang terarah.</p>
+<h4>Poin bahasan</h4><p>Spektrum; komponen sinkron putaran; kondisi pemasangan; verifikasi pengukuran</p>
+<h4>Definisi &amp; notasi</h4><p>Spektrum menunjukkan amplitudo terhadap frekuensi. Komponen 1× berada pada satu kali frekuensi putaran, tetapi tidak dengan sendirinya membuktikan penyebab tertentu.</p>
+<h4>Rumus &amp; prosedur</h4><p>f₁ = N/60. Langkah: ukur rpm; tandai puncak spektrum; periksa ulang sensor, dudukan, dan kondisi operasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Kompresor berputar 1.800 r/min memiliki f₁ = 30 Hz; puncak 0,8 mm/s pada 30 Hz bertepatan dengan 1×. Latihan: ulangi pengukuran setelah memeriksa kekencangan dudukan sensor dan catat apakah puncak berubah.</p>
+<h4>Batas Cakupan</h4><p>TIDAK menyalin tabel zona A/B/C/D milik Buku 33, TIDAK membahas analisis SDOF/MDOF milik Buku 26+, dan TIDAK membahas program pemeliharaan prediktif.</p>
+<h4>Keterkaitan</h4><p>Menggabungkan besaran subbab A, RMS subbab B, dan orde subbab C dengan panduan pemantauan getaran.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan kerusakan hanya dari satu puncak tanpa verifikasi operasi dan pengukuran.</p>
+<p><strong>Sumber:</strong> ISO 13373-1 (2002); ISO 20816-1 (2016).</p>
+</details>
+</details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+<li>ISO 2041. (2018). <em>Mechanical vibration, shock and condition monitoring - Vocabulary</em>. International Organization for Standardization.</li>
+<li>ISO 2631-1. (1997). <em>Mechanical vibration and shock - Evaluation of human exposure to whole-body vibration - Part 1: General requirements</em>. International Organization for Standardization.</li>
+<li>ISO 13373-1. (2002). <em>Condition monitoring and diagnostics of machines - Vibration condition monitoring - Part 1: General procedures</em>. International Organization for Standardization.</li>
+<li>ISO 20816-1. (2016). <em>Mechanical vibration - Measurement and evaluation of machine vibration - Part 1: General guidelines</em>. International Organization for Standardization.</li>
+<li>ISO 20816-3. (2022). <em>Mechanical vibration - Measurement and evaluation of machine vibration - Part 3: Industrial machinery with a power rating above 15 kW and operating speeds between 120 r/min and 30 000 r/min</em>. International Organization for Standardization.</li>
+<li>Rao, S. S. (2018). <em>Mechanical Vibrations</em> (6th ed. in SI Units). Pearson Education.</li>
+</ul>
