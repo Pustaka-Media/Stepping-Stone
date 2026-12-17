@@ -27,7 +27,7 @@
 <h4>Poin bahasan</h4>
 <p>Struktur vektor padat (dense array) panjang n+1; struktur pasangan jarang (sparse list) berisi hanya suku tak-nol; biaya penjumlahan dan perkalian pada masing-masing representasi; titik impas kepadatan.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk polinomial f(x) = sum_{i=0}^n a_i x^i di R[x], representasi padat menyimpan tupel lengkap (a_0, a_1, ..., a_n) dengan ukuran O(n), sedangkan representasi jarang menyimpan himpunan terurut {(e_j, c_j) | c_j != 0} dengan ukuran O(t) di mana t adalah banyaknya suku tak-nol.</p>
+<p>Untuk polinomial f(x) = sum_{i=0}^n a_i x^i di R[x], representasi padat menyimpan tupel lengkap (a_0, a_1,..., a_n) dengan ukuran O(n), sedangkan representasi jarang menyimpan himpunan terurut {(e_j, c_j) | c_j != 0} dengan ukuran O(t) di mana t adalah banyaknya suku tak-nol.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Penjumlahan padat memerlukan O(max(deg f, deg g)) operasi, sedangkan penjumlahan jarang memakai penggabungan dua daftar terurut (merge) dalam O(t_f + t_g). Untuk perkalian, representasi jarang membutuhkan O(t_f * t_g) langkah pengurutan dan penggabungan suku sejenis.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -105,7 +105,7 @@
 <h4>Poin bahasan</h4>
 <p>Definisi konten cont(f) sebagai FPB dari seluruh koefisien f; polinomial primitif (cont(f) = 1); bagian primitif pp(f) = f / cont(f); Lema Gauss tentang hasil kali dua polinomial primitif.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan D suatu UFD (seperti Z) dan f(x) = sum_{i=0}^n a_i x^i in D[x] tak-nol. Konten f adalah cont(f) = gcd(a_0, a_1, ..., a_n) (unik hingga faktor unit, dipilih positif di Z). Bagian primitifnya adalah pp(f) = f / cont(f).</p>
+<p>Misalkan D suatu UFD (seperti Z) dan f(x) = sum_{i=0}^n a_i x^i in D[x] tak-nol. Konten f adalah cont(f) = gcd(a_0, a_1,..., a_n) (unik hingga faktor unit, dipilih positif di Z). Bagian primitifnya adalah pp(f) = f / cont(f).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Lema Gauss menyatakan bahwa jika f, g in D[x] keduanya primitif, maka hasil kalinya f * g juga primitif. Secara umum berlaku cont(f * g) = cont(f) * cont(g) dan pp(f * g) = pp(f) * pp(g) hingga faktor unit.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -168,9 +168,9 @@
 <h4>Poin bahasan</h4>
 <p>Bentuk bersarang Horner; pengurangan jumlah perkalian menjadi tepat n; keterkaitan evaluasi f(alpha) dengan sisa pembagian f(x) mod (x - alpha); pohon subhasil kali (subproduct tree) untuk multipoint evaluation.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk f(x) = sum_{i=0}^n a_i x^i, skema Horner menuliskannya sebagai f(x) = a_0 + x(a_1 + x(a_2 + ... + x*a_n)...). Evaluasi pada x = c memakai rekurensi b_n = a_n, b_i = a_i + c * b_{i+1} untuk i = n-1 turun ke 0, dengan hasil f(c) = b_0.</p>
+<p>Untuk f(x) = sum_{i=0}^n a_i x^i, skema Horner menuliskannya sebagai f(x) = a_0 + x(a_1 + x(a_2 +... + x*a_n)...). Evaluasi pada x = c memakai rekurensi b_n = a_n, b_i = a_i + c * b_{i+1} untuk i = n-1 turun ke 0, dengan hasil f(c) = b_0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Metode Horner menggunakan tepat n perkalian dan n penjumlahan. Untuk mengevaluasi f berderajat n-1 di n titik berbeda u_0, ..., u_{n-1}, pohon biner pembagi M_{i,j} = prod_{k=i}^{j-1} (x - u_k) membagi masalah dengan modulo berulang sehingga kompleksitas turun dari O(n^2) ke O(M(n) log n) bila memakai perkalian cepat M(n).</p>
+<p>Metode Horner menggunakan tepat n perkalian dan n penjumlahan. Untuk mengevaluasi f berderajat n-1 di n titik berbeda u_0,..., u_{n-1}, pohon biner pembagi M_{i,j} = prod_{k=i}^{j-1} (x - u_k) membagi masalah dengan modulo berulang sehingga kompleksitas turun dari O(n^2) ke O(M(n) log n) bila memakai perkalian cepat M(n).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: evaluasi f(x) = 2x^3 - 6x^2 + 2x - 1 pada x = 3 dengan Horner. b_3 = 2; b_2 = -6 + 3(2) = 0; b_1 = 2 + 3(0) = 2; b_0 = -1 + 3(2) = 5. Selain f(3) = 5, nilai b_3, b_2, b_1 memberi hasil bagi q(x) = 2x^2 + 0x + 2 saat f(x) dibagi (x - 3). Latihan: hitung f(2) untuk f(x) = 3x^3 - x^2 + 4x - 5 dengan Horner. Kunci: b_3=3, b_2=5, b_1=14, f(2)=23.</p>
 <h4>Batas Cakupan</h4>
@@ -271,7 +271,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Barisan sisa polinomial didefinisikan secara rekursif: r_0 = f, r_1 = g, dan selama r_i != 0, r_{i+1} = r_{i-1} rem r_i. Jika r_{k+1} = 0, maka r_k adalah pembagi persekutuan terbesar sebelum normalisasi monik.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Bukti kebenaran: dari r_{i-1} = q_i * r_i + r_{i+1}, setiap pembagi persekutuan r_{i-1} dan r_i juga membagi r_{i+1}; sebaliknya setiap pembagi persekutuan r_i dan r_{i+1} membagi r_{i-1}. Terminasi pasti tercapai karena deg(r_1) &gt; deg(r_2) &gt; ... &gt;= 0 merupakan barisan bilangan bulat non-negatif menurun tegas.</p>
+<p>Bukti kebenaran: dari r_{i-1} = q_i * r_i + r_{i+1}, setiap pembagi persekutuan r_{i-1} dan r_i juga membagi r_{i+1}; sebaliknya setiap pembagi persekutuan r_i dan r_{i+1} membagi r_{i-1}. Terminasi pasti tercapai karena deg(r_1) &gt; deg(r_2) &gt;... &gt;= 0 merupakan barisan bilangan bulat non-negatif menurun tegas.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh di F_2[x]: f(x) = x^4 + x^3 + 1 dan g(x) = x^3 + x + 1. Pembagian 1: x^4+x^3+1 = (x+1)(x^3+x+1) + x^2. Pembagian 2: x^3+x+1 = x(x^2) + (x+1). Pembagian 3: x^2 = (x+1)(x+1) + 1. Pembagian 4: x+1 = (x+1)(1) + 0. Sisa tak-nol terakhir adalah 1, sehingga f dan g koprima. Latihan: hitung gcd(x^3 - 1, x^2 - 1) di Q[x]. Kunci: r_2 = x - 1, r_3 = 0, jadi gcd = x - 1.</p>
 <h4>Batas Cakupan</h4>
@@ -389,7 +389,7 @@
 <h4>Poin bahasan</h4>
 <p>Struktur blok koefisien f (n baris) dan g (m baris) pada matriks Sylvester Syl(f, g); definisi res(f, g) = det(Syl(f, g)); simetri res(f, g) = (-1)^(m*n) res(g, f).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk f(x) = sum_{i=0}^m a_i x^i (deg f = m &gt;= 1) dan g(x) = sum_{j=0}^n b_j x^j (deg g = n &gt;= 1) di R[x], matriks Sylvester Syl(f, g) berukuran (m+n) x (m+n) terdiri atas n baris pertama berisi koefisien f yang digeser (a_m, a_{m-1}, ..., a_0, 0, ...) dan m baris berikutnya berisi koefisien g yang digeser (b_n, ..., b_0, 0, ...). Resultan didefinisikan sebagai res(f, g) = det(Syl(f, g)).</p>
+<p>Untuk f(x) = sum_{i=0}^m a_i x^i (deg f = m &gt;= 1) dan g(x) = sum_{j=0}^n b_j x^j (deg g = n &gt;= 1) di R[x], matriks Sylvester Syl(f, g) berukuran (m+n) x (m+n) terdiri atas n baris pertama berisi koefisien f yang digeser (a_m, a_{m-1},..., a_0, 0,...) dan m baris berikutnya berisi koefisien g yang digeser (b_n,..., b_0, 0,...). Resultan didefinisikan sebagai res(f, g) = det(Syl(f, g)).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Kasus batas: jika m = 0 atau n = 0 (salah satu konstanta tak-nol), res(a_0, g) = a_0^n dan res(f, b_0) = b_0^m; jika keduanya konstanta, res = 1; jika salah satunya 0, res = 0. Ekspresi resultan dalam akar-akarnya (di medan tutup aljabar): res(f, g) = a_m^n * b_n^m * prod_{i,j} (alpha_i - beta_j).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -429,7 +429,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Subresultan ke-j dari f dan g adalah polinomial yang koefisiennya berupa determinan submatriks tertentu dari Syl(f, g) setelah menghapus j baris dan kolom terakhir secara sistematis. PRS subresultan menghasilkan barisan r_i yang berasosiasi persis dengan polinomial subresultan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pada algoritma PRS subresultan (dengan delta_i = deg(r_{i-1}) - deg(r_i) &gt;= 0, g_i = lc(r_i)): inisialisasi beta_1 = (-1)^(delta_0 + 1), psi_1 = -1. Di setiap langkah: r_{i+1} = prem(r_{i-1}, r_i) / beta_i, lalu perbarui psi_{i+1} = (-g_i)^(delta_{i-1}) * psi_i^(1 - delta_{i-1}) dan beta_{i+1} = -g_i * psi_{i+1}^(delta_i). Pembagian oleh beta_i dijamin habis tanpa sisa di domain integral R.</p>
+<p>Pada algoritma PRS subresultan (dengan delta_i = deg(r_{i-1}) - deg(r_i) &gt;= 0, g_i = lc(r_i)): inisialisasi beta_1 = (-1)^(delta_0 + 1), psi_1 = -1. Di setiap langkah: r_{i+1} = prem(r_{i-1}, r_i) / beta_i, lalu perbarui psi_{i+1} = (-g_i)^(delta_i) * psi_i^(1 - delta_i) dan beta_{i+1} = -g_i * psi_{i+1}^(delta_{i+1}) (dengan delta_{i+1} = deg(r_i) - deg(r_{i+1})). Pembagian oleh beta_i dijamin habis tanpa sisa di domain integral R.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: bila deg(r_{i-1}) - deg(r_i) = 1 di setiap langkah (kasus normal), delta_i = 1, maka psi_{i+1} = -lc(r_i) dan beta_{i+1} = lc(r_i)^2, persis membagi habis faktor ekstra dari langkah sebelumnya tanpa perlu menghitung GCD integer apapun. Latihan: bandingkan hasil akhir PRS subresultan pada dua polinomial koprima f, g di Z[x] dengan res(f, g). Kunci: sisa konstan terakhir pada PRS subresultan tepat sama dengan res(f, g) hingga faktor tanda.</p>
 <h4>Batas Cakupan</h4>
@@ -467,7 +467,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Teorema batas Landau-Mignotte menyatakan bahwa jika d(x) | f(x) di Z[x] dengan deg(d) &lt;= k dan ||f||_2 adalah norm Euclidean vektor koefisien f, maka setiap koefisien d dibatasi mutlaknya oleh ||d||_inf &lt;= 2^k * ||f||_2.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur GCD modular penuh: (1) ekstrak konten c = gcd(cont(f), cont(g)) dan buat f, g primitif; (2) hitung batas koefisien B = 2 * gcd(lc(f), lc(g)) * LandauMignotteBound(f, g); (3) kumpulkan prima baik p_1, p_2, ... hingga hasil kali M = prod p_i lebih besar dari 2*B; (4) gabungkan koefisien d_i mod p_i (dinormalisasi agar lc ≡ gcd(lc(f), lc(g)) mod p_i) dengan CRT ke rentang simetris (-M/2, M/2]; (5) ambil bagian primitif kandidat d dan uji apakah d | f dan d | g di Z[x].</p>
+<p>Prosedur GCD modular penuh: (1) ekstrak konten c = gcd(cont(f), cont(g)) dan buat f, g primitif; (2) hitung batas koefisien B = 2 * gcd(lc(f), lc(g)) * LandauMignotteBound(f, g); (3) kumpulkan prima baik p_1, p_2,... hingga hasil kali M = prod p_i lebih besar dari 2*B; (4) gabungkan koefisien d_i mod p_i (dinormalisasi agar lc ≡ gcd(lc(f), lc(g)) mod p_i) dengan CRT ke rentang simetris (-M/2, M/2]; (5) ambil bagian primitif kandidat d dan uji apakah d | f dan d | g di Z[x].</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh CRT simetris: misalkan koefisien konstan sebuah faktor d dijamin berada di [-6, 6] (sehingga butuh M lebih dari 12). Diketahui d_0 ≡ 2 (mod 3) dan d_0 ≡ 0 (mod 5). CRT memberi d_0 ≡ 5 (mod 15). Karena 5 berada di (-7.5, 7.5], nilai di Z adalah 5. Jika d_0 ≡ 11 (mod 15), representasi simetrisnya adalah 11 - 15 = -4. Latihan: rekonstruksi bilangan bulat x di [-15, 15] jika x ≡ 4 (mod 5) dan x ≡ 3 (mod 7). Kunci: x ≡ 24 (mod 35), rentang simetris (-17.5, 17.5] memberi 24 - 35 = -11.</p>
 <h4>Batas Cakupan</h4>
@@ -530,9 +530,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Dekomposisi bebas kuadrat dari polinomial monik f in F[x] (char F = 0) adalah hasil kali f = prod_{i=1}^k a_i^i sedemikian sehingga setiap a_i bebas kuadrat, gcd(a_i, a_j) = 1 untuk i != j, dan a_k != 1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Algoritma Yun: (1) g = gcd(f, f'); jika g = 1 kembalikan [f]. (2) w = f / g, y = f' / g, z = y - w', i = 1. (3) Selama w != 1: a_i = gcd(w, z); w = w / a_i; y = z / a_i; z = y - w'; i = i + 1. (4) Kembalikan [a_1, a_2, ..., a_k]. Pada setiap iterasi, pembagian oleh a_i langsung mengeliminasi faktor berderajat tinggi secara berurutan.</p>
+<p>Algoritma Yun: (1) g = gcd(f, f'); jika g = 1 kembalikan [f]. (2) w = f / g, y = f' / g, z = y - w', i = 1. (3) Selama w != 1: a_i = gcd(w, z); w = w / a_i; y = z / a_i; z = y - w'; i = i + 1. (4) Kembalikan [a_1, a_2,..., a_k]. Pada setiap iterasi, pembagian oleh a_i langsung mengeliminasi faktor berderajat tinggi secara berurutan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh di Q[x]: f(x) = (x - 1)(x + 2)^2 = x^3 + 3x^2 - 4. f' = 3x^2 + 6x = 3x(x + 2). Ambil g = (x + 2) (atau dengan konstanta 3: jika g monik x + 2, pakai y = f' / (lc(f)*g) = x jika f monik? Tepatnya untuk f monik berderajat n, f'/g mempertahankan faktor n: cek w = (x-1)(x+2) = x^2+x-2, y = 3x, w' = 2x+1, z = y - w' = x - 1). Iterasi i=1: a_1 = gcd(w, z) = gcd(x^2+x-2, x-1) = x - 1. Perbarui w = x + 2, y = 1, w' = 1, z = 0. Iterasi i=2: a_2 = gcd(x + 2, 0) = x + 2, w = 1, berhenti! Hasil: a_1 = x - 1, a_2 = x + 2, cocok f = a_1^1 * a_2^2. Latihan: jalankan algoritma Yun untuk f = (x+1)^2 (x-2)^3. Kunci: a_1 = 1, a_2 = x+1, a_3 = x-2.</p>
+<p>Contoh di Q[x]: f(x) = (x - 1)(x + 2)^2 = x^3 + 3x^2 - 4. f' = 3x^2 + 6x = 3x(x + 2). Ambil g = (x + 2). Iterasi i=1: a_1 = gcd(w, z) = gcd(x^2+x-2, x-1) = x - 1. Perbarui w = x + 2, y = 1, w' = 1, z = 0. Iterasi i=2: a_2 = gcd(x + 2, 0) = x + 2, w = 1, berhenti! Hasil: a_1 = x - 1, a_2 = x + 2, cocok f = a_1^1 * a_2^2. Latihan: jalankan algoritma Yun untuk f = (x+1)^2 (x-2)^3. Kunci: a_1 = 1, a_2 = x+1, a_3 = x-2.</p>
 <h4>Batas Cakupan</h4>
 <p>Algoritma Yun mengasumsikan karakteristik 0 (atau minimal char(F) lebih besar dari deg(f)); di karakteristik prima p kecil, suku p * a_p lenyap dalam turunan sehingga memerlukan modifikasi Musser.</p>
 <h4>Keterkaitan</h4>
@@ -646,7 +646,7 @@
 <h4>Tujuan</h4>
 <p>Menjalankan algoritma DDF pada polinomial bebas kuadrat di F_q[x] dan memperoleh hasil kali faktor-faktor untuk tiap derajat d.</p>
 <h4>Poin bahasan</h4>
-<p>Urutan iterasi d = 1, 2, ... hingga deg(h) &lt; 2*d; pembaruan berantai u_d = u_{d-1}^q mod h; pembuangan faktor g_d = gcd(u_d - x, h) dan h = h / g_d; batas berhenti awal.</p>
+<p>Urutan iterasi d = 1, 2,... hingga deg(h) &lt; 2*d; pembaruan berantai u_d = u_{d-1}^q mod h; pembuangan faktor g_d = gcd(u_d - x, h) dan h = h / g_d; batas berhenti awal.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Diberikan polinomial monik bebas kuadrat f in F_q[x]. DDF menghasilkan pasangan (g_d, d) di mana g_d adalah hasil kali semua faktor monik tak tereduksi dari f yang berderajat tepat d.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -688,7 +688,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Pada DDF klasik, komputasi n buah x^(q^d) mod f dan n buah GCD membutuhkan O(n^2 log q) operasi. Dengan memilih m sekitar sqrt(n), polinomial uji dapat dikelompokkan dalam blok m derajat.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Strategi baby-step giant-step: hitung x^(q^1), ..., x^(q^m) mod f (baby steps), dan gunakan komposisi modular untuk menghitung H_k = x^(q^(k*m)) mod f (giant steps). Untuk blok k, bentuk polinomial I_k = prod_{j=0}^{m-1} (H_k - x^(q^j)) mod f, lalu lakukan satu GCD besar gcd(I_k, h) untuk menangkap seluruh faktor berderajat dalam blok [(k-1)m+1, km], sebelum dipecah satu per satu hanya jika gcd != 1.</p>
+<p>Strategi baby-step giant-step: hitung x^(q^1),..., x^(q^m) mod f (baby steps), dan gunakan komposisi modular untuk menghitung H_k = x^(q^(k*m)) mod f (giant steps). Untuk blok k, bentuk polinomial I_k = prod_{j=0}^{m-1} (H_k - x^(q^j)) mod f, lalu lakukan satu GCD besar gcd(I_k, h) untuk menangkap seluruh faktor berderajat dalam blok [(k-1)m+1, km], sebelum dipecah satu per satu hanya jika gcd != 1.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh konseptual untuk n = 100: alih-alih melakukan 100 kali GCD berderajat penuh, dengan m = 10 hanya diperlukan sekitar 10 langkah bayi, 10 langkah raksasa, dan 10 GCD blok besar; jika suatu blok menghasilkan gcd = 1, ke-10 derajat dalam blok itu gugur sekaligus tanpa GCD individual. Latihan: bila n = 64, berapakah ukuran langkah optimal m = floor(sqrt(n)) untuk menyeimbangkan langkah bayi dan raksasa? Kunci: m = 8.</p>
 <h4>Batas Cakupan</h4>
@@ -709,9 +709,9 @@
 <h4>Poin bahasan</h4>
 <p>Definisi subaljabar Berlekamp B = {v in F_q[x]/(f) | v^q ≡ v mod f}; dimensi ruang B sama dengan banyaknya faktor tak tereduksi k; penyusunan baris matriks Q dari x^(i*q) mod f.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Misalkan f = f_1 * f_2 * ... * f_k in F_q[x] bebas kuadrat berderajat n. Berdasarkan CRT, F_q[x]/(f) isomorfik dengan produk F_q[x]/(f_1) x ... x F_q[x]/(f_k). Suatu polinomial v memenuhi v^q ≡ v (mod f) jika dan hanya jika v ≡ c_j (mod f_j) dengan c_j in F_q untuk setiap j = 1, ..., k.</p>
+<p>Misalkan f = f_1 * f_2 *... * f_k in F_q[x] bebas kuadrat berderajat n. Berdasarkan CRT, F_q[x]/(f) isomorfik dengan produk F_q[x]/(f_1) x... x F_q[x]/(f_k). Suatu polinomial v memenuhi v^q ≡ v (mod f) jika dan hanya jika v ≡ c_j (mod f_j) dengan c_j in F_q untuk setiap j = 1,..., k.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Karena operasi v -&gt; v^q - v adalah peta F_q-linear di F_q[x]/(f), kita dapat membangun matriks Q berukuran n x n atas F_q di mana baris ke-i (untuk i = 0, ..., n-1) berisi koefisien dari x^(i*q) mod f(x). Dengan demikian, v(x) = sum v_i x^i berada di aljabar Berlekamp B jika dan hanya jika v * (Q - I) = 0.</p>
+<p>Karena operasi v -&gt; v^q - v adalah peta F_q-linear di F_q[x]/(f), kita dapat membangun matriks Q berukuran n x n atas F_q di mana baris ke-i (untuk i = 0,..., n-1) berisi koefisien dari x^(i*q) mod f(x). Dengan demikian, v(x) = sum v_i x^i berada di aljabar Berlekamp B jika dan hanya jika v * (Q - I) = 0.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh di F_2[x]: ambil f(x) = x^3 + 1 = (x + 1)(x^2 + x + 1) di F_2[x] (n = 3, k = 2). Hitung x^(0*2) mod f = 1 -&gt; [1, 0, 0]. x^(1*2) mod f = x^2 -&gt; [0, 0, 1]. x^(2*2) mod f = x^4 mod (x^3+1) = x -&gt; [0, 1, 0]. Jadi Q = [[1,0,0],[0,0,1],[0,1,0]], dan Q - I = [[0,0,0],[0,1,1],[0,1,1]] (mod 2). Pangkat (rank) matriks Q - I adalah 1, sehingga dimensi ruang nol kiri adalah 3 - 1 = 2 = k, tepat sama dengan jumlah faktor tak tereduksi. Latihan: tentukan jumlah faktor tak tereduksi jika untuk polinomial bebas kuadrat berderajat 5 atas F_3, rank(Q - I) = 3. Kunci: k = 5 - 3 = 2 faktor.</p>
 <h4>Batas Cakupan</h4>
@@ -730,9 +730,9 @@
 <h4>Poin bahasan</h4>
 <p>Eliminasi Gauss pada Q - I; sifat v_1 = 1 selalu ada di basis ruang nol; pemisahan f menggunakan gcd(f, v_j - c) untuk c in F_q; kasus q besar dan versi acak Berlekamp.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan basis {1, v_2, ..., v_k} dari ruang nol (Q - I), polinomial v_2 bersifat tak-konstan sehingga tidak mungkin kongruen dengan konstanta yang sama modulo semua f_j.</p>
+<p>Diberikan basis {1, v_2,..., v_k} dari ruang nol (Q - I), polinomial v_2 bersifat tak-konstan sehingga tidak mungkin kongruen dengan konstanta yang sama modulo semua f_j.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Karena setiap polinomial v in B memenuhi prod_{c in F_q} (v(x) - c) ≡ v(x)^q - v(x) ≡ 0 (mod f(x)), dan faktor-faktor (v - c) saling koprima, maka f(x) = prod_{c in F_q} gcd(f(x), v(x) - c). Untuk q kecil, cukup iterasi semua c in F_q dan pecah faktor secara berulang memakai v_2, v_3, ..., v_k hingga diperoleh k faktor.</p>
+<p>Karena setiap polinomial v in B memenuhi prod_{c in F_q} (v(x) - c) ≡ v(x)^q - v(x) ≡ 0 (mod f(x)), dan faktor-faktor (v - c) saling koprima, maka f(x) = prod_{c in F_q} gcd(f(x), v(x) - c). Untuk q kecil, cukup iterasi semua c in F_q dan pecah faktor secara berulang memakai v_2, v_3,..., v_k hingga diperoleh k faktor.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh lanjutan dari B38-07A untuk f(x) = x^3 + 1 di F_2[x]: ruang nol Q - I = [[0,0,0],[0,1,1],[0,1,1]] dibentang oleh v_1 = [1, 0, 0] (yaitu 1) dan v_2 = [0, 1, 1] (yaitu x + x^2). Untuk v_2 = x^2 + x di F_2: uji c = 0 memberi gcd(x^3 + 1, x^2 + x) = x + 1, dan uji c = 1 memberi gcd(x^3 + 1, x^2 + x + 1) = x^2 + x + 1. Faktorisasi tuntas! Latihan: berapa banyak nilai c yang harus diuji oleh versi deterministik murni jika q = 1000003? Kunci: 1000003 nilai c, yang membuat versi deterministik murni tidak praktis untuk q besar.</p>
 <h4>Batas Cakupan</h4>
@@ -749,7 +749,7 @@
 <h4>Poin bahasan</h4>
 <p>Masukan EDF: g bebas kuadrat dengan semua faktor berderajat sama d; pemanfaatan grup multiplikatif F_{q^d}* berorde genap q^d - 1; peluang keberhasilan pemisahan &gt;= 1/2.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan g = f_1 * ... * f_k in F_q[x] (q ganjil) di mana setiap f_j tak tereduksi berderajat d dan k &gt;= 2. Setiap medan F_q[x]/(f_j) isomorfik dengan F_{q^d}, yang grup multiplikatifnya memiliki orde genap q^d - 1.</p>
+<p>Diberikan g = f_1 *... * f_k in F_q[x] (q ganjil) di mana setiap f_j tak tereduksi berderajat d dan k &gt;= 2. Setiap medan F_q[x]/(f_j) isomorfik dengan F_{q^d}, yang grup multiplikatifnya memiliki orde genap q^d - 1.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Menurut kriteria Euler di F_{q^d}*, separuh elemen tak-nol adalah residu kuadratik (memenuhi a^((q^d - 1)/2) = 1) dan separuhnya lagi non-residu (memenuhi a^((q^d - 1)/2) = -1). Dengan memilih polinomial acak a(x) berderajat kurang dari deg(g) secara seragam, nilai a^((q^d - 1)/2) mod f_j bernilai +1 atau -1 secara independen pada setiap komponen CRT dengan peluang hampir 1/2.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -770,7 +770,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk a(x) dipilih acak seragam dari polinomial berderajat kurang dari n = k*d di F_q[x]: pertama uji h = gcd(a, g). Jika 1 != h != g, pemisahan langsung berhasil.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Jika gcd(a, g) = 1, maka proyeksi (a mod f_1, ..., a mod f_k) terdistribusi seragam dan independen di F_{q^d}* x ... x F_{q^d}*. Peluang setiap komponen menghasilkan pangkat (q^d - 1)/2 sama dengan +1 adalah 1/2, dan sama dengan -1 juga 1/2. Pemisahan h = gcd(a^((q^d-1)/2) - 1, g) gagal hanya jika seluruh k komponen menghasilkan tanda yang sama (+1 semua atau -1 semua), dengan peluang 2 * (1/2)^k = 2^(1-k) &lt;= 1/2 untuk k &gt;= 2.</p>
+<p>Jika gcd(a, g) = 1, maka proyeksi (a mod f_1,..., a mod f_k) terdistribusi seragam dan independen di F_{q^d}* x... x F_{q^d}*. Peluang setiap komponen menghasilkan pangkat (q^d - 1)/2 sama dengan +1 adalah 1/2, dan sama dengan -1 juga 1/2. Pemisahan h = gcd(a^((q^d-1)/2) - 1, g) gagal hanya jika seluruh k komponen menghasilkan tanda yang sama (+1 semua atau -1 semua), dengan peluang 2 * (1/2)^k = 2^(1-k) &lt;= 1/2 untuk k &gt;= 2.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh perhitungan peluang: untuk k = 3 faktor berderajat sama, peluang gagal pada satu percobaan acak adalah 2^(1-3) = 1/4, sehingga peluang berhasil memecah g secara non-trivial adalah 3/4 = 75%. Bahkan untuk kasus paling sulit k = 2, peluang berhasil adalah 50% per percobaan, sehingga peluang gagal 10 kali berturut-turut hanyalah 2^(-10) kurang dari 0.001. Latihan: berapa nilai eksponen yang dihitung untuk memisahkan g(x) di F_7[x] dengan d = 2? Kunci: (7^2 - 1)/2 = 24.</p>
 <h4>Batas Cakupan</h4>
@@ -783,7 +783,7 @@
 <summary><h3>E. Penyesuaian Cantor-Zassenhaus untuk karakteristik 2</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjalankan Cantor-Zassenhaus di F_{2^r}[x] menggunakan peta jejak (trace polynomial) T(a) = a + a^2 + a^4 + ... + a^(2^(r*d - 1)).</p>
+<p>Menjalankan Cantor-Zassenhaus di F_{2^r}[x] menggunakan peta jejak (trace polynomial) T(a) = a + a^2 + a^4 +... + a^(2^(r*d - 1)).</p>
 <h4>Poin bahasan</h4>
 <p>Mengapa (q^d - 1)/2 tidak terdefinisi saat q = 2^r; sifat peta jejak F_{2^m} -&gt; F_2 yang bersifat linear dan memetakan separuh elemen ke 0 dan separuh ke 1; implementasi efisien dengan kuadrat berulang.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -852,7 +852,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk f in Z[x] primitif bebas kuadrat, prima p disebut baik jika p tidak membagi lc(f) dan f mod p bebas kuadrat di F_p[x].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Uji p = 2, 3, 5, 7, ... dan tolak p jika lc(f) mod p == 0 atau gcd(f mod p, f' mod p) != 1. Pilih prima baik dengan jumlah faktor paling sedikit di F_p[x] untuk menekan beban rekombinasi.</p>
+<p>Uji p = 2, 3, 5, 7,... dan tolak p jika lc(f) mod p == 0 atau gcd(f mod p, f' mod p) != 1. Pilih prima baik dengan jumlah faktor paling sedikit di F_p[x] untuk menekan beban rekombinasi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: untuk f(x) = x^4 + 1 di Z[x], di F_2[x] berlaku x^4 + 1 = (x + 1)^4 sehingga p = 2 bukan prima baik. Di F_3[x], gcd(x^4+1, 4x^3) = 1 sehingga p = 3 baik dan menghasilkan (x^2+x+2)(x^2+2x+2). Latihan: uji apakah p = 3 prima baik untuk 3x^2 + x + 1. Kunci: bukan, karena 3 membagi lc(f) = 3.</p>
 <h4>Batas Cakupan</h4>
@@ -890,7 +890,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jika g_i*h_i ≡ f (mod m) dan s_i*g_i + t_i*h_i ≡ 1 (mod m) dengan m = p^(2^i), dua tahap koreksi mod m^2 menghasilkan faktor dan kofaktor Bezout baru modulo m^2.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk mengangkat r lebih dari 2 faktor f ≡ f_1 * ... * f_r (mod p), bentuk pohon biner berimbang dengan mengelompokkan separuh kiri (G) dan kanan (H), angkat (G, H) ke mod p^k, lalu rekursi pada G dan H.</p>
+<p>Untuk mengangkat r lebih dari 2 faktor f ≡ f_1 *... * f_r (mod p), bentuk pohon biner berimbang dengan mengelompokkan separuh kiri (G) dan kanan (H), angkat (G, H) ke mod p^k, lalu rekursi pada G dan H.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: jika batas koefisien menuntut p^k lebih dari 10^50 dan p sekitar 2^31, pengangkatan kuadratik hanya butuh 3 iterasi (31 -&gt; 62 -&gt; 124 -&gt; 248 bit). Latihan: berapa iterasi kuadratik dari mod p^1 untuk mencapai mod p^16? Kunci: 4 iterasi.</p>
 <h4>Batas Cakupan</h4>
@@ -905,11 +905,11 @@
 <h4>Tujuan</h4>
 <p>Menjalankan pencarian himpunan bagian Zassenhaus dan memverifikasi faktor sejati atas Z[x].</p>
 <h4>Poin bahasan</h4>
-<p>Pecahnya satu faktor sejati di F_p[x]; batas Landau-Mignotte; uji himpunan bagian ukuran s = 1, ..., floor(r/2) dengan representasi simetris (-p^k/2, p^k/2].</p>
+<p>Pecahnya satu faktor sejati di F_p[x]; batas Landau-Mignotte; uji himpunan bagian ukuran s = 1,..., floor(r/2) dengan representasi simetris (-p^k/2, p^k/2].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Rekombinasi Zassenhaus mencari sub-himpunan S dari {1, ..., r} sedemikian sehingga kandidat u_S = pp(sym_mod_{p^k}(lc(f) * prod_{j in S} f_j)) membagi lc(f) * f di Z[x].</p>
+<p>Rekombinasi Zassenhaus mencari sub-himpunan S dari {1,..., r} sedemikian sehingga kandidat u_S = pp(sym_mod_{p^k}(lc(f) * prod_{j in S} f_j)) membagi lc(f) * f di Z[x].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Uji ukuran s = 1, 2, ... hingga 2*s &lt;= |T|: periksa suku konstan terlebih dahulu sebagai penyaring cepat, baru lakukan pembagian penuh di Z[x]. Jika membagi, simpan pp(u_S), bagi f_star, dan hapus S dari T.</p>
+<p>Uji ukuran s = 1, 2,... hingga 2*s &lt;= |T|: periksa suku konstan terlebih dahulu sebagai penyaring cepat, baru lakukan pembagian penuh di Z[x]. Jika membagi, simpan pp(u_S), bagi f_star, dan hapus S dari T.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: f(x) = x^4 + 1 mod 3 terpecah menjadi (x^2+x+2)(x^2+2x+2) (r = 2). Diangkat ke mod 81, uji s = 1 gagal membagi x^4 + 1 di Z[x], membuktikan x^4 + 1 tak tereduksi di Z[x]. Latihan: berapa banyak uji s = 1 jika r = 5? Kunci: 5 kandidat.</p>
 <h4>Batas Cakupan</h4>
@@ -951,7 +951,7 @@
 <h4>Poin bahasan</h4>
 <p>Kisi L = sum Z * b_i; koefisien Gram-Schmidt mu_{i,j}; syarat reduksi ukuran |mu_{i,j}| &lt;= 1/2 dan kondisi Lovász (3/4)||b_{k-1}*||^2 &lt;= ||b_k* + mu_{k,k-1} b_{k-1}*||^2.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Kisi L yang dibentang oleh b_1, ..., b_d in Z^m adalah himpunan kombinasi linear bulat sum c_i b_i (c_i in Z). Basis tereduksi-LLL memenuhi reduksi ukuran dan kondisi Lovász dengan waktu komputasi polinomial.</p>
+<p>Kisi L yang dibentang oleh b_1,..., b_d in Z^m adalah himpunan kombinasi linear bulat sum c_i b_i (c_i in Z). Basis tereduksi-LLL memenuhi reduksi ukuran dan kondisi Lovász dengan waktu komputasi polinomial.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Operasi dasar LLL: reduksi ukuran b_i &lt;- b_i - round(mu_{i,j}) * b_j dan pertukaran b_k, b_{k-1} saat kondisi Lovász dilanggar. Vektor pertama b_1 dijamin memenuhi ||b_1|| &lt;= 2^((d-1)/2) * lambda_1(L).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1008,7 +1008,7 @@
 <h4>Poin bahasan</h4>
 <p>Masalah rekonstruksi rasional Wang; syarat ketunggalan 2*A*B &lt; M; eksekusi Euklides Diperluas pada (M, u) berhenti saat r_i &lt;= A.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan M &gt; 1, u in {0, ..., M-1}, dan batas 2*A*B &lt; M. Terdapat paling banyak satu a/b in Q dengan gcd(a, b) = 1, |a| &lt;= A, 0 &lt; b &lt;= B sehingga a ≡ b * u (mod M).</p>
+<p>Diberikan M &gt; 1, u in {0,..., M-1}, dan batas 2*A*B &lt; M. Terdapat paling banyak satu a/b in Q dengan gcd(a, b) = 1, |a| &lt;= A, 0 &lt; b &lt;= B sehingga a ≡ b * u (mod M).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Jalankan Algoritma Euklides Diperluas pada (r_0, r_1) = (M, u) dengan t_0 = 0, t_1 = 1. Berhenti pada r_i &lt;= A (atau floor(sqrt(M/2))). Ambil a = r_i, b = t_i (sesuaikan tanda b &gt; 0), dan uji |b| &lt;= B serta gcd(a, b) = 1.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1048,7 +1048,7 @@
 <h4>Tujuan</h4>
 <p>Membangun representasi kanonik bilangan aljabar dan melakukan operasi aritmetika eksak di F[x]/(m(x)).</p>
 <h4>Poin bahasan</h4>
-<p>Polinomial minimal monik tak tereduksi m(x) berderajat d; basis {1, alpha, ..., alpha^(d-1)}; inversi via Euklides Diperluas.</p>
+<p>Polinomial minimal monik tak tereduksi m(x) berderajat d; basis {1, alpha,..., alpha^(d-1)}; inversi via Euklides Diperluas.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Jika m in F[x] tak tereduksi berderajat d &gt;= 1, maka F[x]/(m(x)) adalah medan perluasan F(alpha) dengan alpha = x mod m. Setiap elemen disajikan secara unik sebagai polinomial berderajat kurang dari d dalam alpha.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1090,7 +1090,7 @@
 <h4>Poin bahasan</h4>
 <p>Barisan Sturm f_0 = f, f_1 = f', f_{i+1} = -(f_{i-1} rem f_i); variasi tanda V(x); Teorema Sturm: jumlah akar = V(a) - V(b).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk f bebas kuadrat, barisan Sturm didefinisikan oleh f_0 = f, f_1 = f', dan f_{i+1} = -(f_{i-1} rem f_i). Variasi tanda V(c) menghitung perubahan tanda berurutan pada (f_0(c), ..., f_k(c)) setelah membuang 0.</p>
+<p>Untuk f bebas kuadrat, barisan Sturm didefinisikan oleh f_0 = f, f_1 = f', dan f_{i+1} = -(f_{i-1} rem f_i). Variasi tanda V(c) menghitung perubahan tanda berurutan pada (f_0(c),..., f_k(c)) setelah membuang 0.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Teorema Sturm: jika a &lt; b bukan akar f, banyaknya akar riil f di (a, b] tepat sama dengan V(a) - V(b).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1180,18 +1180,18 @@
 
 <details>
 <summary><h2>Bab 11: Polinomial Multivariat, Ideal, dan Varietas Afin</h2></summary>
-<p><strong>Catatan:</strong> Membuka bagian kedua buku mengenai aljabar komputasional multivariat dengan memperkenalkan k[x_1, ..., x_n], notasi multi-indeks, ideal, varietas afin, dan masalah keanggotaan ideal.</p>
+<p><strong>Catatan:</strong> Membuka bagian kedua buku mengenai aljabar komputasional multivariat dengan memperkenalkan k[x_1,..., x_n], notasi multi-indeks, ideal, varietas afin, dan masalah keanggotaan ideal.</p>
 <details>
-<summary><h3>A. Gelanggang k[x_1, ..., x_n] dan notasi multi-indeks</h3></summary>
+<summary><h3>A. Gelanggang k[x_1,..., x_n] dan notasi multi-indeks</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menuliskan polinomial multivariat dalam notasi multi-indeks dan menentukan derajat totalnya.</p>
 <h4>Poin bahasan</h4>
-<p>Monom x^alpha = x_1^(alpha_1) * ... * x_n^(alpha_n); derajat total |alpha| = sum alpha_i; mengapa k[x, y] bukan PID.</p>
+<p>Monom x^alpha = x_1^(alpha_1) *... * x_n^(alpha_n); derajat total |alpha| = sum alpha_i; mengapa k[x, y] bukan PID.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk alpha in Z_{&gt;=0}^n, monom x^alpha memiliki derajat total |alpha| = sum_{i=1}^n alpha_i. Polinomial f adalah jumlah berhingga sum a_alpha x^alpha dengan a_alpha in k.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk n &gt;= 2, k[x_1, ..., x_n] bukan PID dan tidak memiliki pembagian Euklides tunggal tanpa urutan monomial tambahan.</p>
+<p>Untuk n &gt;= 2, k[x_1,..., x_n] bukan PID dan tidak memiliki pembagian Euklides tunggal tanpa urutan monomial tambahan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh di Q[x, y, z]: suku 3x^2 y - 5y z^3 + 7 memiliki multi-indeks (2,1,0), (0,1,3), dan (0,0,0) dengan derajat total 4. Latihan: tuliskan multi-indeks 4x^3 z - 2y^2 dalam urutan (x, y, z). Kunci: (3, 0, 1) dan (0, 2, 0).</p>
 <h4>Batas Cakupan</h4>
@@ -1208,15 +1208,15 @@
 <h4>Tujuan</h4>
 <p>Menentukan apakah suatu polinomial merupakan kombinasi polinomial dari pembangkit ideal.</p>
 <h4>Poin bahasan</h4>
-<p>Syarat subhimpunan ideal; pembangkit &lt;f_1, ..., f_s&gt;; kesamaan ideal pada pembangkit yang berbeda.</p>
+<p>Syarat subhimpunan ideal; pembangkit &lt;f_1,..., f_s&gt;; kesamaan ideal pada pembangkit yang berbeda.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Ideal I subseteq k[x_1, ..., x_n] tertutup terhadap penjumlahan dan perkalian dengan sebarang h in k[x_1, ..., x_n]. Ideal &lt;f_1, ..., f_s&gt; berisi semua sum h_i f_i.</p>
+<p>Ideal I subseteq k[x_1,..., x_n] tertutup terhadap penjumlahan dan perkalian dengan sebarang h in k[x_1,..., x_n]. Ideal &lt;f_1,..., f_s&gt; berisi semua sum h_i f_i.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Dua himpunan pembangkit berbeda dapat membangkitkan ideal yang persis sama, seperti &lt;x + y, x - y&gt; = &lt;x, y&gt; di Q[x, y].</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: f = x^2 - y^2 berada di I = &lt;x - y, x + z&gt; karena x^2 - y^2 = (x + y)(x - y) + 0*(x + z). Latihan: tunjukkan &lt;2x^2 + 3y^2 - 11, x^2 - y^2 - 3&gt; = &lt;x^2 - 4, y^2 - 1&gt;. Kunci: kurangkan 2 kali persamaan kedua dari persamaan pertama untuk mendapat 5(y^2 - 1).</p>
 <h4>Batas Cakupan</h4>
-<p>Pengali h_i adalah polinomial di k[x_1, ..., x_n], bukan sekadar konstanta.</p>
+<p>Pengali h_i adalah polinomial di k[x_1,..., x_n], bukan sekadar konstanta.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyarat: B38-11A; dilanjutkan ke B38-11C. Rujukan: Cox, Little &amp; O'Shea (2015), Bab 1.4.</p>
 </details>
@@ -1227,9 +1227,9 @@
 <h4>Tujuan</h4>
 <p>Menentukan varietas afin sistem polinomial dan membuktikan ketergantungannya hanya pada ideal.</p>
 <h4>Poin bahasan</h4>
-<p>Definisi V(f_1, ..., f_s) subseteq k^n; sifat &lt;f_1, ..., f_s&gt; = &lt;g_1, ..., g_t&gt; =&gt; V(f) = V(g); ketergantungan pada medan k.</p>
+<p>Definisi V(f_1,..., f_s) subseteq k^n; sifat &lt;f_1,..., f_s&gt; = &lt;g_1,..., g_t&gt; =&gt; V(f) = V(g); ketergantungan pada medan k.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Varietas afin V(f_1, ..., f_s) adalah himpunan semua titik (a_1, ..., a_n) in k^n di mana seluruh f_i bernilai nol secara bersamaan.</p>
+<p>Varietas afin V(f_1,..., f_s) adalah himpunan semua titik (a_1,..., a_n) in k^n di mana seluruh f_i bernilai nol secara bersamaan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Mengganti pembangkit ideal dengan pembangkit lain dari ideal yang sama (misalnya basis Gröbner) menjaga himpunan solusi V(I) tetap identik.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1244,11 +1244,11 @@
 <summary><h3>D. Masalah keanggotaan ideal sebagai analog sistem persamaan linear</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Merumuskan masalah f in &lt;f_1, ..., f_s&gt; dan menjelaskan mengapa pembagian linear atau evaluasi titik tidak cukup.</p>
+<p>Merumuskan masalah f in &lt;f_1,..., f_s&gt; dan menjelaskan mengapa pembagian linear atau evaluasi titik tidak cukup.</p>
 <h4>Poin bahasan</h4>
 <p>Ideal Membership Problem; kasus linear (RREF sebagai basis Gröbner); pembatalan suku berderajat tinggi pada h_i f_i.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan f dan f_1, ..., f_s, tentukan apakah f in &lt;f_1, ..., f_s&gt; dan temukan h_i sehingga f = sum h_i f_i.</p>
+<p>Diberikan f dan f_1,..., f_s, tentukan apakah f in &lt;f_1,..., f_s&gt; dan temukan h_i sehingga f = sum h_i f_i.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pada kasus linear, eliminasi Gauss (RREF) langsung menyelesaikan keanggotaan ideal; pada kasus non-linear, pembatalan suku berderajat tinggi membuat batas derajat h_i tidak sederhana.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1292,7 +1292,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Urutan monomial &gt; pada Z_{&gt;=0}^n adalah urutan total yang kompatibel terhadap penjumlahan dan bersifat well-ordering (setiap himpunan bagian tak-kosong memiliki elemen terkecil).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Kombinasi kompatibilitas dan well-ordering memaksa semua monom memenuhi alpha &gt;= (0, ..., 0).</p>
+<p>Kombinasi kompatibilitas dan well-ordering memaksa semua monom memenuhi alpha &gt;= (0,..., 0).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: membandingkan selisih alpha_1 - alpha_2 melanggar well-ordering karena (0,1) &lt; (0,0). Latihan: jika x^alpha &gt; x^beta, apakah pasti |alpha| &gt;= |beta|? Kunci: tidak, pada lex (x &gt; y) berlaku x &gt; y^5.</p>
 <h4>Batas Cakupan</h4>
@@ -1309,11 +1309,11 @@
 <h4>Tujuan</h4>
 <p>Mengurutkan suku polinomial menggunakan lex dan memahami sifat eliminasinya.</p>
 <h4>Poin bahasan</h4>
-<p>Entri tak-nol paling kiri dari alpha - beta positif; prioritas x_1 &gt; ... &gt; x_n; kegunaan eliminasi.</p>
+<p>Entri tak-nol paling kiri dari alpha - beta positif; prioritas x_1 &gt;... &gt; x_n; kegunaan eliminasi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam urutan lex (x_1 &gt; ... &gt; x_n), alpha &gt;_lex beta jika entri tak-nol pertama dari kiri pada alpha - beta bernilai positif.</p>
+<p>Dalam urutan lex (x_1 &gt;... &gt; x_n), alpha &gt;_lex beta jika entri tak-nol pertama dari kiri pada alpha - beta bernilai positif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Setiap monom yang memuat x_1 lebih besar daripada seluruh polinomial di k[x_2, ..., x_n].</p>
+<p>Setiap monom yang memuat x_1 lebih besar daripada seluruh polinomial di k[x_2,..., x_n].</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh (x &gt; y &gt; z): x*y^2*z = (1,2,1) &gt;_lex y^5*z^4 = (0,5,4) karena selisih (1,-3,-3) berentri kiri +1. Latihan: urutkan x^2*y, x^2*z, x*y^3, y^10 dalam lex. Kunci: x^2*y &gt; x^2*z &gt; x*y^3 &gt; y^10.</p>
 <h4>Batas Cakupan</h4>
@@ -1387,11 +1387,11 @@
 <h4>Poin bahasan</h4>
 <p>Descending Chain Condition (DCC); bukti ekuivalensi well-ordering; implikasi pada langkah reduksi lt(r_new) &lt; lt(r_old).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Urutan total &gt; adalah well-ordering jika dan hanya jika tidak ada barisan menurun tegas tak hingga alpha(1) &gt; alpha(2) &gt; ... di Z_{&gt;=0}^n.</p>
+<p>Urutan total &gt; adalah well-ordering jika dan hanya jika tidak ada barisan menurun tegas tak hingga alpha(1) &gt; alpha(2) &gt;... di Z_{&gt;=0}^n.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Setiap algoritma yang terus menurunkan monom pemimpin sisa dalam urutan &gt; dijamin berhenti dalam langkah berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: meski di lex (x &gt; y) berlaku x &gt; y^100 &gt; y^99 &gt; ... &gt; y &gt; 1, rantai di sebelah kanan y^100 tetap berhingga. Latihan: buat rantai turun 5 langkah di grevlex dari x*y^2. Kunci: x*y^2 &gt; x*y*z &gt; x*z^2 &gt; y^2 &gt; y.</p>
+<p>Contoh: meski di lex (x &gt; y) berlaku x &gt; y^100 &gt; y^99 &gt;... &gt; y &gt; 1, rantai di sebelah kanan y^100 tetap berhingga. Latihan: buat rantai turun 5 langkah di grevlex dari x*y^2. Kunci: x*y^2 &gt; x*y*z &gt; x*z^2 &gt; y^2 &gt; y.</p>
 <h4>Batas Cakupan</h4>
 <p>Terminasi berhingga tidak menjamin jumlah langkah kecil; pada lex lompatan derajat bisa besar.</p>
 <h4>Keterkaitan</h4>
@@ -1427,13 +1427,13 @@
 <summary><h3>B. Ideal suku pemimpin lt(I) yang dibangkitkan seluruh anggota I</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan mengapa &lt;lt(f_1), ..., lt(f_s)&gt; dapat lebih kecil daripada &lt;lt(I)&gt;.</p>
+<p>Menjelaskan mengapa &lt;lt(f_1),..., lt(f_s)&gt; dapat lebih kecil daripada &lt;lt(I)&gt;.</p>
 <h4>Poin bahasan</h4>
-<p>Definisi &lt;lt(I)&gt;; inklusi &lt;lt(f_1), ..., lt(f_s)&gt; subseteq &lt;lt(I)&gt;; munculnya suku pemimpin baru akibat pembatalan.</p>
+<p>Definisi &lt;lt(I)&gt;; inklusi &lt;lt(f_1),..., lt(f_s)&gt; subseteq &lt;lt(I)&gt;; munculnya suku pemimpin baru akibat pembatalan.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Ideal suku pemimpin &lt;lt(I)&gt; dibangkitkan oleh semua lt(f) untuk setiap f tak-nol di I.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Meskipun &lt;lt(f_1), ..., lt(f_s)&gt; subseteq &lt;lt(I)&gt;, kombinasi polinomial dalam I dapat membatalkan suku pemimpin tertinggi dan memunculkan monom baru di luar ideal pembangkit awal.</p>
+<p>Meskipun &lt;lt(f_1),..., lt(f_s)&gt; subseteq &lt;lt(I)&gt;, kombinasi polinomial dalam I dapat membatalkan suku pemimpin tertinggi dan memunculkan monom baru di luar ideal pembangkit awal.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh (grlex, x &gt; y): untuk I = &lt;x^3 - 2xy, x^2y - 2y^2 + x&gt;, kombinasi y*f_1 - x*f_2 = -x^2 berada di I, padahal x^2 tidak habis dibagi x^3 maupun x^2*y. Latihan: pada I = &lt;xy + 1, x - y&gt;, cari suku pemimpin baru dari kombinasi kedua pembangkit. Kunci: (xy+1) - y(x-y) = y^2 + 1 memiliki lt = y^2 di luar &lt;xy, x&gt;.</p>
 <h4>Batas Cakupan</h4>
@@ -1446,7 +1446,7 @@
 <summary><h3>C. Tangga eksponen dan pembatalan suku pemimpin</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menggunakan diagram tangga eksponen untuk mendeteksi monom di luar &lt;lt(f_1), ..., lt(f_s)&gt;.</p>
+<p>Menggunakan diagram tangga eksponen untuk mendeteksi monom di luar &lt;lt(f_1),..., lt(f_s)&gt;.</p>
 <h4>Poin bahasan</h4>
 <p>Keterbagian x^alpha | x^beta jika dan hanya jika alpha &lt;= beta komponen demi komponen; diagram tangga 2D.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1469,7 +1469,7 @@
 <h4>Poin bahasan</h4>
 <p>Keanggotaan ideal monomial; Lema Dickson (induksi atas n); ketunggalan basis minimal ideal monomial.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Lema Dickson: setiap ideal monomial I = &lt;x^alpha | alpha in A&gt; subseteq k[x_1, ..., x_n] dapat dibangkitkan oleh himpunan bagian berhingga dari A.</p>
+<p>Lema Dickson: setiap ideal monomial I = &lt;x^alpha | alpha in A&gt; subseteq k[x_1,..., x_n] dapat dibangkitkan oleh himpunan bagian berhingga dari A.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Polinomial f berada dalam ideal monomial J jika dan hanya jika setiap suku f habis dibagi oleh paling sedikit satu monom pembangkit J.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1484,15 +1484,15 @@
 <summary><h3>E. Teorema Basis Hilbert dan sifat Noetherian gelanggang polinomial</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membuktikan keberadaan basis Gröbner berhingga untuk setiap ideal di k[x_1, ..., x_n].</p>
+<p>Membuktikan keberadaan basis Gröbner berhingga untuk setiap ideal di k[x_1,..., x_n].</p>
 <h4>Poin bahasan</h4>
-<p>Bukti konstruktif Hilbert melalui &lt;lt(I)&gt;; setiap ideal memiliki basis Gröbner berhingga; ACC pada k[x_1, ..., x_n].</p>
+<p>Bukti konstruktif Hilbert melalui &lt;lt(I)&gt;; setiap ideal memiliki basis Gröbner berhingga; ACC pada k[x_1,..., x_n].</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema Basis Hilbert: setiap ideal I subseteq k[x_1, ..., x_n] mempunyai himpunan pembangkit berhingga (dan khusus: mempunyai basis Gröbner berhingga).</p>
+<p>Teorema Basis Hilbert: setiap ideal I subseteq k[x_1,..., x_n] mempunyai himpunan pembangkit berhingga (dan khusus: mempunyai basis Gröbner berhingga).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Karena &lt;lt(I)&gt; adalah ideal monomial, Lema Dickson memberi g_1, ..., g_s in I sehingga &lt;lt(g_1), ..., lt(g_s)&gt; = &lt;lt(I)&gt;. Pembagian f in I oleh {g_1, ..., g_s} wajib bersisa 0 sehingga I = &lt;g_1, ..., g_s&gt;.</p>
+<p>Karena &lt;lt(I)&gt; adalah ideal monomial, Lema Dickson memberi g_1,..., g_s in I sehingga &lt;lt(g_1),..., lt(g_s)&gt; = &lt;lt(I)&gt;. Pembagian f in I oleh {g_1,..., g_s} wajib bersisa 0 sehingga I = &lt;g_1,..., g_s&gt;.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh implikasi ACC: setiap barisan menaik ideal monomial &lt;lt(G_0)&gt; subsetneq &lt;lt(G_1)&gt; subsetneq ... harus berhenti dalam langkah berhingga. Latihan: apakah sistem tak hingga {x^k + y^k - 1 = 0 | k &gt;= 1} ekuivalen dengan sistem berhingga? Kunci: ya, menurut Teorema Basis Hilbert.</p>
+<p>Contoh implikasi ACC: setiap barisan menaik ideal monomial &lt;lt(G_0)&gt; subsetneq &lt;lt(G_1)&gt; subsetneq... harus berhenti dalam langkah berhingga. Latihan: apakah sistem tak hingga {x^k + y^k - 1 = 0 | k &gt;= 1} ekuivalen dengan sistem berhingga? Kunci: ya, menurut Teorema Basis Hilbert.</p>
 <h4>Batas Cakupan</h4>
 <p>Teorema ini hanya berlaku untuk jumlah peubah n yang berhingga.</p>
 <h4>Keterkaitan</h4>
@@ -1530,9 +1530,9 @@
 <h4>Tujuan</h4>
 <p>Menjalankan algoritma pembagian multivariat dan memverifikasi syarat sisa tereduksi.</p>
 <h4>Poin bahasan</h4>
-<p>Inisialisasi p = f, q_i = 0, r = 0; pemeriksaan berurutan f_1, ..., f_s; invarian multideg(f) &gt;= multideg(q_i f_i).</p>
+<p>Inisialisasi p = f, q_i = 0, r = 0; pemeriksaan berurutan f_1,..., f_s; invarian multideg(f) &gt;= multideg(q_i f_i).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Algoritma menghasilkan q_1, ..., q_s, r sehingga f = sum q_i f_i + r dan tidak ada suku di r yang habis dibagi lt(f_i) mana pun.</p>
+<p>Algoritma menghasilkan q_1,..., q_s, r sehingga f = sum q_i f_i + r dan tidak ada suku di r yang habis dibagi lt(f_i) mana pun.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika ada i terkecil sehingga lt(f_i) | lt(p), kurangkan lt(p)/lt(f_i) * f_i dari p dan tambahkan ke q_i; jika tidak ada, pindahkan lt(p) ke r.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1589,7 +1589,7 @@
 <h4>Poin bahasan</h4>
 <p>Definisi &lt;lt(G)&gt; = &lt;lt(I)&gt;; akibat I = &lt;G&gt;; ketergantungan pada urutan &gt;.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Subhimpunan berhingga G = {g_1, ..., g_t} subseteq I adalah basis Gröbner bagi I terhadap &gt; jika &lt;lt(g_1), ..., lt(g_t)&gt; = &lt;lt(I)&gt;.</p>
+<p>Subhimpunan berhingga G = {g_1,..., g_t} subseteq I adalah basis Gröbner bagi I terhadap &gt; jika &lt;lt(g_1),..., lt(g_t)&gt; = &lt;lt(I)&gt;.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Secara ekuivalen, untuk setiap f in I tak-nol, lt(f) habis dibagi oleh lt(g_i) untuk minimal satu g_i in G.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1690,7 +1690,7 @@
 <h4>Poin bahasan</h4>
 <p>Teorema Kriteria Buchberger: G basis Gröbner &lt;=&gt; rem(S(g_i, g_j), G) = 0 untuk semua i &lt; j; konversi masalah tak hingga ke uji berhingga.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Kriteria Buchberger: basis G = {g_1, ..., g_t} dari ideal I adalah basis Gröbner terhadap &gt; jika dan hanya jika untuk setiap pasangan i != j, sisa pembagian S(g_i, g_j) oleh G bernilai 0.</p>
+<p>Kriteria Buchberger: basis G = {g_1,..., g_t} dari ideal I adalah basis Gröbner terhadap &gt; jika dan hanya jika untuk setiap pasangan i != j, sisa pembagian S(g_i, g_j) oleh G bernilai 0.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menguji G, bentuk C(t, 2) pasangan (g_i, g_j), hitung S(g_i, g_j), lalu bagi oleh G. Jika semua sisa = 0, G terbukti basis Gröbner.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1770,7 +1770,7 @@
 <h4>Poin bahasan</h4>
 <p>Inisialisasi G = F dan daftar pasangan B; perulangan ambil pasangan (p, q), hitung r = rem(S(p, q), G); jika r != 0, tambahkan pasangan baru (g, r) ke B dan r ke G.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan F = (f_1, ..., f_s) dan urutan monomial &gt;. Algoritma Buchberger memulai dengan G = F dan himpunan pasangan B = {(f_i, f_j) | i &lt; j}. Selama B tak kosong, ambil (p, q) dari B, hitung r = rem(S(p, q), G). Jika r != 0, tambahkan (g, r) ke B untuk semua g in G, lalu perbarui G = G union {r}.</p>
+<p>Diberikan F = (f_1,..., f_s) dan urutan monomial &gt;. Algoritma Buchberger memulai dengan G = F dan himpunan pasangan B = {(f_i, f_j) | i &lt; j}. Selama B tak kosong, ambil (p, q) dari B, hitung r = rem(S(p, q), G). Jika r != 0, tambahkan (g, r) ke B untuk semua g in G, lalu perbarui G = G union {r}.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Setelah loop selesai (B kosong), seluruh pasangan di G terbukti memiliki rem(S(g_i, g_j), G) = 0, sehingga G adalah basis Gröbner bagi &lt;F&gt; menurut Kriteria Buchberger.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1793,7 +1793,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Pada setiap iterasi Algoritma Buchberger di mana sisa r = rem(S(p, q), G) bernilai tak-nol, suku pemimpin lt(r) tidak habis dibagi oleh lt(g) mana pun di G, sehingga &lt;lt(G)&gt; subsetneq &lt;lt(G union {r})&gt;.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Karena gelanggang k[x_1, ..., x_n] bersifat Noetherian (B38-13E), setiap rantai menaik tegas ideal monomial &lt;lt(G_0)&gt; subsetneq &lt;lt(G_1)&gt; subsetneq ... wajib berhenti setelah sejumlah berhingga penambahan r. Setelah tidak ada lagi r != 0 yang ditambahkan, antrean pasangan B yang berhingga akan terkuras hingga kosong dan algoritma berhenti.</p>
+<p>Karena gelanggang k[x_1,..., x_n] bersifat Noetherian (B38-13E), setiap rantai menaik tegas ideal monomial &lt;lt(G_0)&gt; subsetneq &lt;lt(G_1)&gt; subsetneq... wajib berhenti setelah sejumlah berhingga penambahan r. Setelah tidak ada lagi r != 0 yang ditambahkan, antrean pasangan B yang berhingga akan terkuras hingga kosong dan algoritma berhenti.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: dalam contoh B38-16A, rantai ideal suku pemimpin membesar secara tegas: &lt;x^3, x^2*y&gt; subsetneq &lt;x^3, x^2*y, x^2&gt; subsetneq &lt;x^3, x^2, xy&gt; subsetneq &lt;x^3, x^2, xy, y^2&gt; lalu berhenti! Latihan: mengapa r = 0 tidak memperbesar &lt;lt(G)&gt;? Kunci: karena 0 tidak ditambahkan ke G dan pasangan tersebut cukup dibuang dari B.</p>
 <h4>Batas Cakupan</h4>
@@ -1909,15 +1909,15 @@
 <h4>Tujuan</h4>
 <p>Menghomogenkan sistem polinomial dengan peubah bantu x_0 dan memulihkan basis tak-homogen lewat substitusi x_0 = 1.</p>
 <h4>Poin bahasan</h4>
-<p>Homogenisasi f^h = x_0^d * f(x_1/x_0, ..., x_n/x_0); sifat bahwa substitusi x_0 = 1 pada basis Gröbner dari I^h menghasilkan basis Gröbner untuk I (pada urutan yang kompatibel).</p>
+<p>Homogenisasi f^h = x_0^d * f(x_1/x_0,..., x_n/x_0); sifat bahwa substitusi x_0 = 1 pada basis Gröbner dari I^h menghasilkan basis Gröbner untuk I (pada urutan yang kompatibel).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk f berderajat total d di k[x_1, ..., x_n], homogenisasinya adalah f^h(x_0, x_1, ..., x_n) = x_0^d * f(x_1/x_0, ..., x_n/x_0), di mana setiap suku memiliki derajat total tepat d.</p>
+<p>Untuk f berderajat total d di k[x_1,..., x_n], homogenisasinya adalah f^h(x_0, x_1,..., x_n) = x_0^d * f(x_1/x_0,..., x_n/x_0), di mana setiap suku memiliki derajat total tepat d.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Jika urutan monomial pada k[x_0, ..., x_n] memperluas urutan berderajat (seperti grevlex dengan x_0 paling kecil), maka menghitung basis Gröbner G^h dari &lt;f_1^h, ..., f_s^h&gt; dan mensubstitusi x_0 = 1 menghasilkan basis Gröbner untuk &lt;f_1, ..., f_s&gt;.</p>
+<p>Jika urutan monomial pada k[x_0,..., x_n] memperluas urutan berderajat (seperti grevlex dengan x_0 paling kecil), maka menghitung basis Gröbner G^h dari &lt;f_1^h,..., f_s^h&gt; dan mensubstitusi x_0 = 1 menghasilkan basis Gröbner untuk &lt;f_1,..., f_s&gt;.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: f = x^2 + y - 1 (deg 2) dihomogenkan dengan z menjadi f^h = x^2 + y*z - z^2 (setiap suku deg 2). Latihan: homogenkan g = x^3*y - 2x + 5 memakai peubah bantu h. Kunci: deg(g) = 4, sehingga g^h = x^3*y - 2x*h^3 + 5h^4.</p>
 <h4>Batas Cakupan</h4>
-<p>Peringatan penting: ideal yang dibangkitkan oleh homogenisasi pembangkit &lt;f_1^h, ..., f_s^h&gt; dapat lebih kecil dari homogenisasi seluruh ideal I^h, namun substitusi x_0 = 1 tetap memulihkan I dengan tepat (hanya saja mungkin masih memunculkan komponen di tak hingga selama proses).</p>
+<p>Peringatan penting: ideal yang dibangkitkan oleh homogenisasi pembangkit &lt;f_1^h,..., f_s^h&gt; dapat lebih kecil dari homogenisasi seluruh ideal I^h, namun substitusi x_0 = 1 tetap memulihkan I dengan tepat (hanya saja mungkin masih memunculkan komponen di tak hingga selama proses).</p>
 <h4>Keterkaitan</h4>
 <p>Prasyarat: B38-12D, B38-17B; juga menjadi dasar matriks derajat-demi-derajat F4. Rujukan: Cox, Little &amp; O'Shea (2015), Bab 8.2.</p>
 </details>
@@ -1930,7 +1930,7 @@
 <h4>Poin bahasan</h4>
 <p>Syarat ideal berdimensi nol (dim_k k[x]/I berhingga); enumerasi monom tangga dalam urutan lex; uji ketergantungan linear di ruang vektor k[x]/I lewat bentuk normal grevlex.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika ideal I berdimensi nol (memiliki jumlah solusi berhingga di penutup aljabar k), maka ruang vektor kuosien A = k[x_1, ..., x_n]/I berdimensi berhingga D (sama dengan banyaknya monom di luar &lt;lt(G)&gt;).</p>
+<p>Jika ideal I berdimensi nol (memiliki jumlah solusi berhingga di penutup aljabar k), maka ruang vektor kuosien A = k[x_1,..., x_n]/I berdimensi berhingga D (sama dengan banyaknya monom di luar &lt;lt(G)&gt;).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Algoritma FGLM: (1) hitung basis grevlex G_grev; (2) mulai dari monom 1, telusuri monom m secara menaik dalam urutan lex; (3) hitung bentuk normal v = NF_{G_grev}(m) sebagai vektor di ruang berdimensi D; (4) jika v merupakan kombinasi linear vektor basis B yang sudah ada (v = sum c_i v_i), maka m - sum c_i m_i adalah elemen baru basis lex (dan kelipatan m tidak perlu ditelusuri lagi); jika tidak, tambahkan (m, v) ke basis vektor.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1968,7 +1968,7 @@
 <h4>Poin bahasan</h4>
 <p>Konstruksi Mayr-Meyer (derajat elemen basis mencapai 2^(2^n)); perbedaan kompleksitas berdimensi nol (eksponensial tunggal O(d^n) via batas Bézout) vs berdimensi positif; keterkaitan dengan keamanan kriptografi aljabar.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Secara terburuk untuk ideal umum di k[x_1, ..., x_n] berderajat &lt;= d, derajat polinomial dalam basis Gröbner dapat mencapai O(d^(2^n)) (ganda-eksponensial dalam jumlah peubah n), sebagaimana dibuktikan oleh konstruksi Mayr-Meyer (1982).</p>
+<p>Secara terburuk untuk ideal umum di k[x_1,..., x_n] berderajat &lt;= d, derajat polinomial dalam basis Gröbner dapat mencapai O(d^(2^n)) (ganda-eksponensial dalam jumlah peubah n), sebagaimana dibuktikan oleh konstruksi Mayr-Meyer (1982).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Namun, untuk sistem polinomial berdimensi nol (jumlah solusi terhingga) atau sistem reguler (complete intersection), derajat maksimal pada basis grevlex dibatasi secara jauh lebih jinak oleh batas Macaulay / Bézout (eksponensial tunggal O(n*d) pada derajat maksimalnya).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1991,9 +1991,9 @@
 <h4>Poin bahasan</h4>
 <p>Hitung G = groebner(F); hitung r = NF_G(f); f in I &lt;=&gt; r == 0; pelacakan matriks transformasi untuk memperoleh h_i sehingga f = sum h_i f_i.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan f dan I = &lt;f_1, ..., f_s&gt;. Hitung basis Gröbner G untuk I terhadap sebarang urutan monomial &gt;. Maka f in I jika dan hanya jika NF_G(f) = 0.</p>
+<p>Diberikan f dan I = &lt;f_1,..., f_s&gt;. Hitung basis Gröbner G untuk I terhadap sebarang urutan monomial &gt;. Maka f in I jika dan hanya jika NF_G(f) = 0.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Jika representasi eksplisit f = sum h_i f_i dibutuhkan, catat matriks transformasi pembangkit selama Algoritma Buchberger (setiap g_j in G dinyatakan sebagai kombinasi f_1, ..., f_s) lalu kalikan dengan hasil bagi pembagian f oleh G.</p>
+<p>Jika representasi eksplisit f = sum h_i f_i dibutuhkan, catat matriks transformasi pembangkit selama Algoritma Buchberger (setiap g_j in G dinyatakan sebagai kombinasi f_1,..., f_s) lalu kalikan dengan hasil bagi pembagian f oleh G.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: uji apakah f = x^3 - y^3 berada di I = &lt;x - y, y^2 - 1&gt;. Himpunan {x - y, y^2 - 1} sudah merupakan basis Gröbner (lex, x &gt; y) karena lm = {x, y^2} koprima. Reduksi f: x^3 - y^3 -&gt; y^3 - y^3 = 0, sehingga f in I. Latihan: uji apakah x^2 + y^2 berada di &lt;x - y, y^2 - 1&gt;. Kunci: NF = y^2 + y^2 = 2y^2 -&gt; 2 != 0, jadi bukan anggota I.</p>
 <h4>Batas Cakupan</h4>
@@ -2012,7 +2012,7 @@
 <h4>Poin bahasan</h4>
 <p>Uji I subseteq J dengan mengecek NF_{G_J}(f_i) = 0 untuk semua pembangkit f_i dari I; uji kesamaan I == J dengan membandingkan basis Gröbner tereduksi pada urutan monomial yang SAMA.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua ideal I dan J di k[x_1, ..., x_n] sama persis (I = J) jika dan hanya jika keduanya memiliki basis Gröbner tereduksi yang identik terhadap suatu urutan monomial &gt; yang sama.</p>
+<p>Dua ideal I dan J di k[x_1,..., x_n] sama persis (I = J) jika dan hanya jika keduanya memiliki basis Gröbner tereduksi yang identik terhadap suatu urutan monomial &gt; yang sama.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Cara alternatif untuk menguji I subseteq J: hitung basis Gröbner G_J dari J, lalu pastikan NF_{G_J}(f_i) = 0 untuk setiap pembangkit f_i dari I. Lakukan dua arah untuk membuktikan I = J.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2029,11 +2029,11 @@
 <h4>Tujuan</h4>
 <p>Menghitung himpunan pembangkit (dan basis Gröbner) dari I intersect J secara algoritmik.</p>
 <h4>Poin bahasan</h4>
-<p>Konstruksi ideal bantu t*I + (1 - t)*J di k[t, x_1, ..., x_n]; Teorema Eliminasi terhadap t: (t*I + (1 - t)*J) intersect k[x] = I intersect J.</p>
+<p>Konstruksi ideal bantu t*I + (1 - t)*J di k[t, x_1,..., x_n]; Teorema Eliminasi terhadap t: (t*I + (1 - t)*J) intersect k[x] = I intersect J.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk dua ideal I = &lt;f_1, ..., f_r&gt; dan J = &lt;g_1, ..., g_s&gt; di k[x_1, ..., x_n], berlaku I intersect J = (t*I + (1 - t)*J) intersect k[x_1, ..., x_n] dengan peubah bantu baru t.</p>
+<p>Untuk dua ideal I = &lt;f_1,..., f_r&gt; dan J = &lt;g_1,..., g_s&gt; di k[x_1,..., x_n], berlaku I intersect J = (t*I + (1 - t)*J) intersect k[x_1,..., x_n] dengan peubah bantu baru t.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: bentuk ideal K = &lt;t*f_1, ..., t*f_r, (1 - t)*g_1, ..., (1 - t)*g_s&gt; di k[t, x_1, ..., x_n]. Hitung basis Gröbner G_K terhadap urutan eliminasi dengan t &gt; x_1, ..., x_n (misalnya lex atau eliminasi blok). Elemen-elemen dalam G_K yang tidak memuat t membentuk basis Gröbner bagi I intersect J.</p>
+<p>Prosedur: bentuk ideal K = &lt;t*f_1,..., t*f_r, (1 - t)*g_1,..., (1 - t)*g_s&gt; di k[t, x_1,..., x_n]. Hitung basis Gröbner G_K terhadap urutan eliminasi dengan t &gt; x_1,..., x_n (misalnya lex atau eliminasi blok). Elemen-elemen dalam G_K yang tidak memuat t membentuk basis Gröbner bagi I intersect J.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh di Q[x, y]: cari irisan I = &lt;x&gt; dan J = &lt;y&gt;. Bentuk K = &lt;t*x, (1 - t)*y&gt; dengan lex (t &gt; x &gt; y). S(t*x, -t*y + y) = y*(t*x) + x*(-t*y + y) = x*y! Jadi basis Gröbner K memuat x*y (tanpa t), sehingga I intersect J = &lt;x*y&gt;. Latihan: hitung &lt;x - 1&gt; intersect &lt;x + 1&gt; di Q[x]. Kunci: &lt;t(x-1), (1-t)(x+1)&gt; memberi basis tanpa t yaitu &lt;(x-1)(x+1)&gt; = &lt;x^2 - 1&gt;.</p>
 <h4>Batas Cakupan</h4>
@@ -2052,7 +2052,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Kuosien ideal didefinisikan sebagai (I : J) = {f in k[x] | f*h in I untuk semua h in J}. Saturasi terhadap g adalah (I : g^inf) = {f in k[x] | ada m &gt;= 1 sehingga f * g^m in I}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk g tunggal: hitung basis {h_1, ..., h_p} dari I intersect &lt;g&gt;; karena setiap h_i in &lt;g&gt;, bagi tiap h_i dengan g untuk memperoleh basis (I : &lt;g&gt;) = &lt;h_1/g, ..., h_p/g&gt;. Untuk saturasi (I : g^inf): hitung basis Gröbner dari &lt;I, 1 - t*g&gt; dengan t dieliminasi, lalu ambil elemen bebas t.</p>
+<p>Untuk g tunggal: hitung basis {h_1,..., h_p} dari I intersect &lt;g&gt;; karena setiap h_i in &lt;g&gt;, bagi tiap h_i dengan g untuk memperoleh basis (I : &lt;g&gt;) = &lt;h_1/g,..., h_p/g&gt;. Untuk saturasi (I : g^inf): hitung basis Gröbner dari &lt;I, 1 - t*g&gt; dengan t dieliminasi, lalu ambil elemen bebas t.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh geometri: misalkan sistem persamaan menghasilkan V(I) di mana x*(y - 1) = 0 dan x^2 - x = 0, yakni I = &lt;x(y-1), x(x-1)&gt;. Untuk membuang cabang degenerasi x = 0, hitung saturasi (I : x^inf) = &lt;I, 1 - t*x&gt; intersect Q[x, y]. Karena 1 - t*x memaksa x invertible, t*x(x-1) + (1-tx)(x-1) = x - 1, dan t*x(y-1) + (1-tx)(y-1) = y - 1. Jadi (I : x^inf) = &lt;x - 1, y - 1&gt;, membuang tepat komponen x = 0! Latihan: hitung (&lt;x*y, x*z&gt; : &lt;x&gt;). Kunci: &lt;y, z&gt;.</p>
 <h4>Batas Cakupan</h4>
@@ -2090,15 +2090,15 @@
 <h4>Tujuan</h4>
 <p>Mendefinisikan ideal eliminasi ke-l dan menafsirkan makna geometrisnya sebagai proyeksi varietas.</p>
 <h4>Poin bahasan</h4>
-<p>Definisi I_l = I intersect k[x_{l+1}, ..., x_n]; interpretasi eliminasi peubah x_1, ..., x_l; kaitan V(I_l) dengan proyeksi pi_l(V(I)).</p>
+<p>Definisi I_l = I intersect k[x_{l+1},..., x_n]; interpretasi eliminasi peubah x_1,..., x_l; kaitan V(I_l) dengan proyeksi pi_l(V(I)).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Diberikan ideal I subseteq k[x_1, ..., x_n], ideal eliminasi ke-l adalah I_l = I intersect k[x_{l+1}, ..., x_n], yaitu himpunan semua polinomial di I yang hanya melibatkan peubah x_{l+1}, ..., x_n.</p>
+<p>Diberikan ideal I subseteq k[x_1,..., x_n], ideal eliminasi ke-l adalah I_l = I intersect k[x_{l+1},..., x_n], yaitu himpunan semua polinomial di I yang hanya melibatkan peubah x_{l+1},..., x_n.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Secara geometris, setiap titik solusi (a_1, ..., a_n) in V(I) memiliki proyeksi (a_{l+1}, ..., a_n) yang wajib memenuhi seluruh persamaan di I_l, sehingga pi_l(V(I)) subseteq V(I_l).</p>
+<p>Secara geometris, setiap titik solusi (a_1,..., a_n) in V(I) memiliki proyeksi (a_{l+1},..., a_n) yang wajib memenuhi seluruh persamaan di I_l, sehingga pi_l(V(I)) subseteq V(I_l).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: untuk I = &lt;x^2 + y^2 - 1, x - y&gt; di Q[x, y], eliminasi x menghasilkan I_1 = I intersect Q[y] = &lt;2y^2 - 1&gt;, yang memberikan semua nilai y yang mungkin untuk solusi sistem. Latihan: jika I = &lt;x - t, y - t^2&gt; di Q[t, x, y], polinomial apa yang ada di I_1 = I intersect Q[x, y]? Kunci: y - x^2 (eliminasi t).</p>
 <h4>Batas Cakupan</h4>
-<p>Proyeksi pi_l(V(I)) bisa merupakan subhimpunan sejati dari V(I_l) apabila ada solusi parsial di V(I_l) yang gagal diperluas ke peubah x_1, ..., x_l (dijelaskan oleh Teorema Perluasan di B38-19C).</p>
+<p>Proyeksi pi_l(V(I)) bisa merupakan subhimpunan sejati dari V(I_l) apabila ada solusi parsial di V(I_l) yang gagal diperluas ke peubah x_1,..., x_l (dijelaskan oleh Teorema Perluasan di B38-19C).</p>
 <h4>Keterkaitan</h4>
 <p>Prasyarat: B38-11C, B38-12B; langsung dihitung oleh Teorema Eliminasi B38-19B. Rujukan: Cox, Little &amp; O'Shea (2015), Bab 3.1.</p>
 <h4>Kesalahan umum</h4>
@@ -2111,15 +2111,15 @@
 <h4>Tujuan</h4>
 <p>Menggunakan basis Gröbner lex (atau urutan blok eliminasi) untuk mengekstrak basis ideal eliminasi I_l.</p>
 <h4>Poin bahasan</h4>
-<p>Teorema Eliminasi: G_l = G intersect k[x_{l+1}, ..., x_n] adalah basis Gröbner untuk I_l; bukti lewat sifat suku pemimpin lex.</p>
+<p>Teorema Eliminasi: G_l = G intersect k[x_{l+1},..., x_n] adalah basis Gröbner untuk I_l; bukti lewat sifat suku pemimpin lex.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema Eliminasi: misalkan G adalah basis Gröbner bagi I terhadap urutan lex dengan x_1 &gt; x_2 &gt; ... &gt; x_n. Maka untuk setiap 0 &lt;= l &lt; n, himpunan G_l = G intersect k[x_{l+1}, ..., x_n] merupakan basis Gröbner bagi ideal eliminasi I_l.</p>
+<p>Teorema Eliminasi: misalkan G adalah basis Gröbner bagi I terhadap urutan lex dengan x_1 &gt; x_2 &gt;... &gt; x_n. Maka untuk setiap 0 &lt;= l &lt; n, himpunan G_l = G intersect k[x_{l+1},..., x_n] merupakan basis Gröbner bagi ideal eliminasi I_l.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Bukti singkat: untuk sebarang tak-nol f in I_l, lt(f) berada di k[x_{l+1}, ..., x_n] dan harus habis dibagi oleh lt(g) untuk suatu g in G. Pada urutan lex, jika lt(g) tidak memuat x_1, ..., x_l, maka seluruh suku lain di g yang lebih kecil dari lt(g) juga tidak mungkin memuat x_1, ..., x_l! Jadi g in G_l.</p>
+<p>Bukti singkat: untuk sebarang tak-nol f in I_l, lt(f) berada di k[x_{l+1},..., x_n] dan harus habis dibagi oleh lt(g) untuk suatu g in G. Pada urutan lex, jika lt(g) tidak memuat x_1,..., x_l, maka seluruh suku lain di g yang lebih kecil dari lt(g) juga tidak mungkin memuat x_1,..., x_l! Jadi g in G_l.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: sistem x^2 + y + z = 1, x + y^2 + z = 1, x^2 + y + z^2 = 1 di lex (x &gt; y &gt; z) memiliki basis Gröbner: g_1 = x + y + z^2 - 1, g_2 = y^2 - y - z^2 + z, g_3 = 2yz^2 + z^4 - z^2, g_4 = z^6 - 4z^4 + 4z^3 - z^2. Di sini G_1 = {g_2, g_3, g_4} adalah basis Gröbner bagi I_1 (eliminasi x), dan G_2 = {g_4} adalah basis Gröbner bagi I_2 (eliminasi x dan y), langsung memberi persamaan univariat dalam z saja! Latihan: mengapa bukti di atas gagal jika kita memakai urutan grlex atau grevlex? Kunci: karena pada grlex, lt(g) = y^3 bisa saja lebih besar daripada suku x*y di dalam g yang masih memuat x.</p>
 <h4>Batas Cakupan</h4>
-<p>Teorema Eliminasi tetap berlaku jika lex digantikan oleh urutan blok eliminasi (B38-12E) yang menempatkan blok {x_1, ..., x_l} di atas blok {x_{l+1}, ..., x_n}.</p>
+<p>Teorema Eliminasi tetap berlaku jika lex digantikan oleh urutan blok eliminasi (B38-12E) yang menempatkan blok {x_1,..., x_l} di atas blok {x_{l+1},..., x_n}.</p>
 <h4>Keterkaitan</h4>
 <p>Prasyarat: B38-19A, B38-14E; dilanjutkan ke Teorema Perluasan B38-19C. Rujukan: Cox, Little &amp; O'Shea (2015), Bab 3.1.</p>
 </details>
@@ -2130,9 +2130,9 @@
 <h4>Tujuan</h4>
 <p>Mengidentifikasi titik solusi parsial yang gagal diperluas (solusi menuju tak hingga) menggunakan koefisien pemimpin polinomial dalam x_1.</p>
 <h4>Poin bahasan</h4>
-<p>Pernyataan Teorema Perluasan atas medan tertutup aljabar C; penulisan g_i = c_i(x_2, ..., x_n) x_1^(N_i) + ...; kondisi c_i(a_2, ..., a_n) != 0.</p>
+<p>Pernyataan Teorema Perluasan atas medan tertutup aljabar C; penulisan g_i = c_i(x_2,..., x_n) x_1^(N_i) +...; kondisi c_i(a_2,..., a_n) != 0.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema Perluasan (Extension Theorem): misalkan G = {g_1, ..., g_t} adalah basis Gröbner bagi I subseteq C[x_1, ..., x_n] terhadap lex (x_1 &gt; ... &gt; x_n). Untuk tiap g_i in G, tuliskan g_i = c_i(x_2, ..., x_n) * x_1^(N_i) + (suku berderajat x_1 lebih kecil). Jika suatu solusi parsial a' = (a_2, ..., a_n) in V(I_1) bukan merupakan akar bersama dari semua c_i (yaitu (c_1(a'), ..., c_t(a')) tidak semuanya nol), maka terdapat a_1 in C sehingga (a_1, a_2, ..., a_n) in V(I).</p>
+<p>Teorema Perluasan (Extension Theorem): misalkan G = {g_1,..., g_t} adalah basis Gröbner bagi I subseteq C[x_1,..., x_n] terhadap lex (x_1 &gt;... &gt; x_n). Untuk tiap g_i in G, tuliskan g_i = c_i(x_2,..., x_n) * x_1^(N_i) + (suku berderajat x_1 lebih kecil). Jika suatu solusi parsial a' = (a_2,..., a_n) in V(I_1) bukan merupakan akar bersama dari semua c_i (yaitu (c_1(a'),..., c_t(a')) tidak semuanya nol), maka terdapat a_1 in C sehingga (a_1, a_2,..., a_n) in V(I).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Secara geometris, jika semua koefisien pemimpin c_i(a') lenyap sekaligus, maka solusi x_1 'kabur ke tak-hingga' pada titik proyeksi a' tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2149,9 +2149,9 @@
 <h4>Tujuan</h4>
 <p>Menyelesaikan sistem polinomial berdimensi nol dari basis Gröbner lex melalui substitusi balik berantai.</p>
 <h4>Poin bahasan</h4>
-<p>Struktur segitiga (triangular form) pada basis lex berdimensi nol; pencarian akar polinomial univariat di x_n; substitusi bertingkat ke G_{n-2}, ..., G_0; pengaitan dengan isolasi akar Bab 10.</p>
+<p>Struktur segitiga (triangular form) pada basis lex berdimensi nol; pencarian akar polinomial univariat di x_n; substitusi bertingkat ke G_{n-2},..., G_0; pengaitan dengan isolasi akar Bab 10.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada sistem berdimensi nol yang basis Gröbner lex-nya berbentuk {g_1(x_1, ..., x_n), ..., g_k(x_n)}, elemen paling bawah g_k hanya bergantung pada x_n.</p>
+<p>Pada sistem berdimensi nol yang basis Gröbner lex-nya berbentuk {g_1(x_1,..., x_n),..., g_k(x_n)}, elemen paling bawah g_k hanya bergantung pada x_n.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur substitusi balik: (1) temukan semua akar x_n = alpha_n dari polinomial univariat g_k(x_n) = 0 (dengan pemfaktoran atau isolasi VCA Bab 10); (2) substitusikan alpha_n ke dalam G_{n-2} untuk memperoleh polinomial univariat dalam x_{n-1}, hitung gcd-nya bila lebih dari satu persamaan, lalu cari akarnya; (3) ulangi mundur hingga x_1.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2170,7 +2170,7 @@
 <h4>Poin bahasan</h4>
 <p>Kriteria Finiteness Theorem: I berdimensi nol &lt;=&gt; untuk setiap x_i ada pangkat murni x_i^(m_i) in &lt;lt(G)&gt;; jumlah solusi dengan multiplisitas = dim_k k[x]/I.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema Keterhinggaan (Finiteness Theorem): atas medan tertutup aljabar C, ideal I subseteq C[x_1, ..., x_n] memiliki himpunan solusi berhingga V(I) (berdimensi nol) jika dan hanya jika untuk setiap peubah x_i (i = 1, ..., n), terdapat paling sedikit satu elemen g in G (basis Gröbner) yang suku pemimpinnya berupa pangkat murni c * x_i^(m_i) (m_i &gt;= 0).</p>
+<p>Teorema Keterhinggaan (Finiteness Theorem): atas medan tertutup aljabar C, ideal I subseteq C[x_1,..., x_n] memiliki himpunan solusi berhingga V(I) (berdimensi nol) jika dan hanya jika untuk setiap peubah x_i (i = 1,..., n), terdapat paling sedikit satu elemen g in G (basis Gröbner) yang suku pemimpinnya berupa pangkat murni c * x_i^(m_i) (m_i &gt;= 0).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika kondisi ini terpenuhi, himpunan monom di luar &lt;lt(G)&gt; (disebut standar monomial) berjumlah berhingga D = dim_C(C[x]/I), dan banyaknya solusi berbeda di V(I) paling banyak D (tepat D jika I adalah ideal radikal).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2212,9 +2212,9 @@
 <h4>Poin bahasan</h4>
 <p>Kasus parametrik polinomial lewat eliminasi I_l; kasus parametrik rasional dengan peubah bantu saturasi 1 - y_0 * prod q_i(t) untuk membuang penyebut nol.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk kurva/permukaan parametrik polinomial x_i = f_i(t_1, ..., t_m), persamaan implisit diperoleh langsung dari ideal eliminasi &lt;x_1 - f_1, ..., x_n - f_n&gt; intersect k[x_1, ..., x_n].</p>
+<p>Untuk kurva/permukaan parametrik polinomial x_i = f_i(t_1,..., t_m), persamaan implisit diperoleh langsung dari ideal eliminasi &lt;x_1 - f_1,..., x_n - f_n&gt; intersect k[x_1,..., x_n].</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk parametrik rasional x_i = p_i(t) / q_i(t), bentuk ideal &lt;q_1(t) x_1 - p_1(t), ..., q_n(t) x_n - p_n(t), 1 - y_0 * lcm(q_i)&gt; lalu eliminasi peubah t dan y_0 (menggunakan saturasi terhadap penyebut agar titik kutub q_i(t) = 0 tidak merusak persamaan implisit).</p>
+<p>Untuk parametrik rasional x_i = p_i(t) / q_i(t), bentuk ideal &lt;q_1(t) x_1 - p_1(t),..., q_n(t) x_n - p_n(t), 1 - y_0 * lcm(q_i)&gt; lalu eliminasi peubah t dan y_0 (menggunakan saturasi terhadap penyebut agar titik kutub q_i(t) = 0 tidak merusak persamaan implisit).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh parametrik lingkaran rasional: x = (1 - t^2)/(1 + t^2), y = 2t/(1 + t^2). Bentuk ideal &lt;(1 + t^2)x - (1 - t^2), (1 + t^2)y - 2t, 1 - w*(1 + t^2)&gt;. Eliminasi t dan w menghasilkan basis tunggal &lt;x^2 + y^2 - 1&gt;! Tanpa persamaan 1 - w*(1 + t^2), solusi palsu t^2 = -1 akan ikut terbawa. Latihan: cari persamaan implisit dari parametrik polinomial x = t^2, y = t^3 - t. Kunci: eliminasi t dari &lt;x - t^2, y - t^3 + t&gt; memberi y^2 - x*(x - 1)^2 = 0.</p>
 <h4>Batas Cakupan</h4>
@@ -2269,9 +2269,9 @@
 <h4>Tujuan</h4>
 <p>Mengodekan hipotesis dan konklusi teorema geometri bidang ke dalam polinomial dan membuktikannya lewat Trik Rabinowitsch dan saturasi.</p>
 <h4>Poin bahasan</h4>
-<p>Penetapan koordinat bebas dan terikat; ideal hipotesis H = &lt;h_1, ..., h_r&gt;; konklusi g; penanganan kondisi non-degenerasi via saturasi atau peubah bantu.</p>
+<p>Penetapan koordinat bebas dan terikat; ideal hipotesis H = &lt;h_1,..., h_r&gt;; konklusi g; penanganan kondisi non-degenerasi via saturasi atau peubah bantu.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Suatu konklusi geometri g = 0 mengikuti secara umum dari hipotesis h_1 = 0, ..., h_r = 0 (di luar kasus degenerasi s != 0) jika g berada dalam radikal (H : s^inf), atau secara ekuivalen 1 in &lt;h_1, ..., h_r, 1 - t*g, 1 - u*s&gt;.</p>
+<p>Suatu konklusi geometri g = 0 mengikuti secara umum dari hipotesis h_1 = 0,..., h_r = 0 (di luar kasus degenerasi s != 0) jika g berada dalam radikal (H : s^inf), atau secara ekuivalen 1 in &lt;h_1,..., h_r, 1 - t*g, 1 - u*s&gt;.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah pembuktian otomatis: (1) tempatkan koordinat awal secara kanonik (misalnya titik A = (0, 0), B = (u_1, 0)) untuk menghilangkan simetri translasi/rotasi; (2) tuliskan kolinearitas, tegak lurus, dan jarak kuadrat sebagai polinomial h_i; (3) uji apakah 1 in &lt;H, 1 - t*g&gt; (atau dengan saturasi kondisi non-degenerasi).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2313,7 +2313,7 @@
 <h4>Poin bahasan</h4>
 <p>Representasi pohon ekspresi umum; bentuk rekursif (CRE / recursive representation) untuk GCD &amp; faktorisasi; bentuk terdistribusi (distributed sparse) terurut untuk basis Gröbner.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam representasi rekursif, polinomial di k[x_1, ..., x_n] disimpan sebagai polinomial univariat dalam x_n yang koefisiennya berada di k[x_1, ..., x_{n-1}]. Dalam representasi terdistribusi, polinomial disimpan sebagai daftar terurut pasangan (koefisien, vektor_eksponen) menurut urutan monomial &gt;.</p>
+<p>Dalam representasi rekursif, polinomial di k[x_1,..., x_n] disimpan sebagai polinomial univariat dalam x_n yang koefisiennya berada di k[x_1,..., x_{n-1}]. Dalam representasi terdistribusi, polinomial disimpan sebagai daftar terurut pasangan (koefisien, vektor_eksponen) menurut urutan monomial &gt;.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Representasi rekursif unggul untuk pembagian dan GCD bertingkat, sedangkan representasi terdistribusi (terutama dengan pengkodean eksponen terkemas bit-packed) unggul untuk pembagian multivariat dan S-polinomial basis Gröbner.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2372,11 +2372,11 @@
 <h4>Poin bahasan</h4>
 <p>Lema Schwartz-Zippel untuk uji nol probabilistik polinomial multivariat; pengecekan sertifikat eksak (s*f + t*g = d, pembagian balik); validasi akar substitusi balik.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Lema Schwartz-Zippel: jika P in F[x_1, ..., x_n] adalah polinomial tak-nol berderajat total d dan nilai r_1, ..., r_n dipilih secara acak seragam dari himpunan berhingga S subseteq F, maka peluang P(r_1, ..., r_n) = 0 paling besar adalah d / |S|.</p>
+<p>Lema Schwartz-Zippel: jika P in F[x_1,..., x_n] adalah polinomial tak-nol berderajat total d dan nilai r_1,..., r_n dipilih secara acak seragam dari himpunan berhingga S subseteq F, maka peluang P(r_1,..., r_n) = 0 paling besar adalah d / |S|.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Dalam alur kerja komputasi simbolik: (1) uji kesamaan dua ekspresi polinomial raksasa dengan mengevaluasi keduanya di beberapa titik acak modulo prima besar p (misalnya p sekitar 2^31); (2) selalu verifikasi hasil GCD, Bezout, faktorisasi, dan basis Gröbner dengan memeriksa sertifikat eksaknya (perkalian balik atau reduksi S-polinomial ke 0).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: setelah memfaktorkan polinomial berderajat 20 menjadi prod g_i, daripada langsung percaya, uji apakah deg(prod g_i) = 20, lc cocok, dan evaluasi selisih f(r) - prod g_i(r) mod p di 3 titik acak; peluang bug lolos untuk p = 10^9 + 7 dan d = 20 kurang dari (20 / 10^9)^3. Latihan: berapa peluang maksimal f(r) = 0 secara kebetulan jika deg(f) = 10, f != 0, dan r diambil acak dari {0, ..., 999}? Kunci: 10/1000 = 0.01 (1%).</p>
+<p>Contoh: setelah memfaktorkan polinomial berderajat 20 menjadi prod g_i, daripada langsung percaya, uji apakah deg(prod g_i) = 20, lc cocok, dan evaluasi selisih f(r) - prod g_i(r) mod p di 3 titik acak; peluang bug lolos untuk p = 10^9 + 7 dan d = 20 kurang dari (20 / 10^9)^3. Latihan: berapa peluang maksimal f(r) = 0 secara kebetulan jika deg(f) = 10, f != 0, dan r diambil acak dari {0,..., 999}? Kunci: 10/1000 = 0.01 (1%).</p>
 <h4>Batas Cakupan</h4>
 <p>Uji probabilistik Schwartz-Zippel cocok untuk penyaringan cepat dan unit testing; untuk bukti matematis formal akhir tetap wajib memakai verifikasi deterministik eksak.</p>
 <h4>Keterkaitan</h4>
