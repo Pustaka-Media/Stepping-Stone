@@ -1,4358 +1,1382 @@
 <h1>Analisis Argumen: Premis, Validitas, dan Kebenaran</h1>
-
 <h2>Daftar Bab Buku 32</h2>
-
-<p><strong>Batas Cakupan:</strong> anatomi argumen — premis, kesimpulan, kevalidan yang berbeda dari kebenaran — dan cara menelaah klaim; aturan inferensi menjadi milik Buku 12–13, daftar falasi menjadi milik Buku 31, uji penalaran pada data menjadi milik cabang Statistika.</p>
-
+<p><strong>Batas Cakupan:</strong> Buku <em>Analisis Argumen: Premis, Validitas, dan Kebenaran</em> membahas anatomi argumen (premis eksplisit, premis tersembunyi, kesimpulan), pembedaan tegas antara validitas deduktif dan kebenaran faktual, konsep argumen sehat (<em>sound</em>), kekuatan induktif, standardisasi dan tabel analisis argumen, strategi bantahan objektif, serta kajian kasus surat pembaca dan debat calon ketua. Aturan inferensi formal menjadi milik Buku 12–13, katalog falasi lengkap menjadi milik Buku 31, dan uji inferensi statistik pada data menjadi milik cabang Statistika.</p>
+<p><strong>Konvensi Notasi &amp; Sumber Utama:</strong> Bentuk argumen baku ditulis $P_1, P_2 \therefore K$; penilaian struktur dipisahkan dari penilaian isi. Rujukan utama: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>, <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>, <a href="https://plato.stanford.edu/entries/fallacies/">Hansen (2020)</a>, dan <a href="https://home.iitk.ac.in/~avrs/PH142/Books/Frances_Howard-Snyder,_Daniel_Howard-Snyder,_Ryan_Wasserman_The_Power_of_Logic_4th_Edition____2009.pdf">Howard-Snyder dkk. (2009)</a>.</p>
 <details>
 <summary><h2>Bab 1: Memilah premis dan kesimpulan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui menandai penanda kata; Menuliskan bentuk baku; Contoh paragraf; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilah premis dan kesimpulan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menandai penanda kata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai penanda kata secara tepat dalam rangkaian memilah premis dan kesimpulan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai penanda kata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai penanda kata dalam memilah premis dan kesimpulan</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai penanda kata sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — menandai penanda kata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilah premis dan kesimpulan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai penanda kata diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai penanda kata pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai penanda kata dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada menandai penanda kata, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai penanda kata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai penanda kata dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilah premis dan kesimpulan. Ruang subbab berikutnya ("Menuliskan bentuk baku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menandai penanda kata meletakkan bekal bagi seluruh rangkaian memilah premis dan kesimpulan. Ke depan, hasilnya diteruskan ke "Menuliskan bentuk baku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai penanda kata sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menuliskan bentuk baku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan bentuk baku secara tepat dalam rangkaian memilah premis dan kesimpulan. Pada akhir subbab, pembaca sanggup membedakan menuliskan bentuk baku dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilah premis dan kesimpulan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan bentuk baku dalam memilah premis dan kesimpulan</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan bentuk baku dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — menuliskan bentuk baku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilah premis dan kesimpulan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan bentuk baku bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan bentuk baku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilah premis dan kesimpulan diambil kasus yang memuat menuliskan bentuk baku, lalu menuliskan bentuk baku dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan bentuk baku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan bentuk baku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilah premis dan kesimpulan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai penanda kata") dan subbab berikutnya ("Contoh paragraf") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai penanda kata" sebagai bekal masuk; tanpa bekal itu, menuliskan bentuk baku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh paragraf", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan memilah premis dan kesimpulan dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh paragraf</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh paragraf secara tepat dalam rangkaian memilah premis dan kesimpulan. Pada akhir subbab, pembaca sanggup membedakan contoh paragraf dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilah premis dan kesimpulan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh paragraf dalam memilah premis dan kesimpulan</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh paragraf, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh paragraf) diurai lebih dulu, sebab kekeliruan pada memilah premis dan kesimpulan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh paragraf.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh paragraf, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilah premis dan kesimpulan yang memuat contoh paragraf: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada contoh paragraf baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh paragraf diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh paragraf, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilah premis dan kesimpulan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan bentuk baku") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan bentuk baku" sebagai bekal masuk; tanpa bekal itu, contoh paragraf kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memilah premis dan kesimpulan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam memilah premis dan kesimpulan</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilah premis dan kesimpulan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilah premis dan kesimpulan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilah premis dan kesimpulan. Ruang subbab sebelumnya ("Contoh paragraf") dan subbab berikutnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh paragraf" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilah premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilah premis secara tepat dalam rangkaian memilah premis dan kesimpulan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memilah premis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilah premis dalam memilah premis dan kesimpulan</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilah premis, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — latihan memilah premis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilah premis dan kesimpulan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilah premis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilah premis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilah premis dan kesimpulan yang memuat latihan memilah premis: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada latihan memilah premis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilah premis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilah premis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilah premis dan kesimpulan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memilah premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memilah premis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian memilah premis dan kesimpulan. Pada akhir subbab, pembaca sanggup membedakan menilai validitas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilah premis dan kesimpulan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam memilah premis dan kesimpulan</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai validitas, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menilai validitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilah premis dan kesimpulan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai validitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai validitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilah premis dan kesimpulan yang memuat menilai validitas: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada menilai validitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai validitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai validitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilah premis dan kesimpulan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilah premis" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memilah premis dan kesimpulan untuk dipakai pada bab berikutnya, "Premis tersembunyi". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menilai validitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini melatih pembaca mengidentifikasi pernyataan yang mendukung dan pernyataan yang didukung dalam sebuah argumen; pembahasan belum menilai kebenaran premis atau validitas penalaran secara mendalam. Pengantar tentang argumen dan bentuk penyajiannya dapat dibaca dalam <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Mengenali kata penanda premis ('karena', 'sebab') dan kesimpulan ('jadi', 'oleh karena itu')</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengenalkan kata atau ungkapan yang kerap memberi petunjuk tentang fungsi pernyataan dalam argumen. Penanda membantu pembaca menemukan dugaan premis dan kesimpulan, tetapi tidak menggantikan pemeriksaan hubungan dukungan antarklaim.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menandai kata penanda yang muncul dalam sedikitnya empat kalimat dan mengusulkan fungsi pernyataan yang ditandainya dengan alasan kontekstual.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Penanda premis antara lain “karena”, “sebab”, “mengingat”, dan “berdasarkan fakta bahwa”.</li>
+<li>Penanda kesimpulan antara lain “jadi”, “maka”, “oleh karena itu”, dan “dengan demikian”.</li>
+<li>Penanda merupakan petunjuk kebahasaan, bukan bukti bahwa sebuah argumen valid atau bahwa premisnya benar.</li>
+<li>Kata yang sama dapat berfungsi berbeda menurut konteks; “karena” juga dapat memperkenalkan sebab dalam penjelasan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Premis adalah pernyataan yang diajukan sebagai dukungan bagi pernyataan lain, sedangkan kesimpulan adalah pernyataan yang dukungannya sedang diajukan. Dalam skema sederhana, premis ditulis $P_1, P_2$ dan kesimpulan ditulis $K$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Temukan penanda, tandai klausa yang berdekatan, lalu tanyakan pernyataan mana yang dimaksudkan sebagai alasan dan mana yang hendak didukung. Periksa kembali hubungan tersebut dengan membaca kalimat tanpa penanda; jangan menetapkan fungsi hanya dari satu kata.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Jalan di depan sekolah basah karena hujan turun sejak pagi.” Kata “karena” memperkenalkan klausa sebab, tetapi kalimat ini sendiri dapat menjadi penjelasan, bukan argumen untuk menerima klaim bahwa hujan turun. Latihan: tandai penanda dan calon premis atau kesimpulan pada empat kalimat yang memuat kata “sebab”, “jadi”, atau “oleh karena itu”; berikan satu alasan untuk tiap penandaan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas petunjuk bahasa, bukan daftar lengkap penanda atau teori sebab-akibat; klasifikasi argumen dibahas lebih lanjut pada Subbab C.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan membedakan kalimat pernyataan dari pertanyaan; langkah berikutnya ialah menuliskan argumen secara baku, selaras dengan pengantar logika Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap setiap klausa setelah “karena” pasti premis dan setiap kalimat setelah “jadi” pasti kesimpulan suatu argumen.</p>
+</details>
+<details>
+<summary><h3>B. Menulis ulang paragraf ke bentuk argumen baku bernomor (P1, P2 ∴ K)</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengubah argumen dalam paragraf menjadi susunan yang memudahkan pemeriksaan struktur. Penulisan ulang mempertahankan makna dan tidak menambahkan alasan yang tidak dinyatakan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyusun satu paragraf berisi dua premis dan satu kesimpulan ke dalam bentuk bernomor tanpa mengubah isi pernyataannya.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Setiap premis diberi label berurutan, misalnya P1 dan P2; kesimpulan ditandai K.</li>
+<li>Simbol $\therefore$ dibaca “oleh karena itu” dan memisahkan premis dari kesimpulan.</li>
+<li>Pernyataan yang sama maknanya boleh dirapikan secara tata bahasa, tetapi jangan diperluas atau dilemahkan.</li>
+<li>Jika suatu paragraf memuat beberapa klaim, pilih hanya pernyataan yang berperan dalam argumen yang sedang direkonstruksi.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Bentuk baku menampilkan premis secara terpisah dan meletakkan kesimpulan setelahnya: $P_1, P_2 \therefore K$. Label P1 dan P2 menandai posisi pernyataan, bukan tingkat kebenaran atau kekuatan dukungannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Parafrase paragraf secara hati-hati, tentukan klaim yang didukung, lalu tulis alasan yang dinyatakan sebagai P1, P2, dan seterusnya. Letakkan $\therefore$ sebelum K dan cocokkan kembali setiap baris dengan kalimat asal untuk memastikan tidak ada isi yang disisipkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Semua buku yang dipinjam harus dikembalikan. Buku ini dipinjam. Jadi, buku ini harus dikembalikan.” Bentuknya: P1. Semua buku yang dipinjam harus dikembalikan. P2. Buku ini dipinjam. $\therefore$ K. Buku ini harus dikembalikan. Latihan: ubah satu paragraf berisi dua alasan dan satu kesimpulan menjadi bentuk baku; pastikan ketiga pernyataannya dapat ditelusuri ke teks asal.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya merekonstruksi susunan argumen dan belum menentukan apakah kesimpulannya mengikuti premis secara valid.</p>
+<h4>Keterkaitan</h4><p>Kemampuan mengenali penanda pada Subbab A menjadi prasyarat; bentuk baku ini menyiapkan analisis validitas yang dibahas dalam materi lanjutan, sebagaimana pengantar formal dalam Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang harus dicegah ialah memasukkan klaim yang tidak tertulis sebagai premis hanya agar kesimpulan tampak lebih kuat.</p>
+</details>
+<details>
+<summary><h3>C. Membedakan argumen dari penjelasan sebab-akibat dan laporan deskriptif</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membedakan tiga fungsi wacana: mendukung suatu klaim, menerangkan mengapa sesuatu terjadi, dan melaporkan keadaan. Pembedaan ditentukan oleh maksud dan hubungan antarklaim, bukan semata-mata bentuk kalimat.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan sedikitnya enam cuplikan sebagai argumen, penjelasan, atau laporan deskriptif serta menyebutkan petunjuk yang mendasari klasifikasi.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Argumen menawarkan alasan agar pembaca menerima suatu kesimpulan yang masih perlu didukung.</li>
+<li>Penjelasan mengandaikan suatu kejadian atau fakta dan memberikan sebab atau uraian tentang mengapa hal itu terjadi.</li>
+<li>Laporan deskriptif menyampaikan informasi atau rangkaian kejadian tanpa secara jelas mengajukan kesimpulan yang didukung.</li>
+<li>Satu teks dapat memiliki lebih dari satu fungsi; unit yang dianalisis perlu dibatasi dengan jelas.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Dalam argumen, relasi utamanya ialah dukungan: premis diajukan untuk menerima kesimpulan. Dalam penjelasan sebab-akibat, relasi utamanya ialah penerangan atas kejadian atau fakta; kata “karena” dapat muncul pada keduanya dan tidak cukup untuk menentukan kategori (Groarke, 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan klaim utama, lalu tanyakan apakah teks berusaha membuat pembaca menerima klaim itu atau menjelaskan fakta yang sudah diterima. Jika tidak ada klaim yang didukung maupun fakta yang diterangkan, klasifikasikan sebagai laporan deskriptif sementara dan catat bukti kebahasaannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Pintu otomatis terbuka karena sensor mendeteksi seseorang.” Jika pembaca menerima bahwa pintu terbuka dan kalimat menerangkan penyebabnya, fungsinya adalah penjelasan. Sebaliknya, “Sensor mendeteksi seseorang; karena itu pintu otomatis terbuka” dapat dibaca sebagai argumen yang mengajukan kesimpulan. Latihan: klasifikasikan tiga cuplikan tentang lampu padam, antrean, dan jadwal kereta; untuk tiap cuplikan, tulis satu kalimat alasan klasifikasi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menguji kebenaran penjelasan kausal atau mengelompokkan kekeliruan informal secara terperinci.</p>
+<h4>Keterkaitan</h4><p>Pengenalan penanda dari Subbab A menjadi bekal, sedangkan pembahasan struktur argumen informal lebih luas dapat dirujuk pada Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyebut setiap kalimat yang memuat hubungan sebab-akibat sebagai argumen, meskipun kalimat itu hanya menerangkan kejadian yang telah diterima.</p>
+</details>
+<details>
+<summary><h3>D. Menangani kesimpulan yang diletakkan di awal atau tengah paragraf</h3></summary>
+<p><strong>Brief:</strong> Subbab ini melatih pembaca menemukan kesimpulan tanpa bergantung pada urutan kalimat. Argumen dapat menyatakan kesimpulan sebelum, di antara, atau sesudah alasan-alasannya.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi kesimpulan dan mengurutkan kembali pernyataan dalam bentuk baku pada tiga paragraf dengan posisi kesimpulan yang berbeda.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Penanda seperti “oleh karena itu” dapat muncul sebelum atau setelah kesimpulan, bergantung pada susunan kalimat.</li>
+<li>Kesimpulan awal dapat diikuti alasan, misalnya “Kita perlu berangkat sekarang, sebab kereta terakhir tiba pukul sembilan”.</li>
+<li>Kesimpulan tengah dapat diapit oleh alasan, sehingga pembaca perlu memetakan fungsi setiap klausa.</li>
+<li>Urutan bentuk baku mengikuti fungsi pernyataan, bukan urutan kemunculannya dalam paragraf.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Kesimpulan adalah klaim yang hendak didukung, termasuk ketika posisinya bukan di akhir paragraf. Bentuk baku menata ulang pernyataan sebagai $P_1, P_2 \therefore K$ agar hubungan dukungan lebih mudah diperiksa (Howard-Snyder dkk., 2009).</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi semua pernyataan, tentukan klaim yang hendak diterima pembaca, lalu cari alasan yang ditawarkan untuk klaim itu. Susun kembali alasan sebagai P1, P2, dan seterusnya, kemudian tempatkan klaim tersebut sebagai K tanpa mengubah makna.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Kita sebaiknya membawa payung, sebab prakiraan menyebutkan hujan dan perjalanan pulang kita dilakukan dengan berjalan kaki.” K ialah “Kita sebaiknya membawa payung”; kedua klausa sesudah “sebab” menjadi alasan yang diajukan. Bentuk baku: P1. Prakiraan menyebutkan hujan. P2. Perjalanan pulang dilakukan dengan berjalan kaki. $\therefore$ K. Kita sebaiknya membawa payung. Latihan: analisis tiga paragraf yang masing-masing menempatkan kesimpulan di awal, tengah, dan akhir; tulis satu bentuk baku untuk tiap paragraf.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur posisi dan fungsi pernyataan, bukan mengisi premis yang tidak dinyatakan secara eksplisit.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman penanda pada Subbab A dan penulisan baku pada Subbab B; Howard-Snyder dkk. (2009) menjadi rujukan untuk latihan membaca argumen dalam bahasa sehari-hari.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menetapkan kalimat terakhir sebagai kesimpulan secara otomatis tanpa memeriksa apa yang sebenarnya hendak didukung.</p>
+</details>
+<details>
+<summary><h3>E. Latihan memilah premis dan kesimpulan dari tiga kutipan pendek</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menggabungkan pengenalan penanda, pembacaan konteks, dan penulisan bentuk baku melalui tiga kutipan pendek. Jawaban perlu menunjukkan alasan klasifikasi, bukan hanya menyalin kata tertentu.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menganalisis tiga kutipan dengan mencatat pernyataan pembentuk, calon premis, calon kesimpulan, dan penanda atau alasan tekstualnya.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Pisahkan klausa yang menyatakan fakta atau pendapat dari kata penghubungnya.</li>
+<li>Tentukan apakah kutipan benar-benar mengajukan dukungan, bukan hanya laporan atau penjelasan.</li>
+<li>Periksa posisi kesimpulan serta kemungkinan bahwa penanda tidak menunjukkan fungsi argumen.</li>
+<li>Jika klasifikasi masih ambigu, tuliskan pembacaan yang paling didukung teks dan jelaskan batas kepastiannya.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk latihan ini, P menandai pernyataan yang diajukan sebagai alasan, K menandai klaim yang didukung, dan $\therefore$ menunjukkan peralihan dari alasan ke kesimpulan. Penetapan label harus didukung oleh hubungan yang tampak dalam kutipan (Groarke, 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca kutipan secara utuh, tandai setiap pernyataan, temukan klaim yang hendak didukung, lalu tulis premis dan kesimpulan dalam bentuk baku. Akhiri dengan satu kalimat yang menerangkan bukti tekstual bagi keputusan tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Kutipan 1: “Perpustakaan tutup pada hari Minggu; jadi, kita perlu meminjam buku itu pada hari Sabtu.” Analisis yang mungkin: P1. Perpustakaan tutup pada hari Minggu. $\therefore$ K. Kita perlu meminjam buku itu pada hari Sabtu. Kutipan 2: “Jalan menjadi licin karena hujan turun sejak pagi.” Kutipan ini paling wajar dibaca sebagai penjelasan, bukan argumen yang jelas. Kutipan 3: “Kegiatan dimulai pukul delapan, dan peserta mengisi daftar hadir di pintu masuk.” Ini merupakan laporan deskriptif tanpa kesimpulan yang tampak. Latihan: untuk setiap kutipan, tulis klasifikasi, bentuk baku bila ada argumen, dan satu alasan; pada kutipan 2 dan 3, jelaskan mengapa tidak memaksakan adanya premis dan kesimpulan.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini memeriksa identifikasi struktur dasar dan tidak meminta penilaian apakah anjuran atau penjelasan dalam kutipan benar.</p>
+<h4>Keterkaitan</h4><p>Subbab A–D menyediakan perangkat yang dipakai dalam latihan ini; pembedaan argumen dan jenis wacana juga dibahas oleh Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dicegah ialah selalu mengubah setiap kutipan menjadi argumen meskipun tidak ada klaim yang ditawarkan sebagai kesimpulan.</p>
+</details>
+<details>
+<summary><h3>F. Daftar periksa kelengkapan identifikasi pernyataan pembentuk argumen</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyediakan daftar periksa untuk menilai apakah rekonstruksi argumen sudah mencakup unsur yang dinyatakan dalam teks. Daftar ini memeriksa kelengkapan identifikasi, bukan kebenaran premis atau kualitas inferensi.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menggunakan daftar periksa untuk mengaudit satu rekonstruksi argumen dan menunjukkan bagian yang perlu diperbaiki dengan merujuk pada teks sumber.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Apakah setiap pernyataan yang diberi label P atau K benar-benar terdapat atau terparafrase setia dalam teks?</li>
+<li>Apakah kesimpulan ditentukan dari fungsi dukungannya, bukan dari posisi atau satu kata penanda saja?</li>
+<li>Apakah seluruh alasan yang dinyatakan dan relevan bagi kesimpulan telah dicatat?</li>
+<li>Apakah laporan atau penjelasan telah dibedakan dari argumen sebelum diberi bentuk baku?</li>
+<li>Apakah penulisan ulang mempertahankan cakupan dan maksud klaim tanpa menambahkan isi?</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Identifikasi lengkap mencakup pernyataan yang diajukan sebagai premis dan kesimpulan yang didukung, sejauh keduanya dinyatakan dalam unit teks yang dipilih. P1, P2, …, K adalah label peran dalam rekonstruksi, bukan jaminan bahwa semua alasan yang mungkin telah ditemukan (Magnus dkk., 2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa rekonstruksi baris demi baris: cocokkan setiap P dan K dengan teks, pastikan kesimpulan tidak tertukar dengan alasan, lalu tanyakan apakah ada pernyataan relevan yang tertinggal. Catat “tidak berlaku” bila teks ternyata hanya laporan atau penjelasan, alih-alih menciptakan unsur argumen.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh audit: untuk “Semua anggota tim membawa kartu identitas. Rina anggota tim. Jadi, Rina membawa kartu identitas”, cocokkan P1, P2, dan K dengan tiga pernyataan dalam kalimat; ketiganya terwakili dan tidak ada alasan tambahan yang perlu disisipkan. Latihan: audit satu rekonstruksi buatan sendiri menggunakan kelima pertanyaan pada Poin bahasan; tuliskan hasil “terpenuhi” atau “perlu revisi” untuk masing-masing dan kutip bagian teks yang menjadi bukti.</p>
+<h4>Batas Cakupan</h4><p>Daftar periksa ini tidak menggantikan penilaian validitas, kebenaran faktual, atau analisis kekeliruan informal.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum keterampilan dari Subbab A–E dan menyiapkan pembahasan validitas serta evaluasi argumen dalam materi lanjutan; kerangka pengantar dapat dibandingkan dengan Magnus dkk. (2023) dan Hansen (2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang harus dihindari ialah menyamakan rekonstruksi yang lengkap dengan argumen yang valid atau memiliki premis-premis benar.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Premis tersembunyi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui alasan yang tak tertulis; Contoh iklan; Menambahkan premis; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan premis tersembunyi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Alasan yang tak tertulis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alasan yang tak tertulis secara tepat dalam rangkaian premis tersembunyi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alasan yang tak tertulis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok alasan yang tak tertulis dalam premis tersembunyi</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alasan yang tak tertulis sebagaimana dirumuskan pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Istilah penyusunnya — alasan yang tak tertulis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam premis tersembunyi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alasan yang tak tertulis diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alasan yang tak tertulis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alasan yang tak tertulis dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada alasan yang tak tertulis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alasan yang tak tertulis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alasan yang tak tertulis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini premis tersembunyi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh iklan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alasan yang tak tertulis meletakkan bekal bagi seluruh rangkaian premis tersembunyi. Ke depan, hasilnya diteruskan ke "Contoh iklan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alasan yang tak tertulis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh iklan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh iklan secara tepat dalam rangkaian premis tersembunyi. Pada akhir subbab, pembaca sanggup membedakan contoh iklan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam premis tersembunyi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh iklan dalam premis tersembunyi</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh iklan dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh iklan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam premis tersembunyi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh iklan bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh iklan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi premis tersembunyi diambil kasus yang memuat contoh iklan, lalu contoh iklan dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh iklan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh iklan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini premis tersembunyi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Alasan yang tak tertulis") dan subbab berikutnya ("Menambahkan premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Alasan yang tak tertulis" sebagai bekal masuk; tanpa bekal itu, contoh iklan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menambahkan premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan premis tersembunyi dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menambahkan premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambahkan premis secara tepat dalam rangkaian premis tersembunyi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menambahkan premis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menambahkan premis dalam premis tersembunyi</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menambahkan premis sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menambahkan premis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam premis tersembunyi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menambahkan premis diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menambahkan premis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menambahkan premis dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menambahkan premis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menambahkan premis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menambahkan premis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini premis tersembunyi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh iklan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh iklan" sebagai bekal masuk; tanpa bekal itu, menambahkan premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menambahkan premis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian premis tersembunyi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam premis tersembunyi</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Logika Matematika — proposisi tertutup lawan kalimat terbuka berpredikat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di premis tersembunyi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi premis tersembunyi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam premis tersembunyi. Ruang subbab sebelumnya ("Menambahkan premis") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambahkan premis" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan premis tersembunyi dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian premis tersembunyi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai validitas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam premis tersembunyi</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai validitas sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menilai validitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di premis tersembunyi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai validitas diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai validitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai validitas dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menilai validitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai validitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai validitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam premis tersembunyi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal premis tersembunyi untuk dipakai pada bab berikutnya, "Menilai kebenaran premis". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai validitas sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 2: Premis tersembunyi dan prinsip kemurahan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengenali premis yang tidak dinyatakan, menyusun rekonstruksi yang wajar, dan menguji hasilnya tanpa mengubah maksud penutur. Pembahasan berfokus pada argumen sehari-hari; satu sumber pengantar logika formal tersedia pada <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Konsep enthymeme dan premis implisit yang tidak ditulis eksplisit</h3></summary>
+<p><strong>Brief:</strong> Argumen dalam percakapan sering menghilangkan bagian yang dianggap sudah dipahami bersama. Bagian yang hilang dapat berupa premis atau kesimpulan, sehingga pembaca perlu merekonstruksi argumen sebelum menilai kekuatannya. Rekonstruksi bukan penambahan bebas: unsur yang disisipkan harus memiliki dukungan dari konteks atau bentuk penalaran yang digunakan.</p>
+<h4>Tujuan</h4><p>Peserta dapat menunjukkan premis atau kesimpulan yang tidak dinyatakan dalam satu argumen singkat dan menuliskan rekonstruksi standar yang mempertahankan maksudnya.</p>
+<h4>Poin bahasan</h4><ul><li>Enthymeme adalah argumen yang salah satu bagiannya tidak dinyatakan, tetapi dapat dipulihkan dari konteks atau pola inferensinya.</li><li>Premis implisit berbeda dari informasi latar yang tidak diperlukan untuk menarik kesimpulan.</li><li>Rekonstruksi memisahkan kalimat yang benar-benar diucapkan dari kalimat yang disimpulkan oleh analis.</li><li>Konteks dapat membantu menentukan rujukan istilah, tetapi tidak otomatis membuktikan kebenaran premis yang dipulihkan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Enthymeme ialah argumen yang menyajikan sebagian unsur penalarannya secara eksplisit, sementara unsur lain dibiarkan tersirat. Jika premis tertulis adalah $P$ dan kesimpulan yang dimaksud adalah $C$, premis tersembunyi $H$ dapat dicari sehingga $P, H \therefore C$ merupakan rekonstruksi yang masuk akal; tanda $\therefore$ menyatakan bahwa kesimpulan diajukan berdasarkan premis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai dahulu kesimpulan yang paling mungkin, lalu daftar premis eksplisit dan tanyakan aturan penghubung apa yang diperlukan agar premis itu mendukung kesimpulan. Nyatakan aturan penghubung tersebut sebagai calon premis tersembunyi, kemudian periksa apakah konteks mendukungnya dan apakah ia cukup tanpa menambahkan klaim yang tidak diperlukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Rina pasti dapat mengakses ruang baca; ia memiliki kartu anggota yang masih berlaku.” Rekonstruksi yang wajar ialah: (1) Rina memiliki kartu anggota yang masih berlaku; (2) setiap pemilik kartu anggota yang masih berlaku dapat mengakses ruang baca; maka (3) Rina dapat mengakses ruang baca. Premis (2) belum dinyatakan dan perlu diperiksa terhadap aturan perpustakaan, bukan diasumsikan benar begitu saja. Latihan: rekonstruksikan “Jangan parkir di sana; papan itu melarang parkir” menjadi dua premis dan satu kesimpulan, lalu tandai unsur yang tersirat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada identifikasi bagian argumen yang hilang, bukan penilaian lengkap atas kebenaran faktual setiap premis; pembahasan validitas formal dapat diperdalam dalam bab tentang bentuk argumen.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan membedakan premis dan kesimpulan, sedangkan langkah lanjutnya adalah menilai rekonstruksi secara adil dengan prinsip kemurahan (Magnus dkk., 2023; Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang umum ialah menganggap setiap informasi yang dapat membuat kesimpulan mengikuti sebagai premis yang memang dimaksudkan penutur.</p>
+</details>
+<details>
+<summary><h3>B. Penerapan prinsip kemurahan (principle of charity) dalam rekonstruksi argumen</h3></summary>
+<p><strong>Brief:</strong> Prinsip kemurahan meminta analis memilih penafsiran yang wajar dan membuat argumen sekuat mungkin tanpa menyimpangkan pernyataan atau menyelundupkan premis yang tidak didukung. Prinsip ini merupakan pedoman interpretasi, bukan izin untuk memperbaiki argumen sampai menghasilkan kesimpulan yang disukai analis. Groarke (2020) membahas penafsiran argumen informal dalam konteks logika informal.</p>
+<h4>Tujuan</h4><p>Peserta dapat membandingkan sedikitnya dua penafsiran atas satu pernyataan argumentatif dan memilih penafsiran yang paling kuat serta paling sesuai konteks.</p>
+<h4>Poin bahasan</h4><ul><li>Utamakan penafsiran yang koheren dengan kata-kata, konteks, dan tujuan percakapan yang tampak.</li><li>Jangan membaca kekeliruan yang tidak perlu jika tersedia pembacaan wajar yang didukung konteks.</li><li>Jangan memperluas klaim terbatas menjadi klaim universal atau menambahkan fakta yang tidak disampaikan.</li><li>Bedakan kemurahan dalam menafsirkan dari persetujuan terhadap kesimpulan atau premis penutur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prinsip kemurahan adalah kaidah metodologis untuk memilih interpretasi yang paling masuk akal dan paling kuat di antara interpretasi yang benar-benar didukung oleh ujaran serta konteks. Secara ringkas, pilih $I$ yang memaksimalkan dukungan argumentatif hanya di dalam himpunan interpretasi yang setia pada maksud yang dapat dipertanggungjawabkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun dua atau lebih pembacaan yang mungkin, lalu uji masing-masing terhadap pilihan kata, konteks, dan hubungan premis-kesimpulannya. Pilih pembacaan terkuat yang memenuhi ketiga uji itu; jika konteks tidak cukup untuk menentukan satu pembacaan, nyatakan ketidakpastian alih-alih memastikan maksud penutur.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Kita sebaiknya membawa payung; langit tampak mendung.” Pembacaan wajar ialah bahwa mendung meningkatkan alasan untuk bersiap menghadapi hujan, bukan bahwa hujan pasti turun. Premis tersembunyi yang terbatas dapat berbunyi “Jika langit mendung, membawa payung dapat menjadi langkah berjaga-jaga”; pembacaan ini lebih setia daripada menambahkan “semua langit mendung selalu menghasilkan hujan.” Latihan: tulis dua interpretasi untuk “Rapat perlu dimulai tepat waktu karena peserta sudah hadir”, lalu pilih satu berdasarkan konteks rapat dan jelaskan satu bukti tekstualnya.</p>
+<h4>Batas Cakupan</h4><p>Prinsip ini tidak menentukan sendiri apakah premis benar atau apakah kesimpulan benar-benar mengikuti; kedua hal tersebut memerlukan pemeriksaan terpisah.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah rekonstruksi enthymeme pada Subbab A, sedangkan penerapannya pada pesan publik dibahas pada Subbab C (Groarke, 2020; Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyamakan prinsip kemurahan dengan kewajiban menganggap penutur benar, padahal yang dinilai ialah kewajaran interpretasi argumennya.</p>
+</details>
+<details>
+<summary><h3>C. Mengungkap asumsi tersembunyi pada teks iklan dan opini publik</h3></summary>
+<p><strong>Brief:</strong> Iklan dan opini publik dapat menyampaikan alasan secara ringkas, memakai perbandingan, atau mengandalkan dugaan tentang kebutuhan pembaca. Analisis perlu membedakan apa yang dinyatakan, apa yang disiratkan, serta apa yang hanya merupakan klaim faktual yang belum dibuktikan. Hansen (2020) memberi kerangka untuk memahami kekeliruan penalaran; pengenalan asumsi sendiri belum cukup untuk menyimpulkan bahwa suatu teks sesat pikir.</p>
+<h4>Tujuan</h4><p>Peserta dapat mengidentifikasi satu asumsi tersembunyi dalam teks iklan atau opini dan menuliskannya sebagai proposisi yang dapat diuji.</p>
+<h4>Poin bahasan</h4><ul><li>Bahasa promosi dapat menyiratkan hubungan antara manfaat produk dan hasil yang diinginkan tanpa menyatakan bukti hubungan itu.</li><li>Opini publik dapat mengandalkan generalisasi tentang kelompok, sebab-akibat, atau pilihan yang dianggap hanya memiliki dua kemungkinan.</li><li>Asumsi tersembunyi harus dirumuskan secara netral sebelum dinilai kebenaran atau relevansinya.</li><li>Frasa seperti “terbaik”, “semua orang”, atau “karena itu” perlu diperiksa cakupan dan dasar pembuktiannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Asumsi tersembunyi ialah proposisi yang tidak dinyatakan secara langsung tetapi diperlukan, atau dianggap membantu, dalam menghubungkan alasan yang diberikan dengan kesimpulan. Misalnya, untuk argumen $P \therefore C$, analis mencari $H$ yang menjelaskan hubungan itu, lalu memeriksa apakah $H$ benar, relevan, dan didukung konteks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Salin klaim dan alasannya secara terpisah, tentukan kesimpulan yang ditawarkan, kemudian tanyakan “Apa yang harus benar agar alasan ini mendukung kesimpulan?” Ubah jawabannya menjadi proposisi yang dapat diperiksa, dan pisahkan pemeriksaan bukti dari penilaian apakah inferensinya cukup kuat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh iklan: “Minum Sari Segar setiap pagi agar tetap bugar.” Kalimat ini menganjurkan produk untuk tujuan kebugaran; asumsi yang mungkin ialah bahwa produk tersebut membantu kebugaran bila dikonsumsi setiap pagi. Iklan itu sendiri tidak membuktikan asumsi tersebut, dan analis tidak boleh menyimpulkan manfaat medis tertentu tanpa bukti tambahan. Latihan: analisis opini “Kota harus menambah jalur sepeda karena semakin banyak warga bersepeda”; tuliskan satu asumsi yang menghubungkan alasan dan usulan, lalu sebutkan satu jenis data yang relevan untuk mengujinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengukur efektivitas produk atau menilai kebijakan kota secara empiris; keduanya memerlukan data dan metode bidang terkait.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah membedakan premis eksplisit dan implisit, sedangkan tahap berikutnya membatasi penambahan premis agar rekonstruksi tetap setia (Hansen, 2020; Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah memperlakukan asumsi yang berhasil diidentifikasi sebagai fakta yang telah terbukti hanya karena teks mengandalkannya.</p>
+</details>
+<details>
+<summary><h3>D. Memastikan premis tambahan tidak melebihi maksud penutur</h3></summary>
+<p><strong>Brief:</strong> Premis tambahan diperlukan untuk membuat struktur argumen dapat diperiksa, tetapi setiap tambahan membawa risiko mengubah cakupan atau komitmen penutur. Karena itu, analis harus memakai rumusan yang cukup untuk menjelaskan inferensi, namun tidak lebih kuat daripada yang ditunjukkan oleh ujaran dan konteks. Howard-Snyder dkk. (2009) membedakan penilaian bentuk argumen dari penilaian atas kebenaran premis.</p>
+<h4>Tujuan</h4><p>Peserta dapat mengoreksi satu rekonstruksi berlebihan dengan mempersempit premis tambahannya agar sesuai dengan kata-kata dan konteks yang tersedia.</p>
+<h4>Poin bahasan</h4><ul><li>Jaga cakupan kuantor: klaim tentang sebagian orang tidak boleh diperluas menjadi klaim tentang semua orang.</li><li>Jaga kekuatan modal: “mungkin” tidak boleh diubah menjadi “pasti” tanpa dukungan.</li><li>Jaga batas waktu dan kondisi yang dinyatakan, serta jangan menghapus pengecualian yang relevan.</li><li>Pilih premis tambahan yang minimal tetapi memadai; jika ada beberapa pilihan, catat alternatif yang tetap masuk akal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Premis tambahan melampaui maksud penutur apabila isinya lebih kuat atau lebih luas daripada yang dapat ditopang oleh ujaran dan konteks. Jika rekonstruksi memerlukan $H$, gunakan rumusan terlemah yang cukup untuk membentuk hubungan yang relevan antara $P$ dan $C$, bukan rumusan kuat seperti $\forall x$ apabila ujaran hanya mendukung beberapa kasus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan setiap calon premis dengan kata-kata asli dari segi subjek, jumlah, waktu, syarat, dan kepastian. Hapus atau lunakkan unsur yang tidak didukung, lalu pastikan versi yang tersisa tetap menjelaskan mengapa penutur mengajukan kesimpulan tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Dua peserta memuji lokakarya itu, jadi lokakarya tersebut mungkin bermanfaat.” Premis berlebihan “Semua peserta menganggap lokakarya itu bermanfaat” tidak didukung oleh pernyataan tentang dua peserta. Rekonstruksi yang lebih terbatas ialah bahwa pujian dari dua peserta merupakan sebagian bukti yang mungkin mendukung penilaian positif, tanpa memastikan penilaian seluruh peserta. Latihan: perbaiki premis tersembunyi “Setiap warga menyetujui aturan itu” untuk argumen “Beberapa warga hadir mendukung aturan itu”; tulis satu versi yang tidak melampaui informasi yang diberikan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menilai kesetiaan interpretasi, bukan memilih premis yang paling benar secara empiris ketika data tentang maksud penutur tidak tersedia.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah penerapan prinsip kemurahan pada Subbab B dan analisis pesan publik pada Subbab C, sedangkan hasilnya menjadi dasar uji kelayakan pada Subbab E (Howard-Snyder dkk., 2009; Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menambahkan aturan universal yang membuat kesimpulan mengikuti, meskipun penutur hanya memberikan contoh terbatas.</p>
+</details>
+<details>
+<summary><h3>E. Uji kelayakan argumen setelah premis tersembunyi dimasukkan</h3></summary>
+<p><strong>Brief:</strong> Setelah premis tersembunyi dirumuskan, argumen dapat dinilai dengan memisahkan kelayakan inferensi dari kelayakan premis. Dalam kerangka deduktif, validitas berarti tidak mungkin semua premis benar sementara kesimpulan salah; dalam argumen non-deduktif, dukungan dinilai menurut kekuatan dan kecukupan alasan, bukan dengan menuntut kepastian deduktif. Magnus dkk. (2023) menyajikan perangkat dasar untuk penilaian deduktif.</p>
+<h4>Tujuan</h4><p>Peserta dapat menguji satu argumen hasil rekonstruksi dengan menyatakan apakah inferensinya valid secara deduktif atau hanya memberi dukungan non-deduktif, serta menyebutkan status premis tambahannya.</p>
+<h4>Poin bahasan</h4><ul><li>Uji validitas deduktif menanyakan apakah ada kemungkinan semua premis benar dan kesimpulan salah.</li><li>Premis tersembunyi yang diperlukan untuk validitas tetap harus diperiksa kebenaran dan kewajarannya.</li><li>Argumen yang valid dapat memiliki premis salah; validitas saja tidak menjamin kesimpulan benar.</li><li>Argumen induktif atau praktis dapat memberi dukungan bertingkat dan tidak harus menjamin kesimpulan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen deduktif valid jika tidak ada keadaan ketika semua premisnya benar dan kesimpulannya salah. Argumen itu kukuh jika valid dan semua premisnya benar; jadi, untuk $P, H \therefore C$, validitas menilai hubungan antara $P, H$ dan $C$, sedangkan pemeriksaan kebenaran menilai $P$ serta $H$ secara terpisah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis daftar premis eksplisit dan tersembunyi serta kesimpulan, kemudian uji apakah kesimpulan dapat salah ketika semua premis benar. Jika dapat, inferensi deduktif tidak valid; jika tidak, periksa kebenaran tiap premis dan kesetiaan premis tersembunyi pada konteks, lalu beri penilaian terpisah terhadap dukungan argumen.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: (1) Semua mamalia adalah hewan; (2) paus adalah mamalia; (3) maka paus adalah hewan. Bentuknya valid: jika kedua premis benar, kesimpulan tidak mungkin salah. Namun argumen “Dua warga menyukai taman, maka semua warga menyukai taman” tidak valid secara deduktif; ada kemungkinan kedua premis tentang dua warga benar sementara sebagian warga lain tidak menyukai taman. Latihan: tambahkan premis tersembunyi yang diperlukan untuk membuat “Nara anggota klub, maka Nara dapat memasuki ruang klub” menjadi valid secara deduktif, lalu nyatakan fakta apa yang masih perlu diperiksa sebelum argumen dapat disebut kukuh.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memberi uji dasar, bukan prosedur lengkap untuk semua bentuk penalaran probabilistik atau penilaian bukti ilmiah.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah rekonstruksi dan pembatasan premis pada Subbab A–D, sedangkan pembahasan lanjutan dapat mencakup tabel kebenaran, bentuk inferensi, serta penilaian induktif (Magnus dkk., 2023; Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyimpulkan bahwa argumen kukuh hanya karena bentuknya valid, tanpa memeriksa kebenaran semua premis, termasuk premis tersembunyi.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Menilai kebenaran premis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui memeriksa fakta; Contoh data; Mencatat alasan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menilai kebenaran premis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memeriksa fakta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa fakta secara tepat dalam rangkaian menilai kebenaran premis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa fakta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa fakta dalam menilai kebenaran premis</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa fakta dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Istilah penyusunnya — memeriksa fakta — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menilai kebenaran premis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa fakta bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa fakta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menilai kebenaran premis diambil kasus yang memuat memeriksa fakta, lalu memeriksa fakta dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa fakta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa fakta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menilai kebenaran premis. Ruang subbab berikutnya ("Contoh data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memeriksa fakta meletakkan bekal bagi seluruh rangkaian menilai kebenaran premis. Ke depan, hasilnya diteruskan ke "Contoh data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menilai kebenaran premis dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh data secara tepat dalam rangkaian menilai kebenaran premis. Pada akhir subbab, pembaca sanggup membedakan contoh data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menilai kebenaran premis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh data dalam menilai kebenaran premis</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh data sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — contoh data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menilai kebenaran premis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh data diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh data dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada contoh data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menilai kebenaran premis. Ruang subbab sebelumnya ("Memeriksa fakta") dan subbab berikutnya ("Mencatat alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa fakta" sebagai bekal masuk; tanpa bekal itu, contoh data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh data sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mencatat alasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat alasan secara tepat dalam rangkaian menilai kebenaran premis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat alasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat alasan dalam menilai kebenaran premis</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat alasan dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — mencatat alasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menilai kebenaran premis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat alasan bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat alasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menilai kebenaran premis diambil kasus yang memuat mencatat alasan, lalu mencatat alasan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat alasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat alasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menilai kebenaran premis. Ruang subbab sebelumnya ("Contoh data") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh data" sebagai bekal masuk; tanpa bekal itu, mencatat alasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menilai kebenaran premis dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menilai kebenaran premis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menilai kebenaran premis</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menilai kebenaran premis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menilai kebenaran premis. Ruang subbab sebelumnya ("Mencatat alasan") dan subbab berikutnya ("Mencatat kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat alasan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat kesimpulan secara tepat dalam rangkaian menilai kebenaran premis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat kesimpulan dalam menilai kebenaran premis</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat kesimpulan sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Istilah penyusunnya — mencatat kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menilai kebenaran premis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat kesimpulan diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada mencatat kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menilai kebenaran premis. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menilai kebenaran premis untuk dipakai pada bab berikutnya, "Menilai validitas". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat kesimpulan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 3: Menilai kebenaran dan keterterimaan premis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemeriksaan isi premis, mutu bukti, dan alasan untuk menerima atau menangguhkan penerimaannya. Penilaian keterterimaan tidak dengan sendirinya membuktikan validitas argumen; validitas tetap bergantung pada hubungan logis antara premis dan kesimpulan. Rujukan pengantar: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Membedakan kebenaran faktual, definisi analitis, dan penilaian normatif</h3></summary>
+<p><strong>Brief:</strong> Premis perlu diperiksa menurut jenis klaimnya. Klaim faktual meminta dukungan bukti tentang keadaan dunia; klaim analitis ditentukan oleh makna istilah atau aturan definisi yang digunakan; sedangkan klaim normatif menyatakan penilaian tentang apa yang baik, patut, adil, atau seharusnya dilakukan. Perbedaan ini menentukan jenis pemeriksaan yang relevan: pengamatan atau sumber tepercaya untuk klaim faktual, kejelasan definisi untuk klaim analitis, dan alasan serta nilai yang dinyatakan untuk klaim normatif.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca mampu mengelompokkan sedikitnya tiga premis ke dalam kategori faktual, analitis, atau normatif serta menyebutkan jenis pemeriksaan yang sesuai bagi masing-masing premis.</p>
+<h4>Poin bahasan</h4><ul><li>Klaim faktual dapat benar atau salah berdasarkan keadaan yang dapat diperiksa, meskipun pemeriksa mungkin belum memiliki bukti yang cukup untuk memastikannya.</li><li>Definisi analitis menjelaskan pemakaian istilah; kesimpulan yang mengikuti definisi dapat benar berdasarkan makna yang disepakati, bukan berdasarkan pengukuran keadaan di luar bahasa.</li><li>Penilaian normatif memerlukan kriteria atau nilai yang relevan. Fakta dapat mendukung penilaian, tetapi fakta saja tidak selalu menetapkan apa yang seharusnya dilakukan.</li><li>Satu argumen dapat memuat ketiga jenis premis. Karena itu, jangan menilai semua premis dengan satu standar bukti yang sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Premis faktual menyatakan keadaan yang dapat diuji secara empiris; premis analitis bertumpu pada makna atau definisi; premis normatif menyatakan penilaian atau tuntutan. Simbol \(P\) dapat dipakai untuk menandai sebuah premis, tetapi simbol itu tidak menunjukkan bahwa \(P\) benar atau layak diterima.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap premis, tulis dahulu klaimnya secara utuh, lalu tentukan apakah pokoknya berupa keadaan, makna istilah, atau penilaian. Setelah itu, catat pemeriksaan yang sesuai: cari bukti faktual, periksa definisi dan konsistensi pemakaian istilah, atau ungkapkan kriteria normatif yang mendasari penilaian.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam argumen “Semua persegi adalah persegi panjang; bangun ini persegi; jadi bangun ini persegi panjang”, premis pertama bersifat analitis jika istilah “persegi” dan “persegi panjang” digunakan menurut definisi geometri yang lazim; premis kedua merupakan klaim tentang bangun tertentu yang perlu diperiksa dari sifat bangun itu. Kesimpulannya mengikuti kedua premis tersebut. Latihan: klasifikasikan klaim “Kebijakan itu adil karena memperlakukan semua pemohon dengan aturan yang sama” menjadi klaim faktual dan normatif yang dapat diperiksa; tuliskan sekurang-kurangnya satu pertanyaan pemeriksaan untuk masing-masing bagian.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membedakan jenis klaim, bukan menetapkan teori moral tertentu atau membahas seluruh persoalan definisi dalam matematika.</p>
+<h4>Keterkaitan</h4><p>Pembedaan ini menyiapkan pemeriksaan bukti pada subbab B dan perumusan klaim pada subbab C; pembahasan premis dan argumen dapat dibandingkan dengan Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap kesimpulan normatif telah terbukti hanya karena satu fakta yang mendukungnya benar.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa data kuantitatif, sumber statistik, dan konteks waktu klaim</h3></summary>
+<p><strong>Brief:</strong> Angka yang tampak presisi belum tentu memadai sebagai bukti. Pembaca perlu mengetahui siapa yang mengumpulkan data, apa yang dihitung, siapa atau apa yang menjadi cakupan pengukuran, bagaimana metode pengumpulan dilakukan, dan kapan data itu berlaku. Perubahan definisi, populasi, atau periode pengamatan dapat membuat dua angka yang tampak sebanding sebenarnya mengukur hal berbeda. Groarke (2020) membahas evaluasi argumen informal; pemeriksaan konteks dan dukungan bukti membantu menilai apakah premis statistik layak diterima.</p>
+<h4>Tujuan</h4><p>Pembaca mampu mengisi daftar pemeriksaan statistik yang memuat sumber, ukuran atau definisi, cakupan, metode, dan waktu untuk satu klaim kuantitatif.</p>
+<h4>Poin bahasan</h4><ul><li>Identifikasi sumber primer atau lembaga yang bertanggung jawab atas pengumpulan data; bedakan sumber data dari pihak yang sekadar mengutipnya.</li><li>Periksa satuan, denominator, populasi sasaran, cara pemilihan sampel, dan definisi variabel. Persentase perlu dibaca bersama jumlah atau kelompok yang menjadi dasarnya.</li><li>Catat tanggal pengumpulan, periode rujukan, dan tanggal publikasi. Angka lama dapat tetap benar untuk periode asalnya tetapi tidak menggambarkan keadaan saat ini.</li><li>Bandingkan angka hanya jika definisi, cakupan, dan metode cukup sepadan; jika tidak, jelaskan keterbatasan perbandingan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Proporsi dapat ditulis \(p=x/n\), dengan \(x\) sebagai banyaknya kasus yang memenuhi kriteria dan \(n\) sebagai jumlah kasus yang diperiksa. Nilai \(p\) tidak dapat ditafsirkan dengan baik tanpa mengetahui cara menentukan \(x\), \(n\), dan kelompok yang dicakup.</p>
+<h4>Rumus &amp; prosedur</h4><p>Salin klaim angka beserta satuan dan periodenya; telusuri sumber paling dekat dengan data; periksa definisi, cakupan, metode, dan denominator; lalu tentukan apakah angka itu mendukung premis dalam konteks argumen. Jika informasi penting tidak tersedia, tandai keterbatasannya dan hindari menyatakan angka tersebut sebagai gambaran umum.</p>
+<h4>Contoh &amp; latihan</h4><p>Badan Pusat Statistik mencatat hasil Sensus Penduduk 2020 sebesar 270.203.917 jiwa untuk penduduk Indonesia pada September 2020. Premis “Jumlah penduduk Indonesia pada September 2020 adalah 270.203.917 jiwa” menyebutkan waktu dan sumber sehingga dapat diperiksa; premis itu tidak boleh begitu saja diubah menjadi klaim tentang jumlah penduduk saat ini. Latihan: gunakan angka tersebut untuk menilai klaim “Indonesia berpenduduk lebih dari 270 juta jiwa pada September 2020”; tuliskan sumber, waktu, satuan, dan satu batas kesimpulan yang dapat ditarik dari data itu.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengajarkan pemeriksaan dan penafsiran klaim statistik, bukan teknik pengambilan sampel atau perhitungan inferensial secara mendalam.</p>
+<h4>Keterkaitan</h4><p>Daftar pemeriksaan ini menerapkan pembedaan klaim faktual dari subbab A dan menyiapkan pencatatan bukti pada subbab D; Groarke (2020) menjadi rujukan untuk evaluasi argumen informal.</p>
+<h4>Kesalahan umum</h4><p>Mengutip angka tanpa periode, denominator, atau cakupan lalu memperlakukannya sebagai bukti yang berlaku untuk semua kelompok dan waktu merupakan kesalahan penafsiran.</p>
+</details>
+<details>
+<summary><h3>C. Mengidentifikasi klaim premis yang samar, ambigu, atau terlalu umum</h3></summary>
+<p><strong>Brief:</strong> Premis yang kabur menyulitkan pembaca menentukan bukti apa yang diperlukan dan apakah bukti itu benar-benar mendukung klaim. Kesamaran terjadi ketika batas penerapan istilah tidak jelas; ambiguitas terjadi ketika ungkapan dapat ditafsirkan dengan lebih dari satu makna; generalisasi berlebihan terjadi ketika klaim melampaui cakupan bukti. Menandai masalah tersebut tidak otomatis membuktikan premis salah, tetapi menunjukkan bahwa rumusannya perlu diperjelas atau dukungannya perlu dibatasi. Hansen (2020) membahas kekeliruan penalaran, termasuk bahaya menarik klaim yang tidak ditopang secara memadai.</p>
+<h4>Tujuan</h4><p>Pembaca mampu menandai sedikitnya satu masalah rumusan pada sebuah premis dan menulis ulang premis itu dengan batasan yang dapat diperiksa.</p>
+<h4>Poin bahasan</h4><ul><li>Istilah seperti “banyak”, “sering”, “berhasil”, dan “berkualitas” perlu kriteria atau ukuran yang sesuai dengan konteks.</li><li>Ungkapan ambigu harus dibedakan maknanya sebelum hubungan premis dengan kesimpulan dievaluasi; jangan memilih tafsir yang menguntungkan argumen tanpa alasan.</li><li>Kuantor seperti “semua”, “sebagian”, “umumnya”, dan “tidak pernah” menentukan luas klaim. Bukti untuk beberapa kasus tidak cukup untuk menetapkan klaim universal.</li><li>Periksa apakah premis menyebut kelompok, tempat, kondisi, dan periode yang relevan; tambahkan batas tersebut jika bukti hanya mendukung cakupan terbatas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Klaim universal berbentuk “setiap \(x\) dalam kelompok \(D\) memiliki sifat \(F\)”, sedangkan klaim eksistensial menyatakan bahwa setidaknya ada satu \(x\) dalam \(D\) yang memiliki \(F\). Mengubah “sebagian” menjadi “semua” memperluas klaim dan memerlukan dukungan yang jauh lebih kuat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai istilah yang batasnya tidak jelas, kata yang memiliki lebih dari satu tafsir, dan kuantor yang menentukan cakupan. Ajukan pertanyaan “siapa, apa, di mana, kapan, dan menurut ukuran apa”; kemudian tulis ulang premis dengan batas yang dapat diuji tanpa mengubahnya secara diam-diam menjadi klaim lain.</p>
+<h4>Contoh &amp; latihan</h4><p>Premis “Banyak siswa mengalami kesulitan dalam matematika” tidak menjelaskan jumlah, kelompok, waktu, atau ukuran kesulitan. Bentuk yang lebih dapat diperiksa ialah “Dalam survei kelas X di sekolah Y pada semester pertama 2024, 18 dari 30 siswa memperoleh nilai di bawah batas ketuntasan matematika yang ditetapkan sekolah”; rumusan ini tetap memerlukan pemeriksaan sumber dan kriteria nilainya. Latihan: perbaiki premis “Semua aplikasi belajar meningkatkan hasil siswa” menjadi klaim yang cakupannya terbatas dan dapat diuji, dengan menyebut kelompok, aplikasi, hasil yang diukur, serta periode pengamatan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menangani kejelasan dan cakupan rumusan, bukan menetapkan bahwa generalisasi tertentu salah sebelum bukti dan konteksnya diperiksa.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan ini mengikuti penentuan jenis klaim pada subbab A dan membantu menilai apakah data pada subbab B benar-benar relevan; Hansen (2020) dapat digunakan sebagai rujukan tentang kekeliruan penalaran.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyimpulkan bahwa sebuah klaim salah hanya karena rumusannya samar, padahal kesamaran mula-mula menunjukkan perlunya klarifikasi.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat tingkat keyakinan dan bukti pendukung untuk setiap premis</h3></summary>
+<p><strong>Brief:</strong> Penilaian premis sebaiknya dapat ditelusuri kembali: pembaca perlu mencatat apa yang diketahui, bukti apa yang mendukungnya, serta bagian mana yang masih tidak pasti. Tingkat keyakinan merupakan ringkasan penilaian sementara, bukan pengganti bukti dan bukan ukuran kebenaran objektif. Catatan yang memisahkan bukti, sumber, keterbatasan, dan keyakinan membantu mencegah satu premis diterima hanya karena kesimpulannya terasa meyakinkan. Howard-Snyder dkk. (2009) membahas penalaran dan penilaian argumen; pencatatan terstruktur membuat evaluasi premis lebih transparan.</p>
+<h4>Tujuan</h4><p>Pembaca mampu membuat tabel evaluasi untuk sekurang-kurangnya tiga premis dengan kolom klaim, bukti, sumber, keterbatasan, dan tingkat keyakinan.</p>
+<h4>Poin bahasan</h4><ul><li>Catat premis dalam rumusan yang dapat dibedakan dari tafsiran atau kesimpulan penilai.</li><li>Untuk setiap bukti, cantumkan asal, tanggal atau periode, relevansi terhadap klaim, dan batas yang diketahui.</li><li>Gunakan skala keyakinan yang didefinisikan secara konsisten, misalnya rendah, sedang, dan tinggi; terangkan bahwa kategori tersebut menyatakan penilaian sementara berdasarkan bukti yang tersedia.</li><li>Bedakan “belum diketahui”, “belum didukung”, dan “terbukti salah”. Kekurangan bukti pada saat ini tidak dengan sendirinya menunjukkan bahwa negasi premis benar.</li><li>Catat bukti yang berlawanan atau kondisi yang dapat mengubah penilaian agar catatan tidak hanya memuat dukungan searah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tingkat keyakinan adalah derajat penerimaan sementara terhadap suatu klaim berdasarkan bukti dan mutu sumber yang tersedia. Notasi \(P_i\) dapat menandai premis ke-\(i\), sedangkan kolom “keyakinan” memuat kategori penilaian yang disertai alasan, bukan nilai kebenaran formal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat satu baris untuk setiap premis dan isi kolom klaim, bukti pendukung, sumber, bukti berlawanan, batas bukti, serta keyakinan sementara. Berikan kategori keyakinan setelah memeriksa relevansi dan mutu sumber; tulis satu alasan singkat untuk kategori tersebut dan perbarui catatan bila muncul bukti baru.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk premis “Hasil Sensus Penduduk 2020 mencatat 270.203.917 penduduk Indonesia pada September 2020”, catatan dapat menyebut publikasi BPS sebagai sumber, mencatat periode September 2020, dan memberi keyakinan tinggi terhadap klaim yang dibatasi pada hasil sensus tersebut setelah angka serta definisinya dicocokkan dengan publikasi. Catatan itu tidak mendukung klaim bahwa angka yang sama berlaku pada tahun lain. Latihan: buat tabel enam kolom untuk tiga premis yang Anda temukan dalam satu teks berita; cantumkan sekurang-kurangnya satu batas bukti dan alasan tingkat keyakinan untuk setiap baris.</p>
+<h4>Batas Cakupan</h4><p>Skala yang digunakan di sini bersifat kualitatif dan tidak mengubah keyakinan pribadi menjadi probabilitas terukur atau kepastian formal.</p>
+<h4>Keterkaitan</h4><p>Pencatatan ini merangkum pemeriksaan statistik dan rumusan premis dari subbab B dan C, lalu menyediakan bahan untuk simpulan evaluasi pada subbab E; bandingkan pembahasan argumen dalam Howard-Snyder dkk. (2009).</p>
+<h4>Kesalahan umum</h4><p>Memberi label “tinggi” tanpa menyebut bukti, sumber, dan batas klaim membuat tingkat keyakinan tidak dapat diperiksa oleh pembaca lain.</p>
+</details>
+<details>
+<summary><h3>E. Menyusun kesimpulan evaluasi keterterimaan premis secara objektif</h3></summary>
+<p><strong>Brief:</strong> Kesimpulan evaluasi merangkum status setiap premis menurut bukti yang telah diperiksa, bukan memberi vonis berdasarkan sikap pribadi terhadap kesimpulan argumen. Penilaian yang objektif menyebut dasar dan batasnya, membedakan premis yang didukung dari yang belum cukup didukung, serta memberi ruang bagi revisi jika ada bukti baru. Keterterimaan premis dan validitas argumen adalah dua pertanyaan berbeda: premis dapat diterima sementara, tetapi kesimpulan tetap belum mengikuti secara logis; sebaliknya, argumen dapat valid meskipun premisnya tidak benar. Groarke (2020) membahas evaluasi informal, sedangkan Magnus dkk. (2023) memberi landasan untuk membedakan evaluasi isi dari struktur penalaran.</p>
+<h4>Tujuan</h4><p>Pembaca mampu menulis simpulan evaluasi singkat yang menyebut status setiap premis, alasan berbasis bukti, batas penilaian, dan langkah pemeriksaan berikutnya jika diperlukan.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan status yang tidak melebih-lebihkan bukti, misalnya “didukung oleh sumber yang diperiksa”, “didukung dengan batasan”, “belum cukup didukung”, atau “bertentangan dengan bukti yang diperiksa”.</li><li>Sertakan dasar status: sumber, kecocokan bukti dengan klaim, dan keterbatasan yang relevan.</li><li>Jelaskan apakah masalahnya terletak pada kebenaran faktual, definisi, rumusan yang samar, cakupan statistik, atau standar normatif.</li><li>Hindari bahasa yang menyerang penutur, menebak niat, atau menyamakan ketidaksetujuan dengan bukti bahwa premis salah.</li><li>Tutup dengan batas kesimpulan: nyatakan apa yang dapat dan belum dapat dipastikan, lalu bedakan hasil pemeriksaan premis dari evaluasi validitas keseluruhan argumen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keterterimaan adalah kelayakan sementara suatu premis untuk digunakan dalam argumen berdasarkan dukungan dan mutu bukti yang tersedia. “Belum cukup didukung” menyatakan keadaan evaluasi bukti, bukan sinonim bagi “salah”.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun simpulan dengan pola: status premis, bukti dan sumber yang menjadi dasar, batas cakupan atau ketidakpastian, lalu tindak lanjut yang diperlukan. Periksa kembali agar setiap klaim penilaiannya tertaut pada catatan di subbab D dan agar simpulan tentang premis tidak disamakan dengan simpulan tentang validitas argumen.</p>
+<h4>Contoh &amp; latihan</h4><p>Evaluasi objektif atas premis “Penduduk Indonesia pada September 2020 berjumlah 270.203.917 jiwa” dapat berbunyi: “Premis ini didukung oleh hasil Sensus Penduduk 2020 BPS untuk periode yang disebutkan. Dukungan tersebut berlaku bagi angka dan cakupan sensus yang dirujuk, bukan otomatis bagi jumlah penduduk pada periode lain. Klaim ini dapat diterima secara terbatas setelah definisi cakupan pada publikasi dicocokkan.” Latihan: tulis simpulan 80–120 kata untuk argumen tiga premis dari sebuah teks yang Anda pilih; sebutkan status masing-masing premis, satu sumber bukti, satu batas penilaian, dan apakah validitas argumen telah diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini merangkum evaluasi keterterimaan premis dan tidak menggantikan pemeriksaan formal atas validitas atau pembahasan lengkap tentang kekeliruan argumentatif.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggabungkan klasifikasi, pemeriksaan data, klarifikasi, dan pencatatan keyakinan dari subbab A–D; langkah berikutnya ialah mengevaluasi hubungan logis argumen dengan merujuk Magnus dkk. (2023) dan Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyatakan seluruh argumen benar hanya karena premisnya tampak dapat diterima, tanpa memeriksa apakah kesimpulan benar-benar mengikuti premis-premis tersebut.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Menilai validitas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui uji dengan pengandaian; Contoh argumen valid; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menilai validitas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Uji dengan pengandaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji dengan pengandaian secara tepat dalam rangkaian menilai validitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji dengan pengandaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok uji dengan pengandaian dalam menilai validitas</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji dengan pengandaian dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — uji dengan pengandaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menilai validitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji dengan pengandaian bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji dengan pengandaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menilai validitas diambil kasus yang memuat uji dengan pengandaian, lalu uji dengan pengandaian dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji dengan pengandaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji dengan pengandaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menilai validitas. Ruang subbab berikutnya ("Contoh argumen valid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, uji dengan pengandaian meletakkan bekal bagi seluruh rangkaian menilai validitas. Ke depan, hasilnya diteruskan ke "Contoh argumen valid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menilai validitas dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh argumen valid</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh argumen valid secara tepat dalam rangkaian menilai validitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh argumen valid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh argumen valid dalam menilai validitas</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh argumen valid, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh argumen valid) diurai lebih dulu, sebab kekeliruan pada menilai validitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh argumen valid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh argumen valid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menilai validitas yang memuat contoh argumen valid: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada contoh argumen valid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh argumen valid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh argumen valid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menilai validitas. Ruang subbab sebelumnya ("Uji dengan pengandaian") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji dengan pengandaian" sebagai bekal masuk; tanpa bekal itu, contoh argumen valid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menilai validitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menilai validitas</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menilai validitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menilai validitas yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menilai validitas. Ruang subbab sebelumnya ("Contoh argumen valid") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh argumen valid" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menilai validitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menilai validitas</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menilai validitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menilai validitas. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilah premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilah premis secara tepat dalam rangkaian menilai validitas. Pada akhir subbab, pembaca sanggup membedakan latihan memilah premis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menilai validitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilah premis dalam menilai validitas</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memilah premis sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — latihan memilah premis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menilai validitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memilah premis diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memilah premis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memilah premis dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada latihan memilah premis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memilah premis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memilah premis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menilai validitas. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memilah premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memilah premis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian menilai validitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai validitas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam menilai validitas</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai validitas, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (menilai validitas) diurai lebih dulu, sebab kekeliruan pada menilai validitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai validitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai validitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menilai validitas yang memuat menilai validitas: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada menilai validitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai validitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai validitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menilai validitas. Ruang subbab sebelumnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilah premis" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menilai validitas untuk dipakai pada bab berikutnya, "Argumen valid dengan premis salah". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menilai validitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Menilai validitas deduktif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas validitas deduktif sebagai hubungan antara premis dan kesimpulan, bukan sebagai penilaian atas kebenaran faktual premis. Pembahasan berfokus pada pengujian bentuk argumen dan pencarian kemungkinan penyangkal; rujukan utama: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Definisi semantik validitas: mustahil semua premis benar tetapi kesimpulan salah</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menetapkan ukuran semantik untuk validitas: tidak ada keadaan yang membuat semua premis benar sekaligus kesimpulan salah. Definisi ini membantu pembaca memisahkan kekuatan inferensi dari kebenaran faktual setiap pernyataan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menentukan apakah suatu argumen valid dengan menerapkan definisi semantik pada sekurang-kurangnya dua kemungkinan keadaan.</p>
+<h4>Poin bahasan</h4><ul><li>Argumen terdiri atas satu atau lebih premis dan satu kesimpulan yang diklaim mengikuti dari premis tersebut.</li><li>Validitas menilai hubungan dukungan logis antara premis dan kesimpulan, bukan apakah premis-premis itu benar dalam kenyataan.</li><li>Argumen tidak valid apabila terdapat setidaknya satu keadaan yang membuat semua premis benar dan kesimpulan salah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen dari premis $P_1,\ldots,P_n$ menuju kesimpulan $C$ valid jika dan hanya jika tidak ada interpretasi yang membuat semua $P_i$ benar dan $C$ salah. Secara ekuivalen, setiap interpretasi yang membuat semua premis benar juga membuat kesimpulannya benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat premis dan kesimpulan secara terpisah, lalu tanyakan apakah ada kemungkinan keadaan dengan seluruh premis benar dan kesimpulan salah. Jika keadaan semacam itu ada, argumen tidak valid; jika mustahil ada, argumen valid menurut definisi semantik.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Semua bilangan kelipatan 4 adalah genap; 12 adalah kelipatan 4; jadi 12 genap.” Tidak ada keadaan yang memenuhi kedua premis tetapi membuat kesimpulan salah. Latihan: uji argumen “Semua bilangan kelipatan 6 adalah genap; 9 adalah genap; jadi 9 kelipatan 6” dengan mencari kemungkinan keadaan penyangkal.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan pengertian semantik dan belum membahas kelengkapan sistem pembuktian formal atau kebenaran premis empiris.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan membedakan premis dan kesimpulan; konsep ini menjadi dasar metode pengandaian pada subbab B (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menyebut argumen valid hanya karena kesimpulannya benar atau premis-premisnya kebetulan benar.</p>
+</details>
+<details>
+<summary><h3>B. Metode pengandaian dan pencarian skenario penyangkal (counterexample)</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengubah definisi validitas menjadi prosedur pengujian yang dapat diterapkan pada argumen sehari-hari maupun argumen simbolik. Fokusnya ialah mengandaikan premis benar dan kesimpulan salah, kemudian memeriksa apakah pengandaian tersebut dapat dipenuhi bersama-sama.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyusun satu skenario penyangkal yang konsisten untuk menunjukkan ketakvalidan atau menjelaskan mengapa skenario itu mustahil.</p>
+<h4>Poin bahasan</h4><ul><li>Skenario penyangkal harus membuat setiap premis benar dan kesimpulan salah secara serentak.</li><li>Contoh tandingan yang hanya menunjukkan kesimpulan salah, tetapi membuat salah satu premis salah, tidak membantah validitas.</li><li>Untuk argumen dengan bentuk simbolik yang sama, penilaian validitas tidak bergantung pada topik khusus yang dipakai sebagai contoh.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan argumen memiliki premis $P_1,\ldots,P_n$ dan kesimpulan $C$. Pengujian ketakvalidan dilakukan dengan mencari penetapan nilai yang memenuhi $P_1\land\cdots\land P_n\land\neg C$; jika rumus gabungan ini dapat benar, argumen tidak valid.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis semua premis sebagai syarat yang harus benar, lalu tetapkan kesimpulan salah dan telusuri akibatnya pada setiap pernyataan. Skenario yang bertentangan dengan dirinya sendiri tidak dapat menjadi penyangkal; jika tidak ada penetapan yang mungkin, bentuk argumen valid.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika suatu bilangan habis dibagi 4, bilangan itu genap; 10 genap; jadi 10 habis dibagi 4.” Premis bersyarat dan premis kedua benar, sedangkan kesimpulan salah, sehingga 10 menjadi penyangkal. Latihan: uji “Jika sebuah bilangan kelipatan 8, bilangan itu genap; 14 bukan kelipatan 8; jadi 14 bukan genap” dengan menandai nilai setiap klaim.</p>
+<h4>Batas Cakupan</h4><p>Metode ini membahas penyangkal semantik dan tidak dimaksudkan sebagai pengganti pembuktian formal untuk seluruh sistem logika.</p>
+<h4>Keterkaitan</h4><p>Definisi pada subbab A menjadi landasan metode ini, sedangkan contoh penerapannya pada bilangan dan himpunan dikembangkan pada subbab C (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah memakai keadaan ketika premis tidak semuanya benar sebagai bukti bahwa argumen tidak valid.</p>
+</details>
+<details>
+<summary><h3>C. Contoh argumen valid dalam penalaran bilangan dan himpunan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini memperlihatkan cara memeriksa validitas melalui contoh konkret yang dapat diterjemahkan ke bentuk umum. Contoh bilangan dan himpunan dipilih agar pembaca melihat bahwa bentuk inferensi, bukan kemiripan kata atau topik, menentukan validitas.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menjelaskan validitas dua argumen sederhana, masing-masing satu tentang bilangan dan satu tentang himpunan, dengan menunjukkan hubungan premis dan kesimpulannya.</p>
+<h4>Poin bahasan</h4><ul><li>Argumen kategoris dapat menggunakan pola: semua anggota suatu kelas memiliki sifat tertentu; objek termasuk kelas itu; maka objek memiliki sifat tersebut.</li><li>Penalaran tentang himpunan dapat memakai inklusi: jika $A\subseteq B$ dan $x\in A$, maka $x\in B$.</li><li>Contoh yang benar secara numerik belum tentu valid jika kesimpulannya tidak dijamin oleh premis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simbol $A\subseteq B$ menyatakan bahwa setiap anggota $A$ juga anggota $B$, sedangkan $x\in A$ menyatakan bahwa $x$ anggota $A$. Dalam bentuk predikat, “semua $A$ adalah $B$” dapat ditulis $\forall x(Ax\to Bx)$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terjemahkan kalimat ke bentuk yang menampilkan hubungan kelas atau keanggotaan, lalu periksa apakah premis memaksa kesimpulan. Untuk inklusi, gunakan dua premis $A\subseteq B$ dan $x\in A$; dari definisi inklusi, $x$ harus termasuk $B$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh bilangan: “Setiap kelipatan 10 berakhiran 0; 30 adalah kelipatan 10; jadi 30 berakhiran 0.” Contoh himpunan: “$A\subseteq B$; $7\in A$; jadi $7\in B$.” Latihan: tulis bentuk simbolik argumen “Semua bilangan genap habis dibagi 2; 18 genap; jadi 18 habis dibagi 2”, lalu jelaskan mengapa bentuknya menjamin kesimpulan.</p>
+<h4>Batas Cakupan</h4><p>Contoh dibatasi pada relasi dasar keanggotaan dan kelas, tanpa membahas pembuktian teori himpunan atau sifat bilangan tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan metode pengujian dari subbab B dan mempersiapkan pembaca membedakan ketakvalidan dari perbedaan pendapat pada subbab D (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dicegah ialah menganggap argumen valid hanya karena contoh objek yang dipilih kebetulan mendukung kesimpulannya.</p>
+</details>
+<details>
+<summary><h3>D. Membedakan ketakvalidan dari sekadar tidak setuju pada kesimpulan</h3></summary>
+<p><strong>Brief:</strong> Subbab ini membedakan diagnosis logis dari sikap pribadi terhadap kesimpulan. Ketidaksetujuan terhadap suatu pernyataan tidak dengan sendirinya menunjukkan bahwa inferensi yang mengarah kepadanya tidak valid.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan sekurang-kurangnya tiga penilaian sebagai penilaian validitas, penilaian kebenaran premis, atau ketidaksetujuan terhadap kesimpulan.</p>
+<h4>Poin bahasan</h4><ul><li>Validitas menanyakan apakah premis-premis, andaikata benar, menjamin kesimpulan.</li><li>Kebenaran premis menanyakan apakah setiap pernyataan premis sesuai dengan fakta atau makna istilah yang dipakai.</li><li>Seseorang dapat menerima bentuk inferensi tetapi menolak premis; sebaliknya, ia dapat menerima kesimpulan namun menilai bahwa premis tidak mendukungnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen valid dapat memiliki premis yang tidak benar; validitas hanya menjamin bahwa tidak mungkin semua premis benar sementara kesimpulan salah. Penilaian bahwa kesimpulan tidak disukai, mengejutkan, atau keliru secara faktual bukanlah penyangkal, kecuali keadaan itu juga mempertahankan kebenaran semua premis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pisahkan tiga pertanyaan: apakah premis benar, apakah kesimpulan benar, dan apakah ada skenario dengan premis benar serta kesimpulan salah. Hanya pertanyaan terakhir yang secara langsung menguji validitas; pembedaan antara penalaran dan isi argumen juga penting dalam evaluasi argumen informal (Groarke, 2020).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Semua ikan adalah mamalia; tuna adalah ikan; jadi tuna adalah mamalia.” Bentuknya valid, tetapi premis pertama salah sehingga argumen tidak kukuh secara faktual. Latihan: untuk argumen itu, tuliskan satu kalimat yang menilai bentuk inferensi dan satu kalimat yang menilai kebenaran premis, tanpa mencampurkan keduanya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas seluruh ukuran kualitas argumen informal, seperti kecukupan bukti atau relevansi retoris.</p>
+<h4>Keterkaitan</h4><p>Pembedaan ini bertumpu pada definisi semantik subbab A dan berguna saat menilai kesalahan penalaran pada pembahasan informal (Groarke, 2020; Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyimpulkan argumen tidak valid hanya karena kesimpulannya bertentangan dengan keyakinan atau pengetahuan pembaca.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menguji validitas empat argumen dengan skema simbolik</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyediakan rangkaian latihan terukur untuk menerapkan skema simbolik pada empat argumen. Pembaca diminta menentukan validitas berdasarkan bentuk, bukan berdasarkan apakah isi contoh terasa masuk akal.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan empat argumen sebagai valid atau tidak valid dan menyertakan alasan berupa bentuk inferensi atau skenario penyangkal.</p>
+<h4>Poin bahasan</h4><ul><li>Huruf proposisional mewakili kalimat utuh, sedangkan simbol $\to$, $\land$, dan $\neg$ masing-masing menyatakan “jika … maka …”, “dan”, serta “tidak”.</li><li>Pola modus ponens, $P\to Q,\ P\therefore Q$, valid karena tidak mungkin premisnya benar dan kesimpulannya salah.</li><li>Pola menegaskan akibat, $P\to Q,\ Q\therefore P$, tidak valid; kemungkinan $P$ salah dan $Q$ benar dapat menjadi penyangkal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simbol $\therefore$ menandai kesimpulan. Untuk memeriksa setiap skema, tetapkan semua premis benar dan kesimpulan salah, lalu putuskan apakah penetapan itu konsisten; prinsip pengujian ini selaras dengan pengantar logika formal (Howard-Snyder dkk., 2009).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji empat argumen berikut: (1) $P\to Q,\ P\therefore Q$; (2) $P\to Q,\ Q\therefore P$; (3) $P\lor Q,\ \neg P\therefore Q$; (4) $P\to Q,\ Q\to R\therefore P\to R$. Untuk tiap nomor, catat “valid” atau “tidak valid”; bagi yang tidak valid, berikan nilai $P,Q,R$ yang membuat premis benar dan kesimpulan salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pengerjaan nomor (1): jika kedua premis benar, $P$ benar dan $P\to Q$ benar; karena itu $Q$ benar, sehingga tidak ada penyangkal. Latihan: selesaikan keempat nomor dan tandai skenario penyangkal untuk nomor (2), jika ada; kunci pemeriksaan: nomor (1), (3), dan (4) valid, sedangkan nomor (2) tidak valid.</p>
+<h4>Batas Cakupan</h4><p>Latihan memakai logika proposisional dasar dan belum menguji kuantor, identitas, atau bentuk argumen dengan struktur predikat.</p>
+<h4>Keterkaitan</h4><p>Latihan ini menggabungkan pengandaian pada subbab B dan pembedaan bentuk dengan isi pada subbab D (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang harus dihindari ialah menganggap nomor (2) valid karena $P$ dan $Q$ sering muncul bersama dalam contoh tertentu.</p>
+</details>
+<details>
+<summary><h3>F. Verifikasi konsistensi tabel uji antara bentuk dan makna kalimat</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menghubungkan simbolisasi kalimat dengan tabel kebenaran agar pembaca dapat memeriksa apakah bentuk formal mempertahankan makna yang dimaksud. Tabel uji berguna hanya jika simbol, kondisi kebenaran, dan kalimat asal ditafsirkan secara konsisten.</p>
+<h4>Tujuan</h4><p>Pembaca dapat memeriksa tiga baris nilai untuk suatu bentuk sederhana dan menunjukkan apakah pembacaan kalimat sesuai dengan hasil tabel.</p>
+<h4>Poin bahasan</h4><ul><li>Untuk dua variabel proposisional $P$ dan $Q$, tabel kebenaran mencakup empat pasangan nilai: benar-benar, benar-salah, salah-benar, dan salah-salah.</li><li>Implikasi $P\to Q$ salah hanya ketika $P$ benar dan $Q$ salah; pada tiga pasangan lainnya implikasi benar.</li><li>Simbolisasi perlu mempertahankan makna hubungan kalimat, bukan sekadar mengganti kata dengan simbol tanpa memeriksa cakupan dan arah hubungan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kolom nilai menunjukkan benar ($B$) atau salah ($S$) bagi setiap kombinasi nilai variabel. Sebuah bentuk argumen valid pada tabel apabila tidak ada baris yang membuat semua kolom premis bernilai $B$ sementara kolom kesimpulan bernilai $S$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan arti setiap variabel, simbolkan premis dan kesimpulan, lalu buat seluruh baris nilai yang diperlukan. Evaluasi setiap penghubung sesuai definisinya dan bandingkan hasilnya dengan makna kalimat asal; jika ditemukan baris premis-semua-benar dan kesimpulan-salah, argumen tidak valid.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk argumen $P\to Q,\ P\therefore Q$, baris yang membuat kedua premis benar harus memiliki $P=B$ dan $P\to Q=B$; akibatnya $Q=B$, sehingga tidak ada baris penyangkal. Latihan: buat empat baris tabel untuk $P\to Q$ dan verifikasi bahwa hanya pasangan $P=B,\ Q=S$ membuatnya salah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi tabel pada dua variabel dan penghubung dasar, tanpa tabel lengkap untuk formula kompleks atau logika kuantor.</p>
+<h4>Keterkaitan</h4><p>Verifikasi tabel memperkuat latihan simbolik pada subbab E dan dapat dilanjutkan dengan teknik tabel kebenaran dalam pengantar logika formal (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan khususnya ialah membalik kondisi salah implikasi atau memakai simbolisasi yang tidak sesuai dengan arti kalimat sebelum mengisi tabel.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Argumen valid dengan premis salah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui contoh bilangan; Memisahkan dua penilaian; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan argumen valid dengan premis salah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh bilangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bilangan secara tepat dalam rangkaian argumen valid dengan premis salah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bilangan dalam argumen valid dengan premis salah</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh bilangan dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — contoh bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen valid dengan premis salah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bilangan bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen valid dengan premis salah diambil kasus yang memuat contoh bilangan, lalu contoh bilangan dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam argumen valid dengan premis salah. Ruang subbab berikutnya ("Memisahkan dua penilaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh bilangan meletakkan bekal bagi seluruh rangkaian argumen valid dengan premis salah. Ke depan, hasilnya diteruskan ke "Memisahkan dua penilaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen valid dengan premis salah dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh bilangan, kekeliruan khas pembaca adalah tertukar antara contoh bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memisahkan dua penilaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memisahkan dua penilaian secara tepat dalam rangkaian argumen valid dengan premis salah. Pada akhir subbab, pembaca sanggup membedakan memisahkan dua penilaian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen valid dengan premis salah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memisahkan dua penilaian dalam argumen valid dengan premis salah</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memisahkan dua penilaian dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (memisahkan dua penilaian) diurai lebih dulu, sebab kekeliruan pada argumen valid dengan premis salah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memisahkan dua penilaian bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memisahkan dua penilaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen valid dengan premis salah diambil kasus yang memuat memisahkan dua penilaian, lalu memisahkan dua penilaian dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memisahkan dua penilaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memisahkan dua penilaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen valid dengan premis salah. Ruang subbab sebelumnya ("Contoh bilangan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bilangan" sebagai bekal masuk; tanpa bekal itu, memisahkan dua penilaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen valid dengan premis salah dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian argumen valid dengan premis salah. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen valid dengan premis salah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam argumen valid dengan premis salah</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada argumen valid dengan premis salah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang argumen valid dengan premis salah yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen valid dengan premis salah. Ruang subbab sebelumnya ("Memisahkan dua penilaian") dan subbab berikutnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memisahkan dua penilaian" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menuliskan rapi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan rapi secara tepat dalam rangkaian argumen valid dengan premis salah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan rapi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan rapi dalam argumen valid dengan premis salah</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan rapi dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (menuliskan rapi) diurai lebih dulu, sebab kekeliruan pada argumen valid dengan premis salah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan rapi bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan rapi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen valid dengan premis salah diambil kasus yang memuat menuliskan rapi, lalu menuliskan rapi dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan rapi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan rapi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam argumen valid dengan premis salah. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen valid dengan premis salah dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian argumen valid dengan premis salah. Pada akhir subbab, pembaca sanggup membedakan menilai validitas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen valid dengan premis salah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam argumen valid dengan premis salah</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai validitas sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menilai validitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen valid dengan premis salah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai validitas diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai validitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai validitas dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada menilai validitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai validitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai validitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam argumen valid dengan premis salah. Ruang subbab sebelumnya ("Menuliskan rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan rapi" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal argumen valid dengan premis salah untuk dipakai pada bab berikutnya, "Argumen sehat". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai validitas sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas perbedaan antara validitas bentuk argumen dan kebenaran faktual premis serta kesimpulannya. Pembahasan dibatasi pada argumen deduktif; validitas tidak dengan sendirinya menjamin bahwa premis atau kesimpulan benar. Rujukan pengantar: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Mengapa validitas murni bergantung pada bentuk, bukan kebenaran faktual</h3></summary>
+<p><strong>Brief:</strong> Validitas adalah sifat hubungan inferensial antara premis dan kesimpulan. Penilaian ini menguji apakah struktur argumen memungkinkan semua premis benar sementara kesimpulannya salah, bukan apakah isi kalimatnya sesuai dengan fakta. Karena itu, argumen dengan premis faktual yang keliru tetap dapat valid apabila bentuknya menjamin kesimpulan jika premis-premisnya benar.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan validitas sebagai sifat bentuk argumen dan membedakannya dari kebenaran faktual dengan benar dalam sedikitnya dua contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Argumen deduktif terdiri atas satu atau lebih premis yang mendukung sebuah kesimpulan.</li><li>Bentuk inferensi dapat diuji dengan mengganti pernyataan tertentu memakai simbol tanpa mengubah susunan logisnya.</li><li>Argumen valid tidak memiliki kemungkinan bahwa seluruh premis benar dan kesimpulan salah pada saat yang sama.</li><li>Kebenaran premis ditentukan dengan menilai isi pernyataannya, bukan hanya pola inferensinya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen valid jika tidak ada penafsiran yang membuat semua premis benar dan kesimpulannya salah. Untuk argumen satu premis, syarat ini ditulis $P \models Q$; simbol $\models$ menyatakan konsekuensi logis, bukan klaim bahwa $P$ atau $Q$ faktual benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis premis dan kesimpulan dalam bentuk simbolik, lalu periksa apakah ada baris tabel kebenaran ketika semua premis bernilai benar tetapi kesimpulan bernilai salah. Jika ada, bentuknya tidak valid; jika tidak ada, bentuknya valid, terlepas dari fakta tentang objek yang dibicarakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika suatu bilangan bulat habis dibagi 4, bilangan itu genap; 12 habis dibagi 4; maka 12 genap.” Bentuknya $P \to Q, P \therefore Q$ dan valid. Latihan: simbolkan “Jika suatu bilangan habis dibagi 10, bilangan itu berakhiran 0; bilangan $x$ habis dibagi 10; jadi $x$ berakhiran 0”, lalu sebutkan bentuk inferensinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan validitas semantik tanpa membahas pembuktian formal panjang atau penilaian kekuatan argumen induktif.</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang premis dan kesimpulan menjadi prasyarat; pembahasan ini menjadi dasar untuk contoh validitas dengan isi yang keliru dalam subbab B dan C (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menyebut argumen tidak valid hanya karena satu premisnya faktual salah adalah kekeliruan karena validitas menguji kemungkinan logis, bukan kebenaran aktual premis.</p>
+</details>
+<details>
+<summary><h3>B. Contoh argumen valid dengan premis salah dan kesimpulan salah</h3></summary>
+<p><strong>Brief:</strong> Contoh dengan premis-premis salah membantu menunjukkan bahwa validitas tidak sama dengan kebenaran. Untuk menyusun contoh yang tepat, bentuk inferensinya harus valid, sedangkan nilai faktual setiap pernyataan diperiksa secara terpisah. Contoh di bawah memakai bentuk silogisme kategoris yang valid, tetapi isi semua kalimatnya keliru.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengidentifikasi bentuk valid dan menilai secara terpisah bahwa kedua premis serta kesimpulan contoh berikut salah secara faktual.</p>
+<h4>Poin bahasan</h4><ul><li>Kesalahan faktual suatu premis tidak otomatis merusak hubungan deduktif.</li><li>Dalam silogisme kategoris, hubungan kelas dapat ditelusuri dari kelas yang lebih khusus menuju kelas yang lebih umum.</li><li>Penilaian contoh harus mencantumkan dua hasil: status validitas bentuk dan status kebenaran isi.</li><li>Kesimpulan yang salah tidak membuktikan bahwa bentuk argumennya tidak valid.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Bentuk “Semua $A$ adalah $B$; semua $B$ adalah $C$; maka semua $A$ adalah $C$” valid: jika setiap anggota $A$ termasuk $B$, dan setiap anggota $B$ termasuk $C$, setiap anggota $A$ juga termasuk $C$. Kebenaran kalimat tentang kelas nyata tetap harus diperiksa secara empiris.</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan istilah dalam contoh ke $A$, $B$, dan $C$, lalu periksa apakah kesimpulan mengikuti rantai inklusi kelas. Sesudah itu, uji setiap pernyataan dengan pengetahuan faktual yang relevan; jangan menyimpulkan nilai kebenaran isi hanya dari validitas bentuk.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Semua kucing adalah reptil; semua reptil adalah mamalia; maka semua kucing adalah mamalia.” Bentuknya valid, tetapi premis pertama salah karena kucing bukan reptil, premis kedua salah karena reptil bukan mamalia, dan kesimpulannya salah karena kucing bukan mamalia. Latihan: beri label $A$, $B$, dan $C$ pada tiga kelas tersebut, lalu tuliskan alasan singkat mengapa bentuknya valid meskipun ketiga klaim faktualnya salah.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini hanya menguji validitas deduktif dan nilai kebenaran pernyataan kategoris; klasifikasi hewan secara biologis tidak dibahas lebih lanjut.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan definisi validitas pada subbab A dan mempersiapkan perbandingan dengan argumen yang kesimpulannya benar dalam subbab C (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menganggap kesimpulan yang salah selalu berasal dari bentuk tidak valid mengabaikan kemungkinan bahwa bentuk valid digunakan dengan premis faktual yang salah.</p>
+</details>
+<details>
+<summary><h3>C. Contoh argumen valid dengan premis salah tetapi kesimpulan kebetulan benar</h3></summary>
+<p><strong>Brief:</strong> Kesimpulan benar tidak menjadikan semua premis benar, dan tidak sendirinya membuktikan bahwa argumen valid. Untuk menunjukkan kemungkinan kombinasi ini, gunakan bentuk yang valid, satu premis yang salah, dan kesimpulan yang benar berdasarkan fakta. Kata “kebetulan” menandai bahwa kebenaran kesimpulan perlu dibedakan dari dukungan yang diberikan premis.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menjelaskan, melalui satu contoh, bagaimana argumen valid dapat memiliki premis salah dan kesimpulan benar tanpa menyamakan kebenaran kesimpulan dengan kebenaran premis.</p>
+<h4>Poin bahasan</h4><ul><li>Validitas menjamin kesimpulan apabila seluruh premis benar, tetapi tidak menyatakan bahwa seluruh premis benar.</li><li>Kesimpulan yang benar dapat didukung oleh premis yang keliru melalui bentuk valid.</li><li>Nilai kebenaran kesimpulan harus ditetapkan secara independen dari penilaian bentuk inferensi.</li><li>Argumen valid dengan premis salah bukan argumen kokoh atau sound dalam pengertian deduktif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen deduktif yang kokoh (sound) adalah argumen valid dengan semua premis benar. Dengan demikian, validitas saja tidak cukup untuk menetapkan kekokohan, meskipun kesimpulan suatu argumen valid kebetulan benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi pola inferensi terlebih dahulu, lalu nilai kebenaran setiap premis dan kesimpulan secara terpisah. Terakhir, tentukan apakah semua premis benar; jika sedikitnya satu premis salah, argumen itu tidak kokoh meskipun bentuknya valid dan kesimpulannya benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Semua paus adalah ikan; semua ikan adalah hewan; maka semua paus adalah hewan.” Bentuknya valid karena mengikuti pola “semua $A$ adalah $B$; semua $B$ adalah $C$; maka semua $A$ adalah $C$”. Premis pertama salah, premis kedua benar, dan kesimpulannya benar: paus adalah hewan, tetapi bukan ikan. Latihan: tulis nilai benar atau salah untuk kedua premis dan kesimpulan, kemudian nyatakan apakah argumennya valid dan apakah kokoh.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memakai kata “kebetulan” untuk menegaskan pembedaan penilaian, bukan untuk mengklaim bahwa kesimpulan benar tidak memiliki alasan faktual lain.</p>
+<h4>Keterkaitan</h4><p>Contoh ini melanjutkan pemeriksaan bentuk pada subbab B dan memberi dasar bagi pemisahan dua jenis penilaian pada subbab D (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap premis salah membuat kesimpulan pasti salah adalah keliru karena nilai kebenaran kesimpulan tidak ditentukan oleh satu premis saja.</p>
+</details>
+<details>
+<summary><h3>D. Memisahkan secara tegas penilaian struktur (validitas) dan penilaian isi (kebenaran)</h3></summary>
+<p><strong>Brief:</strong> Analisis yang cermat menghasilkan penilaian struktur dan penilaian isi sebagai dua hasil yang berbeda. Struktur menjawab apakah kesimpulan mengikuti premis secara deduktif; penilaian isi menjawab apakah setiap pernyataan benar berdasarkan fakta atau definisi yang relevan. Pemisahan ini mencegah penggunaan kata “benar” secara kabur untuk menyebut argumen secara keseluruhan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengisi tabel penilaian terpisah untuk validitas, kebenaran setiap premis, kebenaran kesimpulan, dan kekokohan pada satu argumen deduktif.</p>
+<h4>Poin bahasan</h4><ul><li>Validitas dinilai dari kemungkinan logis yang diizinkan oleh bentuk argumen.</li><li>Kebenaran pernyataan dinilai dari makna, definisi, bukti, atau fakta yang berkaitan dengan isinya.</li><li>Argumen tidak disebut “benar” hanya karena kesimpulannya benar; istilah yang tepat untuk struktur adalah valid atau tidak valid.</li><li>Untuk argumen deduktif, kekokohan menggabungkan validitas dengan kebenaran semua premis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk premis-premis $P_1,\ldots,P_n$ dan kesimpulan $Q$, validitas berarti tidak ada penafsiran dengan seluruh $P_i$ benar dan $Q$ salah. Kekokohan berarti validitas tersebut terpenuhi dan setiap $P_i$ benar; kebenaran $Q$ sendiri bukan pengganti pemeriksaan premis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat tabel dengan kolom “bentuk”, “premis”, “kesimpulan”, “validitas”, dan “kekokohan”. Isi kolom validitas melalui analisis bentuk, isi kolom premis dan kesimpulan berdasarkan fakta, lalu nyatakan kokoh hanya jika bentuk valid dan seluruh premis benar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Semua paus adalah ikan; semua ikan adalah hewan; maka semua paus adalah hewan.” Catat bentuk valid, premis pertama salah, premis kedua benar, kesimpulan benar, dan argumen tidak kokoh. Latihan: gunakan argumen pada subbab B, lengkapi lima kolom tersebut, lalu jelaskan dalam satu kalimat mengapa nilai validitas tidak berubah ketika fakta tentang kucing diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Pemisahan ini berlaku untuk evaluasi argumen deduktif; mutu bukti, relevansi retoris, dan kekuatan argumen informal memerlukan perangkat analisis tambahan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum pembedaan yang diterapkan pada subbab A–C dan menyiapkan latihan kombinasi nilai kebenaran pada subbab E (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyebut premis “valid” atau kesimpulan “kokoh” mencampuradukkan sifat pernyataan dengan sifat hubungan inferensial atau keseluruhan argumen.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menyusun kombinasi nilai kebenaran premis-kesimpulan yang mungkin</h3></summary>
+<p><strong>Brief:</strong> Tabel kebenaran memperlihatkan secara langsung kombinasi nilai yang cocok atau tidak cocok dengan bentuk valid. Untuk bentuk modus ponens, premis-premis yang benar tidak dapat berpasangan dengan kesimpulan salah; apabila premis pertama salah, nilai kesimpulan dapat benar ataupun salah tanpa meruntuhkan validitas bentuk tersebut. Latihan ini membatasi pemeriksaan pada satu premis utama dan satu kesimpulan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat melengkapi empat kombinasi nilai $P$ dan $Q$, menentukan baris yang menggugurkan validitas $P \to Q, P \therefore Q$, serta memberi alasan singkat.</p>
+<h4>Poin bahasan</h4><ul><li>Untuk implikasi material $P \to Q$, satu-satunya kombinasi yang membuat implikasi salah adalah $P$ benar dan $Q$ salah.</li><li>Argumen modus ponens memuat $P \to Q$ dan $P$ sebagai premis serta $Q$ sebagai kesimpulan.</li><li>Baris dengan $P$ benar dan $Q$ salah membuat premis implikasi salah, sehingga bukan kasus semua premis benar dengan kesimpulan salah.</li><li>Baris yang memiliki $P$ salah dapat menampilkan $Q$ benar atau salah; keduanya konsisten dengan validitas bentuk modus ponens.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simbol $\to$ menyatakan implikasi material, dan $\therefore$ menandai kesimpulan. Validitas $P \to Q, P \therefore Q$ diuji hanya pada baris ketika kedua premis benar; pada setiap baris semacam itu, $Q$ juga harus benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun empat baris untuk $(P,Q)$: $(B,B)$, $(B,S)$, $(S,B)$, dan $(S,S)$, dengan $B$ berarti benar dan $S$ berarti salah. Hitung nilai $P \to Q$, lalu tandai premis $P \to Q$ dan $P$; bentuk tidak valid hanya jika keduanya benar sementara $Q$ salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pengisian: pada $(B,B)$, implikasi benar dan premis $P$ benar, sehingga kesimpulan $Q$ benar; pada $(B,S)$, implikasi salah sehingga seluruh premis tidak benar. Latihan terukur: lengkapi nilai $P \to Q$ untuk keempat pasangan, tandai baris yang memiliki semua premis benar, lalu tuliskan kombinasi yang dilarang bagi argumen valid tersebut. Jawaban yang diharapkan: pasangan $(B,S)$ tidak menjadi baris dengan semua premis benar; tidak ada baris dengan semua premis benar dan $Q$ salah, sehingga bentuknya valid.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini menggunakan implikasi material dan satu pola inferensi; variasi dengan beberapa premis atau kuantor memerlukan tabel dan aturan tambahan.</p>
+<h4>Keterkaitan</h4><p>Latihan ini mengoperasionalkan definisi validitas pada subbab A serta menguji pembedaan struktur dan isi dari subbab D (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan bahwa setiap premis salah membuat argumen tidak valid adalah keliru karena validitas gugur hanya jika terdapat kemungkinan semua premis benar dan kesimpulan salah.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Argumen sehat</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui premis benar dan bentuk valid; Contoh pembanding; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan argumen sehat sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Premis benar dan bentuk valid</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan premis benar dan bentuk valid secara tepat dalam rangkaian argumen sehat. Pada akhir subbab, pembaca sanggup membedakan premis benar dari bentuk valid dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen sehat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok premis benar dalam argumen sehat</li>
-    <li>Pokok bentuk valid pada subbab ini</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah premis benar dan bentuk valid, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — premis benar; bentuk valid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen sehat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks premis benar dan bentuk valid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada premis benar dan bentuk valid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang argumen sehat yang memuat premis benar: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada premis benar dan bentuk valid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada premis benar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada premis benar dan bentuk valid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam argumen sehat. Ruang subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, premis benar dan bentuk valid meletakkan bekal bagi seluruh rangkaian argumen sehat. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada premis benar dan bentuk valid ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian argumen sehat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam argumen sehat</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen sehat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen sehat diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen sehat. Ruang subbab sebelumnya ("Premis benar dan bentuk valid") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Premis benar dan bentuk valid" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen sehat dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian argumen sehat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam argumen sehat</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada argumen sehat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen sehat diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini argumen sehat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen sehat dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian argumen sehat. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen sehat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam argumen sehat</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada argumen sehat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen sehat diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini argumen sehat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen sehat dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat kesimpulan secara tepat dalam rangkaian argumen sehat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat kesimpulan dalam argumen sehat</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat kesimpulan dipahami mengikuti pakem cabang Logika Matematika — proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — mencatat kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam argumen sehat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat kesimpulan bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen sehat diambil kasus yang memuat mencatat kesimpulan, lalu mencatat kesimpulan dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam argumen sehat. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal argumen sehat untuk dipakai pada bab berikutnya, "Bentuk argumen umum". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen sehat dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 6: Argumen sehat (sound) dan tidak sehat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas soundness sebagai gabungan validitas deduktif dan kebenaran semua premis, lalu menerapkannya pada penilaian argumen. Pembahasan hukum dibatasi pada struktur dan dukungan bukti; penilaian legal tetap bergantung pada aturan hukum serta fakta perkara. Rujukan utama: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>, <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>, <a href="https://plato.stanford.edu/entries/fallacies/">Hansen (2020)</a>, dan <a href="https://home.iitk.ac.in/~avrs/PH142/Books/Frances_Howard-Snyder,_Daniel_Howard-Snyder,_Ryan_Wasserman_The_Power_of_Logic_4th_Edition____2009.pdf">Howard-Snyder dkk. (2009)</a>.</p>
+<details>
+<summary><h3>A. Syarat ganda argumen sehat: bentuk valid dan seluruh premis benar</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menetapkan definisi kerja argumen sehat dan membedakan dua syarat yang harus diperiksa secara terpisah. Suatu argumen tidak menjadi sehat hanya karena kesimpulannya kebetulan benar: hubungan inferensinya harus valid dan setiap premisnya harus benar.</p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menguji argumen deduktif dengan menyatakan secara terpisah apakah bentuknya valid dan apakah semua premisnya benar.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Argumen deduktif valid apabila tidak ada kemungkinan ketika seluruh premis benar sementara kesimpulannya salah.</li>
+<li>Argumen sehat (sound) adalah argumen deduktif yang valid dan seluruh premisnya benar.</li>
+<li>Kebenaran kesimpulan saja tidak membuktikan bahwa argumen sehat; kesimpulan benar dapat muncul dari inferensi tidak valid atau premis keliru.</li>
+<li>Validitas adalah sifat hubungan antara premis dan kesimpulan, sedangkan kebenaran merupakan sifat pernyataan yang dinilai berdasarkan fakta, definisi, atau bukti yang relevan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk argumen dengan premis $P_1,\ldots,P_n$ dan kesimpulan $C$, soundness dinyatakan sebagai $\operatorname{Valid}(P_1,\ldots,P_n \therefore C)\land\bigwedge_{i=1}^{n}\operatorname{Benar}(P_i)$. Jika argumen sehat, kesimpulannya benar; arah sebaliknya tidak berlaku secara umum.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Tahap pertama, uji validitas dengan mencari kemungkinan seluruh premis benar dan kesimpulan salah. Tahap kedua, periksa setiap premis secara independen memakai sumber atau bukti yang sesuai; nyatakan argumen sehat hanya jika kedua pemeriksaan lulus.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: “Semua bilangan genap habis dibagi 2. Bilangan 18 genap. Jadi, 18 habis dibagi 2.” Bentuknya memakai instansiasi universal dan modus ponens; kedua premis benar menurut definisi bilangan genap dan fakta bahwa 18 genap, sehingga argumen ini sehat. Latihan: nilai soundness argumen “Semua bilangan prima lebih besar dari 2 adalah ganjil; 11 adalah bilangan prima lebih besar dari 2; maka 11 ganjil” dengan menuliskan satu penilaian validitas dan dua penilaian premis.</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini membatasi istilah sehat pada argumen deduktif, bukan menganggap argumen induktif dinilai dengan kriteria validitas deduktif yang sama; dasar validitas dibahas dalam bab tentang argumen valid.</p>
+<h4>Keterkaitan</h4>
+<p>Prasyaratnya ialah kemampuan mengenali premis, kesimpulan, dan validitas; pembahasan ini menjadi dasar perbandingan pada subbab B (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4>
+<p>Kekeliruan spesifiknya ialah menyebut argumen sehat hanya karena kesimpulannya benar, tanpa menguji bentuk inferensi dan kebenaran tiap premis.</p>
+</details>
+<details>
+<summary><h3>B. Contoh pembanding argumen sehat vs argumen valid namun tidak sehat</h3></summary>
+<p><strong>Brief:</strong> Perbandingan pasangan argumen dengan bentuk inferensi yang sama menunjukkan bahwa validitas tidak menjamin soundness. Perubahan nilai kebenaran satu premis dapat mengubah status soundness, sekalipun pola penalarannya tetap valid.</p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat mengklasifikasikan dua argumen valid sebagai sehat atau tidak sehat dengan memeriksa kebenaran premisnya.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Modus ponens memiliki bentuk $P\to Q,\ P\therefore Q$ dan merupakan pola valid.</li>
+<li>Jika kedua premis argumen modus ponens benar, argumen itu sehat; jika satu premis salah, argumen itu tidak sehat meskipun valid.</li>
+<li>Ketidakbenaran premis harus ditunjukkan dengan alasan faktual atau konseptual, bukan disimpulkan hanya dari bunyi yang tidak biasa.</li>
+<li>Argumen yang tidak sehat masih dapat memiliki kesimpulan benar secara kebetulan; status kesimpulan tidak mengubah diagnosis premis.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Modus ponens berbentuk $\{P\to Q,\ P\}\models Q$: tidak ada penafsiran yang membuat kedua premis benar dan $Q$ salah. Soundness tetap memerlukan bahwa kedua premis benar dalam penafsiran atau konteks yang sedang dinilai.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Gunakan bentuk inferensi yang sama untuk kedua contoh, lalu catat validitasnya sebelum menilai premis. Setelah itu, berikan alasan bagi nilai kebenaran setiap premis dan simpulkan status soundness tanpa mengubah penilaian validitas.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Argumen sehat: “Jika suatu bilangan bulat habis dibagi 4, bilangan itu genap. 12 habis dibagi 4. Jadi, 12 genap.” Bentuknya modus ponens, dan kedua premis benar. Argumen valid tetapi tidak sehat: “Jika suatu bilangan bulat habis dibagi 4, bilangan itu genap. 14 habis dibagi 4. Jadi, 14 genap.” Bentuknya tetap modus ponens, tetapi premis kedua salah karena $14=4\times3+2$; kesimpulan kebetulan benar, namun argumennya tidak sehat. Latihan: buat tabel dua baris yang mencatat bentuk, validitas, kebenaran premis, dan soundness untuk kedua argumen tersebut.</p>
+<h4>Batas Cakupan</h4>
+<p>Contoh menggunakan aritmetika dasar dan tidak membahas penentuan kebenaran premis empiris yang memerlukan pengukuran atau penelitian; perbedaan penilaian argumen informal dibahas lebih lanjut dalam kajian logika informal.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan syarat ganda pada subbab A dan menyiapkan alasan formal bahwa kegagalan validitas cukup untuk menolak soundness pada subbab C (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4>
+<p>Kekeliruan spesifiknya ialah menyimpulkan argumen kedua sehat karena kesimpulannya benar, padahal premis “14 habis dibagi 4” salah.</p>
+</details>
+<details>
+<summary><h3>C. Mengapa argumen yang tidak valid otomatis tidak sehat</h3></summary>
+<p><strong>Brief:</strong> Soundness secara definisi mensyaratkan validitas, sehingga argumen yang gagal memenuhi syarat tersebut langsung tidak sehat. Kesimpulan ini tidak bergantung pada apakah premis-premisnya benar atau apakah kesimpulannya ternyata benar.</p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menjelaskan dengan definisi mengapa setiap argumen deduktif tidak valid tergolong tidak sehat tanpa perlu memeriksa nilai kebenaran premis.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Soundness adalah sifat gabungan: validitas dan kebenaran seluruh premis.</li>
+<li>Jika argumen tidak valid, salah satu syarat wajib soundness sudah gagal.</li>
+<li>Untuk menunjukkan ketidakvalidan, cukup ada satu kemungkinan atau model dengan semua premis benar dan kesimpulan salah.</li>
+<li>Menunjukkan satu model tandingan membantah validitas, tetapi tidak dengan sendirinya menyatakan apakah premis-premis aktual benar.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Secara logis, $\operatorname{Sound}(A)\to\operatorname{Valid}(A)$. Dengan kontraposisi, $\neg\operatorname{Valid}(A)\to\neg\operatorname{Sound}(A)$; notasi ini menyatakan implikasi definisional, bukan klaim bahwa premis argumen tersebut pasti salah.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Susun premis dan kesimpulan secara jelas, kemudian cari penafsiran yang membuat semua premis benar tetapi kesimpulan salah. Jika ditemukan, tandai argumen sebagai tidak valid dan, karena itu, tidak sehat; pemeriksaan kebenaran premis hanya diperlukan untuk diagnosis lebih lengkap, bukan untuk kesimpulan tersebut.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: “Jika suatu bilangan bulat habis dibagi 4, bilangan itu genap. 6 genap. Jadi, 6 habis dibagi 4.” Dalam penafsiran aritmetika biasa, premis kondisional benar dan premis “6 genap” benar, tetapi kesimpulan “6 habis dibagi 4” salah. Model tandingan itu membuktikan bentuknya tidak valid; akibatnya argumen tidak sehat, walaupun kedua premisnya benar. Latihan: untuk bentuk $P\to Q,\ Q\therefore P$, berikan nilai $P$ dan $Q$ yang membuat kedua premis benar tetapi kesimpulan salah, lalu nyatakan status soundness bentuk tersebut.</p>
+<h4>Batas Cakupan</h4>
+<p>Argumen di sini dinilai secara deduktif dan klasik; pembahasan tentang kekuatan dukungan probabilistik atau kekeliruan informal tidak menggantikan uji validitas formal.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menggunakan definisi pada subbab A dan menjadi landasan untuk menerapkan uji validitas sebelum pemeriksaan fakta dalam subbab E (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4>
+<p>Kekeliruan spesifiknya ialah mengira bahwa premis-premis yang semuanya benar dapat membuat argumen tidak valid menjadi sehat.</p>
+</details>
+<details>
+<summary><h3>D. Penerapan konsep soundness dalam pembuktian matematis dan hukum</h3></summary>
+<p><strong>Brief:</strong> Soundness membantu menilai apakah kesimpulan benar-benar mengikuti alasan yang diberikan dan apakah alasan tersebut dapat dipertanggungjawabkan. Dalam matematika, perhatian utama tertuju pada aturan inferensi, definisi, dan asumsi; dalam hukum, fakta, aturan yang berlaku, serta relevansi bukti harus diperiksa dengan cermat.</p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menguraikan satu argumen matematika dan satu pola penalaran hukum menjadi pemeriksaan struktur inferensi dan pemeriksaan dasar premis.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Dalam pembuktian matematika, aksioma, definisi, dan hasil yang sudah dibuktikan berperan sebagai dasar; setiap langkah harus mengikuti aturan inferensi yang sah.</li>
+<li>Soundness suatu argumen pembuktian berarti kesimpulan mengikuti secara valid dari premis yang benar atau diterima dalam sistem yang dinyatakan.</li>
+<li>Dalam penalaran hukum, premis dapat mencakup aturan yang berlaku dan temuan fakta; statusnya perlu diperiksa sesuai yurisdiksi, prosedur, serta mutu bukti.</li>
+<li>Argumen hukum yang terstruktur tidak otomatis membuktikan bahwa premis faktual benar atau bahwa aturan yang dikutip berlaku pada perkara tersebut.</li>
+<li>Evaluasi logis tidak menggantikan penafsiran hukum, standar pembuktian, ataupun penilaian lembaga yang berwenang.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Jika $\Gamma$ adalah himpunan asumsi dan $\varphi$ kesimpulan, $\Gamma\models\varphi$ berarti tidak ada model yang membuat semua anggota $\Gamma$ benar dan $\varphi$ salah. Dalam pembuktian konkret, penilaian soundness juga memerlukan justifikasi bahwa asumsi yang dipakai benar dalam konteksnya.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Untuk matematika, tuliskan asumsi, definisi, dan setiap aturan inferensi sampai kesimpulan; periksa validitas tiap langkah serta status asumsi. Untuk penalaran hukum, pisahkan aturan hukum, fakta yang dinyatakan terbukti, dan simpulan penerapannya; verifikasi sumber aturan serta dukungan bukti, lalu batasi simpulan pada hal yang memang didukung.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh matematika: “Jika $n$ genap, maka $n^2$ genap. $n=8$ genap. Maka $8^2$ genap.” Aturan aritmetika memberi $8^2=64$, sehingga premis dan kesimpulan benar serta bentuk modus ponens valid. Contoh pola hukum yang perlu diuji: “Jika seseorang memenuhi seluruh unsur tindak pidana menurut aturan yang berlaku, ia dapat dinyatakan bersalah menurut aturan itu. Bukti yang diterima menunjukkan orang tersebut memenuhi seluruh unsur. Maka aturan itu mendukung simpulan bersalah.” Validitas penerapan bersyarat pada rumusan aturan dan premis faktual; kebenaran serta kecukupan premis harus dinilai menurut hukum dan bukti perkara, bukan diasumsikan. Latihan: tulis tiga kolom—aturan, fakta yang didukung bukti, simpulan—untuk contoh hukum tersebut, lalu sebutkan satu pemeriksaan yang diperlukan bagi tiap premis.</p>
+<h4>Batas Cakupan</h4>
+<p>Bagian ini bukan nasihat hukum dan tidak menetapkan hasil perkara nyata; pembahasan formal matematika juga tidak mencakup soundness seluruh sistem aksiomatik.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini menerapkan syarat soundness pada ranah khusus dan mengandalkan pembedaan validitas serta kebenaran premis yang dijelaskan Magnus dkk. (2023) dan Groarke (2020).</p>
+<h4>Kesalahan umum</h4>
+<p>Kekeliruan spesifiknya ialah menganggap bentuk inferensi yang benar sudah membuktikan fakta perkara atau otomatis menjamin aturan hukum yang dikutip berlaku.</p>
+</details>
+<details>
+<summary><h3>E. Prosedur dua tahap evaluasi argumen sebelum menerima kesimpulan</h3></summary>
+<p><strong>Brief:</strong> Prosedur dua tahap mencegah penerimaan kesimpulan hanya karena argumennya terdengar meyakinkan. Tahap pertama menguji apakah kesimpulan mengikuti secara deduktif; tahap kedua memeriksa apakah setiap premis dapat diterima berdasarkan bukti dan konteks.</p>
+<h4>Tujuan</h4>
+<p>Pembaca dapat menerapkan daftar periksa dua tahap dan menghasilkan klasifikasi valid/tidak valid serta sehat/tidak sehat untuk satu argumen deduktif.</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Representasikan argumen dengan memisahkan setiap premis dari kesimpulan; jangan menyisipkan asumsi yang tidak dinyatakan tanpa menandainya.</li>
+<li>Tahap pertama: uji validitas melalui bentuk formal, tabel kebenaran, atau kemungkinan tandingan yang membuat premis benar dan kesimpulan salah.</li>
+<li>Tahap kedua: audit setiap premis—tentukan jenis klaimnya, cari dukungan yang relevan, dan periksa ruang lingkup, tanggal, definisi, atau sumbernya.</li>
+<li>Laporkan hasil dengan empat informasi: validitas, status kebenaran premis, soundness, dan alasan singkat.</li>
+<li>Jika kebenaran premis belum diketahui, tandai status soundness sebagai belum dapat dipastikan; jangan menyamakan ketidakpastian dengan kepalsuan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk argumen deduktif $P_1,\ldots,P_n\therefore C$, hasil prosedur ialah sound jika bentuknya valid dan semua $P_i$ benar. Jika bentuknya tidak valid, argumen tidak sound; jika bentuknya valid tetapi ada premis salah, argumen juga tidak sound.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: petakan premis dan kesimpulan, lalu uji validitas dengan model tandingan atau metode formal yang sesuai. Langkah 2: periksa setiap premis dengan bukti yang memadai, catat sumber dan tingkat kepastian, kemudian simpulkan “sehat”, “tidak sehat”, atau “belum dapat dipastikan” apabila kebenaran premis belum terverifikasi.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Contoh: “Semua kelipatan 10 berakhiran angka 0. 240 adalah kelipatan 10. Jadi, 240 berakhiran angka 0.” Tahap pertama: bentuk kategorisnya valid, sebab jika semua objek dalam kelompok kelipatan 10 berakhiran 0 dan 240 termasuk kelompok itu, 240 berakhiran 0. Tahap kedua: kedua premis benar menurut definisi kelipatan 10 dalam sistem desimal, sehingga argumen sehat. Latihan: evaluasi “Semua kelipatan 10 berakhiran angka 0. 245 berakhiran angka 0. Jadi, 245 adalah kelipatan 10.” Tuliskan model tandingan atau alasan ketidakvalidan, nilai kebenaran setiap premis, dan klasifikasi soundness; gunakan fakta bahwa 245 berakhiran angka 5 dan bukan kelipatan 10.</p>
+<h4>Batas Cakupan</h4>
+<p>Prosedur ini ditujukan bagi argumen deduktif; argumen induktif dan argumentasi informal memerlukan penilaian kekuatan dukungan, relevansi, serta konteks tambahan.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini merangkum konsep A–D sebagai alur evaluasi yang dapat dipakai sebelum menerima kesimpulan, dengan perhatian pada kekeliruan penalaran sebagaimana dibahas Hansen (2020) dan Groarke (2020).</p>
+<h4>Kesalahan umum</h4>
+<p>Kekeliruan spesifiknya ialah memeriksa premis terlebih dahulu lalu menerima kesimpulan tanpa menguji apakah kesimpulan benar-benar mengikuti dari premis.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Bentuk argumen umum</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui modus ponens; Modus tollens; Silogisme; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bentuk argumen umum sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Modus ponens</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modus ponens secara tepat dalam rangkaian bentuk argumen umum. Pada akhir subbab, pembaca sanggup membedakan modus ponens dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bentuk argumen umum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok modus ponens dalam bentuk argumen umum</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modus ponens sebagaimana dirumuskan pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — modus ponens — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk argumen umum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modus ponens diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modus ponens pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modus ponens dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada modus ponens, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modus ponens yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modus ponens dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk argumen umum. Ruang subbab berikutnya ("Modus tollens") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, modus ponens meletakkan bekal bagi seluruh rangkaian bentuk argumen umum. Ke depan, hasilnya diteruskan ke "Modus tollens", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modus ponens sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada modus ponens rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bentuk argumen umum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Modus tollens</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modus tollens secara tepat dalam rangkaian bentuk argumen umum. Pada akhir subbab, pembaca sanggup membedakan modus tollens dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bentuk argumen umum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok modus tollens dalam bentuk argumen umum</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modus tollens, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (modus tollens) diurai lebih dulu, sebab kekeliruan pada bentuk argumen umum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modus tollens.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modus tollens, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk argumen umum yang memuat modus tollens: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada modus tollens baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modus tollens diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modus tollens, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk argumen umum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Modus ponens") dan subbab berikutnya ("Silogisme") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Modus ponens" sebagai bekal masuk; tanpa bekal itu, modus tollens kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Silogisme", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada modus tollens ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Silogisme</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan silogisme secara tepat dalam rangkaian bentuk argumen umum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil silogisme dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok silogisme dalam bentuk argumen umum</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: silogisme dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — silogisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk argumen umum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada silogisme bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal silogisme dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bentuk argumen umum diambil kasus yang memuat silogisme, lalu silogisme dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data silogisme dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga silogisme harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk argumen umum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Modus tollens") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Modus tollens" sebagai bekal masuk; tanpa bekal itu, silogisme kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan bentuk argumen umum dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bentuk argumen umum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bentuk argumen umum</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk argumen umum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk argumen umum yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk argumen umum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Silogisme") dan subbab berikutnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Silogisme" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilah premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilah premis secara tepat dalam rangkaian bentuk argumen umum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memilah premis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilah premis dalam bentuk argumen umum</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilah premis, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — latihan memilah premis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk argumen umum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilah premis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilah premis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk argumen umum yang memuat latihan memilah premis: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada latihan memilah premis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilah premis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilah premis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk argumen umum. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memilah premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian bentuk argumen umum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai validitas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam bentuk argumen umum</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai validitas, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — menilai validitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk argumen umum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai validitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai validitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk argumen umum yang memuat menilai validitas: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada menilai validitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai validitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai validitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bentuk argumen umum. Ruang subbab sebelumnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilah premis" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bentuk argumen umum untuk dipakai pada bab berikutnya, "Menghitung kekuatan argumen". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menilai validitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h2>Bab 7: Bentuk argumen deduktif dan induktif dasar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan beberapa pola argumen deduktif dan membandingkannya dengan penalaran induktif tanpa membahas sistem pembuktian formal secara lengkap. Rujukan pengantar untuk bentuk argumen deduktif adalah <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Ringkasan bentuk valid modus ponens dan modus tollens</h3></summary>
+<p><strong>Brief:</strong> Modus ponens dan modus tollens adalah pola deduktif yang kesimpulannya mengikuti secara niscaya apabila premis-premisnya benar. Mengenali bentuknya membantu pembaca membedakan hubungan logis dari sekadar kemiripan topik atau susunan kalimat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengidentifikasi premis dan kesimpulan serta mengklasifikasikan sedikitnya empat argumen sebagai modus ponens, modus tollens, atau bukan keduanya.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam modus ponens, premis pertama menyatakan hubungan jika-maka dan premis kedua menegaskan antesedennya.</li><li>Dalam modus tollens, premis pertama menyatakan hubungan jika-maka dan premis kedua menyangkal konsekuennya.</li><li>Kedua bentuk menjaga validitas: tidak mungkin premis-premisnya benar sementara kesimpulannya salah.</li><li>Validitas bentuk tidak menjamin bahwa premis faktualnya benar; pemeriksaan isi tetap diperlukan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan $P$ dan $Q$ sebagai pernyataan, modus ponens berbentuk $P \to Q,\ P \therefore Q$, sedangkan modus tollens berbentuk $P \to Q,\ \neg Q \therefore \neg P$. Simbol $\to$ berarti “jika ..., maka ...”, dan $\neg$ berarti “tidak”.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu pernyataan yang menjadi syarat ($P$) dan akibat ($Q$), lalu cocokkan premis kedua dengan anteseden atau negasi konsekuen. Terima pola sebagai modus ponens atau modus tollens hanya jika kesimpulannya mengikuti bentuk yang bersangkutan, bukan sekadar menyebut $P$ dan $Q$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika suatu bilangan bulat habis dibagi 4, maka bilangan itu genap. Bilangan 28 habis dibagi 4. Jadi, 28 genap.” Ini modus ponens. Latihan: klasifikasikan empat argumen berikut sebagai modus ponens, modus tollens, atau bukan keduanya: (1) $P\to Q,\ P,\ \therefore Q$; (2) $P\to Q,\ \neg Q,\ \therefore \neg P$; (3) $P\to Q,\ Q,\ \therefore P$; (4) $P\to Q,\ \neg P,\ \therefore \neg Q$. Target: klasifikasi benar seluruhnya dan jelaskan satu alasannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menggunakan pola dasar untuk mengenali inferensi, bukan membuktikan seluruh teorema atau aturan sistem deduksi formal; pembahasan penuh dirujuk ke Buku 12–13.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan membedakan premis dan kesimpulan; pemahaman implikasi dan negasi menjadi bekal untuk silogisme pada subbab B (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menyebut $P\to Q,\ Q,\ \therefore P$ sebagai modus ponens, padahal bentuk itu mengafirmasi konsekuen.</p>
+</details>
+<details>
+<summary><h3>B. Silogisme hipotetis dan silogisme disjungtif dalam teks nyata</h3></summary>
+<p><strong>Brief:</strong> Argumen sehari-hari kerap merangkai beberapa kondisi atau menyatakan pilihan, tanpa menuliskannya dengan simbol. Silogisme hipotetis dan silogisme disjungtif dapat dikenali dengan mengurai kalimat tersebut menjadi pernyataan yang jelas.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menerjemahkan dua paragraf singkat ke dalam pola silogisme hipotetis atau disjungtif dan menilai apakah kesimpulannya mengikuti premis.</p>
+<h4>Poin bahasan</h4><ul><li>Silogisme hipotetis menghubungkan dua implikasi yang memiliki pernyataan perantara yang sama.</li><li>Silogisme disjungtif memulai dengan sekurang-kurangnya satu dari dua pilihan, lalu menolak satu pilihan untuk menyimpulkan pilihan lainnya.</li><li>Kata “atau” dalam bahasa alami dapat bersifat inklusif atau eksklusif; tafsirnya perlu ditentukan dari konteks.</li><li>Penerjemahan yang baik mempertahankan makna kalimat, bukan hanya mencocokkan kata “jika”, “maka”, atau “atau”.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Silogisme hipotetis berbentuk $P\to Q,\ Q\to R,\ \therefore P\to R$. Silogisme disjungtif berbentuk $P\lor Q,\ \neg P,\ \therefore Q$ (atau dengan pilihan yang ditukar); $\lor$ menyatakan “atau”.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi klausa kondisi, akibat, dan pilihan; beri huruf pada setiap pernyataan sederhana; kemudian periksa apakah akibat klausa pertama menjadi syarat klausa kedua atau apakah satu pilihan benar-benar disangkal. Pastikan tidak ada premis tersembunyi yang diperlukan tetapi tidak dinyatakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh hipotetis: “Jika perpustakaan tutup, kita belajar di rumah. Jika kita belajar di rumah, kita memakai bahan bacaan digital. Jadi, jika perpustakaan tutup, kita memakai bahan bacaan digital.” Contoh disjungtif: “Rapat berlangsung daring atau tatap muka. Rapat tidak berlangsung daring. Jadi, rapat berlangsung tatap muka.” Latihan: beri simbol pada kedua contoh dan tandai satu premis perantara atau premis pilihan; targetnya dua terjemahan tepat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada rantai implikasi dan disjungsi sederhana; implikasi bersarang dan variasi sistem formal dibahas lebih jauh di Buku 12–13.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengenalan implikasi dan negasi pada subbab A; selanjutnya, analisis konteks membantu membedakan bentuk formal dan kekuatan argumen dalam logika informal (Magnus dkk., 2023; Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyimpulkan salah satu pilihan dari $P\lor Q$ saja tanpa premis tambahan yang menolak pilihan lain.</p>
+</details>
+<details>
+<summary><h3>C. Contoh perbandingan argumen deduktif vs argumen induktif (kuat/lemah)</h3></summary>
+<p><strong>Brief:</strong> Argumen deduktif menawarkan kesimpulan yang dijamin oleh premis apabila bentuknya valid dan premisnya benar, sedangkan argumen induktif mendukung kesimpulan dengan derajat kemungkinan. Penilaian induktif memerlukan perhatian pada mutu, jumlah, dan keterwakilan bukti.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membandingkan satu argumen deduktif dan dua argumen induktif serta memberi alasan terukur untuk menyebut argumen induktif kuat atau lemah.</p>
+<h4>Poin bahasan</h4><ul><li>Validitas deduktif menilai apakah kesimpulan mustahil salah ketika semua premis benar.</li><li>Kekuatan induktif menilai seberapa besar premis membuat kesimpulan mungkin benar, bukan menjaminnya.</li><li>Ukuran sampel yang besar belum cukup apabila pemilihannya bias atau tidak mewakili kelompok yang dibahas.</li><li>Klaim induktif harus sebanding dengan cakupan dan mutu bukti yang tersedia.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen deduktif valid jika tidak ada keadaan ketika seluruh premis benar dan kesimpulannya salah. Argumen induktif kuat apabila, dengan mengandaikan premis benar, kesimpulannya memperoleh dukungan probabilistik yang tinggi; kuat tidak berarti pasti.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pisahkan premis dari kesimpulan, lalu tanyakan: apakah kesimpulan dijamin oleh bentuk (deduktif), atau hanya didukung oleh bukti (induktif)? Untuk argumen induktif, periksa ukuran dan keterwakilan sampel, kemungkinan penjelasan alternatif, serta apakah cakupan kesimpulan melampaui data.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh deduktif: “Semua peserta yang tercatat hadir mengikuti sesi pertama. Rina tercatat hadir. Jadi, Rina mengikuti sesi pertama.” Jika premis benar dan makna “semua” konsisten, bentuknya valid. Contoh induktif kuat: “Dari 1.000 pemilih yang dipilih secara acak dari daftar pemilih sebuah wilayah, 540 menyatakan memilih calon A; maka calon A kemungkinan memperoleh lebih banyak dukungan di wilayah itu,” dengan catatan mutu pengambilan sampel tetap perlu dinilai. Contoh lemah: “Dua teman saya menyukai aplikasi X; jadi, sebagian besar penduduk kota menyukai aplikasi X.” Latihan: tentukan jenis dan nilai dukungan ketiga argumen tersebut, lalu tulis satu keterbatasan bukti untuk masing-masing argumen induktif.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menghitung probabilitas statistik atau menetapkan ambang angka universal untuk “kuat”; penilaian mengikuti konteks, rancangan bukti, dan cakupan klaim.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pembedaan validitas dan kebenaran premis; analisis bukti serta kualitas penalaran informal menjadi lanjutan yang relevan (Groarke, 2020; Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap kesimpulan induktif yang kuat sebagai kepastian, atau menganggap argumen valid otomatis memiliki premis faktual yang benar.</p>
+</details>
+<details>
+<summary><h3>D. Mengapa bentuk afirmasi konsekuen dan penolakan anteseden tidak valid</h3></summary>
+<p><strong>Brief:</strong> Dua bentuk yang tampak mirip dengan modus ponens dan modus tollens sebenarnya tidak menjamin kesimpulannya. Penjelasan melalui contoh tandingan menunjukkan bahwa kesimpulan dapat salah sementara semua premis benar.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengenali afirmasi konsekuen dan penolakan anteseden serta menyusun satu contoh tandingan untuk masing-masing pola.</p>
+<h4>Poin bahasan</h4><ul><li>Afirmasi konsekuen menyimpulkan anteseden dari kebenaran konsekuen.</li><li>Penolakan anteseden menyimpulkan penolakan konsekuen dari penolakan anteseden.</li><li>Implikasi $P\to Q$ hanya menyatakan bahwa $P$ cukup untuk menjamin $Q$; implikasi itu tidak menyatakan bahwa $P$ satu-satunya jalan menuju $Q$.</li><li>Contoh tandingan perlu membuat premis benar dan kesimpulan salah dalam penafsiran yang sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Afirmasi konsekuen berbentuk $P\to Q,\ Q,\ \therefore P$; penolakan anteseden berbentuk $P\to Q,\ \neg P,\ \therefore \neg Q$. Keduanya tidak valid karena bentuk tersebut mengizinkan penafsiran ketika premis benar tetapi kesimpulan salah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji pola, bayangkan $P$ salah dan $Q$ benar: implikasi $P\to Q$ tetap benar, sehingga afirmasi konsekuen tidak memastikan $P$. Untuk penolakan anteseden, bayangkan $P$ salah dan $Q$ juga benar; premis tetap benar, tetapi kesimpulan $\neg Q$ salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh afirmasi konsekuen: “Jika hujan turun, jalan menjadi basah. Jalan basah. Jadi, hujan turun.” Jalan dapat basah karena disiram, sehingga premis dapat benar sementara kesimpulan salah. Contoh penolakan anteseden: “Jika hujan turun, jalan menjadi basah. Hujan tidak turun. Jadi, jalan tidak basah.” Jalan dapat disiram meskipun tidak hujan. Latihan: buat satu contoh tandingan baru untuk setiap bentuk dan beri label $P$ serta $Q$; targetnya dua contoh dengan premis benar dan kesimpulan salah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menjelaskan dua kekeliruan bentuk yang umum, bukan seluruh jenis kekeliruan informal atau semua syarat evaluasi argumen.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah penguasaan modus ponens dan modus tollens pada subbab A; pembedaan pola formal dari kekeliruan dalam konteks lebih luas sejalan dengan pembahasan Hansen (2020) dan Howard-Snyder dkk. (2009).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menganggap hubungan jika-maka berjalan dua arah, padahal $P\to Q$ tidak setara dengan $Q\to P$.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mencocokkan paragraf alami ke pola bentuk argumen baku</h3></summary>
+<p><strong>Brief:</strong> Latihan ini melatih peserta didik mengurai paragraf alami, menyusun bentuk simbolis, dan membedakan pola valid dari pola tidak valid. Penekanan diberikan pada ketepatan pemetaan klausa, bukan pada kemahiran memakai simbol semata.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mencocokkan sedikitnya lima dari enam paragraf dengan pola yang tepat serta menandai satu argumen yang tidak valid.</p>
+<h4>Poin bahasan</h4><ul><li>Temukan kata penanda kesimpulan seperti “jadi” atau “oleh karena itu”, lalu pisahkan kesimpulan dari premis.</li><li>Ringkas klausa berulang menjadi pernyataan sederhana yang konsisten.</li><li>Cocokkan relasi klausa dengan modus ponens, modus tollens, silogisme hipotetis, silogisme disjungtif, afirmasi konsekuen, atau penolakan anteseden.</li><li>Periksa validitas terpisah dari kebenaran isi; sebuah kalimat yang masuk akal belum tentu membentuk inferensi valid.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemetaan adalah penggantian pernyataan dalam paragraf dengan huruf yang konsisten, kemudian pencocokan susunan premis dan kesimpulannya dengan pola baku. Huruf yang sama harus merujuk pada pernyataan yang sama sepanjang satu argumen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kerjakan dalam tiga langkah: tandai kesimpulan, beri simbol pada klausa, lalu cocokkan susunannya dengan pola yang telah dipelajari. Jika tidak cocok, jangan memaksakan label; tulis “bukan pola baku yang diuji” dan jelaskan bagian yang tidak sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Jika lampu indikator menyala, perangkat menerima daya. Lampu indikator tidak menyala. Jadi, perangkat tidak menerima daya.” Dengan $P$ = lampu menyala dan $Q$ = perangkat menerima daya, bentuknya $P\to Q,\ \neg P,\ \therefore \neg Q$; ini penolakan anteseden dan tidak valid. Latihan: cocokkan enam argumen berikut dengan pola yang tepat dan beri label valid atau tidak valid: (1) “Jika formulir lengkap, permohonan diproses. Formulir lengkap. Jadi, permohonan diproses”; (2) “Jika kartu aktif, pintu terbuka. Pintu tidak terbuka. Jadi, kartu tidak aktif”; (3) “Jika hujan, lapangan basah. Lapangan basah. Jadi, hujan”; (4) “Jika toko tutup, pesanan ditunda. Jika pesanan ditunda, pelanggan diberi kabar. Jadi, jika toko tutup, pelanggan diberi kabar”; (5) “Ruang tersedia di lantai satu atau lantai dua. Lantai satu tidak tersedia. Jadi, ruang tersedia di lantai dua”; (6) “Jika berkas diterima, nomor registrasi dikirim. Berkas diterima. Jadi, nomor registrasi dikirim.” Target: sedikitnya lima klasifikasi tepat; pola yang sama boleh muncul lebih dari sekali.</p>
+<h4>Batas Cakupan</h4><p>Latihan membatasi diri pada enam bentuk yang telah diperkenalkan dan tidak menguji pembuktian dengan aturan formal berantai atau metode tabel kebenaran lengkap.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemahaman subbab A–D; pencocokan klaim dan dukungan dalam paragraf alami memperluas keterampilan analisis informal (Magnus dkk., 2023; Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menentukan validitas berdasarkan apakah kesimpulan terdengar masuk akal, alih-alih memeriksa apakah premis dapat benar sementara kesimpulan salah.</p>
+</details>
+<details>
+<summary><h3>F. Pemetaan batas: aturan inferensi formal dibahas penuh di Buku 12–13</h3></summary>
+<p><strong>Brief:</strong> Bab ini merupakan pengantar untuk membaca dan menilai bentuk argumen, bukan pengganti pembelajaran sistem deduksi formal. Pemetaan batas menjaga agar istilah “valid”, “bentuk”, dan “aturan inferensi” digunakan secara tepat sesuai kedalaman materi.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyebutkan tiga hal yang telah dipelajari dalam bab ini dan dua hal yang termasuk pembahasan formal lanjutan di Buku 12–13.</p>
+<h4>Poin bahasan</h4><ul><li>Bab ini memperkenalkan pola dasar berupa modus ponens, modus tollens, silogisme hipotetis, dan silogisme disjungtif.</li><li>Bab ini juga menunjukkan dua pola tidak valid dan membandingkan dukungan deduktif dengan dukungan induktif.</li><li>Pengenalan pola tidak sama dengan penyusunan derivasi formal yang rinci dan sistematis.</li><li>Notasi berfungsi memperjelas struktur argumen; notasi tidak dengan sendirinya membuktikan kebenaran premis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Aturan inferensi formal adalah ketentuan yang membenarkan langkah dari baris-baris premis atau hasil antara menuju baris kesimpulan dalam suatu sistem pembuktian. Pada bab ini, pola ditampilkan sebagai ringkasan untuk analisis, bukan sebagai kursus lengkap tentang derivasi atau semantik formal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Saat membaca argumen, tentukan klaim, uraikan premis, dan cocokkan strukturnya dengan pola yang relevan; kemudian nilai kebenaran premis atau mutu bukti secara terpisah. Jika tugas meminta pembuktian formal langkah demi langkah, catat bahwa materi tersebut berada dalam cakupan Buku 12–13.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh batas: dari $P\to Q$ dan $P$, pengenalan modus ponens menunjukkan mengapa $Q$ mengikuti; penyusunan derivasi lengkap dengan aturan, urutan baris, dan konvensi suatu sistem merupakan kajian formal yang lebih terperinci. Latihan: tuliskan tiga konsep yang dibahas dalam bab ini dan dua jenis pekerjaan formal yang ditunda ke Buku 12–13; targetnya lima butir yang tepat dan tidak saling tertukar.</p>
+<h4>Batas Cakupan</h4><p>Pembuktian formal penuh, variasi sistem deduksi, dan pengembangan aturan inferensi secara sistematis menjadi cakupan Buku 12–13, bukan subbab ini.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah seluruh pengenalan bentuk pada subbab A–E; pembaca dapat melanjutkan dari pengenalan pola menuju kajian logika formal yang lebih terstruktur (Magnus dkk., 2023; Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap pemahaman nama dan bentuk suatu aturan sudah setara dengan kemampuan menyusun pembuktian formal dalam sistem tertentu.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Menghitung kekuatan argumen</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui jumlah premis; Kualitas bukti; Contoh pembanding; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung kekuatan argumen sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Jumlah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah premis secara tepat dalam rangkaian menghitung kekuatan argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jumlah premis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jumlah premis dalam menghitung kekuatan argumen</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jumlah premis dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — jumlah premis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung kekuatan argumen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jumlah premis bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jumlah premis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung kekuatan argumen diambil kasus yang memuat jumlah premis, lalu jumlah premis dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jumlah premis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jumlah premis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung kekuatan argumen. Ruang subbab berikutnya ("Kualitas bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jumlah premis meletakkan bekal bagi seluruh rangkaian menghitung kekuatan argumen. Ke depan, hasilnya diteruskan ke "Kualitas bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menghitung kekuatan argumen dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada jumlah premis, kekeliruan khas pembaca adalah tertukar antara jumlah premis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kualitas bukti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kualitas bukti secara tepat dalam rangkaian menghitung kekuatan argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kualitas bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kualitas bukti dalam menghitung kekuatan argumen</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kualitas bukti, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Unsur istilah yang menyusunnya (kualitas bukti) diurai lebih dulu, sebab kekeliruan pada menghitung kekuatan argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kualitas bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kualitas bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung kekuatan argumen yang memuat kualitas bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada kualitas bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kualitas bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kualitas bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung kekuatan argumen. Ruang subbab sebelumnya ("Jumlah premis") dan subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah premis" sebagai bekal masuk; tanpa bekal itu, kualitas bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kualitas bukti ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menghitung kekuatan argumen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menghitung kekuatan argumen</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung kekuatan argumen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung kekuatan argumen yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung kekuatan argumen. Ruang subbab sebelumnya ("Kualitas bukti") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kualitas bukti" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menghitung kekuatan argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menghitung kekuatan argumen</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menghitung kekuatan argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung kekuatan argumen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung kekuatan argumen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian menghitung kekuatan argumen. Pada akhir subbab, pembaca sanggup membedakan menilai validitas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung kekuatan argumen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam menghitung kekuatan argumen</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai validitas sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — menilai validitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung kekuatan argumen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai validitas diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai validitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai validitas dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada menilai validitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai validitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai validitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung kekuatan argumen. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung kekuatan argumen untuk dipakai pada bab berikutnya, "Menuliskan ulang argumen". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai validitas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menilai validitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung kekuatan argumen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h2>Bab 8: Menilai kekuatan dukungan induktif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara menilai seberapa kuat bukti mendukung kesimpulan yang tidak dijamin benar secara deduktif. Penilaian dibatasi pada dukungan induktif dan mutu bukti; pembahasan rinci tentang peluang statistik serta metode penelitian empiris berada di luar cakupan. Rujukan dasar: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Peran jumlah dan keberagaman premis pendukung terhadap kesimpulan</h3></summary>
+<p><strong>Brief:</strong> Jumlah bukti dapat memperkuat generalisasi, tetapi banyaknya data saja tidak cukup. Bukti yang beragam dan relevan dapat mengurangi ketergantungan pada satu sumber atau satu kondisi pengamatan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat membedakan dukungan yang bertambah karena tambahan pengamatan independen dan dukungan yang hanya tampak besar karena pengulangan bukti sejenis.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam generalisasi induktif, sampel yang lebih besar biasanya memberi dasar lebih kuat apabila anggota sampel dipilih dengan cara yang sesuai dan tidak sekadar mengulang pengamatan yang sama.</li><li>Keberagaman dapat mencakup variasi tempat, waktu, pengamat, atau metode pengukuran; variasi itu berguna bila relevan dengan kesimpulan.</li><li>Data yang saling bergantung tidak setara dengan banyak bukti independen. Sepuluh laporan yang menyalin satu laporan awal, misalnya, bukan sepuluh pengamatan terpisah.</li><li>Jumlah tidak memperbaiki bias pemilihan sampel: sampel besar dari kelompok yang tidak mewakili sasaran tetap dapat menghasilkan generalisasi yang buruk.</li><li>Magnus dkk. (2023) membedakan argumen induktif dari argumen deduktif: premis induktif mendukung kesimpulan tanpa menjaminnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $S$ adalah sampel, $P$ sifat yang diamati, dan $G$ kelompok sasaran. Generalisasi “sebagian besar anggota $G$ memiliki $P$” didukung oleh proporsi anggota $S$ yang memiliki $P$, sepanjang sampel cukup mewakili $G$ dan cara pengambilannya layak. Jumlah pengamatan adalah ukuran sampel, bukan ukuran langsung atas keterwakilannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat sasaran kesimpulan, jumlah pengamatan, cara pemilihan sampel, dan kemungkinan ketergantungan antardata. Setelah itu, bandingkan apakah bukti tambahan memperluas cakupan pengamatan atau hanya mengulang sumber, kondisi, dan metode yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah perpustakaan hendak memperkirakan proporsi pengunjung yang memakai katalog digital. Survei terhadap 200 pengunjung yang dipilih pada beragam hari dan jam lebih informatif daripada 200 jawaban yang seluruhnya dikumpulkan pada satu acara pengguna katalog. Latihan: tulis dua alasan mengapa sampel kedua berisiko bias, lalu usulkan satu cara memperbaiki pemilihannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ukuran sampel minimum universal; penentuan tersebut bergantung pada desain pengambilan sampel dan ketelitian yang diperlukan, sebagaimana dibahas dalam metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggunakan pembedaan premis dan kesimpulan dari Magnus dkk. (2023), lalu menyiapkan penilaian kualitas bukti empiris pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan bahwa sampel besar pasti mewakili populasi tanpa memeriksa cara pemilihan anggota sampel dan hubungan antarobservasi.</p>
+</details>
+<details>
+<summary><h3>B. Menilai kualitas, relevansi, dan keterukuran bukti empiris</h3></summary>
+<p><strong>Brief:</strong> Bukti empiris dinilai bukan hanya dari banyaknya, melainkan juga dari mutu pengukuran, hubungan dengan kesimpulan, dan keterbukaan terhadap pemeriksaan. Ketiga aspek itu membantu membedakan dukungan nyata dari kesan meyakinkan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menilai satu kumpulan bukti dengan mengidentifikasi mutu sumber, relevansi terhadap klaim, dan kejelasan cara pengukurannya.</p>
+<h4>Poin bahasan</h4><ul><li>Kualitas bukti mencakup keandalan alat dan prosedur, kelayakan sumber, serta kemungkinan kesalahan pencatatan atau pelaporan.</li><li>Relevansi menanyakan apakah bukti benar-benar berkaitan dengan klaim yang hendak didukung; bukti yang benar belum tentu relevan.</li><li>Keterukuran menuntut indikator yang jelas, satuan atau kategori yang dapat dijelaskan, serta prosedur yang memungkinkan orang lain memahami bagaimana hasil diperoleh.</li><li>Pengamatan langsung, catatan administratif, dan laporan responden memiliki kekuatan serta keterbatasan berbeda; jenis sumber perlu disesuaikan dengan klaim.</li><li>Groarke (2020) menempatkan penilaian argumen dalam konteks, termasuk pemeriksaan hubungan antara alasan yang dikemukakan dan kesimpulan yang dituju.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Bukti relevan terhadap klaim apabila, dalam konteks yang diberikan, bukti itu menaikkan alasan untuk menerima klaim dibandingkan tanpa bukti tersebut. “Terukur” berarti konsep yang diklaim dihubungkan dengan indikator dan prosedur pengamatan yang dijelaskan; hal itu tidak dengan sendirinya menjamin indikator tersebut mengukur konsep secara tepat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap butir bukti, jawab tiga pertanyaan: siapa atau apa sumbernya dan bagaimana data diperoleh; bagian klaim mana yang didukung; serta indikator, satuan, dan prosedur apa yang dipakai. Tandai keterbatasan sebelum menggabungkan bukti, lalu periksa apakah keterbatasan yang sama memengaruhi semua sumber.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim “ruang baca lebih ramai pada siang hari” dapat didukung oleh hitungan pengunjung dengan interval waktu yang sama selama beberapa hari. Foto ruang baca pada satu siang hanya menunjukkan keadaan pada saat itu dan tidak cukup untuk membandingkan siang dengan waktu lain. Latihan: untuk klaim tersebut, tuliskan satu indikator yang terukur, satu prosedur pencatatan yang konsisten, dan satu kemungkinan sumber bias.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memberi kerangka penilaian argumen, bukan panduan lengkap validasi instrumen, audit data, atau analisis statistik.</p>
+<h4>Keterkaitan</h4><p>Groarke (2020) menjadi rujukan untuk menilai relevansi alasan dalam konteks argumen; hasil pemeriksaan ini dipakai untuk membandingkan kekuatan argumen pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menganggap angka yang dapat dihitung otomatis menjadi bukti kuat tanpa memastikan bahwa indikatornya relevan dan prosedur pengukurannya dapat dipercaya.</p>
+</details>
+<details>
+<summary><h3>C. Contoh perbandingan dua argumen induktif dengan kekuatan berbeda</h3></summary>
+<p><strong>Brief:</strong> Perbandingan langsung memperlihatkan bahwa argumen dengan kesimpulan serupa dapat berbeda kekuatannya karena mutu sampel, cakupan pengamatan, dan keterandalan sumber. Contoh berikut menunjukkan alasan penilaian, bukan kepastian bahwa kesimpulan benar.</p>
+<h4>Tujuan</h4><p>Pembaca dapat membandingkan dua argumen induktif dengan menyebutkan sekurang-kurangnya dua perbedaan yang memengaruhi kekuatan dukungannya.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan kedua argumen menyasar kelompok dan sifat yang sama agar perbandingannya sepadan.</li><li>Periksa ukuran dan cara pemilihan sampel, bukan hanya banyaknya anggota sampel.</li><li>Periksa apakah data diperoleh secara langsung, konsisten, dan independen atau berasal dari sumber yang berulang.</li><li>Kesimpulan dapat tetap bersifat tentatif sekalipun argumen yang mendukungnya relatif kuat.</li><li>Howard-Snyder dkk. (2009) membahas penalaran induktif sebagai dukungan yang dapat lebih kuat atau lebih lemah, bukan sebagai jaminan deduktif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kekuatan relatif argumen adalah perbandingan seberapa besar premisnya mendukung kesimpulan, dengan memperhatikan isi dan mutu premis. Jika $A$ dan $B$ mendukung klaim yang sama, menyebut $A$ lebih kuat daripada $B$ berarti dukungan yang diberikan $A$ lebih baik berdasarkan bukti yang tersedia, bukan bahwa kesimpulan $A$ pasti benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Samakan dahulu kesimpulan kedua argumen; kemudian bandingkan keterwakilan sampel, mutu pengukuran, dan independensi sumber. Akhiri dengan menyatakan mana yang lebih kuat, alasan penilaian, dan ketidakpastian yang masih tersisa.</p>
+<h4>Contoh &amp; latihan</h4><p>Argumen I: “Dari 100 transaksi yang dipilih secara acak dari seluruh transaksi bulan ini, 8 terlambat; maka proporsi transaksi bulan ini yang terlambat kira-kira 8%.” Argumen II: “Dari 100 unggahan keluhan yang ditemukan pada satu forum khusus pelanggan yang mengalami keterlambatan, banyak yang menyebut keterlambatan; maka proporsi seluruh transaksi bulan ini yang terlambat tinggi.” Argumen I lebih kuat untuk memperkirakan proporsi seluruh transaksi karena sampelnya dinyatakan acak dari populasi sasaran dan ukuran hasilnya jelas; forum pada Argumen II memilih peserta berdasarkan pengalaman keluhan, sehingga tidak mewakili seluruh transaksi. Latihan: sebutkan dua informasi tambahan yang diperlukan untuk menilai apakah 8% merupakan perkiraan yang cukup presisi.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini tidak menetapkan batas numerik bagi istilah “kira-kira” atau “tinggi”; penilaian presisi memerlukan informasi desain sampel dan analisis statistik yang sesuai.</p>
+<h4>Keterkaitan</h4><p>Howard-Snyder dkk. (2009) mendukung pembedaan tingkat dukungan induktif; perbandingan ini menjadi pengantar bagi istilah kuat, lemah, dan cogent pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan banyaknya laporan keluhan dengan banyaknya kejadian dalam populasi, padahal cara forum menghimpun laporan dapat memilih kasus secara tidak seimbang.</p>
+</details>
+<details>
+<summary><h3>D. Konsep kekuatan induktif (strong/weak) dan keterpercayaan (cogent)</h3></summary>
+<p><strong>Brief:</strong> Kekuatan induktif menyatakan seberapa besar premis mendukung kesimpulan, sedangkan keterpercayaan atau cogency menilai argumen kuat sekaligus berpremis yang dapat diterima. Istilah ini membantu memisahkan mutu hubungan inferensial dari kebenaran premis.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan argumen sebagai kuat atau lemah dan menjelaskan mengapa status cogent juga bergantung pada penerimaan premis.</p>
+<h4>Poin bahasan</h4><ul><li>Argumen induktif kuat apabila, andaikan premis-premisnya benar, kesimpulannya sangat mungkin benar dalam konteks yang relevan; argumen lemah tidak memberikan dukungan sebesar itu.</li><li>“Kuat” tidak berarti “pasti benar”. Kesimpulan argumen induktif yang kuat masih mungkin salah.</li><li>“Lemah” tidak berarti kesimpulannya pasti salah; kelemahan merujuk pada dukungan yang diberikan premis.</li><li>Dalam pengertian pengantar yang digunakan di sini, argumen cogent adalah argumen induktif yang kuat dan premis-premisnya benar atau dapat diterima secara layak.</li><li>Hansen (2020) membahas kekeliruan penalaran dan pentingnya menilai argumen berdasarkan bentuk serta konteks, bukan sekadar kesan retorisnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Secara ringkas, “kuat” menilai dukungan dari premis ke kesimpulan; “cogent” menambahkan syarat bahwa premis-premisnya dapat diterima. Notasi $P_1,\ldots,P_n \therefore C$ menyatakan bahwa premis-premis $P_1$ sampai $P_n$ diajukan untuk mendukung kesimpulan $C$, bukan bahwa $C$ mengikuti secara deduktif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Nilai dua tahap secara terpisah: pertama, andaikan premis benar, apakah kesimpulan sangat didukung atau hanya sedikit didukung; kedua, apakah premis-premis tersebut benar atau layak diterima berdasarkan bukti. Sebut argumen cogent hanya jika kedua pemeriksaan berhasil menurut standar yang dipakai.</p>
+<h4>Contoh &amp; latihan</h4><p>Premis: “Dalam sampel acak 500 kartu produk, 480 kartu mencantumkan petunjuk keselamatan.” Kesimpulan: “Sebagian besar kartu produk dalam populasi yang dicakup mencantumkan petunjuk keselamatan.” Dengan asumsi sampel memang acak dan pencatatan akurat, dukungannya kuat; bila premis itu diterima, argumen dapat dinilai cogent dalam pengertian pengantar ini. Latihan: ubah satu keadaan—misalnya sampel ternyata hanya berasal dari satu merek—dan jelaskan apakah perubahan itu terutama memengaruhi kekuatan, penerimaan premis, atau keduanya.</p>
+<h4>Batas Cakupan</h4><p>Penggunaan “cogent” di sini mengikuti definisi pengantar yang menekankan kekuatan dan premis yang benar atau dapat diterima; pembahasan filsafat bahasa dan perbedaan definisi teknis antarbuku tidak diperluas.</p>
+<h4>Keterkaitan</h4><p>Hansen (2020) menjadi rujukan untuk kewaspadaan terhadap penilaian dangkal atas argumen; pembedaan ini dipakai saat menilai bukti tambahan yang berlawanan pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menyebut argumen cogent hanya karena kesimpulannya tampak masuk akal, tanpa memeriksa apakah premisnya dapat diterima dan benar-benar mendukung kesimpulan.</p>
+</details>
+<details>
+<summary><h3>E. Batas kehati-hatian: bukti tambahan dapat melemahkan argumen induktif</h3></summary>
+<p><strong>Brief:</strong> Penilaian induktif harus terbuka terhadap bukti baru. Bukti tambahan dapat menunjukkan bahwa sampel bias, ukuran tidak sahih, sumber tidak independen, atau terdapat keadaan yang melemahkan hubungan antara premis dan kesimpulan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menjelaskan bagaimana satu bukti tambahan yang relevan mengubah penilaian terhadap kekuatan argumen induktif tanpa menganggap bahwa semua tambahan data memperkuat kesimpulan.</p>
+<h4>Poin bahasan</h4><ul><li>Bukti yang berlawanan dapat menurunkan dukungan bagi kesimpulan, terutama bila berasal dari pengamatan relevan yang sebelumnya tidak tercakup.</li><li>Informasi tentang cara pengumpulan data dapat mengungkap bias yang mengurangi bobot bukti lama, meskipun jumlah data lama tidak berubah.</li><li>Temuan bahwa beberapa sumber mengulang satu sumber awal dapat mengurangi kesan bahwa dukungan berasal dari konfirmasi independen.</li><li>Bukti tambahan tidak otomatis melemahkan argumen: pengaruhnya bergantung pada relevansi, mutu, dan keterkaitannya dengan kesimpulan.</li><li>Groarke (2020) menekankan penilaian alasan dalam konteks; Hansen (2020) mengingatkan bahwa evaluasi penalaran perlu memperhatikan cara argumen dibangun dan kemungkinan kekeliruannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pengalah atau defeater adalah informasi yang, bila diterima, mengurangi dukungan bagi suatu kesimpulan atau menantang salah satu premis pentingnya. Pengalah tidak selalu membuktikan kesimpulan salah; ia dapat sekadar mengubah tingkat keyakinan yang layak diberikan kepada kesimpulan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Setelah menemukan bukti baru, tentukan apakah bukti itu menentang kesimpulan, meragukan premis, atau mengungkap kelemahan metode. Kemudian nilai ulang dukungan dengan membandingkan seluruh bukti yang relevan dan menyatakan secara jelas bagian penilaian yang berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Pengelola menyimpulkan bahwa lampu baru mengurangi konsumsi listrik karena tagihan bulan setelah pemasangan lebih rendah daripada bulan sebelumnya. Informasi tambahan menunjukkan bahwa bulan pembanding memiliki jumlah hari penagihan lebih banyak dan pemakaian alat pendingin berbeda; temuan itu melemahkan perbandingan sederhana karena perubahan tagihan belum dapat diatribusikan kepada lampu saja. Latihan: tulis satu data pembanding yang perlu dikumpulkan agar pengaruh perubahan lampu dapat dinilai dengan lebih baik, serta jelaskan mengapa data itu relevan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyusun prosedur eksperimen kausal lengkap; penilaian sebab-akibat yang kuat memerlukan rancangan dan kontrol variabel yang dibahas dalam metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Groarke (2020) dan Hansen (2020) mendukung sikap evaluatif terhadap bukti dan struktur argumen; subbab ini merangkum penilaian sampel, mutu bukti, serta kekuatan induktif pada subbab A–D.</p>
+<h4>Kesalahan umum</h4><p>Menganggap bukti yang datang belakangan pasti lebih benar, atau sebaliknya mengabaikannya karena kesimpulan awal sudah terasa meyakinkan, tanpa menilai relevansi dan mutunya.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Menuliskan ulang argumen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui menghapus hiasan kalimat; Menyeragamkan istilah; Contoh paragraf; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menuliskan ulang argumen sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menghapus hiasan kalimat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghapus hiasan kalimat secara tepat dalam rangkaian menuliskan ulang argumen. Pada akhir subbab, pembaca sanggup membedakan menghapus hiasan kalimat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menuliskan ulang argumen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghapus hiasan kalimat dalam menuliskan ulang argumen</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghapus hiasan kalimat dipahami mengikuti pakem cabang Logika Matematika — proposisi tertutup lawan kalimat terbuka berpredikat. Unsur istilah yang menyusunnya (menghapus hiasan kalimat) diurai lebih dulu, sebab kekeliruan pada menuliskan ulang argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghapus hiasan kalimat bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghapus hiasan kalimat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menuliskan ulang argumen diambil kasus yang memuat menghapus hiasan kalimat, lalu menghapus hiasan kalimat dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghapus hiasan kalimat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghapus hiasan kalimat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menuliskan ulang argumen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyeragamkan istilah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghapus hiasan kalimat meletakkan bekal bagi seluruh rangkaian menuliskan ulang argumen. Ke depan, hasilnya diteruskan ke "Menyeragamkan istilah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menuliskan ulang argumen dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyeragamkan istilah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyeragamkan istilah secara tepat dalam rangkaian menuliskan ulang argumen. Pada akhir subbab, pembaca sanggup membedakan menyeragamkan istilah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menuliskan ulang argumen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyeragamkan istilah dalam menuliskan ulang argumen</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyeragamkan istilah dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (menyeragamkan istilah) diurai lebih dulu, sebab kekeliruan pada menuliskan ulang argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyeragamkan istilah bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyeragamkan istilah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menuliskan ulang argumen diambil kasus yang memuat menyeragamkan istilah, lalu menyeragamkan istilah dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyeragamkan istilah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyeragamkan istilah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menuliskan ulang argumen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghapus hiasan kalimat") dan subbab berikutnya ("Contoh paragraf") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghapus hiasan kalimat" sebagai bekal masuk; tanpa bekal itu, menyeragamkan istilah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh paragraf", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menuliskan ulang argumen dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh paragraf</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh paragraf secara tepat dalam rangkaian menuliskan ulang argumen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh paragraf — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh paragraf dalam menuliskan ulang argumen</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh paragraf, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh paragraf) diurai lebih dulu, sebab kekeliruan pada menuliskan ulang argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh paragraf.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh paragraf, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menuliskan ulang argumen yang memuat contoh paragraf: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada contoh paragraf baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh paragraf diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh paragraf, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menuliskan ulang argumen. Ruang subbab sebelumnya ("Menyeragamkan istilah") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyeragamkan istilah" sebagai bekal masuk; tanpa bekal itu, contoh paragraf kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh paragraf ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menuliskan ulang argumen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menuliskan ulang argumen</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menuliskan ulang argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menuliskan ulang argumen. Ruang subbab sebelumnya ("Contoh paragraf") dan subbab berikutnya ("Mencatat kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh paragraf" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat kesimpulan secara tepat dalam rangkaian menuliskan ulang argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat kesimpulan dalam menuliskan ulang argumen</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat kesimpulan dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (mencatat kesimpulan) diurai lebih dulu, sebab kekeliruan pada menuliskan ulang argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat kesimpulan bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menuliskan ulang argumen diambil kasus yang memuat mencatat kesimpulan, lalu mencatat kesimpulan dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menuliskan ulang argumen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menuliskan ulang argumen untuk dipakai pada bab berikutnya, "Membantah argumen". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menuliskan ulang argumen dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 9: Menuliskan ulang argumen (standardisasi)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara menyajikan argumen dalam bentuk yang lebih jelas tanpa mengubah isi yang didukung oleh teks asli. Standardisasi membantu pembaca memeriksa hubungan premis dan kesimpulan, tetapi tidak dengan sendirinya membuktikan bahwa argumen itu valid atau premisnya benar. Pengantar mengenai rekonstruksi dan analisis argumen dapat dibaca pada <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>.</p>
+<details>
+<summary><h3>A. Menghapus hiasan retoris, pengulangan, dan kalimat emosional tak relevan</h3></summary>
+<p><strong>Brief:</strong> Teks argumen sering mencampurkan alasan dengan ungkapan yang bertujuan menarik perhatian, menyatakan emosi, atau menegaskan sesuatu berulang kali. Saat menstandardisasi argumen, pisahkan fungsi setiap kalimat: apakah kalimat itu menyatakan premis, menyatakan kesimpulan, atau hanya memberi latar dan tekanan retoris. Penghapusan dilakukan terhadap unsur yang tidak menyumbang dukungan inferensial, bukan terhadap fakta yang diperlukan untuk memahami alasan. Karena itu, kalimat yang terasa emosional tetap perlu dipertahankan jika isinya benar-benar menjadi premis.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menandai sedikitnya tiga unsur retoris atau pengulangan dalam sebuah teks dan menyajikan argumennya kembali tanpa menghilangkan premis atau kesimpulan yang relevan.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan isi proposisional dari penekanan, seruan, dan ungkapan evaluatif.</li><li>Hapus pengulangan hanya jika pengulangan itu tidak menambahkan alasan, syarat, atau bukti baru.</li><li>Pertahankan informasi konteks yang diperlukan untuk menentukan siapa, apa, atau kapan yang dibicarakan.</li><li>Jangan menyamakan nada emosional dengan ketidakrelevanan: alasan yang relevan dapat disampaikan dengan nada emosional.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hiasan retoris ialah unsur bahasa yang memengaruhi gaya atau daya persuasif tanpa menambah proposisi yang mendukung kesimpulan. Jika $P_1,\ldots,P_n$ adalah premis dan $C$ kesimpulan, versi ringkas tetap harus mempertahankan hubungan dukungan dari premis-premis itu menuju $C$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi kata atau kalimat yang menyatakan klaim; kelompokkan klaim yang berulang; lalu uji setiap unsur dengan pertanyaan, “Apakah penghapusannya mengubah alasan, kesimpulan, atau konteks penting?” Hapus hanya unsur yang jawabannya tidak, kemudian bandingkan kembali teks ringkas dengan teks asal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Tentu saja, hanya orang yang tidak peduli pada keselamatan yang akan menolak helm; helm mengurangi risiko cedera kepala saat terjadi benturan, jadi pengendara sebaiknya memakai helm.” Standardisasi: (1) Helm mengurangi risiko cedera kepala saat terjadi benturan. (2) Pengendara sebaiknya memakai helm. Ungkapan tentang orang yang tidak peduli tidak menambah alasan. Latihan: Dari paragraf lima kalimat tentang penggunaan sabuk pengaman, tandai kalimat yang menyatakan alasan dan kesimpulan; hapus paling banyak dua unsur retoris, lalu tulis ulang dengan jumlah proposisi relevan yang sama.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menilai kebenaran data keselamatan atau kecukupan kebijakan; pemeriksaan bukti dan penilaian argumen dibahas pada bab lain tentang kebenaran premis dan evaluasi argumen.</p>
+<h4>Keterkaitan</h4><p>Kemampuan mengenali premis dan kesimpulan menjadi prasyarat, sedangkan pembedaan alasan relevan dari gangguan retoris mendukung analisis kekeliruan informal (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menghapus kalimat bernada emosional secara otomatis, padahal kalimat itu mungkin menyatakan fakta yang berfungsi sebagai premis.</p>
+</details>
+<details>
+<summary><h3>B. Menyeragamkan istilah dan memperjelas rujukan kata ganti ('itu', 'mereka')</h3></summary>
+<p><strong>Brief:</strong> Satu objek dapat disebut dengan beberapa istilah, sementara satu kata ganti dapat merujuk pada lebih dari satu orang atau hal. Kedua keadaan itu menyulitkan pembaca menentukan apakah kalimat-kalimat dalam argumen membahas hal yang sama. Standardisasi istilah berarti memilih ungkapan yang konsisten untuk rujukan yang sama; klarifikasi kata ganti berarti mengganti kata ganti dengan rujukan yang didukung konteks. Penyunting tidak boleh memilih rujukan hanya karena pilihan itu membuat argumen lebih kuat.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menemukan sekurang-kurangnya dua istilah yang berpotensi merujuk pada hal sama atau dua rujukan kata ganti yang ambigu, lalu memperjelasnya dengan alasan kontekstual.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa apakah istilah berbeda merupakan sinonim, kategori yang berbeda, atau klaim yang berbeda.</li><li>Ganti kata ganti dengan nomina yang tepat hanya jika antesedennya dapat ditentukan dari teks.</li><li>Jika rujukan tidak pasti, catat ambiguitas itu alih-alih menyelesaikannya dengan dugaan.</li><li>Jaga cakupan istilah, seperti perbedaan antara “sebagian siswa” dan “semua siswa”.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Anteseden ialah ungkapan yang menjadi rujukan kata ganti dalam konteks. Penyeragaman istilah mempertahankan identitas rujukan, bukan menyamakan kata-kata yang maknanya berbeda; misalnya, “sekolah” tidak selalu berarti “gedung sekolah”.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan istilah kunci dan kata ganti; tentukan rujukan masing-masing dari kalimat serta konteks yang tersedia; lalu gunakan satu istilah konsisten untuk setiap rujukan. Tandai dengan jelas setiap rujukan yang masih memiliki lebih dari satu tafsir masuk akal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Komite menilai laporan itu setelah mereka menerima hasil survei. Mereka lalu merekomendasikan perubahan.” Jika konteks memastikan bahwa “mereka” merujuk pada anggota komite, tulis: “Setelah anggota komite menerima hasil survei, komite menilai laporan dan merekomendasikan perubahan.” Jika teks tidak memastikan siapa yang menerima survei, bagian itu harus ditandai ambigu, bukan ditebak. Latihan: Dalam paragraf empat kalimat tentang sebuah tim dan pelatihnya, temukan semua kata “itu” dan “mereka”; tulis rujukan yang didukung konteks atau tandai setiap rujukan yang belum pasti.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menangani kejelasan rujukan dalam rekonstruksi, bukan analisis lengkap tentang makna kata, konteks sosial, atau strategi persuasi.</p>
+<h4>Keterkaitan</h4><p>Pengenalan struktur premis-kesimpulan menjadi prasyarat, sedangkan kejelasan proposisi membantu pembaca menguji bentuk argumen dalam logika formal (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan khusus ialah mengganti kata ganti ambigu dengan rujukan yang paling menguntungkan argumen tanpa bukti tekstual yang memadai.</p>
+</details>
+<details>
+<summary><h3>C. Menyusun urutan logis premis dasar, premis perantara, dan kesimpulan akhir</h3></summary>
+<p><strong>Brief:</strong> Urutan kalimat dalam teks asli tidak selalu mencerminkan urutan dukungan dalam argumen. Penulis dapat menyebut kesimpulan terlebih dahulu, menyisipkan alasan, lalu kembali ke kesimpulan yang sama. Standardisasi menyusun klaim menurut perannya: premis dasar mendukung klaim lain, premis perantara merangkum hasil dukungan yang kemudian dipakai lagi, dan kesimpulan akhir merupakan klaim yang dituju. Urutan yang rapi membuat hubungan tersebut lebih mudah diperiksa tanpa menyatakan bahwa semua premis benar.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyusun ulang argumen dengan sedikitnya dua premis, satu klaim perantara, dan satu kesimpulan akhir serta menandai peran tiap klaim.</p>
+<h4>Poin bahasan</h4><ul><li>Identifikasi klaim yang sedang dipertahankan dan alasan yang ditawarkan untuk mendukungnya.</li><li>Letakkan premis dasar sebelum klaim yang didukungnya dalam penyajian standar.</li><li>Perlakukan klaim perantara sebagai kesimpulan dari satu bagian sekaligus premis bagi bagian berikutnya.</li><li>Jangan menambahkan premis yang tidak dinyatakan atau tidak cukup didukung oleh teks.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Premis dasar adalah alasan awal dalam rekonstruksi, sedangkan premis perantara ialah klaim yang didukung oleh alasan lain dan kemudian mendukung kesimpulan berikutnya. Dengan notasi, $P_1, P_2 \therefore I$ dan $I, P_3 \therefore C$ menunjukkan dua tahap dukungan; tanda $\therefore$ berarti “oleh karena itu”, bukan jaminan bahwa inferensinya valid.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis setiap klaim sebagai satu kalimat yang dapat dinilai benar atau salah; beri label premis, klaim perantara, atau kesimpulan akhir; kemudian susun tiap kelompok alasan sebelum klaim yang didukungnya. Uji apakah setiap klaim perantara benar-benar memiliki dukungan yang dinyatakan dalam teks.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Jalur itu ditutup karena jembatannya rusak. Jembatan itu tidak aman untuk dilalui; jadi, perjalanan bus harus dialihkan.” Standardisasi: (1) Jembatan pada jalur itu rusak. (2) Jika jembatan rusak, jembatan itu tidak aman untuk dilalui. (3) Jembatan itu tidak aman untuk dilalui. (4) Jika jembatan tidak aman untuk dilalui, perjalanan bus yang menggunakan jalur itu harus dialihkan. (5) Perjalanan bus tersebut harus dialihkan. Perhatikan bahwa premis bersyarat pada (2) dan (4) harus dinyatakan hanya jika memang didukung konteks; jika tidak, keduanya merupakan asumsi tambahan yang perlu ditandai. Latihan: Standardisasikan argumen tiga tahap tentang hujan, jalan basah, dan penundaan acara; tandai satu klaim perantara dan satu kesimpulan akhir, serta pisahkan klaim yang tersurat dari asumsi tambahan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengatur urutan dan peran klaim, tetapi tidak mengajarkan seluruh sistem pembuktian atau memutuskan kebenaran empiris tiap premis.</p>
+<h4>Keterkaitan</h4><p>Pembedaan premis dan kesimpulan merupakan prasyarat, sedangkan penyusunan ini menyiapkan pemeriksaan validitas dengan bentuk argumen formal (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyebut setiap klaim yang muncul di tengah paragraf sebagai premis, meskipun klaim itu sebenarnya kesimpulan perantara.</p>
+</details>
+<details>
+<summary><h3>D. Diagram panah sederhana untuk argumen bercabang dan konvergen</h3></summary>
+<p><strong>Brief:</strong> Diagram panah menyajikan hubungan dukungan secara visual. Dalam argumen bercabang, satu premis dapat mendukung lebih dari satu klaim; dalam argumen konvergen, beberapa premis yang berbeda masing-masing mendukung kesimpulan yang sama. Diagram membantu melihat struktur, tetapi panah tidak menyatakan bahwa dukungan itu kuat, valid, atau benar. Untuk menjaga makna, label setiap simpul dengan klaim yang jelas dan pastikan arah panah bergerak dari alasan menuju klaim yang didukung.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat membuat diagram panah untuk satu argumen bercabang dan satu argumen konvergen, lalu menjelaskan perbedaan pola dukungannya dalam satu atau dua kalimat.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan simpul atau label untuk menampilkan premis, klaim perantara, dan kesimpulan.</li><li>Arahkan panah dari klaim pendukung ke klaim yang didukung.</li><li>Gambarkan premis yang bekerja bersama sebagai kelompok pendukung, bukan sebagai dua dukungan mandiri.</li><li>Jangan menyimpulkan kekuatan argumen hanya dari banyaknya panah atau premis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen bercabang menggunakan satu klaim untuk mendukung lebih dari satu klaim; argumen konvergen memiliki beberapa alasan yang masing-masing memberi dukungan tersendiri kepada satu kesimpulan. Panah $P \rightarrow C$ menyatakan arah dukungan yang diajukan, bukan hubungan sebab-akibat ataupun bukti kebenaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ringkas setiap klaim dalam simpul bernomor; tarik panah dari alasan ke klaim yang didukung; kemudian periksa teks asal untuk memastikan setiap panah memiliki dasar. Jika dua premis hanya mendukung kesimpulan ketika digabungkan, tunjukkan keduanya sebagai satu kelompok, misalnya dengan kurung atau penghubung visual.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh argumen bercabang: (1) Perpustakaan tutup pukul 18.00. (2) Rani tiba pukul 18.15. Dari (1) dan (2) dapat didukung dua klaim: (3) Rani tidak dapat meminjam buku di perpustakaan saat itu; (4) Rani perlu mencari cara lain untuk meminjam buku. Pola: “(1) + (2) &rarr; (3)” dan “(1) + (2) &rarr; (4)”. Contoh konvergen: (5) Laporan memuat tabel sumber data. (6) Laporan menjelaskan metode pengumpulan data. Keduanya memberi alasan terpisah untuk (7) laporan itu dapat diperiksa pembaca. Pola: “(5) &rarr; (7)” dan “(6) &rarr; (7)”. Latihan: Buat dua diagram dari argumen buatan sendiri, masing-masing dengan sedikitnya tiga simpul; labeli semua premis dan kesimpulan, lalu jelaskan apakah dukungannya bercabang atau konvergen.</p>
+<h4>Batas Cakupan</h4><p>Diagram ini hanya merepresentasikan hubungan dukungan yang diusulkan dan tidak menggantikan pembuktian formal atau evaluasi bukti.</p>
+<h4>Keterkaitan</h4><p>Penentuan peran klaim dari subbab C diperlukan sebelum menggambar panah; representasi visual ini melanjutkan pembacaan struktur argumen informal (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membuat panah seolah-olah dari kesimpulan ke premis atau menganggap setiap dua premis otomatis bekerja secara terpisah.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa kesetiaan makna hasil standardisasi terhadap teks asli</h3></summary>
+<p><strong>Brief:</strong> Hasil standardisasi yang rapi tetap harus mewakili argumen yang benar-benar disampaikan. Pemeriksaan kesetiaan membandingkan klaim, cakupan, syarat, dan hubungan dukungan dalam versi standar dengan teks asal. Perbaikan tata bahasa dan penghapusan pengulangan dapat diterima, tetapi perubahan dari “sebagian” menjadi “semua”, penghilangan pengecualian, atau penambahan premis dapat mengubah argumen. Jika ada bagian yang tidak jelas, nyatakan ketidakpastian dan tampilkan lebih dari satu rekonstruksi bila keduanya didukung teks.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menggunakan daftar periksa untuk menemukan sedikitnya dua perubahan makna yang tidak setia dalam rekonstruksi sebuah argumen dan memperbaikinya dengan merujuk pada teks asal.</p>
+<h4>Poin bahasan</h4><ul><li>Bandingkan jumlah dan isi klaim yang relevan sebelum dan sesudah standardisasi.</li><li>Periksa negasi, kata kuantitas, syarat, pengecualian, waktu, dan rujukan kata ganti.</li><li>Bedakan klaim yang tersurat dari premis penghubung yang ditambahkan untuk memperjelas inferensi.</li><li>Jaga agar kesimpulan hasil rekonstruksi tidak lebih kuat daripada kesimpulan dalam teks asal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesetiaan makna ialah kesesuaian rekonstruksi dengan klaim dan hubungan dukungan yang secara wajar terkandung dalam teks asal. Kesetiaan bukan persetujuan terhadap argumen: versi yang setia dapat tetap memuat premis yang salah atau inferensi yang tidak valid.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat pasangan klaim asal dan klaim hasil standardisasi; tandai perubahan pada kuantitas, negasi, syarat, rujukan, atau kekuatan kesimpulan. Setelah itu, klasifikasikan tiap tambahan sebagai parafrasa, klarifikasi yang didukung konteks, atau asumsi baru; revisi atau beri label eksplisit pada asumsi baru tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Teks asal berbunyi, “Sebagian anggota klub datang dengan bus; karena itu, beberapa anggota menggunakan angkutan umum.” Rekonstruksi “Semua anggota klub menggunakan angkutan umum” tidak setia karena mengubah “sebagian” menjadi “semua” dan menghapus batas klaim tentang bus. Versi yang lebih setia ialah: (1) Sebagian anggota klub datang dengan bus. (2) Bus termasuk angkutan umum. (3) Jadi, beberapa anggota klub menggunakan angkutan umum. Premis (2) membuat hubungan inferensi dinyatakan jelas; bila konteks tidak menetapkan pengertian bus sebagai angkutan umum, tandai sebagai premis yang perlu diperiksa. Latihan: Periksa rekonstruksi lima klaim dari sebuah paragraf pendek; tandai semua perubahan kuantitas, negasi, syarat, dan rujukan, lalu perbaiki sekurang-kurangnya dua perubahan yang tidak didukung teks.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memeriksa kesetiaan representasi, bukan menentukan apakah sebuah kekeliruan informal terjadi atau apakah argumen akhirnya meyakinkan.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan ini bergantung pada penyeragaman istilah dan pemetaan struktur dari subbab sebelumnya, serta melengkapi analisis kekeliruan dengan menjaga agar rekonstruksi tidak mengubah sasaran kritik (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menyisipkan premis yang tidak pernah diberikan, lalu menyajikannya seolah-olah merupakan bagian eksplisit dari teks asli.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Membantah argumen</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui menyerang premis; Menunjukkan kesalahan bentuk; Contoh dua cara; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membantah argumen sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menyerang premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyerang premis secara tepat dalam rangkaian membantah argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyerang premis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyerang premis dalam membantah argumen</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyerang premis dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menyerang premis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membantah argumen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyerang premis bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyerang premis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membantah argumen diambil kasus yang memuat menyerang premis, lalu menyerang premis dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyerang premis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyerang premis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membantah argumen. Ruang subbab berikutnya ("Menunjukkan kesalahan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyerang premis meletakkan bekal bagi seluruh rangkaian membantah argumen. Ke depan, hasilnya diteruskan ke "Menunjukkan kesalahan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membantah argumen dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyerang premis, kekeliruan khas pembaca adalah tertukar antara menyerang premis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menunjukkan kesalahan bentuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menunjukkan kesalahan bentuk secara tepat dalam rangkaian membantah argumen. Pada akhir subbab, pembaca sanggup membedakan menunjukkan kesalahan bentuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membantah argumen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menunjukkan kesalahan bentuk dalam membantah argumen</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menunjukkan kesalahan bentuk dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Unsur istilah yang menyusunnya (menunjukkan kesalahan bentuk) diurai lebih dulu, sebab kekeliruan pada membantah argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menunjukkan kesalahan bentuk bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menunjukkan kesalahan bentuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membantah argumen diambil kasus yang memuat menunjukkan kesalahan bentuk, lalu menunjukkan kesalahan bentuk dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menunjukkan kesalahan bentuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menunjukkan kesalahan bentuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membantah argumen. Ruang subbab sebelumnya ("Menyerang premis") dan subbab berikutnya ("Contoh dua cara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyerang premis" sebagai bekal masuk; tanpa bekal itu, menunjukkan kesalahan bentuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua cara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membantah argumen dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menunjukkan kesalahan bentuk, kekeliruan khas pembaca adalah tertukar antara menunjukkan kesalahan bentuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh dua cara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua cara secara tepat dalam rangkaian membantah argumen. Pada akhir subbab, pembaca sanggup membedakan contoh dua cara dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membantah argumen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua cara dalam membantah argumen</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua cara, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh dua cara) diurai lebih dulu, sebab kekeliruan pada membantah argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua cara.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua cara, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membantah argumen yang memuat contoh dua cara: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada contoh dua cara baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua cara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua cara, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membantah argumen. Ruang subbab sebelumnya ("Menunjukkan kesalahan bentuk") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menunjukkan kesalahan bentuk" sebagai bekal masuk; tanpa bekal itu, contoh dua cara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membantah argumen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membantah argumen</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membantah argumen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membantah argumen. Ruang subbab sebelumnya ("Contoh dua cara") dan subbab berikutnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua cara" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilah premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilah premis secara tepat dalam rangkaian membantah argumen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memilah premis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilah premis dalam membantah argumen</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memilah premis dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (latihan memilah premis) diurai lebih dulu, sebab kekeliruan pada membantah argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memilah premis bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memilah premis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membantah argumen diambil kasus yang memuat latihan memilah premis, lalu latihan memilah premis dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memilah premis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memilah premis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membantah argumen. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memilah premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membantah argumen dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian membantah argumen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai validitas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam membantah argumen</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menilai validitas dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (menilai validitas) diurai lebih dulu, sebab kekeliruan pada membantah argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menilai validitas bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menilai validitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membantah argumen diambil kasus yang memuat menilai validitas, lalu menilai validitas dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menilai validitas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menilai validitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membantah argumen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilah premis" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membantah argumen untuk dipakai pada bab berikutnya, "Argumen dalam tulisan ilmiah". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membantah argumen dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 10: Strategi membantah argumen secara objektif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara membantah argumen dengan menyerang premis secara faktual, menunjukkan ketakvalidan struktur, dan membedakan bantahan yang sah dari serangan terhadap pribadi penutur. Rujukan utama bab ini adalah <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>.</p>
+<details>
+<summary><h3>A. Bantahan isi: menyerang kebenaran salah satu premis dengan bukti tandingan</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menunjukkan bahwa satu premis suatu argumen salah dengan menyajikan contoh tandingan yang dapat diverifikasi.</p>
+<h4>Poin bahasan</h4><ul><li>Premis berbentuk universal ("semua", "setiap") dapat dibantah dengan satu kasus yang memenuhi syarat tetapi melanggar klaim.</li><li>Bukti tandingan harus spesifik, dapat diperiksa, dan relevan dengan premis yang diserang.</li><li>Bantahan isi tidak otomatis membatalkan kesimpulan karena kesimpulan bisa tetap benar dengan dasar lain (Groarke, 2020).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan premis $P_1: \forall x\,(Tx \rightarrow Kx)$ berarti "setiap kota $x$ yang memiliki taman ($T$) memiliki kriminalitas rendah ($K$)". Contoh tandingan untuk $P_1$ adalah objek $a$ yang memenuhi $Ta \land \lnot Ka$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi premis universal, tentukan predikat syaratnya, lalu cari satu kasus $a$ yang memenuhi $Ta \land \lnot Ka$ dan dapat diverifikasi dari sumber data.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: "Semua kota yang memperbanyak taman memiliki kriminalitas rendah." Bantahan: Kota Z memperbanyak taman, tetapi data kepolisian setempat mencatat kriminalitas tinggi, sehingga $P_1$ salah. Latihan: tulis satu bukti tandingan untuk premis "Semua siswa yang rajin belajar lulus ujian" dengan menyebut kondisi yang dapat diverifikasi.</p>
+<h4>Batas Cakupan</h4><p>Bantahan isi tidak menguji bentuk penalaran; pengujian bentuk dibahas pada subbab B dan Bab 4 buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyarat: pengertian premis dan kesimpulan. Lanjutan: evaluasi soundness pada Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap satu kasus tandingan cukup untuk membantah premis probabilistik seperti "kebanyakan", padahal jenis premis itu menuntut data proporsi.</p>
+</details>
+<details>
+<summary><h3>B. Bantahan struktur: menunjukkan ketakvalidan lewat skenario penyangkal</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membangun skenario di mana semua premis benar tetapi kesimpulan salah, sebagai bukti argumen tidak valid.</p>
+<h4>Poin bahasan</h4><ul><li>Argumen valid jika tidak ada interpretasi yang membuat premis benar dan kesimpulan salah (Howard-Snyder dkk., 2009).</li><li>Skenario penyangkal harus konsisten secara logis dan tidak mengubah makna istilah di tengah jalan.</li><li>Bentuk klasik yang tidak valid, seperti afirmasi konsekuen, mudah diuji dengan skenario ini.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Bentuk afirmasi konsekuen: $p \rightarrow q,\; q \; \therefore p$. Argumen dikatakan tidak valid jika ada valuasi dengan $p \rightarrow q$ benar, $q$ benar, tetapi $p$ salah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah argumen ke bentuk simbolik, cari nilai kebenaran yang membuat premis benar dan kesimpulan salah, lalu nyatakan skenario itu dalam bahasa biasa.</p>
+<h4>Contoh &amp; latihan</h4><p>Argumen: "Jika kebijakan taman diterapkan, kriminalitas turun. Kriminalitas di Kota X turun. Jadi kebijakan taman diterapkan di Kota X." Skenario penyangkal: Kota X menurunkan kriminalitas karena reformasi patroli, sedangkan taman tidak dibangun; $p$ salah, $q$ benar, $p \rightarrow q$ benar. Latihan: buat satu skenario penyangkal untuk bentuk $p \rightarrow q,\; \lnot p \; \therefore \lnot q$.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini hanya menilai validitas; kebenaran premis diperiksa pada subbab A dan prosedur formal lebih lanjut ada di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Prasyarat: tabel kebenaran dari Subbab 3. Lanjutan: validitas dan kebenaran dibahas Howard-Snyder dkk. (2009) serta Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Menyebut argumen "tidak valid" hanya karena kesimpulannya terdengar keliru, tanpa menyusun skenario penyangkal yang eksplisit.</p>
+</details>
+<details>
+<summary><h3>C. Contoh dua jalur bantahan terhadap satu argumen publik yang sama</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun dua bantahan independen, satu berbasis isi dan satu berbasis struktur, terhadap argumen publik yang sama.</p>
+<h4>Poin bahasan</h4><ul><li>Satu argumen dapat gagal pada dua titik sekaligus: premis salah dan bentuk tidak valid.</li><li>Dua jalur bantahan tidak saling bergantung, sehingga keduanya dapat dinilai terpisah.</li><li>Penyusunan jalur yang rapi membantu audiens melihat di mana tepatnya argumen runtuh (Groarke, 2020).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen publik: $P_1$ "Jika taman diperbanyak, kriminalitas turun"; $P_2$ "Kriminalitas di Kota X turun"; $K$ "Taman diperbanyak di Kota X". Jalur isi menyerang $P_1$; jalur struktur menunjukkan bentuk $p \rightarrow q,\; q \; \therefore p$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis argumen dalam bentuk premis dan kesimpulan, lalu susun jalur pertama dengan bukti data dan jalur kedua dengan skenario penyangkal secara terpisah.</p>
+<h4>Contoh &amp; latihan</h4><p>Jalur isi: data Kota Z menunjukkan taman diperbanyak tetapi kriminalitas naik pada periode 2020–2022, sehingga klaim sebab-akibat umum dipertanyakan. Jalur struktur: skenario reformasi patroli membuat $P_2$ benar tanpa taman, sehingga $K$ tidak mengikuti. Latihan: susun dua jalur bantahan untuk argumen "Semua vaksin aman, vaksin X diberikan, jadi vaksin X aman bagi semua orang".</p>
+<h4>Batas Cakupan</h4><p>Contoh ini tidak membahas evaluasi bukti statistik secara mendalam, yang menjadi bagian Bab 7 buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyarat: subbab A dan B. Lanjutan: penilaian kekuatan dukungan pada subbab F, sebagaimana diuraikan Hansen (2020) tentang klasifikasi kekeliruan.</p>
+<h4>Kesalahan umum</h4><p>Mencampur kedua jalur dalam satu klaim sehingga pembaca tidak tahu mana yang membatalkan validitas dan mana yang membatalkan kebenaran premis.</p>
+</details>
+<details>
+<summary><h3>D. Perbedaan membantah argumen vs menyerang pribadi penutur (bukan ad hominem)</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan bantahan yang menyerang isi argumen dari serangan ad hominem yang menyerang karakter penutur.</p>
+<h4>Poin bahasan</h4><ul><li>Ad hominem menyerang orang tanpa menilai premis atau kesimpulan (Hansen, 2020).</li><li>Mempertanyakan keahlian atau kepentingan penutur dapat sah jika relevan dengan kredibilitas bukti yang diajukannya.</li><li>Garis batasnya: relevansi terhadap klaim yang sedang diuji, bukan sekadar ketidaksukaan pada orang tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $A$ adalah klaim penutur dan $S$ sifat pribadi penutur. Serangan ad hominem berbentuk "$S$ benar tentang penutur, maka $A$ salah", tanpa hubungan logis antara $S$ dan $A$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah serangan terhadap penutur menyentuh bukti atau klaim. Jika tidak, serangan itu tidak relevan. Jika ya, nilai relevansinya secara eksplisit.</p>
+<h4>Contoh &amp; latihan</h4><p>Serangan tidak sah: "Pembicara itu pernah gagal ujian matematika, jadi argumennya tentang statistik pasti salah." Serangan sah: "Data yang dikutip berasal dari sumber yang dibiayai pihak berkepentingan, sehingga perlu diperiksa sebelum diterima." Latihan: tentukan apakah kalimat "Dia tidak sopan saat rapat, jadi kebijakannya keliru" termasuk ad hominem dan jelaskan alasannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas etika debat secara umum, yang dibahas pada Bab 9 buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyarat: subbab A. Lanjutan: kriteria kekeliruan informal pada Hansen (2020) dan Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap setiap penyebutan latar belakang penutur sebagai ad hominem, padahal kredibilitas sumber bisa menjadi bagian sah dari evaluasi bukti.</p>
+</details>
+<details>
+<summary><h3>E. Latihan merumuskan bantahan berimbang untuk tiga argumen pendek</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merumuskan bantahan yang seimbang, mengakui kekuatan argumen sekaligus menunjukkan titik kelemahannya, untuk tiga argumen pendek.</p>
+<h4>Poin bahasan</h4><ul><li>Bantahan berimbang menyebut bagian argumen yang benar sebelum menunjukkan kekeliruannya.</li><li>Setiap argumen diuji dengan dua pertanyaan: apakah premisnya benar dan apakah bentuknya valid.</li><li>Latihan ini menuntut kejelasan, bukan kemenangan retoris (Howard-Snyder dkk., 2009).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tiga argumen: (1) $p \rightarrow q,\; \lnot q \; \therefore \lnot p$ (valid, modus tollens); (2) $p \rightarrow q,\; q \; \therefore p$ (tidak valid); (3) $p \lor q,\; \lnot p \; \therefore q$ (valid, silogisme disjungtif).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap argumen, tulis bentuk simbolik, nilai validitasnya, lalu rumuskan bantahan berimbang yang mengakui bagian benar dan menunjukkan titik lemah.</p>
+<h4>Contoh &amp; latihan</h4><p>Argumen (2) diberi bantahan: "Premis pertama benar bahwa hujan menyebabkan jalan basah, tetapi jalan basah tidak hanya disebabkan hujan, sehingga dari jalan basah kita belum dapat menyimpulkan hujan." Latihan: tulis bantahan berimbang untuk argumen (1) dan (3), dan jelaskan mengapa keduanya valid meskipun premisnya perlu diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini terbatas pada tiga argumen pendek; penerapan pada teks panjang dibahas pada Bab 11 buku ini.</p>
+<h4>Keterkaitan</h4><p>Prasyarat: subbab A sampai D. Lanjutan: evaluasi dukungan kesimpulan pada subbab F, sebagaimana dirangkum Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Menulis bantahan yang hanya menolak kesimpulan tanpa menunjuk premis atau bentuk yang bermasalah.</p>
+</details>
+<details>
+<summary><h3>F. Mengevaluasi apakah bantahan menggugurkan kesimpulan atau hanya dukungannya</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan apakah sebuah bantahan membatalkan kesimpulan secara keseluruhan atau hanya melemahkan dukungan terhadapnya.</p>
+<h4>Poin bahasan</h4><ul><li>Bantahan terhadap validitas membuktikan premis tidak menjamin kesimpulan, tetapi tidak membuktikan kesimpulan salah.</li><li>Bantahan terhadap premis membuat argumen tidak sehat (unsound), tetapi kesimpulan bisa tetap benar karena alasan lain.</li><li>Evaluasi harus memisahkan "kesimpulan salah" dari "argumen ini gagal mendukung kesimpulan" (Groarke, 2020).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen sehat adalah argumen yang valid dan semua premisnya benar. Jika $P_1$ salah, argumen tidak sehat, tetapi $K$ dapat tetap benar: $K$ benar dan $P_1$ salah bisa terjadi bersamaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah 1: nilai validitas. Langkah 2: nilai kebenaran tiap premis. Langkah 3: jika tidak valid, katakan dukungan gugur; jika valid tetapi premis salah, katakan dukungan melemah tanpa menyatakan kesimpulan pasti salah.</p>
+<h4>Contoh &amp; latihan</h4><p>Argumen "Semua burung bisa terbang; penguin burung; jadi penguin bisa terbang" valid tetapi premis pertama salah, sehingga argumen tidak sehat, namun kesimpulan itu sendiri salah. Contoh lain: argumen "Jika hujan, jalan basah; jalan basah; jadi hujan" tidak valid sehingga dukungannya gugur, meski hujan mungkin tetap terjadi. Latihan: tentukan apakah bantahan terhadap argumen "Jika $p$ maka $q$; $p$; jadi $q$" menggugurkan kesimpulan atau dukungannya, lalu jelaskan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menilai dampak bantahan terhadap kesimpulan; penilaian kebenaran faktual kesimpulan memerlukan bukti di luar argumen dan dibahas pada Bab 8.</p>
+<h4>Keterkaitan</h4><p>Prasyarat: subbab A dan B. Lanjutan: penerapan pada debat publik menurut Howard-Snyder dkk. (2009) dan Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan bahwa kesimpulan argumen pasti salah hanya karena argumen itu tidak valid atau premisnya salah.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Argumen dalam tulisan ilmiah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui klaim dan bukti; Contoh laporan; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan argumen dalam tulisan ilmiah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Klaim dan bukti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klaim dan bukti secara tepat dalam rangkaian argumen dalam tulisan ilmiah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klaim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok klaim dalam argumen dalam tulisan ilmiah</li>
-    <li>Pokok bukti pada subbab ini</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klaim dan bukti sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — klaim; bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen dalam tulisan ilmiah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klaim dan bukti diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klaim dan bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klaim dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada klaim dan bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klaim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klaim dan bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen dalam tulisan ilmiah. Ruang subbab berikutnya ("Contoh laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klaim dan bukti meletakkan bekal bagi seluruh rangkaian argumen dalam tulisan ilmiah. Ke depan, hasilnya diteruskan ke "Contoh laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klaim dan bukti sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada klaim dan bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam argumen dalam tulisan ilmiah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh laporan secara tepat dalam rangkaian argumen dalam tulisan ilmiah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh laporan dalam argumen dalam tulisan ilmiah</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh laporan sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam argumen dalam tulisan ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh laporan diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh laporan dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada contoh laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen dalam tulisan ilmiah. Ruang subbab sebelumnya ("Klaim dan bukti") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klaim dan bukti" sebagai bekal masuk; tanpa bekal itu, contoh laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh laporan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian argumen dalam tulisan ilmiah. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen dalam tulisan ilmiah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam argumen dalam tulisan ilmiah</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam argumen dalam tulisan ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam argumen dalam tulisan ilmiah. Ruang subbab sebelumnya ("Contoh laporan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh laporan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian argumen dalam tulisan ilmiah. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen dalam tulisan ilmiah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam argumen dalam tulisan ilmiah</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen dalam tulisan ilmiah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang argumen dalam tulisan ilmiah yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen dalam tulisan ilmiah. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian argumen dalam tulisan ilmiah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menilai validitas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam argumen dalam tulisan ilmiah</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai validitas sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — menilai validitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam argumen dalam tulisan ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai validitas diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai validitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai validitas dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada menilai validitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai validitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai validitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini argumen dalam tulisan ilmiah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal argumen dalam tulisan ilmiah untuk dipakai pada bab berikutnya, "Argumen dalam iklan". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai validitas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menilai validitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam argumen dalam tulisan ilmiah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h2>Bab 11: Argumen dalam laporan dan tulisan ilmiah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara memisahkan hipotesis, bukti, dan kesimpulan serta menilai apakah klaim penelitian didukung oleh data dan penalaran yang disajikan. Pembahasan berfokus pada pembacaan argumen, bukan penilaian menyeluruh atas mutu metode atau kebenaran suatu bidang ilmu. Rujukan pengantar: <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>.</p>
+<details>
+<summary><h3>A. Membedakan klaim hipotesis, bukti observasi, dan kesimpulan analisis</h3></summary>
+<p><strong>Brief:</strong> Pembaca perlu mengenali fungsi setiap pernyataan dalam laporan ilmiah sebelum menilai kekuatan argumennya. Hipotesis menyatakan dugaan yang dapat diuji; bukti observasi melaporkan apa yang dicatat atau diukur; kesimpulan analisis menyatakan hasil penalaran terhadap bukti, biasanya dengan batas tertentu. Pembedaan ini mencegah dugaan awal diperlakukan sebagai temuan dan mencegah hasil analisis dianggap sebagai pengamatan langsung. Magnus dkk. (2023) menjelaskan peran premis dan kesimpulan dalam argumen; kerangka tersebut membantu pembaca menelusuri bagaimana klaim penelitian disokong.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat mengelompokkan sedikitnya enam pernyataan dalam cuplikan laporan sebagai hipotesis, bukti observasi, atau kesimpulan analisis, dengan alasan yang sesuai.</p>
+<h4>Poin bahasan</h4><ul><li>Hipotesis adalah klaim yang menjadi sasaran pengujian, bukan bukti bahwa gejala yang diperkirakan benar-benar terjadi.</li><li>Bukti observasi mencakup hasil pengukuran, catatan, atau pengamatan yang disajikan dengan konteks dan metode pengumpulan.</li><li>Kesimpulan analisis menghubungkan bukti dengan klaim melalui penalaran; kesimpulan dapat bersifat kuat atau sementara tanpa menjadi observasi langsung.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $H$ adalah hipotesis, $E$ bukti observasi, dan $C$ kesimpulan analisis. Bentuk dasar argumen dapat ditulis $E \therefore C$; penulisan ini menunjukkan bahwa $C$ diajukan berdasarkan $E$, tetapi tidak dengan sendirinya membuktikan bahwa inferensinya kuat atau bahwa $C$ benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap kalimat, tandai kata yang menunjukkan dugaan, pengukuran, atau penafsiran; kemudian catat peran kalimat itu sebagai $H$, $E$, atau $C$. Periksa apakah kesimpulan menyebut bukti yang relevan dan apakah ada premis penghubung yang tidak dinyatakan, misalnya asumsi bahwa alat ukur mengukur hal yang dimaksud.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan sebuah laporan menyatakan: “Kami memperkirakan latihan teratur berkaitan dengan waktu tempuh yang lebih singkat” ($H$); “Pada 40 peserta, median waktu kelompok latihan adalah 12 menit dan kelompok pembanding 15 menit” ($E$); “Dalam sampel ini, kelompok latihan memiliki median waktu lebih singkat” ($C$). Kesimpulan itu sesuai dengan angka yang dilaporkan, tetapi belum menetapkan bahwa latihan menyebabkan selisih tersebut. Latihan: klasifikasikan enam kalimat dari satu abstrak pilihan Anda dan berikan satu alasan untuk setiap klasifikasi.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengajarkan klasifikasi pernyataan, bukan evaluasi rinci desain eksperimen atau mutu alat ukur; pembahasan validitas argumen dapat dilanjutkan dengan materi logika formal.</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang premis dan kesimpulan menjadi prasyarat untuk menilai dukungan bukti pada subbab B; rujukan dasar: Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menganggap hipotesis yang tertulis di awal laporan sebagai temuan yang sudah dibuktikan.</p>
+</details>
+<details>
+<summary><h3>B. Menilai koherensi antara data tabel dan klaim paragraf hasil penelitian</h3></summary>
+<p><strong>Brief:</strong> Tabel menyajikan data dalam bentuk terstruktur, sedangkan paragraf hasil menafsirkan atau merangkum data tersebut. Keduanya koheren apabila angka, kelompok, ukuran, dan arah perbandingan dalam paragraf sesuai dengan tabel. Pembaca sebaiknya memeriksa satuan, jumlah pengamatan, nilai yang dibandingkan, serta batas klaim; perbedaan antara angka yang tercatat dan tafsir peneliti perlu terlihat jelas. Groarke (2020) membahas penilaian argumen informal dengan memperhatikan hubungan antara alasan dan klaim; prinsip itu juga berguna saat mencocokkan tabel dengan uraian hasil.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengaudit satu tabel dan paragraf hasil dengan mencatat sedikitnya tiga kecocokan atau ketidakcocokan yang relevan.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan judul kolom, satuan, kelompok, periode pengamatan, dan ukuran statistik dipahami sebelum membandingkan angka.</li><li>Periksa apakah paragraf menyebut angka yang benar dan tidak menukar kelompok, kategori, atau arah perbedaan.</li><li>Bedakan deskripsi data, misalnya “nilai kelompok A lebih tinggi”, dari penjelasan sebab atau penilaian pentingnya perbedaan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Koherensi tabel-paragraf adalah kesesuaian antara isi numerik tabel dan klaim deskriptif yang merujuk kepadanya. Jika $x_A$ dan $x_B$ adalah nilai untuk dua kelompok, klaim “$A$ lebih tinggi daripada $B$” hanya sesuai dengan angka apabila $x_A &gt; x_B$ untuk ukuran yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat klaim utama paragraf, temukan sel tabel yang menjadi acuannya, lalu hitung atau periksa perbandingan secara langsung. Sesudah itu, tandai apakah kalimat menyatakan deskripsi, inferensi statistik, atau sebab-akibat; jangan menyamakan ketiganya hanya karena muncul berdekatan.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam tabel ilustratif, median waktu kelompok A adalah 12 menit dan kelompok B 15 menit. Kalimat “median kelompok A tiga menit lebih rendah daripada kelompok B” sesuai dengan tabel karena $15-12=3$; kalimat “kelompok A tiga menit lebih tinggi” tidak sesuai. Latihan: pilih satu tabel hasil penelitian, cocokkan dua klaim paragraf dengan sel yang dirujuk, dan tuliskan satuan serta operasi aritmetika yang digunakan.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan ini menemukan ketidakcocokan penyajian, tetapi tidak menentukan apakah pengumpulan data, analisis statistik, atau rancangan penelitian sudah tepat.</p>
+<h4>Keterkaitan</h4><p>Keterampilan membedakan bukti dan kesimpulan pada subbab A menjadi prasyarat; pembahasan kekeliruan penalaran dapat dirujuk pada Hansen (2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah membaca perbedaan angka sebagai bukti sebab-akibat tanpa memeriksa rancangan dan analisis yang mendukung klaim tersebut.</p>
+</details>
+<details>
+<summary><h3>C. Mengenali lompatan logika seperti korelasi yang dianggap sebab-akibat</h3></summary>
+<p><strong>Brief:</strong> Dua variabel dapat berubah bersama tanpa bukti bahwa perubahan pada salah satunya menyebabkan perubahan pada yang lain. Klaim sebab-akibat memerlukan dukungan yang lebih kuat daripada kemunculan bersama, termasuk pertimbangan urutan waktu, penjelasan alternatif, dan rancangan penelitian. Pembaca juga perlu memeriksa apakah kesimpulan melampaui apa yang ditunjukkan analisis. Hansen (2020) membahas kekeliruan penalaran informal; pengenalan pola kekeliruan membantu menguji apakah dukungan yang diberikan benar-benar mengarah pada klaim.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengenali dan menjelaskan sedikitnya dua lompatan dari hubungan antarvariabel menuju klaim kausal dalam cuplikan tulisan ilmiah.</p>
+<h4>Poin bahasan</h4><ul><li>Korelasi menunjukkan keterkaitan pola nilai, bukan dengan sendirinya arah atau mekanisme penyebab.</li><li>Variabel ketiga dapat berkaitan dengan kedua variabel yang diamati dan menjadi penjelasan alternatif.</li><li>Urutan waktu penting: penyebab yang diklaim harus mendahului akibat, tetapi urutan saja belum cukup untuk memastikan sebab-akibat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Korelasi adalah keterkaitan statistik antara variabel; hubungan kausal menyatakan bahwa perubahan pada satu faktor menghasilkan perubahan pada faktor lain dalam kondisi tertentu. Secara ringkas, $X$ berkorelasi dengan $Y$ tidak mengimplikasikan bahwa $X$ menyebabkan $Y$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi verba kausal seperti “menyebabkan”, “meningkatkan”, atau “mengurangi”, lalu cari bukti desain yang mendukungnya. Tanyakan apakah ada faktor perancu, apakah urutan waktu jelas, apakah kelompok pembanding layak, dan apakah kesimpulan dinyatakan dengan tingkat kepastian yang sepadan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika pengamatan menunjukkan bahwa peserta yang lebih sering berolahraga memiliki waktu tempuh lari lebih singkat, data itu menunjukkan hubungan dalam kelompok yang diamati. Data tersebut saja belum membuktikan bahwa olahraga menyebabkan seluruh perbedaan, sebab kebugaran awal, usia, atau faktor lain mungkin ikut berperan. Latihan: temukan dua kalimat kausal dalam artikel penelitian, lalu untuk masing-masing tuliskan satu bukti desain yang mendukung klaim dan satu penjelasan alternatif yang perlu diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan pemeriksaan klaim kausal, bukan metode identifikasi kausal atau teknik statistik lanjutan.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan koherensi tabel dan paragraf pada subbab B membantu menemukan klaim yang melampaui data; rujukan tentang kekeliruan: Hansen (2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menyimpulkan “$X$ menyebabkan $Y$” hanya karena $X$ dan $Y$ tercatat bersama dalam satu pengamatan.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa batas generalisasi sampel dan asumsi model penelitian</h3></summary>
+<p><strong>Brief:</strong> Hasil dari sampel tidak otomatis berlaku bagi semua orang, tempat, atau waktu. Kekuatan generalisasi bergantung pada cara sampel dipilih, karakteristik populasi sasaran, ukuran dan cakupan data, serta asumsi yang digunakan dalam model. Asumsi bukan selalu cacat; asumsi menjadi penting ketika klaim atau hasil bergantung padanya dan pembaca perlu mengetahui batas tersebut. Howard-Snyder dkk. (2009) membahas penilaian argumen dan dukungan premis; pendekatan itu mendorong pemeriksaan apakah premis tentang sampel dan model cukup untuk menopang kesimpulan umum.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyebutkan populasi yang benar-benar diwakili oleh sampel dan mengidentifikasi sedikitnya dua asumsi atau batas generalisasi dalam laporan.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan sampel yang diteliti dari populasi yang menjadi sasaran kesimpulan.</li><li>Periksa cara perekrutan, lokasi, rentang waktu, kriteria inklusi, dan kelompok yang tidak terwakili.</li><li>Catat asumsi model yang dinyatakan penulis dan pertimbangkan apakah kesimpulan berubah jika asumsi itu tidak terpenuhi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Populasi sasaran adalah kelompok yang ingin dijelaskan, sedangkan sampel adalah bagian yang datanya dianalisis. Jika $S$ merupakan sampel dan $P$ populasi, kesimpulan dari $S$ ke $P$ memerlukan alasan bahwa cara pengambilan sampel dan konteks penelitian mendukung perpindahan tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat siapa yang masuk dalam sampel, siapa yang tidak, dan kepada siapa penulis menerapkan kesimpulan. Selanjutnya, tuliskan asumsi utama model dalam bahasa biasa, cari dukungan atau pemeriksaannya di metode dan hasil, lalu batasi kesimpulan apabila informasi tersebut tidak tersedia.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah survei tentang kebiasaan belajar yang hanya merekrut mahasiswa dari satu kampus dapat menggambarkan responden tersebut, tetapi belum otomatis mewakili seluruh mahasiswa di negara itu. Kesimpulan lebih luas memerlukan alasan tambahan mengenai pemilihan sampel dan kemiripan konteks. Latihan: dari satu artikel, tuliskan populasi sasaran, kriteria sampel, satu kelompok yang mungkin kurang terwakili, dan dua asumsi model yang disebutkan penulis.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menilai batas inferensi secara konseptual, bukan melakukan audit matematis terhadap estimasi, ketidakpastian, atau kecocokan model.</p>
+<h4>Keterkaitan</h4><p>Setelah mengenali lompatan kausal pada subbab C, pembaca dapat menilai apakah sampel dan asumsi mendukung cakupan klaim; rujukan: Howard-Snyder dkk. (2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menganggap ukuran sampel yang besar saja cukup untuk mewakili populasi, tanpa menilai bagaimana peserta dipilih.</p>
+</details>
+<details>
+<summary><h3>E. Ringkasan panduan membaca kritis abstrak dan kesimpulan makalah</h3></summary>
+<p><strong>Brief:</strong> Abstrak dan kesimpulan merangkum pertanyaan, metode, hasil, dan makna penelitian, tetapi keduanya tetap perlu dibaca bersama batas bukti dalam makalah. Pembaca kritis memeriksa apakah klaim ringkas sesuai dengan hasil, apakah bahasa kepastian proporsional, dan apakah batas sampel atau metode diakui. Abstrak bukan pengganti tabel, metode, dan pembahasan. Groarke (2020) menekankan evaluasi hubungan alasan dan klaim, sedangkan Magnus dkk. (2023) menyediakan dasar untuk mengidentifikasi premis serta kesimpulan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menghasilkan ringkasan kritis satu abstrak dan bagian kesimpulan dalam lima butir: pertanyaan, metode atau sampel, hasil, batas, dan kekuatan klaim.</p>
+<h4>Poin bahasan</h4><ul><li>Kenali pertanyaan penelitian dan bedakan tujuan penelitian dari hasil yang benar-benar dilaporkan.</li><li>Cocokkan klaim abstrak dengan angka atau temuan pada bagian hasil, serta perhatikan apakah ada batas penting yang terlewat.</li><li>Nilai apakah kesimpulan menyatakan asosiasi, prediksi, atau sebab-akibat dan apakah tingkat kepastiannya sepadan dengan desain.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ringkasan kritis adalah uraian singkat yang memisahkan klaim utama, bukti pendukung, dan batas inferensi. Skema kerja dapat ditulis $Q \rightarrow M \rightarrow E \rightarrow C \rightarrow L$, dengan $Q$ pertanyaan, $M$ metode, $E$ bukti, $C$ kesimpulan, dan $L$ batas penelitian; panah menandai urutan pemeriksaan, bukan hubungan sebab-akibat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca abstrak untuk menemukan pertanyaan, sampel, metode, hasil, dan simpulan; kemudian periksa bagian hasil serta keterbatasan untuk menguji kecocokan. Tulis satu kalimat untuk tiap unsur, tandai klaim yang lebih kuat daripada bukti, dan pertahankan pembedaan antara “ditemukan dalam sampel” dan “berlaku umum”.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika abstrak menyatakan bahwa program “meningkatkan” hasil belajar, tetapi penelitian hanya melaporkan bahwa peserta program memperoleh nilai lebih tinggi daripada peserta lain tanpa penjelasan desain pembanding, pembaca perlu memeriksa apakah kata “meningkatkan” terlalu kuat. Latihan: pilih satu makalah, susun lima butir sesuai skema $Q, M, E, C, L$, lalu tandai satu kalimat yang klaimnya paling perlu diverifikasi terhadap bagian hasil.</p>
+<h4>Batas Cakupan</h4><p>Panduan ini membantu membaca argumen secara kritis, tetapi tidak menggantikan penelaahan ahli atas metode, statistik, etika, atau keseluruhan literatur bidang terkait.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum pembedaan klaim dan bukti pada A, pemeriksaan tabel pada B, kewaspadaan kausal pada C, serta batas generalisasi pada D; rujukan: Groarke (2020) dan Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menerima kesimpulan abstrak sebagai ringkasan yang lengkap tanpa membandingkannya dengan hasil dan batas penelitian.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Argumen dalam iklan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui membaca janji; Mencari premis; Menilai; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan argumen dalam iklan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca janji</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca janji secara tepat dalam rangkaian argumen dalam iklan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca janji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca janji dalam argumen dalam iklan</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca janji dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — membaca janji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen dalam iklan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca janji bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca janji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen dalam iklan diambil kasus yang memuat membaca janji, lalu membaca janji dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca janji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca janji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen dalam iklan. Ruang subbab berikutnya ("Mencari premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca janji meletakkan bekal bagi seluruh rangkaian argumen dalam iklan. Ke depan, hasilnya diteruskan ke "Mencari premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen dalam iklan dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mencari premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari premis secara tepat dalam rangkaian argumen dalam iklan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencari premis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencari premis dalam argumen dalam iklan</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencari premis dipahami mengikuti pakem cabang Logika Matematika — proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — mencari premis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam argumen dalam iklan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencari premis bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencari premis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen dalam iklan diambil kasus yang memuat mencari premis, lalu mencari premis dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencari premis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencari premis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen dalam iklan. Ruang subbab sebelumnya ("Membaca janji") dan subbab berikutnya ("Menilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca janji" sebagai bekal masuk; tanpa bekal itu, mencari premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen dalam iklan dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menilai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai secara tepat dalam rangkaian argumen dalam iklan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menilai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai dalam argumen dalam iklan</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menilai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen dalam iklan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang argumen dalam iklan yang memuat menilai: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada menilai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam argumen dalam iklan. Ruang subbab sebelumnya ("Mencari premis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari premis" sebagai bekal masuk; tanpa bekal itu, menilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian argumen dalam iklan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen dalam iklan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam argumen dalam iklan</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada argumen dalam iklan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang argumen dalam iklan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini argumen dalam iklan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menilai") dan subbab berikutnya ("Mencatat kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat kesimpulan secara tepat dalam rangkaian argumen dalam iklan. Pada akhir subbab, pembaca sanggup membedakan mencatat kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam argumen dalam iklan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat kesimpulan dalam argumen dalam iklan</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat kesimpulan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — mencatat kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di argumen dalam iklan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat kesimpulan bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi argumen dalam iklan diambil kasus yang memuat mencatat kesimpulan, lalu mencatat kesimpulan dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini argumen dalam iklan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal argumen dalam iklan untuk dipakai pada bab berikutnya, "Kesalahan umum analisis". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan argumen dalam iklan dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 12: Argumen dalam iklan dan wacana media</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengurai klaim iklan dan wacana media menjadi premis, kesimpulan, serta bukti yang dapat diperiksa. Fokusnya ialah mutu penalaran, bukan penilaian hukum atau rekomendasi pembelian. Landasan pengantar logika formal dirujuk melalui <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Memilah janji pemasaran, klaim komparatif, dan testimoni selebritas</h3></summary>
+<p><strong>Brief:</strong> Iklan dapat memadukan janji mengenai manfaat, pernyataan bahwa suatu produk lebih baik daripada produk lain, dan dukungan dari figur terkenal. Ketiga bentuk itu perlu dipisahkan karena masing-masing menuntut jenis pemeriksaan yang berbeda: janji memerlukan batas makna dan syarat, klaim komparatif memerlukan pembanding yang setara, sedangkan testimoni hanya menunjukkan bahwa seseorang menyatakan dukungan. Groarke (2020) menekankan pentingnya menilai argumen dalam konteks komunikasi; Hansen (2020) membahas kekeliruan yang dapat muncul ketika relevansi alasan diabaikan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengelompokkan sekurang-kurangnya tiga pernyataan iklan ke dalam kategori janji pemasaran, klaim komparatif, atau testimoni, serta menyebutkan satu bukti yang dibutuhkan untuk menilai tiap kategori.</p>
+<h4>Poin bahasan</h4><ul><li>Janji pemasaran menyatakan manfaat yang diharapkan, tetapi kata seperti “membantu”, “lebih mudah”, atau “terbaik” dapat memiliki cakupan dan syarat yang tidak dinyatakan.</li><li>Klaim komparatif mengandung pembanding, baik eksplisit (“lebih cepat daripada X”) maupun tersirat (“nomor satu”); penilaian memerlukan ukuran, kelompok pembanding, dan kondisi yang sepadan.</li><li>Testimoni selebritas adalah laporan dukungan atau pengalaman yang dinyatakan oleh seseorang. Popularitas pemberi testimoni tidak dengan sendirinya membuktikan efektivitas produk.</li><li>Satu iklan dapat memuat lebih dari satu kategori; pisahkan klaim-klaimnya sebelum menilai dukungan bukti.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $P$ adalah premis atau bukti yang disajikan dan $K$ adalah klaim iklan. Bentuk argumen ringkasnya $P \therefore K$; keberadaan testimoni sebagai $P$ belum cukup untuk menjamin bahwa $K$ benar, terutama jika hubungan dukungannya tidak relevan atau tidak memadai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi setiap klaim, lalu tandai apakah ia menjanjikan manfaat, membandingkan alternatif, atau melaporkan dukungan seseorang. Untuk setiap klaim, catat subjek, ukuran, kondisi, dan bukti yang diperlukan; jangan mengubah testimoni menjadi kesimpulan umum tentang seluruh pengguna.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: slogan Red Bull “Gives You Wings” dapat dibaca sebagai ungkapan promosi tentang rasa berenergi, bukan sebagai klaim literal bahwa minuman menumbuhkan sayap. Analisis yang cermat meminta konteks dan makna yang dimaksud sebelum menguji kebenaran literalnya; slogan itu sendiri bukan hasil uji efektivitas. Latihan: klasifikasikan tiga kalimat berikut dan tulis satu bukti yang diperlukan untuk masing-masing: “membantu Anda fokus”, “lebih ringan daripada merek X”, dan “Saya memilihnya,” ujar seorang atlet. Beri satu label per kalimat dan satu kebutuhan bukti yang spesifik.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menilai keamanan atau kepatuhan hukum suatu iklan; pembahasan tentang pengujian klaim secara lebih terperinci terdapat pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan mengenali premis dan kesimpulan; langkah lanjutnya ialah menguji dukungan bukti dengan kerangka argumen informal (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap ketenaran pemberi testimoni sebagai bukti bahwa klaim produk berlaku bagi semua orang.</p>
+</details>
+<details>
+<summary><h3>B. Mengungkap premis tersembunyi di balik slogan dan bingkai bahasa</h3></summary>
+<p><strong>Brief:</strong> Slogan sering memadatkan pesan sehingga sebagian langkah penalaran tidak diucapkan. Pembaca perlu memisahkan bunyi slogan dari kesimpulan yang didorongnya, kemudian menyusun kemungkinan premis tersembunyi secara hati-hati. Premis tersembunyi bukan fakta yang otomatis benar; ia adalah asumsi yang diperlukan agar alasan yang ditampilkan dapat mendukung kesimpulan. Groarke (2020) membahas penafsiran argumen informal dalam konteks, sedangkan Howard-Snyder dkk. (2009) menguraikan analisis argumen melalui premis dan kesimpulan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan satu rekonstruksi argumen iklan dengan satu premis eksplisit, satu premis tersembunyi yang masuk akal, dan satu kesimpulan, lalu menilai apakah premis tersembunyi itu dapat dipertanggungjawabkan.</p>
+<h4>Poin bahasan</h4><ul><li>Bingkai bahasa menonjolkan sebagian aspek dan mengurangi perhatian pada aspek lain; kata “alami”, “cerdas”, atau “pilihan keluarga” tidak dengan sendirinya menetapkan ukuran mutu.</li><li>Slogan dapat berupa ajakan atau ungkapan emosional, bukan argumen lengkap. Jangan memaksakan bentuk premis-kesimpulan jika tidak ada klaim yang dapat direkonstruksi.</li><li>Premis tersembunyi dipilih berdasarkan hubungan yang dibutuhkan antara informasi yang dinyatakan dan kesimpulan, bukan berdasarkan dugaan tentang niat pembuat iklan.</li><li>Uji relevansi premis: tanyakan apakah kesimpulan masih mengikuti jika premis tersembunyi ditolak.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Premis tersembunyi ialah pernyataan yang tidak diucapkan, tetapi diperlukan oleh rekonstruksi argumen tertentu. Jika iklan menyatakan $P$ dan mengarah ke $K$, rekonstruksi mungkin memerlukan asumsi tambahan $H$, sehingga bentuknya $P, H \therefore K$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis klaim utama dengan kalimat netral, identifikasi alasan yang benar-benar ditampilkan, lalu tanyakan asumsi apa yang menghubungkan alasan itu dengan klaim. Nyatakan asumsi sebagai kalimat yang bisa diuji, kemudian uji dengan contoh tandingan atau informasi yang dapat diverifikasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: slogan L’Oréal Paris “Because You’re Worth It” membingkai pembelian sebagai bentuk penghargaan terhadap diri. Slogan itu dapat mendorong kesimpulan “saya layak membeli produk ini”, tetapi pembelian tidak mengikuti secara logis hanya dari nilai diri seseorang; diperlukan premis tambahan bahwa produk tersebut sesuai kebutuhan dan layak dipilih dibanding alternatif. Latihan: rekonstruksikan slogan “pilihan cerdas untuk keluarga” menjadi satu klaim dan satu premis tersembunyi; tulis pula satu pertanyaan yang dapat menguji premis itu.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menafsirkan struktur pesan, bukan memastikan niat pengiklan atau menetapkan bahwa semua slogan merupakan argumen.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pembedaan klaim dan bukti pada subbab A; sesudahnya, subbab C memeriksa apakah dukungan yang dikemukakan memiliki dasar data (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyajikan premis tersembunyi hasil rekonstruksi seolah-olah kalimat itu benar-benar tercetak dalam iklan.</p>
+</details>
+<details>
+<summary><h3>C. Menilai apakah klaim didukung data uji independen atau sekadar opini</h3></summary>
+<p><strong>Brief:</strong> Klaim yang dapat diuji secara empiris memerlukan bukti yang sesuai dengan isi klaim. Pendapat atau pengalaman seseorang dapat menjadi informasi tentang pengalaman tersebut, tetapi belum tentu cukup untuk mendukung klaim umum tentang hasil produk. Penilaian perlu memperhatikan metode, sampel, ukuran hasil, kondisi, dan kemungkinan kepentingan pihak yang menyajikan data. Groarke (2020) menyediakan kerangka evaluasi argumen informal; Hansen (2020) membantu mengenali kesalahan penalaran yang muncul ketika bukti tidak relevan atau digeneralisasi berlebihan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menilai satu klaim empiris dengan mencatat jenis bukti, sumbernya, kesesuaian ukurannya dengan klaim, dan satu keterbatasan yang perlu diperiksa.</p>
+<h4>Poin bahasan</h4><ul><li>Data uji harus mengukur hal yang diklaim: ukuran kepuasan tidak identik dengan ukuran efektivitas, dan hasil pada satu kelompok tidak otomatis berlaku bagi kelompok lain.</li><li>Independensi sumber berarti hubungan peneliti, pendana, dan penjual perlu diperiksa secara transparan; label “independen” saja bukan jaminan mutu.</li><li>Periksa rancangan, jumlah dan pemilihan peserta, kondisi pembanding, lama pengamatan, serta cara hasil diukur. Informasi yang tidak tersedia membatasi kesimpulan.</li><li>Testimoni dan opini dapat memberi petunjuk atau menggambarkan pengalaman individu, tetapi bukan pengganti bukti yang diperlukan untuk klaim luas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Bukti mendukung klaim jika relevan dan cukup kuat untuk menaikkan alasan menerima klaim, tanpa memastikan kebenarannya secara mutlak. Untuk klaim empiris $K$, catat bukti $E$ serta batas penerapannya; kesimpulan yang wajar tidak boleh lebih luas daripada populasi, kondisi, dan ukuran yang diteliti.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah klaim menjadi pertanyaan terukur; cocokkan hasil yang diukur dengan kata-kata klaim; telusuri sumber dan metode; lalu tulis kesimpulan bersyarat beserta keterbatasannya. Jika iklan tidak menyebut sumber atau rancangan, tandai bukti sebagai belum dapat dinilai, bukan langsung sebagai palsu.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: kampanye Dove “Real Beauty” menggunakan representasi perempuan yang beragam sebagai bagian dari pesannya. Gambar kampanye dapat diperiksa sebagai pilihan representasi, tetapi keberadaan gambar itu saja tidak membuktikan klaim empiris bahwa suatu produk menghasilkan perubahan tertentu pada semua pemakai. Latihan: sebuah iklan menyebut krim “terbukti melembapkan”; buat daftar tiga informasi yang harus dicari dalam laporan uji sebelum menilai apakah bukti mendukung klaim tersebut.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengajarkan pemeriksaan struktur dan kecukupan bukti, bukan melakukan telaah klinis atau menyimpulkan hasil uji tanpa data.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah rekonstruksi premis tersembunyi pada subbab B; lanjutan yang relevan ialah membatasi kesimpulan numerik dengan penyebut dan pembanding pada subbab D (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah memperlakukan satu pengalaman pribadi sebagai bukti yang cukup bagi klaim universal tentang hasil produk.</p>
+</details>
+<details>
+<summary><h3>D. Mengenali angka persentase tanpa penyebut atau basis pembanding jelas</h3></summary>
+<p><strong>Brief:</strong> Persentase tampak presisi, tetapi maknanya bergantung pada jumlah dasar, kelompok yang dihitung, cara pengumpulan data, dan pembanding. Tanpa penyebut, angka seperti “meningkat 50%” tidak menunjukkan besarnya perubahan dalam satuan asli. Tanpa definisi kelompok atau kondisi pembanding, pembaca juga tidak dapat mengetahui apakah angka itu relevan dengan klaim. Analisis argumen menuntut agar angka diperlakukan sebagai premis yang perlu ditafsirkan, bukan sebagai bukti otomatis. Howard-Snyder dkk. (2009) membahas evaluasi alasan, sementara Hansen (2020) mengulas kekeliruan yang dapat melibatkan penggunaan bukti secara menyesatkan.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menuliskan penyebut dan basis pembanding yang diperlukan untuk menafsirkan persentase iklan, serta menjelaskan mengapa angka tanpa informasi itu belum cukup untuk menarik kesimpulan.</p>
+<h4>Poin bahasan</h4><ul><li>Persentase bagian dihitung sebagai $\frac{\text{bagian}}{\text{keseluruhan}}\times 100\%$; pembaca perlu tahu apa yang menjadi bagian dan keseluruhan.</li><li>Perubahan relatif memerlukan nilai awal sebagai penyebut: perubahan dari 20 menjadi 30 adalah kenaikan 10 satuan, atau 50% dari nilai awal 20.</li><li>“9 dari 10” hanya bermakna jika diketahui siapa yang ditanya, berapa jumlah responden, pertanyaan yang diajukan, dan cara pemilihan responden.</li><li>Basis pembanding harus jelas: produk apa, kondisi apa, ukuran apa, dan apakah pengukuran dilakukan pada kelompok serta periode yang sebanding.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk nilai awal $a$ dan nilai akhir $b$, perubahan relatif ialah $\frac{b-a}{a}\times 100\%$, dengan syarat $a\ne 0$. Persentase tanpa penyebut atau definisi pembanding tidak cukup untuk menentukan apa yang dihitung atau seberapa besar perubahan dalam konteks yang dimaksud.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai angka, lalu tanyakan “persentase dari apa?”, “dibandingkan dengan apa?”, dan “siapa atau apa yang dihitung?”. Jika nilai dasar tersedia, hitung ulang dengan rumus yang sesuai; jika tidak, tulis bahwa informasi belum memadai dan jangan mengisi penyebut dengan dugaan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: slogan kampanye Red Bull “Gives You Wings” tidak menyajikan persentase atau basis pembanding, sehingga tidak dapat diperlakukan sebagai hasil pengukuran kuantitatif. Sebaliknya, klaim iklan hipotetis “daya tahan meningkat 50%” belum dapat dinilai tanpa nilai awal, ukuran daya tahan, kelompok pembanding, dan kondisi uji. Latihan: jika skor meningkat dari 20 menjadi 30, hitung kenaikan absolut dan relatif; lalu sebutkan satu informasi yang masih diperlukan untuk menilai klaim bahwa suatu produk menyebabkan kenaikan itu. Jawaban hitungan: 10 satuan dan 50% dari nilai awal.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada tafsir angka dan perbandingan; pembahasan rinci tentang desain eksperimen serta statistik inferensial berada di luar cakupan bab.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemeriksaan mutu bukti pada subbab C; langkah berikutnya ialah merangkum kekuatan dan kekurangan klaim dalam evaluasi singkat (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan kenaikan 10 satuan dengan kenaikan 10%; persentase perubahan bergantung pada nilai awal.</p>
+</details>
+<details>
+<summary><h3>E. Menyimpulkan kelayakan klaim iklan dengan format evaluasi singkat</h3></summary>
+<p><strong>Brief:</strong> Evaluasi ringkas merangkum klaim, alasan, bukti, asumsi, dan batas kesimpulan tanpa melompat dari “belum terbukti” ke “pasti salah”. Hasil penilaian dapat berupa didukung, didukung dengan batasan, belum cukup bukti, atau tidak didukung oleh bukti yang diperiksa. Label tersebut merujuk pada kecukupan dukungan yang tersedia, bukan penetapan kebenaran mutlak. Magnus dkk. (2023) memberi dasar untuk membedakan bentuk argumen dan penalaran, sedangkan Groarke (2020) membahas penilaian argumen dalam konteksnya.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menulis evaluasi klaim iklan dalam empat kalimat yang menyebutkan klaim, bukti, keterbatasan, dan putusan sementara yang selaras dengan bukti.</p>
+<h4>Poin bahasan</h4><ul><li>Nyatakan klaim dalam bentuk yang dapat diuji, bukan sebagai pengulangan slogan yang ambigu.</li><li>Ringkas bukti yang benar-benar tersedia dan pisahkan fakta yang diketahui dari asumsi atau informasi yang belum diketahui.</li><li>Bandingkan cakupan bukti dengan cakupan klaim; bukti terbatas tidak mendukung kesimpulan yang lebih luas tanpa alasan tambahan.</li><li>Gunakan putusan sementara yang proporsional: “didukung oleh bukti yang disebutkan”, “didukung dengan batasan”, “belum cukup bukti”, atau “tidak didukung oleh bukti yang diperiksa”.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kelayakan klaim dalam evaluasi ini berarti tingkat dukungan yang diberikan alasan dan bukti yang tersedia, bukan kepastian bahwa klaim benar. Bentuk catatan ringkasnya ialah $K$ (klaim), $E$ (bukti), $B$ (batas), dan $J$ (putusan sementara); kesimpulan $J$ harus mengikuti cakupan $E$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan format empat kalimat: “Klaim yang dinilai adalah …”; “Bukti yang tersedia ialah …”; “Batas atau informasi yang belum diketahui ialah …”; “Karena itu, klaim saat ini …”. Periksa kembali apakah putusan menyatakan lebih dari yang ditunjukkan bukti, dan cantumkan kebutuhan verifikasi lanjutan bila relevan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh nyata: slogan Red Bull “Gives You Wings” dapat dinilai sebagai ungkapan promosi, bukan klaim literal yang terukur tentang pertumbuhan sayap. Klaim yang dinilai perlu ditafsirkan dari konteks iklan; slogan saja tidak menyajikan data uji untuk klaim empiris mengenai manfaat tertentu. Putusan ringkas yang wajar ialah bahwa slogan tersebut tidak cukup untuk menyimpulkan efektivitas produk, bukan bahwa slogan itu membuktikan atau membantah efek tertentu. Latihan: tulis evaluasi empat kalimat untuk klaim hipotetis “produk ini 30% lebih cepat” ketika iklan tidak menyebut ukuran, penyebut, ataupun pembanding. Pastikan putusanmu menyebut informasi yang belum tersedia.</p>
+<h4>Batas Cakupan</h4><p>Format ini merupakan alat belajar untuk evaluasi awal dan bukan pengganti pemeriksaan sumber data, telaah ahli, atau penilaian hukum atas iklan.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah klasifikasi klaim, rekonstruksi asumsi, pemeriksaan bukti, dan tafsir persentase pada subbab A–D; materi lanjutan dapat mengembangkan evaluasi argumen dengan logika informal (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Jangan menyimpulkan “pasti palsu” hanya karena bukti belum disediakan; simpulan yang tepat dapat berupa “belum cukup bukti untuk menilai”.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Kesalahan umum analisis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui menilai orang bukan argumen; Mencampur validitas dan kebenaran; Lupa premis tersembunyi; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum analisis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menilai orang bukan argumen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai orang bukan argumen secara tepat dalam rangkaian kesalahan umum analisis. Pada akhir subbab, pembaca sanggup membedakan menilai orang bukan argumen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum analisis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai orang bukan argumen dalam kesalahan umum analisis</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai orang bukan argumen sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (menilai orang bukan argumen) diurai lebih dulu, sebab kekeliruan pada kesalahan umum analisis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai orang bukan argumen diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai orang bukan argumen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai orang bukan argumen dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada menilai orang bukan argumen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai orang bukan argumen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai orang bukan argumen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum analisis. Ruang subbab berikutnya ("Mencampur validitas dan kebenaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menilai orang bukan argumen meletakkan bekal bagi seluruh rangkaian kesalahan umum analisis. Ke depan, hasilnya diteruskan ke "Mencampur validitas dan kebenaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai orang bukan argumen sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mencampur validitas dan kebenaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur validitas dan kebenaran secara tepat dalam rangkaian kesalahan umum analisis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencampur validitas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur validitas dalam kesalahan umum analisis</li>
-    <li>Pokok kebenaran pada subbab ini</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur validitas dan kebenaran dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — mencampur validitas; kebenaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum analisis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur validitas dan kebenaran bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencampur validitas dan kebenaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum analisis diambil kasus yang memuat mencampur validitas, lalu mencampur validitas dan kebenaran dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur validitas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur validitas dan kebenaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum analisis. Ruang subbab sebelumnya ("Menilai orang bukan argumen") dan subbab berikutnya ("Lupa premis tersembunyi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai orang bukan argumen" sebagai bekal masuk; tanpa bekal itu, mencampur validitas dan kebenaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa premis tersembunyi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan umum analisis dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Lupa premis tersembunyi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa premis tersembunyi secara tepat dalam rangkaian kesalahan umum analisis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa premis tersembunyi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa premis tersembunyi dalam kesalahan umum analisis</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa premis tersembunyi, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Pembaca dikenalkan pada kosakata pokoknya — lupa premis tersembunyi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum analisis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa premis tersembunyi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa premis tersembunyi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum analisis yang memuat lupa premis tersembunyi: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada lupa premis tersembunyi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa premis tersembunyi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa premis tersembunyi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum analisis. Ruang subbab sebelumnya ("Mencampur validitas dan kebenaran") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur validitas dan kebenaran" sebagai bekal masuk; tanpa bekal itu, lupa premis tersembunyi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum analisis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum analisis</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum analisis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum analisis diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum analisis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa premis tersembunyi") dan subbab berikutnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa premis tersembunyi" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilah premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan umum analisis dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilah premis secara tepat dalam rangkaian kesalahan umum analisis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memilah premis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilah premis dalam kesalahan umum analisis</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memilah premis sebagaimana dirumuskan pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Unsur istilah yang menyusunnya (latihan memilah premis) diurai lebih dulu, sebab kekeliruan pada kesalahan umum analisis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memilah premis diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memilah premis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memilah premis dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada latihan memilah premis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memilah premis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memilah premis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum analisis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan memilah premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memilah premis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian kesalahan umum analisis. Pada akhir subbab, pembaca sanggup membedakan menilai validitas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum analisis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam kesalahan umum analisis</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai validitas, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menilai validitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum analisis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai validitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai validitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum analisis yang memuat menilai validitas: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada menilai validitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai validitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai validitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum analisis. Ruang subbab sebelumnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilah premis" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum analisis untuk dipakai pada bab berikutnya, "Latihan memilah premis". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h2>Bab 13: Kesalahan umum dalam analisis argumen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan yang muncul saat memisahkan penilaian terhadap orang dari penilaian terhadap argumen, membedakan validitas dari kebenaran premis, serta menafsirkan dan melengkapi argumen. Fokusnya ialah diagnosis dan koreksi; pembahasan teori formal yang lebih luas tetap merujuk pada sumber utama, termasuk <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Menilai pribadi pembicara alih-alih isi dan struktur argumen</h3></summary>
+<p><strong>Brief:</strong> Penilaian argumen harus bertumpu pada klaim, premis, dan hubungan inferensial yang diajukan, bukan pada kesan terhadap orang yang menyampaikannya. Riwayat, reputasi, atau kepentingan pembicara dapat relevan untuk menilai kesaksian tertentu, tetapi tidak dengan sendirinya membuktikan atau membantah kesimpulan.</p>
+<h4>Tujuan</h4><p>Setelah mempelajari subbab ini, pembaca dapat mengidentifikasi unsur ad hominem dalam tiga contoh dan menulis ulang satu evaluasi dengan berfokus pada isi argumen.</p>
+<h4>Poin bahasan</h4><ul><li>Pisahkan pertanyaan “siapa yang berbicara?” dari “apa alasan yang mendukung kesimpulan?”.</li><li>Serangan terhadap watak, kelompok, atau motif tidak menjadi sanggahan terhadap premis tanpa hubungan relevan yang dijelaskan.</li><li>Kredibilitas sumber dapat diperiksa secara terbatas bila argumen bergantung pada laporan atau kesaksian sumber tersebut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ad hominem terjadi ketika seseorang menolak argumen dengan menyerang pribadi pengajunya, tanpa menunjukkan bahwa serangan itu melemahkan premis atau inferensinya. Bentuk sederhana argumen tetap dinilai melalui premis $P_1,\ldots,P_n$ dan kesimpulan $C$, bukan melalui identitas pembicaranya semata (Hansen, 2020; Groarke, 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan kesimpulan dan setiap premis secara netral, lalu uji apakah tiap premis mendukung kesimpulan. Setelah itu, periksa apakah informasi tentang pembicara mengubah kekuatan suatu premis kesaksian; jika tidak, jangan menggunakannya sebagai sanggahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Argumen: “Perpustakaan sekolah sebaiknya menambah jam layanan karena catatan peminjaman menunjukkan banyak siswa datang setelah jam pulang.” Tanggapan “Usul itu tidak layak karena disampaikan siswa yang sering terlambat” menyerang pribadi, bukan membantah data peminjaman atau hubungan data itu dengan usul. Latihan: tandai kesimpulan, premis, dan serangan pribadi dalam tanggapan tersebut, lalu tulis satu sanggahan yang menilai relevansi data.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyatakan bahwa kredibilitas selalu tidak relevan; penilaian kesaksian dan sumber secara mendalam dibahas dalam kajian penalaran informal.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan membedakan premis dan kesimpulan; keterampilan ini menyiapkan pembaca untuk menilai dukungan inferensial pada subbab B (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap setiap informasi tentang pembicara otomatis merupakan bukti yang membatalkan kesimpulan.</p>
+</details>
+<details>
+<summary><h3>B. Mencampuradukkan validitas deduktif dengan kebenaran faktual premis</h3></summary>
+<p><strong>Brief:</strong> Validitas deduktif menerangkan hubungan antara premis dan kesimpulan, sedangkan kebenaran faktual menerangkan apakah suatu pernyataan sesuai dengan kenyataan. Argumen dapat valid meskipun satu atau lebih premisnya salah; sebaliknya, kesimpulan yang kebetulan benar tidak menjadikan inferensinya valid.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan sedikitnya empat argumen sebagai valid atau tidak valid, serta menilai kebenaran premisnya secara terpisah.</p>
+<h4>Poin bahasan</h4><ul><li>Argumen valid jika tidak ada keadaan yang membuat semua premis benar dan kesimpulan salah.</li><li>Argumen deduktif yang valid dengan semua premis benar disebut kukuh; validitas saja belum menjamin kekukuhan.</li><li>Evaluasi faktual memerlukan pemeriksaan bukti yang sesuai, bukan hanya analisis bentuk logis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Secara semantik, $P_1,\ldots,P_n \models C$ berarti tidak ada penafsiran yang membuat semua premis benar sementara $C$ salah. Notasi itu tidak menyatakan bahwa premis-premis tersebut memang benar dalam dunia nyata (Magnus dkk., 2023; Howard-Snyder dkk., 2009).</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah pertama, formalkan bentuk inferensi dan cari kemungkinan semua premis benar tetapi kesimpulan salah. Langkah kedua, jika bentuknya valid, periksa kebenaran faktual tiap premis berdasarkan bukti; nilai kekukuhan hanya jika validitas dan kebenaran semua premis terpenuhi.</p>
+<h4>Contoh &amp; latihan</h4><p>“Semua ikan adalah mamalia. Semua mamalia bernapas. Jadi, semua ikan bernapas.” Bentuknya valid: jika kedua premis benar, kesimpulan harus benar; tetapi premis pertama salah secara faktual, sehingga argumen ini tidak kukuh. Latihan: klasifikasikan bentuk “Semua A adalah B; semua B adalah C; jadi semua A adalah C” dan pisahkan penilaian validitas dari pemeriksaan fakta untuk contoh A, B, dan C yang Anda pilih.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada validitas deduktif dan tidak mengukur kekuatan argumen induktif atau probabilistik.</p>
+<h4>Keterkaitan</h4><p>Pemahaman tentang bentuk argumen dari Magnus dkk. (2023) menjadi prasyarat; pembedaan ini juga diperlukan saat menilai premis tersembunyi pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Menyebut argumen valid hanya karena kesimpulannya benar, atau menyebut argumen tidak valid hanya karena salah satu premisnya keliru.</p>
+</details>
+<details>
+<summary><h3>C. Melupakan premis tersembunyi ketika menilai kelengkapan argumen</h3></summary>
+<p><strong>Brief:</strong> Sebagian argumen tidak menyatakan setiap premis secara eksplisit. Premis tersembunyi dapat menjelaskan langkah dari alasan yang disebutkan menuju kesimpulan, tetapi penambahannya harus masuk akal dan tidak boleh mengubah argumen menjadi klaim yang lebih kuat daripada yang dimaksudkan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengusulkan satu premis penghubung yang relevan untuk argumen tidak lengkap dan menguji apakah premis itu membuat inferensinya lebih kuat.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan premis yang dinyatakan dari asumsi yang diperlukan agar kesimpulan mengikuti.</li><li>Gunakan konteks dan tujuan pembicara untuk membatasi pilihan premis tersembunyi.</li><li>Uji premis tambahan dengan menanyakan apakah premis itu dapat diterima dan apakah kesimpulan masih melampaui dukungan yang tersedia.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Premis tersembunyi ialah asumsi yang tidak dinyatakan, tetapi diperlukan atau dianggap bersama dalam penalaran. Jika alasan eksplisitnya $P$ dan kesimpulannya $C$, analis dapat menguji apakah tambahan $H$ membuat $P,H \models C$ tanpa menganggap $H$ benar begitu saja (Groarke, 2020; Howard-Snyder dkk., 2009).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun ulang argumen menjadi premis eksplisit dan kesimpulan, lalu tanyakan apa yang harus benar agar perpindahan itu masuk akal. Nyatakan kandidat $H$ secara terbuka, uji relevansi dan keterterimaannya, kemudian catat apakah argumen lengkap, masih lemah, atau tetap tidak mendukung kesimpulan.</p>
+<h4>Contoh &amp; latihan</h4><p>“Nadia berhak menggunakan ruang belajar karena ia terdaftar sebagai siswa.” Premis penghubung yang mungkin ialah “Semua siswa terdaftar berhak menggunakan ruang belajar”, tetapi kebenaran aturan itu perlu diperiksa pada kebijakan sekolah. Latihan: tulis satu premis tersembunyi untuk argumen “Jalan ini licin; pengendara harus mengurangi kecepatan”, lalu jelaskan bukti yang diperlukan untuk menerima premis tersebut.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membenarkan pengisian asumsi sesuka hati; rekonstruksi argumentasi yang kompleks memerlukan konteks dan prinsip interpretasi yang lebih luas.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pemisahan premis dan kesimpulan pada subbab A–B; pembahasan argumen informal oleh Groarke (2020) memberi konteks untuk rekonstruksi yang cermat.</p>
+<h4>Kesalahan umum</h4><p>Menyisipkan premis yang kontroversial tanpa menandainya, lalu menyajikan kesimpulan seolah-olah telah terbukti.</p>
+</details>
+<details>
+<summary><h3>D. Mengubah makna kata di tengah argumen (ekivokasi istilah)</h3></summary>
+<p><strong>Brief:</strong> Ekivokasi terjadi ketika satu istilah digunakan dengan makna berbeda dalam bagian-bagian argumen, tetapi diperlakukan seolah-olah maknanya tetap. Pergeseran itu dapat membuat inferensi tampak meyakinkan walaupun kata yang sama tidak lagi menghubungkan premis dengan kesimpulan secara sah.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menemukan istilah yang berubah makna dalam dua argumen dan menyusun ulang salah satunya dengan membedakan makna istilah tersebut.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa kata kunci yang muncul berulang, khususnya istilah abstrak, ambigu, atau memiliki makna sehari-hari dan teknis.</li><li>Bedakan polisemi yang wajar dari pergeseran makna yang memengaruhi inferensi.</li><li>Jelaskan makna yang digunakan pada setiap kemunculan, lalu uji apakah premis masih mendukung kesimpulan setelah istilah diperjelas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ekivokasi adalah kekeliruan informal yang memanfaatkan perubahan makna suatu istilah dalam penalaran. Untuk analisis, tulis istilah sebagai $t_1$ dan $t_2$ bila dua kemunculannya memiliki makna berbeda; bila inferensi bergantung pada penyamaan keduanya, dukungan argumen perlu ditinjau (Hansen, 2020; Groarke, 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>Lingkari istilah kunci, rumuskan parafrasa maknanya pada setiap premis dan kesimpulan, lalu ganti kemunculannya dengan parafrasa tersebut. Jika pergantian itu membuat hubungan premis-kesimpulan terputus, tandai ekivokasi dan rumuskan kembali argumen dengan istilah yang konsisten.</p>
+<h4>Contoh &amp; latihan</h4><p>“Bank berada di tepi sungai. Bank adalah lembaga keuangan. Jadi, lembaga keuangan berada di tepi sungai.” Kata “bank” pada premis pertama berarti tepi sungai, sedangkan pada premis kedua berarti lembaga keuangan; kesimpulan tidak mengikuti. Latihan: identifikasi dua makna “ringan” dalam argumen buatan Anda sendiri, lalu tulis ulang argumen itu agar maknanya konsisten.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini berfokus pada pergeseran makna yang mengubah inferensi, bukan seluruh persoalan ambiguitas atau definisi dalam bahasa.</p>
+<h4>Keterkaitan</h4><p>Analisis bentuk pada Magnus dkk. (2023) membantu memeriksa apakah istilah yang sama benar-benar menempati peran yang sama; diagnosis kekeliruan informal dibahas oleh Hansen (2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap pengulangan kata yang sama menjamin bahwa maknanya juga sama di seluruh argumen.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mendiagnosis dan memperbaiki empat evaluasi argumen yang keliru</h3></summary>
+<p><strong>Brief:</strong> Latihan ini menggabungkan empat jenis kekeliruan dalam evaluasi: serangan kepada pembicara, pencampuran validitas dengan kebenaran premis, pengabaian premis tersembunyi, dan ekivokasi. Jawaban yang baik tidak hanya memberi label, tetapi juga menunjukkan letak kesalahan dan cara memperbaikinya.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengoreksi keempat evaluasi di bawah dengan menyebut jenis kekeliruan, alasan diagnosis, dan satu langkah perbaikan untuk masing-masing.</p>
+<h4>Poin bahasan</h4><ul><li>Evaluasi 1: “Usul pembatasan kendaraan tidak perlu diperiksa; pengusulnya pernah terlambat membayar pajak.”</li><li>Evaluasi 2: “Semua burung dapat terbang; penguin adalah burung; jadi penguin dapat terbang. Kesimpulannya salah, maka bentuk argumennya tidak valid.”</li><li>Evaluasi 3: “Raka mendapat nilai tinggi karena belajar setiap hari; jadi belajar setiap hari pasti cukup untuk memperoleh nilai tinggi.”</li><li>Evaluasi 4: “Semua benda yang ringan mudah diangkat; gagasan itu ringan; jadi gagasan itu mudah diangkat.”</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Diagnosis yang diminta membedakan cacat relevansi, cacat validitas, asumsi yang belum diperiksa, dan pergeseran makna. Keempat kategori tersebut tidak saling menggantikan: argumen yang memiliki premis salah tidak otomatis tidak valid, dan argumen yang menyembunyikan asumsi belum tentu memuat ekivokasi (Hansen, 2020; Magnus dkk., 2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap evaluasi, tulis: (1) apa yang dinilai, (2) alasan penilaian itu keliru, (3) data atau premis yang masih dibutuhkan, dan (4) versi evaluasi yang lebih tepat. Pada nomor 2, bentuk inferensinya tidak valid karena premis “Semua burung dapat terbang” bersama “Penguin adalah burung” tidak menetapkan bahwa penguin dapat terbang secara faktual? Periksa dengan cermat: dalam bentuk kategoris yang dinyatakan, kesimpulan itu justru mengikuti premis; masalahnya ialah premis pertama salah secara faktual.</p>
+<h4>Contoh &amp; latihan</h4><p>Kunci diagnosis ringkas: evaluasi 1 menyerang pengusul, bukan alasan kebijakannya; evaluasi 2 mencampuradukkan premis faktual yang salah dengan validitas bentuk yang valid; evaluasi 3 memperluas satu kasus menjadi klaim “pasti cukup” tanpa dukungan memadai; evaluasi 4 menggeser makna “ringan”. Latihan terukur: tulis ulang keempat evaluasi, masing-masing dalam 2–3 kalimat, dan pastikan setiap koreksi menyebut bukti atau pemeriksaan lanjutan yang diperlukan.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini menguji empat pola yang dipelajari dalam bab, bukan menyediakan katalog lengkap semua kekeliruan penalaran.</p>
+<h4>Keterkaitan</h4><p>Gunakan prosedur subbab A–D sebagai prasyarat; klasifikasi kekeliruan informal dapat diperluas melalui Hansen (2020) dan Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Memberi nama kekeliruan tanpa menunjukkan bagian argumen yang bermasalah atau tanpa menawarkan perbaikan yang dapat diuji.</p>
+</details>
+<details>
+<summary><h3>F. Daftar periksa koreksi cepat sebelum menerbitkan penilaian argumen</h3></summary>
+<p><strong>Brief:</strong> Daftar periksa ini membantu penulis meninjau penilaiannya sebelum dipublikasikan. Pemeriksaan berurutan menjaga agar simpulan evaluasi tidak melampaui bukti, dan agar pembaca dapat membedakan kritik terhadap argumen dari penilaian terhadap orangnya.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menggunakan enam pemeriksaan berikut untuk merevisi satu penilaian argumen dan mencatat alasan bagi setiap revisi.</p>
+<h4>Poin bahasan</h4><ul><li>Apakah kesimpulan dan premis telah dipisahkan serta diparafrasakan secara adil?</li><li>Apakah kritik membahas relevansi, kebenaran premis, atau hubungan inferensial, bukan sekadar identitas pembicara?</li><li>Apakah validitas deduktif telah dinilai terpisah dari kebenaran faktual premis?</li><li>Apakah ada premis tersembunyi yang perlu dinyatakan dan diperiksa?</li><li>Apakah istilah kunci mempertahankan makna yang sama di seluruh penalaran?</li><li>Apakah tingkat kepastian dalam penilaian sesuai dengan bukti yang tersedia?</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penilaian argumen yang terkoreksi menyatakan objek evaluasi, alasan, dan batas kesimpulan secara jelas. Untuk argumen deduktif, catat terpisah validitas $P_1,\ldots,P_n \models C$ dan status faktual setiap $P_i$; jangan menyamakan kedua catatan itu (Magnus dkk., 2023; Howard-Snyder dkk., 2009).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa daftar dari atas ke bawah: rekonstruksi argumen, uji relevansi kritik, uji bentuk inferensi, verifikasi premis, nyatakan asumsi tersembunyi, dan telusuri makna istilah. Tutup dengan satu kalimat evaluasi yang menyebut apa yang dapat disimpulkan serta apa yang masih memerlukan bukti.</p>
+<h4>Contoh &amp; latihan</h4><p>Penilaian awal: “Klaim bahwa taman perlu diperluas pasti salah karena disampaikan pemilik usaha yang berkepentingan.” Koreksi cepat: kepentingan pembicara perlu diungkapkan, tetapi tidak membuktikan klaim salah; periksa data penggunaan taman, alasan kebijakan, dan kemungkinan dampak kepentingan terhadap sumber data. Latihan: terapkan keenam pemeriksaan pada satu argumen dari artikel berita dan buat catatan satu baris untuk setiap pemeriksaan.</p>
+<h4>Batas Cakupan</h4><p>Daftar ini merupakan alat penyuntingan awal, bukan pengganti pemeriksaan fakta, analisis formal, atau penilaian keahlian bidang terkait.</p>
+<h4>Keterkaitan</h4><p>Daftar ini merangkum prasyarat subbab A–E dan dapat digunakan saat menerapkan prinsip analisis informal Groarke (2020) serta pembedaan logis Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap daftar periksa telah membuktikan kebenaran kesimpulan, padahal fungsinya ialah menemukan bagian evaluasi yang perlu diperiksa lebih lanjut.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan memilah premis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui soal paragraf pendek; Soal paragraf panjang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan memilah premis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal paragraf pendek</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal paragraf pendek secara tepat dalam rangkaian latihan memilah premis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal paragraf pendek dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal paragraf pendek dalam latihan memilah premis</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal paragraf pendek, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — soal paragraf pendek — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memilah premis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal paragraf pendek.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal paragraf pendek, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilah premis yang memuat soal paragraf pendek: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada soal paragraf pendek baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal paragraf pendek diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal paragraf pendek, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memilah premis. Ruang subbab berikutnya ("Soal paragraf panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal paragraf pendek meletakkan bekal bagi seluruh rangkaian latihan memilah premis. Ke depan, hasilnya diteruskan ke "Soal paragraf panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal paragraf panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal paragraf panjang secara tepat dalam rangkaian latihan memilah premis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal paragraf panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal paragraf panjang dalam latihan memilah premis</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal paragraf panjang, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (soal paragraf panjang) diurai lebih dulu, sebab kekeliruan pada latihan memilah premis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal paragraf panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal paragraf panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilah premis yang memuat soal paragraf panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada soal paragraf panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal paragraf panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal paragraf panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memilah premis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal paragraf pendek") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal paragraf pendek" sebagai bekal masuk; tanpa bekal itu, soal paragraf panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan memilah premis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan memilah premis</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan memilah premis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memilah premis. Ruang subbab sebelumnya ("Soal paragraf panjang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal paragraf panjang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan memilah premis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan memilah premis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan memilah premis</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan memilah premis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memilah premis. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian latihan memilah premis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai validitas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam latihan memilah premis</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai validitas sebagaimana dirumuskan pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Unsur istilah yang menyusunnya (menilai validitas) diurai lebih dulu, sebab kekeliruan pada latihan memilah premis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai validitas diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai validitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai validitas dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada menilai validitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai validitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai validitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memilah premis. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan memilah premis untuk dipakai pada bab berikutnya, "Latihan menilai validitas". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai validitas sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 14: Latihan terstruktur memilah premis dan kesimpulan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih identifikasi premis dan kesimpulan dalam teks, lalu menyusunnya menjadi argumen standar; penilaian validitas dan kebenaran premis hanya dibahas sejauh diperlukan untuk membaca struktur argumen. Landasan rujukan meliputi <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>, Groarke (2020), Hansen (2020), dan Howard-Snyder dkk. (2009).</p>
+<details>
+<summary><h3>A. Latihan dari paragraf pendek bertanda kata jelas</h3></summary>
+<p><strong>Brief:</strong> Kata seperti “karena”, “sebab”, “maka”, dan “oleh karena itu” dapat memberi petunjuk tentang fungsi kalimat. Petunjuk itu membantu, tetapi bukan pengganti pemeriksaan hubungan alasan dan klaim yang didukungnya.</p>
+<h4>Tujuan</h4><p>Peserta dapat menandai premis dan kesimpulan pada sedikitnya empat dari lima paragraf pendek dengan alasan klasifikasi yang sesuai.</p>
+<h4>Poin bahasan</h4><ul><li>Premis menyatakan alasan yang diajukan untuk mendukung suatu klaim.</li><li>Kesimpulan adalah klaim yang didukung oleh satu atau lebih premis dalam argumen.</li><li>Penanda kesimpulan antara lain “jadi”, “maka”, dan “oleh karena itu”; penanda premis antara lain “karena” dan “sebab”.</li><li>Kata penanda bersifat petunjuk kontekstual: sebuah kalimat tetap harus diuji berdasarkan peran dan hubungannya, bukan kata pemicunya semata.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Premis ditulis sebagai $P_1, P_2, \ldots, P_n$, sedangkan kesimpulan ditulis sebagai $K$. Bentuk argumen ringkasnya ialah $P_1, P_2, \ldots, P_n \therefore K$; tanda $\therefore$ dibaca “oleh karena itu”.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca seluruh paragraf, lingkari penanda yang muncul, lalu tanyakan klaim mana yang sedang diberi alasan. Tandai kalimat yang berfungsi sebagai alasan sebagai premis dan klaim yang ditopang sebagai kesimpulan; bila ada beberapa alasan, beri nomor terpisah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Jadwal menunjukkan perpustakaan tutup pukul 17.00. Karena sekarang pukul 16.30, kita masih dapat mengembalikan buku hari ini.” Premis: perpustakaan tutup pukul 17.00; sekarang pukul 16.30. Kesimpulan: kita masih dapat mengembalikan buku hari ini, dengan asumsi layanan pengembalian tersedia hingga perpustakaan tutup. Latihan: dalam kalimat “Jalan itu basah karena hujan turun sejak pagi”, tandai klaim yang berfungsi sebagai kesimpulan dan klaim yang berfungsi sebagai premis. Kunci: kesimpulan “jalan itu basah”; premis “hujan turun sejak pagi”.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini hanya mengidentifikasi peran kalimat dan tidak membuktikan bahwa premisnya benar atau bahwa argumennya valid.</p>
+<h4>Keterkaitan</h4><p>Latihan mengandaikan pemahaman tentang kalimat deklaratif dan mempersiapkan pembacaan argumen yang penandanya tidak eksplisit, sebagaimana dibahas dalam Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah menganggap kata “karena” selalu menandai premis argumen, padahal kata itu juga dapat sekadar menghubungkan sebab dan akibat dalam penjelasan.</p>
+</details>
+<details>
+<summary><h3>B. Latihan dari paragraf panjang tanpa penanda kata eksplisit</h3></summary>
+<p><strong>Brief:</strong> Dalam paragraf panjang, urutan kalimat tidak selalu sama dengan urutan premis lalu kesimpulan. Pembaca perlu menemukan klaim utama, menguji dukungan yang diberikan kalimat lain, serta membedakan informasi latar dari alasan argumen.</p>
+<h4>Tujuan</h4><p>Peserta dapat menyusun satu paragraf tanpa penanda eksplisit menjadi daftar premis dan satu kesimpulan, sambil menjelaskan dasar pemilihannya.</p>
+<h4>Poin bahasan</h4><ul><li>Kesimpulan dapat muncul pada awal atau tengah paragraf, bukan hanya pada kalimat terakhir.</li><li>Informasi deskriptif dapat menjadi premis jika digunakan sebagai dukungan, tetapi tidak otomatis menjadi premis hanya karena tercantum.</li><li>Kalimat yang mengulang kesimpulan tidak selalu merupakan alasan tambahan.</li><li>Parafrasa dapat membantu memperjelas klaim, tetapi tidak boleh mengubah isi atau menambahkan dukungan yang tidak tersedia.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen ialah rangkaian klaim yang menempatkan satu atau lebih klaim sebagai dukungan bagi klaim lain. Informasi latar adalah isi yang membantu memahami konteks, tetapi tidak berfungsi sebagai alasan bagi kesimpulan dalam pembacaan yang sedang diuji.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi kandidat klaim utama, lalu ajukan pertanyaan “kalimat mana yang diminta pembaca terima berdasarkan alasan lain?” Uji tiap kalimat tersisa: apakah kalimat itu mendukung kandidat tersebut, mendukung premis lain, hanya memberi konteks, atau tidak relevan; setelah itu tulis bentuk bernomor tanpa mengubah makna.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Ruang rapat kecil itu telah dipesan untuk pukul 10.00. Pada jam tersebut, dua tim dari luar kantor dijadwalkan bertemu. Ruangan yang tersedia hanya cukup untuk satu tim. Pertemuan pukul 10.00 sebaiknya dipindahkan ke ruang yang lebih besar.” Pembacaan yang wajar: P1: dua tim dari luar kantor dijadwalkan bertemu pukul 10.00; P2: ruangan yang tersedia hanya cukup untuk satu tim; K: pertemuan pukul 10.00 sebaiknya dipindahkan ke ruang yang lebih besar. Kalimat pertama memberi konteks pemesanan, tetapi tanpa hubungan dukungan yang jelas bukan alasan utama bagi kesimpulan. Latihan: analisis paragraf “Kantin menyediakan pilihan tanpa daging. Beberapa peserta kegiatan tidak mengonsumsi daging. Menu kegiatan sebaiknya mencantumkan pilihan tanpa daging.” Tuliskan P1, P2, dan K serta jelaskan apakah kalimat pertama mendukung kesimpulan.</p>
+<h4>Batas Cakupan</h4><p>Penentuan peran dapat bergantung pada konteks; bab ini tidak membahas rekonstruksi argumen yang sangat ambigu atau penilaian kekuatan induktif secara mendalam.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah pengenalan penanda pada subbab A; latihan ini memperluas keterampilan menuju analisis argumen informal sebagaimana dijelaskan Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menetapkan kalimat terakhir sebagai kesimpulan secara otomatis tanpa memeriksa apakah klaim itu benar-benar didukung oleh kalimat lain.</p>
+</details>
+<details>
+<summary><h3>C. Latihan dari campuran teks deskripsi, penjelasan, dan argumen</h3></summary>
+<p><strong>Brief:</strong> Teks dapat memuat gambaran keadaan, uraian sebab-akibat, dan alasan untuk menerima suatu klaim sekaligus. Memilah fungsi bagian-bagian itu mencegah pembaca menganggap setiap kalimat sebagai premis atau setiap hubungan sebab-akibat sebagai argumen.</p>
+<h4>Tujuan</h4><p>Peserta dapat mengelompokkan sedikitnya empat kalimat dalam sebuah teks campuran sebagai deskripsi, penjelasan, atau premis/kesimpulan, dengan memberi alasan singkat.</p>
+<h4>Poin bahasan</h4><ul><li>Deskripsi menyatakan keadaan atau ciri sesuatu tanpa dengan sendirinya menawarkan dukungan bagi klaim lain.</li><li>Penjelasan menjawab pertanyaan mengapa atau bagaimana suatu keadaan terjadi; penjelasan dapat memuat klaim sebab-akibat.</li><li>Argumen menawarkan alasan agar suatu klaim diterima, sehingga fungsinya berbeda dari penjelasan atas fakta yang sudah diterima.</li><li>Satu kalimat dapat berperan berbeda dalam konteks berbeda; klasifikasi harus mengacu pada tujuan wacana yang sedang dianalisis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Premis dan kesimpulan adalah peran dalam argumen, sedangkan deskripsi dan penjelasan merupakan fungsi wacana yang dapat hadir di dalam atau di luar argumen. Karena itu, klasifikasi kalimat tidak cukup dilakukan dengan mencari kata “sebab” atau “karena” saja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai setiap kalimat dengan D untuk deskripsi, E untuk penjelasan, atau A untuk bagian argumen, lalu tentukan P atau K bagi kalimat yang berperan dalam A. Tanyakan apakah bagian tersebut berupaya membuat pembaca menerima klaim, atau sekadar menggambarkan dan menerangkan keadaan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Taman kota memiliki tiga jalur pejalan kaki. Setelah hujan, genangan terlihat di jalur utara karena saluran di dekatnya tersumbat daun. Saluran itu perlu dibersihkan secara berkala. Genangan berulang mengganggu akses pejalan kaki, sehingga pemerintah kota sebaiknya menjadwalkan pemeriksaan saluran.” Kalimat pertama adalah deskripsi; kalimat kedua memberi penjelasan tentang genangan; “genangan berulang mengganggu akses pejalan kaki” menjadi premis; “pemerintah kota sebaiknya menjadwalkan pemeriksaan saluran” menjadi kesimpulan. Latihan: klasifikasikan kalimat dalam teks “Papan informasi berada di dekat pintu. Tulisan sulit dibaca karena lampu di atasnya tidak menyala. Pengunjung perlu memperoleh informasi dengan jelas. Pengelola sebaiknya memperbaiki lampu tersebut.” Tentukan kalimat yang deskriptif, yang menjelaskan, dan pasangan premis-kesimpulan yang paling wajar.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini tidak menguji kebenaran faktual klaim tentang taman atau menilai apakah semua alasan cukup kuat untuk menerima kesimpulan.</p>
+<h4>Keterkaitan</h4><p>Latihan memakai pembedaan dasar antara alasan dan klaim, lalu menghubungkannya dengan analisis informal serta kehati-hatian terhadap penafsiran sesat yang dibahas Hansen (2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menyebut uraian “genangan terjadi karena saluran tersumbat” sebagai argumen hanya karena kalimat itu memuat sebab dan akibat.</p>
+</details>
+<details>
+<summary><h3>D. Pembahasan langkah standardisasi ke bentuk bernomor (P1, P2 ∴ K)</h3></summary>
+<p><strong>Brief:</strong> Standardisasi menyajikan struktur alasan dengan jelas tanpa mengubah maksud argumen. Bentuk bernomor memudahkan pemeriksaan apakah suatu kalimat mendukung kesimpulan langsung, mendukung premis lain, atau hanya berfungsi sebagai konteks.</p>
+<h4>Tujuan</h4><p>Peserta dapat menstandarkan sebuah argumen pendek menjadi satu atau lebih premis bernomor dan satu kesimpulan, serta mempertahankan makna kalimat asal.</p>
+<h4>Poin bahasan</h4><ul><li>P1, P2, dan seterusnya menandai premis; K menandai kesimpulan yang sedang dibahas.</li><li>Urutan nomor mengikuti urutan penyajian yang jelas, bukan urutan pentingnya premis.</li><li>Kalimat majemuk dapat dipisahkan jika setiap bagian menyatakan klaim yang relevan dan pemisahan tidak mengubah hubungan logisnya.</li><li>Premis tersirat hanya boleh ditambahkan jika benar-benar diperlukan untuk merekonstruksi maksud yang wajar; penambahannya perlu ditandai dan dijelaskan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Bentuk standar dasar ditulis $P_1, P_2 \therefore K$. Tanda tersebut menyatakan bahwa premis diajukan untuk mendukung kesimpulan, bukan bahwa kesimpulan sudah terbukti benar atau argumennya pasti valid.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pertama, tulis kembali klaim utama sebagai K dalam bentuk deklaratif. Kedua, pilih hanya alasan yang benar-benar mendukungnya dan tulis sebagai P1, P2, dan seterusnya; ketiga, pertahankan kualifikasi penting, lalu baca ulang bentuk standar untuk memastikan dukungan tidak terbalik atau berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Ruang arsip menyimpan dokumen yang sering dipakai. Rak dekat pintu paling mudah dijangkau. Karena itu, dokumen yang sering dipakai sebaiknya ditempatkan di rak dekat pintu.” Standardisasi: P1: ruang arsip menyimpan dokumen yang sering dipakai; P2: rak dekat pintu paling mudah dijangkau; K: dokumen yang sering dipakai sebaiknya ditempatkan di rak dekat pintu. P1 memberi konteks tentang dokumen, sedangkan P2 mendukung rekomendasi; P1 sendiri tidak cukup untuk menghasilkan K. Latihan: standarkan “Bus pertama berangkat pukul 07.00 dan rapat dimulai pukul 08.00. Perjalanan dari halte ke gedung rapat memerlukan sekitar 20 menit. Jika peserta ingin tiba sebelum rapat dimulai, mereka sebaiknya mengambil bus pertama.” Pastikan kesimpulan dan dua alasan dicatat dengan tepat.</p>
+<h4>Batas Cakupan</h4><p>Standardisasi ini tidak mencakup diagram argumen kompleks dengan banyak kesimpulan antara atau premis yang saling mendukung secara bertingkat.</p>
+<h4>Keterkaitan</h4><p>Keterampilan identifikasi dari subbab A–C menjadi prasyarat; pengenalan bentuk argumen dan validitas formal dapat dilanjutkan dengan Magnus dkk. (2023) atau Howard-Snyder dkk. (2009).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah mengubah “sebagian” menjadi “semua” atau menghapus syarat waktu saat memparafrasakan premis ke bentuk standar.</p>
+</details>
+<details>
+<summary><h3>E. Evaluasi mandiri ketepatan pembedaan premis vs kesimpulan</h3></summary>
+<p><strong>Brief:</strong> Evaluasi mandiri memeriksa ketepatan identifikasi, alasan klasifikasi, dan kesetiaan standardisasi terhadap teks. Nilai diri sebaiknya didasarkan pada bukti dalam argumen, bukan pada persetujuan terhadap kesimpulan.</p>
+<h4>Tujuan</h4><p>Peserta dapat mengevaluasi analisisnya dengan rubrik empat kriteria dan memperoleh sedikitnya tujuh dari delapan poin pada dua teks latihan.</p>
+<h4>Poin bahasan</h4><ul><li>Ketepatan menentukan klaim yang sedang didukung.</li><li>Ketepatan memilih kalimat yang benar-benar berfungsi sebagai alasan.</li><li>Kemampuan membedakan argumen dari deskripsi atau penjelasan.</li><li>Kesetiaan bentuk P1, P2 ∴ K terhadap isi, cakupan, dan kualifikasi teks asal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Skor adalah alat pemeriksaan proses, bukan ukuran langsung atas kebenaran atau validitas. Gunakan empat kriteria bernilai 0–2: 0 untuk tidak tepat, 1 untuk sebagian tepat dengan kekurangan yang teridentifikasi, dan 2 untuk tepat serta didukung alasan yang jelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Analisis teks secara mandiri, beri skor pada tiap kriteria, lalu cocokkan jawaban dengan kunci dan catat penyebab setiap selisih. Sebelum menetapkan jawaban akhir, tanyakan apakah kesimpulan benar-benar didukung premis dan apakah ada kalimat yang hanya memberi latar atau penjelasan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh latihan: “Formulir pendaftaran harus diterima sebelum Jumat. Formulir Rani baru dikirim pada Sabtu. Jadi, formulir Rani tidak memenuhi batas waktu penerimaan.” Kunci: P1: formulir harus diterima sebelum Jumat; P2: formulir Rani baru dikirim pada Sabtu; K: formulir Rani tidak memenuhi batas waktu penerimaan. Rubrik: 2 poin untuk K yang tepat; 2 poin untuk kedua premis; 2 poin untuk membedakan fakta tentang pengiriman dari kesimpulan tentang pemenuhan batas waktu; 2 poin untuk standardisasi yang setia dan bernomor. Latihan terukur: analisis “Lampu indikator menyala merah ketika mesin terlalu panas. Indikator mesin ini menyala merah. Mesin perlu diperiksa sebelum digunakan kembali.” Tentukan premis eksplisit, kesimpulan yang diajukan, dan satu hal yang belum dipastikan oleh teks; lalu beri skor berdasarkan empat kriteria di atas. Jawaban yang cermat mencatat bahwa teks mengajukan pemeriksaan sebagai kesimpulan, tetapi tidak menyatakan secara eksplisit bahwa mesin memang terlalu panas hanya berdasarkan indikator merah.</p>
+<h4>Batas Cakupan</h4><p>Rubrik menilai pembedaan peran dan mutu pencatatan, bukan seluruh aspek validitas, kekuatan bukti, atau kebenaran faktual.</p>
+<h4>Keterkaitan</h4><p>Evaluasi ini merangkum latihan A–D dan mengantar pembaca pada penilaian argumen yang lebih lanjut, termasuk pembahasan kekeliruan penalaran oleh Hansen (2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah memberi skor tinggi hanya karena kesimpulan terasa masuk akal, meskipun kalimat yang ditandai sebagai premis tidak mendukungnya.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan menilai validitas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui soal modus ponens; Soal bentuk keliru; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menilai validitas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal modus ponens</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal modus ponens secara tepat dalam rangkaian latihan menilai validitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal modus ponens tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal modus ponens dalam latihan menilai validitas</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal modus ponens dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — soal modus ponens — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menilai validitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal modus ponens bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal modus ponens dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menilai validitas diambil kasus yang memuat soal modus ponens, lalu soal modus ponens dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal modus ponens dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal modus ponens harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menilai validitas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal bentuk keliru") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal modus ponens meletakkan bekal bagi seluruh rangkaian latihan menilai validitas. Ke depan, hasilnya diteruskan ke "Soal bentuk keliru", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan menilai validitas dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal bentuk keliru</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bentuk keliru secara tepat dalam rangkaian latihan menilai validitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal bentuk keliru dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bentuk keliru dalam latihan menilai validitas</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal bentuk keliru, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — soal bentuk keliru — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menilai validitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal bentuk keliru.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal bentuk keliru, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menilai validitas yang memuat soal bentuk keliru: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada soal bentuk keliru baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal bentuk keliru diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal bentuk keliru, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menilai validitas. Ruang subbab sebelumnya ("Soal modus ponens") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal modus ponens" sebagai bekal masuk; tanpa bekal itu, soal bentuk keliru kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan menilai validitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan menilai validitas</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan menilai validitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menilai validitas yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menilai validitas. Ruang subbab sebelumnya ("Soal bentuk keliru") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bentuk keliru" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan menilai validitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan menilai validitas</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menilai validitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menilai validitas diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menilai validitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan menilai validitas dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat kesimpulan secara tepat dalam rangkaian latihan menilai validitas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat kesimpulan dalam latihan menilai validitas</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat kesimpulan sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Pembaca dikenalkan pada kosakata pokoknya — mencatat kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menilai validitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat kesimpulan diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada mencatat kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menilai validitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan menilai validitas untuk dipakai pada bab berikutnya, "Menyusun tabel analisis". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat kesimpulan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat kesimpulan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan menilai validitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h2>Bab 15: Latihan terstruktur menilai validitas dan kesehatan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca membedakan validitas bentuk inferensi, kebenaran premis, dan kesehatan argumen melalui contoh serta latihan bertahap. Pembahasan dibatasi pada argumen deduktif sederhana dan evaluasi alasan; pengantar formalnya dapat dibaca pada <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Soal pengenalan pola valid (modus ponens, tollens, silogisme)</h3></summary>
+<p><strong>Brief:</strong> Kenali bentuk argumen valid sebelum menilai apakah premis-premisnya benar. Latihan mengubah kalimat biasa menjadi skema agar pola inferensi terlihat jelas.</p>
+<h4>Tujuan</h4><p>Setelah mengerjakan subbab ini, pembaca dapat mengidentifikasi modus ponens, modus tollens, dan silogisme hipotetis pada sekurang-kurangnya tiga dari empat argumen.</p>
+<h4>Poin bahasan</h4><ul><li>Modus ponens: dari $P \to Q$ dan $P$, simpulkan $Q$.</li><li>Modus tollens: dari $P \to Q$ dan $\neg Q$, simpulkan $\neg P$.</li><li>Silogisme hipotetis: dari $P \to Q$ dan $Q \to R$, simpulkan $P \to R$.</li><li>Validitas ditentukan oleh bentuk inferensi, bukan oleh apakah kesimpulan kebetulan benar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen valid jika tidak mungkin semua premisnya benar sementara kesimpulannya salah. Simbol $\neg$, $\land$, dan $\to$ masing-masing menyatakan negasi, konjungsi, dan implikasi material; notasi ini digunakan dalam pengantar logika formal oleh Magnus dkk. (2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai setiap pernyataan sebagai premis atau kesimpulan, ganti pernyataan berulang dengan huruf, lalu cocokkan susunannya dengan skema inferensi. Setelah pola teridentifikasi, nilai kebenaran premis secara terpisah dari validitas.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika kartu sudah divalidasi, mesin akan mencetak tiket. Kartu sudah divalidasi. Maka mesin akan mencetak tiket. Dengan $P$ = “kartu sudah divalidasi” dan $Q$ = “mesin mencetak tiket”, bentuknya $P \to Q, P \therefore Q$, sehingga valid. Latihan: tulis skema argumen “Jika berkas lengkap, permohonan dapat diproses; permohonan tidak dapat diproses; jadi berkas tidak lengkap”, lalu tentukan apakah skemanya modus tollens.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas tiga pola proposisional dasar dan belum menguji argumen dengan kuantor atau struktur bahasa yang ambigu.</p>
+<h4>Keterkaitan</h4><p>Pemahaman simbol proposisional menjadi prasyarat bagian B tentang pola tidak valid; Magnus dkk. (2023) memberi pengantar lebih lanjut mengenai bentuk-bentuk inferensi formal.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menganggap “Jika $P$ maka $Q$; $Q$; jadi $P$” valid, padahal pola itu mengafirmasi konsekuen.</p>
+</details>
+<details>
+<summary><h3>B. Soal pengenalan pola tidak valid dan konstruksi skenario penyangkal</h3></summary>
+<p><strong>Brief:</strong> Uji pola yang tampak meyakinkan dengan mencari kemungkinan premis benar dan kesimpulan salah sekaligus. Kemungkinan semacam itu merupakan skenario penyangkal terhadap validitas deduktif.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyusun satu penilaian nilai-kebenaran yang menunjukkan ketidakvalidan setiap argumen berpola afirmasi konsekuen atau penyangkalan anteseden.</p>
+<h4>Poin bahasan</h4><ul><li>Afirmasi konsekuen: $P \to Q, Q \therefore P$ tidak valid.</li><li>Penyangkalan anteseden: $P \to Q, \neg P \therefore \neg Q$ tidak valid.</li><li>Skenario penyangkal harus membuat semua premis benar dan kesimpulan salah.</li><li>Skenario konkret perlu konsisten dengan arti pernyataan, bukan sekadar susunan nilai simbol yang tidak dijelaskan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Skenario penyangkal adalah penetapan keadaan yang memperlihatkan premis-premis benar dan kesimpulan salah. Untuk $P \to Q$, implikasi hanya salah ketika $P$ benar dan $Q$ salah; fakta ini membantu memeriksa konsistensi skenario (Magnus dkk., 2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji argumen, tetapkan nilai premis dan kesimpulan yang dibutuhkan untuk menyangkal validitas, lalu periksa setiap kalimat terhadap situasi yang sama. Jika ada satu situasi konsisten yang memenuhi syarat tersebut, bentuk argumennya tidak valid.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh afirmasi konsekuen: “Jika lampu menyala, sakelar dalam posisi hidup. Lampu menyala. Jadi sakelar dalam posisi hidup.” Argumen ini sebenarnya valid bila premis pertama dipahami sebagai implikasi dan premis kedua sebagai $Q$? Tidak: bentuknya $P \to Q, Q \therefore P$ hanya jika $P$ adalah sakelar hidup dan $Q$ adalah lampu menyala. Skenario penyangkalnya ialah lampu menyala karena sumber daya lain, sementara sakelar mati: premis “jika sakelar hidup, lampu menyala” dan “lampu menyala” benar, tetapi kesimpulan “sakelar hidup” salah. Latihan: buat skenario penyangkal bagi “Jika hujan, jalan basah; tidak hujan; jadi jalan tidak basah” dengan keadaan jalan yang konsisten.</p>
+<h4>Batas Cakupan</h4><p>Contoh dan latihan menguji validitas bentuk deduktif, bukan menilai seberapa kuat bukti induktif atau seberapa masuk akal premis dalam konteks nyata.</p>
+<h4>Keterkaitan</h4><p>Metode pencarian kasus tandingan melanjutkan pengenalan skema pada bagian A; Magnus dkk. (2023) membahas evaluasi validitas melalui kemungkinan penetapan nilai kebenaran.</p>
+<h4>Kesalahan umum</h4><p>Skenario penyangkal gagal jika salah satu premis ikut menjadi salah, sebab keadaan itu tidak membuktikan bahwa argumen dapat memiliki premis benar dan kesimpulan salah.</p>
+</details>
+<details>
+<summary><h3>C. Soal pemisahan kasus valid-tidak-sehat vs sehat</h3></summary>
+<p><strong>Brief:</strong> Bedakan evaluasi bentuk inferensi dari evaluasi kebenaran premis. Argumen deduktif yang valid belum tentu sehat; argumen sehat harus valid dan seluruh premisnya benar.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan argumen deduktif sebagai tidak valid, valid tetapi tidak sehat, atau sehat dengan menyebutkan alasan untuk setiap label.</p>
+<h4>Poin bahasan</h4><ul><li>Validitas: tidak ada keadaan dengan premis benar dan kesimpulan salah.</li><li>Kesehatan: validitas ditambah kebenaran setiap premis.</li><li>Ketidakbenaran satu premis cukup untuk menggugurkan kesehatan, tetapi tidak dengan sendirinya membuat argumen tidak valid.</li><li>Kesimpulan yang benar tidak menjadikan argumen valid atau sehat secara otomatis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk argumen deduktif, “sehat” berarti valid dan memiliki semua premis benar. Secara ringkas, sehat = valid + premis-premis benar; istilah ini digunakan dalam pengantar penilaian argumen, termasuk oleh Howard-Snyder dkk. (2009).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa bentuk argumen terlebih dahulu; bila tidak valid, klasifikasikan sebagai tidak valid tanpa menyimpulkan bahwa premisnya salah. Bila valid, periksa tiap premis berdasarkan informasi yang tersedia: semua benar berarti sehat, sedangkan setidaknya satu salah berarti valid tetapi tidak sehat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh valid tetapi tidak sehat: “Semua mamalia dapat terbang. Semua paus adalah mamalia. Jadi semua paus dapat terbang.” Bentuk silogismenya valid, tetapi premis pertama salah, sehingga argumen tidak sehat. Sebagai pembanding, “Semua paus adalah mamalia; semua mamalia adalah hewan; jadi semua paus adalah hewan” valid dan premis-premisnya benar, sehingga sehat. Latihan: klasifikasikan “Jika suatu bilangan habis dibagi 4, bilangan itu genap; 18 genap; jadi 18 habis dibagi 4” dan jelaskan status validitas serta kesehatannya.</p>
+<h4>Batas Cakupan</h4><p>Penilaian kebenaran premis contoh mengandalkan fakta matematika atau pengetahuan umum yang dinyatakan, bukan pemeriksaan sumber empiris secara terperinci.</p>
+<h4>Keterkaitan</h4><p>Pembedaan ini menggunakan pola valid dan skenario tandingan dari bagian A–B; Howard-Snyder dkk. (2009) menguraikan hubungan validitas dan kesehatan dalam evaluasi argumen.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut argumen valid sebagai sehat sebelum memastikan semua premisnya benar.</p>
+</details>
+<details>
+<summary><h3>D. Pembahasan lengkap dengan tabel skema dan alasan evaluasi</h3></summary>
+<p><strong>Brief:</strong> Bagian ini memperlihatkan cara mencatat pola, status premis, validitas, dan kesehatan secara terpisah. Tabel dipakai sebagai alat audit agar alasan klasifikasi dapat diperiksa langkah demi langkah.</p>
+<h4>Tujuan</h4><p>Pembaca dapat melengkapi tabel evaluasi untuk tiga argumen dan membenarkan setiap klasifikasi dengan skema atau status premis yang relevan.</p>
+<h4>Poin bahasan</h4><ul><li>Uraikan argumen menjadi premis-premis dan satu kesimpulan yang jelas.</li><li>Catat skema simbolis sebelum menilai validitas.</li><li>Gunakan skenario penyangkal untuk membuktikan ketidakvalidan.</li><li>Nyatakan dasar penilaian kebenaran premis secara terpisah dari hasil uji validitas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simbol $\therefore$ menandai kesimpulan yang ditarik dari premis. Dalam tabel, “V” berarti valid, “TV” berarti tidak valid, “B” berarti premis yang dinilai benar, dan “S” berarti sehat; singkatan ini hanya label pencatatan, bukan operator logika.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun tabel dengan kolom argumen, skema, penilaian premis, validitas, kesehatan, dan alasan. Isi skema dan validitas terlebih dahulu, lalu tentukan kesehatan hanya apabila argumen valid; evaluasi informal yang teliti juga meminta alasan dan konteks yang mendukung premis (Groarke, 2020).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh evaluasi lengkap: “Jika bilangan bulat $n$ habis dibagi 6, maka $n$ habis dibagi 3. Bilangan bulat 12 habis dibagi 6. Jadi 12 habis dibagi 3.” Skemanya $P \to Q, P \therefore Q$; premis pertama benar karena kelipatan 6 merupakan kelipatan 3, premis kedua benar karena $12=6 \times 2$, dan kesimpulan benar karena $12=3 \times 4$. Maka argumen valid dan sehat.</p>
+<table>
+<thead><tr><th>Argumen ringkas</th><th>Skema</th><th>Premis</th><th>Validitas</th><th>Kesehatan</th><th>Alasan</th></tr></thead>
+<tbody>
+<tr><td>Jika $n$ habis dibagi 6, maka $n$ habis dibagi 3; 12 habis dibagi 6; jadi 12 habis dibagi 3.</td><td>$P \to Q, P \therefore Q$</td><td>Keduanya benar.</td><td>V</td><td>S</td><td>Modus ponens; semua premis benar.</td></tr>
+<tr><td>Jika $n$ habis dibagi 4, maka $n$ genap; 10 genap; jadi 10 habis dibagi 4.</td><td>$P \to Q, Q \therefore P$</td><td>Keduanya benar.</td><td>TV</td><td>Tidak sehat</td><td>10 genap tetapi tidak habis dibagi 4; ada premis benar dan kesimpulan salah.</td></tr>
+<tr><td>Semua bilangan prima lebih besar dari 2 adalah ganjil; 9 lebih besar dari 2; jadi 9 prima.</td><td>$P \to Q, Q \therefore P$ jika $P$ = “9 prima” dan $Q$ = “9 ganjil”</td><td>Premis pertama benar; kedua dan kesimpulan perlu dibaca sesuai kalimatnya.</td><td>TV</td><td>Tidak sehat</td><td>9 ganjil dan lebih besar dari 2, tetapi bukan bilangan prima; bentuknya mengafirmasi konsekuen.</td></tr>
+</tbody>
+</table>
+<p>Latihan: lengkapi tabel serupa untuk “Jika berkas lolos pemeriksaan, berkas mendapat tanda setuju; berkas tidak mendapat tanda setuju; jadi berkas tidak lolos pemeriksaan”, dengan mengidentifikasi modus tollens dan menilai kebenaran premis berdasarkan informasi yang diberikan.</p>
+<h4>Batas Cakupan</h4><p>Tabel ini merangkum evaluasi argumen deduktif sederhana dan tidak menggantikan pemeriksaan makna istilah, sumber fakta, atau kekuatan bukti pada argumen informal yang kompleks.</p>
+<h4>Keterkaitan</h4><p>Tabel menyatukan pengenalan pola, skenario tandingan, dan kesehatan dari bagian A–C; Groarke (2020) membahas penilaian argumen informal beserta pentingnya alasan yang dapat diperiksa.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memberi label “tidak sehat” tanpa menjelaskan apakah penyebabnya ketidakvalidan atau premis yang salah.</p>
+</details>
+<details>
+<summary><h3>E. Latihan merumuskan perbaikan agar argumen lemah menjadi lebih kokoh</h3></summary>
+<p><strong>Brief:</strong> Perbaiki argumen dengan menemukan kelemahan spesifik, kemudian mengubah premis, menambah bukti, atau membatasi kesimpulan. Perbaikan harus meningkatkan dukungan yang tersedia tanpa menyatakan kepastian melebihi bukti.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menulis ulang dua argumen lemah dengan menunjukkan perubahan premis atau kesimpulan dan menjelaskan dampaknya terhadap validitas atau dukungan argumen.</p>
+<h4>Poin bahasan</h4><ul><li>Untuk argumen deduktif tidak valid, cari premis tambahan yang relevan atau perbaiki bentuk inferensinya.</li><li>Untuk argumen valid tetapi tidak sehat, periksa dan ganti premis yang salah dengan premis yang dapat dipertanggungjawabkan.</li><li>Untuk argumen informal, tambahkan bukti yang relevan dan sumber yang dapat diperiksa.</li><li>Jika dukungan hanya mungkin, lunakkan kesimpulan agar sebanding dengan bukti.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Perbaikan argumen adalah revisi yang mengatasi cacat teridentifikasi—misalnya inferensi tidak valid, premis tidak benar atau tidak didukung, maupun kesimpulan terlalu luas. Dalam penilaian informal, kecukupan dukungan dan hubungan bukti dengan kesimpulan juga perlu diperiksa (Groarke, 2020; Hansen, 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>Nyatakan cacatnya, pilih sasaran revisi, susun versi baru, lalu uji ulang bentuk inferensi dan dasar faktual tiap premis. Untuk argumen yang memakai generalisasi, periksa apakah contoh memadai dan representatif; sebuah contoh tunggal biasanya tidak cukup untuk membenarkan klaim universal.</p>
+<h4>Contoh &amp; latihan</h4><p>Argumen lemah: “Dua penumpang yang saya temui menyukai bus listrik; jadi semua penumpang kota menyukai bus listrik.” Kesimpulan universal tidak mengikuti dua pengamatan itu. Perbaikan yang lebih terkendali: “Dua penumpang yang saya temui menyukai bus listrik; pengamatan terbatas ini menunjukkan bahwa sebagian penumpang yang ditemui menyukainya.” Kesimpulan baru mengikuti pengamatan yang dinyatakan, tetapi tidak membuktikan pendapat seluruh penumpang kota. Latihan: revisi “Jika layanan cepat, jumlah pengguna meningkat; jumlah pengguna meningkat; jadi layanan itu cepat” dengan (1) menyebutkan cacat inferensinya dan (2) menambahkan bukti atau premis yang relevan tanpa menganggap kenaikan pengguna hanya mungkin disebabkan layanan cepat.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini mengajarkan revisi awal, bukan penilaian statistik rinci, metode survei, atau teknik penelitian untuk mengukur sikap populasi.</p>
+<h4>Keterkaitan</h4><p>Perbaikan bertumpu pada diagnosis validitas dan kesehatan dari bagian B–D; Hansen (2020) serta Groarke (2020) memberi konteks tentang evaluasi kesalahan penalaran dan mutu argumen informal.</p>
+<h4>Kesalahan umum</h4><p>Menambah kalimat yang tidak didukung atau sekadar mengulang kesimpulan tidak memperbaiki argumen; revisi harus menutup celah inferensi atau memperkuat dasar premis.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Menyusun tabel analisis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui kolom premis; Kolom kesimpulan; Kolom penilaian; Contoh pengisian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun tabel analisis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom premis secara tepat dalam rangkaian menyusun tabel analisis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom premis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom premis dalam menyusun tabel analisis</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom premis, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — kolom premis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel analisis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom premis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom premis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel analisis yang memuat kolom premis: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada kolom premis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom premis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom premis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun tabel analisis. Ruang subbab berikutnya ("Kolom kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom premis meletakkan bekal bagi seluruh rangkaian menyusun tabel analisis. Ke depan, hasilnya diteruskan ke "Kolom kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom premis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom kesimpulan secara tepat dalam rangkaian menyusun tabel analisis. Pada akhir subbab, pembaca sanggup membedakan kolom kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel analisis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom kesimpulan dalam menyusun tabel analisis</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom kesimpulan dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (kolom kesimpulan) diurai lebih dulu, sebab kekeliruan pada menyusun tabel analisis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom kesimpulan bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun tabel analisis diambil kasus yang memuat kolom kesimpulan, lalu kolom kesimpulan dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel analisis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom premis") dan subbab berikutnya ("Kolom penilaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom premis" sebagai bekal masuk; tanpa bekal itu, kolom kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom penilaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menyusun tabel analisis dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom kesimpulan, kekeliruan khas pembaca adalah tertukar antara kolom kesimpulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kolom penilaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom penilaian secara tepat dalam rangkaian menyusun tabel analisis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom penilaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom penilaian dalam menyusun tabel analisis</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom penilaian sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — kolom penilaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel analisis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom penilaian diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom penilaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom penilaian dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada kolom penilaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom penilaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom penilaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun tabel analisis. Ruang subbab sebelumnya ("Kolom kesimpulan") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom kesimpulan" sebagai bekal masuk; tanpa bekal itu, kolom penilaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom penilaian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian menyusun tabel analisis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam menyusun tabel analisis</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada menyusun tabel analisis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun tabel analisis diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel analisis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom penilaian") dan subbab berikutnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom penilaian" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilah premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menyusun tabel analisis dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilah premis secara tepat dalam rangkaian menyusun tabel analisis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memilah premis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilah premis dalam menyusun tabel analisis</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilah premis, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (latihan memilah premis) diurai lebih dulu, sebab kekeliruan pada menyusun tabel analisis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilah premis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilah premis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel analisis yang memuat latihan memilah premis: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada latihan memilah premis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilah premis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilah premis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun tabel analisis. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, latihan memilah premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memilah premis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian menyusun tabel analisis. Pada akhir subbab, pembaca sanggup membedakan menilai validitas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel analisis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam menyusun tabel analisis</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai validitas, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Pembaca dikenalkan pada kosakata pokoknya — menilai validitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun tabel analisis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai validitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai validitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel analisis yang memuat menilai validitas: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada menilai validitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai validitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai validitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel analisis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilah premis" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun tabel analisis untuk dipakai pada bab berikutnya, "Soal cerita surat pembaca". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menilai validitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h2>Bab 16: Menyusun tabel analisis argumen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi diri pada penyusunan tabel analisis argumen sebagai alat kerja, sehingga teori validitas formal dan fallacy dibahas hanya sejauh diperlukan untuk pengisian tabel. Kerangka konsep merujuk pada <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Perancangan kolom identitas argumen, premis eksplisit, dan premis implisit</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun kolom identitas, premis eksplisit, dan premis implisit untuk satu argumen dalam tabel terstruktur.</p>
+<h4>Poin bahasan</h4><ul><li>Kolom identitas berisi kode argumen, sumber, tanggal, dan topik kebijakan.</li><li>Premis eksplisit dicatat sebagai pernyataan yang tertulis secara langsung, diberi nomor P1, P2, dan seterusnya.</li><li>Premis implisit dicatat dengan penanda asumsi yang diperlukan agar kesimpulan mengikuti, misalnya P_tersirat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen didefinisikan sebagai himpunan premis $P_1, \dots, P_n$ yang diklaim mendukung kesimpulan $K$, ditulis $P_1, \dots, P_n \therefore K$. Premis implisit ditandai dengan $P_i^{*}$ agar tidak bercampur dengan premis eksplisit (Groarke, 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca teks sumber, tandai setiap klaim yang menjadi dasar kesimpulan, lalu tanyakan asumsi apa yang harus benar agar kesimpulan dapat diterima; tulis asumsi tersebut sebagai $P_i^{*}$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: argumen kebijakan cukai rokok memiliki P1 eksplisit "Jika cukai rokok naik, harga eceran naik" dan P_tersirat "Kenaikan cukai diteruskan penuh ke harga eceran". Latihan: tulis identitas, dua premis eksplisit, dan satu premis implisit untuk argumen dalam satu paragraf kebijakan pilihan Anda.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menilai kebenaran premis; penilaian dibahas pada subbab C dan Bab 14 mengenai struktur argumen.</p>
+<h4>Keterkaitan</h4><p>Prasyarat berupa pemahaman proposisi dan konektif logika, lanjutan berupa penentuan bentuk inferensi pada subbab B (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Mencampur premis tersirat dengan kesimpulan sehingga argumen tampak lebih kuat daripada teks aslinya.</p>
+</details>
+<details>
+<summary><h3>B. Kolom kesimpulan akhir dan bentuk/pola inferensi</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan kesimpulan akhir secara tepat dan mengidentifikasi pola inferensi yang digunakan.</p>
+<h4>Poin bahasan</h4><ul><li>Kesimpulan akhir ditulis dalam bentuk pernyataan tunggal yang sama dengan klaim utama teks.</li><li>Pola inferensi dicatat dengan notasi bentuk argumen, seperti modus ponens dan afirmasi konsekuen.</li><li>Kolom bentuk inferensi memuat rumus simbolik sehingga pemeriksaan validitas dapat dilakukan secara konsisten.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Modus ponens memiliki bentuk $p \to q,\ p \therefore q$, sedangkan afirmasi konsekuen memiliki bentuk $p \to q,\ q \therefore p$ (Magnus dkk., 2023). Notasi $p$ dan $q$ mewakili proposisi atomik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah setiap premis dan kesimpulan menjadi proposisi atomik, bangun bentuk simbolik, lalu cocokkan dengan pola baku yang sudah diketahui.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: P1 "Jika cukai rokok naik, harga rokok naik"; P2 "Cukai rokok naik"; K "Harga rokok naik" berbentuk $p \to q,\ p \therefore q$. Latihan: tentukan bentuk simbolik untuk P1 "Jika kota menerapkan ganjil-genap, kemacetan berkurang" dan P2 "Kemacetan berkurang" serta kesimpulan "Kota menerapkan ganjil-genap".</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya menentukan bentuk inferensi; penilaian kesahihannya dibahas pada subbab C dan Bab 12 tentang tabel kebenaran.</p>
+<h4>Keterkaitan</h4><p>Prasyarat berupa subbab A, lanjutan berupa evaluasi validitas pada subbab C (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap pola afirmasi konsekuen sebagai modus ponens karena kedua pola sama-sama memuat premis implikatif.</p>
+</details>
+<details>
+<summary><h3>C. Kolom penilaian kebenaran premis, validitas, dan kesehatan argumen</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengisi kolom penilaian kebenaran premis, validitas, dan kesehatan argumen dengan keputusan yang dapat dipertanggungjawabkan.</p>
+<h4>Poin bahasan</h4><ul><li>Kolom kebenaran premis mencatat status setiap premis: benar, salah, atau belum terverifikasi, disertai sumber bukti.</li><li>Kolom validitas menyatakan apakah kesimpulan mengikuti dari premis berdasarkan bentuk argumen.</li><li>Kolom kesehatan (soundness) menggabungkan keduanya: argumen sehat bila valid dan semua premisnya benar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen valid berarti tidak mungkin premisnya benar sementara kesimpulannya salah. Argumen sehat berarti argumen valid dengan semua premis benar, sehingga $\text{sehat} \iff \text{valid} \land \forall i\,(P_i \text{ benar})$ (Howard-Snyder dkk., 2009).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa validitas dengan bentuk simbolik terlebih dahulu; bila valid, lanjutkan dengan verifikasi empiris setiap premis, lalu isi kolom kesehatan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: argumen modus ponens dengan P1 benar dan P2 benar menghasilkan status valid dan sehat; argumen afirmasi konsekuen berstatus tidak valid walau premisnya benar. Latihan: isi tiga kolom penilaian untuk satu argumen yang Anda pilih dari berita kebijakan terbaru.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas metode verifikasi data statistik secara mendalam; rujukan lanjut tersedia pada Bab 17 tentang evaluasi bukti.</p>
+<h4>Keterkaitan</h4><p>Prasyarat berupa subbab B, lanjutan berupa audit argumen pada subbab F (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menyatakan argumen tidak sehat hanya karena kesimpulannya terasa salah, padahal kegagalannya terletak pada validitas atau premis.</p>
+</details>
+<details>
+<summary><h3>D. Contoh pengisian tabel lengkap untuk dua argumen kebijakan publik</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengisi tabel lengkap untuk dua argumen kebijakan publik dan membedakan argumen valid dari argumen tidak valid.</p>
+<h4>Poin bahasan</h4><ul><li>Argumen 1 (cukai rokok): P1 "Jika cukai rokok naik, harga eceran naik", P2 "Cukai rokok naik", K "Harga eceran naik", berbentuk modus ponens sehingga valid.</li><li>Argumen 2 (ganjil-genap): P1 "Jika kota menerapkan ganjil-genap, kemacetan berkurang", P2 "Kemacetan berkurang", K "Kota menerapkan ganjil-genap", berbentuk afirmasi konsekuen sehingga tidak valid.</li><li>Premis implisit Argumen 2 berupa asumsi bahwa tidak ada faktor lain yang mengurangi kemacetan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pada Argumen 1, $p$ adalah "cukai rokok naik" dan $q$ adalah "harga eceran naik"; pola $p \to q,\ p \therefore q$ bersifat valid (Magnus dkk., 2023).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis identitas, premis, kesimpulan, bentuk inferensi, lalu isi status validitas dan kesehatan; untuk Argumen 2 status validitas tidak valid sehingga kolom kesehatan otomatis tidak sehat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Argumen 1 berstatus valid dan sehat bila harga eceran memang naik setelah cukai dinaikkan; Argumen 2 berstatus tidak valid dengan contoh balik kemacetan turun karena libur panjang. Latihan: tambahkan satu contoh balik bagi Argumen 2 dan jelaskan mengapa contoh itu menunjukkan ketidakvalidan.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini menggunakan bentuk sederhana; analisis kebijakan kompleks dengan banyak variabel berada di luar cakupan bab ini.</p>
+<h4>Keterkaitan</h4><p>Prasyarat berupa subbab A hingga C, lanjutan berupa latihan audit pada subbab E dan F (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap Argumen 2 kuat secara induktif lalu menyimpulkannya valid, padahal validitas deduktif menuntut bentuk inferensi yang benar.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengisi tabel analisis dari kutipan opini surat kabar</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengisi tabel analisis lengkap dari satu kutipan opini surat kabar dalam waktu terukur, yaitu tiga puluh menit.</p>
+<h4>Poin bahasan</h4><ul><li>Pilih kutipan opini yang memuat kesimpulan eksplisit dan minimal dua alasan pendukung.</li><li>Pisahkan klaim faktual dari klaim nilai, lalu tentukan mana yang berfungsi sebagai premis.</li><li>Tandai premis implisit yang tampak bila kutipan melompat dari alasan ke kesimpulan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Klaim faktual dinotasikan $F$ dan klaim nilai dinotasikan $N$; kesimpulan bernotasi $K$. Pemisahan ini mengikuti pendekatan logika informal yang menekankan konteks wacana (Groarke, 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca kutipan dua kali, tandai kata penghubung seperti karena, maka, sehingga, lalu isi kolom identitas, premis eksplisit, premis implisit, bentuk inferensi, dan penilaian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: opini "Karena penggunaan kendaraan listrik meningkat, polusi kota berkurang, sehingga insentif pajak perlu dipertahankan" memuat dua premis eksplisit dan satu premis implisit bahwa penurunan polusi disebabkan oleh kendaraan listrik. Latihan: isi tabel lengkap untuk satu kutipan opini bertema pendidikan atau transportasi dalam tiga puluh menit.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini tidak mencakup analisis retorika gaya bahasa atau kritik sumber media, yang dibahas pada Bab 18.</p>
+<h4>Keterkaitan</h4><p>Prasyarat berupa subbab A hingga D, lanjutan berupa audit kelompok pada subbab F (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Memasukkan seruan emosional sebagai premis, padahal bagian itu biasanya hanya penguat retoris tanpa fungsi inferensial.</p>
+</details>
+<details>
+<summary><h3>F. Pemanfaatan tabel analisis untuk audit argumen tim atau diskusi kelas</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memakai tabel analisis sebagai dasar audit argumen dalam tim atau diskusi kelas dengan minimal satu temuan terverifikasi per argumen.</p>
+<h4>Poin bahasan</h4><ul><li>Setiap anggota tim mengisi tabel secara terpisah, lalu hasilnya dibandingkan kolom demi kolom.</li><li>Perbedaan penilaian diselesaikan dengan menunjuk premis spesifik dan bukti yang menjadi sumbernya.</li><li>Hasil audit dirangkum dalam kolom status akhir: valid dan sehat, valid tetapi tidak sehat, atau tidak valid.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Status akhir audit dinotasikan $S \in \{\text{sehat}, \text{valid tidak sehat}, \text{tidak valid}\}$ sebagai hasil gabungan kolom validitas dan kebenaran premis (Howard-Snyder dkk., 2009).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gabungkan tabel anggota, tandai baris yang berbeda, minta setiap anggota menunjukkan rujukan teks untuk baris itu, lalu tetapkan status akhir melalui pemungutan kesepakatan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua anggota tim menilai premis yang sama berbeda; audit menemukan bahwa keduanya tidak sepakat karena satu merujuk data survei dan lainnya merujuk berita tanpa sumber. Latihan: lakukan audit dua tabel dari kelompok Anda dan tulis satu temuan yang disepakati.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas teknik fasilitasi diskusi kelompok secara umum; ringkasannya tersedia pada Bab 19.</p>
+<h4>Keterkaitan</h4><p>Prasyarat berupa seluruh subbab A hingga E, sedangkan penutup bab ini menghubungkan tabel analisis dengan evaluasi argumen pada buku lanjutan (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap perbedaan penilaian sebagai ketidaksepakatan selera, padahal sebagian besar perbedaan dapat diselesaikan dengan merujuk premis dan sumbernya.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Soal cerita surat pembaca</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui membaca surat; Memilah premis; Menilai; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita surat pembaca sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca surat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca surat secara tepat dalam rangkaian soal cerita surat pembaca. Pada akhir subbab, pembaca sanggup membedakan membaca surat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita surat pembaca.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca surat dalam soal cerita surat pembaca</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca surat, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — membaca surat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita surat pembaca. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca surat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca surat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita surat pembaca yang memuat membaca surat: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada membaca surat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca surat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca surat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita surat pembaca dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca surat meletakkan bekal bagi seluruh rangkaian soal cerita surat pembaca. Ke depan, hasilnya diteruskan ke "Memilah premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilah premis secara tepat dalam rangkaian soal cerita surat pembaca. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilah premis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilah premis dalam soal cerita surat pembaca</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilah premis dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — memilah premis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita surat pembaca, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilah premis bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilah premis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita surat pembaca diambil kasus yang memuat memilah premis, lalu memilah premis dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilah premis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilah premis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita surat pembaca dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca surat") dan subbab berikutnya ("Menilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca surat" sebagai bekal masuk; tanpa bekal itu, memilah premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita surat pembaca dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memilah premis, kekeliruan khas pembaca adalah tertukar antara memilah premis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menilai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai secara tepat dalam rangkaian soal cerita surat pembaca. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai dalam soal cerita surat pembaca</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menilai dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — menilai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita surat pembaca. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menilai bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menilai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita surat pembaca diambil kasus yang memuat menilai, lalu menilai dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menilai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menilai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita surat pembaca. Ruang subbab sebelumnya ("Memilah premis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilah premis" sebagai bekal masuk; tanpa bekal itu, menilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita surat pembaca dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita surat pembaca. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita surat pembaca</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita surat pembaca, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita surat pembaca diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita surat pembaca. Ruang subbab sebelumnya ("Menilai") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita surat pembaca dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian soal cerita surat pembaca. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai validitas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam soal cerita surat pembaca</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai validitas, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — menilai validitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita surat pembaca. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai validitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai validitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita surat pembaca yang memuat menilai validitas: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada menilai validitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai validitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai validitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita surat pembaca. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita surat pembaca untuk dipakai pada bab berikutnya, "Kajian kasus debat calon ketua". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menilai validitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h2>Bab 17: Soal cerita evaluasi surat pembaca</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca menilai argumen dalam surat pembaca, mulai dari pemetaan klaim hingga pemeriksaan tanggapan. Pembahasan berfokus pada kekuatan alasan dan bukti yang tersedia, bukan pada penilaian pribadi terhadap penulis surat. Rujukan pengantar tentang logika informal: <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>.</p>
+<details>
+<summary><h3>A. Membaca surat pembaca dan mengidentifikasi konteks serta isu utama</h3></summary>
+<p><strong>Brief:</strong> Surat pembaca biasanya menggabungkan pengalaman, informasi, penilaian, dan usulan. Sebelum menilai argumennya, pembaca perlu menentukan masalah yang sedang dibicarakan, pihak yang terdampak, konteks waktu dan tempat, serta tindakan yang diminta. Pemetaan awal ini mencegah pembaca salah menanggapi isu sampingan seolah-olah itulah pokok surat.</p>
+<h4>Tujuan</h4><p>Setelah membaca satu surat, peserta dapat menuliskan konteksnya dan merumuskan isu utama dalam satu kalimat yang tidak menambahkan informasi di luar teks.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan latar peristiwa dari persoalan yang diperdebatkan.</li><li>Catat pihak, lokasi, waktu, dan kebijakan yang disebut; tandai unsur yang tidak dijelaskan.</li><li>Rumuskan isu sebagai pertanyaan yang dapat dijawab dengan alasan, misalnya apakah tindakan tertentu patut dilakukan berdasarkan bukti yang tersedia.</li><li>Perhatikan tujuan surat: menginformasikan, mengkritik, meminta perubahan, atau menggabungkan beberapa tujuan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><strong>Konteks</strong> ialah keadaan yang membantu menjelaskan arti dan sasaran pernyataan dalam surat. <strong>Isu utama</strong> ialah pertanyaan inti yang harus dijawab agar pembaca dapat menilai tuntutan penulis, bukan sekadar topik umum yang disebutkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca surat sekali untuk memahami keseluruhan, lalu tandai frasa yang menunjukkan masalah dan frasa yang menyatakan permintaan. Catat konteks sebagai “siapa—apa—di mana—kapan”, kemudian tulis isu utama dalam bentuk pertanyaan dan cocokkan dengan tujuan surat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sebuah surat menyebut bahwa lampu penyeberangan di Jalan Melati tidak berfungsi selama tiga hari dan meminta dinas terkait memeriksanya. Konteks yang dapat dicatat ialah lokasi Jalan Melati, gangguan lampu selama tiga hari menurut penulis, dan permintaan pemeriksaan; isu utamanya ialah apakah pemeriksaan lampu tersebut perlu dilakukan. Latihan: dari sebuah surat sepanjang 150–250 kata, tuliskan empat unsur konteks dan satu pertanyaan isu utama; setiap unsur harus dapat ditunjuk pada bagian teks.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menilai apakah laporan penulis benar; pemeriksaan keterterimaan bukti dibahas pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Keterampilan membaca argumen dan mengenali konteks menjadi prasyarat pemetaan alasan yang dibahas dalam logika informal (Groarke, 2020), lalu diterapkan dalam analisis premis pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menyamakan topik, seperti keselamatan jalan, dengan isu khusus yang sebenarnya diminta untuk diputuskan.</p>
+</details>
+<details>
+<summary><h3>B. Memilah premis tersurat, asumsi tersembunyi, dan kesimpulan tuntutan</h3></summary>
+<p><strong>Brief:</strong> Argumen dapat memuat alasan yang dinyatakan langsung dan asumsi yang tidak ditulis, tetapi diperlukan agar alasan tersebut mendukung kesimpulan. Dalam surat pembaca, kesimpulan sering tampil sebagai tuntutan kebijakan atau ajakan bertindak. Pemetaan yang cermat memisahkan apa yang benar-benar tertulis dari apa yang hanya mungkin dimaksudkan.</p>
+<h4>Tujuan</h4><p>Peserta dapat mengelompokkan sedikitnya dua pernyataan dalam sebuah surat sebagai premis atau kesimpulan, serta menandai satu asumsi yang diperlukan tanpa menyatakannya sebagai fakta terbukti.</p>
+<h4>Poin bahasan</h4><ul><li><strong>Premis tersurat</strong> ialah pernyataan yang dipakai sebagai alasan dan dinyatakan dalam teks.</li><li><strong>Kesimpulan</strong> ialah klaim yang hendak didukung oleh premis; kata seperti “jadi”, “karena itu”, atau “sebaiknya” dapat membantu, tetapi tidak selalu menjadi penanda pasti.</li><li><strong>Asumsi tersembunyi</strong> ialah penghubung yang diperlukan antara premis dan kesimpulan, tetapi tidak dinyatakan secara eksplisit.</li><li>Gunakan parafrasa netral dan jangan memperkuat klaim penulis saat menyusun peta argumen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Secara sederhana, argumen dapat ditulis sebagai $P_1, P_2, \ldots, P_n \therefore C$, dengan $P_i$ sebagai premis dan $C$ sebagai kesimpulan. Asumsi penghubung dapat ditambahkan sebagai $A$, tetapi harus diberi label sebagai rekonstruksi yang perlu diuji, bukan sebagai kutipan dari surat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi kalimat yang menyatakan alasan, lingkari tuntutan atau putusan, lalu susun ulang sebagai premis-premis diikuti kesimpulan. Tanyakan “apa lagi yang harus benar agar alasan ini mendukung tuntutan?”; tuliskan jawabannya sebagai asumsi, kemudian periksa apakah surat memberikan dukungan bagi asumsi tersebut. Pemetaan premis dan kesimpulan ini sejalan dengan pengantar logika formal Magnus dkk. (2023).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh surat: “Tempat sampah di halte sering penuh pada sore hari. Sampah kemudian terlihat di trotoar. Pengelola sebaiknya menambah jadwal pengangkutan.” Premis tersuratnya ialah tempat sampah sering penuh pada sore hari dan sampah terlihat di trotoar; kesimpulannya ialah pengelola sebaiknya menambah jadwal pengangkutan. Asumsi yang mungkin diperlukan: penambahan jadwal pengangkutan dapat mengurangi penumpukan, dan pengelola memiliki kewenangan mengatur jadwal. Latihan: petakan satu argumen dari surat sepanjang 100–200 kata menjadi sedikitnya dua premis, satu kesimpulan, dan satu asumsi berlabel; jangan mengubah asumsi menjadi fakta.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menyusun bentuk argumen, tetapi belum menentukan apakah premisnya benar atau apakah dukungannya kuat.</p>
+<h4>Keterkaitan</h4><p>Pembedaan premis dan kesimpulan merupakan dasar analisis argumen formal (Magnus dkk., 2023) dan menjadi prasyarat untuk menguji fakta serta hubungan inferensial pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menganggap setiap kalimat sebelum kata “jadi” sebagai premis, padahal sebagian mungkin hanya latar atau keterangan.</p>
+</details>
+<details>
+<summary><h3>C. Menguji keterterimaan fakta dan ketepatan hubungan logis klaim</h3></summary>
+<p><strong>Brief:</strong> Argumen perlu dinilai dari isi premis dan hubungan antara premis dengan kesimpulan. Sebuah alasan dapat relevan tetapi tidak cukup kuat, atau kesimpulannya dapat masuk akal meskipun bukti yang diberikan belum memadai. Pemeriksaan harus membedakan kebenaran faktual, mutu sumber, relevansi, dan kekuatan dukungan.</p>
+<h4>Tujuan</h4><p>Peserta dapat menilai sekurang-kurangnya dua premis berdasarkan sumber dan relevansinya, lalu menyebutkan apakah kesimpulan mengikuti secara deduktif atau hanya didukung secara tidak deduktif.</p>
+<h4>Poin bahasan</h4><ul><li>Tanyakan siapa yang membuat klaim, kapan informasi diperoleh, dan apakah sumber menyajikan data yang dapat diperiksa.</li><li>Bedakan kesaksian atau pengalaman pribadi dari bukti yang dapat menggeneralisasi keadaan lebih luas.</li><li>Periksa apakah alasan relevan dengan kesimpulan dan apakah ada informasi penting yang belum tersedia.</li><li>Jangan menyamakan klaim yang belum terverifikasi dengan klaim yang pasti salah; nyatakan tingkat kepastian sesuai bukti.</li><li>Waspadai pola kekeliruan informal, misalnya menyerang pribadi alih-alih menjawab alasan, sebagaimana dibahas Hansen (2020).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen deduktif valid jika tidak mungkin semua premisnya benar sementara kesimpulannya salah. Untuk argumen non-deduktif, premis dapat membuat kesimpulan lebih mungkin tanpa menjaminnya; karena itu, kualitas dukungannya perlu dinilai berdasarkan bukti dan konteks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap premis, catat statusnya sebagai didukung, belum terverifikasi, atau bertentangan dengan bukti yang tersedia, beserta sumbernya. Setelah itu, uji apakah premis relevan, apakah cukup untuk kesimpulan, dan apakah argumen dimaksudkan sebagai deduksi atau penalaran berbasis bukti; jangan menyimpulkan validitas deduktif hanya karena kesimpulan terdengar wajar. Pembedaan validitas dan kebenaran merupakan pokok pengantar logika (Howard-Snyder dkk., 2009).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sebuah surat menyatakan, “Saya menunggu bus selama 30 menit pada hari Selasa; karena itu, semua bus di kota ini selalu terlambat.” Pengalaman menunggu 30 menit, jika laporannya akurat, mendukung klaim tentang satu pengalaman pada satu hari, tetapi tidak cukup untuk membuktikan klaim universal tentang semua bus dan setiap waktu. Latihan: analisis tiga klaim dalam surat pembaca; untuk masing-masing, catat jenis bukti, status keterterimaan, dan apakah bukti cukup mendukung kesimpulan. Berikan satu alasan untuk setiap penilaian.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengajarkan pemeriksaan argumen, bukan penyelidikan lapangan atau penetapan kebenaran fakta yang memerlukan data eksternal.</p>
+<h4>Keterkaitan</h4><p>Penilaian ini menerapkan pembedaan struktur argumen dari Magnus dkk. (2023) serta analisis kesesatan informal dari Hansen (2020), dan menjadi dasar penyusunan tanggapan pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyebut argumen valid hanya karena kesimpulannya benar, padahal validitas ditentukan oleh hubungan logis antara premis dan kesimpulan.</p>
+</details>
+<details>
+<summary><h3>D. Menulis tanggapan analitis yang berimbang tanpa menyerang pribadi</h3></summary>
+<p><strong>Brief:</strong> Tanggapan analitis menyatakan dengan tepat klaim yang ditanggapi, mengakui bagian yang didukung, dan menguji bagian yang belum cukup beralasan. Nada yang berimbang bukan berarti semua posisi harus diberi bobot sama, melainkan penilaian harus sebanding dengan bukti. Kritik diarahkan pada klaim, alasan, metode, atau usulan, bukan pada karakter penulis.</p>
+<h4>Tujuan</h4><p>Peserta dapat menulis tanggapan 120–180 kata yang memuat parafrasa klaim, sekurang-kurangnya satu pengakuan atas bukti, satu evaluasi alasan, dan satu usulan atau pertanyaan yang relevan tanpa serangan pribadi.</p>
+<h4>Poin bahasan</h4><ul><li>Mulai dengan menyebut isu dan posisi surat secara akurat sebelum menyatakan evaluasi.</li><li>Bedakan persetujuan terhadap pengamatan tertentu dari persetujuan terhadap kesimpulan umum.</li><li>Gunakan bahasa bersyarat ketika bukti belum cukup, misalnya “berdasarkan informasi yang tersedia”.</li><li>Ajukan bukti tambahan atau tindakan yang dapat diperiksa, bukan dugaan tentang motif penulis.</li><li>Hindari serangan terhadap pribadi karena tidak menjawab dukungan logis klaim (Hansen, 2020).</li></ul>
+<h4>Definisi &amp; notasi</h4><p><strong>Tanggapan berimbang</strong> ialah tanggapan yang mewakili posisi lawan secara wajar, mengukur kekuatan klaim sesuai bukti, dan membedakan hal yang diketahui dari hal yang masih perlu diperiksa. Struktur ringkasnya: klaim yang ditanggapi → bukti yang diakui → batas inferensi → evaluasi atau usulan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis satu kalimat parafrasa yang dapat dikenali penulis surat, lalu sebutkan bukti yang tersedia dan batasnya. Nyatakan apakah kesimpulan didukung, didukung sebagian, atau belum memadai; tutup dengan pertanyaan, data, atau langkah yang dapat membantu menyelesaikan isu. Periksa setiap kalimat untuk memastikan kritik tertuju pada isi argumen, sesuai prinsip evaluasi logika informal (Groarke, 2020).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh tanggapan untuk surat tentang bus: “Pengalaman menunggu 30 menit pada hari Selasa patut diperhatikan. Namun, satu pengalaman belum menunjukkan bahwa semua bus selalu terlambat. Catatan waktu kedatangan dari beberapa hari dan rute dapat membantu menilai apakah keterlambatan merupakan pola. Pengelola dapat meninjau catatan tersebut sebelum memutuskan perubahan jadwal.” Latihan: tulis tanggapan 120–180 kata terhadap surat pembaca; tandai empat unsur struktur di atas dan pastikan tidak ada kalimat yang menilai sifat atau motif penulis.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas penyusunan respons argumentatif, bukan teknik penyuntingan bahasa atau tata cara pengiriman surat ke media.</p>
+<h4>Keterkaitan</h4><p>Evaluasi premis dan inferensi pada subbab C menjadi prasyarat tanggapan yang tertib; prinsip logika informal membantu menyusun kritik yang relevan (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah membalas klaim yang lemah dengan menyebut penulis tidak cermat, sehingga persoalan bukti dan hubungan logis tidak terjawab.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa konsistensi kesimpulan tanggapan dengan bukti tersedia</h3></summary>
+<p><strong>Brief:</strong> Tanggapan yang baik tidak boleh menyatakan kesimpulan lebih kuat daripada bukti yang mendukungnya. Pemeriksaan akhir menilai apakah kesimpulan mengikuti premis tanggapan, apakah ada pernyataan yang saling bertentangan, dan apakah tingkat kepastian bahasa sesuai dengan mutu informasi. Konsistensi tidak menjamin semua premis benar, tetapi membantu mencegah tanggapan menyimpang dari alasannya sendiri.</p>
+<h4>Tujuan</h4><p>Peserta dapat merevisi satu tanggapan dengan mengidentifikasi sedikitnya satu klaim yang melampaui bukti atau satu ketidakkonsistenan, lalu menyesuaikan kesimpulannya.</p>
+<h4>Poin bahasan</h4><ul><li>Bandingkan setiap kesimpulan tanggapan dengan premis dan bukti yang benar-benar disebutkan.</li><li>Periksa apakah tanggapan memakai standar bukti yang sama untuk klaim yang sebanding.</li><li>Bedakan “belum terbukti” dari “terbukti salah”, serta “mungkin” dari “pasti”.</li><li>Pastikan parafrasa surat tidak bertentangan dengan kutipan atau ringkasan yang digunakan.</li><li>Revisi atau batasi kesimpulan jika bukti hanya mendukung klaim yang lebih sempit.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><strong>Konsistensi tanggapan</strong> berarti klaim-klaimnya tidak saling bertentangan dalam konteks yang sama dan kesimpulannya tidak melampaui dukungan premis. Dalam pemeriksaan deduktif, bentuk $P_1, P_2, \ldots, P_n \therefore C$ harus diuji; dalam penalaran non-deduktif, kekuatan dukungan dan batas kepastian juga harus dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi semua klaim faktual dalam tanggapan, lalu cocokkan dengan bukti yang disebut atau dirujuk. Susun premis dan kesimpulan tanggapan secara terpisah, cari pertentangan atau lompatan inferensi, kemudian ubah kata mutlak menjadi pernyataan terbatas bila bukti hanya mendukung cakupan yang lebih sempit.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tanggapan menyatakan, “Satu laporan keterlambatan tidak membuktikan bahwa semua bus selalu terlambat; karena itu, tidak pernah ada bus yang terlambat.” Kesimpulan terakhir tidak mengikuti premis pertama: keterbatasan bukti tentang klaim universal tidak membuktikan kebalikannya. Kesimpulan yang lebih hati-hati ialah bahwa laporan tersebut belum cukup untuk menentukan pola keterlambatan seluruh bus. Latihan: periksa tanggapan sepanjang 120–180 kata; tandai semua kesimpulan, hubungkan masing-masing dengan premisnya, lalu revisi dua klaim yang tingkat kepastiannya melebihi bukti.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menilai konsistensi dan kecukupan dukungan dalam teks tanggapan, bukan memverifikasi seluruh sumber eksternal yang mungkin dirujuk.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan akhir menggabungkan pembedaan validitas dan kebenaran dalam logika (Howard-Snyder dkk., 2009) dengan evaluasi kesesatan informal (Hansen, 2020), lalu menutup rangkaian analisis surat pembaca dari subbab A–D.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyimpulkan bahwa klaim pasti salah hanya karena bukti yang diberikan penulis belum cukup untuk membuktikannya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus debat calon ketua</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Argumen: Premis, Validitas, dan Kebenaran" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui mendengar argumen; Memilah premis; Menilai validitas; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus debat calon ketua sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mendengar argumen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mendengar argumen secara tepat dalam rangkaian kajian kasus debat calon ketua. Pada akhir subbab, pembaca sanggup membedakan mendengar argumen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus debat calon ketua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mendengar argumen dalam kajian kasus debat calon ketua</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mendengar argumen sebagaimana dirumuskan pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Unsur istilah yang menyusunnya (mendengar argumen) diurai lebih dulu, sebab kekeliruan pada kajian kasus debat calon ketua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mendengar argumen diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mendengar argumen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mendengar argumen dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada mendengar argumen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mendengar argumen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mendengar argumen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus debat calon ketua dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memilah premis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mendengar argumen meletakkan bekal bagi seluruh rangkaian kajian kasus debat calon ketua. Ke depan, hasilnya diteruskan ke "Memilah premis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mendengar argumen sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilah premis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilah premis secara tepat dalam rangkaian kajian kasus debat calon ketua. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilah premis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilah premis dalam kajian kasus debat calon ketua</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilah premis sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (memilah premis) diurai lebih dulu, sebab kekeliruan pada kajian kasus debat calon ketua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilah premis diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilah premis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilah premis dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada memilah premis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilah premis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilah premis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus debat calon ketua. Ruang subbab sebelumnya ("Mendengar argumen") dan subbab berikutnya ("Menilai validitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mendengar argumen" sebagai bekal masuk; tanpa bekal itu, memilah premis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai validitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilah premis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilah premis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus debat calon ketua. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menilai validitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai validitas secara tepat dalam rangkaian kajian kasus debat calon ketua. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai validitas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai validitas dalam kajian kasus debat calon ketua</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai validitas sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (menilai validitas) diurai lebih dulu, sebab kekeliruan pada kajian kasus debat calon ketua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai validitas diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai validitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai validitas dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada menilai validitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai validitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai validitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus debat calon ketua. Ruang subbab sebelumnya ("Memilah premis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilah premis" sebagai bekal masuk; tanpa bekal itu, menilai validitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai validitas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menilai validitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus debat calon ketua. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus debat calon ketua. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus debat calon ketua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus debat calon ketua</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus debat calon ketua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus debat calon ketua yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus debat calon ketua. Ruang subbab sebelumnya ("Menilai validitas") dan subbab berikutnya ("Mencatat kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai validitas" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat kesimpulan secara tepat dalam rangkaian kajian kasus debat calon ketua. Pada akhir subbab, pembaca sanggup membedakan mencatat kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus debat calon ketua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat kesimpulan dalam kajian kasus debat calon ketua</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat kesimpulan dipahami mengikuti pakem cabang Logika Matematika — kontraposisi setara implikasi, konvers terbalik arah. Pembaca dikenalkan pada kosakata pokoknya — mencatat kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus debat calon ketua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat kesimpulan bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus debat calon ketua diambil kasus yang memuat mencatat kesimpulan, lalu mencatat kesimpulan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus debat calon ketua dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Penalaran dan Argumen. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus debat calon ketua dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara merekam, mengurai, dan menilai argumen dalam debat calon ketua tanpa menyamakan ketegasan berbicara dengan mutu penalaran. Penilaian dibatasi pada isi argumen yang tersedia; bab ini tidak menentukan siapa kandidat terbaik dan tidak memverifikasi semua klaim faktual secara mandiri. Landasan logika formal dan informal dirujuk pada <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details>
+<summary><h3>A. Merekam dan memecah argumen utama kedua kandidat dalam debat</h3></summary>
+<p><strong>Brief:</strong> Rekaman debat perlu diubah menjadi catatan yang dapat diperiksa, bukan rangkuman kesan. Pemecahan argumen membantu membedakan alasan yang diajukan, kesimpulan yang didukung, dan pernyataan yang sekadar berfungsi sebagai latar, sanggahan, atau ajakan. Groarke (2020) menekankan pentingnya membaca argumen dalam konteks komunikasi, sedangkan Magnus dkk. (2023) menyediakan perangkat untuk menyatakan hubungan premis dan kesimpulan secara terstruktur.</p>
+<h4>Tujuan</h4><p>Peserta dapat menghasilkan peta argumen untuk masing-masing kandidat yang memuat sekurang-kurangnya satu kesimpulan utama, semua premis yang dinyatakan, serta penanda waktu bagi setiap kutipan.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Catat identitas pembicara, urutan giliran, pertanyaan moderator, waktu, dan konteks pernyataan agar kutipan tidak terlepas dari jawaban yang sedang dibahas.</li>
+<li>Bedakan klaim yang sedang dipertahankan dari alasan pendukung, sanggahan terhadap lawan, contoh, penjelasan istilah, dan pernyataan retoris yang belum menjadi premis.</li>
+<li>Gunakan transkripsi setia pada kata-kata penting. Jika ucapan diringkas, beri tanda bahwa kalimat itu parafrasa; jangan memasukkan premis yang tidak diucapkan sebagai kutipan langsung.</li>
+<li>Telusuri penanda seperti “karena”, “maka”, “sebab itu”, dan “namun”, tetapi jangan menganggap kata penghubung tersebut otomatis menunjukkan struktur logis yang benar.</li>
+<li>Jika satu ujaran memuat lebih dari satu kesimpulan, pecah menjadi beberapa unit. Pertahankan hubungan antarklaim melalui nomor atau diagram, bukan dengan menghapus konteksnya.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen adalah kumpulan pernyataan ketika satu atau beberapa pernyataan, yakni premis, ditawarkan sebagai dukungan bagi pernyataan lain, yakni kesimpulan. Notasi sederhana $P_1, P_2, \ldots, P_n \therefore C$ menyatakan bahwa premis-premis $P_i$ diajukan untuk mendukung kesimpulan $C$; tanda itu sendiri belum membuktikan bahwa dukungannya memadai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap kandidat, catat kutipan dan waktu, tulis satu kalimat kesimpulan sementara, lalu cocokkan setiap alasan yang diucapkan dengan premis pendukungnya. Periksa hasilnya dengan pertanyaan: “Apa yang ingin diterima pendengar?” dan “Pernyataan mana yang diberikan sebagai alasan?”; tandai bagian yang masih ambigu untuk ditinjau bersama rekaman.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam contoh debat pemilihan ketua OSIS, Kandidat A menyatakan, “Survei terhadap 40 siswa menunjukkan 28 siswa mendukung jam perpustakaan diperpanjang. Jika terpilih, saya akan mengusulkan pembukaan perpustakaan sampai pukul 16.00. Karena itu, saya punya mandat untuk mengusulkannya.” Catatan awal memisahkan temuan survei sebagai premis faktual, janji mengusulkan sebagai komitmen, dan klaim mandat sebagai kesimpulan; angka 28 dari 40 setara dengan 70% responden, bukan otomatis 70% seluruh siswa. Latihan: dari satu cuplikan debat berdurasi 2 menit, buat transkripsi atau parafrasa bertanda untuk dua argumen, lalu tandai minimal satu premis dan satu kesimpulan pada masing-masing dengan waktu kemunculan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengajarkan pencatatan dan pemetaan, bukan verifikasi kebenaran klaim atau penilaian akhir atas kandidat; pembahasan mutu penalaran diteruskan pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah kemampuan membedakan pernyataan dan opini; peta argumen menjadi bahan untuk memilah jenis klaim pada subbab B, sejalan dengan pengantar argumen Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah mengubah parafrasa pencatat menjadi “premis” yang tidak pernah disampaikan kandidat, lalu menilai kandidat berdasarkan rekonstruksi tersebut.</p>
+</details>
+<details>
+<summary><h3>B. Memilah premis faktual, janji program, dan kesimpulan unggulan</h3></summary>
+<p><strong>Brief:</strong> Debat mencampurkan pernyataan tentang keadaan sekarang, komitmen mengenai tindakan mendatang, dan klaim tentang apa yang patut disimpulkan. Ketiganya dapat berhubungan, tetapi memiliki syarat evaluasi berbeda: klaim faktual memerlukan bukti, janji program memerlukan ukuran kelayakan dan pelaksanaan, sedangkan kesimpulan memerlukan dukungan inferensial. Pembedaan ini selaras dengan pembahasan argumen dan konteks dalam Groarke (2020) serta perangkat penalaran Howard-Snyder dkk. (2009).</p>
+<h4>Tujuan</h4><p>Peserta dapat mengelompokkan sedikitnya enam pernyataan dari debat ke dalam kategori klaim faktual, janji program, atau kesimpulan, serta menjelaskan alasan klasifikasinya.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Premis faktual menyatakan keadaan yang diklaim terjadi atau pernah terjadi, misalnya jumlah peserta kegiatan; kebenarannya bergantung pada bukti yang sesuai.</li>
+<li>Janji program menyatakan tindakan yang akan diupayakan kandidat jika memperoleh jabatan. Janji menunjukkan komitmen, bukan bukti bahwa program telah terlaksana atau pasti berhasil.</li>
+<li>Kesimpulan unggulan ialah klaim utama yang hendak diterima audiens, misalnya bahwa kandidat layak dipilih atau bahwa suatu kebijakan perlu dilakukan.</li>
+<li>Kalimat yang sama dapat memiliki fungsi berbeda dalam konteks berbeda. “Anggaran kegiatan turun” dapat menjadi premis faktual dalam satu argumen, tetapi sekadar klaim yang belum didukung dalam argumen lain.</li>
+<li>Catat modalitas dan ruang lingkup: “akan mengusulkan”, “akan melaksanakan”, “dapat meningkatkan”, dan “pasti meningkatkan” bukan komitmen atau kadar kepastian yang setara.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Premis faktual adalah pernyataan deskriptif yang digunakan sebagai alasan dan dapat diperiksa terhadap bukti; janji program adalah komitmen prospektif; kesimpulan adalah klaim yang didukung oleh premis. Gunakan label $F$ untuk faktual, $J$ untuk janji, dan $K$ untuk kesimpulan sebagai kode pencatatan, bukan sebagai lambang logika universal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Salin tiap pernyataan ke satu baris, lalu beri label berdasarkan fungsi dalam argumennya, bukan berdasarkan topik kalimat. Setelah itu tulis pertanyaan pemeriksaan yang berbeda: sumber apa mendukung $F$, langkah dan sumber daya apa menjelaskan $J$, serta premis mana yang mendukung $K$.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan dalam debat ketua OSIS seorang kandidat mengatakan, “Catatan panitia menunjukkan 120 siswa menghadiri tiga kegiatan bulan lalu; jika terpilih, saya akan mengadakan satu forum aspirasi setiap bulan; karena itu, program saya paling responsif terhadap siswa.” Kalimat pertama berkategori $F$ dan perlu diperiksa pada catatan panitia; kalimat kedua berkategori $J$; kalimat ketiga berkategori $K$. Namun, angka kehadiran saja belum menunjukkan bahwa program kandidat paling responsif: diperlukan alasan yang menghubungkan jumlah peserta dengan responsivitas dan perbandingan yang relevan. Latihan: klasifikasikan enam pernyataan dari sebuah debat, masing-masing dua per kategori, dan tuliskan satu jenis bukti atau pemeriksaan yang sesuai bagi setiap pernyataan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan apakah data tertentu benar atau apakah janji dapat dilaksanakan; audit bukti dan penilaian dukungan dibahas pada subbab C.</p>
+<h4>Keterkaitan</h4><p>Peta premis-kesimpulan dari subbab A menjadi prasyarat; klasifikasi ini menyiapkan evaluasi argumen informal dan konteksnya sebagaimana dibahas Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah memperlakukan janji “akan mengusulkan program” seolah-olah bukti bahwa program itu sudah didukung mayoritas atau pasti menghasilkan manfaat.</p>
+</details>
+<details>
+<summary><h3>C. Menilai validitas, kekuatan induktif, serta potensi lompatan logika</h3></summary>
+<p><strong>Brief:</strong> Evaluasi argumen perlu memisahkan bentuk inferensi dari kebenaran premis. Argumen deduktif dinilai valid jika tidak mungkin semua premisnya benar sementara kesimpulannya salah; argumen induktif dinilai menurut seberapa kuat premis membuat kesimpulan mungkin benar. Hansen (2020) mengingatkan bahwa penilaian kekeliruan perlu mempertimbangkan pola dan konteks, bukan sekadar memberi label pada lawan debat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menganalisis dua argumen debat dengan mengidentifikasi jenis inferensinya, menilai validitas atau kekuatan induktif secara tepat, dan menyebutkan satu potensi lompatan logika beserta alasan.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Validitas adalah sifat hubungan deduktif antara premis dan kesimpulan, bukan jaminan bahwa premis faktual benar. Argumen valid dengan premis benar disebut kukuh.</li>
+<li>Pada generalisasi dari sampel, periksa ukuran sampel, cara pemilihan responden, keterwakilan, tingkat respons, dan apakah kesimpulan melampaui populasi yang diteliti.</li>
+<li>Dalam argumen sebab-akibat, urutan waktu atau korelasi saja tidak cukup untuk menetapkan sebab; pertimbangkan penjelasan alternatif dan bukti pembanding yang tersedia.</li>
+<li>Lompatan logika terjadi ketika ada tahap pendukung yang hilang atau tidak memadai, misalnya dari dukungan sebagian responden langsung ke klaim dukungan seluruh organisasi.</li>
+<li>Hindari menyebut suatu argumen “sesat” hanya karena kesimpulannya tidak disukai. Nyatakan pola yang dipersoalkan, bukti yang kurang, dan dampaknya terhadap dukungan kesimpulan.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen deduktif valid bila tidak ada penafsiran yang membuat seluruh premis benar dan kesimpulan salah. Untuk argumen induktif, gunakan penilaian beralasan seperti lemah, sedang, atau kuat dengan menyebut bukti dan batas inferensinya; label tersebut bukan nilai numerik baku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rekonstruksi premis dan kesimpulan, kemudian tentukan apakah argumen mengklaim kepastian deduktif atau dukungan probabilistik. Untuk deduksi, uji kemungkinan premis benar dan kesimpulan salah; untuk induksi, periksa mutu data, relevansi premis, cakupan kesimpulan, dan alternatif yang belum disingkirkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam debat OSIS, Kandidat B berkata, “Dari 20 siswa yang saya wawancarai di kantin, 15 menginginkan jam buka perpustakaan lebih panjang. Jadi, mayoritas seluruh siswa pasti menginginkannya.” Data yang disebutkan mendukung kesimpulan terbatas bahwa 15 dari 20 responden wawancara menginginkan perubahan itu, yaitu 75% dari sampel. Namun, sampel yang diambil di kantin belum tentu mewakili seluruh siswa, dan kata “pasti” melampaui dukungan survei tersebut; ini merupakan generalisasi induktif yang belum cukup kuat, bukan kontradiksi deduktif yang otomatis terbukti. Latihan: nilai satu klaim survei dari debat dengan mencatat ukuran dan cara pemilihan sampel, populasi sasaran, serta satu simpulan yang lebih terbatas dan didukung data.</p>
+<h4>Batas Cakupan</h4><p>Penilaian ini tidak menggantikan pemeriksaan statistik atau verifikasi dokumen; fokusnya ialah mengenali bentuk dukungan dan batas kesimpulan, dengan pembahasan kekeliruan yang lebih luas tersedia pada Hansen (2020).</p>
+<h4>Keterkaitan</h4><p>Subbab A dan B menyediakan peta serta klasifikasi klaim; hasil evaluasi di sini menjadi dasar matriks perbandingan pada subbab D dan mengikuti pembedaan deduksi-induksi dalam Howard-Snyder dkk. (2009).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyebut argumen valid hanya karena premisnya terdengar masuk akal, padahal validitas menguji hubungan logis premis dengan kesimpulan.</p>
+</details>
+<details>
+<summary><h3>D. Menyusun matriks perbandingan kesehatan argumen secara netral</h3></summary>
+<p><strong>Brief:</strong> Matriks membantu membandingkan argumen kedua kandidat dengan kriteria yang sama dan jejak bukti yang dapat ditinjau. Netralitas bukan berarti menyamakan nilai semua argumen, melainkan menerapkan ukuran konsisten, memisahkan kualitas penalaran dari kesukaan politik, dan mencatat ketidakpastian. Groarke (2020) membahas evaluasi argumen informal sebagai kegiatan yang peka terhadap isi dan konteks, bukan sekadar hitung-hitungan skor.</p>
+<h4>Tujuan</h4><p>Peserta dapat menyusun satu matriks dua kandidat yang memuat sekurang-kurangnya lima kriteria, bukti pendukung tiap penilaian, dan catatan ketidakpastian tanpa menggunakan kriteria yang berubah-ubah.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Pilih kriteria sebelum menilai: kejelasan kesimpulan, relevansi premis, mutu bukti, kecukupan hubungan inferensial, tanggapan terhadap keberatan, dan keterlacakan sumber.</li>
+<li>Gunakan skala kualitatif yang didefinisikan, misalnya “memadai”, “sebagian”, dan “belum ditunjukkan”; jangan menganggap angka skor sebagai ukuran objektif tanpa aturan dan pembenaran.</li>
+<li>Berikan kutipan atau penanda waktu sebagai dasar setiap penilaian. Jika bukti tidak tersedia, tulis “belum dapat dinilai” alih-alih menganggap klaim salah.</li>
+<li>Bandingkan kriteria yang sama untuk kedua kandidat, tetapi jangan memaksa kesimpulan bahwa keduanya setara jika bukti menunjukkan perbedaan.</li>
+<li>Pisahkan mutu argumen dari mutu karakter, gaya bicara, dan kelayakan program secara keseluruhan; masing-masing memerlukan penilaian dan bukti tersendiri.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Matriks perbandingan adalah tabel yang menyandingkan kriteria, bukti, dan penilaian setiap argumen. Dengan $M_{ij}$ sebagai catatan untuk kandidat $i$ pada kriteria $j$, isi sel sebaiknya berupa dasar penilaian singkat dan status bukti, bukan hanya angka tanpa penjelasan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan kriteria dan arti setiap kategori sebelum membaca ulang argumen, lalu isi bukti untuk Kandidat A dan B secara berpasangan. Minta penelaah kedua memeriksa kutipan dan konsistensi kriteria; catat perbedaan penilaian beserta alasannya dan jangan menghitung skor gabungan kecuali bobotnya dinyatakan terbuka.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk contoh survei perpustakaan, matriks ringkas dapat memuat “kejelasan klaim: memadai”, “ukuran sampel: disebutkan, 20”, “keterwakilan: belum ditunjukkan”, “kecocokan kesimpulan dengan data: sebagian”, dan “sumber data: wawancara di kantin menurut pernyataan kandidat”. Penilaian tersebut tidak mengubah 15 dari 20 menjadi bukti dukungan mayoritas seluruh siswa; ia mencatat apa yang diketahui dan yang belum dibuktikan. Latihan: buat matriks untuk dua kandidat dengan lima kriteria yang sama, sedikitnya satu kutipan atau waktu per kandidat, serta satu kolom catatan ketidakpastian; minta seorang teman memeriksa konsistensinya.</p>
+<h4>Batas Cakupan</h4><p>Matriks mengatur bukti argumen yang dianalisis dan tidak menjadi peringkat otomatis atas calon ketua atau pengganti keputusan pemilih.</p>
+<h4>Keterkaitan</h4><p>Penilaian dari subbab C merupakan prasyarat pengisian; hasil matriks diringkas secara bertanggung jawab dalam laporan pada subbab E, sesuai pendekatan evaluasi argumen Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menjumlahkan skor yang bobot dan definisinya tidak disepakati, lalu menyajikan hasilnya seolah-olah sebagai ukuran netral yang pasti.</p>
+</details>
+<details>
+<summary><h3>E. Laporan ringkas evaluasi debat berbasis kriteria logika baku</h3></summary>
+<p><strong>Brief:</strong> Laporan ringkas menyampaikan temuan yang dapat ditelusuri: klaim utama, kualitas dukungan, kekuatan dan keterbatasan, serta hal yang masih perlu diperiksa. Istilah logika harus digunakan sesuai maknanya; validitas tidak sama dengan kebenaran, dan kekuatan induktif tidak memberikan kepastian. Pembedaan ini sejalan dengan Magnus dkk. (2023), sementara kehati-hatian dalam mengidentifikasi kekeliruan didukung oleh Hansen (2020).</p>
+<h4>Tujuan</h4><p>Peserta dapat menulis laporan evaluasi sepanjang 150–250 kata yang membahas kedua kandidat menggunakan minimal tiga kriteria logika, menyertakan bukti spesifik, dan menyatakan sedikitnya satu batas penilaian.</p>
+<h4>Poin bahasan</h4><ul>
+<li>Buka dengan ruang lingkup: debat atau cuplikan yang diperiksa, pertanyaan evaluasi, dan kriteria yang dipakai.</li>
+<li>Ringkas argumen utama masing-masing kandidat tanpa mengubah kutipan atau mengabaikan premis yang melemahkan kesimpulan.</li>
+<li>Laporkan status bukti faktual dan mutu inferensi secara terpisah; untuk klaim yang belum terverifikasi, nyatakan bahwa statusnya belum dapat dipastikan.</li>
+<li>Gunakan istilah teknis secara tepat: “valid” untuk hubungan deduktif, “kukuh” bagi argumen valid dengan premis benar, dan “kuat” atau “lemah” untuk dukungan induktif.</li>
+<li>Tutup dengan kesimpulan terbatas pada bukti dan kriteria. Sebutkan bagian debat atau dokumen tambahan yang diperlukan sebelum membuat penilaian lebih luas.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4><p>Laporan evaluasi adalah sintesis ringkas atas argumen, bukti, dan penilaian dengan batas inferensi yang dinyatakan. Label “belum terverifikasi” menunjukkan keterbatasan pemeriksaan, bukan putusan bahwa klaim itu palsu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun laporan dalam empat bagian: ruang lingkup dan kriteria; ringkasan argumen A dan B; evaluasi dukungan beserta bukti; serta batas dan simpulan. Sebelum diserahkan, cocokkan setiap kalimat penilaian dengan catatan debat atau matriks, periksa istilah validitas dan kekuatan induktif, lalu hapus klaim yang melampaui bukti.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh rumusan yang terbatas: “Kandidat B menyebut 15 dari 20 siswa yang diwawancarai di kantin menginginkan jam perpustakaan lebih panjang. Angka tersebut menunjukkan 75% responden wawancara, tetapi cara pemilihan responden belum menunjukkan bahwa sampel mewakili seluruh siswa. Karena itu, data yang disampaikan mendukung adanya minat dalam kelompok wawancara, tetapi belum cukup untuk memastikan mayoritas seluruh siswa menginginkan perubahan. Penilaian ini terbatas pada klaim dalam cuplikan dan belum memeriksa catatan survei.” Latihan: tulis laporan 150–250 kata tentang dua kandidat berdasarkan matriks subbab D; tandai tiga kriteria yang digunakan dan cantumkan sekurang-kurangnya satu batas bukti.</p>
+<h4>Batas Cakupan</h4><p>Laporan ini menilai argumen yang terekam, bukan keseluruhan kapasitas kepemimpinan, niat kandidat, ataupun kebenaran semua informasi di luar cuplikan.</p>
+<h4>Keterkaitan</h4><p>Subbab A–D menjadi prasyarat penyusunan laporan; untuk memperdalam bentuk deduksi dan penilaian argumen, gunakan Magnus dkk. (2023) serta pembahasan kekeliruan Hansen (2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyimpulkan seorang kandidat pasti benar atau pasti layak dipilih hanya karena satu argumennya valid, tanpa menilai kebenaran premis dan bukti lain yang relevan.</p>
+</details>
 </details>
