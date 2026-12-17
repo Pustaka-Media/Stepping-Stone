@@ -55,7 +55,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat $n$ dengan $n&lt;n-2$. <strong>Kunci:</strong> Andaikan ada. Menambahkan $2$ pada kedua ruas memberi $n+2&lt;n$, yang tidak benar karena $n+2&gt;n$. Maka tidak ada bilangan bulat demikian.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Struktur dasar ini digunakan kembali saat menegasikan klaim berkuantor pada Subbab B. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.1.</p>
 <h4>Kesalahan umum</h4>
@@ -84,7 +84,7 @@
 <li><strong>Latihan 2:</strong> Nyatakan negasi “untuk setiap bilangan real $x$, $x^2\ge0$”. <strong>Kunci:</strong> Negasinya “ada bilangan real $x$ sehingga $x^2&lt;0$”. Negasi ini salah karena kuadrat bilangan real selalu tidak negatif.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini membahas negasi yang diperlukan dalam pembuktian kontradiksi Buku 16, bukan teori logika formal. Tata bahasa bukti umum ada di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Negasi yang tepat menjadi langkah awal struktur bukti pada Subbab A. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.1.</p>
 <h4>Kesalahan umum</h4>
@@ -113,7 +113,7 @@
 <li><strong>Latihan 2:</strong> Buktikan $8\nmid 30$. <strong>Kunci:</strong> Andaikan $30=8k$. Pembagian memberi $30/8=3+6/8$, sehingga $3&lt;30/8&lt;4$. Nilai tersebut bukan bilangan bulat, bertentangan dengan $k\in\mathbb Z$. Jadi, $8\nmid30$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah penggunaan keterbagian dalam pembuktian kontradiksi Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Definisi keterbagian membantu mengubah asumsi menjadi persamaan yang dapat diuji, seperti pada Subbab A. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.1.</p>
 <h4>Kesalahan umum</h4>
@@ -142,7 +142,7 @@
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt{17}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{17}=\frac{p}{q}$ dengan $q\ne 0$ dan $\gcd(p,q)=1$. Persamaan $p^2=17q^2$ menunjukkan $17\mid p$, lalu tulis $p=17r$ sehingga $q^2=17r^2$ dan $17\mid q$. Pertentangan dengan $\gcd(p,q)=1$ membuktikan klaim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini menerapkan kontradiksi pada pecahan sederhana dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Strategi pecahan sederhana memperluas penggunaan keterbagian pada Subbab C. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.1.</p>
 <h4>Kesalahan umum</h4>
@@ -171,7 +171,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada real $z$ yang memenuhi $3z\ge21$ dan $z&lt;6$. <strong>Kunci:</strong> Dari $3z\ge21$, pembagian dengan 3 memberi $z\ge7$. Bersama $z&lt;6$, diperoleh $7\le z&lt;6$, mustahil karena $7&gt;6$. Jadi tidak ada $z$ demikian.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pemeriksaan rantai kontradiksi dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan tiap implikasi melengkapi struktur bukti pada Subbab A dan penerapannya pada Subbab B–D. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.1.</p>
 <h4>Kesalahan umum</h4>
@@ -206,7 +206,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat $m$ dengan $m^2=-1$. <strong>Kunci:</strong> Andaikan ada $m\in\mathbb Z$ dengan $m^2=-1$. Kuadrat bilangan bulat tidak negatif, sehingga persamaan itu memberi $0\leq-1$, mustahil. Jadi tidak ada bilangan bulat tersebut.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah negasi dalam pembuktian kontradiksi di Buku 16, bukan tata bahasa bukti umum di Buku 14 atau bukti langsung dan kontraposisi di Buku 15. Contoh penyangkal, kasus, dan konstruktif dibahas di Buku 17, induksi di Buku 18–19, sedangkan logika formal berada di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Negasi yang tepat menjadi asumsi awal untuk langkah penurunan kontradiksi pada Subbab B. Sumber: Velleman, D. J. (2019), How to Prove It, Bab 3.2.</p>
 <h4>Kesalahan umum</h4>
@@ -235,7 +235,7 @@
 <li><strong>Latihan 2:</strong> Untuk $z\in\mathbb R$, buktikan $z^2+5\ne0$. <strong>Kunci:</strong> Andaikan $z^2+5=0$. Dari $z^2\geq0$ didapat $z^2+5\geq5$, sehingga jumlah itu tidak mungkin nol. Jadi $z^2+5\ne0$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pengelolaan asumsi sementara dalam pembuktian kontradiksi di Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Asumsi sementara yang tertata membantu pembaca mengidentifikasi kontradiksi pada Subbab C. Sumber: Velleman, D. J. (2019), How to Prove It, Bab 3.2.</p>
 <h4>Kesalahan umum</h4>
@@ -264,7 +264,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada $v\in\mathbb R$ dengan $v^2+4&lt;0$. <strong>Kunci:</strong> Andaikan $v^2+4&lt;0$. Sifat kuadrat memberi $v^2+4\geq4&gt;0$, yang bertentangan dengan asumsi. Jadi tidak ada $v$ demikian.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah mengenali pertentangan yang menopang pembuktian kontradiksi di Buku 16. Tata bahasa bukti umum ada di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemilihan fakta dasar yang sesuai menyiapkan penyusunan argumen bertahap pada Subbab D. Sumber: Velleman, D. J. (2019), How to Prove It, Bab 3.2.</p>
 <h4>Kesalahan umum</h4>
@@ -293,7 +293,7 @@
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt{11}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{11}=r/s$ dengan $\gcd(r,s)=1$ dan $s\ne0$. Maka $r^2=11s^2$, sehingga $11\mid r$. Dengan $r=11j$, diperoleh $s^2=11j^2$, jadi $11\mid s$, bertentangan dengan bentuk sederhana.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Contoh rantai deduksi di sini digunakan untuk struktur kontradiksi Buku 16, bukan tata bahasa bukti umum di Buku 14 atau bukti langsung dan kontraposisi di Buku 15. Contoh penyangkal, kasus, dan konstruktif ada di Buku 17, induksi di Buku 18–19, sedangkan logika formal dibahas di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh ini menerapkan asumsi sementara dari Subbab B dan pertentangan dari Subbab C. Sumber: Velleman, D. J. (2019), How to Prove It, Bab 3.2.</p>
 <h4>Kesalahan umum</h4>
@@ -322,7 +322,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada $h\in\mathbb R$ dengan $h^2+8&lt;0$. <strong>Kunci:</strong> Andaikan $h^2+8&lt;0$. Karena $h^2\geq0$, maka $h^2+8\geq8&gt;0$, suatu pertentangan. Jadi tidak ada $h$ yang memenuhi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Pemilihan jenis pertentangan dibatasi pada penerapannya dalam bukti kontradiksi Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemilihan pertentangan yang jelas memudahkan penulisan simpulan akhir pada Subbab F. Sumber: Velleman, D. J. (2019), How to Prove It, Bab 3.2.</p>
 <h4>Kesalahan umum</h4>
@@ -351,7 +351,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada $d\in\mathbb R$ dengan $d^2+12=0$. <strong>Kunci:</strong> Andaikan $d^2+12=0$. Karena $d^2\geq0$, maka $d^2+12\geq12&gt;0$, berlawanan dengan persamaan nol. Jadi tidak ada bilangan real yang memenuhi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Penutup yang dibahas berlaku untuk pembuktian kontradiksi dalam Buku 16, bukan tata bahasa bukti umum di Buku 14 atau bukti langsung dan kontraposisi di Buku 15. Contoh penyangkal, kasus, dan konstruktif dibahas di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini merangkum penggunaan negasi, asumsi, dan pertentangan dari Subbab A–E. Sumber: Velleman, D. J. (2019), How to Prove It, Bab 3.2.</p>
 <h4>Kesalahan umum</h4>
@@ -385,7 +385,7 @@
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt5$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt5=p/q$ sederhana. Persamaan $p^2=5q^2$ memberi $5 \mid p$. Dengan $p=5t$, diperoleh $q^2=5t^2$, sehingga $5 \mid q$. Ini bertentangan dengan $\gcd(p,q)=1$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi keirasionalan di Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pola pecahan sederhana ini menjadi dasar bagi pembahasan akar bilangan prima lain. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -414,7 +414,7 @@
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt{30}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{30}=p/q$ sederhana. Persamaan $p^2=30q^2$ memaksa $p$ genap. Dengan $p=2t$, diperoleh $2t^2=15q^2$. Karena 15 ganjil, $q^2$ genap, sehingga $q$ genap. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi keirasionalan di Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Argumen paritas melengkapi metode keterbagian prima pada Subbab A. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -443,7 +443,7 @@
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt[3]{10}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt[3]{10}=p/q$ sederhana. Persamaan $p^3=10q^3$ membuat pangkat faktor 2 di kiri kelipatan 3. Di kanan pangkat itu satu ditambah kelipatan 3, sebab 10 mengandung satu faktor 2. Mustahil, jadi akar tersebut irasional.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi keirasionalan di Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Metode pangkat prima memperluas penggunaan keterbagian yang diperkenalkan pada akar kuadrat. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -472,7 +472,7 @@
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt{7/3}$ irasional. <strong>Kunci:</strong> Andaikan $\sqrt{7/3}=p/q$ sederhana. Maka $3p^2=7q^2$. Pangkat faktor 3 di kiri ganjil, sedangkan di kanan genap karena 7 tidak habis dibagi 3 dan $q^2$ memiliki pangkat faktor 3 genap. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi keirasionalan di Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan perbandingan faktor prima pada radikan berbentuk pecahan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -501,7 +501,7 @@
 <li><strong>Latihan 2:</strong> Buktikan $\sqrt3+\sqrt7$ irasional. <strong>Kunci:</strong> Andaikan jumlahnya $s$ rasional. Maka $s^2=10+2\sqrt{21}$, sehingga $\sqrt{21}=(s^2-10)/2$ rasional. Jika $\sqrt{21}=p/q$ sederhana, $p^2=21q^2$ memberi $3 \mid p$. Tulis $p=3t$; diperoleh $3t^2=7q^2$, sehingga $3 \mid q$. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi keirasionalan di Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Argumen ini menggabungkan hasil keirasionalan akar dengan operasi aljabar dan cocok setelah Subbab A–D. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -535,7 +535,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa tidak ada bilangan bulat negatif terkecil. <strong>Kunci:</strong> Andaikan m bilangan bulat negatif terkecil. Bilangan m−1 adalah bilangan bulat negatif dan m−1&lt;m. Ini bertentangan dengan sifat m sebagai bilangan terkecil. Jadi, tidak ada bilangan bulat negatif terkecil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Gagasan mengandaikan adanya anggota terbesar menjadi dasar untuk membuktikan ketakhinggaan himpunan bilangan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
@@ -564,7 +564,7 @@
 <li><strong>Latihan 2:</strong> Buktikan ketakhinggaan prima memakai N′=2p<sub>1</sub>…p<sub>k</sub>−1. <strong>Kunci:</strong> Andaikan daftar memuat semua prima. N′ adalah bilangan ganjil lebih besar dari 1, sehingga memiliki faktor prima q. Untuk setiap p<sub>i</sub>, N′ menyisakan −1 saat dibagi p<sub>i</sub>, jadi q bukan salah satu prima dalam daftar. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Argumen Euclid memperlihatkan bagaimana faktor bilangan yang dibentuk dapat menentang anggapan bahwa daftar sudah lengkap. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
@@ -593,7 +593,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa bilangan positif berbentuk 4k+1 berjumlah tak hingga. <strong>Kunci:</strong> Andaikan ada anggota terbesar m=4k+1. Bilangan m+4=4(k+1)+1 juga positif dan berbentuk 4k+1, serta lebih besar daripada m. Kontradiksi, sehingga himpunan itu tak hingga.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pola penambahan tetap menghubungkan struktur bilangan dengan pembuktian bahwa suatu himpunan tidak berhingga. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
@@ -622,7 +622,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa tidak ada rasional terbesar yang kurang dari 1. <strong>Kunci:</strong> Andaikan r rasional terbesar yang kurang dari 1. Bilangan s=(r+1)/2 rasional, memenuhi r&lt;s&lt;1, sehingga s juga kurang dari 1 tetapi lebih besar daripada r. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Konstruksi rasional baru menunjukkan bahwa anggapan tentang daftar berhingga dapat diuji dengan membangun anggota tambahan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
@@ -651,7 +651,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa himpunan bilangan segitiga positif tak hingga. <strong>Kunci:</strong> Andaikan ada bilangan segitiga terbesar T<sub>n</sub>=n(n+1)/2. Bilangan T<sub>n+1</sub>=(n+1)(n+2)/2 juga bilangan segitiga dan T<sub>n+1</sub>−T<sub>n</sub>=n+1&gt;0. Kontradiksi, jadi himpunan bilangan segitiga positif tak hingga.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Strategi anggota terbesar dapat digunakan pada himpunan yang mempunyai aturan untuk menghasilkan anggota baru. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.3.</p>
 <h4>Kesalahan umum</h4>
@@ -685,7 +685,7 @@
 <li><strong>Latihan 2:</strong> Buktikan {10, 20} ∩ {30, 40} = ∅. <strong>Kunci:</strong> Andaikan x berada pada irisan. Maka x harus sama dengan salah satu dari 10, 20 dan sekaligus salah satu dari 30, 40. Kedua daftar tidak memiliki bilangan yang sama, sehingga tidak ada x demikian.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai definisi irisan yang menjadi dasar pembahasan selisih dan komplemen himpunan. Sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -714,7 +714,7 @@
 <li><strong>Latihan 2:</strong> Buktikan {−3, 0} ⊈ {−3, 1}. <strong>Kunci:</strong> Andaikan inklusi berlaku. Karena 0 ∈ {−3, 0}, harus berlaku 0 ∈ {−3, 1}. Tetapi 0 berbeda dari −3 dan 1. Ini kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melengkapi pembuktian inklusi dengan menekankan satu anggota sebagai saksi penyangkal. Sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -743,7 +743,7 @@
 <li><strong>Latihan 2:</strong> Buktikan {7, 9} ≠ {7, 11}. <strong>Kunci:</strong> Andaikan sama. Anggota 9 pada himpunan pertama harus berada pada himpunan kedua, tetapi 9 berbeda dari 7 dan 11. Maka kesamaan tidak berlaku.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggunakan konsep inklusi dua arah untuk memahami kesamaan himpunan. Sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -772,7 +772,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada A dan B dengan A ∩ B = ∅, A ∪ B = {p}, p ∈ A, dan p ∈ B. <strong>Kunci:</strong> Keanggotaan p pada A dan B memberikan p ∈ A ∩ B, bertentangan dengan irisan kosong. Syarat gabungan tidak menghapus kontradiksi itu.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggabungkan definisi irisan dan gabungan untuk menguji konsistensi syarat. Sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -801,7 +801,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak mungkin suatu himpunan A dengan |A| = 5 menjadi bagian dari B = {a, b, c, d}. <strong>Kunci:</strong> Jika A ⊆ B, maka |A| ≤ |B| = 4. Ini bertentangan dengan |A| = 5.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai inklusi dan kardinalitas untuk membuktikan kemustahilan pada himpunan hingga. Sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -830,7 +830,7 @@
 <li><strong>Latihan 2:</strong> Untuk U = {0, 1, 2, 3, 4, 5} dan C = {0, 2, 4}, buktikan C ∪ Cᶜ = U. <strong>Kunci:</strong> Andaikan ada x ∈ U yang tidak berada di C ∪ Cᶜ. Karena x ∉ C, definisi komplemen memberi x ∈ Cᶜ, sehingga x berada di gabungan. Kontradiksi; jadi gabungan itu U.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi dalam Buku 16. Tata bahasa bukti umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, contoh penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memperluas penggunaan irisan dengan memahami komplemen relatif terhadap semesta. Sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -864,7 +864,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada n∈Z dengan 2n+1=8. <strong>Kunci:</strong> Andaikan ada. Persamaan memberi 2n=7, padahal 2n genap dan 7 ganjil. Pertentangan ini membuktikan tidak ada n tersebut.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pola ini menjadi dasar untuk membandingkan dua strategi bukti yang berbeda. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
@@ -893,7 +893,7 @@
 <li><strong>Latihan 2:</strong> Buktikan jika n² ganjil, maka n ganjil, dengan kontradiksi. <strong>Kunci:</strong> Andaikan n² ganjil dan n genap. Tulis n=2k; maka n²=4k² genap, bertentangan dengan n² ganjil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Perbandingan asumsi memperjelas bahwa kontraposisi dan kontradiksi bukan nama bagi langkah yang sama. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
@@ -922,7 +922,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat ganjil yang hasil kalinya dengan 2 bernilai ganjil. <strong>Kunci:</strong> Andaikan n ganjil dan 2n ganjil. Namun 2n habis dibagi 2, sehingga genap. Bilangan itu tidak mungkin sekaligus genap dan ganjil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Negasi yang tepat menentukan asumsi awal sebelum pertentangan dibangun. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
@@ -951,7 +951,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan 3n=10. <strong>Kunci:</strong> Andaikan ada. Karena n bulat, 3n habis dibagi 3. Namun 10 tidak habis dibagi 3. Pertentangan membuktikan klaim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Memilih strategi secara sadar menghindarkan pembaca dari mencampuradukkan bentuk bukti. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
@@ -980,7 +980,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan 4n+1=14. <strong>Kunci:</strong> Andaikan ada. Persamaan memberi 4n=13, tetapi 4n habis dibagi 4 sedangkan 13 tidak. Pertentangan ini membuktikan klaim.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan struktur bukti memperkuat pemahaman tentang perbedaan strategi dan fungsi pertentangan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.1.</p>
 <h4>Kesalahan umum</h4>
@@ -1014,7 +1014,7 @@
 <li><strong>Latihan 2:</strong> Jika bilangan bulat n memenuhi n²=8, buktikan bahwa n bukan ganjil. <strong>Kunci:</strong> Andaikan n ganjil, sehingga n=2k+1. Maka n²=4k(k+1)+1, yang bersisa 1 saat dibagi 4, sedangkan 8 bersisa 0. Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya memilih kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemilihan negasi yang tepat menjadi langkah awal untuk membaca struktur bukti kontradiksi. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1043,7 +1043,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa kuadrat bilangan ganjil tidak mungkin genap. <strong>Kunci:</strong> Andaikan n ganjil dan n² genap. Tulis n=2k+1. Maka n²=4k²+4k+1=2(2k²+2k)+1, yang ganjil. Ini bertentangan dengan asumsi n² genap.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya memilih kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Paritas menyediakan fakta aritmetika sederhana untuk menguji apakah asumsi sementara dapat dipertahankan. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1072,7 +1072,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan 3n=1. <strong>Kunci:</strong> Andaikan 3n=1. Ruas kiri habis dibagi 3, sedangkan 1 bersisa 1 saat dibagi 3. Sisa kedua ruas berbeda, sehingga persamaan mustahil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya memilih kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Teknik sisa bagi memperkaya pilihan fakta aritmetika untuk membangun pertentangan yang tepat. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1101,7 +1101,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan 2n&lt;0 dan n≥0. <strong>Kunci:</strong> Dari n≥0 diperoleh 2n≥0. Ini bertentangan dengan asumsi 2n&lt;0, sehingga kedua syarat tidak dapat berlaku bersamaan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya memilih kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Ketaksamaan memberi cara memilih pertentangan ketika batas numerik lebih informatif daripada bentuk bilangan. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1130,7 +1130,7 @@
 <li><strong>Latihan 2:</strong> Periksa apakah a+b=15 bertentangan dengan asumsi a dan b tidak keduanya genap. <strong>Kunci:</strong> Tidak. Contoh a=2 dan b=13 memenuhi jumlah 15 dan tidak keduanya genap. Jadi asumsi tersebut tidak menghasilkan kontradiksi; yang mustahil ialah asumsi keduanya genap.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya memilih kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, metode langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan kecocokan membantu pembaca membedakan kontradiksi yang membuktikan klaim dari alasan yang hanya tampak meyakinkan. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1156,7 +1156,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Bilangan bulat genap berbentuk 2k, sedangkan bilangan bulat ganjil berbentuk 2k+1, untuk suatu bilangan bulat k. Pecahan rasional p/q memiliki p dan q bilangan bulat serta q &ne; 0; bentuk paling sederhana berarti pembilang dan penyebut tidak memiliki faktor persekutuan positif selain 1.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Andaikan $\sqrt{6}=\frac{p}{q}$ dengan $q\ne 0$ dan $\gcd(p,q)=1$. Dari p²=2q², simpulkan p genap, lalu substitusikan p=2k untuk menyimpulkan q genap; ini bertentangan dengan bentuk paling sederhana.</p>
+<p>Andaikan $\sqrt{6}=\frac{p}{q}$ dengan $q\ne 0$ dan $\gcd(p,q)=1$. Dari $p^2=6q^2=2(3q^2)$, simpulkan $p$ genap, lalu substitusikan $p=2k$ sehingga $2k^2=3q^2$ untuk menyimpulkan $q$ genap; ini bertentangan dengan bentuk paling sederhana.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Buktikan $\sqrt{6}$ irasional dengan paritas. Andaikan $\sqrt{6}=\frac{p}{q}$ dengan $p,q\in\mathbb{Z}$, $q\ne 0$, dan pecahan paling sederhana. Maka $p^2=6q^2=2(3q^2)$, sehingga $p^2$ genap. Jika $p$ ganjil, tulis $p=2k+1$ sehingga $p^2=4k^2+4k+1$ ganjil; jadi $p$ genap. Tulis $p=2k$, maka $4k^2=6q^2$, sehingga $2k^2=3q^2$. Ruas kiri genap sehingga $3q^2$ genap; karena $3$ ganjil, $q^2$ dan $q$ harus genap. Jadi $p$ dan $q$ sama-sama genap, bertentangan dengan bentuk paling sederhana.</li>
@@ -1164,7 +1164,7 @@
 <li><strong>Latihan 2:</strong> Jika $2k^2=3q^2$ untuk $k,q\in\mathbb{Z}$, tunjukkan $q$ genap dengan kontradiksi. <strong>Kunci:</strong> Andaikan $q$ ganjil, sehingga $q^2$ ganjil dan hasil kali $3q^2$ ganjil. Ini bertentangan dengan ruas kiri $2k^2$ yang genap.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Paritas memberi alat untuk menurunkan pertentangan dari dugaan rasionalitas. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1193,7 +1193,7 @@
 <li><strong>Latihan 2:</strong> Jika y tidak nol dan y genap, bagaimana hubungan |y/2| dengan |y|? <strong>Kunci:</strong> 0&lt;|y/2|&lt;|y|.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Argumen ini menggabungkan paritas dengan pemilihan solusi terkecil untuk menurunkan kontradiksi. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1222,7 +1222,7 @@
 <li><strong>Latihan 2:</strong> Mengapa k(k+1) selalu genap? <strong>Kunci:</strong> Dua bilangan bulat berurutan memiliki satu bilangan genap.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Sifat sisa kuadrat ganjil dapat membantu menguji klaim tentang bilangan bulat melalui paritas. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1251,7 +1251,7 @@
 <li><strong>Latihan 2:</strong> Sebutkan kemungkinan sisa kuadrat bilangan bulat modulo 4. <strong>Kunci:</strong> Hanya 0 dan 1.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Perbandingan sisa kuadrat memperluas penggunaan paritas untuk menolak kemungkinan suatu persamaan bilangan bulat. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1280,7 +1280,7 @@
 <li><strong>Latihan 2:</strong> Dapatkah papan dengan 6 petak hitam dan 8 petak putih ditutup seluruhnya oleh domino standar? <strong>Kunci:</strong> Tidak, karena setiap domino menutup satu petak dari tiap warna.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Argumen pewarnaan menggunakan jumlah yang tetap untuk menghasilkan kontradiksi pada dugaan penutupan. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1309,7 +1309,7 @@
 <li><strong>Latihan 2:</strong> Berapa jumlah derajat graf dengan 7 sisi? <strong>Kunci:</strong> 14.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Identitas jumlah derajat mengubah sifat paritas menjadi batasan pada struktur graf berhingga. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -1343,7 +1343,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan real terbesar. <strong>Kunci:</strong> Andaikan x terbesar. Bilangan real x+1 lebih besar daripada x, bertentangan dengan anggapan tersebut.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Penggunaan bilangan antara menjadi dasar untuk memahami argumen batas. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -1372,7 +1372,7 @@
 <li><strong>Latihan 2:</strong> Buktikan setiap bilangan bulat positif n dapat ditulis sebagai jumlah bilangan bulat positif ganjil pertama: n²=1+3+...+(2n−1). <strong>Kunci:</strong> Ambil kegagalan terkecil n. Untuk n=1 benar. Jika berlaku pada n−1, jumlahnya (n−1)²; menambah 2n−1 menghasilkan n². Kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Prinsip ini menyediakan saksi terkecil untuk membangun kontradiksi. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -1401,7 +1401,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan rasional terkecil di interval terbuka (2,5). <strong>Kunci:</strong> Andaikan x terkecil. Ambil y=(x+2)/2. Karena x rasional dan 2&lt;x&lt;5, y rasional serta 2&lt;y&lt;x&lt;5. Maka y anggota interval dan lebih kecil daripada x, kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Kerapatan rasional menjelaskan mengapa interval terbuka tidak memiliki ekstrem rasional. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -1430,7 +1430,7 @@
 <li><strong>Latihan 2:</strong> Tunjukkan bahwa $0$ adalah batas bawah himpunan $\{x\in\mathbb{R}: x\geq 0\}$. <strong>Kunci:</strong> Andaikan $0$ bukan batas bawah. Maka ada anggota $x$ himpunan dengan $x&lt;0$. Namun setiap anggota ditentukan memenuhi $x\geq 0$, kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pengertian batas membantu membedakan sifat himpunan dari keanggotaan ekstrem. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -1459,7 +1459,7 @@
 <li><strong>Latihan 2:</strong> Buktikan supremum U={x∈ℝ: x≤3} adalah 3. <strong>Kunci:</strong> 3 batas atas. Andaikan supremum M&lt;3. Karena 3∈U dan 3&gt;M, maka M bukan batas atas U, kontradiksi. Jadi supremum U adalah 3.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Supremum dan infimum merangkum gagasan batas tanpa mensyaratkan ekstrem menjadi anggota. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -1493,7 +1493,7 @@
 <li><strong>Latihan 2:</strong> Periksa 3z + 7 = 3z + 7. <strong>Kunci:</strong> Semua bilangan dalam domain adalah solusi karena kedua ruas identik.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menghubungkan operasi aljabar setara dengan pola asumsi dan pertentangan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1522,7 +1522,7 @@
 <li><strong>Latihan 2:</strong> Buktikan u<sup>2</sup> + 4 = 0 tak memiliki solusi real. <strong>Kunci:</strong> Persamaan menuntut u<sup>2</sup> = -4, bertentangan dengan u<sup>2</sup> ≥ 0.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Penggunaan sifat kuadrat memperlihatkan bagaimana fakta dasar tentang domain menghasilkan kontradiksi. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1551,7 +1551,7 @@
 <li><strong>Latihan 2:</strong> Dapatkah dua bilangan ganjil berjumlah 8? <strong>Kunci:</strong> Ya, misalnya 3 + 5 = 8; dugaan tidak adanya solusi salah.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Paritas menyediakan sifat bilangan bulat yang dapat mengubah asumsi solusi menjadi pertentangan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1580,7 +1580,7 @@
 <li><strong>Latihan 2:</strong> Tentukan apakah 0/(y - 4) = 0 terpenuhi untuk y = 4. <strong>Kunci:</strong> Tidak terdefinisi; y = 4 dikecualikan karena penyebut nol.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menekankan bahwa kontradiksi hanya sah jika setiap operasi aljabar berlaku pada domainnya. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1609,7 +1609,7 @@
 <li><strong>Latihan 2:</strong> Apakah 2z + 1 = 2z + c memiliki solusi jika c = 4? <strong>Kunci:</strong> Tidak; pengurangan 2z menghasilkan 1 = 4.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Syarat perlu membantu mengubah dugaan adanya solusi menjadi pernyataan sederhana yang dapat diuji. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.2.</p>
 <h4>Kesalahan umum</h4>
@@ -1644,7 +1644,7 @@
 <li><strong>Latihan 2:</strong> Nyatakan asumsi penyangkal untuk klaim setiap bilangan bulat ganjil bukan kelipatan dua. <strong>Kunci:</strong> Andaikan ada bilangan bulat ganjil yang merupakan kelipatan dua.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Penetapan asumsi yang jelas membantu pembaca mengikuti susunan argumen matematis. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1668,12 +1668,12 @@
 <p>Setelah memilih asumsi penyangkal, sebutkan domain setiap variabel dan tuliskan syaratnya. Jika memakai pecahan paling sederhana, nyatakan juga bahwa pembilang dan penyebut tidak memiliki faktor persekutuan positif selain satu.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan bahwa $\sqrt[3]{2}$ bukan bilangan rasional. Andaikan $\sqrt[3]{2}=\frac{p}{q}$ dengan $p,q\in\mathbb{Z}$, $q\ne 0$, dan $\gcd(p,q)=1$. Pangkatkan tiga untuk memperoleh $p^3=2q^3$, sehingga $p^3$ genap dan karenanya $p$ genap; tulis $p=2k$. Substitusi memberi $8k^3=2q^3$, lalu $q^3=4k^3$, sehingga $q^3$ dan $q$ juga genap. Ini bertentangan dengan $\gcd(p,q)=1$.</li>
+<li><strong>Contoh:</strong> Buktikan bahwa $\sqrt[5]{3}$ bukan bilangan rasional. Andaikan $\sqrt[5]{3}=\frac{p}{q}$ dengan $p,q\in\mathbb{Z}$, $q\ne 0$, dan $\gcd(p,q)=1$. Pangkatkan lima untuk memperoleh $p^5=3q^5$, sehingga $3\mid p^5$ dan karena $3$ prima maka $3\mid p$; tulis $p=3k$. Substitusi memberi $243k^5=3q^5$, lalu $q^5=81k^5$, sehingga $3\mid q^5$ dan $3\mid q$. Ini bertentangan dengan $\gcd(p,q)=1$.</li>
 <li><strong>Latihan 1:</strong> Lengkapi syarat pada penulisan bilangan rasional $r=\frac{u}{v}$. <strong>Kunci:</strong> $u,v\in\mathbb{Z}$, $v\ne 0$, dan jika diambil bentuk paling sederhana tambahkan $\gcd(u,v)=1$.</li>
 <li><strong>Latihan 2:</strong> Tuliskan arti notasi keterbagian $5\mid m$ secara lengkap. <strong>Kunci:</strong> Karena $5\ne 0$, terdapat bilangan bulat $k$ sehingga $m=5k$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Notasi yang lengkap membuat asumsi dan batas argumen mudah diperiksa. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1702,7 +1702,7 @@
 <li><strong>Latihan 2:</strong> Andaikan $x$ bilangan bulat terbesar yang genap. Tunjukkan satu akibat yang menyalahi anggapan itu. <strong>Kunci:</strong> $x+2$ genap dan lebih besar daripada $x$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Rantai alasan yang tertata membuat pembaca dapat menelusuri asal setiap kesimpulan. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1731,7 +1731,7 @@
 <li><strong>Latihan 2:</strong> Jika $m=2r$, sederhanakan $m+1$. <strong>Kunci:</strong> $m+1=2r+1$, sehingga ganjil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Perhitungan yang terbuka memudahkan pembaca memeriksa keabsahan argumen. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1760,7 +1760,7 @@
 <li><strong>Latihan 2:</strong> Sebutkan dua sifat yang bertentangan untuk bilangan bulat $u$. <strong>Kunci:</strong> $u$ ganjil dan $u$ genap.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Kontradiksi yang dinyatakan terang membantu pembaca melihat titik penentu dalam bukti. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1789,7 +1789,7 @@
 <li><strong>Latihan 2:</strong> Apa yang diperiksa setelah menemukan kontradiksi? <strong>Kunci:</strong> Pastikan simpulan kembali pada klaim awal dan semua langkah beralasan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada pembuktian kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Penutup yang tepat mengikat hasil antara dengan klaim yang hendak dibuktikan. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -1824,7 +1824,7 @@
 <li><strong>Latihan 2:</strong> Tuliskan negasi “ada bilangan bulat n dengan n²=3”. <strong>Kunci:</strong> Untuk setiap bilangan bulat n, n²≠3.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Ketepatan negasi menentukan asumsi awal bukti kontradiksi. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1853,7 +1853,7 @@
 <li><strong>Latihan 2:</strong> Apakah asumsi n&gt;0 dan simpulan n²&gt;0 saling bertentangan? <strong>Kunci:</strong> Tidak. Keduanya sejalan; langkah itu tidak menghasilkan kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Uji pertentangan membantu memastikan bahwa bukti benar-benar mencapai simpulan yang diperlukan. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1882,7 +1882,7 @@
 <li><strong>Latihan 2:</strong> Dalam bukti bahwa tidak ada bilangan bulat dengan kuadrat 3, apakah boleh langsung mengasumsikan n²≠3? <strong>Kunci:</strong> Tidak sebagai langkah pembuktian kontradiksi. Negasi klaim mengasumsikan ada bilangan bulat n dengan n²=3; pertentangan harus diturunkan dari asumsi itu.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pelacakan premis menjaga agar pertentangan berasal dari penalaran yang sah. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1911,7 +1911,7 @@
 <li><strong>Latihan 2:</strong> Apakah dari 0a=0 boleh disimpulkan a=1 dengan membagi kedua ruas dengan 0? <strong>Kunci:</strong> Tidak. Pembagian dengan nol tidak terdefinisi; persamaan 0a=0 berlaku untuk setiap a.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan operasi aljabar membantu membedakan kontradiksi yang sah dari hasil manipulasi keliru. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1940,7 +1940,7 @@
 <li><strong>Latihan 2:</strong> Apakah menunjukkan 4 bukan prima cukup membuktikan klaim “ada bilangan bulat positif lebih besar dari 1 yang bukan prima”? <strong>Kunci:</strong> Ya. Bilangan 4 memenuhi sifat tersebut, sehingga klaim eksistensial benar.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Subbab ini berfokus pada kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pencocokan cakupan simpulan dengan klaim mencegah generalisasi yang tidak didukung bukti. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -1955,7 +1955,6 @@
 
 <details><summary><h3>A. Mengenali asumsi yang mudah dibantah</h3></summary>
 <p><strong>Brief:</strong></p>
-<p>Subbab ini membantu pembaca memilih kontradiksi ketika sasaran menyatakan bahwa suatu keadaan mustahil terjadi. Cara ini berguna jika asumsi kebalikannya memberi sifat yang bisa diuji dengan definisi atau hasil yang sudah diketahui.</p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menyusun satu rantai alasan dari asumsi negasi hingga pertentangan yang dinyatakan secara eksplisit.</p>
 <h4>Poin bahasan</h4>
@@ -1975,7 +1974,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat yang sekaligus kelipatan 3 dan bersisa 2 saat dibagi 3. <strong>Kunci:</strong> Persamaan $3(k-j)=2$ mustahil karena ruas kiri kelipatan 3, sedangkan 2 bukan kelipatan 3.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pemilihan dan penyusunan pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan asumsi dan akibatnya menjadi landasan untuk memilih bentuk kontradiksi yang efektif. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -1985,7 +1984,6 @@
 
 <details><summary><h3>B. Membuktikan kemustahilan dengan paritas</h3></summary>
 <p><strong>Brief:</strong></p>
-<p>Paritas sering membuat kontradiksi mudah terlihat karena bilangan bulat genap dan ganjil memiliki bentuk aljabar yang berbeda. Subbab ini menggunakan asumsi lawan untuk memperoleh persamaan yang tidak mungkin dipenuhi bilangan bulat.</p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat membuktikan satu klaim kemustahilan tentang bilangan genap dan ganjil dengan menyebutkan bentuk bilangan serta pertentangannya.</p>
 <h4>Poin bahasan</h4>
@@ -2005,7 +2003,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat ganjil yang jumlahnya dengan bilangan genap adalah 10. <strong>Kunci:</strong> $2k+(2j+1)=10$ mengharuskan bilangan ganjil sama dengan $10-2k$, yang genap, kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi melalui paritas di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Paritas memberi sumber pertentangan yang sederhana dan terukur dalam argumen kontradiksi. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -2015,14 +2013,13 @@
 
 <details><summary><h3>C. Menguji klaim irasionalitas</h3></summary>
 <p><strong>Brief:</strong></p>
-<p>Bilangan irasional dapat dibuktikan dengan mengandaikan bahwa bilangan tersebut rasional, lalu menurunkan sifat yang bertentangan. Untuk bilangan akar tertentu, bentuk pecahan paling sederhana membantu membuat pertentangan itu tegas.</p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat menjelaskan mengapa asumsi rasionalitas menghasilkan pertentangan pada keterbagian pembilang dan penyebut.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Andaikan bilangan dapat ditulis sebagai pecahan paling sederhana.</li>
-<li>Gunakan persamaan hasil penguadratan secara sah.</li>
-<li>Tunjukkan bahwa pembilang dan penyebut memiliki faktor persekutuan.</li>
+<li>Ubah persamaan logaritma menjadi bentuk eksponen $2^p=3^q$ dengan $p,q\in\mathbb{Z}^+$.</li>
+<li>Bandingkan paritas kedua ruas untuk menemukan pertentangan genap-ganjil.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Bilangan rasional dapat ditulis $\frac{p}{q}$ dengan $p,q$ bilangan bulat dan $q\ne 0$. Pecahan paling sederhana memiliki pembilang dan penyebut yang tidak mempunyai faktor persekutuan positif selain 1.</p>
@@ -2035,17 +2032,16 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat positif $p,q$ dengan $2^p=5^q$. <strong>Kunci:</strong> Untuk $p,q\geq 1$, ruas kiri $2^p$ selalu genap sedangkan ruas kanan $5^q$ selalu ganjil. Tidak ada bilangan bulat yang sekaligus genap dan ganjil, kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi tentang irasionalitas di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh ini memperlihatkan bagaimana asumsi yang tampak wajar dapat diuji melalui syarat pecahan paling sederhana. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca dapat menyimpulkan bahwa $p$ genap hanya dari fakta $p^2$ genap tanpa membenarkannya melalui paritas ganjil.</p>
-<p><strong>Catatan:</strong> Jelaskan pula mengapa penyebut menjadi genap sebelum menyatakan kontradiksi akhir.</p>
+<p>Pembaca lupa memastikan $p&gt;0$ dan $q&gt;0$ sebelum membandingkan paritas $2^p$ dan $3^q$; jika $p=0$ atau $q=0$, argumen paritas tidak berlaku langsung.</p>
+<p><strong>Catatan:</strong> Pastikan selalu memeriksa tanda eksponen terlebih dahulu sebelum menyatakan ruas kiri genap dan ruas kanan ganjil.</p>
 </details>
 
 <details><summary><h3>D. Memilih kontradiksi untuk ketaksamaan</h3></summary>
 <p><strong>Brief:</strong></p>
-<p>Kontradiksi berguna ketika sasaran menyatakan batas yang harus dipenuhi oleh suatu bilangan. Dengan mengandaikan batas dilanggar, pembaca dapat menggabungkan ketaksamaan dan memperoleh akibat yang jelas mustahil.</p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memakai asumsi bahwa suatu bilangan berada di luar batas untuk membuktikan ketaksamaan sederhana.</p>
 <h4>Poin bahasan</h4>
@@ -2065,7 +2061,7 @@
 <li><strong>Latihan 2:</strong> Jika $u\ge0$ dan $v\ge0$, mungkinkah $u+v&lt;0$? <strong>Kunci:</strong> Tidak; kedua syarat memberi $u+v\ge0$, bertentangan dengan $u+v&lt;0$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi untuk ketaksamaan di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Ketaksamaan menyediakan cara ringkas untuk mengubah asumsi lawan menjadi batas yang bertentangan. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -2075,7 +2071,6 @@
 
 <details><summary><h3>E. Menilai keunggulan dibanding cara langsung</h3></summary>
 <p><strong>Brief:</strong></p>
-<p>Kontradiksi bukan pilihan otomatis untuk setiap klaim. Subbab ini menimbang apakah asumsi lawan lebih mudah menghasilkan pertentangan daripada membangun kesimpulan secara langsung, serta menekankan bahwa kedua cara tetap harus sah.</p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih kontradiksi atau pembuktian langsung dengan menyebutkan alasan matematis yang membuat satu cara lebih ringkas.</p>
 <h4>Poin bahasan</h4>
@@ -2095,7 +2090,7 @@
 <li><strong>Latihan 2:</strong> Jika sasaran langsung mengikuti substitusi hipotesis, cara apa yang patut dicoba dahulu? <strong>Kunci:</strong> Pembuktian langsung, karena langkahnya lebih sederhana daripada mengandaikan negasi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pemilihan pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Menilai kejelasan langkah membantu pembaca menggunakan kontradiksi secara terarah, bukan sekadar sebagai kebiasaan. Sumber: Houston, K. (2009), How to Think Like a Mathematician, Bab 21.</p>
 <h4>Kesalahan umum</h4>
@@ -2124,12 +2119,12 @@
 <p>Andaikan √p=a/b dalam bentuk paling sederhana. Dari a²=pb², keprimaan p memaksa p membagi a, lalu substitusi memaksa p membagi b.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> √11 irasional. Andaikan √11=a/b paling sederhana. Maka a²=11b², sehingga 11|a. Tulis a=11c; diperoleh b²=11c², sehingga 11|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
+<li><strong>Contoh:</strong> √23 irasional. Andaikan √23=a/b paling sederhana. Maka a²=23b², sehingga 23|a. Tulis a=23c; diperoleh b²=23c², sehingga 23|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
 <li><strong>Latihan 1:</strong> Buktikan √19 irasional. <strong>Kunci:</strong> Andaikan √19=a/b paling sederhana. Persamaan a²=19b² memaksa 19|a. Dengan a=19c, diperoleh b²=19c², sehingga 19|b. Pertentangan dengan kesederhanaan pecahan membuktikan √19 irasional.</li>
 <li><strong>Latihan 2:</strong> Buktikan √23 irasional. <strong>Kunci:</strong> Andaikan √23=a/b paling sederhana. Dari a²=23b², 23|a; tulis a=23c. Maka b²=23c², sehingga 23|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pola ini menerapkan faktorisasi prima untuk membuktikan keirasionalan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -2153,12 +2148,12 @@
 <p>Untuk bilangan n yang memiliki faktor prima r dengan pangkat ganjil, andaikan √n=a/b. Persamaan a²=nb² memaksa pangkat r pada kedua sisi memiliki paritas berbeda, suatu kemustahilan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> √14 irasional. Andaikan √14=a/b paling sederhana. Dari a²=14b², karena 2|a² maka 2|a. Tulis a=2c; persamaan memberi 2c²=7b², sehingga 2|b² dan 2|b. Ini bertentangan dengan kesederhanaan pecahan.</li>
+<li><strong>Contoh:</strong> √42 irasional. Andaikan √42=a/b paling sederhana. Dari a²=42b², karena 2|a² maka 2|a. Tulis a=2c; persamaan memberi 2c²=21b². Karena 21 ganjil, 2|b² sehingga 2|b. Ini bertentangan dengan kesederhanaan pecahan.</li>
 <li><strong>Latihan 1:</strong> Buktikan √26 irasional. <strong>Kunci:</strong> Andaikan √26=a/b paling sederhana. Dari a²=26b², 2|a; tulis a=2c. Diperoleh 2c²=13b², sehingga 2|b dan terjadi pertentangan dengan FPB(|a|,|b|)=1.</li>
 <li><strong>Latihan 2:</strong> Buktikan √33 irasional. <strong>Kunci:</strong> Andaikan √33=a/b paling sederhana. Persamaan a²=33b² memaksa 3|a. Tulis a=3c; maka 3c²=11b², sehingga 3|b. Pertentangan ini membuktikan √33 irasional.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh menerapkan sifat pembagi prima pada kuadrat bilangan bulat. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -2187,7 +2182,7 @@
 <li><strong>Latihan 2:</strong> Buktikan ∛11 irasional. <strong>Kunci:</strong> Andaikan ∛11=a/b paling sederhana. Persamaan a³=11b³ memaksa 11|a. Tulis a=11c; lalu b³=121c³, sehingga 11|b. Ini bertentangan dengan FPB(|a|,|b|)=1.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pola pembuktian ini memperluas argumen akar kuadrat ke pangkat tiga. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -2216,7 +2211,7 @@
 <li><strong>Latihan 2:</strong> Buktikan log₃ 10 irasional. <strong>Kunci:</strong> Andaikan log₃ 10=p/q paling sederhana dengan q&gt;0. Maka 3ᵖ=10ᵠ=2ᵠ5ᵠ. Ruas kiri hanya memiliki faktor prima 3, sedangkan ruas kanan memiliki faktor 2 dan 5. Ini mustahil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pengandaian nilai rasional mengubah masalah logaritma menjadi persamaan bilangan bulat. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -2245,7 +2240,7 @@
 <li><strong>Latihan 2:</strong> Uji klaim bahwa faktor prima terkecil N=4p₁…pₖ−1 pasti berbentuk 4m+3. <strong>Kunci:</strong> Klaim ini salah. Ambil p₁=3, p₂=7, p₃=11. Maka N=4·3·7·11−1=923=13·71. Faktor prima terkecilnya 13≡1 modulo 4, bukan 3 modulo 4. Jadi pernyataan tersebut tidak dapat dibuktikan tanpa syarat tambahan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Argumen hasil kali menguji ketakberhinggaan, sedangkan contoh tandingan menguji ketepatan klaim. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -2274,7 +2269,7 @@
 <li><strong>Latihan 2:</strong> Buktikan √21+2 irasional. <strong>Kunci:</strong> Andaikan √21+2 rasional. Mengurangkan 2 menunjukkan √21 rasional. Andaikan √21=a/b dalam bentuk paling sederhana. Dari a²=21b², 3|a; tulis a=3c. Maka 3c²=7b², sehingga 3|b. Pertentangan dengan FPB(|a|,|b|)=1 membuktikan √21, dan karenanya √21+2, irasional.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16, bukan tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, atau konstruktif di Buku 17, induksi di Buku 18–19, maupun logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pengurangan atau pembagian oleh bilangan rasional menghubungkan keirasionalan bagian dengan keirasionalan gabungan. Sumber: Hammack, R. (2018), Book of Proof, Bab 6.</p>
 <h4>Kesalahan umum</h4>
@@ -2308,7 +2303,7 @@
 <li><strong>Latihan 2:</strong> Buktikan {5k+2:k∈Z}∩{5k+4:k∈Z}=∅. <strong>Kunci:</strong> Andaikan n anggota irisan. Maka 5a+2=5b+4, sehingga 5(a−b)=2. Ini mustahil karena ruas kiri kelipatan 5. Jadi irisan kosong.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini menerapkan asumsi anggota bersama untuk menyangkal irisan kelas sisa; sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2337,7 +2332,7 @@
 <li><strong>Latihan 2:</strong> Buktikan [5,7]∩(1,4)=∅. <strong>Kunci:</strong> Andaikan x berada pada irisan. Maka x≥5 dan x&lt;4, sehingga 5≤x&lt;4. Ini menuntut 5&lt;4, suatu pertentangan. Jadi irisan kosong.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Batas interval menyediakan pertentangan sederhana yang dapat diperiksa pada garis bilangan; sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2366,7 +2361,7 @@
 <li><strong>Latihan 2:</strong> Buktikan {x∈R:x²+1&lt;0}=∅. <strong>Kunci:</strong> Andaikan x anggota himpunan. Karena x²≥0, maka x²+1≥1&gt;0, bertentangan dengan x²+1&lt;0. Jadi himpunan kosong.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh ini menghubungkan sifat dasar kuadrat real dengan pembuktian bahwa himpunan solusi kosong; sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2395,7 +2390,7 @@
 <li><strong>Latihan 2:</strong> Buktikan Q∩{x∈R:x∉Q}=∅. <strong>Kunci:</strong> Andaikan x anggota irisan. Dari x∈Q diperoleh bahwa x rasional, sedangkan syarat x∉Q menyatakan bahwa x bukan rasional. Ini mustahil. Jadi irisan kosong.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Latihan ini memakai definisi dua kelas bilangan untuk menolak keanggotaan bersama; sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2424,7 +2419,7 @@
 <li><strong>Latihan 2:</strong> Buktikan {7k+1:k∈Z}∩{7k+5:k∈Z}=∅. <strong>Kunci:</strong> Andaikan n anggota irisan. Maka 7a+1=7b+5, sehingga 7(a−b)=4. Ruas kiri kelipatan 7, tetapi 4 bukan kelipatan 7. Jadi tidak ada anggota bersama.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh mengubah keanggotaan bersama menjadi persamaan bentuk bilangan bulat yang tidak mungkin; sumber: Hammack, R. (2018), Book of Proof, Bab 8.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2458,7 +2453,7 @@
 <li><strong>Latihan 2:</strong> Nyatakan kontraposisi \(P \Rightarrow Q\). <strong>Kunci:</strong> \(\neg Q \Rightarrow \neg P\).</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah membandingkan cara bukti kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemilihan cara bukti bergantung pada bentuk hipotesis dan kesimpulan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2487,7 +2482,7 @@
 <li><strong>Latihan 2:</strong> Untuk \(P \Rightarrow Q\), apa yang diasumsikan dalam kontradiksi? <strong>Kunci:</strong> \(P\) dan \(\neg Q\).</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah membandingkan cara bukti kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Perbandingan ini membantu pembaca mengenali kapan penurunan langsung lebih sederhana daripada pencarian kemustahilan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2516,7 +2511,7 @@
 <li><strong>Latihan 2:</strong> Untuk implikasi yang sama, tulis asumsi kontradiksinya. <strong>Kunci:</strong> \(n\) habis dibagi 4 dan \(n\) tidak genap.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah membandingkan cara bukti kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Memisahkan kedua bentuk ini mencegah pembaca mencampur tujuan bukti dengan langkah awalnya. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2545,7 +2540,7 @@
 <li><strong>Latihan 2:</strong> Jika \(a,b\) genap, asumsi apa yang ditambahkan untuk membuktikan jumlahnya genap dengan kontradiksi? <strong>Kunci:</strong> Andaikan \(a+b\) ganjil, lalu tunjukkan jumlahnya genap.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah membandingkan cara bukti kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Contoh ini menunjukkan bahwa bukti kontradiksi dapat benar, tetapi bukti langsung lebih sederhana untuk sifat genap. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2574,7 +2569,7 @@
 <li><strong>Latihan 2:</strong> Untuk \(P \Rightarrow Q\), apa dua asumsi dalam kontradiksi? <strong>Kunci:</strong> \(P\) dan \(\neg Q\); keduanya harus menghasilkan kemustahilan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya ialah membandingkan cara bukti kontradiksi di Buku 16; tata bahasa umum dibahas di Buku 14, bukti langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan akhir menghubungkan pemilihan cara dengan ketelitian setiap langkah pembuktian. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2603,12 +2598,12 @@
 <p>Tentukan dahulu S dan P, lalu anggap sementara ada objek dalam S yang memenuhi P. Turunkan akibat dari anggapan itu sampai bertentangan dengan informasi cerita atau sifat objek.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Sebuah kotak berisi kartu bernomor 1 sampai 4. Klaim tidak ada kartu bernomor genap keliru, sebab kartu bernomor 2 berada dalam kotak dan 2 habis dibagi 2.</li>
+<li><strong>Contoh:</strong> Sebuah kotak hanya berisi kartu bernomor ganjil $\{1, 3, 5\}$. Buktikan tidak ada kartu bernomor genap di dalam kotak. Andaikan ada kartu $x$ di dalam kotak yang genap, maka $x=2k$ untuk suatu bilangan bulat $k$. Namun setiap anggota $\{1, 3, 5\}$ bersisa 1 saat dibagi 2, sehingga tidak mungkin sama dengan $2k$. Kontradiksi; jadi tidak ada kartu bernomor genap di dalam kotak.</li>
 <li><strong>Latihan 1:</strong> Apakah ada bilangan ganjil di antara 2, 4, dan 6? <strong>Kunci:</strong> Tidak ada; ketiganya habis dibagi 2.</li>
 <li><strong>Latihan 2:</strong> Apakah ada bilangan prima di antara 8, 9, dan 10? <strong>Kunci:</strong> Tidak ada; ketiganya bukan prima.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Formalisasi kuantor membantu menentukan anggapan lawan yang tepat untuk bukti kontradiksi. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2637,7 +2632,7 @@
 <li><strong>Latihan 2:</strong> Apakah 29 jeruk dapat dibagi rata ke 5 keranjang? <strong>Kunci:</strong> Tidak, sebab 25 &lt; 29 &lt; 30, sehingga 29 bukan kelipatan 5.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Model keterbagian mengubah cerita pembagian benda menjadi persamaan bilangan bulat yang dapat diuji. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2666,7 +2661,7 @@
 <li><strong>Latihan 2:</strong> Dapatkah total 5 dibentuk dari nilai 2 dan 4? <strong>Kunci:</strong> Tidak; jumlah bilangan genap selalu genap, sedangkan 5 ganjil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Penggunaan persamaan membuat batas cerita tampak jelas dan dapat menghasilkan pertentangan yang terukur. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2695,7 +2690,7 @@
 <li><strong>Latihan 2:</strong> Adakah bilangan bulat x yang merupakan kelipatan 5 dan memenuhi 11 &lt; x &lt; 14? <strong>Kunci:</strong> Tidak; satu-satunya bilangan bulat dalam rentang itu adalah 12 dan 13, keduanya bukan kelipatan 5.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Keutuhan dan batas ukuran menjadi asumsi penting ketika cerita menyebut benda atau ukuran yang dapat dihitung. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2724,7 +2719,7 @@
 <li><strong>Latihan 2:</strong> Dapatkah X lebih tinggi dari Y dan Y lebih tinggi dari X? <strong>Kunci:</strong> Tidak, kedua syarat bertentangan untuk tinggi yang terurut.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Kontradiksi dalam aturan susunan dapat muncul tanpa perhitungan rumit, asalkan semua aturan diperiksa bersama. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2753,7 +2748,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan n+1=n. <strong>Kunci:</strong> Pengurangan n pada kedua ruas memberi 1=0, suatu kontradiksi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Urutan bukti yang konsisten membuat alasan penolakan klaim lawan dapat diperiksa pembaca. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 1.7.4.</p>
 <h4>Kesalahan umum</h4>
@@ -2787,7 +2782,7 @@
 <li><strong>Latihan 2:</strong> P dan Q tidak berkonflik; slot S berkapasitas dua. Dapatkah keduanya memakai S? <strong>Kunci:</strong> Ya. Keduanya tidak berkonflik dan jumlah kegiatan tepat sama dengan kapasitas.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemodelan ini menyiapkan pembaca untuk menguji asumsi jadwal secara sistematis. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -2816,7 +2811,7 @@
 <li><strong>Latihan 2:</strong> A dan B tidak berkonflik, dan kapasitas slot K dua. Apakah penempatan keduanya di K terbukti mustahil? <strong>Kunci:</strong> Tidak. Kedua syarat yang diberikan mengizinkan penempatan bersama; tidak ada pertentangan.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Kasus dua kegiatan memperlihatkan bentuk dasar pembuktian bahwa klaim penempatan tidak dapat benar. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -2845,7 +2840,7 @@
 <li><strong>Latihan 2:</strong> Dua kegiatan wajib memakai slot M berkapasitas dua. Apakah kapasitas saja membuktikan jadwal mustahil? <strong>Kunci:</strong> Tidak. Jumlah kegiatan sama dengan kapasitas, sehingga batas kapasitas terpenuhi; syarat lain tetap perlu diperiksa.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Perbandingan kebutuhan dan kapasitas memberi dasar untuk menemukan sumber ketidakmungkinan dalam klaim jadwal. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -2874,7 +2869,7 @@
 <li><strong>Latihan 2:</strong> P dapat memakai S atau T; Q wajib memakai S dan berkonflik dengan P. Adakah bukti kemustahilan? <strong>Kunci:</strong> Tidak. P dapat memakai T, sehingga syarat yang diberikan dapat dipenuhi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan semua pilihan mencegah klaim mustahil disimpulkan dari satu kemungkinan yang gagal. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -2903,7 +2898,7 @@
 <li><strong>Latihan 2:</strong> P dan Q berkonflik, S dan T tersedia, kapasitas masing-masing satu, tetapi diklaim tidak ada jadwal valid. Nilai klaim. <strong>Kunci:</strong> Klaim salah. P di S dan Q di T adalah jadwal valid; kedua kegiatan tidak berbagi slot dan kedua kapasitas terpenuhi.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi dalam Buku 16; tata bahasa umum dibahas di Buku 14, pembuktian langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Evaluasi utuh menuntut pertentangan yang mengikuti semua aturan dan asumsi yang benar-benar dinyatakan. Sumber: Solow, D. (2014), How to Read and Do Proofs, Bab 8.</p>
 <h4>Kesalahan umum</h4>
@@ -2937,7 +2932,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa 9 orang yang memilih di antara 8 warna menghasilkan warna pilihan yang sama oleh sedikitnya dua orang. <strong>Kunci:</strong> Andaikan setiap warna dipilih paling banyak satu orang. Maka paling banyak 8 orang memilih, bertentangan dengan adanya 9 orang. Jadi, ada warna yang dipilih sedikitnya dua orang.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Prinsip dasar ini menjadi landasan untuk versi umum dan penerapan pada fungsi. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2966,7 +2961,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa 20 peserta yang dibagi ke 6 kelompok menghasilkan kelompok berisi sedikitnya 4 peserta. <strong>Kunci:</strong> Andaikan tiap kelompok berisi paling banyak 3 peserta. Total paling banyak 6×3=18, bertentangan dengan 20. Jadi, ada kelompok berisi sedikitnya 4 peserta.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Versi umum mengukur kekuatan kesimpulan yang dapat diperoleh dari prinsip dasar. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -2995,7 +2990,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa 16 objek dalam 5 kotak menghasilkan kotak berisi sedikitnya 4 objek. <strong>Kunci:</strong> Karena &lceil;16/5&rceil;=4, andaikan tiap kotak berisi paling banyak 3 objek. Total paling banyak 15, bertentangan dengan 16. Jadi, ada kotak berisi sedikitnya 4 objek.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Notasi lantai dan plafon merangkum batas pembagian yang dipakai dalam prinsip umum. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -3024,7 +3019,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa di antara 15 peserta, sedikitnya dua memiliki bulan lahir yang sama. <strong>Kunci:</strong> Andaikan semua bulan lahir berbeda. Lima belas peserta akan menempati lima belas bulan yang berbeda, padahal hanya ada 12 bulan. Kontradiksi; maka sedikitnya dua peserta memiliki bulan lahir yang sama.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pandangan fungsi menunjukkan bahwa prinsip sarang merpati juga menyatakan ketidakmungkinan injeksi pada himpunan berhingga tertentu. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -3053,7 +3048,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa di antara 9 bilangan bulat, dua bilangan memiliki sisa yang sama saat dibagi 4. <strong>Kunci:</strong> Andaikan semua sisanya berbeda. Hanya ada empat sisa yang mungkin, sehingga paling banyak empat bilangan dapat memiliki sisa berbeda. Ini bertentangan dengan adanya sembilan bilangan. Jadi, sedikitnya dua bilangan memiliki sisa yang sama.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya adalah kontradiksi Buku 16; tata bahasa umum dibahas di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pengelompokan berdasarkan sisa menunjukkan cara menerjemahkan masalah bilangan menjadi masalah sarang merpati. Sumber: Rosen, K. H. (2019), Discrete Mathematics and Its Applications, Bab 6.2.</p>
 <h4>Kesalahan umum</h4>
@@ -3087,7 +3082,7 @@
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n dengan n²=10. <strong>Kunci:</strong> Andaikan ada. Jika n genap, n=2k memberi 2k²=5, mustahil karena ruas kiri genap. Jika n ganjil, n² ganjil, bertentangan dengan 10 yang genap. Jadi tidak ada solusi bulat.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Paritas memberi cara sederhana mengubah asumsi persamaan kuadrat menjadi benturan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -3116,7 +3111,7 @@
 <li><strong>Latihan 2:</strong> Buktikan bahwa jika 7|n², maka 7|n. <strong>Kunci:</strong> Andaikan 7|n² tetapi 7 tidak membagi n. Sisa n adalah 1, 2, 3, 4, 5, atau 6. Kuadrat sisanya modulo 7 adalah 1, 4, 2, 2, 4, atau 1, tidak ada yang nol. Ini bertentangan dengan 7|n², jadi 7|n.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Sisa pembagian mengubah asumsi keterbagian menjadi pemeriksaan aljabar yang terbatas. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -3145,7 +3140,7 @@
 <li><strong>Latihan 2:</strong> Buktikan n(n+1)=5 tidak memiliki solusi bulat. <strong>Kunci:</strong> Andaikan ada n bulat. Di antara n dan n+1, salah satunya genap, sehingga hasil kalinya genap. Ini bertentangan dengan 5 yang ganjil. Jadi tidak ada solusi bulat.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Persamaan dapat diuji melalui sifat sisa dan faktor bilangan berurutan, bukan dengan mencari nilai satu demi satu. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -3174,7 +3169,7 @@
 <li><strong>Latihan 2:</strong> Buktikan 9x+15y=2 tidak memiliki solusi bulat. <strong>Kunci:</strong> Andaikan ada solusi. Karena 9 dan 15 habis dibagi 3, ruas kiri habis dibagi 3. Persamaan akan memaksa 3|2, yang mustahil. Jadi tidak ada solusi bulat.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Koefisien yang memiliki pembagi bersama memberi syarat perlu bagi setiap solusi bulat. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -3198,12 +3193,12 @@
 <p>Mulailah dengan mengandaikan solusi bulat atau keterbagian yang menyangkal klaim. Ubah asumsi menjadi bentuk aljabar, kemudian gunakan paritas atau sisa pembagian untuk menghasilkan dua pernyataan yang bertentangan.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat n dengan n²+2=6. Andaikan ada, maka n²=4. Jika n ganjil, kuadratnya ganjil, mustahil sama dengan 4; jika n genap, n=2k memberi k²=1, yang justru memiliki solusi. Jadi klaim tersebut salah. Persamaan memiliki solusi n=2 dan n=−2, sehingga tidak boleh digunakan sebagai contoh ketiadaan solusi.</li>
-<li><strong>Latihan 1:</strong> Buktikan n²−4=3 tidak memiliki solusi bulat. <strong>Kunci:</strong> Andaikan ada solusi, maka n²=7. Jika n genap, kuadratnya bersisa 0 saat dibagi 4; jika n ganjil, kuadratnya bersisa 1. Namun 7 bersisa 3 saat dibagi 4. Kontradiksi, jadi tidak ada solusi bulat.</li>
+<li><strong>Contoh:</strong> Buktikan tidak ada bilangan bulat $x,y$ yang memenuhi $2x^2+4y^2=7$. Andaikan ada pasangan bilangan bulat $(x,y)$ demikian. Ruas kiri dapat difaktorkan menjadi $2(x^2+2y^2)$ sehingga selalu genap, sedangkan ruas kanan $7$ ganjil. Tidak ada bilangan bulat yang sekaligus genap dan ganjil, kontradiksi. Jadi tidak ada solusi bulat.</li>
+<li><strong>Latihan 1:</strong> Buktikan tidak ada bilangan bulat $n$ sehingga $n^2\equiv 2\pmod{3}$. <strong>Kunci:</strong> Andaikan ada. Jika $n=3k$, $n^2\equiv 0\pmod{3}$; jika $n=3k+1$, $n^2=9k^2+6k+1\equiv 1\pmod{3}$; jika $n=3k+2$, $n^2=9k^2+12k+4\equiv 1\pmod{3}$. Tidak ada kasus yang bersisa $2\pmod{3}$, kontradiksi.</li>
 <li><strong>Latihan 2:</strong> Buktikan tidak ada bilangan bulat n sehingga 4|n²+2. <strong>Kunci:</strong> Andaikan 4|n²+2. Jika n genap, n² bersisa 0 modulo 4 sehingga n²+2 bersisa 2. Jika n ganjil, n² bersisa 1 sehingga n²+2 bersisa 3. Dalam kedua kasus jumlah tidak habis dibagi 4. Kontradiksi, maka tidak ada n demikian.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokusnya kontradiksi Buku 16; tata bahasa umum di Buku 14, langsung atau kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Latihan gabungan menuntut pemilihan sifat bilangan yang paling cepat menyingkap ketidakmungkinan. Sumber: Chartrand, G., Polimeni, A. D., &amp; Zhang, P. (2018), Mathematical Proofs, Bab 5.</p>
 <h4>Kesalahan umum</h4>
@@ -3237,7 +3232,7 @@
 <li><strong>Latihan 2:</strong> Nyatakan asumsi lawan untuk “tidak ada bilangan bulat terkecil”. <strong>Kunci:</strong> Ada bilangan bulat terkecil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Ketepatan asumsi dan susunan kalimat mendukung bukti yang mudah diperiksa. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -3266,7 +3261,7 @@
 <li><strong>Latihan 2:</strong> Untuk $n=2k+1$, tentukan paritas $n^2$. <strong>Kunci:</strong> $n^2=4k(k+1)+1$, jadi ganjil.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pemeriksaan alasan tiap langkah memperkuat keterbacaan dan ketepatan naskah bukti. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -3295,7 +3290,7 @@
 <li><strong>Latihan 2:</strong> Apakah $0&lt;0$ merupakan pertentangan yang sah? <strong>Kunci:</strong> Tidak; pertentangan yang tepat ialah $0&lt;0$ berlawanan dengan sifat irrefleksif urutan, yaitu bukan $0&lt;0$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Pertentangan yang dinyatakan dengan jelas membuat akhir bukti dapat diverifikasi pembaca. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -3324,7 +3319,7 @@
 <li><strong>Latihan 2:</strong> Jika $x$ dan $y$ ganjil, tulis bentuknya. <strong>Kunci:</strong> $x=2r+1$ dan $y=2s+1$ untuk bilangan bulat $r,s$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Definisi yang diuraikan dengan cermat membantu pembaca menilai setiap peralihan dalam bukti. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
@@ -3353,7 +3348,7 @@
 <li><strong>Latihan 2:</strong> Sebutkan dua hal yang diperiksa dalam penyuntingan akhir. <strong>Kunci:</strong> Kecocokan negasi dengan klaim dan alasan yang mendukung setiap langkah.</li>
 </ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini ialah pembuktian kontradiksi di Buku 16; tata bahasa umum di Buku 14, langsung dan kontraposisi di Buku 15, penyangkal, kasus, dan konstruktif di Buku 17, induksi di Buku 18–19, serta logika formal di Rumpun 01–02.</p>
+<p>Fokus: kontradiksi (Buku 16); umum (14), langsung/kontraposisi (15), kasus/konstruktif (17), induksi (18–19), logika (01–02).</p>
 <h4>Keterkaitan</h4>
 <p>Penyuntingan akhir menyatukan ketepatan matematis dan kejelasan penyajian dalam sebuah bukti. Sumber: Krantz, S. G. (2015), A Primer of Mathematical Writing, Bab 2.</p>
 <h4>Kesalahan umum</h4>
