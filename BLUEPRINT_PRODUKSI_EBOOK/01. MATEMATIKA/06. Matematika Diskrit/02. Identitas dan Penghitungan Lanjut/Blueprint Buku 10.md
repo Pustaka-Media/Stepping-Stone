@@ -1186,7 +1186,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menghitung beberapa suku awal untuk r = 2: (1) ekspansikan e^{-x − x^2/2} hingga x^4, (2) kalikan dengan 1 + x + x^2 + x^3 + x^4, (3) kalikan koefisien x^n dengan n!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk r = 2 (tanpa titik tetap dan tanpa pertukaran dua arah), e^{-x - x^2/2} = 1 − x + 0·x^2 + (1/3)x^3 − (1/8)x^4 + …; dikali 1/(1−x) menghasilkan koefisien x^3: 1/3 → 3!·(1/3) = 2 (hanya dua 3-siklus!), dan koefisien x^4 dari (1 − x + 0·x^2 + (1/3)x^3 − (1/8)x^4)(1 + x + x^2 + x^3 + x^4) adalah 1 − 1 + 0 + 1/3 − 1/8 = 5/24? Koreksi: suku kuadrat dalam exp(−x−x^2/2) ialah x^4(1/24 − 1/4 + 1/8) = −(2/24)x^4 = −(1/12)x^4! Jadi koefisien x^4 = 1 − 1 + 0 + 1/3 − 1/12 = 3/12 = 1/4 → 4!·(1/4) = 6 (enam 4-siklus!). Latihan: verifikasi pula koefisien x^5/5! untuk memperoleh 24 buah 5-siklus.</p>
+  <p>Untuk r = 2 (tanpa titik tetap dan tanpa pertukaran dua arah), e^{-x - x^2/2} = 1 − x + 0·x^2 + (1/3)x^3 − (1/12)x^4 + …; dikali 1/(1−x) menghasilkan koefisien x^3: 1/3 → 3!·(1/3) = 2 (hanya dua 3-siklus!), dan koefisien x^4 dari (1 − x + 0·x^2 + (1/3)x^3 − (1/12)x^4)(1 + x + x^2 + x^3 + x^4) adalah 1 − 1 + 0 + 1/3 − 1/12 = 3/12 = 1/4 → 4!·(1/4) = 6 (enam 4-siklus). Latihan: verifikasi pula koefisien x^5/5! untuk memperoleh 24 buah 5-siklus.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup generalisasi asimtotik exp(−H_r) pada r sangat besar.</p>
   <h4>Keterkaitan</h4>
@@ -2021,7 +2021,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pemodelan tukar kado: (1) periksa apakah boleh terbentuk 2-siklus 'A memberi B, B memberi A', (2) bila ya gunakan D_n, bila dilarang gunakan hitungan siklus ≥ 3 dari Bab 9 Subbab D, (3) bila ada pasangan rumah tangga terlarang faktorkan papan 2×2 disjoin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada acara tukar kado 2 pasangan suami-istri (4 orang, m = 2 blok 2×2): R_B(x) = (1 + 4x + 2x^2)^2 = 1 + 8x + 20x^2 + 16x^3 + 4x^4. Jumlah susunan sah = 1·24 − 8·6 + 20·2 − 16·1 + 4·1 = 24 − 48 + 40 − 16 + 4 = 4 cara. Latihan: bandingkan hasil tersebut terhadap D_4 = 9 dan 3-siklus? Untuk 4 peserta tanpa 2-siklus jumlahnya tepat 6 buah 4-siklus.</p>
+  <p>Pada acara tukar kado 2 pasangan suami-istri (4 orang, m = 2 blok 2×2): R_B(x) = (1 + 4x + 2x^2)^2 = 1 + 8x + 20x^2 + 16x^3 + 4x^4. Jumlah susunan sah = 1·24 − 8·6 + 20·2 − 16·1 + 4·1 = 24 − 48 + 40 − 16 + 4 = 4 cara. Latihan: bandingkan hasil tersebut (4 cara) terhadap D_4 = 9 dan terhadap kasus 4 peserta tanpa 2-siklus (6 cara berupa 4-siklus), lalu jelaskan mengapa jumlah cara menyusut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup batasan anggaran atau histori pertukaran multi-tahun.</p>
   <h4>Keterkaitan</h4>
@@ -2189,7 +2189,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji pembuktian bias pada n = 3: (1) jalankan logika 'acak 1..6 permutasi, jika posisi i cocok tukar dengan (i mod 3)+1', (2) petakan tiap 6 permutasi awal ke keluaran akhirnya, (3) hitung apakah dua derangemen (2,3,1) dan (3,1,2) muncul masing-masing tepat 3 kali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Misal aturan: mulai dari hasil Fisher–Yates, bila A[1]=1 tukar A[1],A[2]; lalu bila A[2]=2 tukar A[2],A[3]; lalu bila A[3]=3 tukar A[3],A[1]. Peta keenam masukan: 123→231, 132→213→(X), 213→231, 231→231, 312→312, 321→312! Lihat hasilnya: empat keluaran jadi 231 dan dua jadi 312 (rasio 2:1 alih-alih 1:1!). Latihan: buktikan pula mengapa algoritma 'acak satu demi satu dengan membuang i' dapat macet di indeks terakhir.</p>
+  <p>Misal aturan: mulai dari hasil Fisher–Yates, bila A[1]=1 tukar A[1],A[2]; lalu bila A[2]=2 tukar A[2],A[3]; lalu bila A[3]=3 tukar A[3],A[1]. Peta keenam masukan: 123→312, 132→312, 213→312, 231→231, 312→312, 321→312. Hasilnya: lima keluaran menghasilkan 312 dan hanya satu menghasilkan 231 (rasio 5:1 alih-alih 1:1). Latihan: buktikan pula mengapa algoritma 'acak satu demi satu dengan membuang i' dapat macet di indeks terakhir.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfungsi sebagai peringatan keamanan/keadilan terutama pada aplikasi undian atau kriptografi sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -2394,7 +2394,7 @@
 <details>
 <summary><h2>Bab 19: Studi Kasus Terpadu dan Soal Latihan Sintesis Lintas Teknik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab penutup ini menyajikan rangkaian studi kasus terpadu yang mengharuskan pembaca memilih dan memadukan derangemen, incontri/rencontres, polinomial benteng, rekurens, serta prinsip inklusi-eksklusi secara fleksibel tanpa petunjuk metode langsung.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan rangkaian studi kasus terpadu yang mengharuskan pembaca memilih dan memadukan derangemen, bilangan rencontres, polinomial benteng, rekurens, serta prinsip inklusi-eksklusi secara fleksibel tanpa petunjuk metode langsung.</p>
 
   <details>
   <summary><h3>A. Studi Kasus 1: Penjadwalan Penguji Sidang Lintas Departemen</h3></summary>
