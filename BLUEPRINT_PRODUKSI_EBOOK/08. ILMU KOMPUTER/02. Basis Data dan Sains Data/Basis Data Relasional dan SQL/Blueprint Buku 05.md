@@ -133,7 +133,7 @@
 <h4>Keterkaitan</h4>
 <p>Menjembatani pemahaman intuitif ke analisis anomali formal pada Bab 2.</p>
 <h4>Kesalahan umum</h4>
-<p>Menggabungkan data master (seperti alamat pemasok) langsung ke tabel transaksi harian.</p>
+<p>Menggabungkan data master (mis. alamat pemasok) langsung ke tabel transaksi harian.</p>
 <p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 14.1 (Informal Design Guidelines for Relation Schemas).</p>
 </details>
 </details>
@@ -290,7 +290,7 @@
 <h4>Keterkaitan</h4>
 <p>Dasar penyaringan menuju candidate key di subbab lanjut.</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih gabungan kolom berlebihan (seperti <code>(nip, nama, alamat)</code>) sebagai kunci tabel padahal <code>nip</code> saja sudah unik.</p>
+<p>Memilih gabungan kolom berlebihan (mis. <code>(nip, nama, alamat)</code>) sebagai kunci tabel padahal <code>nip</code> saja sudah unik.</p>
 <p><strong>Sumber:</strong> Silberschatz et al. (2020), Database System Concepts, Bab 2 (Introduction to the Relational Model).</p>
 </details>
 <details>
@@ -537,7 +537,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li><em>Natural key</em>: atribut bisnis yang sudah punya arti di dunia nyata dan unik (mis. kode negara ISO, ISBN buku, kode bandara IATA).</li>
-<li><em>Surrogate key</em>: pengidentifikasi buatan internal (seperti integer berurutan atau UUID) yang tidak punya makna bisnis.</li>
+<li><em>Surrogate key</em>: pengidentifikasi buatan internal (mis. integer berurutan atau UUID) yang tidak punya makna bisnis.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Aturan praktis: gunakan natural key hanya jika dijamin tak pernah berubah dan ringkas; gunakan surrogate key bila atribut bisnis bisa berubah atau terlalu lebar.</p>
@@ -878,7 +878,7 @@
 <li>Primary key tabel baru umumnya berupa gabungan <code>(FK_A, FK_B)</code>, dan semua atribut relasi ditaruh di tabel ini.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika pasangan sama boleh muncul berkali-kali (mis. siswa mengambil mata kuliah sama ulang semester depan), tambahkan atribut pembeda (seperti <code>semester</code> atau surrogate PK) ke dalam kunci.</p>
+<p>Jika pasangan sama boleh muncul berkali-kali (mis. siswa mengambil mata kuliah sama ulang semester depan), tambahkan atribut pembeda (mis. <code>semester</code> atau surrogate PK) ke dalam kunci.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Buat tabel baru bernama gabungan bermakna (mis. <code>Pendaftaran</code> atau <code>ItemPesanan</code>). 2) Tambahkan dua kolom FK <code>NOT NULL</code>. 3) Tambahkan atribut relasi (mis. <code>nilai</code>, <code>qty</code>, <code>harga_satuan</code>).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1249,7 +1249,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Identifikasi kelompok kolom berpola <code>_1, _2, ..., _N</code>. 2) Buat tabel anak berisi PK induk + indeks urut/ID item + atribut item. 3) Hapus kolom berulang dari tabel induk.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tabel <code>Pesanan(id_order, brg_1, qty_1, brg_2, qty_2, brg_3, qty_3)</code> membatasi pesanan hanya 3 barang dan gagal bila pelanggan membeli barang ke-4. Jika rata-rata pesanan hanya membeli 1 barang, 4 kolom (<code>brg_2..qty_3</code>) selalu NULL (66,7% kolom item kosong). Memindahkannya ke <code>ItemPesanan(id_order, no_urut, id_brg, qty)</code> menghilangkan batas 3 barang dan 0 sel NULL. Latihan: Berapa kolom yang tersisa di tabel <code>Pesanan</code> setelah pemisahan? Jawaban: Hanya kolom header pesanan (seperti <code>id_order</code> dan info umum pesanan).</p>
+<p>Contoh: Tabel <code>Pesanan(id_order, brg_1, qty_1, brg_2, qty_2, brg_3, qty_3)</code> membatasi pesanan hanya 3 barang dan gagal bila pelanggan membeli barang ke-4. Jika rata-rata pesanan hanya membeli 1 barang, 4 kolom (<code>brg_2..qty_3</code>) selalu NULL (66,7% kolom item kosong). Memindahkannya ke <code>ItemPesanan(id_order, no_urut, id_brg, qty)</code> menghilangkan batas 3 barang dan 0 sel NULL. Latihan: Berapa kolom yang tersisa di tabel <code>Pesanan</code> setelah pemisahan? Jawaban: Hanya kolom header pesanan (mis. <code>id_order</code> dan info umum pesanan).</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: teknik pivot/unpivot saat pelaporan (Buku 01).</p>
 <h4>Keterkaitan</h4>
@@ -1266,8 +1266,8 @@
 <p>Mampu membedakan pemecahan pragmatis vs pemecahan berlebihan pada atribut teks.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Atribut multi-nilai (seperti daftar tag atau keahlian) wajib dipisah ke tabel anak agar memenuhi 1NF.</li>
-<li>Atribut komposit (seperti alamat) dipecah bila aplikasi butuh filter atau validasi per komponen (provinsi, kota, kode pos).</li>
+<li>Atribut multi-nilai (mis. daftar tag atau keahlian) wajib dipisah ke tabel anak agar memenuhi 1NF.</li>
+<li>Atribut komposit (mis. alamat) dipecah bila aplikasi butuh filter atau validasi per komponen (provinsi, kota, kode pos).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Uji keatomikan pragmatis: jika aplikasi tak pernah memanipulasi sub-bagian nilai secara terpisah, kolom itu boleh dianggap atomik.</p>
@@ -1429,7 +1429,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Temukan semua candidate key memakai metode Bab 9B. 2) Tandai semua atribut yang muncul di salah satu candidate key sebagai prime. 3) Uji dependensi parsial hanya atas atribut non-prime.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tabel <code>R(A, B, C, D)</code> punya candidate key <code>{A, B}</code> dan <code>{B, C}</code>, serta FD <code>A -> C</code> dan <code>{A, B} -> D</code>. Prime = <code>{A, B, C}</code>; non-prime hanya <code>{D}</code>. Karena <code>D</code> bergantung penuh pada <code>{A, B}</code> dan tiada FD parsial menuju <code>D</code>, tabel ini secara teknis sudah 2NF. Latihan: Mengapa <code>A -> C</code> tidak melanggar syarat 2NF pada contoh ini? Jawaban: Karena <code>C</code> adalah atribut prime (anggota candidate key <code>{B, C}</code>).</p>
+<p>Contoh: Tabel <code>R(A, B, C, D)</code> punya candidate key <code>{A, B}</code> dan <code>{B, C}</code>, serta FD <code>A -> C</code>, <code>C -> A</code>, dan <code>{A, B} -> D</code>. Prime = <code>{A, B, C}</code>; non-prime hanya <code>{D}</code>. Karena <code>D</code> bergantung penuh pada <code>{A, B}</code> dan tiada FD parsial menuju <code>D</code>, tabel ini secara teknis sudah 2NF. Latihan: Mengapa <code>A -> C</code> tidak melanggar syarat 2NF pada contoh ini? Jawaban: Karena <code>C</code> adalah atribut prime (anggota candidate key <code>{B, C}</code>).</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: pelanggaran BCNF pada kasus candidate key bertumpuk (dibahas di Bab 13).</p>
 <h4>Keterkaitan</h4>
@@ -1564,7 +1564,7 @@
 <h4>Keterkaitan</h4>
 <p>Hubungkan langsung perhitungan Canonical Cover (Bab 9) dengan hasil 3NF.</p>
 <h4>Kesalahan umum</h4>
-<p>Lupa menambahkan tabel candidate key asal (seperti <code>R3(A, D)</code>) hingga atribut <code>D</code> hilang dari skema.</p>
+<p>Lupa menambahkan tabel candidate key asal (mis. <code>R3(A, D)</code>) hingga atribut <code>D</code> hilang dari skema.</p>
 <p><strong>Sumber:</strong> Silberschatz et al. (2020), Database System Concepts, Bab 7.3-7.6 (Normal Forms & Decomposition).</p>
 </details>
 <details>
