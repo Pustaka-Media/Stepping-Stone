@@ -731,7 +731,7 @@
 <details>
 <summary><h3>A. Kedudukan aksioma sebagai pangkal rantai deduksi</h3></summary>
 
-<p><strong>Brief:</strong> Aksioma menjadi titik awal yang diterima dalam suatu kerangka matematika, sedangkan teorema diperoleh melalui penalaran dari dasar tersebut. Penulisan yang baik memperlihatkan hubungan antara premis, aturan yang digunakan, dan kesimpulan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat menjelaskan fungsi aksioma dalam rantai deduksi dan mengidentifikasi dasar yang menopang sebuah pernyataan. Pembaca juga dapat menuliskan hubungan dasar dan kesimpulan tanpa menyebut kesimpulan sebagai aksioma.</p>
@@ -772,7 +772,7 @@
 <details>
 <summary><h3>B. Sifat-sifat dasar bilangan bulat dan bilangan real</h3></summary>
 
-<p><strong>Brief:</strong> Langkah aljabar dalam bukti bergantung pada sifat operasi yang berlaku pada himpunan bilangan tertentu. Penulis perlu menyebutkan sifat tersebut, terutama ketika operasi dilakukan pada kedua ruas atau ketika bentuk aljabar diubah.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengenali sifat penjumlahan dan perkalian yang digunakan dalam manipulasi aljabar dasar. Pembaca dapat mencocokkan satu kesetaraan dengan alasan yang sesuai dan menyebutkan himpunan tempat pernyataan itu berlaku.</p>
@@ -813,7 +813,7 @@
 <details>
 <summary><h3>C. Asumsi sementara dalam argumen bersyarat</h3></summary>
 
-<p><strong>Brief:</strong> Dalam pernyataan bersyarat, asumsi berfungsi sebagai premis yang cakupannya terbatas pada pembahasan implikasi tersebut. Penulis perlu membedakan asumsi yang sedang dipakai dari fakta umum atau kesimpulan yang hendak diperoleh.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat menandai premis suatu argumen bersyarat dan menjelaskan kapan premis itu mulai serta berhenti digunakan. Pembaca dapat menuliskan ulang klaim bersyarat dengan asumsi yang terlihat jelas.</p>
@@ -833,7 +833,7 @@
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Klaim: jika $n$ bilangan bulat genap, maka $n^2$ genap. Andaikan $n$ genap. Menurut definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $n=2k$. Maka $n^2=(2k)^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb{Z}$, definisi genap memberi bahwa $n^2$ genap. Seluruh kesimpulan ini berada di bawah asumsi bahwa $n$ genap.</li>
+<li><strong>Contoh:</strong> Klaim: jika $n$ bilangan bulat genap, maka $n^2$ genap. Andaikan $n$ genap. Menurut definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $m=3k$. Maka $n^2=(2k)^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb{Z}$, definisi genap memberi bahwa $n^2$ genap. Seluruh kesimpulan ini berada di bawah asumsi bahwa $n$ genap.</li>
 <li><strong>Latihan 1:</strong> Dalam klaim “jika $x>2$, maka $x+1>3$”, tandai asumsi sementara. <strong>Kunci:</strong> Asumsinya ialah $x>2$. Dari kedua ruas dapat ditambah $1$, sehingga $x+1>3$; hasil ditulis sebagai konsekuensi asumsi itu.</li>
 <li><strong>Latihan 2:</strong> Apakah “andaikan $m$ ganjil” menyatakan bahwa semua bilangan bulat $m$ ganjil? <strong>Kunci:</strong> Tidak. Frasa itu membatasi argumen pada nilai $m$ yang memenuhi asumsi, atau menjadi premis dalam klaim bersyarat yang sedang dibahas.</li>
 </ul>
@@ -854,7 +854,7 @@
 <details>
 <summary><h3>D. Menandai asumsi agar pembaca tahu cakupannya</h3></summary>
 
-<p><strong>Brief:</strong> Asumsi dapat kehilangan batasnya jika penulis tidak menyebutkan awal, jangkauan, dan akhir pemakaiannya. Penandaan yang konsisten membantu pembaca mengikuti argumen tanpa mengira bahwa syarat lokal berlaku untuk seluruh pembahasan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengedit paragraf matematis sehingga awal dan jangkauan asumsi terlihat. Pembaca dapat membedakan premis lokal, kondisi pada variabel, dan fakta yang sudah tersedia sebelumnya.</p>
@@ -876,7 +876,7 @@
 <ul>
 <li><strong>Contoh:</strong> Kurang jelas: “Misalkan $x>0$. Maka $x^2>0$. Jadi, untuk semua bilangan real, kuadratnya positif.” Perbaikan: “Tetapkan $x\in\mathbb{R}$ dengan $x>0$. Karena hasil kali dua bilangan positif positif, $x^2=x\cdot x>0$. Jadi, setiap bilangan real positif memiliki kuadrat positif.” Perbaikan menghindari kesimpulan keliru tentang semua bilangan real, karena $0^2=0$.</li>
 <li><strong>Latihan 1:</strong> Perbaiki “Ambil $a\ne0$. Maka $1/a$ terdefinisi. Semua bilangan memiliki kebalikan.” <strong>Kunci:</strong> “Untuk setiap $a\in\mathbb{R}$ dengan $a\ne0$, invers perkalian $1/a$ terdefinisi. Pernyataan ini tidak mencakup $a=0$.”</li>
-<li><strong>Latihan 2:</strong> Identifikasi cakupan pada “Untuk $n$ genap, tulis $n=2k$ dengan $k\in\mathbb{Z}$.” <strong>Kunci:</strong> Premis lokalnya adalah $n$ bilangan genap; definisi genap menjamin adanya bilangan bulat $k$. Pernyataan itu tidak menyatakan representasi tersebut bagi setiap bilangan bulat.</li>
+<li><strong>Latihan 2:</strong> Identifikasi cakupan pada “Untuk $n$ genap, tulis $m=3k$ dengan $k\in\mathbb{Z}$.” <strong>Kunci:</strong> Premis lokalnya adalah $n$ bilangan genap; definisi genap menjamin adanya bilangan bulat $k$. Pernyataan itu tidak menyatakan representasi tersebut bagi setiap bilangan bulat.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -895,7 +895,7 @@
 <details>
 <summary><h3>E. Membedakan aksioma dari pernyataan yang masih perlu dibuktikan</h3></summary>
 
-<p><strong>Brief:</strong> Status sebuah kalimat tidak ditentukan oleh kemudahannya atau oleh seberapa sering kalimat itu digunakan. Penulis perlu mengidentifikasi apakah kalimat tersebut merupakan aksioma, definisi, teorema terdahulu, hipotesis, atau kesimpulan yang sedang dibuktikan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengelompokkan pernyataan berdasarkan perannya dalam argumen dan menyebutkan bukti yang diperlukan. Pembaca dapat menghindari penggunaan hasil yang belum ditetapkan sebagai dasar bagi dirinya sendiri.</p>
@@ -908,7 +908,7 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p><strong>Hipotesis</strong> adalah premis yang diberikan atau diasumsikan dalam klaim tertentu. <strong>Kesimpulan</strong> adalah pernyataan yang hendak diperoleh dari premis. <strong>Teorema</strong> adalah pernyataan yang telah dibuktikan berdasarkan dasar yang diakui. <strong>Definisi</strong> menetapkan arti suatu istilah, misalnya bilangan bulat $n$ disebut genap jika terdapat $k\in\mathbb{Z}$ sehingga $n=2k$. Label-label ini menandai fungsi kalimat, bukan tingkat kebenaran intuitifnya.</p>
+<p><strong>Hipotesis</strong> adalah premis yang diberikan atau diasumsikan dalam klaim tertentu. <strong>Kesimpulan</strong> adalah pernyataan yang hendak diperoleh dari premis. <strong>Teorema</strong> adalah pernyataan yang telah dibuktikan berdasarkan dasar yang diakui. <strong>Definisi</strong> menetapkan arti suatu istilah, misalnya bilangan bulat $n$ disebut genap jika terdapat $k\in\mathbb{Z}$ sehingga $m=3k$. Label-label ini menandai fungsi kalimat, bukan tingkat kebenaran intuitifnya.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk memeriksa status suatu kalimat: (1) tanyakan apakah kerangka menetapkannya sebagai dasar; (2) jika tidak, periksa apakah kalimat itu mendefinisikan istilah; (3) jika bukan, tentukan apakah ia premis, hasil terdahulu, atau sasaran; (4) bila menjadi sasaran, jangan menggunakannya sebagai alasan sebelum dibuktikan; (5) cantumkan rujukan atau bukti bagi hasil terdahulu yang dipakai.</p>
@@ -916,7 +916,7 @@
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Klaim “jumlah dua bilangan genap adalah genap” bukan definisi bilangan genap. Untuk membuktikannya, misalkan $a$ dan $b$ genap. Berdasarkan definisi, ada $k,m\in\mathbb{Z}$ sehingga $a=2k$ dan $b=2m$. Maka $a+b=2k+2m=2(k+m)$. Karena $k+m\in\mathbb{Z}$, definisi genap menunjukkan $a+b$ genap. Definisi dipakai sebagai dasar istilah; klaim jumlahnya diperoleh melalui argumen.</li>
-<li><strong>Latihan 1:</strong> Kelompokkan kalimat “$n$ genap jika ada $k\in\mathbb{Z}$ dengan $n=2k$.” <strong>Kunci:</strong> Definisi bilangan genap, bukan teorema tentang jumlah atau hasil operasi.</li>
+<li><strong>Latihan 1:</strong> Kelompokkan kalimat “$n$ genap jika ada $k\in\mathbb{Z}$ dengan $m=3k$.” <strong>Kunci:</strong> Definisi bilangan genap, bukan teorema tentang jumlah atau hasil operasi.</li>
 <li><strong>Latihan 2:</strong> Dalam pembuktian klaim $P\Rightarrow Q$, apakah $Q$ boleh dipakai sebagai alasan sebelum diturunkan? <strong>Kunci:</strong> Tidak, kecuali $Q$ telah tersedia sebagai hasil terdahulu yang sah dan konteksnya sesuai. Jika $Q$ adalah sasaran, penggunaannya sebagai premis akan mengandaikan hal yang perlu dibuktikan.</li>
 </ul>
 
@@ -936,7 +936,7 @@
 <details>
 <summary><h3>F. Latihan melacak dasar aksioma pada langkah aljabar</h3></summary>
 
-<p><strong>Brief:</strong> Pelacakan alasan mengubah deretan kesetaraan menjadi argumen yang dapat diperiksa. Setiap baris perlu menunjukkan operasi yang dilakukan dan dasar yang mengizinkannya, termasuk syarat domain atau ketaksamaan yang relevan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat memberi alasan yang tepat pada setiap langkah dalam manipulasi aljabar sederhana. Pembaca dapat menemukan langkah yang memerlukan syarat tambahan atau tidak mengikuti kesetaraan sebelumnya.</p>
@@ -984,10 +984,10 @@
 <details>
 <summary><h3>A. Fungsi teorema utama dalam arsitektur bab</h3></summary>
 
-<p><strong>Brief:</strong> Teorema utama menyatakan hasil sentral yang ingin ditegakkan oleh suatu bagian atau bab. Penempatan dan perumusannya membantu pembaca memahami arah pembahasan sebelum mengikuti rincian teknis.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat membedakan klaim sentral dari klaim pendukung dan menulis pernyataan teorema yang memuat asumsi serta kesimpulan secara lengkap. Mahasiswa juga dapat mengatur urutan pengantar, pernyataan, bukti, dan pembahasan sesudahnya.</p>
+<p>Pembaca dapat membedakan klaim sentral dari klaim pendukung dan menulis pernyataan teorema yang memuat asumsi serta kesimpulan secara lengkap. Pembaca juga dapat mengatur urutan pengantar, pernyataan, bukti, dan pembahasan sesudahnya.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -1025,10 +1025,10 @@
 <details>
 <summary><h3>B. Merancang lemma bantu untuk memecah bukti panjang</h3></summary>
 
-<p><strong>Brief:</strong> Lemma adalah hasil pendukung yang dibuktikan untuk membantu memperoleh hasil lain, biasanya teorema utama. Pemakaian lemma yang baik membagi argumentasi panjang menjadi bagian yang memiliki tujuan jelas dan dapat dirujuk kembali.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat mengenali langkah antara yang layak dijadikan lemma dan merumuskan klaim bantu secara mandiri. Mahasiswa dapat menjelaskan bagaimana lemma digunakan tanpa mengulang seluruh isinya dalam bukti hasil utama.</p>
+<p>Pembaca dapat mengenali langkah antara yang layak dijadikan lemma dan merumuskan klaim bantu secara mandiri. Pembaca dapat menjelaskan bagaimana lemma digunakan tanpa mengulang seluruh isinya dalam bukti hasil utama.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -1066,10 +1066,10 @@
 <details>
 <summary><h3>C. Merumuskan akibat langsung (korolari) secara ringkas</h3></summary>
 
-<p><strong>Brief:</strong> Korolari menyatakan hasil yang mengikuti secara dekat dari teorema atau lemma yang baru dibuktikan. Penyajiannya ringkas, tetapi tetap harus menyebut syarat yang diperlukan dan menunjukkan hasil mana yang menjadi dasarnya.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat mengenali kapan suatu klaim layak disajikan sebagai korolari dan menuliskan hubungan ketergantungannya secara terang. Mahasiswa dapat menghindari pengulangan bukti yang tidak perlu tanpa membuat dasar kesimpulan menjadi kabur.</p>
+<p>Pembaca dapat mengenali kapan suatu klaim layak disajikan sebagai korolari dan menuliskan hubungan ketergantungannya secara terang. Pembaca dapat menghindari pengulangan bukti yang tidak perlu tanpa membuat dasar kesimpulan menjadi kabur.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -1107,10 +1107,10 @@
 <details>
 <summary><h3>D. Peran proposisi dan konjektur dalam teks ilmiah</h3></summary>
 
-<p><strong>Brief:</strong> Proposisi menyatakan hasil yang penting bagi alur tulisan, tetapi tidak selalu menjadi tujuan sentralnya. Konjektur menyatakan dugaan matematis yang belum dibuktikan dalam konteks tulisan, sehingga status epistemiknya harus dibedakan secara tegas dari hasil yang sudah terbukti.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat memilih label proposisi untuk hasil antara yang memiliki isi mandiri dan menggunakan label konjektur hanya untuk pernyataan yang belum ditetapkan. Mahasiswa dapat memberi keterangan status bukti agar pembaca tidak menyamakan dugaan dengan teorema.</p>
+<p>Pembaca dapat memilih label proposisi untuk hasil antara yang memiliki isi mandiri dan menggunakan label konjektur hanya untuk pernyataan yang belum ditetapkan. Pembaca dapat memberi keterangan status bukti agar pembaca tidak menyamakan dugaan dengan teorema.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -1148,10 +1148,10 @@
 <details>
 <summary><h3>E. Latihan memberi label dan menyusun hierarki klaim</h3></summary>
 
-<p><strong>Brief:</strong> Penulis perlu menentukan apakah suatu klaim berfungsi sebagai teorema, lemma, proposisi, korolari, atau konjektur. Latihan hierarki membantu memastikan label selaras dengan peran klaim dan alur ketergantungan yang benar-benar muncul dalam teks.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat mengelompokkan klaim berdasarkan status dan fungsinya serta menyusun urutan yang menunjukkan ketergantungan secara jelas. Mahasiswa dapat memperbaiki label yang menyesatkan dan menambahkan rujukan antarhasil.</p>
+<p>Pembaca dapat mengelompokkan klaim berdasarkan status dan fungsinya serta menyusun urutan yang menunjukkan ketergantungan secara jelas. Pembaca dapat memperbaiki label yang menyesatkan dan menambahkan rujukan antarhasil.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -1416,7 +1416,7 @@
 <ul>
 <li><strong>Contoh:</strong> Klaim asal: “Jika bilangan bulat $n$ habis dibagi $4$, maka $n$ genap.” Hipotesisnya adalah $4$ membagi $n$, dan kesimpulannya adalah $n$ genap. Klaim yang tertukar ialah “Jika $n$ genap, maka $n$ habis dibagi $4$.” Kedua kalimat tersebut memiliki arah berbeda. Untuk melihat bahwa klaim kedua tidak boleh dianggap sebagai klaim asal, ambil $n=2$: bilangan ini genap, tetapi tidak habis dibagi $4$. Jadi, arah asal tidak boleh diganti dengan arah sebaliknya tanpa pembuktian tersendiri.</li>
 <li><strong>Latihan 1:</strong> Pada klaim “Jika $m$ kelipatan $5$, maka $m$ kelipatan $10”, tunjukkan klaim yang diperoleh dengan menukar hipotesis dan kesimpulan. Apakah klaim baru otomatis mengikuti dari klaim asal? <strong>Kunci:</strong> Klaim yang ditukar adalah “Jika $m$ kelipatan $10$, maka $m$ kelipatan $5$.” Klaim baru tidak otomatis mengikuti dari klaim asal karena arah implikasinya berbeda. Klaim baru benar: jika $m=10k$ untuk suatu $k \in \mathbb{Z}$, maka $m=5(2k)$ dan $2k \in \mathbb{Z}$, sehingga $m$ kelipatan $5$. Kebenaran klaim baru memerlukan alasan untuk arah itu sendiri.</li>
-<li><strong>Latihan 2:</strong> Seorang siswa menulis “Diketahui: $x+1&gt;4$; Akan dibuktikan: $x&gt;3$” untuk soal “Jika $x&gt;3$, maka $x+1&gt;4$.” Jelaskan pertukaran yang terjadi dan tuliskan susunan yang sesuai dengan soal. <strong>Kunci:</strong> Siswa menukar hipotesis dengan kesimpulan. Susunan yang sesuai adalah <em>Diketahui:</em> $x&gt;3$; <em>Akan dibuktikan:</em> $x+1&gt;4$. Dari $x&gt;3$, penambahan $1$ pada kedua ruas menghasilkan $x+1&gt;4$.</li>
+<li><strong>Latihan 2:</strong> Seorang pembaca menulis “Diketahui: $x+1&gt;4$; Akan dibuktikan: $x&gt;3$” untuk soal “Jika $x&gt;3$, maka $x+1&gt;4$.” Jelaskan pertukaran yang terjadi dan tuliskan susunan yang sesuai dengan soal. <strong>Kunci:</strong> Pembaca menukar hipotesis dengan kesimpulan. Susunan yang sesuai adalah <em>Diketahui:</em> $x&gt;3$; <em>Akan dibuktikan:</em> $x+1&gt;4$. Dari $x&gt;3$, penambahan $1$ pada kedua ruas menghasilkan $x+1&gt;4$.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -1442,7 +1442,7 @@
 <details>
 <summary><h3>A. Pemakaian 'Misalkan' dan 'Andaikan' yang tepat</h3></summary>
 
-<p><strong>Brief:</strong> Kata “misalkan” dan “andaikan” memperkenalkan asumsi atau objek yang akan dibahas. Keduanya harus diikuti keterangan yang jelas tentang cakupan asumsi dan kaitannya dengan tujuan paragraf.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat membedakan asumsi yang berasal dari pernyataan soal dengan asumsi sementara yang dipakai pada suatu bagian bukti. Pembaca juga dapat menulis kalimat pembuka yang menyebut objek dan syaratnya secara lengkap.</p>
@@ -1483,7 +1483,7 @@
 <details>
 <summary><h3>B. Pemakaian 'Akibatnya', 'Maka', dan 'Oleh karena itu'</h3></summary>
 
-<p><strong>Brief:</strong> Ketiga frasa ini menandai hubungan antara alasan yang telah ditulis dan kesimpulan yang menyusul. Pemilihannya harus membuat hubungan tersebut mudah diperiksa, bukan menggantikan alasan yang hilang.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih transisi yang sesuai dengan fungsi kalimat berikutnya dan menuliskan alasan penghubungnya. Setiap kesimpulan dalam contoh dapat ditelusuri ke fakta sebelumnya tanpa bergantung pada kata transisi saja.</p>
@@ -1524,7 +1524,7 @@
 <details>
 <summary><h3>C. Pemakaian 'Dengan demikian' dan 'Terbukti' sebagai penutup</h3></summary>
 
-<p><strong>Brief:</strong> Penutup merangkum bahwa sasaran paragraf telah dicapai. “Dengan demikian” menghubungkan hasil akhir dengan rangkaian alasan, sedangkan “terbukti” menandai selesainya pembuktian yang memang telah memenuhi sasaran.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat menulis kalimat penutup yang menyatakan kembali kesimpulan secara tepat dan sejalan dengan tujuan. Pembaca juga dapat menghindari penggunaan “terbukti” sebelum seluruh klaim yang diperlukan sudah didukung.</p>
@@ -1565,7 +1565,7 @@
 <details>
 <summary><h3>D. Kata sambung paralel: 'Di sisi lain', 'Selanjutnya', 'Serupa'</h3></summary>
 
-<p><strong>Brief:</strong> Kata sambung paralel mengatur dua bagian yang memiliki hubungan tertentu. “Di sisi lain” memperkenalkan sisi pembahasan lain, “selanjutnya” mengurutkan langkah, dan “serupa” menunjukkan kemiripan yang perlu dijelaskan batasnya.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih transisi sesuai hubungan antara dua kalimat atau paragraf. Pembaca dapat menambahkan keterangan yang membuat perbandingan, urutan, atau kemiripan itu dapat diperiksa.</p>
@@ -1606,7 +1606,7 @@
 <details>
 <summary><h3>E. Menghindari transisi hampa seperti 'jelas terlihat'</h3></summary>
 
-<p><strong>Brief:</strong> Ungkapan seperti “jelas terlihat” sering memberi kesan bahwa alasan telah diberikan, padahal pembaca belum diberi langkah yang dapat diperiksa. Penggantinya ialah pernyataan fakta, definisi, atau hubungan yang menjelaskan mengapa kesimpulan berlaku.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengenali transisi hampa dan menggantinya dengan alasan eksplisit. Dalam hasil revisi, setiap kesimpulan lokal didukung oleh fakta yang tertulis atau rujukan jelas pada definisi yang digunakan.</p>
@@ -1647,7 +1647,7 @@
 <details>
 <summary><h3>F. Latihan menyambung langkah mentah menjadi paragraf bukti</h3></summary>
 
-<p><strong>Brief:</strong> Subbab ini melatih penyusunan langkah-langkah singkat menjadi paragraf yang runtut dan dapat diperiksa. Penyambungan dilakukan dengan menjaga syarat, notasi, alasan, dan sasaran tetap konsisten.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengubah catatan mentah menjadi paragraf yang memiliki pembuka, urutan alasan, dan penutup. Hasil akhir harus mempertahankan semua fakta yang diberikan serta tidak menambahkan kesimpulan yang tidak didukung.</p>
@@ -1694,7 +1694,7 @@
 <details>
 <summary><h3>A. Prinsip hemat dan lazim dalam memilih simbol</h3></summary>
 
-<p><strong>Brief:</strong> Pilih notasi yang ringkas, lazim, dan mudah dibedakan; jangan menukar kejelasan dengan keringkasan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat memilih simbol yang sesuai untuk objek dalam suatu argumen dan menjelaskan arti setiap simbol saat pertama kali digunakan. Pembaca juga dapat memperbaiki notasi yang berlebihan atau mudah tertukar.</p>
@@ -1742,7 +1742,7 @@
 <details>
 <summary><h3>B. Kewajiban memperkenalkan setiap variabel beserta semestanya</h3></summary>
 
-<p><strong>Brief:</strong> Setiap variabel harus diperkenalkan bersama jenis objek atau himpunan asalnya agar pembaca mengetahui nilai apa yang diizinkan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat menulis pengenalan variabel yang menyebutkan semestanya secara eksplisit. Pembaca dapat mengidentifikasi klaim yang belum memiliki domain dan memperbaikinya tanpa mengubah maksud matematis.</p>
@@ -1790,7 +1790,7 @@
 <details>
 <summary><h3>C. Menghindari tabrakan nama variabel dalam satu bukti</h3></summary>
 
-<p><strong>Brief:</strong> Nama variabel yang berbeda membantu pembaca membedakan objek, sedangkan penggunaan ulang nama dapat mengubah arti atau mengaburkan alur bukti.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat menemukan penggunaan ulang nama yang berpotensi ambigu dan menggantinya dengan nama yang tidak bertabrakan. Pembaca dapat membedakan variabel yang dipakai sebagai nama objek dari variabel yang terikat oleh kuantor.</p>
@@ -1838,7 +1838,7 @@
 <details>
 <summary><h3>D. Konsistensi indeks, tanda kurung, dan simbol himpunan</h3></summary>
 
-<p><strong>Brief:</strong> Indeks, tanda kurung, dan lambang himpunan harus dipakai secara konsisten karena perubahan kecil dapat mengubah objek yang dinyatakan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat membedakan indeks dari unsur, memilih tanda kurung yang sesuai dengan jenis objek, dan menafsirkan notasi himpunan berindeks secara tepat. Pembaca dapat memperbaiki notasi yang tidak konsisten dalam contoh sederhana.</p>
@@ -1886,7 +1886,7 @@
 <details>
 <summary><h3>E. Audit notasi pada draf bukti majemuk</h3></summary>
 
-<p><strong>Brief:</strong> Audit notasi menelusuri nama objek, domain, indeks, dan simbol dari awal hingga akhir untuk menemukan ketidakjelasan sebelum bukti dibaca sebagai argumen utuh.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat mengaudit draf bukti dengan daftar pemeriksaan yang mencakup pengenalan variabel, konsistensi nama, indeks, dan tanda kurung. Pembaca dapat menghasilkan versi perbaikan yang mempertahankan klaim matematis tanpa mengubah arti simbol.</p>
@@ -1942,7 +1942,7 @@
 <details>
 <summary><h3>A. Satu langkah satu gagasan yang dapat diverifikasi</h3></summary>
 
-<p><strong>Brief:</strong> Sebuah langkah bukti sebaiknya menyatakan satu perubahan atau satu hasil yang dapat diperiksa dari baris sebelumnya. Pemisahan ini membuat alasan setiap klaim tampak, sekaligus memudahkan penulis menemukan bagian yang belum terbukti.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat menandai klaim utama pada setiap kalimat bukti dan menyebutkan alasan yang mendukungnya. Penulis dapat memecah kalimat yang memuat beberapa kesimpulan menjadi langkah-langkah kecil tanpa mengubah isi matematisnya.</p>
@@ -1983,7 +1983,7 @@
 <details>
 <summary><h3>B. Menomori dan menyusun rantai persamaan ke bawah</h3></summary>
 
-<p><strong>Brief:</strong> Rantai persamaan dapat menyajikan perhitungan secara ringkas, tetapi setiap tanda sama dengan harus menghubungkan ekspresi yang benar-benar bernilai sama. Penataan vertikal dan alasan singkat membantu pembaca menemukan sumber setiap perubahan tanpa mencampur beberapa perhitungan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Penulis mampu menyusun rantai persamaan dengan ekspresi yang selaras dan alasan yang dapat ditelusuri. Pembaca mampu menunjuk perubahan pada setiap baris serta menyatakan sifat atau informasi yang membenarkannya.</p>
@@ -2031,7 +2031,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>C. Merangkai bukti tiga hingga lima langkah berurutan</h3></summary>
 
-<p><strong>Brief:</strong> Bukti pendek tetap memerlukan urutan yang memperlihatkan bagaimana informasi awal mendukung hasil akhir. Rangkaian tiga hingga lima langkah memberi kerangka latihan untuk menjaga alur tetap lengkap tanpa memasukkan rincian yang tidak diperlukan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Penulis dapat membuat bukti pendek dengan tiga hingga lima klaim berurutan, masing-masing memiliki alasan yang jelas. Pembaca dapat mengikuti alur dari hipotesis menuju kesimpulan tanpa harus menyisipkan langkah yang hilang.</p>
@@ -2072,7 +2072,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>D. Memisahkan subklaim agar alur tidak bercabang liar</h3></summary>
 
-<p><strong>Brief:</strong> Beberapa klaim antara mungkin diperlukan sebelum kesimpulan utama dapat ditulis. Memisahkan subklaim membuat setiap bagian memiliki sasaran lokal yang jelas dan mencegah bukti berubah menjadi kumpulan perhitungan yang sulit diikuti.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Penulis dapat mengenali klaim antara yang digunakan lebih dari sekali atau memerlukan penjelasan tersendiri. Pembaca dapat membedakan sasaran utama dari subklaim dan memahami kapan hasil subklaim dipakai.</p>
@@ -2113,7 +2113,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>E. Mendeteksi langkah yang ditaruh sebelum syaratnya siap</h3></summary>
 
-<p><strong>Brief:</strong> Sebuah langkah dapat benar dalam keadaan tertentu tetapi belum dapat dipakai pada saat ia muncul. Pemeriksaan urutan harus memastikan bahwa definisi, persamaan, objek, atau hasil antara yang menjadi syarat langkah tersebut sudah tersedia dan dinyatakan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Penulis dapat menemukan klaim yang memakai fakta sebelum fakta itu diperoleh atau memenuhi syarat penggunaannya. Pembaca dapat menelusuri setiap rujukan ke informasi yang sudah tersedia pada titik tersebut dalam bukti.</p>
@@ -2164,7 +2164,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat mengenali definisi yang menjadi dasar suatu langkah dan menuliskan rujukan definisi itu secara jelas. Peserta didik dapat menyelesaikan dua latihan dengan alasan yang menyebut unsur definisi secara tepat.</p>
+<p>Pembaca dapat mengenali definisi yang menjadi dasar suatu langkah dan menuliskan rujukan definisi itu secara jelas. Pembaca dapat menyelesaikan dua latihan dengan alasan yang menyebut unsur definisi secara tepat.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -2206,7 +2206,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat menyebut sifat yang membenarkan operasi pada kedua ruas persamaan atau pertidaksamaan. Peserta didik juga dapat mengidentifikasi alasan keterbagian yang diperlukan dalam langkah sederhana.</p>
+<p>Pembaca dapat menyebut sifat yang membenarkan operasi pada kedua ruas persamaan atau pertidaksamaan. Pembaca juga dapat mengidentifikasi alasan keterbagian yang diperlukan dalam langkah sederhana.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -2248,7 +2248,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat memberi nomor pada persamaan secara konsisten dan merujuknya untuk membenarkan langkah berikutnya. Peserta didik dapat membedakan rujukan kepada persamaan sebelumnya dari rujukan kepada definisi atau sifat umum.</p>
+<p>Pembaca dapat memberi nomor pada persamaan secara konsisten dan merujuknya untuk membenarkan langkah berikutnya. Pembaca dapat membedakan rujukan kepada persamaan sebelumnya dari rujukan kepada definisi atau sifat umum.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -2290,7 +2290,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat menyajikan bukti singkat dalam format dua kolom dan narasi beranotasi tanpa menghilangkan alasan. Peserta didik dapat mengubah bukti dari satu format ke format lain dengan mempertahankan urutan dan isi matematisnya.</p>
+<p>Pembaca dapat menyajikan bukti singkat dalam format dua kolom dan narasi beranotasi tanpa menghilangkan alasan. Pembaca dapat mengubah bukti dari satu format ke format lain dengan mempertahankan urutan dan isi matematisnya.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -2332,7 +2332,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat menentukan kapan alasan perlu diuraikan menjadi langkah lebih kecil berdasarkan pengetahuan pembaca yang dituju. Peserta didik dapat memperbaiki satu bukti yang terlalu ringkas dengan menambahkan alasan yang relevan tanpa mengulang materi yang telah dikuasai pembaca.</p>
+<p>Pembaca dapat menentukan kapan alasan perlu diuraikan menjadi langkah lebih kecil berdasarkan pengetahuan pembaca yang dituju. Pembaca dapat memperbaiki satu bukti yang terlalu ringkas dengan menambahkan alasan yang relevan tanpa mengulang materi yang telah dikuasai pembaca.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -2374,7 +2374,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat mengisi alasan yang hilang dengan definisi, sifat, atau rujukan yang tepat. Peserta didik dapat memeriksa apakah alasan tersebut benar-benar mendukung pernyataan yang mengikutinya.</p>
+<p>Pembaca dapat mengisi alasan yang hilang dengan definisi, sifat, atau rujukan yang tepat. Pembaca dapat memeriksa apakah alasan tersebut benar-benar mendukung pernyataan yang mengikutinya.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -2398,7 +2398,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
-<p>Latihan ini menilai ketepatan justifikasi pada langkah yang sudah disediakan, bukan meminta peserta didik merancang metode pembuktian. Pembuktian langsung dan kontraposisi termasuk Buku 15, kontradiksi Buku 16, contoh penyangkal, kasus, dan konstruktif Buku 17, serta induksi Buku 18–19; latihan logika formal termasuk Rumpun 01–02.</p>
+<p>Latihan ini menilai ketepatan justifikasi pada langkah yang sudah disediakan, bukan meminta pembaca merancang metode pembuktian. Pembuktian langsung dan kontraposisi termasuk Buku 15, kontradiksi Buku 16, contoh penyangkal, kasus, dan konstruktif Buku 17, serta induksi Buku 18–19; latihan logika formal termasuk Rumpun 01–02.</p>
 
 <h4>Keterkaitan</h4>
 <p>Subbab ini menggabungkan keterampilan merujuk definisi, sifat, dan persamaan dari Subbab A–C, serta kebiasaan menyajikan alasan dengan kedalaman yang sesuai dari Subbab D–E. Pemeriksaan alasan pada bukti rumpang menjadi latihan awal untuk menelaah bukti teman dalam kegiatan telaah sejawat rumpun 03. Sumber: Chartrand et al. (2018), Mathematical Proofs, Bab 3; Hammack, R. (2018), Book of Proof, Bab 4.</p>
@@ -2618,7 +2618,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <h4>Kesalahan umum</h4>
 <p>Penelaah kadang hanya menulis “bukti kurang jelas” tanpa menunjukkan bagian yang bermasalah. Perbaikannya adalah menunjuk baris tertentu dan menyebut alasan yang hilang; misalnya, meminta penulis menyatakan bahwa pembagi tidak nol.</p>
 
-<p><strong>Catatan:</strong> Sediakan ruang pada halaman latihan agar siswa dapat menulis lokasi masalah, alasan yang kurang, dan usulan revisi secara terpisah.</p>
+<p><strong>Catatan:</strong> Sediakan ruang pada halaman latihan agar pembaca dapat menulis lokasi masalah, alasan yang kurang, dan usulan revisi secara terpisah.</p>
 
 </details>
 
@@ -2632,7 +2632,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>A. Pembukaan bukti: menyatakan strategi dan asumsi awal</h3></summary>
 
-<p><strong>Brief:</strong> Pembukaan bukti memberi pembaca orientasi sebelum rincian matematis disajikan. Kalimat awal yang baik menyebutkan pernyataan yang hendak dibuktikan, asumsi yang dipakai, dan arah penjelasan secara ringkas.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Setelah membaca pembukaan, pembaca dapat mengenali klaim yang sedang dibuktikan dan mengetahui objek yang digunakan. Pembukaan juga membedakan asumsi soal dari fakta yang baru akan diperoleh dalam bukti.</p>
@@ -2652,8 +2652,8 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Klaim: jika $r=p/q$ rasional dan $r>0$, maka $r+1>0$. Pembukaan dan bukti: “Misalkan $r=p/q$ dengan $p,q\in\mathbb{Z}$, $q\ne0$, dan $r>0$. Akan ditunjukkan bahwa $r+1>0$. Karena $r>0$ dan $1>0$, penjumlahan kedua ketaksamaan memberi $r+1>0+0=0$. Jadi, $r+1>0$.” Pembukaan menyebut objek, syarat, dan sasaran secara langsung.</li>
-<li><strong>Latihan 1:</strong> Tulis pembukaan untuk membuktikan bahwa jika $x>2$, maka $3x+1>7$. <strong>Kunci:</strong> “Misalkan $x>2$. Akan ditunjukkan bahwa $3x+1>7$.”</li>
+<li><strong>Contoh:</strong> Klaim: jika $r=p/q$ rasional dan $r>0$, maka $r+1>0$. Pembukaan dan bukti: “Misalkan $r=p/q$ dengan $p,q\in\mathbb{Z}$, $q\ne0$, dan $r>0$. Akan ditunjukkan bahwa $r+1>0$. Karena $r>0$ dan $1>0$, menambahkan $1$ pada kedua ruas dari $r>0$ memberi $r+1>1$, dan karena $1>0$, sifat transitif menghasilkan $r+1>0$. Jadi, $r+1>0$.” Pembukaan menyebut objek, syarat, dan sasaran secara langsung.</li>
+<li><strong>Latihan 1:</strong> Tulis pembukaan untuk membuktikan bahwa jika $x>4$, maka $2x-3>5$. <strong>Kunci:</strong> “Misalkan $x>2$. Akan ditunjukkan bahwa $3x+1>7$.”</li>
 <li><strong>Latihan 2:</strong> Tulis pembukaan untuk klaim $r+2$ rasional ketika $r=p/q$ rasional. <strong>Kunci:</strong> “Misalkan $r=p/q$ dengan $p,q\in\mathbb{Z}$ dan $q\ne0$. Akan ditunjukkan bahwa $r+2$ rasional.”</li>
 </ul>
 
@@ -2673,7 +2673,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>B. Badan bukti: memadukan kalimat dan persamaan tampilan</h3></summary>
 
-<p><strong>Brief:</strong> Badan bukti bukan kumpulan simbol yang terpisah dari bahasa. Kalimat menjelaskan alasan dan hubungan antarlangkah, sedangkan persamaan tampilan membantu menonjolkan perhitungan yang panjang atau penting.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Pembaca dapat menelusuri alasan bagi setiap transformasi matematis yang digunakan. Persamaan tampilan ditempatkan pada bagian yang membantu keterbacaan, bukan sekadar untuk memperbesar tulisan.</p>
@@ -2714,7 +2714,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>C. Tanda baca yang benar di akhir persamaan matematika</h3></summary>
 
-<p><strong>Brief:</strong> Persamaan yang ditampilkan tetap menjadi bagian dari kalimat, sehingga tanda baca di akhirnya mengikuti struktur kalimat tersebut. Konsistensi tanda baca membantu pembaca mengetahui apakah uraian berlanjut, berakhir, atau mengantar simpulan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Penulis dapat memilih tanda baca yang sesuai pada akhir persamaan tampilan. Pembaca dapat mengenali hubungan antara persamaan dan kalimat yang mendahului atau mengikutinya.</p>
@@ -2755,7 +2755,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>D. Penutup bukti dan penggunaan penanda akhir bukti</h3></summary>
 
-<p><strong>Brief:</strong> Penutup bukti menyatakan bahwa sasaran yang diumumkan pada pembukaan telah dicapai. Penanda akhir bukti membantu membedakan akhir bukti dari akhir bagian lain, tetapi tidak dapat menggantikan simpulan yang jelas.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Penulis dapat menutup bukti dengan kalimat yang secara eksplisit menghubungkan hasil akhir dan klaim. Penanda akhir digunakan secara konsisten dan ditempatkan setelah isi bukti, bukan setelah langkah yang belum lengkap.</p>
@@ -2775,7 +2775,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Klaim: jika $x>2$, maka $3x+1>7$. Bukti: “Misalkan $x>2$. Karena $3>0$, diperoleh $3x>6$. Menambahkan $1$ pada kedua ruas memberi $3x+1>7$. Jadi, klaim tersebut terbukti. $\square$” Simpulan merujuk pada klaim, kemudian penanda mengakhiri bukti.</li>
+<li><strong>Contoh:</strong> Klaim: jika $x>4$, maka $2x-3>5$. Bukti: “Misalkan $x>2$. Karena $3>0$, diperoleh $3x>6$. Menambahkan $1$ pada kedua ruas memberi $3x+1>7$. Jadi, klaim tersebut terbukti. $\square$” Simpulan merujuk pada klaim, kemudian penanda mengakhiri bukti.</li>
 <li><strong>Latihan 1:</strong> Tambahkan penutup pada bukti bahwa $x>1$ mengakibatkan $2x+4>6$. <strong>Kunci:</strong> “Dari $x>1$, karena $2>0$ diperoleh $2x>2$. Setelah menambahkan $4$, didapat $2x+4>6$. Jadi, klaim terbukti. $\square$”</li>
 <li><strong>Latihan 2:</strong> Perbaiki akhir bukti berikut: “Karena $r=p/q$, maka $r+1=(p+q)/q$.” <strong>Kunci:</strong> Tambahkan syarat $q\ne0$ dan simpulan: “Misalkan $r=p/q$ dengan $q\ne0$. Maka $r+1=(p+q)/q$, yang merupakan bilangan rasional. Jadi, $r+1$ rasional. $\square$”</li>
 </ul>
@@ -2796,7 +2796,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>E. Daftar periksa keterbacaan dan kerapian tata letak</h3></summary>
 
-<p><strong>Brief:</strong> Pemeriksaan akhir menilai bukti sebagai teks matematis yang utuh: bukan hanya kebenaran langkah, melainkan juga kejelasan rujukan dan keteraturan tampilannya. Daftar periksa membantu menemukan gangguan kecil sebelum naskah diserahkan.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
 <p>Penulis dapat memeriksa sekurang-kurangnya lima unsur: tujuan, asumsi, alasan, tanda baca, dan penutup. Hasil pemeriksaan ialah bukti yang konsisten secara notasi dan mudah ditelusuri tanpa mengubah makna matematis.</p>
@@ -2847,7 +2847,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah membaca bukti, siswa dapat menyatakan kembali klaim yang dibuktikan dan mengidentifikasi ide utama beserta bentuk umum argumennya dalam dua atau tiga kalimat.</p>
+  <p>Setelah membaca bukti, pembaca dapat menyatakan kembali klaim yang dibuktikan dan mengidentifikasi ide utama beserta bentuk umum argumennya dalam dua atau tiga kalimat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2893,7 +2893,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Siswa dapat memecah bukti menjadi klaim-klaim antara dan memasangkan setiap klaim dengan definisi, aksioma, atau hasil terdahulu yang secara sah membenarkannya.</p>
+  <p>Pembaca dapat memecah bukti menjadi klaim-klaim antara dan memasangkan setiap klaim dengan definisi, aksioma, atau hasil terdahulu yang secara sah membenarkannya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2939,7 +2939,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Siswa dapat menentukan nilai batas atau nilai ekstrem yang relevan terhadap suatu klaim dan menggunakan substitusi terkontrol untuk menemukan klaim yang perlu diperiksa lebih lanjut.</p>
+  <p>Pembaca dapat menentukan nilai batas atau nilai ekstrem yang relevan terhadap suatu klaim dan menggunakan substitusi terkontrol untuk menemukan klaim yang perlu diperiksa lebih lanjut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2985,7 +2985,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Siswa dapat menunjukkan langkah yang membutuhkan syarat tambahan dan menuliskan syarat tersebut secara eksplisit sebelum menilai apakah kesimpulan langkah itu sah.</p>
+  <p>Pembaca dapat menunjukkan langkah yang membutuhkan syarat tambahan dan menuliskan syarat tersebut secara eksplisit sebelum menilai apakah kesimpulan langkah itu sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3031,7 +3031,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Siswa dapat membuat skema yang menunjukkan klaim mana bergantung pada asumsi awal, definisi, atau klaim antara, serta menemukan simpul yang tidak memiliki dukungan memadai.</p>
+  <p>Pembaca dapat membuat skema yang menunjukkan klaim mana bergantung pada asumsi awal, definisi, atau klaim antara, serta menemukan simpul yang tidak memiliki dukungan memadai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3077,7 +3077,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Siswa dapat menulis ringkasan bukti dalam paragraf singkat dengan mempertahankan hipotesis, klaim penting, alasan yang menentukan, dan kesimpulan yang sama dengan bukti asal.</p>
+  <p>Pembaca dapat menulis ringkasan bukti dalam paragraf singkat dengan mempertahankan hipotesis, klaim penting, alasan yang menentukan, dan kesimpulan yang sama dengan bukti asal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3127,10 +3127,10 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>A. Penalaran melingkar dan mengandaikan yang dibuktikan</h3></summary>
 
-<p><strong>Brief:</strong> Penalaran melingkar terjadi ketika klaim yang seharusnya dibuktikan diam-diam dipakai sebagai alasan untuk mencapai klaim itu sendiri.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat menandai bagian yang mengandaikan kesimpulan dan menggantinya dengan alasan yang berdiri sendiri. Keberhasilan diukur dengan menunjukkan premis mana yang tersedia dan klaim mana yang belum boleh digunakan.</p>
+<p>Pembaca dapat menandai bagian yang mengandaikan kesimpulan dan menggantinya dengan alasan yang berdiri sendiri. Keberhasilan diukur dengan menunjukkan premis mana yang tersedia dan klaim mana yang belum boleh digunakan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -3168,10 +3168,10 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>B. Menulis bukti dari belakang tanpa membalik arah implikasi</h3></summary>
 
-<p><strong>Brief:</strong> Menelusuri syarat yang dapat menghasilkan kesimpulan berguna untuk merancang bukti, tetapi urutan penemuan itu tidak otomatis menjadi bukti yang sah.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat membedakan langkah ekuivalen dari implikasi satu arah saat menulis ulang argumen. Ukurannya ialah kemampuan menunjukkan arah yang benar dan menyusun kembali alasan dari asumsi menuju kesimpulan.</p>
+<p>Pembaca dapat membedakan langkah ekuivalen dari implikasi satu arah saat menulis ulang argumen. Ukurannya ialah kemampuan menunjukkan arah yang benar dan menyusun kembali alasan dari asumsi menuju kesimpulan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -3209,10 +3209,10 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>C. Memakai variabel bebas yang tidak pernah diperkenalkan</h3></summary>
 
-<p><strong>Brief:</strong> Simbol yang muncul tanpa asal-usul membuat pembaca tidak mengetahui objek apa yang sedang dibicarakan atau syarat apa yang harus dipenuhi.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat mengidentifikasi variabel yang belum diperkenalkan, kuantor yang tidak jelas, serta syarat keanggotaan yang hilang. Ukurannya ialah kemampuan menulis ulang bukti dengan objek dan ruang lingkupnya dinyatakan terang.</p>
+<p>Pembaca dapat mengidentifikasi variabel yang belum diperkenalkan, kuantor yang tidak jelas, serta syarat keanggotaan yang hilang. Ukurannya ialah kemampuan menulis ulang bukti dengan objek dan ruang lingkupnya dinyatakan terang.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -3250,10 +3250,10 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>D. Membuktikan klaim universal hanya dengan satu contoh</h3></summary>
 
-<p><strong>Brief:</strong> Satu contoh dapat mengilustrasikan pola atau menggugurkan klaim universal, tetapi umumnya tidak cukup untuk membuktikan bahwa sifat berlaku bagi semua objek.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat membedakan contoh ilustratif, contoh penyangkal, dan bukti untuk klaim universal. Ukurannya ialah kemampuan menjelaskan mengapa pilihan sembarang diperlukan untuk membuktikan pernyataan “untuk setiap”.</p>
+<p>Pembaca dapat membedakan contoh ilustratif, contoh penyangkal, dan bukti untuk klaim universal. Ukurannya ialah kemampuan menjelaskan mengapa pilihan sembarang diperlukan untuk membuktikan pernyataan “untuk setiap”.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -3291,10 +3291,10 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <details>
 <summary><h3>E. Langkah perbaikan sistematis untuk setiap jenis cacat</h3></summary>
 
-<p><strong>Brief:</strong> Penyuntingan bukti yang efektif memeriksa bukan hanya kebenaran hasil, tetapi juga kecukupan alasan, arah penalaran, dan kejelasan objek.</p>
+<p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat menerapkan daftar periksa untuk mengidentifikasi dan memperbaiki empat cacat yang dibahas sebelumnya. Hasil yang diharapkan ialah versi bukti dengan asumsi, variabel, langkah, dan kesimpulan yang dapat ditelusuri.</p>
+<p>Pembaca dapat menerapkan daftar periksa untuk mengidentifikasi dan memperbaiki empat cacat yang dibahas sebelumnya. Hasil yang diharapkan ialah versi bukti dengan asumsi, variabel, langkah, dan kesimpulan yang dapat ditelusuri.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -4235,7 +4235,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat menandai kekurangan pada draf bukti dengan mengelompokkan masalahnya sebagai masalah hipotesis, notasi, alasan, atau urutan langkah. Peserta didik juga dapat membedakan kesalahan matematis dari masalah penyajian.</p>
+<p>Pembaca dapat menandai kekurangan pada draf bukti dengan mengelompokkan masalahnya sebagai masalah hipotesis, notasi, alasan, atau urutan langkah. Pembaca juga dapat membedakan kesalahan matematis dari masalah penyajian.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -4276,7 +4276,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat menulis semesta variabel secara eksplisit, menggunakan simbol secara konsisten, dan memberi nomor pada persamaan yang akan dirujuk kembali. Peserta didik dapat memeriksa bahwa setiap variabel bantu memenuhi semesta yang diperlukan.</p>
+<p>Pembaca dapat menulis semesta variabel secara eksplisit, menggunakan simbol secara konsisten, dan memberi nomor pada persamaan yang akan dirujuk kembali. Pembaca dapat memeriksa bahwa setiap variabel bantu memenuhi semesta yang diperlukan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -4325,7 +4325,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat menyisipkan definisi yang diperlukan dan menuliskan alasan aljabar pada langkah yang berpotensi menimbulkan pertanyaan pembaca. Peserta didik dapat menghubungkan hipotesis, langkah antara, dan kesimpulan dengan transisi yang menyatakan hubungan matematis secara tepat.</p>
+<p>Pembaca dapat menyisipkan definisi yang diperlukan dan menuliskan alasan aljabar pada langkah yang berpotensi menimbulkan pertanyaan pembaca. Pembaca dapat menghubungkan hipotesis, langkah antara, dan kesimpulan dengan transisi yang menyatakan hubungan matematis secara tepat.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -4366,7 +4366,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat mengubah rangkaian catatan matematis menjadi paragraf bukti yang runtut, baku, dan tetap setara secara matematis. Peserta didik dapat mempertahankan definisi, semesta, serta alasan yang diperlukan tanpa mengulang informasi yang tidak berguna.</p>
+<p>Pembaca dapat mengubah rangkaian catatan matematis menjadi paragraf bukti yang runtut, baku, dan tetap setara secara matematis. Pembaca dapat mempertahankan definisi, semesta, serta alasan yang diperlukan tanpa mengulang informasi yang tidak berguna.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
@@ -4407,7 +4407,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Peserta didik dapat menilai naskah bukti berdasarkan kriteria keabsahan matematis dan keterbacaan yang terpisah. Peserta didik dapat menggunakan hasil penilaian untuk menentukan revisi yang konkret dan berurutan.</p>
+<p>Pembaca dapat menilai naskah bukti berdasarkan kriteria keabsahan matematis dan keterbacaan yang terpisah. Pembaca dapat menggunakan hasil penilaian untuk menentukan revisi yang konkret dan berurutan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
