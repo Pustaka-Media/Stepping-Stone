@@ -31,7 +31,7 @@
   <p>Menjadi fondasi bagi properti ACID pada Bab 2 dan perintah kontrol transaksi pada Bab 3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan transfer dua rekening dalam mode autocommit tanpa blok transaksi eksplisit.</p>
-  <p><strong>Sumber:</strong> Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17-19. ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 16 (Transaction Management).</p>
+  <p><strong>Sumber:</strong> Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17.1 (Transaction Concept). ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 16 (Transaction Management).</p>
   </details>
   <details>
   <summary><h3>B. Diagram Status Transaksi: Active, Partially Committed, Committed, Aborted</h3></summary>
@@ -56,7 +56,7 @@
   <p>Mendasari pembahasan durabilitas WAL pada Bab 15 dan 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira transaksi sudah permanen di disk saat aplikasi belum menerima balasan sukses dari <code>COMMIT</code>.</p>
-  <p><strong>Sumber:</strong> Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17-19.</p>
+  <p><strong>Sumber:</strong> Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17.2 (A Simple Transaction Model & Transaction States).</p>
   </details>
   <details>
   <summary><h3>C. Mode Autocommit dan Bahaya Transaksi Menggantung (Idle in Transaction)</h3></summary>
@@ -81,7 +81,7 @@
   <p>Menghubungkan batas transaksi dengan manajemen kunci pada Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuka transaksi <code>BEGIN</code> di awal handler HTTP lalu menahannya sampai pengiriman email selesai.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.1 (Introduction) dan Bab 20.11 (Client Connection Defaults: idle_in_transaction_session_timeout).</p>
   </details>
   <details>
   <summary><h3>D. Jadwal (Schedule) Serial vs Konkuren</h3></summary>
@@ -106,7 +106,7 @@
   <p>Menjadi dasar formal anomali isolasi pada Bab 5 dan 2PL pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira setiap jadwal yang menghasilkan akhir kebetulan sama selalu aman pada semua nilai input data.</p>
-  <p><strong>Sumber:</strong> Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17-19.</p>
+  <p><strong>Sumber:</strong> Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17.5 (Serializability & Schedules).</p>
   </details>
   <details>
   <summary><h3>E. Peta Peran Transaksi pada Sistem Perbankan dan E-Commerce</h3></summary>
@@ -131,7 +131,7 @@
   <p>Menghubungkan konsep awal dengan tujuan praktis seluruh buku.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kata kunci <code>BEGIN ... COMMIT</code> otomatis mencegah overselling tanpa memperhatikan isolation level atau row lock.</p>
-  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions: The Slippery Concept of a Transaction).</p>
   </details>
 </details>
 
@@ -161,7 +161,7 @@
   <p>Berkaitan dengan perintah <code>ROLLBACK</code> dan <code>SAVEPOINT</code> di Bab 3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan atomisitas basis data dengan lock mutex dalam bahasa pemrograman.</p>
-  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (The Meaning of ACID: Atomicity). Silberschatz et al. (2020), Bab 19.1 (Failure Classification).</p>
   </details>
   <details>
   <summary><h3>B. Consistency (Konsistensi): Tanggung Jawab Bersama DB dan Aplikasi</h3></summary>
@@ -186,7 +186,7 @@
   <p>Menghubungkan materi integritas Buku 02 dengan keamanan transaksi Buku 04.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira huruf C pada ACID otomatis menjamin seluruh perhitungan akuntansi aplikasi bebas bug logika.</p>
-  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (The Meaning of ACID: Consistency).</p>
   </details>
   <details>
   <summary><h3>C. Isolation (Isolasi): Mengendalikan Interferensi Konkuren</h3></summary>
@@ -211,7 +211,7 @@
   <p>Menjadi tema sentral Paruh Pertama dan Kedua Buku 04.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira properti Isolation selalu berarti seluruh transaksi berjalan seolah-olah <code>SERIALIZABLE</code>.</p>
-  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL).</p>
+  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (The Meaning of ACID: Isolation). PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation).</p>
   </details>
   <details>
   <summary><h3>D. Durability (Durabilitas): Jaminan Bertahan dari Crash</h3></summary>
@@ -236,7 +236,7 @@
   <p>Diperdalam secara teknis pada Bab 15 (WAL & Redo/Undo Log).</p>
   <h4>Kesalahan umum</h4>
   <p>Mematikan <code>fsync = off</code> atau menyetel flush log ke 0 demi skor benchmark tinggi pada data produksi keuangan.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL). MySQL 8.4 Reference Manual, Bab 17.7 (InnoDB Locking and Transaction Model).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 28.1 (Write-Ahead Logging). MySQL 8.4 Reference Manual, Bagian 17.6.5 (Redo Log).</p>
   </details>
   <details>
   <summary><h3>E. Ringkasan Interaksi dan Batas Nyata ACID di Produksi</h3></summary>
@@ -262,7 +262,7 @@
   <p>Menjadi penutup Bab 2 sebelum masuk ke perintah kendali transaksi Bab 3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan label ACID-compliant sebagai jaminan otomatis tanpa memeriksa konfigurasi isolasi dan durabilitas mesin.</p>
-  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (The Meaning of ACID).</p>
   </details>
 </details>
 
@@ -292,7 +292,7 @@
   <p>Melanjutkan konsep transaksi Bab 1 ke praktik sintaks nyata.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis <code>ROLLBACK</code> hanya pada akhir skrip padahal koneksi sudah mati duluan (otomatis ter-rollback).</p>
-  <p><strong>Sumber:</strong> ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 16 (Transaction Management). PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL).</p>
+  <p><strong>Sumber:</strong> ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 16 (START TRANSACTION, COMMIT, ROLLBACK). PostgreSQL Documentation (current / v17+), Bab 13.1.</p>
   </details>
   <details>
   <summary><h3>B. SAVEPOINT untuk Pembatalan Parsial di Dalam Transaksi</h3></summary>
@@ -317,7 +317,7 @@
   <p>Membantu penanganan galat elegan dalam satu transaksi panjang.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat savepoint di dalam loop 10.000 kali di PostgreSQL sehingga memicu degradasi subtransaction cache.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL).</p>
+  <p><strong>Sumber:</strong> ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 16.2 (SAVEPOINT). PostgreSQL Documentation (current / v17+), SQL Commands: SAVEPOINT.</p>
   </details>
   <details>
   <summary><h3>C. Mengatur Isolation Level per Transaksi vs per Sesi</h3></summary>
@@ -342,7 +342,7 @@
   <p>Menyiapkan pengaturan kode aplikasi untuk Bab 6-8.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah level isolasi per sesi di connection pooler lalu lupa meresetnya sehingga memengaruhi klien berikutnya.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL). MySQL 8.4 Reference Manual, Bab 17.7 (InnoDB Locking and Transaction Model).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (SET TRANSACTION). MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels).</p>
   </details>
   <details>
   <summary><h3>D. Perbedaan Perilaku Galat dalam Transaksi: PostgreSQL vs MySQL</h3></summary>
@@ -367,7 +367,7 @@
   <p>Menghubungkan aturan penanganan galat Buku 02 dengan keamanan transaksi.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan kode aplikasi menangkap error langkah ke-2 lalu tetap memanggil <code>COMMIT</code> di akhir blok pada MySQL.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL). MySQL 8.4 Reference Manual, Bab 17.7 (InnoDB Locking and Transaction Model).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (error handling dalam blok transaksi). MySQL 8.4 Reference Manual, Bagian 17.7.2.4 (InnoDB Error Handling).</p>
   </details>
   <details>
   <summary><h3>E. Bahaya Subtransaksi (Savepoint) Berlebih di PostgreSQL</h3></summary>
@@ -392,7 +392,7 @@
   <p>Melengkapi pemahaman bijak penggunaan <code>SAVEPOINT</code> pada Bab 3B.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan blok try/except dengan savepoint implisit pada loop ORM di dalam satu transaksi raksasa.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.1 dan dokumentasi SQL Commands: SAVEPOINT (overhead subtransaksi & suboverflow).</p>
   </details>
 </details>
 
@@ -422,7 +422,7 @@
   <p>Dasar pemetaan tabel anomali standar ISO pada Bab 6A.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <code>WITH (NOLOCK)</code> di SQL Server secara luas lalu mengabaikan kemunculan dirty read pada laporan keuangan.</p>
-  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 16 (Transaction Management).</p>
+  <p><strong>Sumber:</strong> Berenson, H. et al. (1995), A Critique of ANSI SQL Isolation Levels, ACM SIGMOD (definisi P0 dan P1). Martin Kleppmann (2017), Bab 7 (Weak Isolation Levels).</p>
   </details>
   <details>
   <summary><h3>B. Non-Repeatable Read (Fuzzy Read)</h3></summary>
@@ -447,7 +447,7 @@
   <p>Menjadi pembeda utama antara <code>READ COMMITTED</code> dan <code>REPEATABLE READ</code> pada Bab 6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira seluruh <code>SELECT</code> di dalam satu blok <code>BEGIN ... COMMIT</code> pada <code>READ COMMITTED</code> melihat data yang sama.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL). ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 16 (Transaction Management).</p>
+  <p><strong>Sumber:</strong> Berenson, H. et al. (1995), ACM SIGMOD (definisi P2). PostgreSQL Documentation (current / v17+), Bab 13.2 (Non-repeatable read).</p>
   </details>
   <details>
   <summary><h3>C. Phantom Read pada Kueri Rentang</h3></summary>
@@ -472,7 +472,7 @@
   <p>Mengarahkan pembaca ke gap lock InnoDB (Bab 11) dan Serializable (Bab 8).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira phantom read hanya mungkin terjadi saat perintah <code>INSERT</code> (padahal <code>DELETE</code> atau <code>UPDATE</code> yang membuat baris masuk/keluar filter juga memicunya).</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL). Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> Berenson, H. et al. (1995), ACM SIGMOD (definisi P3). PostgreSQL Documentation (current / v17+), Bab 13.2 (Phantom read).</p>
   </details>
   <details>
   <summary><h3>D. Lost Update (Pembaruan yang Hilang)</h3></summary>
@@ -497,7 +497,7 @@
   <p>Menjadi fokus studi kasus pencegahan overselling di Bab 18 dan 19.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <code>READ COMMITTED</code> otomatis mencegah lost update pada pola baca-ke-aplikasi-lalu-simpan.</p>
-  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Preventing Lost Updates). Berenson, H. et al. (1995), ACM SIGMOD (definisi P4).</p>
   </details>
   <details>
   <summary><h3>E. Write Skew dan Anomali Serialisasi</h3></summary>
@@ -522,12 +522,12 @@
   <p>Menunjukkan alasan mengapa <code>SERIALIZABLE</code> tetap dibutuhkan pada sistem kritis.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap <code>REPEATABLE READ</code> sudah sama kuat dengan <code>SERIALIZABLE</code> untuk semua aturan bisnis.</p>
-  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). PostgreSQL 19 Documentation, Bab 13 (Concurrency Control: 13.1-13.4) dan Bab 28 (WAL).</p>
+  <p><strong>Sumber:</strong> Martin Kleppmann (2017), Designing Data-Intensive Applications, Bab 7 (Write Skew and Phantoms). PostgreSQL Documentation (current / v17+), Bab 13.2.3 (Serializable Isolation Level).</p>
   </details>
 </details>
 <details>
-<summary><h2>Bab 5: Isolation Level Standar ISO: Matriks dan Peta Anomali</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan empat tingkat isolasi standar SQL terhadap anomali baca dan tulis klasik maupun modern.</p>
+<summary><h2>Bab 5: Isolation Level Standar ISO: Matriks, Kritik, dan Pemilihan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan tingkat isolasi resmi standar SQL terhadap implementasi RDBMS nyata tanpa mengulang definisi anomali di Bab 4.</p>
   <details>
   <summary><h3>A. Empat Tingkat Isolasi Resmi ISO/IEC 9075</h3></summary>
   <p><strong>Catatan:</strong> Memahami hierarki isolasi dari yang paling longgar hingga paling ketat.</p>
@@ -536,148 +536,151 @@
   <p>Pembaca mampu mengurutkan keempat tingkat isolasi standar SQL beserta sintaks pengaturannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Urutan: <code>READ UNCOMMITTED</code>, <code>READ COMMITTED</code>, <code>REPEATABLE READ</code>, dan <code>SERIALIZABLE</code>.</li>
+    <li>Urutan resmi: <code>READ UNCOMMITTED</code>, <code>READ COMMITTED</code>, <code>REPEATABLE READ</code>, dan <code>SERIALIZABLE</code>.</li>
     <li>Pengaturan per transaksi memakai <code>SET TRANSACTION ISOLATION LEVEL ...</code> sebelum pernyataan baca/tulis pertama.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tingkat isolasi (<em>isolation level</em>): kontrak formal antara aplikasi dan RDBMS mengenai anomali konkurensi mana yang dicegah dan mana yang diizinkan.</p>
+  <p>Tingkat isolasi (<em>isolation level</em>): kontrak formal antara aplikasi dan RDBMS mengenai jaminan konsistensi baca dan tulis terhadap transaksi paralel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan anomali yang tidak boleh terjadi pada alur bisnis. 2) Pilih tingkat isolasi terendah yang masih mencegah anomali tersebut. 3) Atur secara eksplisit pada transaksi kritis dengan <code>SET TRANSACTION ISOLATION LEVEL</code>.</p>
+  <p>1) Rujuk anomali yang relevan dari Bab 4. 2) Pilih tingkat isolasi terendah yang masih mencegah anomali bisnis tersebut. 3) Tetapkan secara eksplisit memakai <code>SET TRANSACTION ISOLATION LEVEL</code>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Aplikasi memiliki 4 jenis transaksi: laporan agregat harian (<code>READ COMMITTED</code>), pemotongan saldo (<code>SERIALIZABLE</code>), pembacaan katalog (<code>READ COMMITTED</code>), dan audit akhir bulan (<code>REPEATABLE READ</code>). Latihan: Jika default basis data adalah <code>READ COMMITTED</code>, berapa transaksi yang wajib menaikkan tingkat isolasi secara eksplisit? Jawaban: 2 transaksi (pemotongan saldo dan audit akhir bulan).</p>
+  <p>Contoh: Aplikasi memiliki 4 jenis alur: laporan agregat harian (<code>READ COMMITTED</code>), pemotongan saldo (<code>SERIALIZABLE</code>), pembacaan katalog (<code>READ COMMITTED</code>), dan audit akhir bulan (<code>REPEATABLE READ</code>). Latihan: Jika default basis data adalah <code>READ COMMITTED</code>, berapa alur yang wajib menaikkan tingkat isolasi secara eksplisit? Jawaban: 2 alur (pemotongan saldo dan audit akhir bulan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas mekanisme replikasi lintas region (Buku 13-17) maupun penyetelan indeks (Buku 03).</p>
+  <p>Tidak mengulang simulasi anomali P0-P4/A5B (sudah dibahas pada Bab 4).</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi peta acuan bagi pembahasan mendalam tiap tingkat isolasi pada Bab 6 hingga Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap seluruh RDBMS memakai perilaku default yang identik (PostgreSQL default <code>READ COMMITTED</code>, InnoDB default <code>REPEATABLE READ</code>).</p>
-  <p><strong>Sumber:</strong> ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 4.37 dan Bagian 16 (Transaction Management). PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
+  <p><strong>Sumber:</strong> ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 4.37 dan Bagian 16 (Transaction Management). PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
   </details>
   <details>
-  <summary><h3>B. Anomali Dirty Read (P1) dan Dirty Write (P0)</h3></summary>
-  <p><strong>Catatan:</strong> Memahami bahaya membaca atau menimpa data dari transaksi lain yang belum komit.</p>
+  <summary><h3>B. Sejarah dan Kritik Berenson dkk. atas Ambiguitas ANSI SQL-92</h3></summary>
+  <p><strong>Catatan:</strong> Memahami mengapa tabel isolasi standar lama tidak cukup menjelaskan perilaku RDBMS modern.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menelusuri urutan operasi yang memicu Dirty Read dan Dirty Write.</p>
+  <p>Pembaca mampu membedakan perumusan ketat (P1-P3) vs perumusan longgar (A1-A3) serta keterbatasan definisi berbasis kunci.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Dirty read</em>: <code>T2</code> membaca nilai <code>x</code> yang ditulis <code>T1</code> sebelum <code>T1</code> komit atau batal.</li>
-    <li><em>Dirty write</em>: <code>T2</code> menimpa nilai <code>x</code> yang ditulis <code>T1</code> yang belum komit sehingga pembatalan <code>T1</code> merusak konsistensi.</li>
+    <li>ANSI SQL-92 awalnya merumuskan anomali terlalu sempit dengan gaya penguncian (locking-centric), sehingga membuka celah interpretasi.</li>
+    <li>Makalah Berenson dkk. (1995) membedakan definisi ketat (P) dari definisi longgar (A) dan menunjukkan adanya anomali di luar tabel asli seperti snapshot isolation dan write skew.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola P1 (Dirty Read): <code>W1(x) ... R2(x) ... A1</code>. Pola P0 (Dirty Write): <code>W1(x) ... W2(x) ... (C1/A1)</code>.</p>
+  <p>Notasi Berenson: fenomena <code>P_i</code> mencakup pola umum yang lebih luas daripada <code>A_i</code>, sehingga sistem berbasis MVCC bisa lolos uji sempit namun masih memiliki celah serialisasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Gambar garis waktu dua transaksi <code>T1</code> dan <code>T2</code>. 2) Tandai setiap operasi tulis yang belum diakhiri <code>COMMIT</code>. 3) Periksa apakah <code>T2</code> membaca atau menulis baris yang sama sebelum <code>T1</code> selesai.</p>
+  <p>1) Jangan hanya membaca tabel ANSI SQL-92 saat mengevaluasi RDBMS. 2) Verifikasi bagaimana vendor mendefinisikan ulang tiap tingkat isolasi pada dokumentasi resminya. 3) Uji langsung kasus tepi seperti snapshot multi-baris.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saldo awal Rp1.000.000. <code>T1</code> mengubah saldo menjadi Rp200.000 (belum komit). <code>T2</code> membaca Rp200.000 dan menolak penarikan Rp500.000. Lalu <code>T1</code> batal (rollback) sehingga saldo kembali Rp1.000.000. Selisih pembacaan salah <code>T2</code> = Rp800.000. Latihan: Berapa nilai akhir yang valid jika <code>T1</code> batal? Jawaban: Rp1.000.000.</p>
+  <p>Contoh: Dalam tabel ANSI SQL-92 klasik hanya tercantum 3 fenomena (A1, A2, A3), sedangkan evaluasi Berenson dkk. memperluas cakupan menjadi sedikitnya 5 fenomena penting (P0, P1, P2, P3, P4) ditambah A5B (write skew). Latihan: Berapa tambahan kategori fenomena inti dibanding daftar 3 item ANSI SQL-92 awal? Jawaban: Sedikitnya 3 fenomena tambahan (P0, P4, dan A5B).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya menguji konflik pada satu baris tanpa memperhitungkan transaksi paralel multi-baris.</p>
+  <p>Tidak mengulang simulasi ulang masing-masing anomali (lihat Bab 4).</p>
   <h4>Keterkaitan</h4>
-  <p>Dicegah mulai dari <code>READ COMMITTED</code> pada Bab 6; dicegah di PostgreSQL bahkan pada <code>READ UNCOMMITTED</code>.</p>
+  <p>Menjelaskan alasan mengapa Snapshot Isolation (Bab 7) tidak persis sama dengan <code>SERIALIZABLE</code> (Bab 8).</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai <code>READ UNCOMMITTED</code> untuk membaca saldo dompet digital demi menghemat penguncian.</p>
+  <p>Menjadikan tabel ringkasan ANSI SQL-92 sebagai satu-satunya acuan tanpa membaca perilaku MVCC vendor.</p>
   <p><strong>Sumber:</strong> Berenson, H. et al. (1995), A Critique of ANSI SQL Isolation Levels, ACM SIGMOD. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
-  <summary><h3>C. Non-Repeatable Read (P2) dan Fuzzy Read</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan perubahan nilai baris yang dibaca ulang dalam satu transaksi yang sama.</p>
+  <summary><h3>C. Matriks Komparatif Standar ISO vs Implementasi PostgreSQL</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kontrak standar SQL dengan perilaku aktual PostgreSQL pada setiap tingkat isolasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi skenario Non-Repeatable Read pada laporan dan validasi bisnis.</p>
+  <p>Pembaca mampu membaca matriks pencegahan anomali spesifik PostgreSQL secara akurat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Terjadi ketika <code>T1</code> membaca baris <code>x</code>, lalu <code>T2</code> memodifikasi dan meng-commit <code>x</code>, lalu <code>T1</code> membaca <code>x</code> lagi dengan hasil berbeda.</li>
-    <li>Dikenal pula sebagai <em>fuzzy read</em> dalam kritik Berenson dkk.</li>
+    <li>Di PostgreSQL, <code>READ UNCOMMITTED</code> dipetakan internal ke <code>READ COMMITTED</code> sehingga dirty read tidak pernah terjadi.</li>
+    <li><code>REPEATABLE READ</code> di PostgreSQL memakai Snapshot Isolation yang mencegah phantom read, namun masih mengizinkan serialization anomaly seperti write skew.</li>
+    <li>Hanya <code>SERIALIZABLE</code> (SSI) yang menjamin bebas seluruh anomali serialisasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola P2: <code>R1(x) ... W2(x) ... C2 ... R1(x)</code> di mana kedua hasil <code>R1(x)</code> tidak sama.</p>
+  <p>Matriks PostgreSQL (4 tingkat x 4 anomali utama: Dirty, Non-Repeatable, Phantom, Write Skew): <code>RU/RC</code> mencegah 1/4, <code>RR</code> mencegah 3/4, dan <code>Serializable</code> mencegah 4/4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa apakah transaksi melakukan pembacaan ulang pada baris yang sama dalam satu blok <code>BEGIN..COMMIT</code>. 2) Jika konsistensi dua pembacaan wajib sama, naikkan isolasi minimal ke <code>REPEATABLE READ</code>.</p>
+  <p>1) Pastikan versi PostgreSQL produksi. 2) Gunakan <code>READ COMMITTED</code> untuk operasi baris tunggal. 3) Wajib pilih <code>SERIALIZABLE</code> bila invarian melibatkan banyak baris berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>T1</code> membaca stok produk = 10 unit pada pukul 09.00.01. <code>T2</code> menjual 4 unit dan komit pada pukul 09.00.02. Saat <code>T1</code> membaca ulang stok pada pukul 09.00.03, nilainya 6 unit. Selisih dalam satu transaksi <code>T1</code> = 4 unit. Latihan: Apakah <code>READ COMMITTED</code> mencegah kejadian ini? Jawaban: Tidak, karena setiap pernyataan SQL di <code>READ COMMITTED</code> memakai snapshot terbaru.</p>
+  <p>Contoh: Jika sebuah tim memindahkan 4 endpoint finansial dari <code>READ COMMITTED</code> (pencegahan 1/4 anomali) ke <code>REPEATABLE READ</code> (pencegahan 3/4 anomali), perlindungan meningkat +2 kategori anomali per endpoint. Latihan: Anomali apa yang tetap lolos di <code>REPEATABLE READ</code> PostgreSQL namun tertutup di <code>SERIALIZABLE</code>? Jawaban: Write skew (serialization anomaly).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas optimasi rencana kueri <code>SELECT</code> (Buku 01 dan Buku 03).</p>
+  <p>Tidak membahas replikasi baca lintas node (Buku 13-17).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alasan utama penggunaan <code>REPEATABLE READ</code> dan snapshot isolation pada Bab 7.</p>
+  <p>Menyiapkan dasar teknis bagi Bab 6 (RC), Bab 7 (RR), dan Bab 8 (SSI).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung total dan detail laporan keuangan memakai dua kueri terpisah di tingkat <code>READ COMMITTED</code>.</p>
-  <p><strong>Sumber:</strong> Berenson, H. et al. (1995), A Critique of ANSI SQL Isolation Levels, ACM SIGMOD. PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
+  <p>Menganggap <code>READ UNCOMMITTED</code> di PostgreSQL benar-benar dapat membaca data yang belum komit.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
   </details>
   <details>
-  <summary><h3>D. Phantom Read (P3): Kemunculan Baris Baru di Rentang Sama</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan perubahan isi baris lama dengan bertambah atau hilangnya baris baru pada klausa <code>WHERE</code>.</p>
+  <summary><h3>D. Matriks Komparatif Standar ISO vs Implementasi MySQL InnoDB</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan perilaku snapshot baca biasa dan locking read pada MySQL 8.4 InnoDB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi anomali phantom pada agregasi dan pemindaian rentang.</p>
+  <p>Pembaca mampu menghindari salah tafsir saat memindahkan kode isolasi ke MySQL InnoDB.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Phantom read</em> muncul saat kueri rentang yang sama diulang dalam satu transaksi namun mengembalikan jumlah baris berbeda akibat <code>INSERT</code>/<code>DELETE</code> transaksi lain.</li>
-    <li>Berbeda dari Non-Repeatable Read karena tidak hanya mengubah baris yang sudah dibaca, melainkan mengubah himpunan hasil kueri.</li>
+    <li>MySQL InnoDB default adalah <code>REPEATABLE READ</code> (berbeda dari default PostgreSQL).</li>
+    <li>Di InnoDB, <code>READ UNCOMMITTED</code> benar-benar mengizinkan dirty read pada pembacaan non-locking.</li>
+    <li>Pada <code>REPEATABLE READ</code>, consistent read mencegah phantom pada <code>SELECT</code> biasa, sedangkan next-key lock mencegah phantom pada locking read (<code>FOR UPDATE</code>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola P3: <code>R1(P) ... W2(y memenuhi P) ... C2 ... R1(P)</code> dengan himpunan baris berbeda.</p>
+  <p>Perbandingan kunci: <code>PostgreSQL RR</code> menolak konflik baris dengan error <code>40001</code>, sedangkan <code>InnoDB RR</code> memakai gap/next-key lock yang bisa memicu tunggu kunci atau deadlock <code>1213</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi kueri dengan predikat rentang seperti <code>WHERE tanggal = ...</code> atau <code>COUNT(*)</code>. 2) Tentukan apakah baris baru dari transaksi lain boleh masuk di tengah transaksi. 3) Gunakan <code>REPEATABLE READ</code> (berbasis snapshot di PG/InnoDB) atau <code>SERIALIZABLE</code>.</p>
+  <p>1) Periksa <code>SELECT @@transaction_isolation;</code> pada server target. 2) Bedakan jalur pembacaan snapshot biasa vs locking read. 3) Rancang indeks yang tepat agar next-key lock tidak melebar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>T1</code> menjalankan <code>COUNT(*)</code> transaksi kasir pukul 10.00 dan mendapat 50 baris. <code>T2</code> menyisipkan 3 transaksi baru lalu komit. Saat <code>T1</code> mengulang <code>COUNT(*)</code> di bawah <code>READ COMMITTED</code>, hasilnya 53 baris (muncul 3 phantom). Latihan: Berapa baris phantom yang muncul jika ada 2 baris dihapus dan 5 baris disisipkan? Jawaban: Perubahan bersih +3 baris (7 perubahan baris memicu phantom).</p>
+  <p>Contoh: Aplikasi yang membandingkan 2 mesin RDBMS memiliki default berbeda: PostgreSQL pada tingkat ke-2 (<code>READ COMMITTED</code>) dan MySQL InnoDB pada tingkat ke-3 (<code>REPEATABLE READ</code>). Latihan: Jika suatu kueri memakai <code>READ UNCOMMITTED</code> di MySQL InnoDB, apakah dirty read bisa terjadi? Jawaban: Ya, berbeda dengan PostgreSQL.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penguncian gap secara rinci (dibahas pada Bab 11).</p>
+  <p>Tidak membahas detail struktur fisik gap/next-key lock (dibahas pada Bab 11).</p>
   <h4>Keterkaitan</h4>
-  <p>Berkaitan langsung dengan gap lock InnoDB (Bab 11) dan deteksi predikat SSI (Bab 8).</p>
+  <p>Menjelaskan konteks perbedaan perilaku locking read sebelum Bab 7D dan Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap penguncian baris (row-level lock) saja cukup untuk mencegah phantom pada <code>INSERT</code> baru.</p>
-  <p><strong>Sumber:</strong> ISO/IEC 9075-2:2023 (SQL/Foundation), Bagian 4.37 dan Bagian 16 (Transaction Management). MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels), https://dev.mysql.com/doc/refman/8.1/en/innodb-transaction-isolation-levels.html.</p>
+  <p>Memindahkan skrip uji dari PostgreSQL ke MySQL tanpa menyesuaikan penanganan error deadlock vs serialisasi.</p>
+  <p><strong>Sumber:</strong> MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels), https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html.</p>
   </details>
   <details>
-  <summary><h3>E. Anomali Modern: Lost Update (P4) dan Write Skew (A5B)</h3></summary>
-  <p><strong>Catatan:</strong> Memperluas cakupan anomali di luar tabel asli ANSI SQL 1992.</p>
+  <summary><h3>E. Dampak Pemilihan Isolation Level terhadap Latensi dan Konkurensi</h3></summary>
+  <p><strong>Catatan:</strong> Menimbang biaya performa, kebutuhan memori snapshot, dan tingkat kegagalan transaksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali Lost Update dan Write Skew yang masih bisa lolos di bawah isolasi berbasis snapshot.</p>
+  <p>Pembaca mampu memperkirakan dampak kenaikan tingkat isolasi terhadap throughput sistem.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Lost update</em> (P4): dua transaksi membaca nilai sama, menghitung nilai baru secara lokal, lalu menulis sehingga salah satu pembaruan tertimpa.</li>
-    <li><em>Write skew</em> (A5B): dua transaksi membaca himpunan data yang bertumpuk namun menulis baris yang berbeda sehingga melanggar invarian gabungan.</li>
+    <li>Semakin ketat isolasi, semakin besar biaya koordinasi (kunci baris, predicate lock, atau retry <code>40001</code>).</li>
+    <li>Peningkatan durasi snapshot panjang turut memperbesar beban pembersihan versi lama (dead tuple di PostgreSQL atau history list length di InnoDB).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola Lost Update: <code>R1(x), R2(x), W1(x), C1, W2(x), C2</code>. Pola Write Skew: <code>R1(x,y), R2(x,y), W1(x), W2(y), C1, C2</code>.</p>
+  <p>Model beban sederhana: <code>waktu_total ≈ waktu_eksekusi + waktu_tunggu_kunci + (peluang_retry x waktu_ulang)</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Cari pola read-modify-write di kode aplikasi. 2) Untuk satu baris, gunakan pembaruan atomik (<code>SET saldo = saldo - 100</code>) atau <code>SELECT ... FOR UPDATE</code>. 3) Untuk invarian multi-baris (write skew), gunakan <code>SERIALIZABLE</code>.</p>
+  <p>1) Ukur latensi p50/p95 dan abort rate pada isolasi dasar. 2) Naikkan isolasi hanya pada transaksi yang benar-benar membutuhkannya. 3) Pastikan transaksi selalu singkat dan terindeks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Aturan klinik mewajibkan minimal 1 dokter jaga. Awalnya dokter A dan B sama-sama aktif (total 2). <code>T1</code> (dokter A) dan <code>T2</code> (dokter B) membaca total = 2, lalu <code>T1</code> menonaktifkan A dan <code>T2</code> menonaktifkan B. Saat keduanya komit di Snapshot Isolation, dokter aktif tersisa 0 (melanggar invarian >= 1). Latihan: Berapa baris berbeda yang dimodifikasi sehingga konflik baris tidak terdeteksi? Jawaban: 2 baris berbeda (baris A dan baris B).</p>
+  <p>Contoh: Suatu transaksi membutuhkan 10 ms eksekusi murni. Pada <code>READ COMMITTED</code> peluang retry = 0% (rata-rata 10 ms). Pada <code>SERIALIZABLE</code> dengan kontensi tinggi dan peluang retry 25% (1x ulang 10 ms + backoff 20 ms), rata-rata waktu naik menjadi <code>10 + 0,25 x 30 = 17,5 ms</code>. Latihan: Jika peluang retry ditekan menjadi 4% berkat indeks yang baik, berapa rata-rata waktu baru? Jawaban: <code>10 + 0,04 x 30 = 11,2 ms</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas strategi kompensasi layanan terdistribusi (Bab 17).</p>
+  <p>Tidak membahas penyetelan memori OS atau SSD (Buku 10-12).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani keterbatasan <code>REPEATABLE READ</code> (Bab 7) ke kebutuhan SSI pada Bab 8.</p>
+  <p>Menyiapkan metrik pengambilan keputusan sebelum masuk ke Bab 6-8 dan uji beban Bab 19.</p>
   <h4>Kesalahan umum</h4>
-  <p>Meyakini bahwa <code>REPEATABLE READ</code> pada PostgreSQL sudah kebal terhadap seluruh write skew.</p>
-  <p><strong>Sumber:</strong> Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). Berenson, H. et al. (1995), A Critique of ANSI SQL Isolation Levels, ACM SIGMOD.</p>
+  <p>Menaikkan isolasi global seluruh basis data ke <code>SERIALIZABLE</code> padahal 80% endpoint cukup dengan <code>READ COMMITTED</code>.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
-  <summary><h3>F. Matriks Komparatif ISO vs Implementasi PostgreSQL &amp; MySQL InnoDB</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan teori tabel standar ISO dengan perilaku nyata dua RDBMS populer.</p>
+  <summary><h3>F. Panduan Keputusan Memilih Isolation Level per Jenis Fitur</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun aturan praktis pemilihan tingkat isolasi yang siap dipakai tim rekayasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membaca matriks anomali aktual untuk PostgreSQL 19 dan MySQL 8.4 InnoDB.</p>
+  <p>Pembaca mampu memetakan kebutuhan bisnis spesifik ke tingkat isolasi dan pola penguncian minimum.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>PostgreSQL memetakan <code>READ UNCOMMITTED</code> secara internal sebagai <code>READ COMMITTED</code> (dirty read tidak pernah terjadi).</li>
-    <li>MySQL InnoDB default adalah <code>REPEATABLE READ</code> dengan consistent read snapshot serta gap/next-key lock pada locking read.</li>
-    <li>Di PostgreSQL, <code>REPEATABLE READ</code> menolak phantom read tetapi masih mengizinkan serialization anomaly seperti write skew.</li>
+    <li>Laporan/pencarian katalog non-kritis: <code>READ COMMITTED</code>.</li>
+    <li>Ekspor multi-kueri atau rekonsiliasi harian: <code>REPEATABLE READ READ ONLY</code>.</li>
+    <li>Mutasi saldo tunggal: <code>READ COMMITTED</code> dengan <code>UPDATE</code> atomik bersyarat atau <code>FOR UPDATE</code>.</li>
+    <li>Invarian kompleks lintas banyak baris: <code>SERIALIZABLE</code> lengkap dengan mekanisme retry.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan pemilihan: <code>Allowed</code> = anomali mungkin terjadi; <code>Prevented</code> = RDBMS menjamin tidak terjadi. Bandingkan 4 tingkat x 4 anomali utama.</p>
+  <p>Prinsip arsitektur: atur default global konservatif-efisien, lalu beri <em>override</em> per transaksi untuk jalur kritis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Verifikasi versi RDBMS produksi. 2) Jangan menyalin tabel ANSI SQL mentah tanpa mencocokkan dokumentasi vendor. 3) Uji skenario anomali nyata pada lingkungan staging.</p>
+  <p>1) Daftar seluruh transaksi mutasi penting. 2) Identifikasi apakah invarian hanya menyentuh 1 baris atau banyak baris. 3) Dokumentasikan pilihan isolation level di komentar kode dan uji paralelnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tabel perbandingan 4 tingkat isolasi di PostgreSQL menunjukkan: Dirty Read dicegah di 4/4 tingkat (100%), Non-Repeatable Read dicegah di 2/4 tingkat (<code>REPEATABLE READ</code>, <code>SERIALIZABLE</code>), Phantom Read dicegah di 2/4 tingkat, dan Write Skew hanya dicegah di 1/4 tingkat (<code>SERIALIZABLE</code>). Latihan: Berapa persentase anomali klasik+modern (dari 4 jenis) yang dicegah penuh di <code>SERIALIZABLE</code> PostgreSQL? Jawaban: 4/4 atau 100%.</p>
+  <p>Contoh: Sebuah platform memiliki 20 endpoint API: 12 baca katalog (<code>READ COMMITTED</code>), 3 laporan konsisten (<code>REPEATABLE READ READ ONLY</code>), 3 mutasi stok/saldo 1 baris (<code>READ COMMITTED</code> + atomik), dan 2 aturan kuota lintas baris (<code>SERIALIZABLE</code>). Latihan: Berapa persen endpoint yang cukup memakai <code>READ COMMITTED</code>? Jawaban: <code>(12 + 3) / 20 = 75%</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membandingkan replikasi sinkron atau konsistensi antar klaster (Buku 13-17).</p>
+  <p>Tidak membahas strategi konsistensi lintas layanan/event (dibahas pada Bab 17).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi rujukan cepat sebelum masuk ke implementasi spesifik Bab 6, Bab 7, dan Bab 8.</p>
+  <p>Menjadi jembatan penutup Bab 5 menuju pembahasan teknis Bab 6, Bab 7, dan Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan SQLite, MySQL, Oracle, dan PostgreSQL memiliki arti <code>REPEATABLE READ</code> yang sama persis.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels), https://dev.mysql.com/doc/refman/8.1/en/innodb-transaction-isolation-levels.html.</p>
+  <p>Mengandalkan satu pengaturan isolasi bawaan tanpa pernah mendokumentasikan kebutuhan tiap fitur bisnis.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels), https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html.</p>
   </details>
 </details>
 <details>
@@ -706,7 +709,7 @@
   <p>Melanjutkan matriks isolasi pada Bab 5 menuju opsi standar produksi <code>READ COMMITTED</code>.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <code>READ UNCOMMITTED</code> (mis. <code>NOLOCK</code>) demi kueri laporan lebih cepat tanpa menyadari angka bisa tidak konsisten.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels), https://dev.mysql.com/doc/refman/8.1/en/innodb-transaction-isolation-levels.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels), https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html.</p>
   </details>
   <details>
   <summary><h3>B. Mekanisme Snapshot Per-Pernyataan pada READ COMMITTED</h3></summary>
@@ -731,7 +734,7 @@
   <p>Menunjukkan keterbatasan utama <code>READ COMMITTED</code> sebelum beralih ke <code>REPEATABLE READ</code> di Bab 7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung rasio atau persentase menggunakan dua kueri <code>SELECT</code> terpisah pada <code>READ COMMITTED</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
   <summary><h3>C. Pembaruan Konkuren dan Evaluasi Ulang Kondisi WHERE</h3></summary>
@@ -756,7 +759,7 @@
   <p>Menjelaskan sinergi pembaruan atomik dengan penguncian baris pada Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis logika <code>SELECT stok</code> di aplikasi lalu <code>UPDATE stok = nilai_lama - 1</code> tanpa syarat <code>WHERE stok >= 1</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
   </details>
   <details>
   <summary><h3>D. Kelebihan dan Beban Kinerja READ COMMITTED</h3></summary>
@@ -781,7 +784,7 @@
   <p>Menjadi dasar pemilihan strategi hybrid antara <code>READ COMMITTED</code> dan kunci eksplisit (Bab 10).</p>
   <h4>Kesalahan umum</h4>
   <p>Menaikkan seluruh sistem ke <code>SERIALIZABLE</code> tanpa kebutuhan bisnis atau mekanisme retry.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
   <summary><h3>E. Pencegahan Race Condition Sederhana dengan Pembaruan Atomik</h3></summary>
@@ -806,7 +809,7 @@
   <p>Membandingkan efisiensi pembaruan atomik terhadap penguncian eksplisit di Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung saldo baru di memori aplikasi lalu menulis nilai absolut tanpa pengecekan versi atau syarat atomik.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17-19.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17-19.</p>
   </details>
 </details>
 <details>
@@ -835,7 +838,7 @@
   <p>Mengatasi anomali Non-Repeatable Read dari Bab 5 dan Bab 6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan transaksi <code>REPEATABLE READ</code> kosong berjam-jam sehingga menahan pembersihan versi lama (<code>VACUUM</code>/purge).</p>
-  <p><strong>Sumber:</strong> Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
+  <p><strong>Sumber:</strong> Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
   </details>
   <details>
   <summary><h3>B. Aturan First-Committer-Wins pada Konflik Tulis</h3></summary>
@@ -860,7 +863,7 @@
   <p>Menjadi prasyarat wajib pola retry pada Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya mengulang satu pernyataan <code>UPDATE</code> yang gagal tanpa mengulang seluruh blok transaksi dari <code>BEGIN</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
   <summary><h3>C. Anomali Write Skew yang Tetap Lolos pada Snapshot Isolation</h3></summary>
@@ -885,7 +888,7 @@
   <p>Mendorong penggunaan SSI pada Bab 8 atau penguncian induk pada Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kuota maksimum aman hanya karena memakai <code>REPEATABLE READ</code> tanpa mengunci baris kelas.</p>
-  <p><strong>Sumber:</strong> Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
+  <p><strong>Sumber:</strong> Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
   </details>
   <details>
   <summary><h3>D. Perbedaan REPEATABLE READ di PostgreSQL vs MySQL InnoDB</h3></summary>
@@ -910,7 +913,7 @@
   <p>Menyiapkan konteks sebelum membahas gap lock dan next-key lock InnoDB pada Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Memindahkan kode transaksi dari MySQL ke PostgreSQL tanpa menambahkan penanganan error <code>40001</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels), https://dev.mysql.com/doc/refman/8.1/en/innodb-transaction-isolation-levels.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7.2.1 (Transaction Isolation Levels), https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html.</p>
   </details>
   <details>
   <summary><h3>E. Pemanfaatan REPEATABLE READ untuk Backup, Laporan, dan Rekonsiliasi</h3></summary>
@@ -935,7 +938,7 @@
   <p>Berkaitan dengan beban MVCC dan <code>VACUUM</code> pada Bab 9.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuka transaksi <code>REPEATABLE READ</code> untuk rekonsiliasi tetapi lupa menutupnya dengan <code>COMMIT</code> atau <code>ROLLBACK</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17-19.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 17-19.</p>
   </details>
 </details>
 <details>
@@ -989,7 +992,7 @@
   <p>Mengatasi write skew dari Bab 7 dengan throughput lebih tinggi dibanding 2PL klasik (Bab 12).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kunci <code>SIRead</code> memblokir transaksi lain seperti kunci eksklusif <code>FOR UPDATE</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
   <summary><h3>C. Trade-off SSI: Abort Rate, False Positive, dan Read-Only Deferrable</h3></summary>
@@ -1014,7 +1017,7 @@
   <p>Berkaitan erat dengan desain pola retry aplikasi pada Bab 14.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan transaksi <code>SERIALIZABLE</code> melakukan sequential scan penuh sehingga memicu terlalu banyak konflik predikat.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
   </details>
   <details>
   <summary><h3>D. Perbandingan Eksekusi Serial vs 2PL vs SSI</h3></summary>
@@ -1065,7 +1068,7 @@
   <p>Menjadi prasyarat bagi studi kasus perbankan dan outbox pada Bab 17 dan Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Menangkap seluruh exception secara umum lalu me-retry error logika seperti pelanggaran <code>UNIQUE</code> atau <code>CHECK</code>.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
 </details>
 <details>
@@ -1094,7 +1097,7 @@
   <p>Menjelaskan fondasi fisik di balik Snapshot Isolation (Bab 7) dan SSI (Bab 8).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan MVCC menghapus kebutuhan kunci baris untuk operasi tulis konkuren.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
   <summary><h3>B. Metadata Tuple PostgreSQL: xmin, xmax, dan Visibilitas Snapshot</h3></summary>
@@ -1119,7 +1122,7 @@
   <p>Menghubungkan teori snapshot (Bab 7) dengan kenyataan fisik penyimpanan halaman tabel.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <code>DELETE</code> langsung menghapus byte baris dari disk seketika saat pernyataan selesai.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
   </details>
   <details>
   <summary><h3>C. Perbandingan MVCC Out-of-Place (PostgreSQL) vs Undo Log (InnoDB)</h3></summary>
@@ -1137,14 +1140,14 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Evaluasi rasio <code>UPDATE</code> pada beban kerja. 2) Di PostgreSQL, pantau bloat tabel dan <code>autovacuum</code>. 3) Di InnoDB, pantau ukuran <em>history list length</em> dan undo tablespace.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah tabel 1.000.000 baris menerima 500.000 <code>UPDATE</code> per jam. Di PostgreSQL tanpa <code>VACUUM</code> tepat waktu, jumlah tuple fisik membengkak menjadi 1.500.000 (50% dead tuple). Di InnoDB, versi lama masuk ke undo segment hingga tidak ada snapshot lama yang membutuhkannya. Latihan: Mengapa <code>ROLLBACK</code> transaksi besar lebih cepat di PostgreSQL? Jawaban: Karena baris lama masih berada utuh di heap dan tidak perlu ditulis ulang dari undo log.</p>
+  <p>Contoh: Sebuah tabel 1.000.000 baris menerima 500.000 <code>UPDATE</code> per jam. Di PostgreSQL tanpa <code>VACUUM</code> tepat waktu, jumlah tuple fisik membengkak menjadi 1.500.000 (500.000 dead tuple atau 33,3% dari total ruang fisik; meningkat 50% dari ukuran awal). Di InnoDB, versi lama masuk ke undo segment hingga tidak ada snapshot lama yang membutuhkannya. Latihan: Mengapa <code>ROLLBACK</code> transaksi besar lebih cepat di PostgreSQL? Jawaban: Karena baris lama masih berada utuh di heap dan tidak perlu ditulis ulang dari undo log.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penyetelan buffer pool atau parameter disk (Buku 10-12).</p>
   <h4>Keterkaitan</h4>
   <p>Berkaitan langsung dengan undo log pemulihan crash pada Bab 15.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan strategi pemeliharaan tabel PostgreSQL secara membabi buta pada MySQL InnoDB atau sebaliknya.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
   <summary><h3>D. Dead Tuple, Table Bloat, dan Peran Autovacuum</h3></summary>
@@ -1169,7 +1172,7 @@
   <p>Mengingatkan risiko transaksi <code>REPEATABLE READ</code> yang terlalu lama dari Bab 7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mematikan <code>autovacuum</code> di produksi dengan alasan ingin menghemat CPU sementara bloat terus membengkak.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
   </details>
   <details>
   <summary><h3>E. Transaction ID Wraparound dan Pemeliharaan Jangka Panjang</h3></summary>
@@ -1194,7 +1197,7 @@
   <p>Melengkapi pemahaman penuh siklus hidup MVCC sebelum masuk ke penguncian eksplisit di Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan peringatan wraparound pada log PostgreSQL hingga basis data masuk mode read-only darurat.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
   </details>
 </details>
 <details>
@@ -1223,7 +1226,7 @@
   <p>Menjadi alternatif pesimistik terhadap retry SSI di Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan panggilan API lambat saat sedang memegang kunci <code>FOR UPDATE</code> sehingga memblokir seluruh antrean.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. MySQL 8.4 Reference Manual, Bagian 17.7.3 (Locks Set by Different SQL Statements in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-locks-set.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. MySQL 8.4 Reference Manual, Bagian 17.7.3 (Locks Set by Different SQL Statements in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-locks-set.html.</p>
   </details>
   <details>
   <summary><h3>B. SELECT ... FOR SHARE dan Kunci Bersama (Shared Lock)</h3></summary>
@@ -1248,7 +1251,7 @@
   <p>Melengkapi matriks kompatibilitas kunci baris sebelum masuk ke mode <code>FOR NO KEY UPDATE</code>.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <code>FOR UPDATE</code> untuk baris referensi yang tidak pernah diubah sehingga menurunkan konkurensi.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. MySQL 8.4 Reference Manual, Bagian 17.7.3 (Locks Set by Different SQL Statements in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-locks-set.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. MySQL 8.4 Reference Manual, Bagian 17.7.3 (Locks Set by Different SQL Statements in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-locks-set.html.</p>
   </details>
   <details>
   <summary><h3>C. Opsi NOWAIT: Gagal Cepat Saat Baris Sedang Terkunci</h3></summary>
@@ -1273,7 +1276,7 @@
   <p>Berpasangan dengan opsi <code>SKIP LOCKED</code> pada subbab berikutnya.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan <code>NOWAIT</code> pada proses background kritis tanpa memberi mekanisme retry atau antrean ulang.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. MySQL 8.4 Reference Manual, Bagian 17.7.3 (Locks Set by Different SQL Statements in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-locks-set.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. MySQL 8.4 Reference Manual, Bagian 17.7.3 (Locks Set by Different SQL Statements in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-locks-set.html.</p>
   </details>
   <details>
   <summary><h3>D. Opsi SKIP LOCKED untuk Antrean Pekerjaan (Job Queue) di RDBMS</h3></summary>
@@ -1298,7 +1301,7 @@
   <p>Digunakan kembali pada implementasi Outbox Pattern di Bab 17.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai <code>SKIP LOCKED</code> pada kueri verifikasi saldo atau penghitungan total persediaan.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. MySQL 8.4 Reference Manual, Bagian 17.7.3 (Locks Set by Different SQL Statements in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-locks-set.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. MySQL 8.4 Reference Manual, Bagian 17.7.3 (Locks Set by Different SQL Statements in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-locks-set.html.</p>
   </details>
   <details>
   <summary><h3>E. Lock Timeout, Statement Timeout, dan Keseimbangan Ketersediaan</h3></summary>
@@ -1323,7 +1326,7 @@
   <p>Melengkapi strategi pencegahan dampak deadlock pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan <code>lock_timeout = 0</code> (tak terbatas) di produksi sehingga antrean kueri menumpuk hingga server kehabisan koneksi.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
   </details>
 </details>
 <details>
@@ -1531,7 +1534,7 @@
   <p>Berkaitan dengan batas lock_timeout dan pengelolaan bloat MVCC (Bab 9 dan Bab 10).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan satu perintah <code>DELETE FROM logs WHERE tanggal < ...</code> pada jutaan baris saat jam sibuk.</p>
-  <p><strong>Sumber:</strong> Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 18 (Concurrency Control). PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
+  <p><strong>Sumber:</strong> Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 18 (Concurrency Control). PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
   </details>
   <details>
   <summary><h3>D. Granularitas Kunci: Database, Tabel, Halaman, dan Baris</h3></summary>
@@ -1581,7 +1584,7 @@
   <p>Alternatif ringan untuk koordinasi proses aplikasi selain <code>SKIP LOCKED</code> (Bab 10).</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan kunci advisory level sesi tanpa memanggil unlock eksplisit pada aplikasi yang memakai connection pool.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html.</p>
   </details>
   <details>
   <summary><h3>F. Anti-Pattern Penguncian: Kunci Terlalu Lebar dan Koneksi Idle</h3></summary>
@@ -1606,7 +1609,7 @@
   <p>Menyiapkan prinsip kebersihan kode sebelum masuk ke topik deadlock (Bab 13).</p>
   <h4>Kesalahan umum</h4>
   <p>Menempatkan fungsi upload file atau pengiriman webhook di tengah transaksi basis data.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13 (Concurrency Control), https://www.postgresql.org/docs/current/mvcc.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
 </details>
 <details>
@@ -1660,7 +1663,7 @@
   <p>Menjadi dasar pemahaman pesan error pada audit konkurensi Bab 19.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaikkan <code>deadlock_timeout</code> terlalu besar sehingga transaksi macet berlama-lama menahan koneksi.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html. MySQL 8.4 Reference Manual, Bagian 17.7.5 (Deadlocks in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-deadlocks.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html. MySQL 8.4 Reference Manual, Bagian 17.7.5 (Deadlocks in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-deadlocks.html.</p>
   </details>
   <details>
   <summary><h3>C. Pencegahan Circular Wait dengan Lock Ordering Deterministik</h3></summary>
@@ -1685,7 +1688,7 @@
   <p>Terhubung langsung dengan pola transaksi perbankan pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurutkan ID di <code>SELECT</code> awal tetapi memperbarui baris dalam urutan acak dari hash map/dictionary.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html. MySQL 8.4 Reference Manual, Bagian 17.7.5 (Deadlocks in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-deadlocks.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html. MySQL 8.4 Reference Manual, Bagian 17.7.5 (Deadlocks in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-deadlocks.html.</p>
   </details>
   <details>
   <summary><h3>D. Membaca Log Deadlock PostgreSQL dan SHOW ENGINE INNODB STATUS</h3></summary>
@@ -1710,7 +1713,7 @@
   <p>Digunakan kembali pada daftar periksa uji beban paralel Bab 19.</p>
   <h4>Kesalahan umum</h4>
   <p>Melihat error deadlock lalu langsung menaikkan retry tanpa pernah memperbaiki akar urutan penguncian.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html. MySQL 8.4 Reference Manual, Bagian 17.7.5 (Deadlocks in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-deadlocks.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html. MySQL 8.4 Reference Manual, Bagian 17.7.5 (Deadlocks in InnoDB), https://dev.mysql.com/doc/refman/8.4/en/innodb-deadlocks.html.</p>
   </details>
   <details>
   <summary><h3>E. Strategi Wound-Wait dan Wait-Die dalam Teori Pencegahan</h3></summary>
@@ -1814,7 +1817,7 @@
   <p>Melengkapi potongan kode retry transaksi <code>SERIALIZABLE</code> dari Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Melakukan retry tak terbatas (infinite loop) tanpa batas maksimum percobaan.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
   <summary><h3>D. Idempotency Key untuk Menjaga Keamanan Retry Klien</h3></summary>
@@ -1866,7 +1869,7 @@
   <p>Menjadi rangkuman praktis Bab 6 hingga Bab 14 sebelum masuk ke internal ketahanan log (Bab 15).</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan satu strategi konkurensi seragam untuk seluruh fitur dalam aplikasi besar.</p>
-  <p><strong>Sumber:</strong> Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). PostgreSQL 19 Documentation, Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html.</p>
+  <p><strong>Sumber:</strong> Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions). PostgreSQL Documentation (current / v17+), Bab 13.3 (Explicit Locking & Deadlocks), https://www.postgresql.org/docs/current/explicit-locking.html.</p>
   </details>
 </details>
 <details>
@@ -1895,7 +1898,7 @@
   <p>Menjadi fondasi mekanisme Durability (ACID Bab 2) dan pemulihan ARIES (Bab 16).</p>
   <h4>Kesalahan umum</h4>
   <p>Menonaktifkan WAL atau flush saat komit untuk mengejar angka benchmark pada data keuangan.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 18-19 (Concurrency & Recovery).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 18-19 (Concurrency & Recovery).</p>
   </details>
   <details>
   <summary><h3>B. Log Sequence Number (LSN) dan Rantai Catatan Log</h3></summary>
@@ -1920,7 +1923,7 @@
   <p>Dipakai secara langsung dalam tiga fase pemulihan ARIES pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira catatan log yang sudah pernah diterapkan akan diterapkan ganda bila restart terjadi berulang.</p>
-  <p><strong>Sumber:</strong> Mohan, C. et al. (1992), ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking, ACM TODS. PostgreSQL 19 Documentation, Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html.</p>
+  <p><strong>Sumber:</strong> Mohan, C. et al. (1992), ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking, ACM TODS. PostgreSQL Documentation (current / v17+), Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html.</p>
   </details>
   <details>
   <summary><h3>C. Redo Log vs Undo Log: Kebijakan Steal dan No-Force</h3></summary>
@@ -1970,7 +1973,7 @@
   <p>Menjelaskan mengapa ukuran WAL dapat berlipat sementara saat checkpoint berlangsung (Bab 16).</p>
   <h4>Kesalahan umum</h4>
   <p>Mematikan <code>full_page_writes</code> pada storage yang tidak menjamin penulisan halaman atomik 8 KB/16 KB.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html.</p>
   </details>
   <details>
   <summary><h3>E. Group Commit untuk Meningkatkan Throughput Disk</h3></summary>
@@ -1995,7 +1998,7 @@
   <p>Menjembatani kinerja WAL ke pembahasan <code>fsync</code> dan checkpoint pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyetel <code>commit_delay</code> terlalu tinggi pada beban transaksi ringan sehingga menambah latensi tanpa manfaat.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
 </details>
 <details>
@@ -2050,7 +2053,7 @@
   <p>Berinteraksi langsung dengan biaya Full Page Writes di Bab 15.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan perintah <code>CHECKPOINT</code> manual berulang kali di jam sibuk produksi.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 18-19 (Concurrency & Recovery).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Silberschatz, Korth, dan Sudarshan (2020), Database System Concepts, edisi ke-7, Bab 18-19 (Concurrency & Recovery).</p>
   </details>
   <details>
   <summary><h3>C. Peran fsync, OS Page Cache, dan Risiko Disk Write Cache</h3></summary>
@@ -2075,7 +2078,7 @@
   <p>Menentukan keandalan nyata dari janji Durability pada Bab 2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan pengaturan durability secara permanen demi menyamarkan bottleneck I/O storage.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
   <details>
   <summary><h3>D. Compensation Log Record (CLR) dan Ketahanan Saat Crash Berulang</h3></summary>
@@ -2125,7 +2128,7 @@
   <p>Menyiapkan dasar kehati-hatian sebelum membahas transaksi lintas layanan pada Bab 17.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengorbankan durability tabel buku besar demi menghemat beberapa milidetik latensi.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 28 (Reliability and the Write-Ahead Log), https://www.postgresql.org/docs/current/wal.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 (Transactions).</p>
   </details>
 </details>
 <details>
@@ -2283,7 +2286,7 @@
   <p>Menggabungkan atomicity (Bab 1-2), lock ordering (Bab 13), dan cek saldo aman (Bab 6).</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya meng-update kolom <code>saldo</code> langsung tanpa menyimpan riwayat jurnal mutasi yang immutable.</p>
-  <p><strong>Sumber:</strong> Bank Indonesia, Informasi Resmi BI-FAST dan QRIS (konsep penyelesaian real-time & idempotensi pembayaran nasional). PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
+  <p><strong>Sumber:</strong> Bank Indonesia, Informasi Resmi BI-FAST dan QRIS (konsep penyelesaian real-time & idempotensi pembayaran nasional). PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
   </details>
   <details>
   <summary><h3>B. Penanganan Flash Sale E-Commerce Tanpa Oversell</h3></summary>
@@ -2308,7 +2311,7 @@
   <p>Menerapkan pembaruan atomik (Bab 6) dan <code>SKIP LOCKED</code> (Bab 10).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengunci seluruh tabel produk saat flash sale sehingga transaksi kategori lain ikut lumpuh.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7 (InnoDB Locking and Transaction Model).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7 (InnoDB Locking and Transaction Model).</p>
   </details>
   <details>
   <summary><h3>C. Transaksi Pembayaran QRIS dan Idempotency Callback</h3></summary>
@@ -2383,7 +2386,7 @@
   <p>Menutup seluruh rangkaian studi kasus transaksi Indonesia sebelum bab pengujian dan audit.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpan nominal mata uang Rupiah atau pajak memakai tipe data floating point.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7 (InnoDB Locking and Transaction Model).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7 (InnoDB Locking and Transaction Model).</p>
   </details>
 </details>
 <details>
@@ -2412,7 +2415,7 @@
   <p>Memverifikasi secara langsung seluruh teori Bab 5 hingga Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya melakukan unit test tunggal (single-threaded) lalu mengasumsikan kode aman dari race condition.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7 (InnoDB Locking and Transaction Model).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7 (InnoDB Locking and Transaction Model).</p>
   </details>
   <details>
   <summary><h3>B. Uji Beban Konkuren Otomatis dengan pgbench atau Skrip Paralel</h3></summary>
@@ -2437,7 +2440,7 @@
   <p>Menguji ketangguhan lock ordering (Bab 13) dan logika retry (Bab 14).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan uji beban hanya untuk mengukur TPS tanpa memverifikasi kebenaran invarian data setelahnya.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html.</p>
   </details>
   <details>
   <summary><h3>C. Pemantauan Metrik Transaksi dan Penguncian di Produksi</h3></summary>
@@ -2462,7 +2465,7 @@
   <p>Menghubungkan teori MVCC (Bab 9) dan log deadlock (Bab 13) dengan operasi harian.</p>
   <h4>Kesalahan umum</h4>
   <p>Baru memeriksa statistik kunci hanya setelah seluruh aplikasi mengalami timeout total.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7 (InnoDB Locking and Transaction Model).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. MySQL 8.4 Reference Manual, Bagian 17.7 (InnoDB Locking and Transaction Model).</p>
   </details>
   <details>
   <summary><h3>D. Daftar Periksa (Checklist) Tinjauan Kode Transaksi</h3></summary>
@@ -2488,7 +2491,7 @@
   <p>Merangkum praktik terbaik dari Bab 1 sampai Bab 18.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan asumsi default framework ORM tanpa melihat batas transaksi SQL yang benar-benar dibuka.</p>
-  <p><strong>Sumber:</strong> PostgreSQL 19 Documentation, Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 & Bab 9 (Transactions & Consistency).</p>
+  <p><strong>Sumber:</strong> PostgreSQL Documentation (current / v17+), Bab 13.2 (Transaction Isolation), https://www.postgresql.org/docs/current/transaction-iso.html. Kleppmann, M. (2017), Designing Data-Intensive Applications, Bab 7 & Bab 9 (Transactions & Consistency).</p>
   </details>
   <details>
   <summary><h3>E. Penutup dan Transisi Menuju Desain Skema &amp; Normalisasi (Buku 05)</h3></summary>
