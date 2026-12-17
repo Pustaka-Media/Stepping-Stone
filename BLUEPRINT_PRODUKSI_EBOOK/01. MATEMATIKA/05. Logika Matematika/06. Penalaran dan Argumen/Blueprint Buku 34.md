@@ -1,4365 +1,1116 @@
 <h1>Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan</h1>
-
 <h2>Daftar Bab Buku 34</h2>
-
-<p><strong>Batas Cakupan:</strong> siklus penalaran ilmiah — hipotesis, pengumpulan bukti, uji, dan kesimpulan — beserta batas generalisasi empiris; induksi matematis sebagai pembuktian ketat menjadi milik Buku 18–19, inferensi statistika menjadi milik cabang Statistika, peluang penalaran menjadi milik cabang Probabilitas Buku 05.</p>
-
-<details>
-<summary><h2>Bab 1: Langkah penalaran ilmiah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui pengamatan; Hipotesis; Uji; Kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan langkah penalaran ilmiah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengamatan secara tepat dalam rangkaian langkah penalaran ilmiah. Pada akhir subbab, pembaca sanggup membedakan pengamatan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam langkah penalaran ilmiah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengamatan dalam langkah penalaran ilmiah</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengamatan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (pengamatan) diurai lebih dulu, sebab kekeliruan pada langkah penalaran ilmiah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengamatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengamatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah penalaran ilmiah yang memuat pengamatan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada pengamatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengamatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengamatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah penalaran ilmiah. Ruang subbab berikutnya ("Hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengamatan meletakkan bekal bagi seluruh rangkaian langkah penalaran ilmiah. Ke depan, hasilnya diteruskan ke "Hipotesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hipotesis secara tepat dalam rangkaian langkah penalaran ilmiah. Pada akhir subbab, pembaca sanggup membedakan hipotesis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam langkah penalaran ilmiah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hipotesis dalam langkah penalaran ilmiah</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hipotesis sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — hipotesis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di langkah penalaran ilmiah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hipotesis diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hipotesis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hipotesis dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada hipotesis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hipotesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hipotesis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini langkah penalaran ilmiah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengamatan") dan subbab berikutnya ("Uji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengamatan" sebagai bekal masuk; tanpa bekal itu, hipotesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hipotesis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Uji</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji secara tepat dalam rangkaian langkah penalaran ilmiah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok uji dalam langkah penalaran ilmiah</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (uji) diurai lebih dulu, sebab kekeliruan pada langkah penalaran ilmiah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi langkah penalaran ilmiah diambil kasus yang memuat uji, lalu uji dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah penalaran ilmiah. Ruang subbab sebelumnya ("Hipotesis") dan subbab berikutnya ("Kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hipotesis" sebagai bekal masuk; tanpa bekal itu, uji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan langkah penalaran ilmiah dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada uji, kekeliruan khas pembaca adalah tertukar antara uji dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesimpulan secara tepat dalam rangkaian langkah penalaran ilmiah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kesimpulan dalam langkah penalaran ilmiah</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesimpulan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah penalaran ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesimpulan bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi langkah penalaran ilmiah diambil kasus yang memuat kesimpulan, lalu kesimpulan dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah penalaran ilmiah. Ruang subbab sebelumnya ("Uji") dan subbab berikutnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji" sebagai bekal masuk; tanpa bekal itu, kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan merumuskan hipotesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan langkah penalaran ilmiah dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan merumuskan hipotesis secara tepat dalam rangkaian langkah penalaran ilmiah. Pada akhir subbab, pembaca sanggup membedakan latihan merumuskan hipotesis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam langkah penalaran ilmiah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan merumuskan hipotesis dalam langkah penalaran ilmiah</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan merumuskan hipotesis, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (latihan merumuskan hipotesis) diurai lebih dulu, sebab kekeliruan pada langkah penalaran ilmiah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan merumuskan hipotesis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan merumuskan hipotesis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah penalaran ilmiah yang memuat latihan merumuskan hipotesis: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada latihan merumuskan hipotesis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan merumuskan hipotesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan merumuskan hipotesis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini langkah penalaran ilmiah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kesimpulan") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesimpulan" sebagai bekal masuk; tanpa bekal itu, latihan merumuskan hipotesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan merumuskan hipotesis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian langkah penalaran ilmiah. Pada akhir subbab, pembaca sanggup membedakan memeriksa data pengamatan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam langkah penalaran ilmiah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam langkah penalaran ilmiah</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa data pengamatan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — memeriksa data pengamatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah penalaran ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa data pengamatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa data pengamatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah penalaran ilmiah yang memuat memeriksa data pengamatan: diketahui dan ditanyakan ditulis lebih dulu, pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran diterapkan pada memeriksa data pengamatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa data pengamatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa data pengamatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah penalaran ilmiah. Ruang subbab sebelumnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan merumuskan hipotesis" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal langkah penalaran ilmiah untuk dipakai pada bab berikutnya, "Merumuskan hipotesis". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Batas Cakupan:</strong> Buku <em>Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan</em> membahas siklus penalaran ilmiah mulai dari pengamatan, perumusan hipotesis yang dapat diuji, identifikasi variabel dan kontrol, pencatatan serta pembacaan pola data, galat pengukuran, perbedaan korelasi dan sebab-akibat, keterkaitan dengan logika formal (<em>modus tollens</em> vs afirmasi konsekuen), hingga kajian kasus percobaan tanaman dan uji daya serap kertas. Induksi matematis menjadi milik Buku 18–19 dan inferensi statistika formal menjadi milik cabang Statistika.</p>
+<p><strong>Konvensi Notasi &amp; Sumber Utama:</strong> Hipotesis diuji melalui struktur implikasi $H \to O$ dan aturan penolakan <em>modus tollens</em>; data memakai satuan SI konsisten. Rujukan utama: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>, <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>, <a href="https://plato.stanford.edu/entries/fallacies/">Hansen (2020)</a>, dan <a href="https://home.iitk.ac.in/~avrs/PH142/Books/Frances_Howard-Snyder,_Daniel_Howard-Snyder,_Ryan_Wasserman_The_Power_of_Logic_4th_Edition____2009.pdf">Howard-Snyder dkk. (2009)</a>.</p>
+<details><summary><h2>Bab 1: Siklus dan langkah penalaran ilmiah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas alur dari pengamatan hingga evaluasi kesimpulan, bukan pembuktian formal atau teknik statistika. Rujukan umum: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Pengamatan terstruktur sebagai titik awal perumusan masalah</h3></summary>
+<p><strong>Brief:</strong> Pengamatan terstruktur membantu mengubah kesan awal menjadi pertanyaan yang dapat diperiksa. Catat fenomena, kondisi, waktu, dan cara pengamatan; bedakan hal yang terlihat dari dugaan tentang penyebabnya. Pertanyaan yang baik menyebutkan objek atau kejadian serta aspek yang hendak dijelaskan. Catatan yang konsisten juga memungkinkan orang lain menilai apakah masalah dirumuskan berdasarkan data, bukan ingatan selektif. Pengamatan tidak harus langsung menghasilkan jawaban; fungsinya ialah mempersempit persoalan dan menunjukkan informasi apa yang masih kurang.</p>
+<h4>Tujuan</h4><p>Menyusun satu pertanyaan penelitian yang merujuk pada fenomena teramati dan dapat ditindaklanjuti.</p>
+<h4>Poin bahasan</h4><ul><li>Catat kondisi dan waktu pengamatan.</li><li>Pisahkan deskripsi dari tafsir penyebab.</li><li>Rumuskan pertanyaan yang terbatas dan jelas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pengamatan terstruktur ialah pencatatan fenomena dengan prosedur dan kategori yang ditetapkan; tulis data sebagai \(O\), bukan sebagai penjelasan \(H\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat kejadian, konteks, dan pola berulang, lalu ubah pola yang belum terjelaskan menjadi satu pertanyaan yang dapat diuji.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: catat waktu pengeringan kain di tempat teduh dan terbuka; latihan: buat tabel lima pengamatan dan rumuskan satu pertanyaan perbandingan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan sebab-akibat; pembahasan pengukuran dan analisis statistik berada di buku Statistika.</p>
+<h4>Keterkaitan</h4><p>Pertanyaan terarah menjadi dasar hipotesis pada subbab B; pembedaan klaim dan alasan sejalan dengan Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap satu kejadian yang menarik sebagai pola umum tanpa mencatat konteks atau pengamatan pembanding.</p>
 </details>
-
-<details>
-<summary><h2>Bab 2: Merumuskan hipotesis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui pernyataan yang dapat diuji; Contoh dua hipotesis; Memilih yang paling teruji; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan merumuskan hipotesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pernyataan yang dapat diuji</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pernyataan yang dapat diuji secara tepat dalam rangkaian merumuskan hipotesis. Pada akhir subbab, pembaca sanggup membedakan pernyataan yang dapat diuji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam merumuskan hipotesis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pernyataan yang dapat diuji dalam merumuskan hipotesis</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pernyataan yang dapat diuji sebagaimana dirumuskan pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Pembaca dikenalkan pada kosakata pokoknya — pernyataan yang dapat diuji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di merumuskan hipotesis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pernyataan yang dapat diuji diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pernyataan yang dapat diuji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pernyataan yang dapat diuji dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada pernyataan yang dapat diuji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pernyataan yang dapat diuji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pernyataan yang dapat diuji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam merumuskan hipotesis. Ruang subbab berikutnya ("Contoh dua hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pernyataan yang dapat diuji meletakkan bekal bagi seluruh rangkaian merumuskan hipotesis. Ke depan, hasilnya diteruskan ke "Contoh dua hipotesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pernyataan yang dapat diuji sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh dua hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua hipotesis secara tepat dalam rangkaian merumuskan hipotesis. Pada akhir subbab, pembaca sanggup membedakan contoh dua hipotesis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam merumuskan hipotesis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua hipotesis dalam merumuskan hipotesis</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua hipotesis dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh dua hipotesis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam merumuskan hipotesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua hipotesis bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua hipotesis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi merumuskan hipotesis diambil kasus yang memuat contoh dua hipotesis, lalu contoh dua hipotesis dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua hipotesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua hipotesis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini merumuskan hipotesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pernyataan yang dapat diuji") dan subbab berikutnya ("Memilih yang paling teruji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pernyataan yang dapat diuji" sebagai bekal masuk; tanpa bekal itu, contoh dua hipotesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih yang paling teruji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan merumuskan hipotesis dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh dua hipotesis, kekeliruan khas pembaca adalah tertukar antara contoh dua hipotesis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memilih yang paling teruji</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih yang paling teruji secara tepat dalam rangkaian merumuskan hipotesis. Pada akhir subbab, pembaca sanggup membedakan memilih yang paling teruji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam merumuskan hipotesis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih yang paling teruji dalam merumuskan hipotesis</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih yang paling teruji sebagaimana dirumuskan pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Unsur istilah yang menyusunnya (memilih yang paling teruji) diurai lebih dulu, sebab kekeliruan pada merumuskan hipotesis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih yang paling teruji diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih yang paling teruji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih yang paling teruji dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada memilih yang paling teruji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih yang paling teruji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih yang paling teruji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam merumuskan hipotesis. Ruang subbab sebelumnya ("Contoh dua hipotesis") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua hipotesis" sebagai bekal masuk; tanpa bekal itu, memilih yang paling teruji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih yang paling teruji sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian merumuskan hipotesis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam merumuskan hipotesis</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada merumuskan hipotesis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang merumuskan hipotesis yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam merumuskan hipotesis. Ruang subbab sebelumnya ("Memilih yang paling teruji") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih yang paling teruji" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian merumuskan hipotesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa data pengamatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam merumuskan hipotesis</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa data pengamatan dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Istilah penyusunnya — memeriksa data pengamatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam merumuskan hipotesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa data pengamatan bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa data pengamatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi merumuskan hipotesis diambil kasus yang memuat memeriksa data pengamatan, lalu memeriksa data pengamatan dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa data pengamatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa data pengamatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam merumuskan hipotesis. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal merumuskan hipotesis untuk dipakai pada bab berikutnya, "Variabel dalam pengamatan". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan merumuskan hipotesis dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa data pengamatan, kekeliruan khas pembaca adalah tertukar antara memeriksa data pengamatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details><summary><h3>B. Perumusan hipotesis kerja yang menjelaskan fenomena awal</h3></summary>
+<p><strong>Brief:</strong> Hipotesis kerja ialah penjelasan sementara yang menghubungkan fenomena dengan kemungkinan faktor penyebab atau kondisi terkait. Hipotesis harus cukup jelas untuk menghasilkan konsekuensi yang dapat diperiksa, tetapi belum boleh diperlakukan sebagai fakta. Rumuskan istilah secara operasional agar pembaca memahami apa yang dimaksud, misalnya “lebih cepat” sebagai waktu pengeringan yang lebih singkat dalam kondisi tertentu. Pertimbangkan pula penjelasan alternatif: pola yang sama dapat muncul karena faktor lain. Hipotesis yang baik berisiko salah jika prediksinya tidak terpenuhi; keluwesan ini membuatnya berguna untuk penyelidikan.</p>
+<h4>Tujuan</h4><p>Merumuskan satu hipotesis kerja yang menjelaskan pengamatan dan menghasilkan prediksi yang dapat diuji.</p>
+<h4>Poin bahasan</h4><ul><li>Hubungkan fenomena dengan faktor yang masuk akal.</li><li>Tetapkan makna istilah penting.</li><li>Catat sedikitnya satu penjelasan alternatif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hipotesis \(H\) adalah klaim sementara; bentuk “jika kondisi \(C\), maka hasil \(R\)” menyatakan hubungan yang perlu diperiksa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil pertanyaan dari subbab A, tentukan faktor dan hasil yang diamati, lalu tulis klaim bersyarat serta alternatifnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kain di tempat terbuka mengering lebih cepat karena paparan udara; latihan: tulis satu hipotesis dan satu alternatif untuk perbedaan waktu pengeringan.</p>
+<h4>Batas Cakupan</h4><p>Hipotesis bukan kesimpulan final dan tidak membuktikan sebab hanya karena dua hal muncul bersamaan.</p>
+<h4>Keterkaitan</h4><p>Hipotesis menyediakan dasar untuk prediksi pada subbab C; evaluasi klaim dan alasannya berkaitan dengan Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Menyatakan hipotesis terlalu kabur, misalnya “cuaca memengaruhi kain”, sehingga hasil yang mendukung atau menyangkalnya tidak jelas.</p>
 </details>
-
-<details>
-<summary><h2>Bab 3: Variabel dalam pengamatan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui variabel bebas; Variabel terikat; Variabel kendali; Contoh percobaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan variabel dalam pengamatan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Variabel bebas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variabel bebas secara tepat dalam rangkaian variabel dalam pengamatan. Pada akhir subbab, pembaca sanggup membedakan variabel bebas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam variabel dalam pengamatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok variabel bebas dalam variabel dalam pengamatan</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah variabel bebas, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — variabel bebas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di variabel dalam pengamatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variabel bebas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada variabel bebas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang variabel dalam pengamatan yang memuat variabel bebas: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada variabel bebas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variabel bebas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada variabel bebas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam variabel dalam pengamatan. Ruang subbab berikutnya ("Variabel terikat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, variabel bebas meletakkan bekal bagi seluruh rangkaian variabel dalam pengamatan. Ke depan, hasilnya diteruskan ke "Variabel terikat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Variabel terikat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variabel terikat secara tepat dalam rangkaian variabel dalam pengamatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variabel terikat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok variabel terikat dalam variabel dalam pengamatan</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti variabel terikat sebagaimana dirumuskan pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — variabel terikat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam variabel dalam pengamatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur variabel terikat diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi variabel terikat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variabel terikat dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada variabel terikat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data variabel terikat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang variabel terikat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam variabel dalam pengamatan. Ruang subbab sebelumnya ("Variabel bebas") dan subbab berikutnya ("Variabel kendali") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Variabel bebas" sebagai bekal masuk; tanpa bekal itu, variabel terikat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Variabel kendali", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variabel terikat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada variabel terikat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam variabel dalam pengamatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Variabel kendali</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variabel kendali secara tepat dalam rangkaian variabel dalam pengamatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variabel kendali tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok variabel kendali dalam variabel dalam pengamatan</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: variabel kendali dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — variabel kendali — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di variabel dalam pengamatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada variabel kendali bertumpu pada pakem cabang ini: proposisi tertutup lawan kalimat terbuka berpredikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal variabel kendali dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi variabel dalam pengamatan diambil kasus yang memuat variabel kendali, lalu variabel kendali dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variabel kendali dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga variabel kendali harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini variabel dalam pengamatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Variabel terikat") dan subbab berikutnya ("Contoh percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Variabel terikat" sebagai bekal masuk; tanpa bekal itu, variabel kendali kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan variabel dalam pengamatan dengan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh percobaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh percobaan secara tepat dalam rangkaian variabel dalam pengamatan. Pada akhir subbab, pembaca sanggup membedakan contoh percobaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam variabel dalam pengamatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh percobaan dalam variabel dalam pengamatan</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh percobaan dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh percobaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di variabel dalam pengamatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh percobaan bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh percobaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi variabel dalam pengamatan diambil kasus yang memuat contoh percobaan, lalu contoh percobaan dikerjakan mengikuti pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh percobaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh percobaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam variabel dalam pengamatan. Ruang subbab sebelumnya ("Variabel kendali") dan subbab berikutnya ("Menuliskan simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Variabel kendali" sebagai bekal masuk; tanpa bekal itu, contoh percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan variabel dalam pengamatan dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan simpulan secara tepat dalam rangkaian variabel dalam pengamatan. Pada akhir subbab, pembaca sanggup membedakan menuliskan simpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam variabel dalam pengamatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan simpulan dalam variabel dalam pengamatan</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan simpulan dipahami mengikuti pakem cabang Logika Matematika — proposisi tertutup lawan kalimat terbuka berpredikat. Unsur istilah yang menyusunnya (menuliskan simpulan) diurai lebih dulu, sebab kekeliruan pada variabel dalam pengamatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan simpulan bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan simpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi variabel dalam pengamatan diambil kasus yang memuat menuliskan simpulan, lalu menuliskan simpulan dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan simpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan simpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini variabel dalam pengamatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh percobaan" sebagai bekal masuk; tanpa bekal itu, menuliskan simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal variabel dalam pengamatan untuk dipakai pada bab berikutnya, "Merancang uji sederhana". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan variabel dalam pengamatan dengan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>C. Perancangan uji empiris dan prediksi teramati</h3></summary>
+<p><strong>Brief:</strong> Uji empiris membandingkan prediksi hipotesis dengan hasil yang diperoleh melalui pengamatan atau pengukuran. Sebelum mengumpulkan data, nyatakan hasil yang diharapkan jika hipotesis benar dan tentukan kondisi pengujian. Usahakan mengubah satu faktor utama sambil menjaga faktor lain tetap sebanding; catat prosedur agar dapat diulang. Prediksi bukan sekadar harapan, melainkan konsekuensi yang bisa berbeda dari hasil alternatif. Uji yang baik juga mempertimbangkan cara hasil dapat muncul karena kesalahan pengukuran atau kondisi tak terkendali. Rancangan sederhana tetap perlu jelas, adil, dan aman.</p>
+<h4>Tujuan</h4><p>Menghasilkan satu prediksi teramati dan rancangan perbandingan yang memungkinkan prediksi itu diperiksa.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan kondisi dan hasil yang diukur.</li><li>Jaga faktor lain tetap sebanding.</li><li>Catat prosedur serta sumber ketidakpastian.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prediksi \(P\) ialah hasil teramati yang diharapkan bila \(H\) berlaku dalam kondisi uji \(C\); \(H \rightarrow P\) menyatakan kaitan yang diuji.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan ukuran hasil, siapkan kondisi pembanding, ulangi pengamatan dengan prosedur sama, lalu catat data tanpa mengubah kriteria setelah melihat hasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ukur waktu pengeringan dua kain sejenis di tempat teduh dan terbuka; latihan: tentukan ukuran, dua faktor yang dikendalikan, dan prediksi sebelum uji.</p>
+<h4>Batas Cakupan</h4><p>Rancangan ini mengenalkan kendali variabel, bukan analisis sampel atau inferensi statistik formal.</p>
+<h4>Keterkaitan</h4><p>Hasil uji menjadi bahan evaluasi pada subbab D; pemeriksaan kecukupan alasan berkaitan dengan Howard-Snyder dkk. (2009).</p>
+<h4>Kesalahan umum</h4><p>Mengubah ukuran keberhasilan setelah hasil diketahui atau membandingkan kondisi yang berbeda dalam banyak faktor sekaligus.</p>
 </details>
-
-<details>
-<summary><h2>Bab 4: Merancang uji sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui memilih perlakuan; Menyiapkan alat; Mencatat data; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan merancang uji sederhana sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Memilih perlakuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih perlakuan secara tepat dalam rangkaian merancang uji sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih perlakuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih perlakuan dalam merancang uji sederhana</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih perlakuan, dibaca persis dalam pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — memilih perlakuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di merancang uji sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih perlakuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih perlakuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang merancang uji sederhana yang memuat memilih perlakuan: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada memilih perlakuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih perlakuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih perlakuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini merancang uji sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyiapkan alat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih perlakuan meletakkan bekal bagi seluruh rangkaian merancang uji sederhana. Ke depan, hasilnya diteruskan ke "Menyiapkan alat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyiapkan alat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyiapkan alat secara tepat dalam rangkaian merancang uji sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyiapkan alat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyiapkan alat dalam merancang uji sederhana</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyiapkan alat, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (menyiapkan alat) diurai lebih dulu, sebab kekeliruan pada merancang uji sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyiapkan alat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyiapkan alat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang merancang uji sederhana yang memuat menyiapkan alat: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada menyiapkan alat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyiapkan alat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyiapkan alat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini merancang uji sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih perlakuan") dan subbab berikutnya ("Mencatat data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih perlakuan" sebagai bekal masuk; tanpa bekal itu, menyiapkan alat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyiapkan alat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mencatat data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat data secara tepat dalam rangkaian merancang uji sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat data dalam merancang uji sederhana</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat data, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — mencatat data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam merancang uji sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang merancang uji sederhana yang memuat mencatat data: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada mencatat data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam merancang uji sederhana. Ruang subbab sebelumnya ("Menyiapkan alat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyiapkan alat" sebagai bekal masuk; tanpa bekal itu, mencatat data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian merancang uji sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam merancang uji sederhana</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam merancang uji sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam merancang uji sederhana. Ruang subbab sebelumnya ("Mencatat data") dan subbab berikutnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat data" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan merumuskan hipotesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan merumuskan hipotesis secara tepat dalam rangkaian merancang uji sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan merumuskan hipotesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan merumuskan hipotesis dalam merancang uji sederhana</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan merumuskan hipotesis sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — latihan merumuskan hipotesis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam merancang uji sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan merumuskan hipotesis diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan merumuskan hipotesis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan merumuskan hipotesis dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada latihan merumuskan hipotesis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan merumuskan hipotesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan merumuskan hipotesis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini merancang uji sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan merumuskan hipotesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan merumuskan hipotesis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan merumuskan hipotesis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam merancang uji sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian merancang uji sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa data pengamatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam merancang uji sederhana</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa data pengamatan dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — memeriksa data pengamatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam merancang uji sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa data pengamatan bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa data pengamatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi merancang uji sederhana diambil kasus yang memuat memeriksa data pengamatan, lalu memeriksa data pengamatan dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa data pengamatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa data pengamatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam merancang uji sederhana. Ruang subbab sebelumnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan merumuskan hipotesis" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal merancang uji sederhana untuk dipakai pada bab berikutnya, "Data dan pencatatan". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan merancang uji sederhana dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>D. Evaluasi kesimpulan sementara berdasarkan hasil data uji</h3></summary>
+<p><strong>Brief:</strong> Kesimpulan sementara membandingkan prediksi dengan data, bukan sekadar menyatakan bahwa hipotesis terbukti. Periksa apakah hasil sesuai, bertentangan, atau belum cukup jelas terhadap prediksi yang telah ditetapkan. Kesesuaian dapat mendukung hipotesis, tetapi tidak menyingkirkan semua penjelasan alternatif. Ketidaksesuaian dapat menunjukkan hipotesis perlu ditinjau, prediksi kurang tepat, atau prosedur memiliki masalah. Tinjau kualitas data, konsistensi pengukuran, dan kondisi uji sebelum memilih penjelasan. Nyatakan tingkat kepastian secara proporsional serta sebutkan apa yang belum diketahui.</p>
+<h4>Tujuan</h4><p>Menulis kesimpulan sementara yang secara tepat menghubungkan data dengan prediksi dan batas pengujian.</p>
+<h4>Poin bahasan</h4><ul><li>Bandingkan hasil dengan prediksi awal.</li><li>Periksa mutu data dan prosedur.</li><li>Bedakan dukungan dari pembuktian mutlak.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesimpulan sementara ialah penilaian terbatas atas \(H\) berdasarkan data \(D\) dan kondisi uji, bukan kepastian bahwa \(H\) benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun urutan \(H\), prediksi \(P\), dan data \(D\); nyatakan kecocokan, keterbatasan, alternatif, lalu uji lanjutan yang diperlukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kain terbuka lebih cepat kering pada tiga pengulangan, sehingga hasil mendukung prediksi pada kondisi itu; latihan: tulis kesimpulan dua kalimat dari data buatan sendiri.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan nilai signifikansi atau kepastian numerik; hal tersebut dibahas dalam Statistika.</p>
+<h4>Keterkaitan</h4><p>Evaluasi menutup satu putaran dan dapat memunculkan pertanyaan baru; kewaspadaan terhadap kesimpulan berlebihan sejalan dengan Hansen (2020).</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan hipotesis pasti benar hanya karena satu hasil sesuai prediksi, tanpa menilai alternatif dan keterbatasan uji.</p>
 </details>
-
-<details>
-<summary><h2>Bab 5: Data dan pencatatan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui tabel data; Satuan ukur; Contoh pengamatan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan data dan pencatatan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tabel data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tabel data secara tepat dalam rangkaian data dan pencatatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tabel data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tabel data dalam data dan pencatatan</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tabel data sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (tabel data) diurai lebih dulu, sebab kekeliruan pada data dan pencatatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tabel data diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tabel data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tabel data dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada tabel data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tabel data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tabel data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data dan pencatatan. Ruang subbab berikutnya ("Satuan ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tabel data meletakkan bekal bagi seluruh rangkaian data dan pencatatan. Ke depan, hasilnya diteruskan ke "Satuan ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tabel data sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tabel data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam data dan pencatatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Satuan ukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan ukur secara tepat dalam rangkaian data dan pencatatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai satuan ukur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok satuan ukur dalam data dan pencatatan</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: satuan ukur dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — satuan ukur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data dan pencatatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada satuan ukur bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal satuan ukur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data dan pencatatan diambil kasus yang memuat satuan ukur, lalu satuan ukur dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data satuan ukur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga satuan ukur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data dan pencatatan. Ruang subbab sebelumnya ("Tabel data") dan subbab berikutnya ("Contoh pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tabel data" sebagai bekal masuk; tanpa bekal itu, satuan ukur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan data dan pencatatan dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengamatan secara tepat dalam rangkaian data dan pencatatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengamatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengamatan dalam data dan pencatatan</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengamatan, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh pengamatan) diurai lebih dulu, sebab kekeliruan pada data dan pencatatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengamatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengamatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data dan pencatatan yang memuat contoh pengamatan: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada contoh pengamatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengamatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengamatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini data dan pencatatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Satuan ukur") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan ukur" sebagai bekal masuk; tanpa bekal itu, contoh pengamatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pengamatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian data dan pencatatan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam data dan pencatatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam data dan pencatatan</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada data dan pencatatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data dan pencatatan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data dan pencatatan. Ruang subbab sebelumnya ("Contoh pengamatan") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengamatan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian data dan pencatatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa data pengamatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam data dan pencatatan</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa data pengamatan dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (memeriksa data pengamatan) diurai lebih dulu, sebab kekeliruan pada data dan pencatatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa data pengamatan bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa data pengamatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data dan pencatatan diambil kasus yang memuat memeriksa data pengamatan, lalu memeriksa data pengamatan dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa data pengamatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa data pengamatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini data dan pencatatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal data dan pencatatan untuk dipakai pada bab berikutnya, "Membaca pola data". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan data dan pencatatan dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>E. Latihan memetakan satu kasus sederhana ke siklus ilmiah</h3></summary>
+<p><strong>Brief:</strong> Pemetaan kasus menyatukan langkah pengamatan, pertanyaan, hipotesis, prediksi, uji, dan evaluasi dalam satu alur yang dapat ditelusuri. Gunakan kasus sehari-hari yang aman dan mudah diamati, lalu pisahkan fakta yang dicatat dari penjelasan yang diajukan. Pastikan prediksi dibuat sebelum hasil uji diketahui. Setelah data terkumpul, tulis kesimpulan yang terbatas pada kondisi pengujian. Pemetaan bukan sekadar mengisi kotak: setiap tahap harus memiliki hubungan logis dengan tahap sebelumnya. Jika hasil tidak mendukung prediksi, tandai bagian yang perlu diperiksa kembali, bukan menyembunyikan hasil yang tidak sesuai.</p>
+<h4>Tujuan</h4><p>Melengkapi enam tahap siklus ilmiah untuk satu kasus sederhana dengan sedikitnya satu prediksi dan satu batas kesimpulan.</p>
+<h4>Poin bahasan</h4><ul><li>Mulai dari catatan fenomena yang dapat diperiksa.</li><li>Hubungkan hipotesis dengan prediksi spesifik.</li><li>Nilai hasil dan nyatakan keterbatasannya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Peta siklus adalah urutan \(O \rightarrow Q \rightarrow H \rightarrow P \rightarrow U \rightarrow K\), yakni pengamatan, pertanyaan, hipotesis, prediksi, uji, dan kesimpulan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi satu baris untuk tiap tahap, pastikan prediksi berasal dari hipotesis, lalu cocokkan data dengan prediksi dan tulis revisi atau tindak lanjut.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: amati es di dua wadah, ajukan dugaan tentang ukuran wadah, lalu bandingkan waktu mencair; latihan: petakan kasus tanaman yang disiram berbeda selama tujuh hari.</p>
+<h4>Batas Cakupan</h4><p>Latihan berfokus pada logika alur dan tidak membenarkan klaim umum dari satu kasus terbatas.</p>
+<h4>Keterkaitan</h4><p>Latihan ini menerapkan subbab A–D dan menyiapkan pembaca mengenali batas metode; evaluasi argumen dibahas oleh Groarke (2020).</p>
+<h4>Kesalahan umum</h4><p>Mengisi tahap dengan kalimat yang sama berulang kali sehingga hubungan antara dugaan, prediksi, dan data tidak dapat diperiksa.</p>
 </details>
-
-<details>
-<summary><h2>Bab 6: Membaca pola data</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui tren naik dan turun; Data pencilan; Contoh tabel; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca pola data sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tren naik dan turun</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tren naik dan turun secara tepat dalam rangkaian membaca pola data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tren naik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tren naik dalam membaca pola data</li>
-    <li>Pokok turun pada subbab ini</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tren naik dan turun, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (tren naik; turun) diurai lebih dulu, sebab kekeliruan pada membaca pola data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tren naik dan turun.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tren naik dan turun, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca pola data yang memuat tren naik: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada tren naik dan turun baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tren naik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tren naik dan turun, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca pola data. Ruang subbab berikutnya ("Data pencilan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tren naik dan turun meletakkan bekal bagi seluruh rangkaian membaca pola data. Ke depan, hasilnya diteruskan ke "Data pencilan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Data pencilan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data pencilan secara tepat dalam rangkaian membaca pola data. Pada akhir subbab, pembaca sanggup membedakan data pencilan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca pola data.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok data pencilan dalam membaca pola data</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data pencilan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (data pencilan) diurai lebih dulu, sebab kekeliruan pada membaca pola data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data pencilan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data pencilan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca pola data yang memuat data pencilan: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada data pencilan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data pencilan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data pencilan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca pola data dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tren naik dan turun") dan subbab berikutnya ("Contoh tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tren naik dan turun" sebagai bekal masuk; tanpa bekal itu, data pencilan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh tabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tabel secara tepat dalam rangkaian membaca pola data. Pada akhir subbab, pembaca sanggup membedakan contoh tabel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca pola data.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tabel dalam membaca pola data</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tabel dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (contoh tabel) diurai lebih dulu, sebab kekeliruan pada membaca pola data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tabel bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca pola data diambil kasus yang memuat contoh tabel, lalu contoh tabel dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca pola data. Ruang subbab sebelumnya ("Data pencilan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Data pencilan" sebagai bekal masuk; tanpa bekal itu, contoh tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membaca pola data dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh tabel, kekeliruan khas pembaca adalah tertukar antara contoh tabel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membaca pola data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membaca pola data</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — kontraposisi setara implikasi, konvers terbalik arah. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada membaca pola data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca pola data diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca pola data dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh tabel") dan subbab berikutnya ("Menuliskan simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tabel" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membaca pola data dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan simpulan secara tepat dalam rangkaian membaca pola data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan simpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan simpulan dalam membaca pola data</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan simpulan, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Istilah penyusunnya — menuliskan simpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca pola data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan simpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan simpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca pola data yang memuat menuliskan simpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada menuliskan simpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan simpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan simpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca pola data. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca pola data untuk dipakai pada bab berikutnya, "Menguji hipotesis". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>F. Pemetaan batas: induksi matematis di Buku 18–19, statistika formal di Statistika</h3></summary>
+<p><strong>Brief:</strong> Penalaran ilmiah berbasis pengamatan perlu dibedakan dari induksi matematis dan statistika formal. Dalam bahasa sehari-hari, “induksi” dapat berarti menarik dugaan umum dari kasus terbatas; dalam matematika, induksi matematis adalah metode pembuktian dengan basis dan langkah induktif. Metode formal tersebut tidak sama dengan mengulang pengamatan empiris. Statistika formal menyediakan konsep dan prosedur untuk meringkas data serta menilai ketidakpastian secara kuantitatif. Bab ini hanya memakai perbandingan sederhana dan bahasa kualitatif. Mengenali batas istilah mencegah pembaca mengira bahwa banyak contoh otomatis menghasilkan bukti deduktif atau signifikansi statistik.</p>
+<h4>Tujuan</h4><p>Mengklasifikasikan tiga jenis kegiatan—pengujian empiris, induksi matematis, dan analisis statistika—berdasarkan tujuan dan metodenya.</p>
+<h4>Poin bahasan</h4><ul><li>Pengamatan empiris menghasilkan dukungan yang terbatas pada kondisi uji.</li><li>Induksi matematis membuktikan pernyataan tentang bilangan melalui basis dan langkah.</li><li>Statistika formal mengolah data dengan metode kuantitatif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Induksi matematis membuktikan \(P(n)\) dengan \(P(1)\) dan \(P(k)\rightarrow P(k+1)\); bentuk ini berbeda dari generalisasi empiris.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tanyakan apakah klaim diuji lewat pengamatan, dibuktikan untuk bilangan dengan basis-langkah, atau dianalisis memakai prosedur statistika formal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: mengukur waktu mencair ialah uji empiris, sedangkan membuktikan jumlah \(1+\cdots+n\) memakai induksi; latihan: klasifikasikan tiga soal dan beri alasan.</p>
+<h4>Batas Cakupan</h4><p>Induksi matematis dirujuk ke Buku 18–19, sedangkan statistika formal dirujuk ke buku Statistika.</p>
+<h4>Keterkaitan</h4><p>Pembedaan ini membatasi penerapan siklus pada bab ini; pembacaan argumen yang cermat berkaitan dengan Magnus dkk. (2023).</p>
+<h4>Kesalahan umum</h4><p>Menyamakan “beberapa pengamatan mendukung dugaan” dengan pembuktian matematis atau hasil statistika formal.</p>
 </details>
-
-<details>
-<summary><h2>Bab 7: Menguji hipotesis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui membandingkan data dengan dugaan; Contoh dua hasil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji hipotesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membandingkan data dengan dugaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan data dengan dugaan secara tepat dalam rangkaian menguji hipotesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan data dengan dugaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan data dengan dugaan dalam menguji hipotesis</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan data dengan dugaan dipahami mengikuti pakem cabang Logika Matematika — kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (membandingkan data dengan dugaan) diurai lebih dulu, sebab kekeliruan pada menguji hipotesis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan data dengan dugaan bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan data dengan dugaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji hipotesis diambil kasus yang memuat membandingkan data dengan dugaan, lalu membandingkan data dengan dugaan dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan data dengan dugaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan data dengan dugaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji hipotesis. Ruang subbab berikutnya ("Contoh dua hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membandingkan data dengan dugaan meletakkan bekal bagi seluruh rangkaian menguji hipotesis. Ke depan, hasilnya diteruskan ke "Contoh dua hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menguji hipotesis dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan data dengan dugaan, kekeliruan khas pembaca adalah tertukar antara membandingkan data dengan dugaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh dua hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua hasil secara tepat dalam rangkaian menguji hipotesis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua hasil dalam menguji hipotesis</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua hasil, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh dua hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji hipotesis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji hipotesis yang memuat contoh dua hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada contoh dua hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menguji hipotesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan data dengan dugaan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan data dengan dugaan" sebagai bekal masuk; tanpa bekal itu, contoh dua hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menguji hipotesis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menguji hipotesis</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji hipotesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji hipotesis. Ruang subbab sebelumnya ("Contoh dua hasil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji hipotesis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menguji hipotesis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menguji hipotesis</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji hipotesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji hipotesis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan merumuskan hipotesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan merumuskan hipotesis secara tepat dalam rangkaian menguji hipotesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan merumuskan hipotesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan merumuskan hipotesis dalam menguji hipotesis</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan merumuskan hipotesis sebagaimana dirumuskan pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Pembaca dikenalkan pada kosakata pokoknya — latihan merumuskan hipotesis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji hipotesis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan merumuskan hipotesis diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan merumuskan hipotesis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan merumuskan hipotesis dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada latihan merumuskan hipotesis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan merumuskan hipotesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan merumuskan hipotesis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji hipotesis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan merumuskan hipotesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan merumuskan hipotesis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan merumuskan hipotesis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji hipotesis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian menguji hipotesis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa data pengamatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam menguji hipotesis</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa data pengamatan sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — memeriksa data pengamatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji hipotesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa data pengamatan diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa data pengamatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa data pengamatan dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada memeriksa data pengamatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa data pengamatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa data pengamatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji hipotesis. Ruang subbab sebelumnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan merumuskan hipotesis" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menguji hipotesis untuk dipakai pada bab berikutnya, "Kesimpulan mendukung dan menolak". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa data pengamatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa data pengamatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji hipotesis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
-
-<details>
-<summary><h2>Bab 8: Kesimpulan mendukung dan menolak</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui dukungan data; Penolakan dugaan; Contoh kasus; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesimpulan mendukung dan menolak sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dukungan data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dukungan data secara tepat dalam rangkaian kesimpulan mendukung dan menolak. Pada akhir subbab, pembaca sanggup membedakan dukungan data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesimpulan mendukung dan menolak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dukungan data dalam kesimpulan mendukung dan menolak</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dukungan data sebagaimana dirumuskan pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Pembaca dikenalkan pada kosakata pokoknya — dukungan data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesimpulan mendukung dan menolak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dukungan data diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dukungan data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dukungan data dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada dukungan data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dukungan data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dukungan data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesimpulan mendukung dan menolak. Ruang subbab berikutnya ("Penolakan dugaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dukungan data meletakkan bekal bagi seluruh rangkaian kesimpulan mendukung dan menolak. Ke depan, hasilnya diteruskan ke "Penolakan dugaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dukungan data sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penolakan dugaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penolakan dugaan secara tepat dalam rangkaian kesimpulan mendukung dan menolak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penolakan dugaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penolakan dugaan dalam kesimpulan mendukung dan menolak</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penolakan dugaan sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (penolakan dugaan) diurai lebih dulu, sebab kekeliruan pada kesimpulan mendukung dan menolak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penolakan dugaan diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penolakan dugaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penolakan dugaan dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada penolakan dugaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penolakan dugaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penolakan dugaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesimpulan mendukung dan menolak. Ruang subbab sebelumnya ("Dukungan data") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dukungan data" sebagai bekal masuk; tanpa bekal itu, penolakan dugaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penolakan dugaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kesimpulan mendukung dan menolak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kesimpulan mendukung dan menolak</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesimpulan mendukung dan menolak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesimpulan mendukung dan menolak yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesimpulan mendukung dan menolak. Ruang subbab sebelumnya ("Penolakan dugaan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penolakan dugaan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kesimpulan mendukung dan menolak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kesimpulan mendukung dan menolak</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesimpulan mendukung dan menolak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesimpulan mendukung dan menolak diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kevalidan berbeda dari kebenaran (sound vs valid) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesimpulan mendukung dan menolak. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesimpulan mendukung dan menolak dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian kesimpulan mendukung dan menolak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa data pengamatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam kesimpulan mendukung dan menolak</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa data pengamatan dipahami mengikuti pakem cabang Logika Matematika — kontraposisi setara implikasi, konvers terbalik arah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa data pengamatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesimpulan mendukung dan menolak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa data pengamatan bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa data pengamatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesimpulan mendukung dan menolak diambil kasus yang memuat memeriksa data pengamatan, lalu memeriksa data pengamatan dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa data pengamatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa data pengamatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesimpulan mendukung dan menolak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesimpulan mendukung dan menolak untuk dipakai pada bab berikutnya, "Kesalahan dalam pengujian". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesimpulan mendukung dan menolak dengan pakem kevalidan berbeda dari kebenaran (sound vs valid); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa data pengamatan, kekeliruan khas pembaca adalah tertukar antara memeriksa data pengamatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 2: Merumuskan hipotesis yang dapat diuji</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara merumuskan hipotesis dan prediksi yang dapat diperiksa, bukan cara menetapkan kebenaran mutlak; landasan logika: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Kriteria keterujian (testability) dan falsifiabilitas menurut logika uji</h3></summary>
+<p><strong>Brief:</strong> Hipotesis yang berguna menyatakan keadaan yang memungkinkan bukti mendukung atau menentangnya.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menilai keterujian suatu hipotesis dengan menyebutkan bukti yang relevan dan hasil yang dapat menyangkalnya.</p>
+<h4>Poin bahasan</h4><ul><li>Keterujian memerlukan pengamatan atau prosedur yang dapat dijelaskan.</li><li>Falsifiabilitas berarti ada kemungkinan hasil yang bertentangan dengan hipotesis.</li><li>Hipotesis yang selalu disesuaikan agar cocok dengan hasil sulit diuji.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hipotesis \(H\) teruji bila tersedia prosedur yang membedakan hasil yang diharapkan dari hasil yang bertentangan dengan \(H\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan kondisi pengamatan, hasil yang diprediksi, lalu satu hasil mungkin yang akan melemahkan atau menolak hipotesis.</p>
+<h4>Contoh &amp; latihan</h4><p>“Semua biji dari lot ini berkecambah dalam tujuh hari” dapat diuji dengan sampel; rumuskan satu hasil yang bertentangan dan tentukan cara mencatatnya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas keterujian logis, bukan rancangan eksperimen atau penilaian mutu alat ukur.</p>
+<h4>Keterkaitan</h4><p>Kriteria ini menjadi dasar untuk mengubah pernyataan samar menjadi operasional (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap hipotesis teruji hanya karena terdengar ilmiah, tanpa menyebutkan hasil yang dapat menyangkalnya.</p>
 </details>
-
-<details>
-<summary><h2>Bab 9: Kesalahan dalam pengujian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui mengukur satu kali saja; Mengabaikan variabel lain; Contoh kasus; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan dalam pengujian sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mengukur satu kali saja</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur satu kali saja secara tepat dalam rangkaian kesalahan dalam pengujian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengukur satu kali saja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur satu kali saja dalam kesalahan dalam pengujian</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengukur satu kali saja sebagaimana dirumuskan pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Pembaca dikenalkan pada kosakata pokoknya — mengukur satu kali saja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan dalam pengujian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengukur satu kali saja diringkas oleh pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengukur satu kali saja pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengukur satu kali saja dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada mengukur satu kali saja, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengukur satu kali saja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengukur satu kali saja dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan dalam pengujian. Ruang subbab berikutnya ("Mengabaikan variabel lain") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengukur satu kali saja meletakkan bekal bagi seluruh rangkaian kesalahan dalam pengujian. Ke depan, hasilnya diteruskan ke "Mengabaikan variabel lain", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kevalidan berbeda dari kebenaran (sound vs valid); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengukur satu kali saja sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengukur satu kali saja rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan dalam pengujian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kontraposisi setara implikasi, konvers terbalik arah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mengabaikan variabel lain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan variabel lain secara tepat dalam rangkaian kesalahan dalam pengujian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengabaikan variabel lain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan variabel lain dalam kesalahan dalam pengujian</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengabaikan variabel lain sebagaimana dirumuskan pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Unsur istilah yang menyusunnya (mengabaikan variabel lain) diurai lebih dulu, sebab kekeliruan pada kesalahan dalam pengujian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengabaikan variabel lain diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengabaikan variabel lain pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengabaikan variabel lain dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada mengabaikan variabel lain, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengabaikan variabel lain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengabaikan variabel lain dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan dalam pengujian. Ruang subbab sebelumnya ("Mengukur satu kali saja") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur satu kali saja" sebagai bekal masuk; tanpa bekal itu, mengabaikan variabel lain kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengabaikan variabel lain sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kesalahan dalam pengujian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kesalahan dalam pengujian</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada kesalahan dalam pengujian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan dalam pengujian yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan dalam pengujian. Ruang subbab sebelumnya ("Mengabaikan variabel lain") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan variabel lain" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan dalam pengujian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan dalam pengujian</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan dalam pengujian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan dalam pengujian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menuliskan simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan simpulan secara tepat dalam rangkaian kesalahan dalam pengujian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan simpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan simpulan dalam kesalahan dalam pengujian</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan simpulan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menuliskan simpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan dalam pengujian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan simpulan bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan simpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan dalam pengujian diambil kasus yang memuat menuliskan simpulan, lalu menuliskan simpulan dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan simpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan simpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan dalam pengujian. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, menuliskan simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan dalam pengujian untuk dipakai pada bab berikutnya, "Galat pengukuran". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kesalahan dalam pengujian dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h3>B. Perbandingan dua rumusan hipotesis: samar vs operasional terukur</h3></summary>
+<p><strong>Brief:</strong> Rumusan operasional menetapkan variabel, ukuran, populasi, dan kondisi sehingga pembaca dapat memeriksa klaim yang sama.</p>
+<h4>Tujuan</h4><p>Pembaca dapat memperbaiki satu hipotesis samar dengan menambahkan ukuran dan kondisi yang dapat diamati.</p>
+<h4>Poin bahasan</h4><ul><li>Kata seperti “lebih baik” perlu ukuran pembanding.</li><li>Populasi dan rentang waktu membatasi klaim.</li><li>Ukuran operasional harus sesuai dengan konsep yang diteliti.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rumusan operasional menghubungkan variabel konseptual \(X\) dengan indikator terukur \(x\), pada populasi dan kondisi tertentu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ganti istilah samar dengan indikator, satuan, kelompok pembanding, rentang waktu, dan kondisi pengamatan yang eksplisit.</p>
+<h4>Contoh &amp; latihan</h4><p>“Siswa tidur lebih baik” menjadi “siswa kelas X yang tidur ≥8 jam mencatat skor kantuk pagi lebih rendah”; operasionalkan klaim “tanah lebih subur” dengan satu indikator.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini memperjelas pengukuran, tetapi tidak membuktikan bahwa indikator mewakili konsep secara sempurna.</p>
+<h4>Keterkaitan</h4><p>Kejelasan rumusan membantu menilai relevansi alasan dan bukti dalam argumen (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengganti kata samar dengan angka tanpa menjelaskan cara ukur atau kelompok yang dibandingkan.</p>
 </details>
-
-<details>
-<summary><h2>Bab 10: Galat pengukuran</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui ketelitian alat; Pengulangan pengukuran; Contoh data; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan galat pengukuran sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Ketelitian alat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketelitian alat secara tepat dalam rangkaian galat pengukuran. Pada akhir subbab, pembaca sanggup membedakan ketelitian alat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam galat pengukuran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ketelitian alat dalam galat pengukuran</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketelitian alat, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — ketelitian alat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam galat pengukuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketelitian alat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketelitian alat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang galat pengukuran yang memuat ketelitian alat: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada ketelitian alat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketelitian alat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketelitian alat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini galat pengukuran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pengulangan pengukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketelitian alat meletakkan bekal bagi seluruh rangkaian galat pengukuran. Ke depan, hasilnya diteruskan ke "Pengulangan pengukuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pengulangan pengukuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengulangan pengukuran secara tepat dalam rangkaian galat pengukuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengulangan pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengulangan pengukuran dalam galat pengukuran</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengulangan pengukuran, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — pengulangan pengukuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam galat pengukuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengulangan pengukuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengulangan pengukuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang galat pengukuran yang memuat pengulangan pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi diterapkan pada pengulangan pengukuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengulangan pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengulangan pengukuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam galat pengukuran. Ruang subbab sebelumnya ("Ketelitian alat") dan subbab berikutnya ("Contoh data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketelitian alat" sebagai bekal masuk; tanpa bekal itu, pengulangan pengukuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh data secara tepat dalam rangkaian galat pengukuran. Pada akhir subbab, pembaca sanggup membedakan contoh data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam galat pengukuran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh data dalam galat pengukuran</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh data sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh data) diurai lebih dulu, sebab kekeliruan pada galat pengukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh data diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh data dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada contoh data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam galat pengukuran. Ruang subbab sebelumnya ("Pengulangan pengukuran") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengulangan pengukuran" sebagai bekal masuk; tanpa bekal itu, contoh data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh data sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian galat pengukuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam galat pengukuran</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada galat pengukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi galat pengukuran diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam galat pengukuran. Ruang subbab sebelumnya ("Contoh data") dan subbab berikutnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh data" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan merumuskan hipotesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan galat pengukuran dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan merumuskan hipotesis secara tepat dalam rangkaian galat pengukuran. Pada akhir subbab, pembaca sanggup membedakan latihan merumuskan hipotesis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam galat pengukuran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan merumuskan hipotesis dalam galat pengukuran</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan merumuskan hipotesis dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (latihan merumuskan hipotesis) diurai lebih dulu, sebab kekeliruan pada galat pengukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan merumuskan hipotesis bertumpu pada pakem cabang ini: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan merumuskan hipotesis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi galat pengukuran diambil kasus yang memuat latihan merumuskan hipotesis, lalu latihan merumuskan hipotesis dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan merumuskan hipotesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan merumuskan hipotesis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam galat pengukuran. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan merumuskan hipotesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan galat pengukuran dengan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan merumuskan hipotesis, kekeliruan khas pembaca adalah tertukar antara latihan merumuskan hipotesis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian galat pengukuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa data pengamatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam galat pengukuran</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa data pengamatan sebagaimana dirumuskan pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Pembaca dikenalkan pada kosakata pokoknya — memeriksa data pengamatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di galat pengukuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa data pengamatan diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa data pengamatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa data pengamatan dari awal sampai akhir: rumusan soal, penerapan pakem kontraposisi setara implikasi, konvers terbalik arah pada memeriksa data pengamatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa data pengamatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa data pengamatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam galat pengukuran. Ruang subbab sebelumnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan merumuskan hipotesis" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal galat pengukuran untuk dipakai pada bab berikutnya, "Menyusun laporan sederhana". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa data pengamatan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h3>C. Menurunkan prediksi konkret yang harus muncul bila hipotesis benar</h3></summary>
+<p><strong>Brief:</strong> Prediksi mengubah hipotesis menjadi konsekuensi yang diharapkan dalam kondisi tertentu.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menurunkan satu prediksi teramati dari hipotesis dengan menyatakan kondisi dan ukuran hasilnya.</p>
+<h4>Poin bahasan</h4><ul><li>Prediksi bukan pengulangan hipotesis, melainkan konsekuensi yang dapat diperiksa.</li><li>Nyatakan kondisi awal dan waktu pengamatan.</li><li>Hasil tak terduga dapat melemahkan hipotesis atau asumsi pendukungnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika \(H\) benar bersama kondisi \(C\), maka prediksi \(P\) diharapkan muncul; secara ringkas, \(H \land C \rightarrow P\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis “jika \(H\) dan kondisi \(C\), maka ukuran \(Y\) akan mencapai nilai atau pola \(P\) dalam waktu \(T\)”.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika pupuk meningkatkan pertumbuhan kacang dan cahaya setara, tanaman berpupuk akan bertambah tinggi dalam 14 hari; tulis prediksi terukur untuk hipotesis bahwa pengadukan mempercepat pelarutan gula.</p>
+<h4>Batas Cakupan</h4><p>Prediksi yang gagal tidak otomatis membuktikan hipotesis salah karena kondisi dan asumsi bantu juga perlu diperiksa.</p>
+<h4>Keterkaitan</h4><p>Prediksi menyiapkan perbandingan bukti dan klaim dalam evaluasi argumen (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyatakan hasil yang terlalu umum sehingga hampir semua pengamatan tampak cocok dengan hipotesis.</p>
 </details>
-
-<details>
-<summary><h2>Bab 11: Menyusun laporan sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui tujuan; Langkah; Hasil; Simpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun laporan sederhana sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tujuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tujuan secara tepat dalam rangkaian menyusun laporan sederhana. Pada akhir subbab, pembaca sanggup membedakan tujuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun laporan sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tujuan dalam menyusun laporan sederhana</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tujuan sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — tujuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun laporan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tujuan diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tujuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tujuan dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada tujuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tujuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tujuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun laporan sederhana. Ruang subbab berikutnya ("Langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tujuan meletakkan bekal bagi seluruh rangkaian menyusun laporan sederhana. Ke depan, hasilnya diteruskan ke "Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tujuan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan langkah secara tepat dalam rangkaian menyusun laporan sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok langkah dalam menyusun laporan sederhana</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah langkah, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (langkah) diurai lebih dulu, sebab kekeliruan pada menyusun laporan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun laporan sederhana yang memuat langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun laporan sederhana. Ruang subbab sebelumnya ("Tujuan") dan subbab berikutnya ("Hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tujuan" sebagai bekal masuk; tanpa bekal itu, langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontraposisi setara implikasi, konvers terbalik arah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil secara tepat dalam rangkaian menyusun laporan sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hasil dalam menyusun laporan sederhana</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hasil sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun laporan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hasil diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hasil dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun laporan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Langkah") dan subbab berikutnya ("Simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Langkah" sebagai bekal masuk; tanpa bekal itu, hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simpulan secara tepat dalam rangkaian menyusun laporan sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok simpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok simpulan dalam menyusun laporan sederhana</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simpulan, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Unsur istilah yang menyusunnya (simpulan) diurai lebih dulu, sebab kekeliruan pada menyusun laporan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun laporan sederhana yang memuat simpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal diterapkan pada simpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun laporan sederhana. Ruang subbab sebelumnya ("Hasil") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil" sebagai bekal masuk; tanpa bekal itu, simpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian menyusun laporan sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa data pengamatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam menyusun laporan sederhana</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa data pengamatan sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — memeriksa data pengamatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun laporan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa data pengamatan diringkas oleh pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa data pengamatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa data pengamatan dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada memeriksa data pengamatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa data pengamatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa data pengamatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun laporan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simpulan" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun laporan sederhana untuk dipakai pada bab berikutnya, "Membedakan korelasi dan sebab". Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa data pengamatan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h3>D. Perumusan hipotesis nol dan alternatif secara konseptual sederhana</h3></summary>
+<p><strong>Brief:</strong> Hipotesis nol dan alternatif menyusun dua kemungkinan yang dibandingkan, tanpa menganggap salah satunya pasti benar.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menuliskan hipotesis nol dan alternatif yang jelas untuk satu perbandingan sederhana.</p>
+<h4>Poin bahasan</h4><ul><li>Hipotesis nol biasanya menyatakan tidak ada perbedaan atau hubungan.</li><li>Hipotesis alternatif menyatakan pola yang menjadi fokus pengujian.</li><li>Keduanya harus merujuk pada variabel, kelompok, dan kondisi yang sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk dua rerata, \(H_0:\mu_1=\mu_2\) menyatakan tidak ada perbedaan, sedangkan \(H_1:\mu_1\ne\mu_2\) menyatakan ada perbedaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan parameter dan arah klaim, tulis \(H_0\) serta \(H_1\), lalu pastikan keduanya membahas ukuran dan populasi yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Bandingkan waktu larut tablet dengan dan tanpa pengadukan; tulis pasangan hipotesis untuk “pengadukan mengubah waktu larut” dan sebutkan parameternya.</p>
+<h4>Batas Cakupan</h4><p>Notasi ini mengenalkan bentuk konseptual, bukan perhitungan statistik atau keputusan berdasarkan nilai-p.</p>
+<h4>Keterkaitan</h4><p>Pembedaan klaim dan penyangkalnya mendukung evaluasi argumen secara cermat (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Mengartikan \(H_0\) sebagai fakta yang telah terbukti, bukan klaim pembanding yang diuji.</p>
 </details>
-
-<details>
-<summary><h2>Bab 12: Membedakan korelasi dan sebab</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui dua hal bergerak bersama; Contoh data; Menilai klaim; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membedakan korelasi dan sebab sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua hal bergerak bersama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua hal bergerak bersama secara tepat dalam rangkaian membedakan korelasi dan sebab. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua hal bergerak bersama — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua hal bergerak bersama dalam membedakan korelasi dan sebab</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua hal bergerak bersama, dibaca persis dalam pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — dua hal bergerak bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membedakan korelasi dan sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua hal bergerak bersama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua hal bergerak bersama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membedakan korelasi dan sebab yang memuat dua hal bergerak bersama: diketahui dan ditanyakan ditulis lebih dulu, pakem kontraposisi setara implikasi, konvers terbalik arah diterapkan pada dua hal bergerak bersama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua hal bergerak bersama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua hal bergerak bersama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membedakan korelasi dan sebab. Ruang subbab berikutnya ("Contoh data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua hal bergerak bersama meletakkan bekal bagi seluruh rangkaian membedakan korelasi dan sebab. Ke depan, hasilnya diteruskan ke "Contoh data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh data secara tepat dalam rangkaian membedakan korelasi dan sebab. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh data dalam membedakan korelasi dan sebab</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh data dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (contoh data) diurai lebih dulu, sebab kekeliruan pada membedakan korelasi dan sebab umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh data bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membedakan korelasi dan sebab diambil kasus yang memuat contoh data, lalu contoh data dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membedakan korelasi dan sebab dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua hal bergerak bersama") dan subbab berikutnya ("Menilai klaim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua hal bergerak bersama" sebagai bekal masuk; tanpa bekal itu, contoh data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai klaim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membedakan korelasi dan sebab dengan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menilai klaim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai klaim secara tepat dalam rangkaian membedakan korelasi dan sebab. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai klaim tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai klaim dalam membedakan korelasi dan sebab</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai klaim sebagaimana dirumuskan pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menilai klaim — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membedakan korelasi dan sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai klaim diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai klaim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai klaim dari awal sampai akhir: rumusan soal, penerapan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat pada menilai klaim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai klaim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai klaim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membedakan korelasi dan sebab dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh data" sebagai bekal masuk; tanpa bekal itu, menilai klaim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai klaim sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menilai klaim rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membedakan korelasi dan sebab. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membedakan korelasi dan sebab. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membedakan korelasi dan sebab</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membedakan korelasi dan sebab. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membedakan korelasi dan sebab diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membedakan korelasi dan sebab dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menilai klaim") dan subbab berikutnya ("Menuliskan simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai klaim" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan membedakan korelasi dan sebab dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan simpulan secara tepat dalam rangkaian membedakan korelasi dan sebab. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan simpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan simpulan dalam membedakan korelasi dan sebab</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan simpulan, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — menuliskan simpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membedakan korelasi dan sebab. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan simpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan simpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membedakan korelasi dan sebab yang memuat menuliskan simpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada menuliskan simpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan simpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan simpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membedakan korelasi dan sebab dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membedakan korelasi dan sebab untuk dipakai pada bab berikutnya, "Penalaran ilmiah dan logika formal". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menuliskan simpulan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h3>E. Daftar periksa kejelasan variabel dan syarat kondisi pada hipotesis</h3></summary>
+<p><strong>Brief:</strong> Daftar periksa membantu memastikan hipotesis cukup terperinci untuk ditafsirkan dan diuji secara konsisten.</p>
+<h4>Tujuan</h4><p>Pembaca dapat memeriksa sebuah hipotesis dengan menjawab sekurangnya lima pertanyaan tentang variabel, ukuran, populasi, kondisi, dan waktu.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel bebas dan hasil disebut dengan jelas.</li><li>Indikator, satuan, populasi, dan rentang waktu ditentukan.</li><li>Kondisi pembanding serta pengecualian dinyatakan bila relevan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel adalah ciri yang dapat berubah; kondisi \(C\) membatasi kapan dan pada siapa hubungan dalam hipotesis diklaim berlaku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa: apa yang diubah, apa yang diukur, siapa yang diamati, kapan, dengan satuan apa, dan dalam kondisi pembanding yang mana.</p>
+<h4>Contoh &amp; latihan</h4><p>“Air hangat melarutkan gula lebih cepat” perlu suhu, massa gula, volume air, dan waktu larut; tandai unsur yang belum ditentukan pada hipotesis pilihan.</p>
+<h4>Batas Cakupan</h4><p>Daftar ini memeriksa kejelasan rumusan, bukan etika penelitian, kecukupan sampel, atau validitas alat.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan istilah dan syarat mengurangi kekeliruan penalaran saat menilai klaim (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan kondisi pembanding sehingga perbedaan hasil tidak dapat dikaitkan dengan variabel yang dimaksud.</p>
 </details>
-
-<details>
-<summary><h2>Bab 13: Penalaran ilmiah dan logika formal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui hipotesis sebagai implikasi; Uji sebagai modus tollens; Contoh kasus; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran ilmiah dan logika formal sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Hipotesis sebagai implikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hipotesis sebagai implikasi secara tepat dalam rangkaian penalaran ilmiah dan logika formal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hipotesis sebagai implikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hipotesis sebagai implikasi dalam penalaran ilmiah dan logika formal</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hipotesis sebagai implikasi sebagaimana dirumuskan pakem cabang Logika Matematika: kontraposisi setara implikasi, konvers terbalik arah. Istilah penyusunnya — hipotesis sebagai implikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penalaran ilmiah dan logika formal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hipotesis sebagai implikasi diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hipotesis sebagai implikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hipotesis sebagai implikasi dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada hipotesis sebagai implikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hipotesis sebagai implikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hipotesis sebagai implikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penalaran ilmiah dan logika formal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Uji sebagai modus tollens") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hipotesis sebagai implikasi meletakkan bekal bagi seluruh rangkaian penalaran ilmiah dan logika formal. Ke depan, hasilnya diteruskan ke "Uji sebagai modus tollens", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hipotesis sebagai implikasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Uji sebagai modus tollens</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji sebagai modus tollens secara tepat dalam rangkaian penalaran ilmiah dan logika formal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji sebagai modus tollens — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok uji sebagai modus tollens dalam penalaran ilmiah dan logika formal</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji sebagai modus tollens, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Pembaca dikenalkan pada kosakata pokoknya — uji sebagai modus tollens — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penalaran ilmiah dan logika formal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji sebagai modus tollens.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji sebagai modus tollens, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penalaran ilmiah dan logika formal yang memuat uji sebagai modus tollens: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada uji sebagai modus tollens baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji sebagai modus tollens diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji sebagai modus tollens, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penalaran ilmiah dan logika formal. Ruang subbab sebelumnya ("Hipotesis sebagai implikasi") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hipotesis sebagai implikasi" sebagai bekal masuk; tanpa bekal itu, uji sebagai modus tollens kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada uji sebagai modus tollens ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penalaran ilmiah dan logika formal. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penalaran ilmiah dan logika formal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam penalaran ilmiah dan logika formal</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penalaran ilmiah dan logika formal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penalaran ilmiah dan logika formal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Uji sebagai modus tollens") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji sebagai modus tollens" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penalaran ilmiah dan logika formal. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penalaran ilmiah dan logika formal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penalaran ilmiah dan logika formal</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penalaran ilmiah dan logika formal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penalaran ilmiah dan logika formal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan merumuskan hipotesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penalaran ilmiah dan logika formal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan merumuskan hipotesis secara tepat dalam rangkaian penalaran ilmiah dan logika formal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan merumuskan hipotesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan merumuskan hipotesis dalam penalaran ilmiah dan logika formal</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan merumuskan hipotesis sebagaimana dirumuskan pakem cabang Logika Matematika: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Pembaca dikenalkan pada kosakata pokoknya — latihan merumuskan hipotesis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penalaran ilmiah dan logika formal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan merumuskan hipotesis diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan merumuskan hipotesis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan merumuskan hipotesis dari awal sampai akhir: rumusan soal, penerapan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi pada latihan merumuskan hipotesis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan merumuskan hipotesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan merumuskan hipotesis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penalaran ilmiah dan logika formal. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan merumuskan hipotesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan merumuskan hipotesis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan merumuskan hipotesis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penalaran ilmiah dan logika formal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian penalaran ilmiah dan logika formal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa data pengamatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam penalaran ilmiah dan logika formal</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa data pengamatan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (memeriksa data pengamatan) diurai lebih dulu, sebab kekeliruan pada penalaran ilmiah dan logika formal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa data pengamatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa data pengamatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penalaran ilmiah dan logika formal yang memuat memeriksa data pengamatan: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada memeriksa data pengamatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa data pengamatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa data pengamatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penalaran ilmiah dan logika formal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan merumuskan hipotesis" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penalaran ilmiah dan logika formal untuk dipakai pada bab berikutnya, "Latihan merumuskan hipotesis". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
-<details>
-<summary><h2>Bab 14: Latihan merumuskan hipotesis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui soal pengamatan; Soal percobaan; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan merumuskan hipotesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pengamatan secara tepat dalam rangkaian latihan merumuskan hipotesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal pengamatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal pengamatan dalam latihan merumuskan hipotesis</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal pengamatan sebagaimana dirumuskan pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — soal pengamatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan merumuskan hipotesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal pengamatan diringkas oleh pakem cabang berikut: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal pengamatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal pengamatan dari awal sampai akhir: rumusan soal, penerapan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal pada soal pengamatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal pengamatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal pengamatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan merumuskan hipotesis. Ruang subbab berikutnya ("Soal percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal pengamatan meletakkan bekal bagi seluruh rangkaian latihan merumuskan hipotesis. Ke depan, hasilnya diteruskan ke "Soal percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal pengamatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal pengamatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan merumuskan hipotesis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal percobaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal percobaan secara tepat dalam rangkaian latihan merumuskan hipotesis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal percobaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal percobaan dalam latihan merumuskan hipotesis</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal percobaan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — soal percobaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan merumuskan hipotesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal percobaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal percobaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan merumuskan hipotesis yang memuat soal percobaan: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada soal percobaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal percobaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal percobaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan merumuskan hipotesis. Ruang subbab sebelumnya ("Soal pengamatan") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pengamatan" sebagai bekal masuk; tanpa bekal itu, soal percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem proposisi tertutup lawan kalimat terbuka berpredikat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan merumuskan hipotesis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan merumuskan hipotesis</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Logika Matematika — modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan merumuskan hipotesis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: kontraposisi setara implikasi, konvers terbalik arah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan merumuskan hipotesis diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan merumuskan hipotesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal percobaan") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal percobaan" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan merumuskan hipotesis dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan merumuskan hipotesis. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan merumuskan hipotesis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan merumuskan hipotesis</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan merumuskan hipotesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem kevalidan berbeda dari kebenaran (sound vs valid) pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan merumuskan hipotesis. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem proposisi tertutup lawan kalimat terbuka berpredikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian latihan merumuskan hipotesis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa data pengamatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam latihan merumuskan hipotesis</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa data pengamatan dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Unsur istilah yang menyusunnya (memeriksa data pengamatan) diurai lebih dulu, sebab kekeliruan pada latihan merumuskan hipotesis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa data pengamatan bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa data pengamatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan merumuskan hipotesis diambil kasus yang memuat memeriksa data pengamatan, lalu memeriksa data pengamatan dikerjakan mengikuti pakem kontraposisi setara implikasi, konvers terbalik arah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa data pengamatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa data pengamatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan merumuskan hipotesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan merumuskan hipotesis untuk dipakai pada bab berikutnya, "Latihan menilai kesimpulan". Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan merumuskan hipotesis dengan pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 3: Variabel dalam pengamatan dan percobaan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada pengenalan variabel dan rancangan uji sederhana, bukan analisis statistik lanjutan; landasan penalaran dirujuk pada <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>.</p>
+<details><summary><h3>A. Identifikasi variabel bebas sebagai faktor perlakuan yang diubah</h3></summary>
+<p><strong>Brief:</strong> Siswa memetakan faktor yang sengaja diubah agar hubungan sebab dan akibat dapat diuji secara terarah.</p>
+<h4>Tujuan</h4><p>Siswa dapat menyebutkan satu variabel bebas dan sedikitnya tiga taraf perlakuannya dalam suatu rancangan uji.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel bebas ditetapkan sebelum pengamatan.</li><li>Taraf perlakuan perlu dibedakan dengan jelas.</li><li>Perubahan faktor harus disengaja, bukan sekadar diamati.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel bebas \(X\) ialah faktor perlakuan yang nilainya diatur peneliti, misalnya suhu air dalam derajat Celsius.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan pertanyaan, pilih satu faktor yang diubah, lalu catat tarafnya, misalnya \(X=\{10,20,30\}\) °C.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: menguji pengaruh suhu air terhadap waktu larut gula; latihan: tentukan empat taraf suhu yang berjarak sama untuk rentang 10–40 °C.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penetapan ukuran sampel atau uji signifikansi; rancangan eksperimen lebih lanjut dapat dipelajari dalam buku metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Identifikasi faktor perlakuan mendahului pengukuran respons dan mendukung penilaian argumen berbasis bukti (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menyebut hasil yang diukur sebagai variabel bebas, padahal hasil itu merupakan respons terhadap perlakuan.</p>
 </details>
-
-<details>
-<summary><h2>Bab 15: Latihan menilai kesimpulan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui soal data tabel; Soal klaim; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menilai kesimpulan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal data tabel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data tabel secara tepat dalam rangkaian latihan menilai kesimpulan. Pada akhir subbab, pembaca sanggup membedakan soal data tabel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menilai kesimpulan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data tabel dalam latihan menilai kesimpulan</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal data tabel dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Pembaca dikenalkan pada kosakata pokoknya — soal data tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menilai kesimpulan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal data tabel bertumpu pada pakem cabang ini: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal data tabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menilai kesimpulan diambil kasus yang memuat soal data tabel, lalu soal data tabel dikerjakan mengikuti pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal data tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal data tabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menilai kesimpulan. Ruang subbab berikutnya ("Soal klaim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal data tabel meletakkan bekal bagi seluruh rangkaian latihan menilai kesimpulan. Ke depan, hasilnya diteruskan ke "Soal klaim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan menilai kesimpulan dengan pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal klaim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal klaim secara tepat dalam rangkaian latihan menilai kesimpulan. Pada akhir subbab, pembaca sanggup membedakan soal klaim dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menilai kesimpulan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal klaim dalam latihan menilai kesimpulan</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; kerangka kerja terkait: induksi matematis: basis lalu langkah, dan rekursi Fibonacci</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal klaim, dibaca persis dalam pakem cabang Logika Matematika: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Istilah penyusunnya — soal klaim — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menilai kesimpulan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal klaim.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal klaim, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menilai kesimpulan yang memuat soal klaim: diketahui dan ditanyakan ditulis lebih dulu, pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi diterapkan pada soal klaim baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal klaim diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal klaim, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menilai kesimpulan. Ruang subbab sebelumnya ("Soal data tabel") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data tabel" sebagai bekal masuk; tanpa bekal itu, soal klaim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan menilai kesimpulan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan menilai kesimpulan</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Logika Matematika — hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menilai kesimpulan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menilai kesimpulan diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menilai kesimpulan. Ruang subbab sebelumnya ("Soal klaim") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal klaim" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan latihan menilai kesimpulan dengan pakem proposisi tertutup lawan kalimat terbuka berpredikat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan menilai kesimpulan. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menilai kesimpulan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan menilai kesimpulan</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; kerangka kerja terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menilai kesimpulan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem proposisi tertutup lawan kalimat terbuka berpredikat pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menilai kesimpulan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menuliskan simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan simpulan secara tepat dalam rangkaian latihan menilai kesimpulan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan simpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan simpulan dalam latihan menilai kesimpulan</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); dimensi hitung terkait: kevalidan berbeda dari kebenaran (sound vs valid)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan simpulan, dibaca persis dalam pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Istilah penyusunnya — menuliskan simpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menilai kesimpulan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan simpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan simpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menilai kesimpulan yang memuat menuliskan simpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat diterapkan pada menuliskan simpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan simpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan simpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menilai kesimpulan. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, menuliskan simpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan menilai kesimpulan untuk dipakai pada bab berikutnya, "Menyusun tabel uji". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>B. Identifikasi variabel terikat sebagai respon terukur</h3></summary>
+<p><strong>Brief:</strong> Subbab ini mengarahkan pembaca untuk mendefinisikan hasil pengamatan secara terukur dan konsisten.</p>
+<h4>Tujuan</h4><p>Siswa dapat menetapkan satu variabel terikat beserta satuan dan cara pengukurannya untuk sebuah pertanyaan eksperimen.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel terikat merupakan respons yang diamati.</li><li>Operasionalisasi menjelaskan cara memperoleh nilai.</li><li>Satuan dan waktu pengukuran harus seragam.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel terikat \(Y\) ialah hasil yang diukur untuk melihat perubahan terkait perlakuan, misalnya waktu larut dalam detik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis definisi operasional \(Y\), alat ukur, satuan, dan saat pencatatan sebelum membandingkan hasil antarperlakuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: catat waktu sampai kristal gula tak lagi terlihat; latihan: rumuskan ukuran terukur untuk respons tanaman terhadap lama penyinaran.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas ketelitian alat secara mendalam; kalibrasi dan galat ukur dapat dipelajari dalam buku pengukuran ilmiah.</p>
+<h4>Keterkaitan</h4><p>Penetapan respons melengkapi pemilihan perlakuan dan membantu menguji apakah kesimpulan mengikuti data (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah memakai ukuran kabur seperti “lebih cepat” tanpa menentukan satuan, titik awal, dan kriteria selesai.</p>
 </details>
-
-<details>
-<summary><h2>Bab 16: Menyusun tabel uji</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui kolom perlakuan; Kolom hasil; Kolom simpulan; Contoh pengisian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun tabel uji sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom perlakuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom perlakuan secara tepat dalam rangkaian menyusun tabel uji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom perlakuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom perlakuan dalam menyusun tabel uji</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom perlakuan sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — kolom perlakuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel uji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom perlakuan diringkas oleh pakem cabang berikut: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom perlakuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom perlakuan dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada kolom perlakuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom perlakuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom perlakuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel uji dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom perlakuan meletakkan bekal bagi seluruh rangkaian menyusun tabel uji. Ke depan, hasilnya diteruskan ke "Kolom hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom perlakuan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom perlakuan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun tabel uji. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom hasil secara tepat dalam rangkaian menyusun tabel uji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom hasil dalam menyusun tabel uji</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; kerangka kerja terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom hasil, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — kolom hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel uji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel uji yang memuat kolom hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada kolom hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun tabel uji. Ruang subbab sebelumnya ("Kolom perlakuan") dan subbab berikutnya ("Kolom simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom perlakuan" sebagai bekal masuk; tanpa bekal itu, kolom hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kolom simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom simpulan secara tepat dalam rangkaian menyusun tabel uji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom simpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom simpulan dalam menyusun tabel uji</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; dimensi hitung terkait: proposisi tertutup lawan kalimat terbuka berpredikat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom simpulan sebagaimana dirumuskan pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — kolom simpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel uji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom simpulan diringkas oleh pakem cabang berikut: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom simpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom simpulan dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada kolom simpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom simpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom simpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel uji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom hasil") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom hasil" sebagai bekal masuk; tanpa bekal itu, kolom simpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom simpulan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom simpulan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun tabel uji. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian menyusun tabel uji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam menyusun tabel uji</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Logika Matematika: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun tabel uji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel uji yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem kevalidan berbeda dari kebenaran (sound vs valid) diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel uji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom simpulan") dan subbab berikutnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom simpulan" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan merumuskan hipotesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kontraposisi setara implikasi, konvers terbalik arah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan merumuskan hipotesis secara tepat dalam rangkaian menyusun tabel uji. Pada akhir subbab, pembaca sanggup membedakan latihan merumuskan hipotesis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel uji.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan merumuskan hipotesis dalam menyusun tabel uji</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; dimensi hitung terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan merumuskan hipotesis dipahami mengikuti pakem cabang Logika Matematika — tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Istilah penyusunnya — latihan merumuskan hipotesis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel uji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan merumuskan hipotesis bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan merumuskan hipotesis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun tabel uji diambil kasus yang memuat latihan merumuskan hipotesis, lalu latihan merumuskan hipotesis dikerjakan mengikuti pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan merumuskan hipotesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan merumuskan hipotesis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel uji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, latihan merumuskan hipotesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan menyusun tabel uji dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan merumuskan hipotesis, kekeliruan khas pembaca adalah tertukar antara latihan merumuskan hipotesis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian menyusun tabel uji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa data pengamatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam menyusun tabel uji</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; kerangka kerja terkait: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa data pengamatan, dibaca persis dalam pakem cabang Logika Matematika: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Unsur istilah yang menyusunnya (memeriksa data pengamatan) diurai lebih dulu, sebab kekeliruan pada menyusun tabel uji umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: proposisi tertutup lawan kalimat terbuka berpredikat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa data pengamatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa data pengamatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel uji yang memuat memeriksa data pengamatan: diketahui dan ditanyakan ditulis lebih dulu, pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci diterapkan pada memeriksa data pengamatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa data pengamatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa data pengamatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel uji dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan merumuskan hipotesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan merumuskan hipotesis" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun tabel uji untuk dipakai pada bab berikutnya, "Soal cerita percobaan tanaman". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kevalidan berbeda dari kebenaran (sound vs valid) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>C. Penetapan variabel kendali agar perbandingan tetap adil</h3></summary>
+<p><strong>Brief:</strong> Pembaca mengenali kondisi lain yang perlu dibuat sama agar perbedaan hasil dapat dikaitkan secara lebih masuk akal dengan perlakuan.</p>
+<h4>Tujuan</h4><p>Siswa dapat menyebutkan sedikitnya tiga variabel kendali dan cara mempertahankannya dalam rancangan uji sederhana.</p>
+<h4>Poin bahasan</h4><ul><li>Kendali ialah kondisi yang dijaga tetap.</li><li>Kendali mengurangi penjelasan alternatif.</li><li>Keseragaman prosedur mendukung perbandingan yang adil.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel kendali \(C\) ialah faktor selain perlakuan yang dipertahankan sama, seperti massa gula, volume air, dan bentuk wadah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan faktor yang mungkin memengaruhi \(Y\), tetapkan nilai atau prosedur tetap bagi tiap faktor, lalu periksa konsistensinya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: saat menguji suhu, gunakan massa gula dan volume air yang sama; latihan: tulis tiga kendali untuk membandingkan waktu larut dua jenis gula.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kendali praktis, bukan pengacakan atau rancangan faktorial; topik tersebut dirujuk ke buku desain eksperimen.</p>
+<h4>Keterkaitan</h4><p>Kendali memperkuat alasan bahwa perubahan respons berkaitan dengan perlakuan, bukan faktor pembaur (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang perlu dihindari ialah mengubah beberapa faktor sekaligus lalu menganggap satu faktor tertentu sebagai penyebab hasil.</p>
 </details>
-
-<details>
-<summary><h2>Bab 17: Soal cerita percobaan tanaman</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui membaca langkah; Menilai data; Menuliskan simpulan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita percobaan tanaman sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca langkah secara tepat dalam rangkaian soal cerita percobaan tanaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca langkah dalam soal cerita percobaan tanaman</li>
-    <li>Kerangka: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca langkah sebagaimana dirumuskan pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Unsur istilah yang menyusunnya (membaca langkah) diurai lebih dulu, sebab kekeliruan pada soal cerita percobaan tanaman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca langkah diringkas oleh pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca langkah dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm pada membaca langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita percobaan tanaman dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menilai data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca langkah meletakkan bekal bagi seluruh rangkaian soal cerita percobaan tanaman. Ke depan, hasilnya diteruskan ke "Menilai data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita percobaan tanaman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menilai data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai data secara tepat dalam rangkaian soal cerita percobaan tanaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menilai data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai data dalam soal cerita percobaan tanaman</li>
-    <li>Kerangka: bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal; kerangka kerja terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai data, dibaca persis dalam pakem cabang Logika Matematika: kevalidan berbeda dari kebenaran (sound vs valid). Pembaca dikenalkan pada kosakata pokoknya — menilai data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita percobaan tanaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita percobaan tanaman yang memuat menilai data: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada menilai data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita percobaan tanaman. Ruang subbab sebelumnya ("Membaca langkah") dan subbab berikutnya ("Menuliskan simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca langkah" sebagai bekal masuk; tanpa bekal itu, menilai data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem kuantor universal terhadap implikasi, eksistensial terhadap konjungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menuliskan simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan simpulan secara tepat dalam rangkaian soal cerita percobaan tanaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan simpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan simpulan dalam soal cerita percobaan tanaman</li>
-    <li>Kerangka: induksi matematis: basis lalu langkah, dan rekursi Fibonacci; dimensi hitung terkait: kontraposisi setara implikasi, konvers terbalik arah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan simpulan dipahami mengikuti pakem cabang Logika Matematika — induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Pembaca dikenalkan pada kosakata pokoknya — menuliskan simpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita percobaan tanaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan simpulan bertumpu pada pakem cabang ini: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan simpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita percobaan tanaman diambil kasus yang memuat menuliskan simpulan, lalu menuliskan simpulan dikerjakan mengikuti pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan simpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan simpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita percobaan tanaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menilai data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai data" sebagai bekal masuk; tanpa bekal itu, menuliskan simpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan soal cerita percobaan tanaman dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita percobaan tanaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita percobaan tanaman</li>
-    <li>Kerangka: kevalidan berbeda dari kebenaran (sound vs valid); kerangka kerja terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Logika Matematika: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita percobaan tanaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita percobaan tanaman yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita percobaan tanaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan simpulan") dan subbab berikutnya ("Memeriksa data pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan simpulan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa data pengamatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data pengamatan secara tepat dalam rangkaian soal cerita percobaan tanaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa data pengamatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa data pengamatan dalam soal cerita percobaan tanaman</li>
-    <li>Kerangka: proposisi tertutup lawan kalimat terbuka berpredikat; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa data pengamatan, dibaca persis dalam pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (memeriksa data pengamatan) diurai lebih dulu, sebab kekeliruan pada soal cerita percobaan tanaman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontraposisi setara implikasi, konvers terbalik arah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa data pengamatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa data pengamatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita percobaan tanaman yang memuat memeriksa data pengamatan: diketahui dan ditanyakan ditulis lebih dulu, pakem proposisi tertutup lawan kalimat terbuka berpredikat diterapkan pada memeriksa data pengamatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa data pengamatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa data pengamatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita percobaan tanaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa data pengamatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita percobaan tanaman untuk dipakai pada bab berikutnya, "Kajian kasus uji daya serap kertas". Pada peta cabang Logika Matematika, pokok ini bertumpu pada pakem bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h3>D. Contoh rancangan kontrol sederhana pada uji kelarutan atau gerak benda</h3></summary>
+<p><strong>Brief:</strong> Subbab ini menyajikan rancangan pembanding sederhana untuk memperjelas arti kontrol dan kesetaraan kondisi uji.</p>
+<h4>Tujuan</h4><p>Siswa dapat menyusun dua kondisi uji, menetapkan kontrol, perlakuan, respons, dan sedikitnya dua variabel kendali.</p>
+<h4>Poin bahasan</h4><ul><li>Kontrol menyediakan kondisi pembanding.</li><li>Perlakuan berbeda pada faktor yang diuji.</li><li>Respons dan prosedur ukur dibuat sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kelompok kontrol \(K\) menerima kondisi acuan, sedangkan kelompok perlakuan \(P\) menerima perubahan pada satu faktor yang ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur \(Y_K\) dan \(Y_P\) dengan prosedur sama, lalu hitung selisih deskriptif \(\Delta Y=Y_P-Y_K\) tanpa langsung menyatakan sebab pasti.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bandingkan gula dalam air diam dan air yang diaduk, dengan suhu, volume, serta massa gula sama; latihan: buat tabel pengukuran untuk lima ulangan tiap kondisi.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini hanya menunjukkan pembandingan dasar dan tidak membuktikan sebab-akibat secara tuntas; rancangan kontrol kompleks dirujuk ke buku metode eksperimen.</p>
+<h4>Keterkaitan</h4><p>Rancangan kontrol menerapkan pembedaan perlakuan dan respons untuk menguji kekuatan alasan dari pengamatan (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut kondisi tanpa perlakuan sebagai kontrol meskipun faktor lain, seperti suhu atau wadah, juga berbeda.</p>
 </details>
-
-<details>
-<summary><h2>Bab 18: Kajian kasus uji daya serap kertas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan" (Bidang Matematika, cabang Logika Matematika, kelompok 06. Penalaran dan Argumen). Isi bab bergerak melalui merumuskan hipotesis; Mencatat data; Menilai hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus uji daya serap kertas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Merumuskan hipotesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu merumuskan hipotesis secara tepat dalam rangkaian kajian kasus uji daya serap kertas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok merumuskan hipotesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok merumuskan hipotesis dalam kajian kasus uji daya serap kertas</li>
-    <li>Kerangka: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dimensi hitung terkait: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: merumuskan hipotesis dipahami mengikuti pakem cabang Logika Matematika — kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Istilah penyusunnya — merumuskan hipotesis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus uji daya serap kertas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada merumuskan hipotesis bertumpu pada pakem cabang ini: kevalidan berbeda dari kebenaran (sound vs valid). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal merumuskan hipotesis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus uji daya serap kertas diambil kasus yang memuat merumuskan hipotesis, lalu merumuskan hipotesis dikerjakan mengikuti pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data merumuskan hipotesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga merumuskan hipotesis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus uji daya serap kertas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mencatat data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, merumuskan hipotesis meletakkan bekal bagi seluruh rangkaian kajian kasus uji daya serap kertas. Ke depan, hasilnya diteruskan ke "Mencatat data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus uji daya serap kertas dengan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada merumuskan hipotesis, kekeliruan khas pembaca adalah tertukar antara merumuskan hipotesis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mencatat data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat data secara tepat dalam rangkaian kajian kasus uji daya serap kertas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat data dalam kajian kasus uji daya serap kertas</li>
-    <li>Kerangka: kontraposisi setara implikasi, konvers terbalik arah; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat data dipahami mengikuti pakem cabang Logika Matematika — bukti kontradiksi (akar 2) dan contoh penyangkal bagi universal. Istilah penyusunnya — mencatat data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus uji daya serap kertas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat data bertumpu pada pakem cabang ini: modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus uji daya serap kertas diambil kasus yang memuat mencatat data, lalu mencatat data dikerjakan mengikuti pakem proposisi tertutup lawan kalimat terbuka berpredikat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus uji daya serap kertas. Ruang subbab sebelumnya ("Merumuskan hipotesis") dan subbab berikutnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Merumuskan hipotesis" sebagai bekal masuk; tanpa bekal itu, mencatat data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Logika Matematika, subbab ini menempati simpul yang menghubungkan kajian kasus uji daya serap kertas dengan pakem kontraposisi setara implikasi, konvers terbalik arah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat data, kekeliruan khas pembaca adalah tertukar antara mencatat data dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menilai hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai hasil secara tepat dalam rangkaian kajian kasus uji daya serap kertas. Pada akhir subbab, pembaca sanggup membedakan menilai hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus uji daya serap kertas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menilai hasil dalam kajian kasus uji daya serap kertas</li>
-    <li>Kerangka: tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran; dimensi hitung terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menilai hasil sebagaimana dirumuskan pakem cabang Logika Matematika: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi. Unsur istilah yang menyusunnya (menilai hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus uji daya serap kertas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menilai hasil diringkas oleh pakem cabang berikut: kevalidan berbeda dari kebenaran (sound vs valid). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menilai hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menilai hasil dari awal sampai akhir: rumusan soal, penerapan pakem induksi matematis: basis lalu langkah, dan rekursi Fibonacci pada menilai hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menilai hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menilai hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus uji daya serap kertas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat data" sebagai bekal masuk; tanpa bekal itu, menilai hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menilai hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus uji daya serap kertas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus uji daya serap kertas</li>
-    <li>Kerangka: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm; kerangka kerja terkait: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Logika Matematika: hukum De Morgan dan bentuk normal CNF/DNF minterm-maxterm. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus uji daya serap kertas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem tautologi, kontradiksi, dan kontingensi dalam tabel kebenaran pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus uji daya serap kertas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menilai hasil") dan subbab berikutnya ("Menuliskan simpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan simpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem modus ponens dan tollens, UI/UG/EI/EG pada bukti predikat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menuliskan simpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan simpulan secara tepat dalam rangkaian kajian kasus uji daya serap kertas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan simpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan simpulan dalam kajian kasus uji daya serap kertas</li>
-    <li>Kerangka: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi; dimensi hitung terkait: kuantor universal terhadap implikasi, eksistensial terhadap konjungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan simpulan sebagaimana dirumuskan pakem cabang Logika Matematika: proposisi tertutup lawan kalimat terbuka berpredikat. Unsur istilah yang menyusunnya (menuliskan simpulan) diurai lebih dulu, sebab kekeliruan pada kajian kasus uji daya serap kertas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan simpulan diringkas oleh pakem cabang berikut: induksi matematis: basis lalu langkah, dan rekursi Fibonacci. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan simpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan simpulan dari awal sampai akhir: rumusan soal, penerapan pakem konektor negasi, konjungsi, disjungsi, implikasi, biimplikasi pada menuliskan simpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan simpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan simpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus uji daya serap kertas. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menuliskan simpulan kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Penalaran dan Argumen. Kedudukan subbab ini pada cabang Logika Matematika ditopang oleh pakem kontraposisi setara implikasi, konvers terbalik arah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan simpulan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h3>E. Kesalahan mengabaikan variabel tersembunyi yang memicu bias hasil</h3></summary>
+<p><strong>Brief:</strong> Pembaca menilai bagaimana faktor yang tidak dicatat dapat memengaruhi respons dan membuat simpulan tampak lebih kuat daripada bukti.</p>
+<h4>Tujuan</h4><p>Siswa dapat mengidentifikasi satu variabel tersembunyi yang mungkin membaurkan hasil dan mengusulkan cara menguranginya.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel tersembunyi tidak diatur atau tidak dicatat.</li><li>Faktor itu dapat berkaitan dengan perlakuan dan respons.</li><li>Bias membatasi kekuatan kesimpulan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel tersembunyi \(Z\) ialah faktor tak tercatat yang dapat memengaruhi \(Y\) sekaligus berbeda antarperlakuan, sehingga hubungan \(X\) dan \(Y\) bias.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa urutan uji, alat, lingkungan, dan pemilihan sampel; catat faktor berisiko, seragamkan prosedur, lalu nyatakan batas simpulan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sampel air hangat diuji lebih dahulu sehingga waktu pengadukan berbeda; latihan: sebutkan dua faktor tersembunyi dan satu cara mengendalikannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengenalkan bias secara konseptual, bukan teknik estimasi kausal; pembahasan lebih lanjut terdapat dalam buku metodologi dan statistika.</p>
+<h4>Keterkaitan</h4><p>Memeriksa penjelasan alternatif membantu menghindari kekeliruan penalaran dan simpulan kausal yang melampaui bukti (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menganggap hasil yang berulang otomatis bebas bias, padahal prosedur yang sama dapat mengulang pengaruh faktor tersembunyi.</p>
+</details>
+</details>
+<details><summary><h2>Bab 4: Merancang uji sederhana yang terkendali</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas rancangan uji sederhana, bukan pembuktian sebab-akibat yang berlaku universal; landasan penalaran dirujuk pada <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Memilih kelompok perlakuan dan kelompok kontrol pembanding</h3></summary>
+<p><strong>Brief:</strong> Kelompok yang dibandingkan perlu dibedakan pada perlakuan yang diuji, sementara kondisi lain dijaga serupa.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menentukan perlakuan dan kontrol untuk satu pertanyaan uji.</p>
+<h4>Poin bahasan</h4><ul><li>Perlakuan menerima faktor yang diuji.</li><li>Kontrol menjadi pembanding tanpa faktor tersebut.</li><li>Samakan kondisi awal dan lingkungan sebisa mungkin.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika \(X\) adalah perlakuan, kelompok perlakuan menerima \(X\), sedangkan kelompok kontrol tidak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan hasil ukur, bagi sampel ke dua kelompok, lalu bandingkan hasil dengan prosedur yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Tanaman diberi pupuk atau tidak; rancang perbandingan tinggi setelah dua pekan dan sebutkan dua kondisi yang harus disamakan.</p>
+<h4>Batas Cakupan</h4><p>Rancangan ini mengenalkan pembanding, bukan pengacakan atau inferensi statistik; bahas lanjut dalam buku metodologi eksperimen.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hipotesis yang dapat diuji; lanjutkan dengan penilaian dukungan bukti (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Membandingkan kelompok yang berbeda dalam banyak hal lalu menganggap perlakuan sebagai satu-satunya penyebab.</p>
+</details>
+<details><summary><h3>B. Menyiapkan alat ukur, prosedur baku, dan urutan kerja konsisten</h3></summary>
+<p><strong>Brief:</strong> Pengukuran yang konsisten membantu memastikan perbedaan hasil bukan sekadar akibat perubahan alat atau cara kerja.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menulis prosedur ukur yang dapat diulang oleh orang lain.</p>
+<h4>Poin bahasan</h4><ul><li>Pilih alat yang sesuai dengan hasil ukur.</li><li>Catat satuan dan cara membaca skala.</li><li>Tetapkan urutan kerja sebelum uji dimulai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prosedur baku ialah instruksi tetap; hasil pengukuran sampel ke-\(i\) dapat ditulis \(y_i\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kalibrasi alat, tulis langkah bernomor, ukur semua sampel dengan urutan dan durasi yang sama, lalu catat satuannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Ukur suhu air dengan termometer yang sama; tulis empat langkah pengukuran dan tentukan satuan hasil.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menguraikan kalibrasi teknis khusus; rujuk panduan alat atau buku pengukuran bidang terkait.</p>
+<h4>Keterkaitan</h4><p>Bagian ini melengkapi pemilihan kelompok sebelum pengumpulan data (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengubah waktu ukur atau alat di tengah uji tanpa mencatat perubahan tersebut.</p>
+</details>
+<details><summary><h3>C. Menetapkan jumlah pengulangan minimum untuk kestabilan data</h3></summary>
+<p><strong>Brief:</strong> Pengulangan membantu melihat variasi hasil, tetapi jumlah kecil tidak otomatis menjamin kesimpulan kuat.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menetapkan jumlah pengulangan awal dan menjelaskan batasnya.</p>
+<h4>Poin bahasan</h4><ul><li>Ulangi pengukuran dengan kondisi tetap.</li><li>Amati rentang dan pola hasil.</li><li>Nyatakan jumlah ulangan sebagai keputusan praktis, bukan jaminan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk \(n\) ulangan, hasil dicatat sebagai \(y_1,\ldots,y_n\); kestabilan berarti hasil tidak berubah besar tanpa pola jelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan sedikitnya tiga ulangan awal, bandingkan rentang hasil, dan tambah ulangan bila variasi masih besar.</p>
+<h4>Contoh &amp; latihan</h4><p>Waktu pelarutan tercatat 42, 45, dan 43 detik; hitung rentangnya dan usulkan dua ulangan tambahan.</p>
+<h4>Бatas Cakupan</h4><p>Aturan tiga ulangan ialah latihan awal, bukan ukuran kecukupan statistik; penentuan formal dibahas dalam statistika.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada prosedur pengulangan dan keselarasan rancangan uji sederhana; analisis inferensi statistik lanjut dibahas di cabang Statistika.</p>
+<h4>Keterkaitan</h4><p>Pengulangan berguna setelah prosedur baku ditetapkan (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap hasil yang berulang selalu benar, padahal alat atau prosedur dapat memiliki bias tetap.</p>
+</details>
+<details><summary><h3>D. Mencegah bias pencatatan melalui penomoran sampel netral</h3></summary>
+<p><strong>Brief:</strong> Kode netral mengurangi kemungkinan harapan pengamat memengaruhi pencatatan hasil.</p>
+<h4>Tujuan</h4><p>Pembaca dapat membuat sistem kode sampel yang tidak mengungkap kelompok perlakuan.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan kode acak atau berurutan tanpa label perlakuan.</li><li>Simpan kunci kode terpisah.</li><li>Catat hasil sebelum membuka identitas kelompok.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penomoran netral memberi sampel pengenal seperti S01 tanpa menyatakan perlakuan atau hasil yang diharapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Beri kode, simpan daftar pengaitan secara terpisah, ukur sampel berdasarkan kode, lalu cocokkan kelompok setelah pencatatan.</p>
+<h4>Contoh &amp; latihan</h4><p>Kodekan enam pot tanaman sebagai S01–S06; tulis cara menyimpan kunci dan satu langkah untuk mencegah tertukar.</p>
+<h4>Batas Cakupan</h4><p>Pengodean tidak menghilangkan semua bias; prosedur pembutaan formal dibahas dalam buku metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Pengendalian bias mendukung penilaian argumen berbasis bukti (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Memberi kode “pupuk” dan “tanpa pupuk” sehingga pencatat mengetahui kelompok sampel.</p>
+</details>
+<details><summary><h3>E. Latihan menyusun rancangan uji sederhana tiga langkah</h3></summary>
+<p><strong>Brief:</strong> Rancangan ringkas dapat disusun dengan menetapkan pertanyaan, membandingkan kondisi, dan menentukan pencatatan hasil.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyusun rancangan tiga langkah yang memuat perlakuan, pembanding, dan hasil ukur.</p>
+<h4>Poin bahasan</h4><ul><li>Nyatakan pertanyaan dan hasil yang diamati.</li><li>Tetapkan perlakuan serta kontrol.</li><li>Tulis pengukuran dan aturan pencatatan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rancangan tiga langkah merangkum apa yang diubah, apa yang dibandingkan, dan bagaimana hasil \(y\) dicatat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis pertanyaan, susun dua kondisi dengan faktor lain tetap, lalu tentukan alat, jumlah ulangan, dan tabel hasil.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji pengaruh lama penyinaran pada kecambah; buat tiga langkah dan tetapkan tinggi sebagai hasil ukur dalam sentimeter.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini menyederhanakan rancangan dan tidak mencakup analisis statistik; lanjutkan dengan buku desain eksperimen.</p>
+<h4>Keterkaitan</h4><p>Gunakan prosedur baku dan kode netral dari bagian sebelumnya (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menulis prosedur tanpa menyebut hasil ukur sehingga keberhasilan uji tidak dapat dinilai.</p>
+</details>
+<details><summary><h3>F. Memeriksa keselarasan prosedur uji dengan hipotesis awal</h3></summary>
+<p><strong>Brief:</strong> Setiap langkah uji perlu menghasilkan bukti yang relevan bagi hipotesis, bukan sekadar data yang mudah dikumpulkan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat memeriksa apakah perlakuan dan ukuran hasil sesuai dengan hipotesis tertulis.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan hipotesis menyebut hubungan yang diuji.</li><li>Periksa kesesuaian perlakuan dengan dugaan.</li><li>Pastikan hasil ukur dapat mendukung atau melemahkan dugaan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hipotesis \(H\) selaras dengan prosedur bila hasil yang dicatat relevan untuk menilai \(H\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi faktor dan hasil dalam hipotesis, cocokkan dengan perlakuan serta alat ukur, lalu revisi bagian yang tidak berpadanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika hipotesis menyatakan pupuk menambah tinggi tanaman, ukur tinggi, bukan jumlah daun; tandai dua unsur yang harus dicatat.</p>
+<h4>Бatas Cakupan</h4><p>Keselarasan tidak membuktikan hipotesis benar; evaluasi argumen lanjutan dibahas dalam buku logika dan metode ilmiah.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada prosedur pengulangan dan keselarasan rancangan uji sederhana; analisis inferensi statistik lanjut dibahas di cabang Statistika.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan ini menutup perancangan sebelum data ditafsirkan (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengumpulkan ukuran yang tidak terkait langsung dengan klaim lalu menggunakannya sebagai bukti pendukung.</p>
+</details>
+</details>
+<details><summary><h2>Bab 5: Data, satuan ukur, dan pencatatan sistematis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pencatatan dan penataan data sebelum analisis, bukan penarikan kesimpulan dari pola; landasan penalaran dirujuk pada <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Merancang tabel data mentah dengan judul kolom dan satuan SI jelas</h3></summary>
+<p><strong>Brief:</strong> Tabel yang dirancang sebelum pengukuran membantu memastikan setiap observasi dicatat pada tempat yang tepat dan dapat ditafsirkan tanpa menebak variabel atau satuannya.</p>
+<h4>Tujuan</h4><p>Pembaca mampu membuat tabel dengan sedikitnya tiga kolom berjudul jelas, termasuk variabel, nilai, dan satuan SI.</p>
+<h4>Poin bahasan</h4><ul><li>Letakkan nama variabel pada judul kolom, bukan hanya di catatan terpisah.</li><li>Nyatakan satuan SI pada judul, misalnya panjang (m) dan waktu (s).</li><li>Sediakan nomor observasi agar setiap baris dapat dirujuk kembali.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Data mentah ialah hasil pengamatan sebelum transformasi; besaran ditulis sebagai nilai numerik beserta satuan, misalnya \(t=4{,}2\,\mathrm{s}\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan variabel, pilih satuan SI, buat judul kolom, lalu uji rancangan dengan mengisi satu baris contoh.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk mengukur waktu ayunan, gunakan kolom nomor, jumlah ayunan, dan waktu (s); buat tabel tiga baris untuk tiga percobaan.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak mengajarkan pemilihan alat ukur; pembahasan rinci satuan dapat dirujuk pada buku pengukuran fisika.</p>
+<h4>Keterkaitan</h4><p>Rancangan tabel mendahului pencatatan presisi dan analisis argumen berbasis bukti (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menulis angka tanpa satuan atau memakai judul samar seperti “hasil” membuat nilai sulit dibandingkan.</p>
+</details>
+<details><summary><h3>B. Konsistensi ketelitian angka penting dan format penulisan desimal</h3></summary>
+<p><strong>Brief:</strong> Pencatatan yang konsisten menjaga informasi ketelitian alat dan mencegah pembaca mengira angka memiliki presisi yang tidak didukung pengukuran.</p>
+<h4>Tujuan</h4><p>Pembaca mampu menyalin sepuluh hasil ukur dengan format desimal dan ketelitian yang konsisten.</p>
+<h4>Poin bahasan</h4><ul><li>Ikuti resolusi alat ukur saat menentukan banyak digit yang dicatat.</li><li>Gunakan satu konvensi desimal secara konsisten dalam satu tabel.</li><li>Jangan menambah nol atau membulatkan data mentah tanpa alasan yang dicatat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Angka penting menyatakan digit bermakna dalam hasil ukur; \(2{,}40\) menunjukkan ketelitian pelaporan berbeda dari \(2{,}4\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa resolusi alat, salin digit terbaca, samakan pemisah desimal, kemudian tandai setiap pembulatan pada data olahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika penggaris menunjukkan 12,4 cm, catat nilai itu tanpa mengubahnya menjadi 12,400 cm; tulis ulang lima bacaan dengan format seragam.</p>
+<h4>Batas Cakupan</h4><p>Aturan propagasi ketidakpastian dan pembulatan pada perhitungan lanjut berada di luar cakupan dan dapat dipelajari dari buku metrologi.</p>
+<h4>Keterkaitan</h4><p>Format seragam mendukung perbandingan data dan penilaian apakah alasan berbasis bukti memadai (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mencampur 1,5 dan 1.50 tanpa kebijakan jelas dapat menyiratkan tingkat ketelitian yang berbeda.</p>
+</details>
+<details><summary><h3>C. Pencatatan catatan kondisi lingkungan dan waktu pengambilan data</h3></summary>
+<p><strong>Brief:</strong> Nilai ukur dapat dipengaruhi waktu dan kondisi sekitar, sehingga catatan konteks membantu menilai apakah observasi dapat dibandingkan secara adil.</p>
+<h4>Tujuan</h4><p>Pembaca mampu melengkapi setiap sesi pengukuran dengan waktu dan sedikitnya dua kondisi lingkungan yang relevan.</p>
+<h4>Poin bahasan</h4><ul><li>Catat tanggal, jam, lokasi, dan identitas sesi secara konsisten.</li><li>Pilih kondisi relevan, seperti suhu, kelembapan, atau keadaan permukaan.</li><li>Bedakan kondisi yang diukur dari kesan subjektif pengamat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Metadata ialah informasi pendamping data; waktu dapat ditulis \(2025\text{-}03\text{-}08\ 10{:}15\) dengan zona waktu bila diperlukan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum sesi, tentukan metadata yang relevan; saat pengukuran, catat waktu dan kondisi dalam kolom atau lembar pendamping.</p>
+<h4>Contoh &amp; latihan</h4><p>Catat suhu ruang 22 °C saat mengukur panjang benda; buat tiga entri waktu dan suhu untuk tiga sesi pengukuran.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak membahas rancangan eksperimen untuk mengendalikan semua faktor; hal itu dapat dirujuk pada buku metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Metadata membantu menguji apakah perbandingan mendukung kesimpulan, bukan sekadar kebetulan kondisi (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menganggap kondisi lingkungan tetap tanpa mencatatnya dapat menyembunyikan faktor yang menjelaskan perubahan hasil.</p>
+</details>
+<details><summary><h3>D. Memisahkan data mentah terukur dari nilai hasil hitung olahan</h3></summary>
+<p><strong>Brief:</strong> Pemisahan nilai yang dibaca langsung dari alat dan nilai hasil perhitungan menjaga jejak kerja, sehingga pengolahan dapat diperiksa atau diulang.</p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan data mentah dan hasil olahan pada bagian berbeda serta menunjukkan asal setiap nilai olahan.</p>
+<h4>Poin bahasan</h4><ul><li>Simpan bacaan asli tanpa menimpanya dengan hasil koreksi atau pembulatan.</li><li>Labeli nilai turunan, misalnya rata-rata atau kecepatan, sebagai hasil hitung.</li><li>Catat rumus dan rujukan baris yang digunakan untuk memperoleh nilai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Nilai olahan diperoleh dari operasi atas data mentah; misalnya rata-rata \( \bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i \).</p>
+<h4>Rumus &amp; prosedur</h4><p>Salin bacaan asli ke tabel mentah, hitung nilai pada tabel terpisah, lalu cocokkan rumus dan setiap masukan dengan baris sumber.</p>
+<h4>Contoh &amp; latihan</h4><p>Catat waktu tiga ayunan sebagai mentah, hitung rata-ratanya terpisah; dari empat bacaan panjang, tandai mana nilai asli dan mana rata-rata.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menentukan model statistik terbaik; pemilihan model dibahas dalam buku statistika dasar.</p>
+<h4>Keterkaitan</h4><p>Jejak data yang jelas mendukung evaluasi premis dan kesimpulan dalam argumen (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengganti bacaan asli dengan nilai rata-rata menghilangkan informasi variasi dan menghambat pemeriksaan.</p>
+</details>
+<details><summary><h3>E. Daftar periksa kelengkapan tabel sebelum masuk tahap analisis pola</h3></summary>
+<p><strong>Brief:</strong> Pemeriksaan akhir membantu menemukan kekosongan, ketidakseragaman, atau kesalahan pencatatan sebelum pola ditafsirkan sebagai bukti.</p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa tabel dengan daftar sedikitnya enam butir dan menandai setiap kekurangan sebelum analisis.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa judul, nama variabel, satuan, dan identitas setiap baris.</li><li>Pastikan nilai, waktu, serta metadata relevan tidak kosong tanpa penjelasan.</li><li>Periksa format desimal, ketelitian, dan pemisahan data mentah serta olahan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Daftar periksa ialah rangkaian kriteria eksplisit; status tiap butir dapat dinotasikan ✓ untuk lengkap dan ✗ untuk perlu diperbaiki.</p>
+<h4>Rumus &amp; prosedur</h4><p>Telusuri setiap kolom dan baris, cocokkan nilai dengan catatan sumber, tandai butir gagal, lalu koreksi dengan jejak perubahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Tabel waktu tanpa satuan gagal pada pemeriksaan; audit tabel berisi sepuluh baris dan laporkan jumlah butir yang belum lengkap.</p>
+<h4>Batas Cakupan</h4><p>Daftar ini memeriksa kelengkapan, bukan membuktikan bahwa data bebas bias; evaluasi desain memerlukan rujukan metodologi lain.</p>
+<h4>Keterkaitan</h4><p>Tabel yang lolos pemeriksaan menjadi dasar analisis pola dan penilaian kesimpulan secara hati-hati (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Memulai analisis meski satuan atau baris hilang berisiko menghasilkan pola semu dan argumen yang lemah.</p>
+</details>
+</details>
+<details><summary><h2>Bab 6: Membaca pola dan anomali data</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas deskripsi pola dan pencilan, bukan penetapan sebab-akibat atau pengujian statistik formal; landasan logika: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Mengenali tren naik, turun, konstan, dan pola berulang pada tabel</h3></summary>
+<p><strong>Brief:</strong> Pembaca berlatih mengenali perubahan nilai secara sistematis sebelum mengajukan penjelasan. Amati urutan data sesuai variabel bebas, pastikan satuan dan jarak antarpengamatan, lalu bandingkan nilai berturutan. Tren naik berarti nilai cenderung bertambah; tren turun berarti cenderung berkurang; pola konstan menunjukkan nilai tetap atau hampir tetap. Pola berulang terjadi ketika urutan perubahan muncul kembali pada selang tertentu. Perbedaan kecil akibat pembulatan tidak otomatis menghapus pola, tetapi perlu dicatat. Tabel yang tidak teratur dapat memuat lebih dari satu pola atau tidak menunjukkan pola yang jelas. Hindari menyimpulkan sebab hanya dari bentuk urutan.</p>
+<h4>Tujuan</h4><p>Mengklasifikasikan empat bentuk pola pada tabel dan menyebutkan bukti berupa sedikitnya dua perbandingan nilai.</p>
+<h4>Poin bahasan</h4><ul><li>Urutkan pengamatan berdasarkan waktu atau variabel bebas.</li><li>Bandingkan nilai berturutan dengan satuan yang sama.</li><li>Bedakan pengulangan pola dari kemiripan yang kebetulan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk data berurutan \(y_1,\ldots,y_n\), perubahan berturutan ditulis \(\Delta y_i=y_{i+1}-y_i\); tanda perubahan membantu mendeskripsikan tren.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa urutan dan satuan, hitung atau bandingkan \(\Delta y_i\), lalu nyatakan tren, kestabilan, pengulangan, atau ketidakjelasan beserta bukti tabelnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Suhu 20, 23, 26°C pada menit 0, 1, 2 menunjukkan tren naik. Latihan: klasifikasikan 5, 7, 5, 7, 5 dan tunjukkan dua pengulangan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya mengajarkan deskripsi visual dan aritmetis sederhana, bukan pemodelan deret waktu atau inferensi statistik yang dibahas dalam buku statistik.</p>
+<h4>Keterkaitan</h4><p>Gunakan keterampilan membaca tabel sebelum menilai argumen tentang data (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menyebut data naik hanya karena nilai terakhir lebih besar, tanpa memeriksa perubahan di antaranya.</p>
+</details>
+<details><summary><h3>B. Mengidentifikasi data pencilan (outlier) tanpa menghapusnya sembarangan</h3></summary>
+<p><strong>Brief:</strong> Pencilan ialah pengamatan yang tampak jauh dari sebagian besar nilai dalam konteks data. Kejanggalan bukan bukti bahwa data salah: nilai itu dapat berasal dari variasi nyata, kesalahan pencatatan, alat ukur, atau kondisi percobaan yang berbeda. Tandai pencilan dan periksa catatan asli, satuan, prosedur, serta kemungkinan salah ketik. Laporkan hasil dengan dan tanpa nilai tersebut hanya jika analisis itu relevan, jelaskan alasannya, dan pertahankan data mentah. Jangan menghapus pengamatan semata-mata karena mengganggu pola yang diharapkan. Kesimpulan perlu menyatakan apakah pencilan mengubah deskripsi umum, bukan menyembunyikannya.</p>
+<h4>Tujuan</h4><p>Mengidentifikasi satu nilai yang berpotensi pencilan dan menyusun dua pemeriksaan sebelum memutuskan cara melaporkannya.</p>
+<h4>Poin bahasan</h4><ul><li>Bandingkan nilai dengan sebaran dan konteks pengukuran.</li><li>Periksa sumber data, satuan, alat, dan catatan percobaan.</li><li>Pisahkan penandaan pencilan dari keputusan mengeluarkan data.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pencilan adalah nilai yang relatif terpencil terhadap kumpulan pengamatan; batasnya bergantung pada konteks dan metode, bukan satu aturan universal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai nilai mencurigakan, verifikasi catatan dan prosedur, dokumentasikan keputusan, lalu bandingkan ringkasan dengan dan tanpa nilai itu bila diperlukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pengukuran 21, 22, 22, 23, 39°C menandai 39°C untuk pemeriksaan, bukan penghapusan otomatis. Latihan: tulis dua pemeriksaan dan satu cara pelaporan yang transparan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ambang numerik universal atau mengajarkan uji pencilan formal; pelajari metode tersebut dalam buku statistika.</p>
+<h4>Keterkaitan</h4><p>Memeriksa alasan sebelum menarik kesimpulan membantu mencegah kekeliruan penalaran (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menghapus nilai ekstrem tanpa memeriksa catatan atau menjelaskan keputusan kepada pembaca.</p>
+</details>
+<details><summary><h3>C. Contoh membaca tabel percobaan suhu dan waktu pemanasan</h3></summary>
+<p><strong>Brief:</strong> Tabel percobaan dapat menunjukkan hubungan deskriptif antara lama pemanasan dan suhu, tetapi tidak dengan sendirinya memastikan penyebab perubahan. Misalkan air dipanaskan dengan kondisi yang sama dan suhu dicatat tiap menit: 0 menit = 20°C, 1 = 28°C, 2 = 37°C, 3 = 45°C, 4 = 52°C. Suhu meningkat pada setiap pencatatan, sedangkan pertambahannya tidak persis sama. Sebutkan urutan, satuan, dan pola yang terlihat. Jika ada nilai yang menyimpang, tandai untuk verifikasi. Jangan menyatakan laju pemanasan konstan hanya berdasarkan kenaikan yang tampak mirip; hitung selisih dan pertimbangkan ketelitian alat.</p>
+<h4>Tujuan</h4><p>Mendeskripsikan arah perubahan suhu dan menghitung empat selisih berturutan dengan satuan yang benar.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan waktu menjadi urutan pengamatan dan suhu dicatat dalam °C.</li><li>Bandingkan perubahan antarinterval, bukan hanya nilai awal dan akhir.</li><li>Bedakan kecenderungan data dari klaim tentang mekanisme pemanasan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Selisih suhu tiap menit ditulis \(\Delta T_i=T_{i+1}-T_i\), dengan \(T_i\) sebagai suhu pada pengamatan ke-\(i\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun pasangan waktu-suhu, hitung selisih 8, 9, 8, dan 7°C, lalu nyatakan kenaikan serta variasi selisihnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Data tersebut menunjukkan tren suhu naik, tetapi kenaikannya tidak sama persis. Latihan: untuk 20, 27, 35°C pada menit 0, 1, 2, hitung selisih dan tulis satu kalimat deskripsi.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini tidak menguji pengaruh daya pemanas, volume air, atau kehilangan kalor; rancangan eksperimen dibahas dalam buku metodologi sains.</p>
+<h4>Keterkaitan</h4><p>Memisahkan pengamatan dari tafsiran mendukung evaluasi argumen berbasis bukti (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap kenaikan suhu membuktikan laju konstan tanpa membandingkan selisih pada setiap interval.</p>
+</details>
+<details><summary><h3>D. Menjaga objektivitas: mencatat pola yang bertentangan dengan dugaan</h3></summary>
+<p><strong>Brief:</strong> Dugaan awal dapat membantu merancang pengamatan, tetapi tidak boleh menentukan apa yang dicatat. Catat seluruh hasil sesuai prosedur, termasuk nilai yang tidak mendukung perkiraan. Pisahkan bagian “hasil pengamatan” dari “tafsiran”, gunakan istilah netral, dan nyatakan kondisi pengukuran. Jika data bertentangan dengan dugaan, periksa kesalahan prosedur secara terbuka tanpa mencari alasan untuk menyingkirkan hasil yang tidak cocok. Dugaan dapat direvisi bila bukti menuntutnya. Sebutkan keterbatasan dan ketidakpastian yang relevan, serta jangan mengklaim pola berlaku di luar kondisi yang diuji. Objektivitas berarti mengikuti bukti dan prosedur secara konsisten, bukan menghilangkan penilaian manusia.</p>
+<h4>Tujuan</h4><p>Mengubah satu catatan yang bias menjadi deskripsi netral yang mencakup hasil yang bertentangan dengan dugaan.</p>
+<h4>Poin bahasan</h4><ul><li>Rekam hasil lengkap sebelum menafsirkan pola.</li><li>Gunakan bahasa terukur dan pisahkan observasi dari dugaan.</li><li>Laporkan ketidakcocokan serta pemeriksaan prosedur secara transparan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Objektivitas dalam pencatatan berarti menerapkan kriteria pengamatan yang sama pada semua hasil, termasuk hasil yang tidak sesuai harapan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat data mentah, tandai dugaan awal, bandingkan tiap hasil dengan dugaan, verifikasi prosedur, lalu laporkan kecocokan dan pertentangannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika dugaan menyatakan suhu selalu naik tetapi satu bacaan turun, catat penurunan itu dan periksa alat. Latihan: tulis ulang “percobaan gagal” menjadi laporan netral satu kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas disiplin pencatatan, bukan bias publikasi atau etika penelitian secara menyeluruh; keduanya memerlukan pembahasan khusus.</p>
+<h4>Keterkaitan</h4><p>Menilai dukungan dan keberatan secara adil memperkuat penalaran informal (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyebut hasil yang bertentangan sebagai “kesalahan” sebelum memeriksa data dan prosedur.</p>
+</details>
+<details><summary><h3>E. Merumuskan ringkasan deskriptif pola data dalam dua kalimat tepat</h3></summary>
+<p><strong>Brief:</strong> Ringkasan dua kalimat harus memuat pola yang didukung data dan batas tafsirnya. Kalimat pertama menyatakan variabel, rentang atau urutan pengamatan, arah perubahan, serta bukti yang relevan. Kalimat kedua mencatat variasi, pencilan, ketidakpastian, atau batas kesimpulan yang penting. Gunakan angka dan satuan secukupnya; hindari kata mutlak seperti “selalu” jika data terbatas. Jangan memasukkan klaim sebab-akibat yang tidak diuji. Pastikan kedua kalimat merujuk pada tabel yang sama, tidak saling bertentangan, dan dapat diperiksa pembaca. “Tepat dua kalimat” berarti tidak memecahnya menjadi fragmen atau menambah kalimat ketiga.</p>
+<h4>Tujuan</h4><p>Menulis ringkasan berisi tepat dua kalimat yang mencantumkan satu pola terukur dan satu batas atau anomali data.</p>
+<h4>Poin bahasan</h4><ul><li>Kalimat pertama menyatakan tren dengan variabel dan bukti.</li><li>Kalimat kedua mencatat variasi atau batas interpretasi.</li><li>Periksa jumlah kalimat, satuan, dan kesesuaian dengan tabel.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ringkasan deskriptif adalah pernyataan singkat tentang pola teramati, bukan penjelasan sebab atau generalisasi melampaui data.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis tren dan rentang pada kalimat pertama, tulis variasi atau batas pada kalimat kedua, lalu cocokkan setiap klaim dengan angka tabel.</p>
+<h4>Contoh &amp; latihan</h4><p>“Suhu naik dari 20°C menjadi 52°C selama empat menit pengamatan. Kenaikan per menit bervariasi antara 7°C dan 9°C, sehingga data ini tidak menunjukkan pertambahan yang persis tetap.” Latihan: rangkum data 10, 12, 15°C dalam tepat dua kalimat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini melatih ringkasan deskriptif dua kalimat, bukan abstrak laporan lengkap atau kesimpulan inferensial.</p>
+<h4>Keterkaitan</h4><p>Ringkasan yang membedakan bukti dari simpulan membantu menilai kekuatan argumen (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menambahkan klaim sebab-akibat atau kalimat ketiga yang tidak didukung tujuan ringkasan.</p>
+</details>
+</details>
+<details><summary><h2>Bab 7: Menguji hipotesis terhadap data</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pencocokan prediksi dengan pengamatan secara logis, bukan perhitungan uji signifikansi formal; landasan penalaran dapat ditinjau pada <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Membandingkan prediksi operasional dengan hasil pengukuran nyata</h3></summary>
+<p><strong>Brief:</strong> Hipotesis menjadi dapat diuji ketika diterjemahkan menjadi prediksi yang menyebutkan apa yang diukur, dalam kondisi apa, dan hasil apa yang diharapkan. Perbandingan yang baik memakai ukuran serta prosedur yang ditentukan sebelum melihat data, sehingga penilai tidak mengubah patokan agar cocok dengan hasil. Data yang diperoleh lalu diperiksa terhadap rentang atau pola prediksi; kecocokan mendukung hipotesis secara terbatas, tetapi tidak membuktikannya secara mutlak. Perlu pula mencatat kondisi pengukuran, satuan, dan kemungkinan sumber galat agar perbedaan tidak ditafsirkan lepas dari konteks.</p>
+<h4>Tujuan</h4><p>Siswa dapat menyusun satu prediksi terukur dan membandingkannya dengan satu hasil pengamatan menggunakan kriteria yang dinyatakan sebelumnya.</p>
+<h4>Poin bahasan</h4><ul><li>Prediksi operasional menetapkan variabel, kondisi, dan hasil yang diharapkan.</li><li>Pengukuran nyata harus memakai satuan serta prosedur yang relevan.</li><li>Kecocokan data memberi dukungan, bukan kepastian logis atas hipotesis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prediksi operasional ialah konsekuensi teramati dari hipotesis dalam kondisi tertentu, misalnya \(H \rightarrow P\), dengan \(P\) menyatakan hasil yang diharapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan \(P\) dan kriterianya, ukur besaran yang sama, lalu catat apakah hasil berada dalam rentang prediksi tanpa mengubah kriteria setelah pengamatan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika dugaan menyatakan tanaman mendapat lebih banyak cahaya tumbuh lebih tinggi, ukur tinggi dua kelompok setelah 14 hari; latihan: tulis variabel, satuan, dan kriteria hasil untuk menguji dugaan tersebut.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas keselarasan prediksi dan pengamatan, bukan rancangan eksperimen lengkap atau perhitungan statistik.</p>
+<h4>Keterkaitan</h4><p>Pemahaman implikasi dan argumen menjadi prasyarat untuk menilai dukungan data (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap hasil yang cocok dengan prediksi sebagai bukti bahwa hipotesis pasti benar.</p>
+</details>
+<details><summary><h3>B. Contoh dua skenario hasil: sesuai dugaan vs menyimpang dari dugaan</h3></summary>
+<p><strong>Brief:</strong> Dua skenario membantu memperjelas bahwa hasil pengujian dapat sejalan atau tidak sejalan dengan dugaan, sementara makna keduanya bergantung pada prediksi yang telah ditetapkan. Pada skenario sesuai, hasil terukur memenuhi kriteria prediksi; ini memberi dukungan, tetapi hipotesis alternatif mungkin juga menjelaskan hasil itu. Pada skenario menyimpang, hasil berada di luar kriteria; penyimpangan menuntut pemeriksaan prosedur, kondisi, dan asumsi tambahan sebelum hipotesis ditolak. Membandingkan kedua skenario mencegah penalaran yang hanya memilih contoh yang menguntungkan dan mendorong pelaporan hasil apa adanya.</p>
+<h4>Tujuan</h4><p>Siswa dapat mengklasifikasikan dua hasil terhadap prediksi dan menyatakan kesimpulan terbatas untuk masing-masing.</p>
+<h4>Poin bahasan</h4><ul><li>Hasil sesuai memenuhi kriteria prediksi yang sudah ditentukan.</li><li>Hasil menyimpang menandai ketidakselarasan yang perlu ditelusuri.</li><li>Kedua hasil harus dilaporkan, bukan hanya hasil yang mendukung dugaan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keselarasan berarti data \(D\) memenuhi prediksi \(P\), sedangkan penyimpangan berarti \(D\) tidak memenuhi kriteria \(P\) dalam kondisi uji.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan prediksi dan kriteria, cocokkan tiap hasil dengan kriteria itu, lalu simpulkan “selaras” atau “menyimpang” beserta batas kesimpulannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Dugaan menyatakan larutan mendingin di bawah 10°C setelah es ditambahkan: bacaan 8°C selaras, sedangkan 14°C menyimpang; latihan: klasifikasikan 9°C dan 12°C jika rentang prediksi 7–10°C.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini menguji pembacaan hasil terhadap kriteria, bukan menentukan peluang suatu hasil atau sebab penyimpangan.</p>
+<h4>Keterkaitan</h4><p>Penilaian yang adil menuntut argumen relevan dan menghindari pemilihan bukti sepihak (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyebut setiap hasil yang tidak persis sama dengan angka dugaan sebagai kegagalan hipotesis.</p>
+</details>
+<details><summary><h3>C. Membedakan penyimpangan acak kecil dari kegagalan hipotesis utama</h3></summary>
+<p><strong>Brief:</strong> Pengukuran nyata dapat berbeda sedikit dari nilai prediksi karena keterbatasan alat, variasi alami, atau cara pencatatan. Selisih kecil yang berubah-ubah tidak otomatis menggugurkan hipotesis, terutama bila masih berada dalam toleransi yang ditetapkan sebelum pengujian. Sebaliknya, penyimpangan besar, berulang, atau berpola dapat menunjukkan bahwa prediksi tidak terpenuhi dan hipotesis utama perlu ditinjau. Pembedaan ini dilakukan dengan memeriksa mutu pengukuran dan pola data, bukan dengan mengabaikan hasil yang tidak disukai. Toleransi harus memiliki alasan dan tidak boleh dipilih sesudah melihat data hanya untuk menyelamatkan dugaan.</p>
+<h4>Tujuan</h4><p>Siswa dapat membedakan satu selisih kecil yang masih dalam toleransi dari penyimpangan berpola yang berulang.</p>
+<h4>Poin bahasan</h4><ul><li>Variasi pengukuran dapat muncul tanpa perubahan pada objek yang diteliti.</li><li>Toleransi perlu ditentukan berdasarkan alat dan prosedur sebelum pengujian.</li><li>Penyimpangan besar atau berulang menuntut evaluasi hipotesis maupun metode.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Selisih pengukuran dapat ditulis \(\Delta = |x_{\text{ukur}}-x_{\text{prediksi}}|\); toleransi \(\tau\) ialah batas selisih yang ditetapkan sebelumnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan \(\Delta\) dengan \(\tau\), periksa catatan alat, lalu ulangi pengukuran bila perlu dan nilai apakah penyimpangan muncul dengan pola yang konsisten.</p>
+<h4>Contoh &amp; latihan</h4><p>Prediksi panjang benda 20 cm dengan toleransi 0,2 cm: bacaan 20,1 cm masih dalam batas; latihan: klasifikasikan bacaan 20,4 cm dan jelaskan satu pemeriksaan yang perlu dilakukan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengenalkan pertimbangan toleransi secara konseptual dan tidak mengajarkan estimasi galat atau analisis statistik.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan ini melengkapi evaluasi argumen dan mencegah kesimpulan tergesa-gesa dari satu bukti (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan semua data yang menyimpang dengan menyebutnya acak tanpa dasar pengukuran yang jelas.</p>
+</details>
+<details><summary><h3>D. Prinsip replikasi independen untuk memperkuat hasil pengujian</h3></summary>
+<p><strong>Brief:</strong> Replikasi berarti mengulangi pengujian untuk melihat apakah pola hasil yang mendukung atau menantang hipotesis muncul kembali. Replikasi yang independen menggunakan pengambilan data atau pelaksanaan uji yang tidak sekadar menyalin hasil sebelumnya, dengan pencatatan prosedur yang memungkinkan pemeriksaan. Keselarasan beberapa pengujian independen memperkuat alasan untuk menerima sementara suatu temuan, sebab hasil tidak bergantung hanya pada satu pengamatan. Namun, pengulangan tidak menjamin kebenaran jika semua uji berbagi kelemahan yang sama, misalnya alat keliru atau prosedur bias. Karena itu, kesamaan hasil dan mutu pelaksanaan harus dipertimbangkan bersama.</p>
+<h4>Tujuan</h4><p>Siswa dapat menjelaskan mengapa dua pengujian independen yang sejalan memberi dukungan lebih kuat daripada satu pengujian saja.</p>
+<h4>Poin bahasan</h4><ul><li>Replikasi menguji apakah pola hasil dapat muncul kembali.</li><li>Independensi mengurangi ketergantungan pada satu rangkaian pengamatan.</li><li>Kelemahan metode yang sama dapat memengaruhi semua replikasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Replikasi independen ialah pengulangan uji dengan pengumpulan bukti tersendiri, bukan penggandaan atau penghitungan ulang data yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat prediksi dan prosedur, lakukan uji baru secara terpisah, bandingkan pola hasil, lalu periksa apakah ada kelemahan bersama pada kedua uji.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua kelompok mengukur waktu larut tablet dengan prosedur sama dan mendapat pola serupa; latihan: sebutkan satu kondisi yang perlu dibuat independen dan satu kelemahan bersama yang perlu diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas alasan logis replikasi, bukan ukuran sampel atau metode statistik untuk menggabungkan hasil.</p>
+<h4>Keterkaitan</h4><p>Replikasi memperkuat evaluasi argumen berbasis bukti, tetapi tidak menggantikan pemeriksaan asumsi (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menganggap pengukuran berulang atas satu sampel yang sama selalu setara dengan replikasi independen.</p>
+</details>
+<details><summary><h3>E. Latihan menilai keselarasan tiga pasangan hipotesis dan tabel data</h3></summary>
+<p><strong>Brief:</strong> Latihan ini meminta pembaca menguji keselarasan tiga pasangan hipotesis dan tabel data dengan memakai kriteria yang dinyatakan secara eksplisit. Untuk setiap pasangan, tentukan prediksi teramati, cocokkan kolom data yang relevan, dan catat apakah hasil selaras, menyimpang, atau belum cukup untuk dinilai. Hindari menambahkan informasi yang tidak tercantum di tabel. Kesimpulan harus terbatas pada pasangan yang diperiksa: data dapat mendukung suatu prediksi, tetapi tidak serta-merta membuktikan hipotesis atau menyingkirkan penjelasan lain. Jika tabel tidak menyebut satuan, kondisi, atau toleransi yang dibutuhkan, tandai kekurangan itu sebagai batas penilaian.</p>
+<h4>Tujuan</h4><p>Siswa dapat menilai tiga pasangan hipotesis-data dan memberi satu alasan terukur untuk tiap klasifikasi.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan hanya kolom dan kriteria yang relevan bagi prediksi.</li><li>Nyatakan dasar klasifikasi: selaras, menyimpang, atau informasi kurang.</li><li>Batasi kesimpulan pada data yang benar-benar tersedia.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan hipotesis-data dinilai selaras bila nilai teramati memenuhi kriteria prediksi yang dinyatakan, dan tidak dapat dinilai bila kriteria penting tidak tersedia.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca tiap hipotesis, tandai prediksinya, periksa baris data terkait, lalu tulis klasifikasi dan alasan singkat tanpa mengubah kriteria.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: prediksi suhu 18–20°C dan data 19°C berarti selaras; latihan: H1 memprediksi 5–7, data 6; H2 memprediksi lebih dari 10, data 9; H3 memprediksi naik, tetapi tabel hanya memberi satu bacaan—klasifikasikan ketiganya.</p>
+<h4>Batas Cakupan</h4><p>Latihan menilai kecocokan secara kualitatif dan tidak meminta penentuan sebab, peluang, atau kekuatan statistik.</p>
+<h4>Keterkaitan</h4><p>Latihan menerapkan penilaian premis dan kesimpulan yang dibahas dalam logika informal (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyatakan H3 gagal padahal tabel tidak menyediakan pengukuran pembanding untuk menilai perubahan.</p>
+</details>
+<details><summary><h3>F. Pemetaan batas: uji signifikansi formal berada di cabang Statistika</h3></summary>
+<p><strong>Brief:</strong> Bab ini memakai penalaran kualitatif untuk menilai apakah data sejalan dengan prediksi, sedangkan uji signifikansi formal memerlukan konsep dan metode Statistika. Analisis formal dapat melibatkan hipotesis statistik, asumsi model, ukuran sampel, variasi, serta aturan keputusan yang tidak dibahas di sini. Karena itu, istilah “hasil selaras” dalam bab ini tidak sama dengan “signifikan secara statistik”, dan ketidakselarasan sederhana bukan nilai p. Pembaca perlu mengenali batas tersebut agar tidak menarik kesimpulan kuantitatif dari tabel kecil atau contoh ilustratif. Jika pertanyaan menuntut pengukuran signifikansi, rujuk materi Statistika yang sesuai.</p>
+<h4>Tujuan</h4><p>Siswa dapat membedakan penilaian logis atas keselarasan data dari keputusan uji signifikansi formal.</p>
+<h4>Poin bahasan</h4><ul><li>Keselarasan kualitatif membandingkan hasil dengan prediksi operasional.</li><li>Signifikansi formal memerlukan metode statistika dan asumsi yang jelas.</li><li>Kesimpulan logis dalam bab ini tidak menyatakan nilai p atau kepastian.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Uji signifikansi formal ialah prosedur statistika untuk menilai data terhadap hipotesis statistik dengan aturan dan asumsi tertentu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi apakah soal meminta kecocokan deskriptif atau keputusan inferensial; untuk yang kedua, hentikan penilaian kualitatif dan gunakan prosedur Statistika yang relevan.</p>
+<h4>Contoh &amp; latihan</h4><p>Data 8°C yang sesuai rentang prediksi menunjukkan keselarasan deskriptif, bukan signifikansi; latihan: tandai apakah pertanyaan “berapa nilai p?” dapat dijawab dari satu bacaan suhu tanpa model atau data tambahan.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak mengajarkan hipotesis nol, nilai p, interval kepercayaan, atau penghitungan uji statistik.</p>
+<h4>Keterkaitan</h4><p>Pembedaan kesimpulan dan dukungan argumen menjadi landasan, sedangkan pengujian inferensial dilanjutkan dalam cabang Statistika (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menyamakan hasil yang tampak cocok dengan prediksi dengan hasil yang signifikan secara statistik.</p>
+</details>
+</details>
+<details><summary><h2>Bab 8: Kesimpulan yang mendukung dan menolak hipotesis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penarikan kesimpulan dari hasil uji, bukan pembuktian mutlak atau penilaian seluruh mutu rancangan penelitian. Rujukan utama: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Mengapa data hanya 'mendukung' hipotesis, bukan membuktikan mutlak</h3></summary>
+<p><strong>Brief:</strong> Data yang selaras dengan hipotesis menambah alasan untuk menerimanya sementara, tetapi tidak menjamin hipotesis itu benar dalam semua keadaan. Kesimpulan ilmiah bergantung pada mutu pengukuran, rancangan uji, dan kemungkinan penjelasan lain. Karena itu, bedakan kecocokan hasil dengan pembuktian deduktif: satu hasil yang sesuai belum menyingkirkan semua hipotesis pesaing. Nyatakan kekuatan bukti secara proporsional, tanpa mengubah “konsisten dengan” menjadi “terbukti”. Pembaca perlu mengetahui pengamatan yang mendasari klaim serta batas penafsirannya.</p>
+<h4>Tujuan</h4><p>Siswa dapat membedakan dukungan empiris dari pembuktian mutlak melalui dua contoh.</p>
+<h4>Poin bahasan</h4><ul><li>Pengamatan terbatas tidak mencakup semua kasus.</li><li>Hipotesis pesaing dapat memprediksi hasil serupa.</li><li>Mutu data memengaruhi tingkat dukungan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Data \(E\) mendukung hipotesis \(H\) bila \(E\) memberi alasan bagi \(H\), tanpa menjamin \(H\) benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil teramati dengan prediksi \(H\), lalu periksa apakah penjelasan alternatif juga cocok.</p>
+<h4>Contoh &amp; latihan</h4><p>Sepuluh biji berkecambah setelah disiram mendukung, tetapi tidak membuktikan, bahwa air membantu perkecambahan; tulis dua alasan mengapa kesimpulan tetap terbatas.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengukur probabilitas statistik; bahasan itu dirujuk ke buku statistika.</p>
+<h4>Keterkaitan</h4><p>Berangkat dari pembedaan premis dan kesimpulan, lalu menyiapkan pembahasan falsifikasi (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap satu atau beberapa hasil yang cocok sebagai bukti bahwa hipotesis pasti benar.</p>
+</details>
+<details><summary><h3>B. Kekuatan logis penolakan (falsifikasi) ketika prediksi utama gagal</h3></summary>
+<p><strong>Brief:</strong> Jika hipotesis menghasilkan prediksi yang jelas dan hasil uji bertentangan dengannya, hipotesis menghadapi alasan kuat untuk ditolak atau diperbaiki. Bentuk penalarannya dapat dijelaskan dengan modus tollens: jika \(H\), maka \(P\); bukan \(P\); maka bukan \(H\). Namun, dalam percobaan nyata, prediksi biasanya bergantung pula pada asumsi tambahan, alat, dan kondisi pelaksanaan. Kegagalan prediksi karena itu tidak otomatis menunjukkan bahwa hipotesis inti salah; periksa dahulu apakah uji berjalan semestinya. Penolakan yang bertanggung jawab menyebutkan prediksi, hasil, dan asumsi yang diperiksa, bukan sekadar menyatakan “teori terbantahkan”.</p>
+<h4>Tujuan</h4><p>Siswa dapat menerapkan modus tollens pada satu prediksi uji dan menyebutkan satu asumsi tambahan.</p>
+<h4>Poin bahasan</h4><ul><li>Prediksi harus cukup jelas untuk diuji.</li><li>Hasil yang berlawanan melemahkan hipotesis.</li><li>Asumsi tentang alat dan prosedur perlu diperiksa.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Modus tollens: \(H \rightarrow P,\ \neg P,\ \therefore \neg H\), jika premis dan implikasinya berlaku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan \(H \rightarrow P\), cocokkan hasil dengan \(P\), lalu periksa kondisi uji sebelum menyimpulkan \(\neg H\).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika lampu berfungsi, lampu menyala saat sakelar ditekan; lampu tetap mati, tetapi kabel putus mungkin menjelaskan hasil; tuliskan satu pemeriksaan yang diperlukan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan bahwa setiap hasil negatif langsung memalsukan teori; bahasan filsafat ilmu dirujuk ke buku tersendiri.</p>
+<h4>Keterkaitan</h4><p>Menerapkan bentuk argumen deduktif dan menjadi dasar untuk meninjau kasus revisi hipotesis (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menyatakan hipotesis inti pasti salah tanpa menguji asumsi tentang alat, sampel, atau prosedur.</p>
+</details>
+<details><summary><h3>C. Contoh kasus revisi hipotesis setelah hasil uji menyimpang</h3></summary>
+<p><strong>Brief:</strong> Hasil yang menyimpang dapat mendorong revisi, tetapi revisi sebaiknya menanggapi bukti dan menghasilkan prediksi baru yang dapat diuji. Misalnya, seorang siswa menduga semua tanaman di tempat terang tumbuh lebih cepat. Ia mengukur dua kelompok tanaman, tetapi kelompok terang justru tumbuh lebih lambat. Sebelum mengganti hipotesis, ia memeriksa apakah volume air, jenis tanaman, dan lama pengamatan setara. Ia menemukan lampu pemanas membuat tanah kelompok terang lebih kering. Hipotesis kemudian dipersempit: pada jenis tanaman dan penyiraman yang sama, cahaya cukup mungkin mendukung pertumbuhan. Uji ulang dengan penyiraman terkontrol dapat menilai revisi tersebut. Perubahan yang hanya dibuat agar cocok dengan hasil lama, tanpa prediksi baru, belum menjadi penjelasan kuat.</p>
+<h4>Tujuan</h4><p>Siswa dapat menyusun revisi hipotesis yang menghasilkan satu prediksi baru dan dapat diuji.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa penyimpangan dan mutu prosedur terlebih dahulu.</li><li>Ubah klaim secara terbatas dan beralasan.</li><li>Uji revisi dengan data baru atau kontrol yang sesuai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Revisi hipotesis ialah perubahan klaim \(H\) menjadi \(H'\) berdasarkan bukti, disertai prediksi yang dapat diuji.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat prediksi gagal, periksa variabel pengganggu, rumuskan \(H'\), lalu tetapkan hasil yang akan mendukung atau melemahkannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kasus tanaman, kelembapan tanah mungkin menjadi pengganggu; tulis satu prediksi untuk uji ulang dengan penyiraman setara.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini tidak mengajarkan rancangan eksperimen lengkap; pembahasan variabel dan kontrol dirujuk ke buku metode penelitian.</p>
+<h4>Keterkaitan</h4><p>Mengembangkan evaluasi argumen dan mengantar pembatasan kesimpulan pada kondisi uji (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengubah hipotesis setelah melihat data tanpa menjelaskan alasan atau membuat prediksi baru.</p>
+</details>
+<details><summary><h3>D. Menyatakan batas berlakunya kesimpulan sesuai kondisi percobaan</h3></summary>
+<p><strong>Brief:</strong> Kesimpulan perlu menyebutkan populasi, kondisi, dan rentang pengamatan yang benar-benar dicakup oleh percobaan. Jika pengujian hanya melibatkan satu jenis bahan, suhu tertentu, atau waktu singkat, hasilnya tidak otomatis berlaku untuk bahan, suhu, dan waktu lain. Batas yang jelas bukan kelemahan; batas membantu pembaca menilai apakah hasil relevan bagi situasi berbeda. Nyatakan pula keterbatasan yang dapat memengaruhi hasil, seperti ukuran sampel atau ketelitian alat, tanpa membuat klaim yang melampaui data. Kesimpulan yang terukur memisahkan temuan langsung dari dugaan yang masih perlu diuji.</p>
+<h4>Tujuan</h4><p>Siswa dapat menulis kesimpulan yang mencantumkan sedikitnya dua kondisi uji yang membatasi penerapannya.</p>
+<h4>Poin bahasan</h4><ul><li>Batasi kesimpulan pada sampel yang diamati.</li><li>Sebutkan kondisi penting seperti suhu atau durasi.</li><li>Bedakan temuan langsung dari generalisasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Batas berlaku ialah kondisi \(C\) yang menentukan cakupan klaim, misalnya \(H\) hanya diuji pada sampel dan suhu tertentu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan sampel, kondisi, dan durasi uji, lalu masukkan faktor yang relevan ke dalam kalimat kesimpulan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika lima jenis roti disimpan pada suhu ruang selama tiga hari, tulis kesimpulan yang menyebutkan kedua batas itu dan satu hal yang belum diketahui.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi klaim hasil, bukan membahas teknik pengambilan sampel; rujuk buku metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Menggunakan penilaian bukti dan menyiapkan penulisan kesimpulan ilmiah (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menggeneralisasi hasil dari sampel kecil dan kondisi khusus kepada semua keadaan tanpa alasan.</p>
+</details>
+<details><summary><h3>E. Format penulisan kalimat kesimpulan ilmiah yang jujur dan terukur</h3></summary>
+<p><strong>Brief:</strong> Kalimat kesimpulan ilmiah yang baik menyebutkan hasil, hubungannya dengan hipotesis, serta batas bukti yang tersedia. Gunakan ungkapan seperti “hasil ini mendukung” atau “tidak mendukung prediksi” alih-alih “membuktikan mutlak”. Sertakan kondisi penting agar pembaca mengetahui cakupan klaim. Jika data tidak cukup atau hasil bercampur, nyatakan ketidakpastian secara langsung dan usulkan uji lanjutan yang relevan. Kesimpulan bukan pengulangan seluruh prosedur, melainkan jawaban ringkas terhadap pertanyaan uji. Pilihan kata harus sesuai dengan kekuatan bukti: jangan menyatakan sebab-akibat jika rancangan hanya menunjukkan keterkaitan.</p>
+<h4>Tujuan</h4><p>Siswa dapat menulis satu kalimat kesimpulan yang memuat hasil, status hipotesis, dan batas uji.</p>
+<h4>Poin bahasan</h4><ul><li>Sebutkan hasil utama secara konkret.</li><li>Gunakan kadar klaim yang sepadan dengan bukti.</li><li>Nyatakan batas atau kebutuhan uji lanjutan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kalimat kesimpulan ialah pernyataan ringkas yang menghubungkan hasil \(E\), hipotesis \(H\), dan kondisi \(C\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan pola “Dalam kondisi \(C\), hasil \(E\) mendukung/tidak mendukung \(H\), tetapi batas \(L\) masih berlaku.”</p>
+<h4>Contoh &amp; latihan</h4><p>“Pada 10 biji kacang yang diuji selama tujuh hari, penyiraman berkaitan dengan perkecambahan; tulis ulang dengan menyatakan apakah hasil mendukung hipotesis dan satu batasnya.”</p>
+<h4>Batas Cakupan</h4><p>Subbab ini berfokus pada kalimat kesimpulan, bukan format laporan lengkap; rujuk buku penulisan ilmiah.</p>
+<h4>Keterkaitan</h4><p>Menggabungkan evaluasi bukti dan batas uji menjadi pelaporan yang terukur (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menggunakan kata “membuktikan” atau menyatakan sebab-akibat ketika data hanya menunjukkan kecocokan atau keterkaitan.</p>
+</details>
+</details>
+<details><summary><h2>Bab 9: Kesalahan umum dalam pengujian ilmiah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan yang mengurangi keandalan pengujian, bukan teknik statistik secara mendalam; kerangka penalaran merujuk pada <a href="https://plato.stanford.edu/entries/fallacies/">Hansen (2020)</a>.</p>
+<details><summary><h3>A. Mengambil kesimpulan besar dari satu kali pengukuran tunggal</h3></summary>
+<p><strong>Brief:</strong> Satu pengukuran hanya memberi satu pengamatan dalam kondisi tertentu; hasil itu belum cukup untuk memastikan pola umum atau hubungan sebab-akibat.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyebutkan dua alasan mengapa satu pengukuran tidak cukup untuk mendukung kesimpulan umum.</p>
+<h4>Poin bahasan</h4><ul><li>Variasi alat, lingkungan, dan cara pencatatan dapat memengaruhi hasil.</li><li>Pengulangan membantu menilai kestabilan temuan.</li><li>Kesimpulan harus sebanding dengan jumlah dan mutu bukti.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pengukuran tunggal ialah satu nilai observasi \(x_1\), sedangkan rerata dari \(n\) pengulangan ditulis \(\bar{x}=\sum x_i/n\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat kondisi uji, ulangi pengukuran secara independen, hitung ringkasan, lalu bandingkan variasi sebelum merumuskan klaim.</p>
+<h4>Contoh &amp; latihan</h4><p>Satu pembacaan suhu menunjukkan 38°C, tetapi termometer mungkin keliru; latihan: rancang tiga pengukuran ulang dengan kondisi tercatat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kecukupan bukti, bukan perhitungan ukuran sampel; teori statistik dibahas dalam buku statistika dasar.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami observasi dan pengukuran; pembahasan berlanjut pada penilaian argumen (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap hasil yang tampak masuk akal sebagai bukti bahwa pengukuran tunggal pasti mewakili keadaan umum.</p>
+</details>
+<details><summary><h3>B. Mengabaikan variabel pengganggu ketika membandingkan dua perlakuan</h3></summary>
+<p><strong>Brief:</strong> Perbedaan hasil antara dua kelompok belum tentu disebabkan oleh perlakuan apabila faktor lain juga berbeda dan memengaruhi hasil.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi satu variabel pengganggu dan mengusulkan cara mengendalikannya dalam perbandingan dua perlakuan.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel pengganggu berkaitan dengan perlakuan sekaligus hasil.</li><li>Perbedaan awal kelompok dapat mengacaukan tafsiran sebab-akibat.</li><li>Pengacakan, pencocokan, atau pengendalian kondisi dapat mengurangi masalah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel \(Z\) menjadi pengganggu bila berkaitan dengan perlakuan \(X\) dan hasil \(Y\), sehingga hubungan \(X\)–\(Y\) sulit ditafsirkan secara langsung.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar faktor yang mungkin memengaruhi hasil, samakan atau ukur faktor tersebut, lalu bandingkan perlakuan dengan prosedur yang konsisten.</p>
+<h4>Contoh &amp; latihan</h4><p>Tanaman yang diberi pupuk juga mendapat lebih banyak cahaya; latihan: tentukan cara menyamakan paparan cahaya pada dua kelompok.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini mengenalkan kendali rancangan secara konseptual; teknik estimasi kausal lanjutan berada di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah membedakan korelasi dan sebab-akibat; lanjutkan dengan evaluasi dukungan argumen (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan perlakuan sebagai penyebab hanya karena hasil kelompok berbeda tanpa memeriksa faktor lain.</p>
+</details>
+<details><summary><h3>C. Bias konfirmasi: memilih hanya data yang cocok dengan dugaan awal</h3></summary>
+<p><strong>Brief:</strong> Bias konfirmasi terjadi ketika seseorang lebih mencari, menerima, atau mengingat bukti yang mendukung dugaan awal daripada bukti yang menentangnya.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menunjukkan satu cara bias konfirmasi memengaruhi pengumpulan data dan satu langkah untuk menguranginya.</p>
+<h4>Poin bahasan</h4><ul><li>Dugaan awal dapat memengaruhi pemilihan pengamatan.</li><li>Data yang tidak sesuai tetap perlu dicatat dan diperiksa.</li><li>Kriteria analisis yang ditetapkan sebelumnya membatasi pemilihan selektif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Bias konfirmasi ialah kecenderungan menilai bukti \(E\) secara tidak seimbang karena dugaan \(H\) telah dipercaya sebelumnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan dugaan dan kriteria uji sebelum pengumpulan, simpan semua hasil, lalu nilai bukti pendukung dan penyangkal dengan aturan yang sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Peneliti hanya melaporkan percobaan yang mendukung suplemen; latihan: buat daftar tiga hasil yang wajib dicatat, termasuk hasil nol.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas bias dalam penalaran, bukan seluruh penyebab bias publikasi; pembahasan metodologi riset dapat memperluasnya.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah mengenali hipotesis dan bukti; lanjutkan dengan kajian kekeliruan penalaran (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap data yang bertentangan sebagai gangguan lalu menghapusnya tanpa alasan metodologis yang ditetapkan sebelumnya.</p>
+</details>
+<details><summary><h3>D. Menghentikan uji tepat ketika hasil terlihat sesuai harapan</h3></summary>
+<p><strong>Brief:</strong> Menghentikan pengujian segera setelah hasil tampak mendukung dugaan dapat membuat bukti yang terkumpul tidak sebanding dan meningkatkan risiko kesimpulan keliru.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menjelaskan mengapa aturan penghentian perlu ditetapkan sebelum melihat hasil akhir.</p>
+<h4>Poin bahasan</h4><ul><li>Pemeriksaan hasil berulang dapat mengubah peluang mendapatkan temuan yang tampak meyakinkan.</li><li>Penghentian selektif menimbulkan pelaporan yang tidak seimbang.</li><li>Aturan durasi atau jumlah pengamatan harus konsisten dan terdokumentasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Aturan penghentian ialah kriteria yang ditentukan sebelumnya untuk mengakhiri uji, misalnya setelah jumlah pengamatan tetap \(n\) tercapai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan jumlah pengamatan atau kriteria penghentian, catat setiap pemeriksaan, dan laporkan penyimpangan beserta alasannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji dihentikan setelah tiga hasil positif, meski rencana menetapkan sepuluh; latihan: tulis aturan penghentian yang dapat diaudit.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan prosedur statistik untuk pemantauan berurutan; konsultasikan rujukan statistik eksperimen untuk itu.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah memahami kriteria uji; lanjutkan dengan pembahasan kekuatan inferensi (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Mengubah jumlah pengamatan setelah melihat hasil, tetapi melaporkan uji seolah-olah rencana awal tetap diikuti.</p>
+</details>
+<details><summary><h3>E. Prosedur koreksi cepat untuk memperbaiki rancangan uji yang cacat</h3></summary>
+<p><strong>Brief:</strong> Rancangan yang memiliki kelemahan perlu diperiksa secara sistematis sebelum pengumpulan data atau sebelum hasilnya ditafsirkan sebagai bukti kuat.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menerapkan lima langkah pemeriksaan untuk menemukan dan memperbaiki satu cacat rancangan uji.</p>
+<h4>Poin bahasan</h4><ul><li>Perjelas pertanyaan, hipotesis, dan hasil yang diukur.</li><li>Periksa kelompok pembanding, variabel pengganggu, dan konsistensi prosedur.</li><li>Tetapkan pencatatan lengkap, aturan penghentian, serta batas kesimpulan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Koreksi rancangan ialah perubahan yang meningkatkan keterujian dan keterlacakan tanpa mengubah hasil secara selektif setelah data diketahui.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: rumuskan klaim, petakan variabel, pilih pembanding, tetapkan prosedur dan aturan berhenti, lalu dokumentasikan revisi.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji pupuk tanpa kelompok pembanding diperbaiki dengan kelompok kontrol dan paparan air seragam; latihan: tandai tiga cacat pada rancangan uji kelas.</p>
+<h4>Batas Cakupan</h4><p>Prosedur ini merupakan pemeriksaan awal, bukan pengganti telaah etik atau penilaian pakar pada penelitian berisiko tinggi.</p>
+<h4>Keterkaitan</h4><p>Langkah ini merangkum pengendalian bias dan evaluasi bukti; pembaca dapat meninjau kembali struktur argumen (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Memperbaiki rancangan setelah melihat hasil tanpa melaporkan perubahan, sehingga pembaca tidak dapat menilai dampaknya.</p>
+</details>
+</details>
+<details><summary><h2>Bab 10: Galat pengukuran dan ketelitian alat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas sumber galat, ketelitian alat, pengolahan pengukuran berulang, dan pelaporan hasil; tidak mencakup analisis statistik lanjutan. Rujukan kerangka penalaran: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Perbedaan galat sistematis (kalibrasi) dan galat acak pengukuran</h3></summary>
+<p><strong>Brief:</strong> Peserta membedakan penyimpangan yang konsisten dari variasi yang berubah-ubah, lalu menilai dampaknya terhadap kesimpulan ukur.</p>
+<h4>Tujuan</h4><p>Peserta dapat mengelompokkan sedikitnya empat contoh galat sebagai sistematis atau acak dengan alasan yang sesuai.</p>
+<h4>Poin bahasan</h4><ul><li>Galat sistematis menggeser hasil secara konsisten, misalnya titik nol alat keliru.</li><li>Galat acak menyebabkan hasil berulang berfluktuasi karena perubahan kecil saat mengukur.</li><li>Pengulangan membantu menilai sebaran, tetapi tidak otomatis menghilangkan bias kalibrasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Galat adalah selisih hasil ukur \(x\) dari nilai acuan \(x_0\), yaitu \(e=x-x_0\); bias menunjukkan kecenderungan selisih searah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa titik nol atau bandingkan dengan acuan, ulangi pengukuran, lalu tentukan apakah penyimpangan tetap searah atau berubah-ubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Timbangan yang selalu menunjukkan 2 g saat kosong memiliki indikasi galat sistematis; klasifikasikan empat pembacaan stopwatch yang berbeda-beda dan jelaskan alasannya.</p>
+<h4>Batas Cakupan</h4><p>Bab ini hanya mengenalkan sumber galat; koreksi kalibrasi terperinci dibahas dalam buku metrologi atau fisika eksperimen.</p>
+<h4>Keterkaitan</h4><p>Gagasan membedakan bukti dari simpulan mendukung evaluasi argumen ilmiah (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap hasil yang konsisten pasti benar, padahal bias tetap dapat menghasilkan pembacaan berulang yang rapat.</p>
+</details>
+<details><summary><h3>B. Membaca nilai skala terkecil dan batas ketelitian alat ukur dasar</h3></summary>
+<p><strong>Brief:</strong> Peserta membaca skala alat dasar dan menyatakan batas ketelitian tanpa menambahkan digit yang tidak didukung alat.</p>
+<h4>Tujuan</h4><p>Peserta dapat menentukan skala terkecil pada penggaris dan stopwatch analog serta menuliskan batas pembacaannya dengan satuan.</p>
+<h4>Poin bahasan</h4><ul><li>Skala terkecil ialah jarak nilai antara dua tanda berurutan pada skala.</li><li>Posisi mata tegak lurus skala mengurangi kesalahan paralaks.</li><li>Ketelitian alat berbeda dari ketepatan hasil terhadap nilai sebenarnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika skala terkecil bernilai \(d\), batas pembacaan sederhana sering ditaksir sekitar \(\pm d/2\) untuk skala analog, sesuai aturan alat dan konteks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi dua tanda bernomor, hitung interval kecil di antaranya, bagi selisih nilainya dengan jumlah interval, lalu catat satuan dan batas yang digunakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika 1 cm terbagi menjadi 10 interval, skala terkecil penggaris ialah 1 mm; tentukan skala terkecil alat yang memiliki 20 interval antara 0 dan 10 s.</p>
+<h4>Batas Cakupan</h4><p>Estimasi ini tidak menggantikan spesifikasi pabrik; pembahasan ketidakpastian kalibrasi berada di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Pembacaan yang jelas membuat premis numerik dapat diperiksa dalam argumen (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menuliskan digit perkiraan seolah-olah pasti, atau menyamakan skala terkecil dengan galat total.</p>
+</details>
+<details><summary><h3>C. Manfaat pengulangan pengukuran untuk menghitung rata-rata dan rentang</h3></summary>
+<p><strong>Brief:</strong> Pengukuran berulang membantu merangkum nilai pusat dan variasi, serta menunjukkan apakah hasil cukup stabil untuk dilaporkan.</p>
+<h4>Tujuan</h4><p>Peserta dapat menghitung rata-rata dan rentang dari sekurangnya lima hasil ukur dengan satuan yang konsisten.</p>
+<h4>Poin bahasan</h4><ul><li>Rata-rata merangkum pusat data, tetapi dapat dipengaruhi nilai ekstrem.</li><li>Rentang memperlihatkan jarak hasil terbesar dan terkecil.</li><li>Pengulangan mengungkap variasi acak, bukan otomatis memperbaiki alat yang bias.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk \(n\) hasil \(x_i\), rata-rata \(\bar{x}=\sum x_i/n\), sedangkan rentang \(R=x_{\max}-x_{\min}\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat semua hasil dengan satuan sama, jumlahkan dan bagi dengan banyak data untuk memperoleh \(\bar{x}\), lalu kurangi nilai minimum dari maksimum untuk memperoleh \(R\).</p>
+<h4>Contoh &amp; latihan</h4><p>Hasil panjang 10,1; 10,2; 10,0; 10,1; 10,1 cm memiliki rata-rata 10,1 cm dan rentang 0,2 cm; hitung keduanya untuk data waktu 4,8; 5,0; 4,9; 5,1; 4,7 s.</p>
+<h4>Batas Cakupan</h4><p>Rata-rata dan rentang merupakan ringkasan dasar, bukan analisis ketidakpastian statistik lengkap.</p>
+<h4>Keterkaitan</h4><p>Data ringkas menjadi bukti untuk menilai kuat-lemahnya simpulan (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menghapus hasil yang berbeda tanpa alasan terdokumentasi sehingga ringkasan data tampak lebih seragam.</p>
+</details>
+<details><summary><h3>D. Contoh perbandingan dua rangkaian ukur dengan sebaran berbeda</h3></summary>
+<p><strong>Brief:</strong> Peserta membandingkan dua rangkaian hasil yang memiliki pusat serupa, tetapi tingkat variasi berbeda.</p>
+<h4>Tujuan</h4><p>Peserta dapat menghitung rentang dua rangkaian dan menyimpulkan mana yang lebih rapat tanpa menyatakan bahwa rangkaian itu pasti lebih akurat.</p>
+<h4>Poin bahasan</h4><ul><li>Sebaran kecil menunjukkan hasil berulang lebih berdekatan.</li><li>Pusat data dan sebaran menjawab pertanyaan yang berbeda.</li><li>Ketepatan terhadap acuan memerlukan nilai pembanding yang tepercaya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sebaran sederhana dapat dibandingkan melalui rentang \(R=x_{\max}-x_{\min}\); rentang lebih kecil berarti data lebih rapat pada ukuran ini.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun tiap rangkaian, hitung nilai minimum, maksimum, dan rentangnya, lalu bandingkan pusat serta sebaran secara terpisah.</p>
+<h4>Contoh &amp; latihan</h4><p>Rangkaian A: 20,0; 20,1; 19,9 cm, sedangkan B: 19,5; 20,0; 20,5 cm; A memiliki rentang lebih kecil. Hitung rentang kedua rangkaian dan nyatakan informasi yang belum diketahui.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan dibatasi pada sampel kecil dan rentang; ukuran sebaran lanjutan dibahas dalam statistika.</p>
+<h4>Keterkaitan</h4><p>Kesimpulan harus sebanding dengan bukti yang tersedia, bukan melampauinya (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyebut rangkaian dengan sebaran terkecil paling akurat tanpa membandingkannya dengan nilai acuan.</p>
+</details>
+<details><summary><h3>E. Latihan mengidentifikasi sumber galat utama pada pengukuran panjang/waktu</h3></summary>
+<p><strong>Brief:</strong> Latihan mengarahkan peserta menelusuri prosedur, alat, dan kondisi pengukuran sebelum memilih sumber galat yang paling mungkin.</p>
+<h4>Tujuan</h4><p>Peserta dapat menyebutkan satu sumber galat utama dan satu perbaikan untuk setiap skenario panjang atau waktu.</p>
+<h4>Poin bahasan</h4><ul><li>Panjang: titik nol rusak, benda tidak sejajar, atau mata berada miring terhadap skala.</li><li>Waktu: keterlambatan menekan tombol, titik mulai tidak seragam, atau resolusi alat terbatas.</li><li>Alasan harus terkait bukti prosedural, bukan tebakan semata.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sumber galat ialah alat, metode, pengamat, atau kondisi yang menyebabkan hasil menyimpang atau bervariasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uraikan langkah ukur, tandai kemungkinan bias dan variasi, pilih sumber paling didukung, lalu usulkan perubahan yang dapat diuji.</p>
+<h4>Contoh &amp; latihan</h4><p>Penggaris dimulai dari tanda 1 cm tetapi pembaca menganggapnya nol: catat bias yang mungkin dan cara koreksinya; untuk lomba lari, tentukan faktor yang membuat pencatatan waktu manual bervariasi.</p>
+<h4>Batas Cakupan</h4><p>Latihan menilai sumber dominan secara kualitatif, bukan menghitung kontribusi setiap galat.</p>
+<h4>Keterkaitan</h4><p>Memeriksa alasan dan bukti sebelum menerima klaim sejalan dengan evaluasi penalaran (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyebut semua variasi sebagai kesalahan pengamat tanpa memeriksa resolusi alat atau prosedur.</p>
+</details>
+<details><summary><h3>F. Melaporkan hasil ukur beserta ketidakpastian sederhana secara jujur</h3></summary>
+<p><strong>Brief:</strong> Peserta menyajikan hasil ukur, satuan, dan ketidakpastian dengan format yang transparan serta tidak melebih-lebihkan kepastian.</p>
+<h4>Tujuan</h4><p>Peserta dapat menulis laporan hasil ukur yang memuat nilai, satuan, dasar ketidakpastian, dan jumlah pengulangan.</p>
+<h4>Poin bahasan</h4><ul><li>Ketidakpastian menunjukkan rentang keterbatasan pengetahuan atas hasil.</li><li>Angka dan ketidakpastian harus memakai satuan serta tempat desimal yang serasi.</li><li>Metode, jumlah pengulangan, dan penyimpangan yang relevan perlu dinyatakan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Notasi \(x=(\bar{x}\pm u)\,\text{satuan}\) menyatakan nilai ringkasan \(\bar{x}\) dan ketidakpastian sederhana \(u\) dengan satuan yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung rata-rata, pilih dasar \(u\) yang dinyatakan—misalnya setengah rentang atau batas alat—lalu laporkan hasil, satuan, metode, dan jumlah pengukuran.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika panjang rata-rata 10,1 cm dan setengah rentang 0,1 cm, laporkan \(10,1\pm0,1\) cm dengan dasar tersebut; buat laporan serupa dari lima hasil waktu pada subbab C.</p>
+<h4>Batas Cakupan</h4><p>Notasi ini merupakan pelaporan sederhana, bukan sertifikasi ketidakpastian atau aturan untuk semua bidang pengukuran.</p>
+<h4>Keterkaitan</h4><p>Pelaporan terbuka membantu pembaca menilai apakah simpulan mengikuti bukti (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menyembunyikan hasil yang menyimpang atau menulis terlalu banyak digit sehingga ketelitian tampak lebih tinggi daripada kenyataannya.</p>
+</details>
+</details>
+<details><summary><h2>Bab 11: Menyusun laporan uji ilmiah sederhana</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penyusunan laporan uji sederhana dari tujuan hingga pemeriksaan akhir, tanpa mencakup analisis statistik lanjutan; landasan penalaran: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Merumuskan bagian tujuan dan pertanyaan uji dalam satu kalimat tajam</h3></summary>
+<p><strong>Brief:</strong> Rumusan tujuan dan pertanyaan uji menetapkan apa yang hendak diketahui, faktor yang diamati, serta ukuran keberhasilan agar laporan memiliki arah yang jelas.</p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun satu kalimat yang menyebutkan variabel, kondisi uji, dan hasil terukur.</p>
+<h4>Poin bahasan</h4><ul><li>Tujuan menyatakan sasaran penyelidikan, bukan hasil yang diharapkan.</li><li>Pertanyaan uji harus dapat dijawab melalui pengamatan atau pengukuran.</li><li>Batasi satu kalimat pada satu hubungan utama agar maknanya tidak kabur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel bebas \(x\) diubah atau dibandingkan, sedangkan variabel terikat \(y\) diukur sebagai hasil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun kalimat dengan pola “Bagaimana perubahan \(x\) pada kondisi tertentu memengaruhi \(y\), diukur dengan satuan tertentu?”</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Bagaimana lama penyinaran memengaruhi tinggi kecambah setelah tujuh hari?”; latihan: rumuskan pertanyaan terukur tentang suhu air dan waktu larut gula.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini merumuskan fokus uji, bukan membuktikan sebab-akibat atau meninjau seluruh teori terkait.</p>
+<h4>Keterkaitan</h4><p>Rumusan yang tajam menjadi prasyarat pemilihan prosedur dan mendukung penalaran yang jelas (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan yang sering terjadi ialah menulis tujuan seperti “membuktikan” dugaan, padahal tujuan harus netral terhadap hasil.</p>
+</details>
+<details><summary><h3>B. Mendokumentasikan alat, bahan, dan langkah uji agar dapat diulang</h3></summary>
+<p><strong>Brief:</strong> Dokumentasi prosedur memungkinkan pembaca memahami kondisi uji dan mengulangnya secara wajar, sehingga hasil dapat diperiksa dan dibandingkan.</p>
+<h4>Tujuan</h4><p>Pembaca mampu mencatat alat, bahan, dan urutan kerja dengan rincian yang cukup untuk mengulang satu uji.</p>
+<h4>Poin bahasan</h4><ul><li>Catat nama alat, ketelitian atau kapasitas penting, serta jumlah bahan.</li><li>Nyatakan kondisi yang dapat memengaruhi hasil, misalnya suhu dan lama pengamatan.</li><li>Tulis langkah berurutan dengan ukuran, waktu, dan tindakan yang dapat diamati.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Replikasi adalah pengulangan prosedur yang sama pada kondisi sebanding untuk memeriksa konsistensi hasil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat daftar alat dan bahan, lalu tulis langkah bernomor yang menyebut tindakan, jumlah, durasi, serta kondisi tetap.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ukur 100 mL air, tambahkan 5 g gula, lalu aduk selama 30 detik; latihan: tulis prosedur uji larut dengan tiga suhu air.</p>
+<h4>Batas Cakupan</h4><p>Uraian cukup untuk uji sederhana dan tidak menggantikan protokol keselamatan atau prosedur laboratorium khusus.</p>
+<h4>Keterkaitan</h4><p>Catatan prosedur menghubungkan pertanyaan uji dengan data yang kelak ditafsirkan secara tertib (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menulis “aduk secukupnya” tanpa durasi atau cara yang dapat diulang.</p>
+</details>
+<details><summary><h3>C. Menyajikan tabel hasil ukur bersih beserta catatan anomali</h3></summary>
+<p><strong>Brief:</strong> Tabel yang rapi merangkum pengukuran secara transparan, sedangkan catatan anomali memberi konteks tanpa menghapus data yang tidak sesuai dugaan.</p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan seluruh hasil ukur dengan judul, satuan, dan catatan penyimpangan yang jelas.</p>
+<h4>Poin bahasan</h4><ul><li>Berikan judul tabel yang menyatakan objek dan kondisi pengukuran.</li><li>Letakkan nama variabel dan satuan pada kepala kolom.</li><li>Catat anomali, seperti tumpahan atau pembacaan alat yang tidak stabil, tanpa mengubah nilai diam-diam.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Anomali adalah pengamatan yang menyimpang dari pola umum dan perlu dicatat, bukan otomatis dihapus sebagai kesalahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Masukkan setiap pengukuran ke baris tersendiri, periksa satuan dan kelengkapan, lalu beri catatan terpisah pada data yang meragukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: catat waktu larut 42 s, 44 s, dan 81 s, dengan keterangan bahwa gelas ketiga terguncang; latihan: susun tabel lima pengukuran suhu beserta satuan dan satu catatan anomali.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini berfokus pada penyajian data mentah dan tidak menetapkan uji statistik untuk pencilan.</p>
+<h4>Keterkaitan</h4><p>Tabel yang dapat ditelusuri menjadi dasar simpulan yang relevan dan mengurangi tafsir tanpa bukti (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah membuang nilai yang tidak cocok dengan dugaan tanpa mencatat alasan dan keputusan tersebut.</p>
+</details>
+<details><summary><h3>D. Menulis simpulan yang langsung menjawab tujuan dengan rujukan data</h3></summary>
+<p><strong>Brief:</strong> Simpulan menyatakan jawaban berdasarkan hasil yang benar-benar diperoleh, menghubungkannya dengan tujuan, dan menjaga klaim agar tidak melampaui bukti.</p>
+<h4>Tujuan</h4><p>Pembaca mampu menulis simpulan yang menjawab pertanyaan uji dengan menyebutkan sekurangnya satu hasil ukur yang relevan.</p>
+<h4>Poin bahasan</h4><ul><li>Jawab pertanyaan uji secara langsung dan spesifik.</li><li>Rujuk nilai, pola, atau perbandingan yang tercantum dalam tabel.</li><li>Nyatakan keterbatasan bila jumlah pengukuran atau kondisi uji membatasi tafsir.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simpulan adalah klaim akhir yang ditopang data, bukan pengulangan hipotesis atau dugaan peneliti.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan pola “Data menunjukkan ..., sehingga untuk kondisi uji ini ...”, lalu cocokkan setiap klaim dengan hasil yang tercatat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Rata-rata waktu larut pada air hangat lebih singkat daripada air dingin”; latihan: tulis simpulan dua kalimat dari tabel tiga pengukuran dan sebutkan nilainya.</p>
+<h4>Batas Cakupan</h4><p>Simpulan dibatasi pada kondisi dan data uji, bukan generalisasi luas yang belum diperiksa.</p>
+<h4>Keterkaitan</h4><p>Ketepatan simpulan bergantung pada hubungan logis antara bukti dan klaim (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menyatakan satu faktor sebagai penyebab pasti hanya karena dua hasil berubah bersama.</p>
+</details>
+<details><summary><h3>E. Daftar periksa kelengkapan laporan sebelum dibagikan atau dinilai</h3></summary>
+<p><strong>Brief:</strong> Daftar periksa membantu penulis menemukan bagian yang hilang, ketidakjelasan, atau ketidakcocokan sebelum laporan dibaca orang lain.</p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa laporan menggunakan sekurangnya enam kriteria kelengkapan dan keterlacakan.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan tujuan, pertanyaan uji, dan prosedur saling sesuai.</li><li>Periksa alat, bahan, langkah, tabel, satuan, dan catatan anomali.</li><li>Cocokkan setiap pernyataan simpulan dengan data yang dirujuk.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Daftar periksa adalah rangkaian kriteria eksplisit untuk menilai kelengkapan laporan secara konsisten.</p>
+<h4>Rumus &amp; prosedur</h4><p>Beri tanda pada tiap kriteria, tandai bagian yang belum terpenuhi, perbaiki, lalu ulangi pemeriksaan sebelum laporan dibagikan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: periksa apakah setiap kolom tabel memiliki satuan; latihan: nilai satu laporan contoh dengan delapan kriteria dan catat jumlah yang terpenuhi.</p>
+<h4>Batas Cakupan</h4><p>Daftar ini memeriksa kelengkapan dasar, bukan menggantikan rubrik penilaian atau pemeriksaan kebenaran seluruh teori.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan akhir menjaga agar argumen laporan mudah ditelusuri dari pertanyaan ke bukti dan simpulan (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menganggap laporan lengkap hanya karena semua judul bagian tersedia, meskipun isinya tidak saling mendukung.</p>
+</details>
+</details>
+<details><summary><h2>Bab 12: Membedakan korelasi dan sebab-akibat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara menilai hubungan antarkejadian tanpa menganggap pola bersama sebagai bukti sebab-akibat; rujukan pengantar logika: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Mengenali pola dua variabel yang berubah bersamaan tanpa hubungan kausal</h3></summary>
+<p><strong>Brief:</strong> Pembaca mengenali korelasi sebagai pola perubahan bersama yang belum cukup untuk membuktikan bahwa satu variabel menyebabkan perubahan pada variabel lain.</p>
+<h4>Tujuan</h4><p>Pembaca dapat membedakan korelasi positif, negatif, dan nihil dari klaim kausal dalam tiga contoh sederhana.</p>
+<h4>Poin bahasan</h4><ul><li>Korelasi positif: nilai dua variabel cenderung meningkat bersama.</li><li>Korelasi negatif: kenaikan satu variabel berkaitan dengan penurunan variabel lain.</li><li>Pola statistik dapat muncul karena kebetulan, faktor ketiga, atau mekanisme kausal yang belum diketahui.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Korelasi merangkum keterkaitan statistik dua variabel, misalnya dengan koefisien \(r_{XY}\), tetapi tidak dengan sendirinya menyatakan bahwa \(X \rightarrow Y\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat arah perubahan, periksa ukuran dan mutu data, lalu pisahkan pernyataan “berkaitan” dari pernyataan “menyebabkan”.</p>
+<h4>Contoh &amp; latihan</h4><p>Penjualan es krim dan kasus sengatan matahari dapat meningkat bersamaan; tentukan arah korelasinya dan tulis satu alasan mengapa hal itu belum membuktikan kausalitas.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan perhitungan korelasi atau inferensi statistik, yang dibahas dalam buku statistika.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menjadi dasar untuk menelaah variabel perancu pada bagian berikutnya (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan utamanya ialah menyimpulkan bahwa \(X\) menyebabkan \(Y\) hanya karena keduanya berubah bersamaan.</p>
+</details>
+<details><summary><h3>B. Contoh klasik variabel perancu ketiga yang menggerakkan keduanya</h3></summary>
+<p><strong>Brief:</strong> Pembaca memeriksa kemungkinan faktor ketiga yang berkaitan dengan dua variabel teramati dan dapat menjelaskan pola korelasinya.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi variabel perancu yang masuk akal dalam sedikitnya dua contoh hubungan semu.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel perancu berkaitan dengan dugaan penyebab dan hasil yang diamati.</li><li>Diagram sederhana \(Z \rightarrow X\) dan \(Z \rightarrow Y\) membantu memetakan penjelasan alternatif.</li><li>Keberadaan faktor ketiga perlu diuji, bukan sekadar disebut sebagai kemungkinan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel perancu \(Z\) dapat menghasilkan hubungan teramati antara \(X\) dan \(Y\), meskipun \(X\) tidak menyebabkan \(Y\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap korelasi, usulkan satu \(Z\), jelaskan bagaimana \(Z\) berhubungan dengan kedua variabel, lalu cari data yang dapat membedakan penjelasan itu.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada musim panas, suhu tinggi dapat meningkatkan penjualan es krim dan waktu berenang; sebutkan \(Z\), lalu buat diagram tiga panah yang sesuai.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak membahas teknik statistik untuk mengendalikan perancu, yang memerlukan materi metode penelitian.</p>
+<h4>Keterkaitan</h4><p>Gagasan faktor alternatif ini menerapkan penilaian argumen yang dibahas dalam logika informal (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap setiap faktor ketiga yang mungkin sebagai penjelasan terbukti tanpa dukungan data.</p>
+</details>
+<details><summary><h3>C. Menilai klaim sebab-akibat pada artikel kesehatan dan berita populer</h3></summary>
+<p><strong>Brief:</strong> Pembaca membedah bahasa dan bukti dalam klaim populer agar temuan keterkaitan tidak disajikan seolah-olah telah membuktikan sebab-akibat.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menandai klaim kausal, jenis bukti, dan satu keterbatasan dalam sebuah ringkasan artikel.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan hasil observasional dari hasil eksperimen terkontrol.</li><li>Periksa ukuran sampel, kelompok pembanding, durasi, dan kemungkinan faktor perancu.</li><li>Bandingkan judul dengan isi serta kesimpulan penelitian yang dirujuk.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Klaim kausal menyatakan bahwa perubahan \(X\) menghasilkan perubahan pada \(Y\), sedangkan klaim asosiasi hanya menyatakan keduanya berkaitan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai kata kausal, cari rancangan dan pembanding, nilai alternatif penjelasan, lalu tulis ulang kesimpulan sesuai kekuatan bukti.</p>
+<h4>Contoh &amp; latihan</h4><p>Judul “Minuman tertentu mencegah penyakit” mungkin merangkum survei; ubah klaim itu menjadi kalimat yang hati-hati dan sebutkan dua informasi yang perlu diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini melatih pembacaan kritis, bukan memberikan nasihat medis atau menilai efektivitas terapi tertentu.</p>
+<h4>Keterkaitan</h4><p>Penilaian terhadap lompatan dari data ke kesimpulan berkaitan dengan evaluasi kekeliruan argumen (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menerima judul yang memakai kata “menyebabkan” tanpa memeriksa rancangan penelitian di baliknya.</p>
+</details>
+<details><summary><h3>D. Mengapa arah panah sebab-akibat dapat terbalik (kausalitas balik)</h3></summary>
+<p><strong>Brief:</strong> Pembaca mempertimbangkan apakah hasil yang dianggap sebagai akibat justru memengaruhi variabel yang diduga menjadi penyebab.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyusun dua arah kausal yang bersaing dan menyebutkan bukti yang diperlukan untuk membedakannya.</p>
+<h4>Poin bahasan</h4><ul><li>Urutan waktu membantu menilai apakah penyebab mendahului akibat.</li><li>Hubungan dua arah dapat terjadi ketika pengaruh berlangsung timbal balik.</li><li>Data yang diukur pada satu waktu sering tidak cukup untuk memastikan arah kausal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kausalitas balik terjadi ketika hubungan yang ditafsirkan sebagai \(X \rightarrow Y\) mungkin sebenarnya \(Y \rightarrow X\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan urutan waktu, gambar kedua arah yang masuk akal, lalu cari pengukuran berulang atau rancangan yang dapat menguji arah pengaruh.</p>
+<h4>Contoh &amp; latihan</h4><p>Stres dan gangguan tidur dapat saling berkaitan; tulis dua hipotesis arah, kemudian sebutkan data waktu yang diperlukan untuk membedakannya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mengulas model kausal formal atau metode identifikasi, yang memerlukan buku metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Memeriksa arah dan alternatif penjelasan memperkuat penilaian argumen sebab-akibat (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menyamakan variabel yang muncul bersama dengan variabel yang lebih dahulu menjadi penyebab.</p>
+</details>
+<details><summary><h3>E. Syarat minimal sebelum menyimpulkan adanya indikasi kausal kuat</h3></summary>
+<p><strong>Brief:</strong> Pembaca menggunakan pemeriksaan berlapis untuk menilai apakah bukti mendukung indikasi kausal, sambil tetap membatasi kepastian kesimpulan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menilai satu klaim dengan daftar periksa minimal dan menyatakan tingkat kesimpulan yang sepadan dengan bukti.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan hubungan teramati dengan data yang relevan dan berkualitas.</li><li>Periksa urutan waktu, faktor perancu, dan penjelasan alternatif.</li><li>Nilai apakah hasil konsisten serta didukung rancangan yang sesuai dengan klaim.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Indikasi kausal kuat adalah dukungan yang melampaui korelasi sederhana, bukan kepastian mutlak bahwa \(X \rightarrow Y\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa hubungan, urutan waktu, perancu, alternatif, dan mutu rancangan; simpulkan hanya sejauh butir-butir itu ditopang bukti.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk klaim bahwa tidur cukup meningkatkan konsentrasi, nilai lima butir daftar periksa dan tulis kesimpulan dua kalimat berdasarkan informasi yang tersedia.</p>
+<h4>Batas Cakupan</h4><p>Daftar periksa ini bukan pengganti penilaian ahli atau pedoman penetapan kausalitas di bidang khusus.</p>
+<h4>Keterkaitan</h4><p>Rangkuman ini menggabungkan evaluasi argumen dan kewaspadaan terhadap kekeliruan (Groarke, 2020; Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifiknya ialah menganggap terpenuhinya satu syarat, misalnya urutan waktu, sudah cukup membuktikan hubungan kausal.</p>
+</details>
+</details>
+<details><summary><h2>Bab 13: Penalaran ilmiah dan logika formal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bentuk argumen dan batas inferensi, bukan penetapan kebenaran teori ilmiah; rujukan: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>, <a href="https://plato.stanford.edu/entries/logic-informal/">Groarke (2020)</a>, <a href="https://plato.stanford.edu/entries/fallacies/">Hansen (2020)</a>, dan <a href="https://home.iitk.ac.in/~avrs/PH142/Books/Frances_Howard-Snyder,_Daniel_Howard-Snyder,_Ryan_Wasserman_The_Power_of_Logic_4th_Edition____2009.pdf">Howard-Snyder dkk. (2009)</a>.</p>
+<details><summary><h3>A. Memodelkan hipotesis ke bentuk implikasi H → O (prediksi teramati)</h3></summary>
+<p><strong>Brief:</strong> Ubah hipotesis menjadi prediksi yang dapat dibandingkan dengan hasil pengamatan, dengan menyatakan kondisi uji secara jelas.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menuliskan satu hipotesis sebagai implikasi dan mengidentifikasi prediksi teramatinya.</p>
+<h4>Poin bahasan</h4><ul><li>H menyatakan hipotesis yang diuji.</li><li>O menyatakan hasil yang diprediksi jika H berlaku.</li><li>Prediksi harus merinci kondisi dan kriteria pengamatan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Implikasi \(H \to O\) berarti: jika H benar, O mengikuti; O adalah konsekuen, bukan bukti otomatis bagi H.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan H, tetapkan kondisi uji, turunkan O, lalu rumuskan cara mengamati apakah O terjadi.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika larutan mengandung pati (H), penambahan iodin menghasilkan warna biru kehitaman (O); tulis prediksi untuk larutan berkode dan tentukan hasil yang diamati.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas bentuk prediksi, bukan validitas alat ukur atau rancangan eksperimen secara rinci.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya pemahaman implikasi; langkah berikutnya menguji konsekuensi dengan modus tollens (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap \(H \to O\) menyatakan bahwa O benar atau bahwa H satu-satunya penjelasan bagi O.</p>
+</details>
+<details><summary><h3>B. Pengujian penolakan memakai modus tollens: H → O, ¬O ∴ ¬H</h3></summary>
+<p><strong>Brief:</strong> Gunakan kegagalan prediksi untuk menolak hipotesis secara deduktif hanya jika implikasi dan kondisi uji diterima.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengenali dan menerapkan modus tollens pada satu argumen pengujian.</p>
+<h4>Poin bahasan</h4><ul><li>Premis pertama menghubungkan H dengan O.</li><li>Premis kedua menyatakan O tidak teramati.</li><li>Kesimpulan ¬H sah secara bentuk jika kedua premis benar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Modus tollens ialah pola \((H \to O), \neg O \therefore \neg H\), dengan \(\neg\) berarti negasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa implikasi, pastikan hasil uji benar-benar ¬O, lalu simpulkan ¬H tanpa mengubah makna simbol.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika sampel mengandung pati, iodin menjadi biru; warna tetap cokelat, sehingga berdasarkan aturan uji sampel tidak mengandung pati; tulis premis dan kesimpulannya.</p>
+<h4>Batas Cakupan</h4><p>Kesimpulan hanya sekuat premis dan tidak mengidentifikasi penyebab kesalahan pengamatan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan implikasi pada subbab A dan menyiapkan pembedaannya dari afirmasi konsekuen (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menggunakan ¬O untuk menyimpulkan ¬H tanpa memastikan bahwa prediksi O memang mengikuti H dalam kondisi uji.</p>
+</details>
+<details><summary><h3>C. Mengapa penguatan (H → O, O) tidak sah secara deduktif (afirmasi konsekuen)</h3></summary>
+<p><strong>Brief:</strong> Bedakan hasil yang sesuai dengan prediksi dari bukti deduktif yang memastikan hipotesis.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menjelaskan ketaksahan afirmasi konsekuen melalui satu kemungkinan alternatif.</p>
+<h4>Poin bahasan</h4><ul><li>O dapat mengikuti H tanpa menjadi akibat eksklusif H.</li><li>Keselarasan prediksi memberi dukungan, bukan kepastian deduktif.</li><li>Penjelasan alternatif perlu dipertimbangkan dalam evaluasi empiris.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Afirmasi konsekuen berbentuk \((H \to O), O \therefore H\) dan tidak valid karena O dapat benar saat H salah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji validitas dengan mencari keadaan H salah dan O benar; bila mungkin, bentuk argumen tidak menjamin kesimpulan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika hujan, jalan basah; jalan basah, maka hujan—padahal penyiram jalan juga dapat membasahinya; berikan satu alternatif lain untuk contoh laboratorium.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menolak klaim kepastian deduktif, bukan menilai seberapa kuat bukti probabilistik bagi H.</p>
+<h4>Keterkaitan</h4><p>Kontras dengan modus tollens pada subbab B; pembahasan kekeliruan formal membantu menguji argumen (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyebut O sebagai konfirmasi yang membuktikan H, padahal O mungkin memiliki sebab lain.</p>
+</details>
+<details><summary><h3>D. Peran asumsi tambahan (auxiliary hypotheses) ketika prediksi gagal</h3></summary>
+<p><strong>Brief:</strong> Telusuri asumsi yang menghubungkan hipotesis dengan prediksi sebelum menentukan apa yang ditolak saat hasil menyimpang.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyebutkan sedikitnya dua asumsi tambahan yang relevan terhadap kegagalan prediksi.</p>
+<h4>Poin bahasan</h4><ul><li>Prediksi sering bergantung pada instrumen, prosedur, dan kondisi sampel.</li><li>Kegagalan O dapat menantang H atau asumsi pendukungnya.</li><li>Asumsi perlu diuji, bukan diubah semata-mata untuk menyelamatkan H.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan asumsi tambahan A, prediksi lebih tepat ditulis \((H \land A) \to O\), dengan \(\land\) berarti “dan”.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat H dan A, periksa mutu alat serta prosedur, lalu tentukan apakah ¬O menolak H, A, atau gabungan keduanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji pati gagal menunjukkan warna biru; periksa reagen kedaluwarsa dan langkah penetesan, lalu tulis dua asumsi yang harus diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan masalah asumsi, bukan memberi aturan universal untuk memilih hipotesis yang harus direvisi.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan modus tollens dengan menelaah premis prediksi; evaluasi argumen juga memerlukan konteks (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan H pasti benar dengan menyalahkan asumsi tambahan tanpa bukti independen.</p>
+</details>
+<details><summary><h3>E. Latihan menerjemahkan tiga skenario uji laboratorium ke skema logis</h3></summary>
+<p><strong>Brief:</strong> Latih penerjemahan hasil eksperimen menjadi premis dan kesimpulan tanpa mencampur validitas bentuk dengan kebenaran hasil.</p>
+<h4>Tujuan</h4><p>Pembaca dapat memetakan tiga skenario ke simbol, mengenali pola inferensi, dan menilai sah atau tidaknya kesimpulan.</p>
+<h4>Poin bahasan</h4><ul><li>Nyatakan H dan O secara operasional.</li><li>Bedakan hasil O dari ¬O.</li><li>Identifikasi modus tollens atau afirmasi konsekuen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Gunakan H untuk hipotesis, O untuk prediksi, dan ¬O untuk prediksi yang tidak teramati.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk tiap skenario, tulis implikasi, catat hasil, susun kesimpulan, kemudian uji bentuknya dengan pola logis yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Misal uji glukosa: H → O, O teramati; skemanya tidak membuktikan H. Latihan: petakan tiga uji—glukosa positif, pati negatif, dan kontrol gagal—serta nilai kesimpulan masing-masing.</p>
+<h4>Batas Cakupan</h4><p>Latihan menguji pemodelan argumen, bukan prosedur keselamatan atau protokol laboratorium.</p>
+<h4>Keterkaitan</h4><p>Latihan mengintegrasikan subbab A–D dan menyiapkan pembahasan batas empiris-deduktif (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menganggap semua hasil positif membuktikan hipotesis, atau menafsirkan kontrol gagal sebagai bukti langsung bagi H.</p>
+</details>
+<details><summary><h3>F. Pemetaan batas antara deduksi logis dan verifikasi empiris</h3></summary>
+<p><strong>Brief:</strong> Pisahkan kepastian yang ditentukan oleh bentuk inferensi dari penilaian berbasis pengamatan yang bergantung pada bukti dan kondisi.</p>
+<h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan tiga klaim sebagai deduktif, empiris, atau gabungan.</p>
+<h4>Poin bahasan</h4><ul><li>Deduksi menilai apakah kesimpulan mengikuti premis.</li><li>Verifikasi empiris menilai hasil pengamatan terhadap prediksi.</li><li>Validitas tidak menjamin premis faktual benar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Argumen deduktif valid bila tidak mungkin premisnya benar sementara kesimpulannya salah; pengamatan sendiri memerlukan penilaian empiris.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji bentuk argumen secara terpisah, nilai bukti dan pengukuran, lalu nyatakan batas kesimpulan yang didukung keduanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika H → O dan ¬O, maka ¬H secara deduktif; apakah O benar-benar tidak muncul ditentukan lewat pengamatan. Klasifikasikan tiga klaim: validitas pola, pembacaan alat, dan simpulan gabungan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan metode verifikasi terbaik untuk seluruh bidang ilmu.</p>
+<h4>Keterkaitan</h4><p>Merangkum seluruh bab dan menjadi dasar evaluasi argumen informal serta bukti ilmiah (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menyamakan argumen valid dengan kesimpulan yang terbukti benar di dunia nyata.</p>
+</details>
+</details>
+<details><summary><h2>Bab 14: Latihan terstruktur merumuskan hipotesis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih perumusan hipotesis yang dapat diuji, bukan penetapan sebab-akibat tanpa bukti. Rujukan: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Latihan dari pengamatan fenomena harian tanpa data awal</h3></summary>
+<p><strong>Brief:</strong> Ubah pengamatan sehari-hari menjadi dugaan terarah tanpa merekayasa hasil yang belum diukur.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menulis satu hipotesis yang menghubungkan dua gejala dan menyebutkan cara mengamatinya.</p>
+<h4>Poin bahasan</h4><ul><li>Pisahkan pengamatan dari penjelasan.</li><li>Rumuskan hubungan yang mungkin diuji.</li><li>Hindari kata mutlak seperti “selalu” jika belum didukung data.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hipotesis ialah dugaan sementara; nyatakan hubungan sebagai \(X \rightarrow Y\), tanpa menganggap arah itu telah terbukti.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat fenomena, pilih faktor yang diduga terkait, tentukan hasil yang diamati, lalu tulis prediksi yang bisa diperiksa.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tanaman dekat jendela tampak lebih tinggi; hipotesisnya, tanaman yang menerima lebih banyak cahaya tumbuh lebih tinggi. Latihan: rumuskan hipotesis tentang waktu tidur dan rasa kantuk dengan indikator yang dapat dicatat.</p>
+<h4>Batas Cakupan</h4><p>Pengamatan awal hanya menghasilkan dugaan, bukan bukti kausal; rancangan inferensi dibahas pada buku metode penelitian.</p>
+<h4>Keterkaitan</h4><p>Gunakan pembedaan klaim dan alasan dari Magnus dkk. (2023) sebagai prasyarat sebelum merancang pengujian.</p>
+<h4>Kesalahan umum</h4><p>Menyebut dugaan sebagai fakta atau menyisipkan kesimpulan sebab-akibat yang tidak ditunjukkan oleh pengamatan.</p>
+</details>
+<details><summary><h3>B. Latihan dari rancangan percobaan dengan dua variabel bebas</h3></summary>
+<p><strong>Brief:</strong> Latihan ini menyusun prediksi ketika dua faktor bebas dimanipulasi dan satu hasil diukur.</p>
+<h4>Tujuan</h4><p>Pembaca dapat menyebutkan dua variabel bebas, satu variabel terikat, dan prediksi terpisah untuk tiap faktor.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan faktor perlakuan dari hasil pengukuran.</li><li>Tentukan tingkat atau kategori setiap faktor.</li><li>Nyatakan apakah faktor diuji sendiri-sendiri atau bersama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Dengan faktor bebas \(X_1, X_2\) dan hasil \(Y\), hipotesis memprediksi perubahan \(Y\) saat tingkat faktor berubah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftarkan faktor dan tingkatnya, tetapkan ukuran \(Y\), kendalikan kondisi lain, lalu tulis prediksi tiap faktor serta kemungkinan interaksi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: uji lama penyinaran dan jumlah air terhadap pertumbuhan kecambah, dengan tinggi sebagai \(Y\). Latihan: rancang tabel tingkat untuk dua faktor dan tulis satu prediksi terukur bagi masing-masing.</p>
+<h4>Batas Cakupan</h4><p>Latihan berfokus pada struktur hipotesis, bukan analisis statistik faktorial; teknik analisis dirujuk ke buku statistika eksperimen.</p>
+<h4>Keterkaitan</h4><p>Pembedaan premis, klaim, dan dukungan dalam argumen membantu membuat alasan pengujian eksplisit (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengubah dua faktor sekaligus tanpa membedakan pengaruhnya, lalu mengaitkan perubahan hasil kepada satu faktor secara pasti.</p>
+</details>
+<details><summary><h3>C. Latihan memilih hipotesis paling tajam dan dapat diuji</h3></summary>
+<p><strong>Brief:</strong> Bandingkan beberapa rumusan dan pilih yang memberi prediksi paling spesifik serta dapat dibantah oleh pengamatan.</p>
+<h4>Tujuan</h4><p>Pembaca dapat memilih hipotesis terbaik dari tiga alternatif dengan alasan berdasarkan ketajaman dan keterujian.</p>
+<h4>Poin bahasan</h4><ul><li>Utamakan variabel dan arah hubungan yang jelas.</li><li>Tentukan hasil yang dapat diamati.</li><li>Pastikan ada kemungkinan data menolak prediksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hipotesis tajam menetapkan kondisi dan hasil yang diprediksi; bentuk “jika \(X\), maka \(Y\)” harus memungkinkan pemeriksaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Singkirkan rumusan kabur, cocokkan tiap klaim dengan ukuran yang tersedia, lalu pilih yang paling spesifik tanpa melampaui bukti.</p>
+<h4>Contoh &amp; latihan</h4><p>“Musik membantu belajar” lebih kabur daripada “musik instrumental pelan meningkatkan skor ingatan setelah 20 menit”; latihan: nilai tiga versi hipotesis tentang suhu dan waktu pelarutan dengan alasan tertulis.</p>
+<h4>Batas Cakupan</h4><p>Ketajaman tidak menjamin hipotesis benar; pembahasan validitas alat ukur dirujuk ke buku metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan apakah klaim didukung alasan yang relevan berkaitan dengan evaluasi argumen (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Memilih kalimat yang terdengar meyakinkan, tetapi tidak menentukan pengamatan yang dapat membedakan benar dan salah.</p>
+</details>
+<details><summary><h3>D. Pembahasan kriteria kejelasan, keterukuran, dan batas kondisi</h3></summary>
+<p><strong>Brief:</strong> Tinjau mutu hipotesis melalui bahasa, ukuran, serta kondisi berlakunya prediksi.</p>
+<h4>Tujuan</h4><p>Pembaca dapat merevisi satu hipotesis dengan menambahkan definisi operasional dan batas kondisi yang relevan.</p>
+<h4>Poin bahasan</h4><ul><li>Kejelasan menghindari istilah bermakna ganda.</li><li>Keterukuran menetapkan indikator dan satuan.</li><li>Batas kondisi menjelaskan populasi, waktu, atau situasi yang dicakup.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Definisi operasional menerjemahkan variabel menjadi prosedur ukur, misalnya \(Y=\) tinggi tanaman dalam sentimeter setelah tujuh hari.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai istilah kabur, ganti dengan indikator terukur, nyatakan kondisi pengamatan, kemudian periksa apakah prediksi tetap dapat diuji.</p>
+<h4>Contoh &amp; latihan</h4><p>“Olahraga membuat orang sehat” diperjelas menjadi prediksi perubahan denyut nadi setelah berjalan 15 menit pada kelompok usia tertentu. Latihan: revisi hipotesis tentang kebisingan dengan ukuran, durasi, dan kondisi ruang.</p>
+<h4>Batas Cakupan</h4><p>Definisi operasional tidak membahas seluruh faktor pengganggu; identifikasi kausal mendalam dirujuk ke buku desain penelitian.</p>
+<h4>Keterkaitan</h4><p>Bahasa yang tegas membantu menguji relevansi alasan dan mencegah penalaran menyesatkan (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menggunakan ukuran yang tidak mewakili konsep atau mengabaikan batas kondisi sehingga klaim berlaku terlalu luas.</p>
+</details>
+<details><summary><h3>E. Rubrik penilaian mandiri mutu perumusan hipotesis</h3></summary>
+<p><strong>Brief:</strong> Gunakan rubrik untuk menilai dan memperbaiki hipotesis sebelum menyusun pengujian.</p>
+<h4>Tujuan</h4><p>Pembaca dapat memberi skor pada hipotesis menggunakan empat kriteria dan menentukan satu revisi prioritas.</p>
+<h4>Poin bahasan</h4><ul><li>Nilai kejelasan variabel dan hubungan.</li><li>Periksa keterukuran serta kemungkinan pengujian.</li><li>Periksa batas kondisi dan kesesuaian prediksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rubrik memakai skor 0–2 per kriteria: 0 belum tampak, 1 sebagian, dan 2 jelas serta dapat diterapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Skor total \(S=\sum_{i=1}^{4}s_i\); nilai tiap kriteria, jumlahkan, lalu revisi aspek dengan skor terendah sebelum menilai ulang.</p>
+<h4>Contoh &amp; latihan</h4><p>Hipotesis tentang cahaya dan pertumbuhan mendapat skor rendah jika “pertumbuhan” tak diukur. Latihan: nilai hipotesis buatan sendiri pada empat kriteria, tulis bukti bagi tiap skor, lalu revisi hingga mencapai sedikitnya 6 dari 8.</p>
+<h4>Batas Cakupan</h4><p>Rubrik ini alat umpan balik belajar, bukan instrumen tervalidasi untuk menilai mutu penelitian; evaluasi formal dirujuk ke buku metodologi.</p>
+<h4>Keterkaitan</h4><p>Penilaian alasan dan kesimpulan melengkapi pemeriksaan hipotesis dalam penalaran (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Memberi skor tinggi karena kalimat terdengar ilmiah tanpa menunjukkan indikator, kondisi, atau cara pengujian.</p>
+</details>
+</details>
+<details><summary><h2>Bab 15: Latihan terstruktur menilai kesimpulan data</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penilaian kesimpulan dari data yang tersedia, bukan pembuktian sebab-akibat tanpa rancangan penelitian yang memadai; rujukan dasar: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Soal pembacaan tabel hasil pengukuran dan tren utama</h3></summary>
+<p><strong>Brief:</strong> Latihan membaca tabel pengukuran dengan memeriksa satuan, kelompok, waktu, dan pola sebelum menyatakan tren. Pisahkan apa yang langsung tercatat dari tafsir tentang penyebabnya; perubahan angka tidak otomatis menjelaskan mekanisme yang menghasilkan perubahan tersebut.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menyebutkan tren utama pada tabel dan membandingkan dua kelompok dengan merujuk nilai serta satuannya secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa judul, sumber, satuan, rentang, dan ukuran sampel.</li><li>Bandingkan nilai pada waktu atau kategori yang setara.</li><li>Bedakan pola keseluruhan dari variasi dan pengecualian.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tren ialah pola perubahan teramati; untuk nilai awal \(x_1\) dan akhir \(x_2\), selisihnya \(\Delta=x_2-x_1\), dengan konteks dan satuan tetap dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca label tabel, pilih pasangan yang sebanding, hitung selisih atau persentase perubahan, lalu tuliskan arah, besar, periode, dan batas tafsirnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: suhu rata-rata naik dari 20°C menjadi 22°C; nyatakan kenaikan 2°C tanpa menyimpulkan penyebab. Latihan: dari tabel 12, 15, 14, dan 18 untuk empat pekan, tentukan tren serta satu pengecualian.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini menilai pembacaan deskriptif, bukan signifikansi statistik; pembahasan inferensi statistik dirujuk ke buku statistika.</p>
+<h4>Keterkaitan</h4><p>Gunakan pemahaman argumen dan bukti sebagai prasyarat sebelum mengevaluasi klaim; perhatikan pembedaan premis dan kesimpulan (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menyebut kenaikan sebagai “terus-menerus” ketika tabel memuat penurunan di tengah periode.</p>
+</details>
+<details><summary><h3>B. Soal evaluasi klaim media apakah melampaui bukti yang ada</h3></summary>
+<p><strong>Brief:</strong> Peserta menilai apakah judul atau pernyataan media sepadan dengan data yang dikutip. Uji klaim dengan menelusuri ukuran sampel, pembanding, metode, dan ketidakpastian; pilih rumusan yang tidak lebih kuat daripada hasil pengamatan. Fokusnya ialah kekuatan dukungan, bukan menebak niat penulis.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menandai bagian klaim yang didukung, tidak didukung, atau perlu dibatasi dengan alasan yang menunjuk pada bukti.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan korelasi, perbandingan, dan klaim sebab-akibat.</li><li>Periksa apakah data mewakili populasi yang disebut.</li><li>Cermati kata mutlak seperti “terbukti”, “semua”, dan “pasti”.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Klaim melampaui bukti bila kekuatan atau cakupannya melebihi dukungan yang diberikan premis; argumen dinilai dari hubungan alasan dengan kesimpulan (Groarke, 2020).</p>
+<h4>Rumus &amp; prosedur</h4><p>Garisbawahi kesimpulan, catat bukti yang dikutip, cocokkan populasi dan ukuran hasil, lalu tandai lompatan inferensi serta susun versi klaim yang lebih terbatas.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: survei 80 pembaca satu situs tidak membuktikan bahwa “seluruh warga” menyukai kebijakan. Latihan: evaluasi judul “Minuman X meningkatkan fokus” jika data hanya menunjukkan skor lebih tinggi pada satu kelompok kecil.</p>
+<h4>Batas Cakupan</h4><p>Penilaian ini tidak memverifikasi kebenaran berita secara menyeluruh; pemeriksaan sumber dan jurnal penelitian dibahas dalam literasi media.</p>
+<h4>Keterkaitan</h4><p>Latihan ini menerapkan pembacaan argumen dari subbab A dan mengantar identifikasi kekeliruan penalaran (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menerima kesimpulan kausal hanya karena dua variabel berubah bersama.</p>
+</details>
+<details><summary><h3>C. Soal identifikasi potensi bias seleksi dan variabel perancu</h3></summary>
+<p><strong>Brief:</strong> Latihan menelusuri siapa yang masuk ke dalam sampel dan faktor lain yang mungkin berkaitan dengan paparan maupun hasil. Bias seleksi dapat membuat sampel tidak mewakili kelompok sasaran, sedangkan variabel perancu dapat menawarkan penjelasan alternatif. Identifikasi kemungkinan bukan bukti bahwa bias pasti terjadi.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat mengusulkan satu sumber bias seleksi dan satu variabel perancu yang relevan pada skenario penelitian, beserta dampaknya.</p>
+<h4>Poin bahasan</h4><ul><li>Bandingkan cara perekrutan sampel dengan populasi sasaran.</li><li>Periksa siapa yang tidak merespons atau dikeluarkan.</li><li>Cari faktor ketiga yang berhubungan dengan paparan dan hasil.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Bias seleksi timbul ketika peluang masuk sampel berkaitan dengan ciri penting; perancu \(Z\) dapat mengaburkan hubungan antara paparan \(X\) dan hasil \(Y\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan populasi dan jalur perekrutan, petakan \(X\), \(Y\), serta calon \(Z\), lalu jelaskan bagaimana seleksi atau \(Z\) dapat mengubah perbandingan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: survei kebugaran daring mungkin lebih banyak diisi orang yang gemar berolahraga. Latihan: pada hubungan tidur dan nilai ujian, usulkan satu faktor perancu dan jelaskan jalur pengaruhnya.</p>
+<h4>Batas Cakupan</h4><p>Latihan ini mengenali risiko, bukan menghitung besar bias atau menetapkan sebab; analisis kausal mendalam memerlukan bahan metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Gunakan evaluasi klaim pada subbab B untuk menguji penjelasan alternatif; pembahasan kekeliruan membantu mengenali generalisasi tergesa-gesa (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menyebut semua sampel kecil bias tanpa memeriksa cara pemilihan dan populasi sasarannya.</p>
+</details>
+<details><summary><h3>D. Pembahasan langkah demi langkah penarikan simpulan proporsional</h3></summary>
+<p><strong>Brief:</strong> Simpulan yang proporsional menyatakan hasil sejauh data mendukungnya, dengan cakupan, ketidakpastian, dan batasan yang terlihat. Urutan kerja berikut menghubungkan pertanyaan, bukti, alternatif, dan kesimpulan sehingga pembaca dapat memeriksa alasan yang digunakan. Latihan ini menekankan penalaran, bukan kepastian mutlak.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat menulis simpulan yang menyebut temuan, cakupan data, dan sekurang-kurangnya satu batas inferensi dalam urutan yang logis.</p>
+<h4>Poin bahasan</h4><ul><li>Pastikan simpulan menjawab pertanyaan yang benar-benar diuji.</li><li>Sesuaikan kata kerja dengan rancangan dan kekuatan bukti.</li><li>Nyatakan keterbatasan yang dapat mengubah tafsir.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simpulan proporsional ialah klaim yang kekuatannya tidak melebihi premis; jika \(E\) mendukung \(C\), dukungan itu tidak selalu berarti \(E\) membuktikan \(C\) secara deduktif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan pertanyaan, ringkas data, periksa mutu dan cakupan sampel, uji penjelasan alternatif, lalu tulis simpulan bersyarat yang menyebut batas bukti.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Pada 30 peserta, skor kelompok A lebih tinggi; hasil ini belum memastikan metode tersebut efektif bagi semua siswa.” Latihan: susun simpulan tiga bagian dari data pengukuran dua kelas tanpa klaim sebab-akibat.</p>
+<h4>Batas Cakupan</h4><p>Prosedur ini tidak menggantikan rancangan eksperimen atau analisis statistik; pemilihan metode kuantitatif dirujuk ke buku penelitian.</p>
+<h4>Keterkaitan</h4><p>Langkah ini menggabungkan pembacaan tren, evaluasi klaim, dan pemeriksaan bias; pembedaan dukungan dan pembuktian sejalan dengan logika dasar (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menghapus ketidakpastian dari simpulan hanya agar kalimat terdengar tegas.</p>
+</details>
+<details><summary><h3>E. Latihan menulis ulang simpulan berlebihan menjadi lebih objektif</h3></summary>
+<p><strong>Brief:</strong> Latihan menyunting simpulan yang memakai kata mutlak, memperluas hasil sampel ke populasi, atau menyatakan sebab tanpa dukungan rancangan. Revisi harus mempertahankan temuan yang sah, mengganti klaim yang terlalu kuat, dan menyebut batas relevan. Tujuannya bukan melemahkan semua pernyataan, melainkan menyelaraskan bahasa dengan bukti.</p>
+<h4>Tujuan</h4><p>Peserta didik dapat merevisi sedikitnya dua klaim berlebihan dengan mempertahankan informasi terukur dan membatasi cakupan atau kepastiannya.</p>
+<h4>Poin bahasan</h4><ul><li>Tandai kata mutlak dan klaim sebab-akibat.</li><li>Ganti generalisasi luas dengan populasi yang diamati.</li><li>Pertahankan angka, periode, dan ukuran yang relevan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Revisi objektif ialah perumusan ulang yang mengurangi kekuatan klaim tanpa mengubah data; bentuk “pada sampel \(S\), \(n\) dari \(N\) menunjukkan \(P\)” membatasi cakupan secara eksplisit.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lingkari kata yang berlebihan, cocokkan tiap klaim dengan data, ganti dengan istilah terukur, tambahkan populasi dan batasan, lalu periksa apakah makna hasil tetap terjaga.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ubah “A pasti menyembuhkan” menjadi “Pada peserta yang diteliti, gejala berkurang setelah A; data ini belum memastikan sebab.” Latihan: revisi “Semua remaja kecanduan ponsel” berdasarkan survei 120 siswa di satu sekolah.</p>
+<h4>Batas Cakupan</h4><p>Latihan menyunting bahasa kesimpulan, bukan menilai mutu seluruh penelitian; penyuntingan ilmiah lebih luas dibahas dalam buku metodologi.</p>
+<h4>Keterkaitan</h4><p>Gunakan prosedur simpulan proporsional pada subbab D dan periksa kekeliruan bahasa yang menguatkan klaim tanpa bukti (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah mengganti “pasti” dengan “mungkin” tanpa menyebut data, cakupan, atau alasan batasan.</p>
+</details>
+</details>
+<details><summary><h2>Bab 16: Menyusun tabel rancangan dan hasil uji</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada rancangan tabel dan pencatatan hasil uji, bukan analisis statistik lanjutan. Rujukan: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Kolom identitas percobaan, perlakuan, dan variabel kendali</h3></summary>
+<p><strong>Brief:</strong> Rancangan tabel yang jelas memungkinkan pembaca membedakan percobaan, perlakuan, dan kondisi yang dijaga tetap. Kolom identitas mencatat nomor uji atau kode sampel; kolom perlakuan menjelaskan perubahan yang sengaja diberikan; kolom kendali mencatat kondisi lain yang dipertahankan. Pisahkan variabel bebas, yaitu faktor yang diubah, dari variabel kendali. Cantumkan nilai kendali secara spesifik, bukan sekadar menulis “sama”. Misalnya, untuk uji gula, suhu air dan volume air dapat dijaga tetap, sementara ukuran butir gula diubah. Tetapkan nama kolom sebelum eksperimen agar pencatatan konsisten dan tidak bergantung pada ingatan. Setiap baris mewakili satu kondisi atau satu ulangan sesuai rancangan.</p>
+<h4>Tujuan</h4><p>Menentukan minimal tiga kolom rancangan dan mengisi nilainya secara spesifik pada satu contoh eksperimen.</p>
+<h4>Poin bahasan</h4><ul><li>Identitas: nomor uji, tanggal, atau kode sampel.</li><li>Perlakuan: kondisi yang sengaja divariasikan.</li><li>Kendali: faktor lain beserta nilai atau prosedur tetapnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Variabel bebas \(X\) diubah, sedangkan variabel kendali \(K\) dijaga tetap agar perubahan hasil \(Y\) dapat dibandingkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat satu baris per kondisi, isi identitas, tetapkan perlakuan, lalu tuliskan nilai setiap kendali sebelum pengujian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Uji 1 memakai gula halus, air 100 mL, dan suhu 25 °C; latihan: buat tiga baris untuk tiga ukuran gula dengan kendali sama.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kolom rancangan, bukan pemilihan alat atau pengendalian ketidakpastian secara mendalam.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah mengenali variabel eksperimen; berikutnya hasil dicatat pada kolom pengukuran (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menulis “suhu dikendalikan” tanpa mencatat nilai atau cara memastikan suhu tetap membuat rancangan sulit diulang.</p>
+</details>
+<details><summary><h3>B. Kolom hasil pengukuran berulang beserta satuan dan rata-rata</h3></summary>
+<p><strong>Brief:</strong> Pengukuran berulang membantu memperlihatkan variasi hasil, bukan hanya satu angka yang mungkin kebetulan. Sediakan kolom terpisah untuk tiap ulangan atau gunakan format baris yang secara tegas mengaitkan hasil dengan identitas dan perlakuan. Cantumkan satuan pada judul kolom, misalnya “Waktu larut (s)”, dan gunakan satuan yang sama dalam seluruh tabel. Catat nilai mentah apa adanya sebelum menghitung ringkasan; jangan mengganti hasil yang tampak janggal tanpa alasan terdokumentasi. Untuk \(n\) pengukuran, rata-rata aritmetika dihitung dengan menjumlahkan semua nilai lalu membaginya dengan \(n\). Tampilkan rata-rata beserta satuannya dan pertahankan ketelitian yang sebanding dengan alat ukur. Jika ulangan berbeda jumlahnya, nyatakan jumlah data yang digunakan.</p>
+<h4>Tujuan</h4><p>Menyusun kolom untuk tiga ulangan, satuan, dan rata-rata yang dihitung benar dari data yang diberikan.</p>
+<h4>Poin bahasan</h4><ul><li>Bedakan data mentah dari nilai ringkasan.</li><li>Letakkan satuan pada kepala kolom dan konsisten memakainya.</li><li>Nyatakan banyak ulangan serta aturan pembulatan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rata-rata \( \bar{x}=\frac{x_1+x_2+\cdots+x_n}{n} \) merangkum \(n\) hasil pengukuran dengan satuan yang sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat tiap ulangan, periksa satuannya, jumlahkan nilainya, bagi dengan \(n\), lalu tulis rata-rata dengan satuan dan pembulatan yang konsisten.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 42, 44, dan 41 s menghasilkan \(127/3=42{,}3\) s; latihan: hitung rata-rata tiga hasil 18, 20, dan 19 cm.</p>
+<h4>Batas Cakupan</h4><p>Rata-rata dipakai sebagai ringkasan dasar, bukan pengganti analisis sebaran atau ketidakpastian pengukuran.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah format identitas dan perlakuan; hasil ringkasan akan dibandingkan dengan prediksi (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menggabungkan angka bersatuan berbeda atau membuang ulangan tanpa alasan membuat rata-rata tidak dapat ditafsirkan.</p>
+</details>
+<details><summary><h3>C. Kolom perbandingan terhadap prediksi dan simpulan sementara</h3></summary>
+<p><strong>Brief:</strong> Tabel hasil sebaiknya menghubungkan prediksi awal dengan pengamatan melalui kriteria perbandingan yang ditetapkan sebelum melihat hasil. Kolom prediksi memuat arah atau nilai yang diharapkan, sedangkan kolom hasil merujuk pada data terukur, bukan kesan umum. Kolom perbandingan dapat menyatakan “sesuai”, “tidak sesuai”, atau “belum jelas” dengan alasan singkat dan bukti numerik. Simpulan sementara harus terbatas pada kondisi yang diuji dan tidak mengubah korelasi menjadi sebab-akibat tanpa dukungan rancangan. Jika hasil bercampur atau tidak pasti, nyatakan hal itu alih-alih memaksakan keputusan. Bedakan hasil yang mendukung prediksi dari bukti yang membuktikan hipotesis secara mutlak; satu pengujian biasanya belum cukup untuk klaim luas.</p>
+<h4>Tujuan</h4><p>Mengisi kolom prediksi, perbandingan, dan simpulan sementara secara konsisten untuk sedikitnya dua kondisi uji.</p>
+<h4>Poin bahasan</h4><ul><li>Nyatakan prediksi sebelum pengujian.</li><li>Bandingkan hasil dengan kriteria yang telah ditetapkan.</li><li>Batasi simpulan pada data dan kondisi yang diamati.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prediksi \(P\) ialah hasil yang diharapkan, sedangkan observasi \(O\) ialah hasil terukur yang menjadi dasar evaluasi sementara.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis \(P\), ringkas \(O\), tentukan kriteria cocok, lalu catat status dan alasan berbasis angka pada kolom simpulan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: prediksi gula halus larut lebih cepat; hasil 42 s dibanding gula kasar 61 s mendukung prediksi; latihan: simpulkan jika hasilnya 60 s dan 61 s.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini menilai kesesuaian data dengan prediksi, bukan membuktikan teori atau menetapkan sebab-akibat secara umum.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah data terukur yang tercatat; pembahasan lanjut menguji mutu inferensi dan argumen (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengubah prediksi setelah melihat data atau menyatakan hipotesis “terbukti” dari satu hasil merupakan simpulan berlebihan.</p>
+</details>
+<details><summary><h3>D. Contoh pengisian tabel lengkap untuk uji kecepatan larut gula</h3></summary>
+<p><strong>Brief:</strong> Contoh ini memperlihatkan bagaimana rancangan, pengukuran, dan simpulan sementara disatukan dalam tabel. Pertanyaan uji: apakah ukuran butir gula berkaitan dengan waktu larut? Prediksi: gula halus memiliki waktu larut lebih singkat daripada gula kasar. Untuk ilustrasi, gunakan 100 mL air bersuhu 25 °C, satu sendok teh gula, dan pengadukan dengan pola yang sama. Ukur waktu sejak gula dimasukkan sampai tidak tampak butiran, dalam detik. Lakukan tiga ulangan per perlakuan. Angka berikut merupakan data contoh, bukan hasil eksperimen nyata. Rata-rata dihitung dari tiga ulangan; perbandingan hanya berlaku pada kondisi tersebut. Catat prosedur dan alat ukur agar kelompok lain dapat mengulang uji secara wajar.</p>
+<h4>Tujuan</h4><p>Mengisi tabel dua perlakuan dengan kendali, tiga ulangan bersatuan detik, rata-rata, prediksi, dan simpulan sementara.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan kode perlakuan halus dan kasar.</li><li>Jaga volume, suhu, massa gula, dan cara mengaduk.</li><li>Bandingkan rata-rata dengan prediksi, tanpa klaim universal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Waktu larut \(t\) diukur dalam sekon (s); perlakuan \(X\) ialah ukuran butir gula dan hasil \(Y\) ialah waktu larut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi tabel: halus—40, 42, 41 s, rata-rata 41 s; kasar—59, 61, 60 s, rata-rata 60 s; bandingkan kedua rata-rata.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh simpulan: hasil mendukung prediksi untuk kondisi uji; latihan: hitung ulang rata-rata jika ulangan ketiga gula kasar 66 s.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak membahas pengaruh suhu atau pengadukan yang berubah, maupun ketidakpastian alat secara kuantitatif.</p>
+<h4>Keterkaitan</h4><p>Contoh menerapkan kolom rancangan dan rata-rata; evaluasi alasan simpulan terkait penilaian argumen (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap selisih rata-rata sebagai bukti bahwa ukuran gula satu-satunya penyebab mengabaikan kendali yang mungkin tidak sempurna.</p>
+</details>
+<details><summary><h3>E. Latihan menyusun tabel uji dari deskripsi singkat eksperimen</h3></summary>
+<p><strong>Brief:</strong> Latihan ini mengubah uraian eksperimen menjadi format pencatatan yang dapat dipakai sebelum pengukuran. Deskripsi: seorang siswa ingin menguji apakah air hangat melarutkan satu sendok teh gula lebih cepat daripada air dingin. Ia memakai 100 mL air untuk tiap uji, mengaduk sepuluh kali dengan kecepatan serupa, lalu mengukur waktu sampai gula tidak tampak. Setiap kondisi diuji tiga kali. Susun tabel yang memuat identitas ulangan, suhu atau perlakuan, variabel kendali, waktu beserta satuan, rata-rata per kondisi, prediksi, perbandingan, dan simpulan sementara. Tandai informasi yang belum diberikan, misalnya suhu tepat atau jenis gula, sebagai hal yang perlu ditetapkan sebelum pengujian. Jangan mengisi data hasil seolah-olah telah diamati.</p>
+<h4>Tujuan</h4><p>Menghasilkan satu rancangan tabel dengan dua perlakuan, tiga ulangan per perlakuan, satuan jelas, serta kolom evaluasi prediksi.</p>
+<h4>Poin bahasan</h4><ul><li>Ekstrak variabel yang diubah dan yang dikendalikan.</li><li>Bedakan informasi tersedia dari rincian yang harus ditetapkan.</li><li>Sediakan ruang data kosong, rata-rata, dan simpulan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Perlakuan \(X\) adalah suhu air, sedangkan waktu larut \(t\) dicatat dalam sekon untuk setiap ulangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat baris untuk enam ulangan, isi kendali yang sama, sisakan sel hasil kosong, kemudian sediakan ringkasan rata-rata tiap suhu.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh prediksi: air hangat memberi waktu lebih pendek; latihan: gambar tabel berisi minimal delapan kolom dan tandai dua rincian yang perlu ditetapkan.</p>
+<h4>Batas Cakupan</h4><p>Latihan berfokus pada penerjemahan deskripsi menjadi tabel, bukan pelaksanaan eksperimen atau penentuan suhu optimal.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah mengenali variabel dan satuan; setelah tabel dirancang, lakukan audit konsistensi pencatatan (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Merekayasa angka hasil atau mengabaikan suhu tepat akan mencampur rancangan dengan data dan melemahkan keterulangan.</p>
+</details>
+<details><summary><h3>F. Audit kelengkapan satuan, kontrol, dan konsistensi pencatatan</h3></summary>
+<p><strong>Brief:</strong> Audit dilakukan setelah tabel dirancang dan setiap kali catatan diperbarui. Periksa apakah semua ukuran memiliki satuan pada judul kolom, jumlah ulangan konsisten, dan angka memakai format desimal yang seragam. Pastikan tiap baris memiliki identitas serta perlakuan yang dapat ditelusuri, sementara nilai variabel kendali tercatat dan tidak bertentangan. Cocokkan rata-rata dengan data mentah menggunakan perhitungan ulang; tandai sel kosong, nilai mustahil, atau perubahan prosedur. Jangan menghapus data yang berbeda dari dugaan: beri catatan, periksa sumbernya, dan jelaskan keputusan penanganan. Audit bukan cara membuat data tampak mendukung prediksi, melainkan memastikan tabel cukup lengkap untuk dibaca, diperiksa, dan diulang. Simpan catatan koreksi secara transparan.</p>
+<h4>Tujuan</h4><p>Menemukan dan memperbaiki sedikitnya empat masalah kelengkapan atau konsistensi pada tabel yang diperiksa.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa satuan, format angka, identitas, serta nilai kendali.</li><li>Hitung ulang ringkasan dan cocokkan jumlah ulangan.</li><li>Dokumentasikan data kosong, koreksi, atau penyimpangan prosedur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Audit pencatatan ialah pemeriksaan keterlacakan data \(D\), satuan \(U\), kendali \(K\), dan ringkasan \(R\) terhadap aturan yang ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan daftar cek \(D,U,K,R\), tandai setiap butir lulus atau perlu koreksi, lalu catat alasan dan perubahan tanpa menghapus rekam awal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: kolom “waktu” tanpa satuan perlu diperjelas menjadi “waktu (s)”; latihan: audit tabel buatan sendiri dan laporkan empat temuan.</p>
+<h4>Batas Cakupan</h4><p>Audit ini memeriksa mutu pencatatan, bukan validitas alat ukur atau seluruh kemungkinan kekeliruan eksperimen.</p>
+<h4>Keterkaitan</h4><p>Audit menutup proses penyusunan tabel dan mendukung evaluasi bukti serta penalaran yang cermat (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menghapus hasil yang tidak sesuai prediksi tanpa dokumentasi merusak keterlacakan dan dapat menimbulkan bias pelaporan.</p>
+</details>
+</details>
+<details><summary><h2>Bab 17: Soal cerita percobaan pertumbuhan tanaman</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi pembahasan pada penalaran dari rancangan dan data percobaan sederhana pertumbuhan tanaman, bukan panduan budidaya. Rujukan logika: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Membaca rancangan perlakuan cahaya/air dan kelompok kontrol tanaman</h3></summary>
+<p><strong>Brief:</strong> Rancangan percobaan menjelaskan perlakuan yang dibandingkan, cara penerapannya, serta kelompok kontrol sebagai pembanding. Siswa membaca soal dengan menandai jenis tanaman, jumlah pot, lama pengamatan, tingkat cahaya, dan banyak air. Kelompok kontrol menerima kondisi pembanding yang ditetapkan, misalnya cahaya dan air pada tingkat biasa, sedangkan kelompok perlakuan menerima perubahan tertentu. Perbandingan hanya informatif bila kondisi selain perlakuan dibuat serupa. Jika cahaya dan air diubah sekaligus, hasil tidak langsung menunjukkan faktor mana yang menyebabkan perbedaan. Catat pula apakah tanaman dibagi secara acak dan apakah pengukuran dilakukan pada jadwal yang sama; kedua hal ini membantu menilai keadilan perbandingan.</p>
+<h4>Tujuan</h4><p>Mengidentifikasi kelompok kontrol dan perlakuan serta menyebutkan faktor yang dibedakan dalam satu rancangan.</p>
+<h4>Poin bahasan</h4><ul><li>Perlakuan adalah kondisi yang sengaja diterapkan.</li><li>Kontrol menyediakan pembanding yang jelas.</li><li>Perubahan beberapa faktor sekaligus menyulitkan penafsiran.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kelompok kontrol \(K\) menjadi pembanding bagi kelompok perlakuan \(P\) dalam kondisi pengamatan yang sepadan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar semua kondisi, tandai faktor yang berubah, lalu cocokkan keseragaman kondisi lainnya antara \(K\) dan \(P\).</p>
+<h4>Contoh &amp; latihan</h4><p>Empat pot mendapat cahaya biasa dan empat pot mendapat cahaya lebih lama, dengan air setara; tentukan kontrol dan perlakuannya. Latihan: tandai kelompok pembanding pada rancangan dua tingkat air.</p>
+<h4>Batas Cakupan</h4><p>Bab ini menilai struktur perbandingan, bukan kebutuhan biologis spesifik setiap jenis tanaman.</p>
+<h4>Keterkaitan</h4><p>Pemahaman rancangan menjadi prasyarat identifikasi variabel pada subbab B (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menganggap tanaman yang tidak dirawat sebagai kontrol, padahal kontrol harus menerima kondisi pembanding yang terdefinisi.</p>
+</details>
+<details><summary><h3>B. Mengidentifikasi variabel bebas, terikat, dan kendali utama</h3></summary>
+<p><strong>Brief:</strong> Variabel bebas adalah faktor yang sengaja diubah, variabel terikat adalah hasil yang diukur, dan variabel kendali adalah kondisi yang dijaga serupa. Dalam percobaan tanaman, lama penyinaran dapat menjadi variabel bebas, tinggi tanaman menjadi variabel terikat, sedangkan jenis tanaman, ukuran pot, tanah, dan jadwal pengukuran dapat menjadi variabel kendali. Identifikasi harus mengikuti rancangan, bukan dugaan tentang faktor yang “pasti” berpengaruh. Jika air dan cahaya sama-sama diubah, keduanya merupakan faktor perlakuan dan pengaruh masing-masing sulit dipisahkan tanpa rancangan yang memadai. Sebutkan cara ukur dan satuannya agar variabel terikat dapat diperiksa secara konsisten.</p>
+<h4>Tujuan</h4><p>Mengelompokkan sekurang-kurangnya satu variabel bebas, satu variabel terikat, dan dua variabel kendali dari sebuah soal.</p>
+<h4>Poin bahasan</h4><ul><li>Variabel bebas ditetapkan atau diubah peneliti.</li><li>Variabel terikat dicatat sebagai hasil.</li><li>Variabel kendali mengurangi perbedaan selain perlakuan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jika \(x\) menyatakan perlakuan dan \(y\) tinggi tanaman, maka \(x\) bebas dan \(y\) terikat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lingkari faktor yang diubah, garis bawahi hasil yang diukur, lalu daftarkan kondisi lain yang perlu disamakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada uji lama cahaya dan tinggi selama 14 hari, lama cahaya ialah variabel bebas dan tinggi ialah variabel terikat. Latihan: tulis dua variabel kendalinya.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan membatasi variabel pada rancangan sederhana dan tidak menguraikan model statistik multivariabel.</p>
+<h4>Keterkaitan</h4><p>Identifikasi variabel menyiapkan pembacaan tabel pada subbab C (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menyebut tinggi sebagai variabel bebas hanya karena tinggi paling menonjol dalam tabel hasil.</p>
+</details>
+<details><summary><h3>C. Menilai tabel tinggi tanaman terhadap potensi galat dan pencilan</h3></summary>
+<p><strong>Brief:</strong> Tabel pengamatan perlu diperiksa sebelum digunakan untuk menarik kesimpulan. Pastikan satuan tinggi, waktu ukur, jumlah tanaman, dan label kelompok tercantum dengan jelas. Bandingkan nilai dalam kelompok untuk melihat pola umum, tetapi jangan menganggap setiap perbedaan sebagai efek perlakuan. Galat ukur dapat muncul karena posisi penggaris, titik pangkal yang berbeda, atau pencatatan yang keliru; galat prosedur dapat terjadi bila sebagian pot disiram pada jadwal berbeda. Pencilan adalah nilai yang jauh dari pola data lain, bukan otomatis nilai salah. Periksa catatan asli dan prosedur pengukuran sebelum memutuskan untuk mempertahankan atau mengecualikannya, serta jelaskan alasan keputusan.</p>
+<h4>Tujuan</h4><p>Menemukan kemungkinan satuan tak konsisten atau pencilan dan mengusulkan pemeriksaan yang relevan.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa kelengkapan label dan satuan.</li><li>Bedakan galat ukur dari variasi biologis.</li><li>Telusuri pencilan sebelum membuat keputusan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pencilan \(x_i\) adalah pengamatan yang mencolok berbeda dari pola data, tetapi statusnya perlu diperiksa berdasarkan konteks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Urutkan data, tandai nilai yang jauh, lalu cocokkan dengan catatan ukur dan hitung ringkasan dengan serta tanpa nilai itu.</p>
+<h4>Contoh &amp; latihan</h4><p>Data 8, 9, 9, 10, dan 24 cm memuat nilai yang patut diperiksa, bukan langsung dihapus. Latihan: sebutkan dua pemeriksaan untuk nilai 24 cm.</p>
+<h4>Batas Cakupan</h4><p>Penilaian ini bersifat deskriptif dan tidak menggantikan analisis statistik formal.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan data menguatkan penilaian argumen sebelum menguji hipotesis di subbab D (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menghapus nilai ekstrem hanya karena tidak sesuai dengan hasil yang diharapkan.</p>
+</details>
+<details><summary><h3>D. Menentukan apakah data mendukung atau menolak hipotesis awal</h3></summary>
+<p><strong>Brief:</strong> Hipotesis menyatakan dugaan yang dapat dibandingkan dengan hasil pengamatan, misalnya “tanaman dengan cahaya lebih lama tumbuh lebih tinggi setelah 14 hari”. Untuk menilai dukungan, tentukan terlebih dahulu ukuran hasil dan pola yang diprediksi, lalu bandingkan kelompok perlakuan dan kontrol. Jika hasil searah prediksi, data mendukung hipotesis dalam kondisi percobaan; jika berlawanan, data tidak mendukungnya. Hasil yang hampir sama atau tidak konsisten dapat membuat bukti belum cukup untuk memilih salah satu. Dukungan bukan pembuktian mutlak: ukuran sampel kecil, variasi tanaman, dan faktor kendali yang lemah membatasi kekuatan kesimpulan. Bedakan pula “tidak ada bukti yang cukup” dari “bukti bahwa tidak ada pengaruh”.</p>
+<h4>Tujuan</h4><p>Menetapkan apakah pola data mendukung, bertentangan dengan, atau belum cukup menilai satu hipotesis.</p>
+<h4>Poin bahasan</h4><ul><li>Nyatakan prediksi sebelum membaca hasil.</li><li>Bandingkan hasil antarkelompok secara relevan.</li><li>Batasi klaim sesuai mutu dan jumlah data.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Hipotesis \(H\) didukung data \(D\) bila pola \(D\) sejalan dengan prediksi \(H\), tanpa menjadikan \(H\) pasti benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan prediksi, ringkas hasil tiap kelompok, lalu klasifikasikan bukti sebagai mendukung, bertentangan, atau belum memadai.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika hipotesis memprediksi tanaman bercahaya lebih lama lebih tinggi dan reratanya lebih tinggi, data mendukungnya secara terbatas. Latihan: tentukan status jika rerata kedua kelompok sama.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan signifikansi statistik atau membuktikan hubungan sebab-akibat secara definitif.</p>
+<h4>Keterkaitan</h4><p>Evaluasi bukti menjadi dasar penyusunan kesimpulan berimbang pada subbab E (Howard-Snyder dkk., 2009).</p>
+<h4>Kesalahan umum</h4><p>Menyatakan hipotesis terbukti hanya karena satu hasil sesuai prediksi.</p>
+</details>
+<details><summary><h3>E. Merumuskan kesimpulan berimbang beserta saran uji ulang</h3></summary>
+<p><strong>Brief:</strong> Kesimpulan yang baik menjawab pertanyaan percobaan, menyebutkan pola utama, dan menyatakan batas bukti. Rumuskan klaim sesuai data, misalnya bahwa kelompok dengan perlakuan tertentu menunjukkan tinggi rata-rata lebih besar pada durasi pengamatan yang digunakan. Hindari menyatakan hasil berlaku bagi semua tanaman atau pasti disebabkan oleh satu faktor apabila rancangan belum mengendalikan faktor lain. Saran uji ulang harus memperbaiki kelemahan yang ditemukan, bukan sekadar mengulang tanpa perubahan. Usulan yang konkret mencakup penambahan jumlah tanaman, pengukuran berulang dengan prosedur seragam, pengacakan posisi pot, atau pengujian satu faktor pada satu waktu. Nyatakan pula data tambahan yang perlu dicatat agar hasil berikutnya lebih mudah dibandingkan.</p>
+<h4>Tujuan</h4><p>Menulis kesimpulan yang merujuk pada hasil dan satu saran uji ulang yang dapat dilaksanakan.</p>
+<h4>Poin bahasan</h4><ul><li>Jawab pertanyaan tanpa melampaui data.</li><li>Sebutkan keterbatasan yang berpengaruh.</li><li>Rancang perbaikan yang dapat diuji.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesimpulan berimbang menghubungkan klaim \(C\) dengan bukti \(D\) serta mengakui batas \(L\) yang relevan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis pola hasil, kaitkan dengan hipotesis, sebutkan satu batas, lalu usulkan perubahan prosedur untuk uji ulang.</p>
+<h4>Contoh &amp; latihan</h4><p>Kesimpulan: “Pada 14 hari, kelompok bercahaya lebih lama tumbuh lebih tinggi, tetapi uji ulang dengan lebih banyak pot diperlukan.” Latihan: tambahkan satu kendali yang perlu diperbaiki.</p>
+<h4>Batas Cakupan</h4><p>Saran dibatasi pada perbaikan rancangan dasar, bukan protokol eksperimen tanaman tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Subbab ini merangkum evaluasi data dan argumen menjadi laporan yang dapat ditinjau ulang (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menggeneralisasi hasil dari beberapa pot ke semua tanaman atau menyamakan korelasi dengan sebab pasti.</p>
+</details>
+</details>
+<details><summary><h2>Bab 18: Kajian kasus uji daya serap kertas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi kajian pada perbandingan daya serap tiga jenis kertas melalui uji sederhana, bukan pengujian laboratorium bersertifikat; landasan penalaran: <a href="https://forallx.openlogicproject.org/forallxyyc.pdf">Magnus dkk. (2023)</a>.</p>
+<details><summary><h3>A. Merumuskan hipotesis perbandingan tiga jenis kertas tisu/koran/HVS</h3></summary>
+<p><strong>Brief:</strong> Tetapkan pertanyaan, ukuran daya serap, dan dugaan yang dapat diperiksa dengan data.</p>
+<h4>Tujuan</h4><p>Peserta didik merumuskan satu hipotesis terarah dan satu hipotesis nol untuk membandingkan daya serap tisu, koran, dan HVS.</p>
+<h4>Poin bahasan</h4><ul><li>Tentukan besaran yang dibandingkan, misalnya massa air yang tertahan per gram kertas.</li><li>Nyatakan prediksi sebelum pengujian agar hasil tidak mengubah dugaan awal.</li><li>Bedakan hipotesis terarah dari klaim bahwa ketiga jenis sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Daya serap spesifik \(S\) ialah massa air tertahan dibagi massa kertas kering, sedangkan \(S_T,S_K,S_H\) menyatakan nilai untuk tisu, koran, dan HVS.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis \(H_1:S_T&gt;S_K\) dan \(H_0:S_T=S_K=S_H\), lalu jelaskan bahwa prediksi tersebut diuji, bukan dianggap benar sejak awal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dugaan tisu menyerap lebih banyak air per gram daripada HVS; latihan: rumuskan \(H_1\) dan \(H_0\) untuk dugaan koran menyerap paling sedikit.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak membahas struktur serat atau uji mutu industri; kajian bahan kertas mendalam dirujuk ke buku ilmu material.</p>
+<h4>Keterkaitan</h4><p>Hipotesis menjadi dasar pemilihan bukti dan evaluasi argumen (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Menyebut prediksi sebagai fakta sebelum pengukuran membuat kesimpulan tampak sudah ditentukan.</p>
+</details>
+<details><summary><h3>B. Menetapkan prosedur baku pencelupan, penirisan, dan pencatatan massa/volume</h3></summary>
+<p><strong>Brief:</strong> Samakan perlakuan agar perbedaan hasil lebih mungkin berkaitan dengan jenis kertas.</p>
+<h4>Tujuan</h4><p>Peserta didik menyusun prosedur yang mengendalikan ukuran sampel, waktu pencelupan, dan lama penirisan.</p>
+<h4>Poin bahasan</h4><ul><li>Potong sampel berukuran sama dan catat massa keringnya.</li><li>Gunakan volume air, wadah, waktu pencelupan, serta cara penirisan yang sama.</li><li>Catat massa basah segera setelah penirisan dengan neraca yang sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Massa air tertahan \(m_a\) adalah selisih massa basah \(m_b\) dan massa kering \(m_k\), yaitu \(m_a=m_b-m_k\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Timbang sampel kering, celupkan misalnya 10 detik, tiriskan 30 detik tanpa diperas, timbang kembali, lalu hitung \(S=(m_b-m_k)/m_k\).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sampel 2,0 g menjadi 8,0 g, sehingga air tertahan 6,0 g; latihan: tulis prosedur seragam dan sebutkan tiga variabel kendali.</p>
+<h4>Batas Cakupan</h4><p>Prosedur ini mengukur air tertahan secara operasional, bukan kapasitas serap maksimum; teknik penimbangan presisi dibahas dalam buku metode laboratorium.</p>
+<h4>Keterkaitan</h4><p>Prosedur baku membantu menghasilkan premis yang relevan untuk argumen berbasis bukti (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Mengubah lama penirisan antarjenis kertas mencampur pengaruh bahan dengan pengaruh prosedur.</p>
+</details>
+<details><summary><h3>C. Mengisi tabel data pengulangan tiga kali per jenis kertas</h3></summary>
+<p><strong>Brief:</strong> Catat seluruh hasil mentah agar pengulangan dan perbandingan dapat ditelusuri.</p>
+<h4>Tujuan</h4><p>Peserta didik mengisi tabel sembilan pengukuran dengan satuan dan label jenis kertas yang konsisten.</p>
+<h4>Poin bahasan</h4><ul><li>Ulangi prosedur tiga kali untuk setiap jenis kertas.</li><li>Catat massa kering, massa basah, dan massa air tertahan.</li><li>Jangan menghapus hasil yang berbeda; beri catatan jika terjadi kesalahan prosedural.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ulangan \(i\) untuk jenis \(j\) ditulis \(S_{j,i}\), dengan \(j\in\{T,K,H\}\) dan \(i=1,2,3\).</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi setiap baris untuk satu ulangan dan hitung \(m_a=m_b-m_k\); contoh kolom: jenis, ulangan, \(m_k\) (g), \(m_b\) (g), dan \(m_a\) (g).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh satu baris: tisu, 1, 2,0 g, 7,8 g, 5,8 g; latihan: lengkapi sembilan baris dari pengamatan kelas dan tandai data yang belum lengkap.</p>
+<h4>Batas Cakupan</h4><p>Tiga ulangan cukup untuk latihan awal, tetapi belum mewakili semua merek atau kondisi; rancangan sampel besar dibahas dalam buku statistika.</p>
+<h4>Keterkaitan</h4><p>Pencatatan lengkap menjaga premis tetap dapat diperiksa sebelum argumen dinilai (Magnus dkk., 2023).</p>
+<h4>Kesalahan umum</h4><p>Mencatat hanya rata-rata dan membuang nilai ulangan menyembunyikan variasi serta mengurangi keterlacakan.</p>
+</details>
+<details><summary><h3>D. Menilai sebaran data, rata-rata, dan kesesuaian dengan hipotesis</h3></summary>
+<p><strong>Brief:</strong> Ringkas data tanpa mengabaikan variasi dan bandingkan pola hasil dengan prediksi awal.</p>
+<h4>Tujuan</h4><p>Peserta didik menghitung rata-rata tiap jenis, membandingkan rentang, lalu menilai dukungan data terhadap hipotesis.</p>
+<h4>Poin bahasan</h4><ul><li>Periksa satuan, nilai ekstrem, dan konsistensi prosedur.</li><li>Bandingkan rata-rata serta rentang tiga ulangan untuk tiap jenis.</li><li>Gunakan bahasa “mendukung” atau “belum mendukung”, bukan “membuktikan”.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rata-rata sampel ialah \(\bar S_j=(S_{j,1}+S_{j,2}+S_{j,3})/3\), sedangkan rentang ialah nilai maksimum dikurangi minimum.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung \(\bar S_j\) dan rentang setiap kelompok, bandingkan urutan rata-rata dengan prediksi, lalu periksa apakah sebaran membuat perbedaan sulit ditafsirkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: rata-rata tisu 2,8, koran 1,9, dan HVS 1,2 g/g sejalan dengan dugaan tisu tertinggi; latihan: hitung rata-rata dan rentang dari tiga nilai tiap kelompok.</p>
+<h4>Batas Cakupan</h4><p>Analisis deskriptif ini tidak menetapkan signifikansi statistik atau sebab-akibat; pengujian inferensial dirujuk ke buku statistika.</p>
+<h4>Keterkaitan</h4><p>Menimbang kekuatan bukti dan alternatif penjelasan memperbaiki evaluasi argumen (Groarke, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menganggap rata-rata tertinggi sebagai bukti pasti mengabaikan ukuran sampel kecil dan sebaran data.</p>
+</details>
+<details><summary><h3>E. Laporan akhir kajian kasus yang transparan atas keterbatasan uji</h3></summary>
+<p><strong>Brief:</strong> Sajikan pertanyaan, metode, data, penalaran, dan batas kesimpulan secara terbuka.</p>
+<h4>Tujuan</h4><p>Peserta didik menulis laporan yang memuat hasil utama, alasan kesimpulan, dan sedikitnya dua keterbatasan uji.</p>
+<h4>Poin bahasan</h4><ul><li>Laporkan bahan, ukuran sampel, prosedur, dan semua hasil ulangan.</li><li>Hubungkan kesimpulan dengan data dan hipotesis tanpa klaim berlebihan.</li><li>Nyatakan keterbatasan, seperti merek tunggal, ketelitian neraca, atau variasi penirisan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kesimpulan transparan menyatakan apa yang didukung data, tingkat keterbatasannya, dan informasi yang belum tersedia.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun laporan berurutan: pertanyaan, hipotesis, metode, tabel, ringkasan rata-rata dan rentang, interpretasi, keterbatasan, lalu usulan uji lanjutan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Pada tiga ulangan, tisu memiliki rata-rata tertinggi; hasil ini mendukung dugaan, tetapi belum mewakili semua merek”; latihan: tulis kesimpulan 3–4 kalimat dari tabel kelas.</p>
+<h4>Batas Cakupan</h4><p>Laporan ini tidak menggeneralisasi hasil ke seluruh produk kertas; penyusunan laporan riset formal dibahas dalam buku metodologi penelitian.</p>
+<h4>Keterkaitan</h4><p>Menyebut batas bukti mencegah kesimpulan melampaui premis yang tersedia (Hansen, 2020).</p>
+<h4>Kesalahan umum</h4><p>Menghilangkan hasil yang tidak sesuai dugaan atau keterbatasan membuat laporan bias dan sulit diverifikasi.</p>
+</details>
 </details>
