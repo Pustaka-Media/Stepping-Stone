@@ -384,7 +384,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan composite PK di tabel jembatan M:N yang tidak dirujuk tabel lain dan tidak mengizinkan entri duplikat. 2) Pertimbangkan surrogate key bila baris itu punya entitas anak lagi atau boleh berulang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Tabel <code>PeranPengguna(id_pengguna, id_peran)</code> punya 2 kolom tiap 8 byte (total 16 byte). Tabel ini tidak punya tabel anak, hingga composite PK <code>(id_pengguna, id_peran)</code> langsung mencegah satu pengguna menbisa peran sama dua kali. Latihan: Kapan sebuah composite PK <code>(id_pesanan, id_produk)</code> tidak cocok dipakai? Jawaban: Jika satu pesanan boleh punya dua baris terpisah untuk produk sama (mis. varian catatan berbeda).</p>
+<p>Contoh: Tabel <code>PeranPengguna(id_pengguna, id_peran)</code> punya 2 kolom tiap 8 byte (total 16 byte). Tabel ini tidak punya tabel anak, hingga composite PK <code>(id_pengguna, id_peran)</code> langsung mencegah satu pengguna mendapat peran sama dua kali. Latihan: Kapan sebuah composite PK <code>(id_pesanan, id_produk)</code> tidak cocok dipakai? Jawaban: Jika satu pesanan boleh punya dua baris terpisah untuk produk sama (mis. varian catatan berbeda).</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: tata letak indeks composite (Buku 03).</p>
 <h4>Keterkaitan</h4>
@@ -857,7 +857,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Identifikasi tabel sisi-1 dan tabel sisi-N. 2) Salin PK sisi-1 ke sisi-N sebagai FK. 3) Setel <code>NOT NULL</code> jika sisi-N berpartisipasi total.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Relasi <code>1 Kategori</code> punya <code>N Produk</code>. Tabel <code>Produk</code> menbisa kolom <code>id_kategori FK</code>. Jika ada 15 kategori dan 3.000 produk, tabel <code>Kategori</code> tetap berukuran 15 baris tanpa pengulangan nama produk. Latihan: Di mana atribut <code>tanggal_gabung</code> diletakkan pada relasi 1 Departemen punya N Karyawan? Jawaban: Di tabel <code>Karyawan</code> (sisi N).</p>
+<p>Contoh: Relasi <code>1 Kategori</code> punya <code>N Produk</code>. Tabel <code>Produk</code> mendapat kolom <code>id_kategori FK</code>. Jika ada 15 kategori dan 3.000 produk, tabel <code>Kategori</code> tetap berukuran 15 baris tanpa pengulangan nama produk. Latihan: Di mana atribut <code>tanggal_gabung</code> diletakkan pada relasi 1 Departemen punya N Karyawan? Jawaban: Di tabel <code>Karyawan</code> (sisi N).</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: indeks pada kolom FK (Buku 03).</p>
 <h4>Keterkaitan</h4>
@@ -963,7 +963,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Baca aturan bisnis dengan teliti (mis. "Satu NIM hanya dimiliki satu mahasiswa"). 2) Tuliskan arah panah dari penentu (determinan) ke yang ditentukan (<code>nim -> nama, tanggal_lahir</code>). 3) Jangan menyimpulkan FD hanya dari 3 baris sampel data.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada data sampel 5 baris, kebetulan setiap kota hanya punya 1 pelanggan hingga tampak seolah <code>kota -> nama_pelanggan</code>. Namun menurut aturan bisnis, satu kota bisa dihuni ribuan pelanggan; maka <code>kota -> nama_pelanggan</code> tidak berlaku, adalah <code>id_pelanggan -> nama_pelanggan, kota</code>. Latihan: Jika satu kode pos selalu berada di tepat satu kota, bagaimana penulisan FD-nya? Jawaban: <code>kode_pos -> kota</code>.</p>
+<p>Contoh: Pada data sampel 5 baris, kebetulan setiap kota hanya punya 1 pelanggan hingga tampak seolah <code>kota -> nama_pelanggan</code>. Namun menurut aturan bisnis, satu kota bisa dihuni ribuan pelanggan; maka <code>kota -> nama_pelanggan</code> tidak berlaku, melainkan <code>id_pelanggan -> nama_pelanggan, kota</code>. Latihan: Jika satu kode pos selalu berada di tepat satu kota, bagaimana penulisan FD-nya? Jawaban: <code>kode_pos -> kota</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: multi-valued dependency (dibahas sekilas di Bab 15).</p>
 <h4>Keterkaitan</h4>
@@ -1041,7 +1041,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan Decomposition untuk mengubah setiap FD menjadi ber-atribut tunggal di sisi kanan. 2) Gunakan Union untuk merapikan tabel sama sisi kirinya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: FD <code>id_karyawan -> {nama, gaji, divisi}</code> dipecah menjadi 3 FD atomik di kanan: <code>id_karyawan -> nama</code>, <code>id_karyawan -> gaji</code>, dan <code>id_karyawan -> divisi</code>. Sebaliknya, dari <code>{id_pesanan, id_produk} -> qty</code> tak boleh diturunkan <code>id_pesanan -> qty</code>. Latihan: Jika diketahui <code>A -> B</code> dan <code>BC -> D</code>, FD baru apa yang dibisa dengan Pseudotransitivity? Jawaban: <code>AC -> D</code>.</p>
+<p>Contoh: FD <code>id_karyawan -> {nama, gaji, divisi}</code> dipecah menjadi 3 FD atomik di kanan: <code>id_karyawan -> nama</code>, <code>id_karyawan -> gaji</code>, dan <code>id_karyawan -> divisi</code>. Sebaliknya, dari <code>{id_pesanan, id_produk} -> qty</code> tak boleh diturunkan <code>id_pesanan -> qty</code>. Latihan: Jika diketahui <code>A -> B</code> dan <code>BC -> D</code>, FD baru apa yang didapat dengan Pseudotransitivity? Jawaban: <code>AC -> D</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: aturan inferensi non-FD.</p>
 <h4>Keterkaitan</h4>
@@ -1102,7 +1102,7 @@
 <h4>Keterkaitan</h4>
 <p>Menjadi alat hitung inti untuk mencari candidate key pada subbab B dan uji BCNF di Bab 13.</p>
 <h4>Kesalahan umum</h4>
-<p>Berhenti jalankan iterasi setelah 1 kali lewat padahal atribut baru yang masuk memicu FD di baris atas.</p>
+<p>Berhenti melakukan iterasi setelah 1 kali lewat padahal atribut baru yang masuk memicu FD di baris atas.</p>
 <p><strong>Sumber:</strong> Silberschatz et al. (2020), Database System Concepts, Bab 7.4-7.5 (Functional Dependencies & Normal Forms).</p>
 </details>
 <details>
@@ -1121,7 +1121,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Kelompokkan atribut menjadi L (kiri saja/tidak muncul di kanan), R (kanan saja), dan LR (muncul di kedua sisi). 2) Uji <code>L+</code>. 3) Jika belum mencakup semua atribut, tambahkan kombinasi dari kelompok LR bertahap dan cek minimalitasnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Relasi <code>R(A, B, C, D)</code> dengan <code>F = {A -> B, B -> C, C -> A}</code> dan <code>D</code> hanya di kiri (tidak muncul di kanan). Kelompok tanpa sisi kanan = <code>{D}</code>, LR = <code>{A, B, C}</code>. Karena <code>{D}+ = {D}</code> belum penuh, uji <code>{A, D}+ = {A, B, C, D}</code>, <code>{B, D}+ = {A, B, C, D}</code>, <code>{C, D}+ = {A, B, C, D}</code>. Terbisa tepat 3 candidate key: <code>{A,D}</code>, <code>{B,D}</code>, <code>{C,D}</code>. Latihan: Pada <code>R(A, B, C)</code> dengan <code>A -> B</code> dan <code>B -> C</code>, apa satu-satunya candidate key-nya? Jawaban: <code>{A}</code>.</p>
+<p>Contoh: Relasi <code>R(A, B, C, D)</code> dengan <code>F = {A -> B, B -> C, C -> A}</code> dan <code>D</code> hanya di kiri (tidak muncul di kanan). Kelompok tanpa sisi kanan = <code>{D}</code>, LR = <code>{A, B, C}</code>. Karena <code>{D}+ = {D}</code> belum penuh, uji <code>{A, D}+ = {A, B, C, D}</code>, <code>{B, D}+ = {A, B, C, D}</code>, <code>{C, D}+ = {A, B, C, D}</code>. Terdapat tepat 3 candidate key: <code>{A,D}</code>, <code>{B,D}</code>, <code>{C,D}</code>. Latihan: Pada <code>R(A, B, C)</code> dengan <code>A -> B</code> dan <code>B -> C</code>, apa satu-satunya candidate key-nya? Jawaban: <code>{A}</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: kompleksitas NP-complete untuk kasus graf FD ekstrem dengan ratusan atribut.</p>
 <h4>Keterkaitan</h4>
@@ -1393,7 +1393,7 @@
 <p><strong>Catatan:</strong> Memecah tabel berdependensi parsial menjadi beberapa tabel yang bersih dan tetap terhubung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu jalankan dekomposisi 2NF tanpa kehilangan satu pun fakta bisnis.</p>
+<p>Mampu melakukan dekomposisi 2NF tanpa kehilangan satu pun fakta bisnis.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Untuk setiap himpunan bagian kunci <code>K_part</code> yang menentukan atribut non-prime <code>A</code>, buat tabel baru <code>(K_part, A)</code> dengan PK <code>K_part</code>.</li>
@@ -1483,7 +1483,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pastikan tabel sudah 2NF. 2) Daftar semua FD non-trivial. 3) Cek setiap FD: jika sisi kiri bukan superkey dan sisi kanan bukan prime, maka tabel melanggar 3NF.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dari Bab 11C tersisa tabel <code>HeaderFaktur(no_faktur PK, tgl, id_cust, nama_cust)</code>. Terbisa FD <code>no_faktur -> id_cust</code> dan <code>id_cust -> nama_cust</code>. Karena <code>id_cust</code> bukan superkey dan <code>nama_cust</code> bukan prime, tabel ini melanggar 3NF. Latihan: Jika tabel <code>HeaderFaktur</code> hanya berisi <code>(no_faktur, tgl, id_cust)</code> dan <code>id_cust</code> merujuk ke tabel <code>Pelanggan</code>, apakah tabel <code>HeaderFaktur</code> sudah 3NF? Jawaban: Ya.</p>
+<p>Contoh: Dari Bab 11C tersisa tabel <code>HeaderFaktur(no_faktur PK, tgl, id_cust, nama_cust)</code>. Terdapat FD <code>no_faktur -> id_cust</code> dan <code>id_cust -> nama_cust</code>. Karena <code>id_cust</code> bukan superkey dan <code>nama_cust</code> bukan prime, tabel ini melanggar 3NF. Latihan: Jika tabel <code>HeaderFaktur</code> hanya berisi <code>(no_faktur, tgl, id_cust)</code> dan <code>id_cust</code> merujuk ke tabel <code>Pelanggan</code>, apakah tabel <code>HeaderFaktur</code> sudah 3NF? Jawaban: Ya.</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: kondisi langka ketika syarat (2) <code>A</code> prime memicu pelanggaran BCNF (Bab 13).</p>
 <h4>Keterkaitan</h4>
@@ -1522,7 +1522,7 @@
 <p><strong>Catatan:</strong> Memecah tabel berdependensi transitif menjadi tabel induk baru tanpa kehilangan tautan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu jalankan dekomposisi 3NF dengan rapi dan menetapkan FK yang tepat.</p>
+<p>Mampu melakukan dekomposisi 3NF dengan rapi dan menetapkan FK yang tepat.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Untuk setiap rantai transitif <code>PK -> B -> C</code>, pindahkan <code>(B, C)</code> ke tabel baru dengan <code>B</code> sebagai PK.</li>
@@ -1650,7 +1650,7 @@
 <p><strong>Catatan:</strong> Memecah tabel berdasar FD pelanggar BCNF hingga semua tabel pecahan memenuhi syarat superkey.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu menjalankan algoritma dekomposisi BCNF hingga tuntas.</p>
+<p>Mampu melakukan algoritma dekomposisi BCNF hingga tuntas.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Jika ditemukan FD non-trivial <code>X -> Y</code> di tabel <code>R</code> di mana <code>X</code> bukan superkey, pecah <code>R</code> menjadi dua tabel: <code>R1 = (X ∪ Y)</code> dan <code>R2 = (R - (Y - X))</code>.</li>
@@ -1778,7 +1778,7 @@
 <p><strong>Catatan:</strong> Menguji keutuhan lossless-join bila sebuah tabel dipecah langsung menjadi tiga tabel atau lebih.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu menjalankan algoritma matriks <code>a_i</code> dan <code>b_ij</code> untuk menguji dekomposisi multi-tabel.</p>
+<p>Mampu melakukan algoritma matriks <code>a_i</code> dan <code>b_ij</code> untuk menguji dekomposisi multi-tabel.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Uji biner tidak cukup bila ada 3+ tabel pecahan sekaligus.</li>
@@ -1807,7 +1807,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Dekomposisi disebut <em>dependency-preserving</em> jika gabungan semua FD lokal di tiap tabel pecahan (<code>F_1 ∪ F_2 ∪ ... ∪ F_k</code>) ekuivalen dengan <code>F</code>.</li>
-<li>Artinya setiap aturan bisnis bisa diverifikasi pada satu tabel saja tanpa harus jalankan JOIN mahal saat setiap <code>INSERT/UPDATE</code>.</li>
+<li>Artinya setiap aturan bisnis bisa diverifikasi pada satu tabel saja tanpa harus menjalankan JOIN mahal saat setiap <code>INSERT/UPDATE</code>.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Uji cepat tanpa menghitung semua <code>F+</code>: untuk tiap <code>α -> β ∈ F</code>, mulai <code>result = α</code>, lalu ulangi <code>result = result ∪ ((result ∩ R_i)+ ∩ R_i)</code> untuk tiap tabel <code>R_i</code>; bila <code>β ⊆ result</code>, maka FD itu terjaga.</p>
@@ -1919,7 +1919,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cek apakah tabel 3-arah menyimpan pola aturan kombinasi berulang yang sebenarnya berasal dari 3 hubungan berpasangan. 2) Jika tiada aturan simetris bisnis seperti itu, pertahankan sebagai 1 tabel ternary.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Terbisa 2 agen, 2 perusahaan, dan 2 produk yang memenuhi aturan kombinasi simetris hingga membentuk 6 baris di tabel ternary, padahal hanya berasal dari 2+2+2 = 6 fakta berpasangan yang jauh lebih ringkas dan bebas anomali penyisipan saat dipecah menjadi 3 tabel binary. Latihan: Apakah setiap tabel ternary otomatis melanggar 5NF? Jawaban: Tidak, sebagian besar relasi ternary murni (mis. Pemasok-Proyek-Komponen tanpa aturan implikasi siklik) sudah langsung 5NF.</p>
+<p>Contoh: Terdapat 2 agen, 2 perusahaan, dan 2 produk yang memenuhi aturan kombinasi simetris hingga membentuk 6 baris di tabel ternary, padahal hanya berasal dari 2+2+2 = 6 fakta berpasangan yang jauh lebih ringkas dan bebas anomali penyisipan saat dipecah menjadi 3 tabel binary. Latihan: Apakah setiap tabel ternary otomatis melanggar 5NF? Jawaban: Tidak, sebagian besar relasi ternary murni (mis. Pemasok-Proyek-Komponen tanpa aturan implikasi siklik) sudah langsung 5NF.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya pengenalan sekilas sesuai Batas Cakupan buku.</p>
 <h4>Keterkaitan</h4>
@@ -2009,7 +2009,7 @@
 <p>Menjadi jembatan penyeimbang dari kemurnian 3NF (Bab 12) ke kebutuhan dunia nyata.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan denormalisasi dini sebelum aplikasi berjalan atau tanpa membuat jalur pembaruan yang konsisten.</p>
-<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models & Star Schema).</p>
+<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models; Storage and Retrieval).</p>
 </details>
 <details>
 <summary><h3>B. Teknik Denormalisasi Umum: Kolom Agregat, Salinan Master, dan Tabel Ringkasan</h3></summary>
@@ -2035,7 +2035,7 @@
 <p>Terapkan prinsip source of truth pada data warehouse dan pelaporan Indonesia (Bab 19).</p>
 <h4>Kesalahan umum</h4>
 <p>Menghapus data detail 3NF setelah membuat tabel ringkasan hingga data tidak bisa diaudit ulang.</p>
-<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 14 & Bab 29 (Data Warehousing).</p>
+<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 9 & Bab 14-15 (Pemetaan EER & Normalisasi).</p>
 </details>
 <details>
 <summary><h3>C. OLTP vs OLAP: Mengapa Data Warehouse Memakai Skema Berbeda</h3></summary>
@@ -2140,7 +2140,7 @@
 <p>Mengembangkan relasi rekursif dasar dari Bab 4E.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengubah <code>parent_id</code> di Path Enumeration tanpa memperbarui semua string jalur anak-anak di bawahnya.</p>
-<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models & Star Schema).</p>
+<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models; Storage and Retrieval).</p>
 </details>
 <details>
 <summary><h3>B. Asosiasi Polimorfik: Mengapa FK Tunggal Gagal dan Tiga Solusi Amannya</h3></summary>
@@ -2165,7 +2165,7 @@
 <p>Terapkan aturan integritas referensial dari Bab 4A dan pemetaan EER dari Bab 7F.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengizinkan kedua kolom FK terisi bersamaan atau keduanya NULL pada pola Exclusive Arc karena lupa memasang constraint <code>CHECK</code>.</p>
-<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 14 & Bab 29 (Data Warehousing).</p>
+<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 9 & Bab 14-15 (Pemetaan EER & Normalisasi).</p>
 </details>
 <details>
 <summary><h3>C. Pola Entity-Attribute-Value (EAV): Kegunaan Terbatas dan Bahayanya</h3></summary>
@@ -2190,7 +2190,7 @@
 <p>Menegaskan pentingnya skema relasional terstruktur (Bab 1) dibanding skema serba-generik.</p>
 <h4>Kesalahan umum</h4>
 <p>Mendesain semua aplikasi memakai tabel EAV dengan alasan "agar tak perlu mengubah skema lagi nanti".</p>
-<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models & Star Schema).</p>
+<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models; Storage and Retrieval).</p>
 </details>
 <details>
 <summary><h3>D. Desain Tabel Audit Log dan Riwayat Perubahan</h3></summary>
@@ -2215,7 +2215,7 @@
 <p>Berkaitan dengan konsep data temporal pada Bab 18.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencampur riwayat perubahan ke dalam tabel master sama hingga kunci unik bertabrakan.</p>
-<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models & Star Schema).</p>
+<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models; Storage and Retrieval).</p>
 </details>
 <details>
 <summary><h3>E. Penggunaan Tabel Lookup (Referensi) vs ENUM Database</h3></summary>
@@ -2269,7 +2269,7 @@
 <p>Lengkapi penanganan snapshot harga transaksi dari Bab 11E.</p>
 <h4>Kesalahan umum</h4>
 <p>Menimpa langsung kolom <code>tarif</code> di tabel master hingga perhitungan ulang faktur lama menjadi salah.</p>
-<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 14 & Bab 29 (Data Warehousing).</p>
+<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 26 (Enhanced Data Models: Temporal Databases).</p>
 </details>
 <details>
 <summary><h3>B. Soft Delete (deleted_at) vs Hard Delete dan Jebakan Unique Key</h3></summary>
@@ -2344,7 +2344,7 @@
 <p>Siapkan teknik refactoring aman untuk mempraktikkan audit normalisasi Bab 20.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjalankan <code>DROP COLUMN</code> bersamaan dengan rilis kode baru hingga request yang sedang berjalan langsung error.</p>
-<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models & Star Schema).</p>
+<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 4 (Encoding and Evolution).</p>
 </details>
 <details>
 <summary><h3>E. Ringkasan Pertimbangan Desain Skema untuk Aplikasi Modern</h3></summary>
@@ -2397,7 +2397,7 @@
 <p>Terapkan 3NF (Bab 12) dan snapshot transaksi (Bab 11E) pada konteks lokal Indonesia.</p>
 <h4>Kesalahan umum</h4>
 <p>Membiarkan pengguna mengetik nama kota/provinsi secara bebas tanpa tabel referensi wilayah saat menghitung tarif kirim.</p>
-<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 14 & Bab 29 (Data Warehousing).</p>
+<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 9 & Bab 14-15 (Pemetaan EER & Normalisasi).</p>
 </details>
 <details>
 <summary><h3>B. Skema Aplikasi HRIS &amp; Penggajian Karyawan (NIK, NPWP, BPJS, PTKP)</h3></summary>
@@ -2421,7 +2421,7 @@
 <p>Menggabungkan materi Surrogate Key (Bab 5), 3NF (Bab 12), dan Data Temporal (Bab 18A).</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai <code>nik_ktp</code> sebagai PK di semua tabel anak atau hanya menyimpan kolom statis <code>gaji_pokok_1, tunjangan_1..5</code> (melanggar 1NF).</p>
-<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 14 & Bab 29 (Data Warehousing).</p>
+<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 9 & Bab 14-15 (Pemetaan EER & Normalisasi).</p>
 </details>
 <details>
 <summary><h3>C. Skema Data Warehouse Ritel/UMKM Nasional (Star Schema Penjualan)</h3></summary>
@@ -2471,7 +2471,7 @@
 <p>Menghilangkan repeating group (Bab 10B) dan menerapkan tabel jembatan M:N (Bab 7D).</p>
 <h4>Kesalahan umum</h4>
 <p>Membatasi jumlah obat atau diagnosis per kunjungan dengan membuat kolom tetap bernomor urut.</p>
-<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 14 & Bab 29 (Data Warehousing).</p>
+<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 9 & Bab 14-15 (Pemetaan EER & Normalisasi).</p>
 </details>
 <details>
 <summary><h3>E. Ringkasan Pola Penyesuaian Desain Skema untuk Konteks Lokal</h3></summary>
@@ -2496,7 +2496,7 @@
 <p>Menjadi rangkuman praktis sebelum bab penutup Audit Desain Skema (Bab 20).</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan kode wilayah atau nomor identitas pribadi mentah sebagai primary key di semua tabel turunan.</p>
-<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models & Star Schema).</p>
+<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models; Storage and Retrieval).</p>
 </details>
 </details>
 <details>
@@ -2548,8 +2548,8 @@
 <h4>Keterkaitan</h4>
 <p>Terapkan pola Expand-and-Contract (Bab 18D) khusus untuk perbaikan normalisasi.</p>
 <h4>Kesalahan umum</h4>
-<p>Langsung menjalankan perintah pengubahan struktur berat pada semua tabel saat jam kerja sibuk.</p>
-<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 2-3 (Data Models & Star Schema).</p>
+<p>Langsung melakukan perintah pengubahan struktur berat pada semua tabel saat jam kerja sibuk.</p>
+<p><strong>Sumber:</strong> Kleppmann (2017), DDIA, Bab 4 (Encoding and Evolution).</p>
 </details>
 <details>
 <summary><h3>C. Menguji Kualitas Skema dengan Skenario Anomali dan Kueri Inti</h3></summary>
@@ -2573,7 +2573,7 @@
 <p>Menguji kembali semua materi Bab 2 dan Bab 10-12.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyetujui desain ERD hanya berdasar tampilan diagramnya tanpa pernah mensimulasikan skenario data nyata.</p>
-<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 14 & Bab 29 (Data Warehousing).</p>
+<p><strong>Sumber:</strong> Elmasri & Navathe (2016), Fundamentals of Database Systems, Bab 9 & Bab 14-15 (Pemetaan EER & Normalisasi).</p>
 </details>
 <details>
 <summary><h3>D. Daftar Periksa (Checklist) Review Desain Database Tim</h3></summary>
@@ -2618,7 +2618,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Terapkan checklist Bab 20D pada proyek saat ini. 2) Lanjutkan ke Buku 06 untuk mempelajari cara menyederhanakan akses skema ternormalisasi melalui View (termasuk Materialized View untuk denormalisasi baca) dan Trigger.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Setelah semua 20 bab dan 102 subbab dikuasai, pembaca bisa memetakan ERD ke tabel 3NF, membuktikan lossless-join dengan Chase test, serta merancang Star Schema ritel Indonesia. Latihan: Topik apa yang sengaja dikecualikan dari Buku 05 dan menjadi fokus Buku 01 serta Buku 06? Jawaban: Sintaks dasar SQL query (Buku 01) serta View, Trigger, dan Stored Procedure (Buku 06).</p>
+<p>Contoh: Setelah semua 20 bab dan 101 subbab dikuasai, pembaca bisa memetakan ERD ke tabel 3NF, membuktikan lossless-join dengan Chase test, serta merancang Star Schema ritel Indonesia. Latihan: Topik apa yang sengaja dikecualikan dari Buku 05 dan menjadi fokus Buku 01 serta Buku 06? Jawaban: Sintaks dasar SQL query (Buku 01) serta View, Trigger, dan Stored Procedure (Buku 06).</p>
 <h4>Batas Cakupan</h4>
 <p>Di luar cakupan: materi lanjutan Buku 06 (view, trigger, stored procedure) maupun Buku 07-12 (Basis Data NoSQL).</p>
 <h4>Keterkaitan</h4>
