@@ -624,7 +624,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Rasio perubahan amplitudo: R = A_t/A_0. Perubahan relatif: ΔA% = 100(A_t − A_0)/A_0, dengan A_0 sebagai amplitudo rujukan dan A_t sebagai hasil terbaru.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada pompa 1.480 RPM, amplitudo 1x meningkat dari 1,2 menjadi 1,8 mm/s RMS. R = 1,8/1,2 = 1,50 dan ΔA = 50%. Latihan: jika komponen 2x tetap 0,4 mm/s, berapa kenaikan 1x? (kunci: 0,6 mm/s).</p>
 <h4>Batas Cakupan</h4><p>Kenaikan rasio tidak membuktikan unbalance. Verifikasi perubahan fase, beban, kekencangan sensor, dan pembacaan pada arah radial maupun aksial sebelum menetapkan sumber.</p>
-<h4>Keterkaitan</h4><p>Pemilihan indikator mengikuti prinsip evaluasi getaran dan diagnosis spektrum dalam ISO 13373-3:2015 serta ISO 13373-3:2015; mekanisme eksitasi dibahas di Buku 27.</p>
+<h4>Keterkaitan</h4><p>Pemilihan indikator mengikuti prinsip evaluasi getaran dan diagnosis spektrum dalam ISO 20816-3:2022 serta ISO 13373-3:2015; mekanisme eksitasi dibahas di Buku 27.</p>
 <p><strong>Sumber:</strong> ISO 13373-3:2015; Mobius Institute, materi analisis getaran.</p>
 </details>
 <details>
@@ -1093,7 +1093,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada motor 2.940 RPM, 1×RPM = 49 Hz dan 2×RPM = 98 Hz. Puncak 98 Hz dapat berimpit dengan komponen mekanis 2×RPM, sedangkan suplai 50 Hz memiliki 2f_line = 100 Hz. Selisih terhadap 98 Hz sekitar 2,0%, sehingga resolusi spektrum dan kestabilan kecepatan menentukan apakah keduanya dapat dibedakan. Latihan: berapa 2×RPM pada 1.470 RPM? (kunci: 49 Hz).</p>
 <h4>Batas Cakupan</h4><p>Perubahan amplitudo setelah motor dimatikan dapat membantu, tetapi penghentian tidak terkendali mengubah RPM dan kondisi beban. Jangan mengandalkan satu uji lapangan sebagai bukti tunggal.</p>
 <h4>Keterkaitan</h4><p>Kehati-hatian ini menjaga agar indikasi elektrikal tidak tertukar dengan misalignment atau kelonggaran yang juga dapat menghasilkan harmonik.</p>
-<p><strong>Sumber:</strong> ISO 13373-3:2015, panduan pengukuran dan interpretasi; ISO 13373-3:2015 (pedoman diagnosis getaran mesin).</p>
+<p><strong>Sumber:</strong> ISO 13373-3:2015, panduan pengukuran, interpretasi, dan diagnosis getaran mesin; ISO 20816-3:2022.</p>
 </details>
 <details>
 <summary><h3>C. Getaran Elektrikal Motor dan Cara Membedakannya dengan Getaran Mekanis Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
