@@ -2,4370 +2,3370 @@
 
 <h2>Daftar Bab Buku 23</h2>
 
-<p><strong>Batas Cakupan:</strong> pewarnaan simpul, nomor kromatik, dan algoritma Welsh-Powell beserta peringatan bahwa pewarnaan berwarna k tidak berarti nomor kromatik tepat k; graf planar menjadi milik Buku 22, kecocokan serta pewarnaan sisi menjadi milik Buku 30, penjadwalan terapan menjadi milik cabang Matematika Terapan.</p>
+<p><strong>Batas Cakupan:</strong> pewarnaan simpul sejati, nomor kromatik $\chi(G)$, graf bipartit, batas bawah ($\omega(G)$, $|V(G)|/\alpha(G)$, konstruksi Mycielski), batas atas ($\Delta(G)+1$, Teorema Brooks), algoritme rakus, Welsh-Powell, DSATUR, <em>smallest-last</em>, pewarnaan peta dan graf dual, Teorema Lima Warna serta pengantar status Teorema Empat Warna, polinom kromatik $P(G,k)$, pengantar kompleksitas $k$-pewarnaan, dan pemodelan graf konflik sederhana—beserta peringatan utama bahwa pewarnaan sah dengan $k$ warna <strong>tidak</strong> otomatis berarti $\chi(G)=k$. Teori graf planar, formula Euler, dan teorema Kuratowski menjadi milik Buku 22; pencocokan (<em>matching</em>) serta pewarnaan sisi menjadi milik Buku 30; dan optimasi penjadwalan terapan penuh menjadi milik cabang Matematika Terapan.</p>
+
+<ul>
+  <li>Bab 1: Gagasan Pewarnaan Simpul Sejati dan Kelas Warna (5 subbab)</li>
+  <li>Bab 2: Nomor Kromatik chi(G) dan Pembuktian Dua Arah (6 subbab)</li>
+  <li>Bab 3: Pewarnaan Graf Dasar: Kosong, Lengkap, Lintasan, dan Siklus (5 subbab)</li>
+  <li>Bab 4: Pewarnaan Graf Bipartit dan Ciri Siklus Ganjil (6 subbab)</li>
+  <li>Bab 5: Batas Bawah Nomor Kromatik: Klik dan Himpunan Bebas (5 subbab)</li>
+  <li>Bab 6: Graf Bebas Segitiga dan Konstruksi Mycielski (5 subbab)</li>
+  <li>Bab 7: Algoritme Rakus (Greedy Coloring) dan Pengaruh Urutan Simpul (6 subbab)</li>
+  <li>Bab 8: Batas Atas Derajat Maksimum dan Teorema Brooks (6 subbab)</li>
+  <li>Bab 9: Algoritme Welsh-Powell dan Evaluasi Batas Atasnya (5 subbab)</li>
+  <li>Bab 10: Heuristik Lanjutan: DSATUR dan Urutan Terkecil-Terakhir (6 subbab)</li>
+  <li>Bab 11: Pewarnaan Peta, Graf Dual, dan Pengantar Wilayah (5 subbab)</li>
+  <li>Bab 12: Teorema Lima Warna dan Teknik Rantai Kempe (5 subbab)</li>
+  <li>Bab 13: Teorema Empat Warna: Sejarah, Gagasan, dan Status Pembuktian (5 subbab)</li>
+  <li>Bab 14: Polinom Kromatik P(G,k) dan Prinsip Hapus-Kontraksi (6 subbab)</li>
+  <li>Bab 15: Operasi Graf, Pewarnaan Gabungan, dan Batas Produk (5 subbab)</li>
+  <li>Bab 16: Pengantar Kompleksitas Pewarnaan dan Keputusan k-Warna (5 subbab)</li>
+  <li>Bab 17: Pemodelan Graf Konflik: Jadwal Ujian, Frekuensi, dan Register (6 subbab)</li>
+  <li>Bab 18: Kesalahan Umum dan Audit Argumen Pewarnaan (5 subbab)</li>
+  <li>Bab 19: Studi Kasus Sintesis dan Proyek Perbandingan Algoritme (6 subbab)</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Gagasan pewarnaan simpul</h2></summary>
+<summary><h2>Bab 1: Gagasan Pewarnaan Simpul Sejati dan Kelas Warna</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui warna berbeda untuk bertetangga; Contoh peta wilayah; Membedakan pewarnaan simpul dan sisi; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan pewarnaan simpul sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka membangun intuisi pewarnaan simpul sejati pada graf sederhana tanpa gelung maupun sisi ganda, membedakannya dari pewarnaan sisi dan pewarnaan wilayah, serta merumuskan konsep kelas warna sebagai partisi himpunan simpul ke dalam himpunan bebas (Diestel, 2017; West, 2001).</p>
 
   <details>
-  <summary><h3>A. Warna berbeda untuk bertetangga</h3></summary>
+  <summary><h3>A. Motivasi Konflik Berpasangan dan Pemodelan Simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan warna berbeda untuk bertetangga secara tepat dalam rangkaian gagasan pewarnaan simpul. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai warna berbeda untuk bertetangga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengubah situasi larangan berpasangan menjadi graf sederhana dengan simpul sebagai objek dan sisi sebagai pasangan yang tidak boleh berbagi label warna. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok warna berbeda untuk bertetangga dalam gagasan pewarnaan simpul</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Identifikasi objek diskrit; pasangan tak serasi; alasan membatasi pada graf sederhana; pengecualian gelung yang membatalkan pewarnaan sejati.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti warna berbeda untuk bertetangga sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — warna berbeda untuk bertetangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pewarnaan simpul, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Graf sederhana $G=(V,E)$; himpunan warna $C=\{1,2,\dots,k\}$; fungsi pewarnaan $c:V\to C$; relasi ketetanggaan $uv\in E$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur warna berbeda untuk bertetangga diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi warna berbeda untuk bertetangga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah pemodelan: daftar seluruh entitas ke $V$, hubungkan pasangan yang saling bentrok dengan sisi $uv\in E$, abaikan arah dan duplikasi sisi, lalu periksa keberadaan gelung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus warna berbeda untuk bertetangga dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada warna berbeda untuk bertetangga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data warna berbeda untuk bertetangga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang warna berbeda untuk bertetangga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Empat komite (A, B, C, D) memiliki bentrok AB, AC, dan CD. Pewarnaan $c(A)=1, c(B)=2, c(C)=2, c(D)=1$ valid; latihan: tambahkan bentrok BD dan periksa apakah dua warna masih cukup.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pewarnaan simpul dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh peta wilayah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup pewarnaan simpul pada graf sederhana tak berarah; representasi matriks dan daftar ketetanggaan mengikuti Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, warna berbeda untuk bertetangga meletakkan bekal bagi seluruh rangkaian gagasan pewarnaan simpul. Ke depan, hasilnya diteruskan ke "Contoh peta wilayah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil warna berbeda untuk bertetangga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh peta wilayah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh peta wilayah secara tepat dalam rangkaian gagasan pewarnaan simpul. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh peta wilayah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh peta wilayah dalam gagasan pewarnaan simpul</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh peta wilayah, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — contoh peta wilayah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pewarnaan simpul, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh peta wilayah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh peta wilayah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pewarnaan simpul yang memuat contoh peta wilayah: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada contoh peta wilayah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh peta wilayah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh peta wilayah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pewarnaan simpul. Ruang subbab sebelumnya ("Warna berbeda untuk bertetangga") dan subbab berikutnya ("Membedakan pewarnaan simpul dan sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Warna berbeda untuk bertetangga" sebagai bekal masuk; tanpa bekal itu, contoh peta wilayah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membedakan pewarnaan simpul dan sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyambung konsep dasar simpul dan sisi dari Buku 17 ke fungsi pelabelan warna di Bab 1B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh peta wilayah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Sering menganggap dua objek tanpa konflik harus dihubungkan sisi atau memasukkan gelung sebagai konflik normal tanpa menyadari gelung membuat graf mustahil diwarnai sejati.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Membedakan pewarnaan simpul dan sisi</h3></summary>
+  <summary><h3>B. Definisi Formal Pewarnaan Simpul Sejati (k-Coloring)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membedakan pewarnaan simpul dan sisi secara tepat dalam rangkaian gagasan pewarnaan simpul. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membedakan pewarnaan simpul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan syarat matematis pewarnaan sejati $k$-warna sebagai pemetaan $c:V\to\{1,\dots,k\}$ yang memisahkan setiap ujung sisi. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membedakan pewarnaan simpul dalam gagasan pewarnaan simpul</li>
-    <li>Pokok sisi pada subbab ini</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Syarat $c(u)\neq c(v)$ untuk setiap $uv\in E$; makna kata sejati (proper); perbedaan antara menggunakan paling banyak $k$ warna dan tepat $k$ warna.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membedakan pewarnaan simpul dan sisi, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — membedakan pewarnaan simpul; sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pewarnaan simpul. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pewarnaan-$k$ sejati: $c:V\to[k]$ dengan $\forall uv\in E,\ c(u)\neq c(v)$; predikat $G$ bersifat $k$-terwarnai ($k$-colorable).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membedakan pewarnaan simpul dan sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membedakan pewarnaan simpul dan sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji validitas pewarnaan: iterasi seluruh sisi $e=uv\in E$; bila ditemukan satu sisi dengan $c(u)=c(v)$, tolak pewarnaan dan catat sisi pelanggar sebagai saksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pewarnaan simpul yang memuat membedakan pewarnaan simpul: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada membedakan pewarnaan simpul dan sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membedakan pewarnaan simpul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membedakan pewarnaan simpul dan sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada segitiga $u-v-w-u$ dengan $c(u)=1, c(v)=2, c(w)=1$, sisi $uw$ melanggar syarat karena kedua ujung berwarna $1$. Latihan: periksa apakah pewarnaan $4$-warna pada graf $3$ simpul tetap sah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pewarnaan simpul dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh peta wilayah") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada definisi pewarnaan simpul berhingga; graf tak berhingga dibahas sekilas hanya sebagai catatan batas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh peta wilayah" sebagai bekal masuk; tanpa bekal itu, membedakan pewarnaan simpul dan sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi tolok ukur kebenaran bagi seluruh algoritme pewarnaan pada Bab 7 sampai Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $k$-terwarnai menuntut semua $k$ warna wajib terpakai, padahal definisi standar hanya membatasi jumlah warna tersedia paling banyak $k$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Kelas Warna dan Partisi ke dalam Himpunan Bebas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan pewarnaan simpul. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan pewarnaan simpul.</p>
+  <p>Menunjukkan kesetaraan antara pewarnaan-$k$ sejati dan partisi $V(G)$ menjadi paling banyak $k$ himpunan bebas (independent sets). Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan pewarnaan simpul</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pengertian himpunan bebas; prabayangan warna $V_i=c^{-1}(i)$; ketidakbergantungan pasangan simpul dalam satu kelas warna; warna kosong jika fungsi tidak surjektif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pewarnaan simpul. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kelas warna $V_i=\{v\in V:c(v)=i\}$; syarat bebas: $u,v\in V_i\implies uv\notin E$; partisi $V=V_1\sqcup\dots\sqcup V_k$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Konversi pewarnaan ke partisi: kelompokkan simpul berdasarkan nilai $c(v)$, lalu verifikasi setiap subgraf terinduksi $G[V_i]$ tidak memuat sisi sama sekali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Lintasan $P_4: v_1-v_2-v_3-v_4$ dipartisi menjadi $V_1=\{v_1,v_3\}$ dan $V_2=\{v_2,v_4\}$; keduanya bebas. Latihan: tuliskan semua partisi $2$-warna untuk $P_5$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pewarnaan simpul. Ruang subbab sebelumnya ("Membedakan pewarnaan simpul dan sisi") dan subbab berikutnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas partisi untuk pewarnaan sejati biasa; pewarnaan daftar (list coloring) dan partisi berbobot berada di luar cakupan inti buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membedakan pewarnaan simpul dan sisi" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mewarnai simpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Dipakai langsung untuk membuktikan batas bawah $\chi(G)\ge n/\alpha(G)$ pada Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bahwa mempartisi simpul tanpa memeriksa seluruh sisi silang dalam blok yang sama dapat menyembunyikan sisi terlarang.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan mewarnai simpul</h3></summary>
+  <summary><h3>D. Membedakan Pewarnaan Simpul, Sisi, dan Wilayah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mewarnai simpul secara tepat dalam rangkaian gagasan pewarnaan simpul. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan mewarnai simpul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memisahkan tiga ragam pewarnaan graf yang sering tertukar oleh pembaca baru sekaligus menetapkan batas wilayah kajian buku ini. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mewarnai simpul dalam gagasan pewarnaan simpul</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pewarnaan simpul sejati (dua simpul bertetangga beda warna); pewarnaan sisi sejati (dua sisi bersisian beda warna); pewarnaan wilayah peta (dua muka bersebelahan sisi beda warna).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan mewarnai simpul sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (latihan mewarnai simpul) diurai lebih dulu, sebab kekeliruan pada gagasan pewarnaan simpul umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Indeks kromatik $\chi'(G)$ hanya disebut sebagai pembanding notasi terhadap nomor kromatik simpul $\chi(G)$ dan pewarnaan muka $G^*$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan mewarnai simpul diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan mewarnai simpul pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tabel keputusan identifikasi masalah: periksa apakah objek yang diberi label berupa simpul (titik/entitas), sisi (hubungan/kabel), atau wilayah (muka bidang planar).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan mewarnai simpul dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada latihan mewarnai simpul, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan mewarnai simpul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan mewarnai simpul dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pembagian warna pada lampu lalu lintas persimpangan memodelkan simpul; penugasan jam jaga pasangan tim pada turnamen memodelkan sisi. Latihan: klasifikasikan tiga skenario dunia nyata.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pewarnaan simpul. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pewarnaan sisi dan pencocokan (matching) merupakan cakupan Buku 30, sedangkan teori graf planar menjadi milik Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan mewarnai simpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan mewarnai simpul sebagai bahan mentahnya.</p>
+  <p>Memperjelas batas cakupan buku dan menjembatani motivasi pewarnaan peta di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan aturan dua sisi bertetangga dengan dua simpul bertetangga sehingga menghasilkan batas warna yang salah sasaran.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa tetangga</h3></summary>
+  <summary><h3>E. Pemeriksaan Mandiri Hasil Pewarnaan dan Saksi Kesalahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian gagasan pewarnaan simpul. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tetangga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melatih pembaca memverifikasi pewarnaan pada gambar maupun daftar sisi secara sistematis sebelum menilai keoptimalan jumlah warna. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam gagasan pewarnaan simpul</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Format daftar tabel warna; prosedur verifikasi sisi demi sisi; perbedaan antara pewarnaan sah dan pewarnaan minimum; pencatatan saksi pelanggaran.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tetangga, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tetangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pewarnaan simpul, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Himpunan sisi konflik $E_{\text{konflik}}=\{uv\in E:c(u)=c(v)\}$; syarat sah setara $E_{\text{konflik}}=\emptyset$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tetangga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tetangga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Urutkan daftar sisi menurut indeks simpul terkecil, cocokkan pasangan $(c(u),c(v))$ satu per satu, beri tanda silang jika kembar, lalu hitung banyak warna berbeda yang terpakai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pewarnaan simpul yang memuat memeriksa tetangga: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada memeriksa tetangga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tetangga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tetangga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada graf rumah lima simpul $a-b-c-d-a$ dengan tambahan segitiga $cde$, uji pewarnaan $(a,b,c,d,e)=(1,2,1,2,3)$ dan pastikan $E_{\text{konflik}}=\emptyset$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pewarnaan simpul. Ruang subbab sebelumnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berhenti pada uji keabsahan pewarnaan; pembuktian ketiadaan pewarnaan lebih sedikit dimulai di Bab 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mewarnai simpul" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan pewarnaan simpul untuk dipakai pada bab berikutnya, "Nomor kromatik". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi keterampilan verifikasi wajib di seluruh bab latihan dan studi kasus Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa simpul berderajat besar secara visual lalu melewatkan sisi diagonal atau sisi lintasan yang warnanya kebetulan sama.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Nomor kromatik</h2></summary>
+<summary><h2>Bab 2: Nomor Kromatik chi(G) dan Pembuktian Dua Arah</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui warna paling sedikit yang cukup; Contoh graf kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nomor kromatik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan nomor kromatik sebagai nilai minimum warna yang cukup untuk mewarnai graf secara sejati, serta membiasakan pola pembuktian dua arah (konstruksi batas atas dan argumen ketidakmungkinan batas bawah) (Diestel, 2017; Jensen & Toft, 1995).</p>
 
   <details>
-  <summary><h3>A. Warna paling sedikit yang cukup</h3></summary>
+  <summary><h3>A. Definisi Nomor Kromatik sebagai Nilai Minimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan warna paling sedikit yang cukup secara tepat dalam rangkaian nomor kromatik. Pada akhir subbab, pembaca sanggup membedakan warna paling sedikit yang cukup dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nomor kromatik.</p>
+  <p>Menetapkan $\chi(G)$ sebagai bilangan bulat positif terkecil $k$ sehingga $G$ memiliki pewarnaan-$k$ sejati, beserta sifat keberadaannya pada graf berhingga. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok warna paling sedikit yang cukup dalam nomor kromatik</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Sifat keterurutan baik bilangan bulat positif; jaminan $\chi(G)\le |V(G)|$ dengan warna unik; makna $\chi(G)=k$ sebagai dua pernyataan terpisah.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti warna paling sedikit yang cukup sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — warna paling sedikit yang cukup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nomor kromatik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\chi(G)=\min\{k\in\mathbb{N}:G\text{ memiliki pewarnaan-}k\text{ sejati}\}$; untuk graf kosong tanpa simpul konvensi $\chi(\emptyset)=0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur warna paling sedikit yang cukup diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi warna paling sedikit yang cukup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tunjukkan eksistensi terlebih dahulu (paling tidak tiap simpul mendapat warna unik), lalu turunkan nilai $k$ sampai ditemukan batas minimum yang tidak dapat diperkecil lagi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus warna paling sedikit yang cukup dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada warna paling sedikit yang cukup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data warna paling sedikit yang cukup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang warna paling sedikit yang cukup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila suatu graf $5$ simpul memiliki pewarnaan sejati $4$-warna, yang pasti benar hanyalah $\chi(G)\le 4$, bukan $\chi(G)=4$. Latihan: tafsirkan klaim $\chi(H)\le 3$ terhadap $\chi(H)=3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini nomor kromatik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh graf kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya untuk graf sederhana berhingga; bilangan kromatik graf tak berhingga (masalah Hadwiger-Nelson) hanya disinggung sebagai bacaan lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, warna paling sedikit yang cukup meletakkan bekal bagi seluruh rangkaian nomor kromatik. Ke depan, hasilnya diteruskan ke "Contoh graf kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil warna paling sedikit yang cukup sebagai bahan mentahnya.</p>
+  <p>Melanjutkan definisi pewarnaan-$k$ di Bab 1B menuju struktur bukti formal di Bab 2B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada warna paling sedikit yang cukup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nomor kromatik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyimpulkan $\chi(G)=k$ hanya karena berhasil menemukan satu pewarnaan valid dengan $k$ warna.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh graf kecil</h3></summary>
+  <summary><h3>B. Struktur Bukti Dua Arah: Batas Atas dan Batas Bawah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh graf kecil secara tepat dalam rangkaian nomor kromatik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh graf kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan kerangka baku membuktikan $\chi(G)=k$ melalui ketidaksamaan ganda $\chi(G)\le k$ dan $\chi(G)\ge k$. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh graf kecil dalam nomor kromatik</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Bukti $\chi(G)\le k$ cukup berupa satu contoh pewarnaan sah; bukti $\chi(G)\ge k$ menuntut argumen bahwa setiap pewarnaan $(k-1)$-warna pasti gagal.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh graf kecil, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (contoh graf kecil) diurai lebih dulu, sebab kekeliruan pada nomor kromatik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ekivalensi $\chi(G)=k \iff (\chi(G)\le k)\land(\chi(G)\ge k)$; metode kontradiksi untuk $(k-1)$-warna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh graf kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh graf kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tulis dua paragraf terpisah: (1) konstruksi eksplisit pemetaan $c$ memakai $k$ warna beserta pemeriksaan sisi; (2) pengandaian adanya pewarnaan dengan $k-1$ warna hingga muncul dua simpul bertetangga sewarna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nomor kromatik yang memuat contoh graf kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada contoh graf kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh graf kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh graf kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk segitiga $K_3$: konstruksi $(1,2,3)$ membuktikan $\chi(K_3)\le 3$; pengandaian $2$ warna memaksa dua dari tiga simpul sewarna (prinsip sarang merpati) sehingga $\chi(K_3)\ge 3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nomor kromatik. Ruang subbab sebelumnya ("Warna paling sedikit yang cukup") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Belum menggunakan teorema struktural berat seperti Brooks; fokus pada disiplin logika bukti dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Warna paling sedikit yang cukup" sebagai bekal masuk; tanpa bekal itu, contoh graf kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi standar penilaian semua pembuktian nilai $\chi(G)$ pada Bab 3 sampai Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh graf kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memberikan kegagalan satu contoh urutan algoritme rakus sebagai bukti batas bawah, padahal kegagalan heuristik tidak membuktikan ketidakmungkinan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Hubungan Monoton terhadap Subgraf</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian nomor kromatik. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nomor kromatik.</p>
+  <p>Membuktikan bahwa jika $H$ adalah subgraf dari $G$, maka $\chi(H)\le \chi(G)$, sehingga setiap penghapusan simpul atau sisi tidak pernah menaikkan nomor kromatik. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam nomor kromatik</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pembatasan fungsi pewarnaan $c|_H$; perbedaan penghapusan sisi vs kontraksi sisi; akibat bagi subgraf terinduksi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada nomor kromatik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$H\subseteq G \implies \chi(H)\le \chi(G)$; jika $c$ pewarnaan sejati $G$, maka $c|_{V(H)}$ sah pada $H$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk membuktikan batas bawah $G$, cari subgraf $H\subseteq G$ yang sudah diketahui nomor kromatiknya, lalu terapkan $\chi(G)\ge \chi(H)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Graf roda $W_5$ memuat segitiga sebagai subgraf sehingga langsung berlaku $\chi(W_5)\ge 3$ tanpa memeriksa seluruh sisinya. Latihan: cari nilai $\chi(G-e)$ paling kecil bila satu sisi dihapus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini nomor kromatik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh graf kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas subgraf minor secara penuh karena konjektur Hadwiger melampaui tingkat buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh graf kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian nomor kromatik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam nomor kromatik</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nomor kromatik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nomor kromatik yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nomor kromatik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar penggunaan klik $K_m$ sebagai batas bawah di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menduga bahwa kontraksi sisi juga tidak pernah menaikkan nomor kromatik, padahal mengontraksikan sisi dapat menciptakan segitiga baru.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tetangga</h3></summary>
+  <summary><h3>D. Komponen Terhubung dan Nilai Maksimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian nomor kromatik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tetangga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan bahwa nomor kromatik graf tak terhubung sama dengan nilai maksimum nomor kromatik komponen-komponen terhubungnya. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam nomor kromatik</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Ketiadaan sisi antarkomponen; penggunaan ulang himpunan warna $\{1,\dots,k\}$ pada setiap komponen; kasus graf terisolasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tetangga sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa tetangga) diurai lebih dulu, sebab kekeliruan pada nomor kromatik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika $G=G_1\sqcup G_2\sqcup\dots\sqcup G_r$, maka $\chi(G)=\max_{1\le i\le r}\chi(G_i)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tetangga diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tetangga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pisahkan graf ke komponen terhubung $G_i$, warnai tiap komponen secara mandiri mulai dari warna $1$, lalu ambil nilai terbesar sebagai $\chi(G)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tetangga dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada memeriksa tetangga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tetangga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tetangga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Graf dengan dua komponen $K_3$ dan $P_5$ memiliki $\chi(G)=\max(3,2)=3$, bukan $3+2=5$. Latihan: hitung $\chi$ untuk gabungan $C_4$, $C_5$, dan tiga simpul terisolasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nomor kromatik. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyentuh keterhubungan hanya sebagai alat dekomposisi; kriteria keterhubungan dan isomorfisme dibahas penuh di Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nomor kromatik untuk dipakai pada bab berikutnya, "Pewarnaan graf lengkap". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tetangga sebagai bahan mentahnya.</p>
+  <p>Mempermudah analisis kasus pada Bab 3 dan sifat perkalian polinom kromatik di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan nomor kromatik komponen-komponen terpisah seolah-olah warna tidak boleh dipakai ulang di komponen berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Graf Kritis-k (k-Critical Graphs) Pengenalan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperkenalkan graf kritis-$k$ sebagai graf minimal yang memerlukan tepat $k$ warna dan akan turun nomor kromatiknya jika satu elemen dihapus. Rujukan: Jensen & Toft (1995).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Definisi kritis-simpul dan kritis-sisi; sifat derajat minimum $\delta(G)\ge k-1$ pada graf kritis-$k$; contoh $K_k$ dan siklus ganjil $C_{2m+1}$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Graf $G$ kritis-$k$ jika $\chi(G)=k$ dan $\chi(H)$ kurang dari $k$ untuk setiap subgraf sejati $H\subsetneq G$; teorema dasar $\delta(G)\ge k-1$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membuktikan $\delta(G)\ge k-1$, andaikan ada simpul $v$ berderajat paling banyak $k-2$, warnai $G-v$ dengan $k-1$ warna, lalu beri $v$ warna sisa yang tidak dipakai tetangganya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Siklus $C_5$ kritis-$3$ karena menghapus satu simpul atau satu sisi menyisakan lintasan yang cukup $2$-warna. Latihan: uji apakah $K_4-e$ kritis-$3$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas sifat derajat minimum dan contoh dasar; klasifikasi lengkap graf kritis-$4$ menjadi topik riset lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Digunakan kembali saat merancang argumen eliminasi pada Teorema Brooks (Bab 8) dan Teorema Lima Warna (Bab 12).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap graf dengan $\chi(G)=k$ pasti kritis-$k$, padahal penambahan daun atau sisi tak terkait dapat menjaga $\chi=k$ sambil merusak kekritisan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Menafsirkan Klaim Batas dan Keoptimalan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengasah ketepatan bahasa saat membaca atau menulis klaim numerik tentang $\chi(G)$ dan pewarnaan valid. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan pernyataan eksistensial vs universal; mengubah klaim informal menjadi ketidaksamaan formal; menyusun contoh penyangkal klaim palsu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Klaim tepat: $c$ valid $k$-warna $\implies \chi(G)\le k$; kebalikannya salah secara umum.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca setiap kalimat klaim, tentukan apakah ia menuntut batas atas, batas bawah, atau kesamaan tepat, lalu cocokkan dengan bukti yang tersedia.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji klaim: 'Karena algoritme menghasilkan 4 warna, maka graf tidak 3-terwarnai.' Klaim salah; contoh penyangkalnya $C_6$ yang diwarnai rakus buruk. Latihan: audit empat pernyataan serupa.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis runtime algoritme karena fokusnya adalah ketepatan logika klaim kromatik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan pembaca menghadapi bab pembuktian graf khusus (Bab 3–4) dan bab audit kesalahan (Bab 18).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar arah implikasi antara 'memiliki pewarnaan-$k$' dan 'bernomor kromatik $k$'.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Pewarnaan graf lengkap</h2></summary>
+<summary><h2>Bab 3: Pewarnaan Graf Dasar: Kosong, Lengkap, Lintasan, dan Siklus</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui semua simpul beda warna; Contoh kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pewarnaan graf lengkap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan nilai eksak nomor kromatik untuk keluarga graf paling mendasar—graf kosong, graf lengkap, lintasan, siklus, dan roda—sebagai tolok ukur cepat bagi analisis graf yang lebih rumit (West, 2001; Rosen, 2019).</p>
 
   <details>
-  <summary><h3>A. Semua simpul beda warna</h3></summary>
+  <summary><h3>A. Graf Kosong dan Graf Tanpa Sisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan semua simpul beda warna secara tepat dalam rangkaian pewarnaan graf lengkap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai semua simpul beda warna — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan bahwa graf dengan himpunan sisi kosong membutuhkan tepat satu warna selama memiliki minimal satu simpul. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok semua simpul beda warna dalam pewarnaan graf lengkap</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Graf kosong $E_n=\overline{K_n}$; ketiadaan larangan ketetanggaan; kasus degenerasi $n=0$ versus $n\ge 1$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti semua simpul beda warna sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — semua simpul beda warna — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan graf lengkap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\chi(\overline{K_n})=1$ untuk semua $n\ge 1$; $|E(\overline{K_n})|=0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur semua simpul beda warna diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi semua simpul beda warna pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tetapkan $c(v)=1$ untuk setiap $v\in V$; karena tidak ada sisi, syarat $c(u)\neq c(v)$ benar secara hampa sehingga $\chi\le 1$, dan karena $V\neq\emptyset$, setidaknya $1$ warna dipakai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus semua simpul beda warna dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada semua simpul beda warna, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data semua simpul beda warna yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang semua simpul beda warna dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Enam komputer terisolasi tanpa koneksi jaringan cukup diberi satu label kanal frekuensi yang sama. Latihan: tentukan $\chi(G)$ jika graf memiliki $10$ simpul dan $0$ sisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pewarnaan graf lengkap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya graf sederhana berhingga; graf berlabel berbobot tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, semua simpul beda warna meletakkan bekal bagi seluruh rangkaian pewarnaan graf lengkap. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil semua simpul beda warna sebagai bahan mentahnya.</p>
+  <p>Menjadi kasus dasar induksi dan pengujian formula pada Bab 14 (polinom kromatik).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada semua simpul beda warna rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pewarnaan graf lengkap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menulis $\chi(\overline{K_n})=0$ hanya karena tidak ada sisi, padahal setiap simpul yang ada tetap memerlukan satu label warna.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kecil</h3></summary>
+  <summary><h3>B. Graf Lengkap K_n</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian pewarnaan graf lengkap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan secara tegas bahwa $\chi(K_n)=n$ karena setiap pasangan simpul berbeda saling bertetangga. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam pewarnaan graf lengkap</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Pengertian graf lengkap $K_n$; jumlah sisi $\binom{n}{2}$; argumen fungsi injektif dari $V$ ke $C$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kecil sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — contoh kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan graf lengkap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\chi(K_n)=n$ untuk setiap $n\ge 1$; untuk setiap $u\neq v$, $uv\in E(K_n)\implies c(u)\neq c(v)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kecil diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Konstruksi: nomori simpul $v_1,\dots,v_n$ lalu tetapkan $c(v_i)=i$ sehingga $\chi(K_n)\le n$. Batas bawah: setiap warna hanya memuat paling banyak $1$ simpul, jadi perlu minimal $n$ warna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kecil dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada contoh kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>$K_5$ tidak mungkin diwarnai $4$ warna karena lima simpulnya menuntut lima warna berbeda. Latihan: tentukan $\chi(K_6 - e)$ saat tepat satu sisi dihapus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarnaan graf lengkap. Ruang subbab sebelumnya ("Semua simpul beda warna") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada graf lengkap sederhana; sifat planaritas $K_4$ dan non-planaritas $K_5$ milik Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Semua simpul beda warna" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kecil sebagai bahan mentahnya.</p>
+  <p>Menjadi fondasi batas bawah bilangan klik $\omega(G)$ di Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menebak $\chi(K_n - e)=n$ meski sudah ada satu pasangan simpul tidak bertetangga yang dapat berbagi warna.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Graf Lintasan P_n dan Pohon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pewarnaan graf lengkap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bahwa setiap lintasan dengan minimal satu sisi dan setiap pohon berorde minimal dua memiliki nomor kromatik tepat dua. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pewarnaan graf lengkap</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pewarnaan selang-seling pada $P_n$; pewarnaan berbasis jarak (BFS) dari akar pada pohon $T$; kasus tunggal $P_1$ dengan $\chi(P_1)=1$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan graf lengkap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\chi(P_1)=1$; $\chi(P_n)=2$ untuk $n\ge 2$; setiap pohon $T$ dengan $|V(T)|\ge 2$ memenuhi $\chi(T)=2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pilih akar $r$ sembarang pada pohon $T$, hitung jarak $d(r,v)$, lalu tetapkan $c(v)=(d(r,v)\bmod 2)+1$. Setiap sisi menghubungkan aras paritas berbeda sehingga pasti beda warna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pohon biner penuh tinggi $2$ dengan $7$ simpul cukup diwarnai $2$ warna menurut kedalaman genap dan ganjil. Latihan: warnai $P_7$ dan hitung banyak pewarnaan $2$-warna berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarnaan graf lengkap. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penelusuran pohon berbobot atau algoritme pohon rentang minimum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar karakterisasi graf bipartit di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pohon bercabang banyak memiliki derajat maksimum besar sehingga harus memerlukan lebih dari dua warna.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Graf Siklus C_n Genap versus Ganjil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pewarnaan graf lengkap. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarnaan graf lengkap.</p>
+  <p>Menurunkan rumus cabang $\chi(C_n)=2$ untuk $n$ genap dan $\chi(C_n)=3$ untuk $n$ ganjil ($n\ge 3$). Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pewarnaan graf lengkap</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Penelusuran selang-seling sepanjang keliling siklus; bentrok penutup pada simpul $v_n$ dan $v_1$ ketika $n$ ganjil; bukti bahwa $C_{2m+1}$ tak mungkin $2$-warna.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pewarnaan graf lengkap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\chi(C_n)=2$ jika $n$ genap ($n\ge 4$); $\chi(C_n)=3$ jika $n$ ganjil ($n\ge 3$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Beri $c(v_i)=(i\bmod 2)+1$ untuk $i=1,\dots,n-1$. Jika $n$ genap, $c(v_n)=2\neq c(v_1)=1$. Jika $n$ ganjil, tetapkan $c(v_n)=3$ dan buktikan $2$ warna memaksa $c(v_n)=c(v_1)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pewarnaan graf lengkap diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>$C_6$ bernomor kromatik $2$, sedangkan $C_7$ bernomor kromatik $3$. Latihan: buktikan tidak ada siklus ganjil yang dapat diberi pewarnaan $2$-warna valid.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pewarnaan graf lengkap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat banyak warna") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas siklus sederhana tak berarah; sirkuit Euler dan siklus Hamilton dibahas di Buku 20 dan 21.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat banyak warna", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pewarnaan graf lengkap dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sifat siklus ganjil menjadi syarat perlu dan cukup pada teorema karakterisasi graf bipartit di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melihat $C_5$ seolah cukup $2$ warna dengan menghentikan penelusuran di $v_5$ tanpa memeriksa sisi penutup $v_5v_1$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat banyak warna</h3></summary>
+  <summary><h3>E. Graf Roda W_n dan Bintang K_{1,m}</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat banyak warna secara tepat dalam rangkaian pewarnaan graf lengkap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat banyak warna tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan nomor kromatik graf roda $W_n$ (siklus $C_n$ ditambah satu simpul pusat yang terhubung ke seluruh simpul siklus) serta graf bintang. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat banyak warna dalam pewarnaan graf lengkap</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Konstruksi $W_n=C_n+K_1$; efek penambahan simpul pusat universal; paritas keliling luar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat banyak warna dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (mencatat banyak warna) diurai lebih dulu, sebab kekeliruan pada pewarnaan graf lengkap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\chi(K_{1,m})=2$ untuk $m\ge 1$; $\chi(W_n)=3$ jika $n$ genap ($n\ge 4$), $\chi(W_n)=4$ jika $n$ ganjil ($n\ge 3$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat banyak warna bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat banyak warna dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Simpul pusat $x$ wajib memakai warna berbeda dari seluruh simpul siklus luar $C_n$. Karena itu $\chi(W_n)=1+\chi(C_n)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pewarnaan graf lengkap diambil kasus yang memuat mencatat banyak warna, lalu mencatat banyak warna dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat banyak warna dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat banyak warna harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Roda $W_4$ (siklus $4$ ditambah pusat) memiliki $\chi(W_4)=3$, sedangkan $W_5$ memiliki $\chi(W_5)=4$. Latihan: buktikan $\chi(G+K_1)=\chi(G)+1$ secara umum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarnaan graf lengkap. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Notasi $W_n$ didefinisikan eksplisit sebagai $n$ simpul keliling plus $1$ pusat (total $n+1$ simpul) guna mencegah ambiguitas literatur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat banyak warna kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pewarnaan graf lengkap untuk dipakai pada bab berikutnya, "Pewarnaan graf dua sisi". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pewarnaan graf lengkap dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan gagasan operasi join graf $G+H$ pada Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Terkecoh konvensi penulis berbeda mengenai $W_n$ ($n$ simpul total versus $n+1$ simpul total) sehingga salah menentukan paritas siklus luar.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Pewarnaan graf dua sisi</h2></summary>
+<summary><h2>Bab 4: Pewarnaan Graf Bipartit dan Ciri Siklus Ganjil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui dua warna sudah cukup; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pewarnaan graf dua sisi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkaji graf $2$-terwarnai secara menyeluruh, membuktikan karakterisasi klasik bahwa graf bersifat bipartit jika dan hanya jika bebas siklus ganjil, serta memperkenalkan algoritme uji bipartit berbasis pencarian melebar (BFS) (Diestel, 2017; Bondy & Murty, 2008).</p>
 
   <details>
-  <summary><h3>A. Dua warna sudah cukup</h3></summary>
+  <summary><h3>A. Kesetaraan antara Bipartit dan 2-Terwarnai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua warna sudah cukup secara tepat dalam rangkaian pewarnaan graf dua sisi. Pada akhir subbab, pembaca sanggup membedakan dua warna sudah cukup dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarnaan graf dua sisi.</p>
+  <p>Membuktikan bahwa definisi partisi bipartit $V=X\sqcup Y$ tanpa sisi di dalam $X$ maupun $Y$ identik dengan keberadaan pewarnaan-$2$ sejati. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua warna sudah cukup dalam pewarnaan graf dua sisi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Graf bipartit vs graf bipartit lengkap $K_{m,n}$; kasus graf kosong tanpa sisi ($\chi=1$) tetap termasuk $2$-terwarnai; kelas warna sebagai belahan bipartit.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua warna sudah cukup dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (dua warna sudah cukup) diurai lebih dulu, sebab kekeliruan pada pewarnaan graf dua sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$G$ bipartit $\iff \chi(G)\le 2$; untuk $K_{m,n}$ dengan $m,n\ge 1$, $\chi(K_{m,n})=2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua warna sudah cukup bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua warna sudah cukup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Identifikasi belahan $X$ dengan warna $1$ dan belahan $Y$ dengan warna $2$; setiap sisi berujung satu di $X$ dan satu di $Y$, sehingga otomatis beda warna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pewarnaan graf dua sisi diambil kasus yang memuat dua warna sudah cukup, lalu dua warna sudah cukup dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua warna sudah cukup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua warna sudah cukup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>$K_{3,4}$ mempunyai $12$ sisi namun hanya butuh $2$ warna. Latihan: beri alasan mengapa setiap subgraf dari $K_{m,n}$ selalu $2$-terwarnai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pewarnaan graf dua sisi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada bipartit tak berarah; pencocokan maksimum (matching) pada graf bipartit dipelajari di Buku 30.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua warna sudah cukup meletakkan bekal bagi seluruh rangkaian pewarnaan graf dua sisi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pewarnaan graf dua sisi dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjembatani struktur graf dasar Bab 3 menuju teorema karakterisasi siklus ganjil Bab 4B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada dua warna sudah cukup, kekeliruan khas pembaca adalah tertukar antara dua warna sudah cukup dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengklaim bahwa graf bipartit selalu memiliki $\chi(G)=2$, padahal graf tanpa sisi dengan $|V|\ge 1$ adalah bipartit bernomor kromatik $1$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Teorema Karakterisasi Bebas Siklus Ganjil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pewarnaan graf dua sisi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarnaan graf dua sisi.</p>
+  <p>Membuktikan teorema pokok: sebuah graf $G$ bersifat $2$-terwarnai (bipartit) jika dan hanya jika $G$ tidak memuat siklus berpanjang ganjil. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pewarnaan graf dua sisi</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Arah maju (pewarnaan-$2$ melarang siklus ganjil); arah balik (pewarnaan paritas jarak BFS pada tiap komponen terhubung).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan graf dua sisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$G$ bipartit $\iff G$ tidak memuat subgraf isomorfik $C_{2m+1}$ ($m\ge 1$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika terdapat sisi $uv$ dengan $d(r,u)$ dan $d(r,v)$ berparitas sama dalam pohon BFS, gabungkan lintasan $r\leadsto u$, sisi $uv$, dan $v\leadsto r$ dari simpul leluhur bersama terdekat untuk membentuk siklus ganjil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarnaan graf dua sisi yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika ada dua lintasan terpendek dari akar $r$ ke $u$ dan $v$ yang bertemu di leluhur $w$, maka $d(w,u)+d(w,v)+1$ selalu ganjil ketika $d(r,u)\equiv d(r,v)\pmod 2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarnaan graf dua sisi. Ruang subbab sebelumnya ("Dua warna sudah cukup") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada bukti langsung untuk graf terhubung lalu diperluas ke tiap komponen; karakterisasi graf 3-terwarnai tidak memiliki ciri terlarang sesederhana ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua warna sudah cukup" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan untuk mengaudit jadwal dua shift dan mendeteksi hambatan non-bipartit di Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggabungkan seluruh lintasan dari akar $r$ ke $u$ dan $v$ tanpa membuang ruas awalan bersama, sehingga menghasilkan walk tertutup alih-alih siklus sederhana.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Algoritme BFS Dua Warna dan Pelaporan Saksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pewarnaan graf dua sisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merancang prosedur sistematis untuk memutuskan apakah suatu graf $2$-terwarnai dalam waktu linear $O(|V|+|E|)$, sekaligus menghasilkan pewarnaan atau siklus ganjil sebagai saksi. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pewarnaan graf dua sisi</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Antrean FIFO; pemberian warna bergantian pada tetangga baru; deteksi konflik tepi silang; konstruksi saksi siklus ganjil.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pewarnaan graf dua sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kompleksitas waktu $O(n+m)$ dengan $n=|V|, m=|E|$; status warna $\in\{0(\text{belum}), 1, 2\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Mulai dari simpul tak berwarna $r$, beri warna $1$, masukkan ke antrean. Untuk tiap tetangga $v$ dari $u$: jika belum berwarna, beri $3-c(u)$ dan antrekan; jika $c(v)=c(u)$, hentikan dan laporkan gagal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarnaan graf dua sisi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jalankan BFS pada graf $1-2, 2-3, 3-4, 4-5, 5-1$: $c(1)=1, c(2)=2, c(5)=2, c(3)=1, c(4)=1$; sisi $3-4$ memicu bentrok warna $1$ sehingga terdeteksi siklus ganjil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarnaan graf dua sisi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengoptimalkan pemrograman rendah tingkat; penekanan pada ketepatan alur dan sertifikat hasil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pembanding algoritme polinomial terhadap sifat sulitnya masalah $3$-warna di Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa mengulang loop BFS untuk komponen terhubung yang belum dikunjungi sehingga graf tak terhubung salah dikira bipartit.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menghitung Banyak Pewarnaan-2 pada Graf Bipartit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pewarnaan graf dua sisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis berapa banyak pemetaan $2$-warna berbeda yang sah pada graf bipartit terhubung versus tak terhubung. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pewarnaan graf dua sisi</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Ketunggalan partisi bipartit pada graf terhubung; pertukaran label warna global; rumus $2^r$ untuk $r$ komponen terhubung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pewarnaan graf dua sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika $G$ bipartit dengan $r$ komponen terhubung, banyak pewarnaan-$2$ sejati (memakai paling banyak $2$ warna) tepat $2^r$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada tiap komponen, tentukan warna satu simpul patokan (dua pilihan); warna semua simpul lain dalam komponen tersebut langsung terkunci oleh lintasan penghubung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarnaan graf dua sisi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Gabungan lepas $C_4\sqcup P_3$ memiliki $2$ komponen bipartit sehingga tersedia $2^2=4$ pewarnaan-$2$ sejati. Latihan: berapa banyak yang benar-benar memakai kedua warna?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarnaan graf dua sisi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hitung hanya memakai dua warna tetap; penghitungan umum $P(G,k)$ dipelajari di Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mewarnai simpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi jembatan intuitif menuju evaluasi polinom kromatik di $k=2$ pada Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menulis $2^r-2$ tanpa membedakan apakah pertanyaan memperbolehkan pewarnaan monokromatik pada graf kosong.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan mewarnai simpul</h3></summary>
+  <summary><h3>E. Contoh Non-Bipartit Tersembunyi pada Graf Berpola</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mewarnai simpul secara tepat dalam rangkaian pewarnaan graf dua sisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan mewarnai simpul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih pembaca mengenali siklus ganjil tersembunyi di tengah graf yang tampak simetris atau tergambar tanpa segitiga. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mewarnai simpul dalam pewarnaan graf dua sisi</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Segitiga sebagai siklus ganjil terpendek ($C_3$); graf bebas segitiga yang tetap memuat $C_5$ atau $C_7$; teknik pewarnaan coba-coba paksa (forcing).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan mewarnai simpul, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (latihan mewarnai simpul) diurai lebih dulu, sebab kekeliruan pada pewarnaan graf dua sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keberadaan subgraf $C_5$ atau $C_7$ sudah cukup menjamin $\chi(G)\ge 3$ meski graf tidak memiliki segitiga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan mewarnai simpul.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan mewarnai simpul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pilih simpul berderajat tinggi, paksa warnanya menjadi $1$, rambatkan warna $2$ ke tetangganya dan $1$ ke jarak $2$, lalu catat kontradiksi bila dua simpul bertetangga terpaksa bernilai sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarnaan graf dua sisi yang memuat latihan mewarnai simpul: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada latihan mewarnai simpul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan mewarnai simpul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan mewarnai simpul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Graf Petersen ($10$ simpul, $15$ sisi) bebas segitiga namun memiliki siklus $5$, sehingga bukan bipartit dan $\chi\ge 3$. Latihan: buktikan $\chi(\text{Petersen})=3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pewarnaan graf dua sisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian lengkap ketiadaan segitiga dengan $\chi=4$ ditunda ke Bab 6 (Mycielski).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan mewarnai simpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membangun kepekaan terhadap jebakan menduga bebas segitiga pasti bipartit.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan mewarnai simpul ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira ketiadaan segitiga otomatis menjadikan graf bipartit karena lupa memeriksa siklus panjang $5, 7, 9$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa tetangga</h3></summary>
+  <summary><h3>F. Latihan Pembuktian dan Sertifikasi Bipartit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian pewarnaan graf dua sisi. Pada akhir subbab, pembaca sanggup membedakan memeriksa tetangga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarnaan graf dua sisi.</p>
+  <p>Kumpulan soal terstruktur untuk membuktikan graf bipartit melalui partisi eksplisit atau menyangkalnya melalui saksi siklus ganjil. Rujukan: Jensen & Toft (1995).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam pewarnaan graf dua sisi</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Daftar latihan bertingkat; pembuktian kubus hiper $Q_d$ bersifat bipartit; penentuan nilai minimum penghapusan sisi agar graf menjadi bipartit (pengantar max-cut sederhana).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tetangga, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa tetangga) diurai lebih dulu, sebab kekeliruan pada pewarnaan graf dua sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kubus hiper $Q_d$: himpunan simpul string biner panjang $d$; sisi jika jarak Hamming tepat $1$; partisi menurut paritas bobot Hamming.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tetangga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tetangga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk $Q_d$, pisahkan string dengan jumlah angka $1$ genap ke $X$ dan ganjil ke $Y$. Setiap perubahan satu bit membalik paritas sehingga tidak ada sisi dalam $X$ maupun $Y$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarnaan graf dua sisi yang memuat memeriksa tetangga: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada memeriksa tetangga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tetangga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tetangga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Buktikan $Q_3$ ($8$ simpul, $12$ sisi) bernomor kromatik $2$ tanpa menggambarnya. Latihan: berapa sisi minimum yang harus dihapus agar $K_4$ menjadi bipartit?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pewarnaan graf dua sisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Masalah optimasi max-cut umum tidak dibahas karena fokus pada struktur bipartit dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mewarnai simpul" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pewarnaan graf dua sisi untuk dipakai pada bab berikutnya, "Algoritme rakus". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup bagian graf $2$-warna sebelum masuk batas bawah nomor kromatik umum di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa tetangga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung panjang siklus dengan menghitung jumlah simpul plus satu (menulis $C_4$ sebagai ganjil) alih-alih jumlah sisi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Algoritme rakus</h2></summary>
+<summary><h2>Bab 5: Batas Bawah Nomor Kromatik: Klik dan Himpunan Bebas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui mewarnai berurutan; Memakai warna terendah tersedia; Contoh graf; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan algoritme rakus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan dua batas bawah paling mendasar bagi $\chi(G)$—bilangan klik $\omega(G)$ dan rasio $|V(G)|/\alpha(G)$—serta cara menggabungkannya untuk membuktikan ketidaksamaan tajam (Diestel, 2017; West, 2001).</p>
 
   <details>
-  <summary><h3>A. Mewarnai berurutan</h3></summary>
+  <summary><h3>A. Bilangan Klik omega(G) sebagai Batas Bawah Lokal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mewarnai berurutan secara tepat dalam rangkaian algoritme rakus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mewarnai berurutan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mendefinisikan klik dan bilangan klik $\omega(G)$ lalu membuktikan ketidaksamaan fundamental $\chi(G)\ge \omega(G)$. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mewarnai berurutan dalam algoritme rakus</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pengertian klik (subgraf lengkap); bilangan klik $\omega(G)$; perbedaan klik maksimal (tidak bisa diperluas) vs klik maksimum (paling besar).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mewarnai berurutan sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — mewarnai berurutan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di algoritme rakus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\omega(G)=\max\{|S|:S\subseteq V,\ G[S]\cong K_{|S|}\}$; batas bawah $\chi(G)\ge \omega(G)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mewarnai berurutan diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mewarnai berurutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Temukan subgraf lengkap terbesar $H\cong K_t$ di dalam $G$; karena setiap dua simpul di $H$ bertetangga, $H$ wajib menerima $t$ warna berbeda sehingga $\chi(G)\ge t$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mewarnai berurutan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada mewarnai berurutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mewarnai berurutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mewarnai berurutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Graf rumah ($C_4$ + segitiga) memiliki $\omega=3$, langsung menjamin $\chi\ge 3$. Latihan: beri contoh graf dengan klik maksimal berukuran $2$ sekaligus klik maksimum berukuran $4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam algoritme rakus. Ruang subbab berikutnya ("Memakai warna terendah tersedia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pencarian $\omega(G)$ pada graf besar bersifat sulit; fokus di sini adalah identifikasi lokal pada graf kecil dan menengah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mewarnai berurutan meletakkan bekal bagi seluruh rangkaian algoritme rakus. Ke depan, hasilnya diteruskan ke "Memakai warna terendah tersedia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mewarnai berurutan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memakai warna terendah tersedia</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai warna terendah tersedia secara tepat dalam rangkaian algoritme rakus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai warna terendah tersedia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai warna terendah tersedia dalam algoritme rakus</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memakai warna terendah tersedia sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — memakai warna terendah tersedia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di algoritme rakus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memakai warna terendah tersedia diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memakai warna terendah tersedia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memakai warna terendah tersedia dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada memakai warna terendah tersedia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memakai warna terendah tersedia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memakai warna terendah tersedia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam algoritme rakus. Ruang subbab sebelumnya ("Mewarnai berurutan") dan subbab berikutnya ("Contoh graf") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mewarnai berurutan" sebagai bekal masuk; tanpa bekal itu, memakai warna terendah tersedia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh graf", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memakai warna terendah tersedia sebagai bahan mentahnya.</p>
+  <p>Memperluas sifat monoton subgraf Bab 2C ke indikator praktis paling populer.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memakai warna terendah tersedia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam algoritme rakus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap satu klik maksimal berukuran $t$ yang ditemukan pertama sudah pasti bernilai $\omega(G)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh graf</h3></summary>
+  <summary><h3>B. Bilangan Kebebasan alpha(G) dan Batas Bawah Global</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh graf secara tepat dalam rangkaian algoritme rakus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh graf — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan batas bawah $\chi(G)\ge \lceil |V(G)|/\alpha(G)\rceil$ berdasarkan kapasitas maksimum setiap kelas warna. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh graf dalam algoritme rakus</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pengertian himpunan bebas; bilangan kebebasan $\alpha(G)$; keterbatasan ukuran setiap kelas warna $|V_i|\le \alpha(G)$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh graf dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (contoh graf) diurai lebih dulu, sebab kekeliruan pada algoritme rakus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\alpha(G)=\max\{|I|:I\subseteq V,\ E(G[I])=\emptyset\}$; karena $\sum_{i=1}^k |V_i|=|V|\le k\alpha(G)$, berlaku $\chi(G)\ge \lceil |V|/\alpha(G)\rceil$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh graf bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh graf dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung orde $n=|V(G)|$, tentukan atau batasi atas nilai $\alpha(G)$, hitung hasil bagi $n/\alpha(G)$, lalu bulatkan ke atas (ceiling).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi algoritme rakus diambil kasus yang memuat contoh graf, lalu contoh graf dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh graf dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh graf harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada $C_5$, $n=5$ dan $\alpha(C_5)=2$, sehingga $\chi(C_5)\ge \lceil 5/2\rceil = 3$, jauh lebih tajam daripada $\omega(C_5)=2$. Latihan: evaluasi batas ini pada $C_7$ dan graf Petersen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini algoritme rakus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memakai warna terendah tersedia") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyentuh pembulatan ke atas bilangan bulat tanpa masuk ke pewarnaan fraksional $\chi_f(G)$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai warna terendah tersedia" sebagai bekal masuk; tanpa bekal itu, contoh graf kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan algoritme rakus dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mampu memberi batas bawah tajam pada graf bebas segitiga seperti $C_5$ dan $M_4$ (Bab 6).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membulatkan ke atas ketika $|V|/\alpha(G)$ berupa pecahan (menulis $\chi\ge 2{,}5$ saja tanpa menegaskan $\chi\ge 3$).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Hubungan antara Komplemen Graf, Klik, dan Himpunan Bebas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian algoritme rakus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan dualitas struktural antara klik di $G$ dan himpunan bebas di komplemen $\overline{G}$, serta akibat Nordhaus-Gaddum pengenalan. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam algoritme rakus</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Definisi graf komplemen $\overline{G}$; kesamaan $\omega(G)=\alpha(\overline{G})$; intuisi keseimbangan warna antara $G$ dan $\overline{G}$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada algoritme rakus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\omega(G)=\alpha(\overline{G})$ dan $\alpha(G)=\omega(\overline{G})$; akibat langsung $\chi(G)\chi(\overline{G})\ge |V(G)|$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk membuktikan $\chi(G)\chi(\overline{G})\ge n$, gunakan $\chi(G)\ge n/\alpha(G)$ dan $\chi(\overline{G})\ge \omega(\overline{G})=\alpha(G)$, lalu kalikan kedua ketidaksamaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang algoritme rakus yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada $C_5\cong \overline{C_5}$, $\chi(C_5)\chi(\overline{C_5})=3\cdot 3=9\ge 5$. Latihan: buktikan pula $\chi(G)+\chi(\overline{G})\ge 2\sqrt{n}$ dengan AM-GM.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini algoritme rakus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh graf") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas atas Nordhaus-Gaddum ($\chi(G)+\chi(\overline{G})\le n+1$) hanya disebut sebagai proyek pengayaan opsional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh graf" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaitkan analisis Bab 5A dan 5B menjadi satu kerangka dualitas yang ringkas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar $\alpha(G)$ dengan $\chi(\overline{G})$ secara langsung tanpa ketidaksamaan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tetangga</h3></summary>
+  <summary><h3>D. Membandingkan Ketajaman omega(G) versus ceil(n/alpha(G))</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian algoritme rakus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tetangga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengajarkan kapan batas klik lebih kuat, kapan batas himpunan bebas lebih kuat, dan mengapa keduanya bisa jauh di bawah $\chi(G)$. Rujukan: Jensen & Toft (1995).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam algoritme rakus</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Kasus graf lengkap (keduanya sama); kasus siklus ganjil ($n/\alpha$ menang); kasus graf dengan tambahan simpul terisolasi ($\omega$ bertahan).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tetangga sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (memeriksa tetangga) diurai lebih dulu, sebab kekeliruan pada algoritme rakus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Selisih celah (gap) $\chi(G)-\omega(G)$ dan $\chi(G)-\lceil n/\alpha(G)\rceil$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tetangga diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tetangga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Buat tabel tiga baris berisi $n, \omega(G), \alpha(G)$, kedua batas bawah, lalu ambil $\max(\omega(G), \lceil n/\alpha(G)\rceil)$ sebagai batas terbaik dari keduanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tetangga dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada memeriksa tetangga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tetangga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tetangga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada $K_4\sqcup \overline{K_5}$: $n=9$, $\omega=4$, $\alpha=6$, sehingga $\lceil 9/6\rceil=2$ kalah jauh dari $\omega=4$. Latihan: bandingkan kedua batas pada graf Petersen ($n=10,\omega=2,\alpha=4$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam algoritme rakus. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membandingkan dua batas klasik; metode spektral (batas Hoffman) tidak masuk ruang lingkup buku dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal algoritme rakus untuk dipakai pada bab berikutnya, "Algoritme Welsh-Powell". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tetangga sebagai bahan mentahnya.</p>
+  <p>Mempersiapkan siswa menghadapi contoh ekstrem Bab 6 di mana $\omega(G)=2$ tetapi $\chi(G)$ dapat dibuat sebesar mungkin.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hanya satu rumus batas bawah lalu menyimpulkan bahwa batas bawah sudah tidak bisa ditingkatkan lagi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Evaluasi Batas Bawah dan Pembuktian Eksak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Serangkaian soal latihan untuk menentukan $\chi(G)$ dengan memadukan $\max(\omega, \lceil n/\alpha\rceil)$ dan konstruksi warna. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Graf roda; graf Petersen; gabungan siklus ganjil dan klik; soal pembuktian tanpa gambar menggunakan daftar ketetanggaan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sertifikat ganda: subgraf $K_t$ atau batas atas $\alpha(G)$ untuk sisi bawah, dan tabel $c:V\to[k]$ untuk sisi atas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan berurutan: (1) cari $\omega(G)$ lokal, (2) estimasi $\alpha(G)$ global, (3) cari pewarnaan eksplisit sekecil mungkin, (4) cek apakah batas bawah dan atas sudah bertemu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada graf Petersen ($10$ simpul, bebas segitiga, $\alpha=4$), batas $\lceil 10/4\rceil=3$ langsung mengunci $\chi\ge 3$; satu pewarnaan $3$-warna menutup bukti $\chi=3$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Seluruh contoh berorde kecil agar dapat diperiksa manual tanpa bantuan perangkat lunak.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup fondasi batas bawah sebelum kejutan teori Mycielski pada Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim batas atas $\alpha(G)$ dari satu himpunan bebas contoh saja tanpa membuktikan tidak ada himpunan bebas yang lebih besar.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Algoritme Welsh-Powell</h2></summary>
+<summary><h2>Bab 6: Graf Bebas Segitiga dan Konstruksi Mycielski</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui mengurutkan menurut derajat; Mewarnai berurutan; Contoh kecil; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan algoritme Welsh-Powell sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mematahkan intuisi keliru bahwa nomor kromatik besar selalu berasal dari klik besar, melalui konstruksi eksplisit Mycielski (1955) yang membangun graf bebas segitiga bernomor kromatik setinggi apa pun.</p>
 
   <details>
-  <summary><h3>A. Mengurutkan menurut derajat</h3></summary>
+  <summary><h3>A. Mitos Klik Besar dan Graf Grötzsch (M_4)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan menurut derajat secara tepat dalam rangkaian algoritme Welsh-Powell. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengurutkan menurut derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkenalkan graf Grötzsch ($11$ simpul, $20$ sisi) sebagai graf bebas segitiga terkecil yang membutuhkan tepat $4$ warna. Rujukan: Mycielski (1955).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengurutkan menurut derajat dalam algoritme Welsh-Powell</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Orde $11$ dan ukuran $20$; deret derajat lima buah $3$, lima buah $4$, satu buah $5$; bebas segitiga ($\omega=2$); bukti ringkas $\chi=4$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengurutkan menurut derajat dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — mengurutkan menurut derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di algoritme Welsh-Powell, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$M_4$: $V=\{v_0,\dots,v_4,u_0,\dots,u_4,w\}$; $v_iv_{i+1}\in E$, $u_iv_{i\pm 1}\in E$ (indeks mod $5$), $wu_i\in E$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengurutkan menurut derajat bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengurutkan menurut derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Andaikan $M_4$ $3$-terwarnai. Tunjukkan bahwa siklus $C_5$ luar memakai ketiga warna, salah satu warna hanya muncul sekali, lalu warna itu memaksa simpul bayangan $u_i$ terkait menggunakan tiga warna sehingga $w$ kehabisan warna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi algoritme Welsh-Powell diambil kasus yang memuat mengurutkan menurut derajat, lalu mengurutkan menurut derajat dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengurutkan menurut derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengurutkan menurut derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Verifikasi jumlah sisi $M_4$: $5$ sisi di $C_5$, $10$ sisi antara $u_i$ dan $v_{i\pm 1}$, serta $5$ sisi dari $w$ ke $u_i$; total $5+10+5=20$. Latihan: susun pewarnaan $4$-warna eksplisit untuk $M_4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam algoritme Welsh-Powell. Ruang subbab berikutnya ("Mewarnai berurutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membuktikan ketunggalan minimalitas Grötzsch secara penuh; fokus pada verifikasi sifat $\omega=2,\chi=4$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengurutkan menurut derajat meletakkan bekal bagi seluruh rangkaian algoritme Welsh-Powell. Ke depan, hasilnya diteruskan ke "Mewarnai berurutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan algoritme Welsh-Powell dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi batu loncatan menuju induksi konstruksi umum Mycielski pada Bab 6B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mengurutkan menurut derajat, kekeliruan khas pembaca adalah tertukar antara mengurutkan menurut derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira $M_4$ memiliki segitiga di sekitar simpul puncak $w$, padahal seluruh tetangga $w$ adalah himpunan bebas $\{u_0,\dots,u_4\}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mewarnai berurutan</h3></summary>
+  <summary><h3>B. Konstruksi Umum Mycielski M(G)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mewarnai berurutan secara tepat dalam rangkaian algoritme Welsh-Powell. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mewarnai berurutan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan langkah konstruksi graf Mycielski $M(G)$ dari sebarang graf sederhana $G$ berorde $n$ menjadi graf berorde $2n+1$. Rujukan: Mycielski (1955).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mewarnai berurutan dalam algoritme Welsh-Powell</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Penambahan simpul bayangan $u_i$ untuk tiap $v_i$; penyalinan ketetanggaan ke $v_i$ asal (tanpa sisi antar-$u_i$); simpul puncak $w$ terhubung ke semua $u_i$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mewarnai berurutan dipahami mengikuti pakem cabang Matematika Diskrit — stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — mewarnai berurutan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam algoritme Welsh-Powell. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$|V(M(G))|=2n+1$; $|E(M(G))|=3|E(G)|+n$; $N_{M(G)}(u_i)=N_G(v_i)\cup\{w\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mewarnai berurutan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mewarnai berurutan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Salin $G$, buat himpunan bayangan $U=\{u_1,\dots,u_n\}$, hubungkan $u_i$ ke setiap $v_j$ yang bertetangga dengan $v_i$ di $G$, lalu tambahkan simpul $w$ yang bertetangga ke seluruh $U$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi algoritme Welsh-Powell diambil kasus yang memuat mewarnai berurutan, lalu mewarnai berurutan dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mewarnai berurutan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mewarnai berurutan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mulai dari $M_2=K_2$ ($2$ simpul, $1$ sisi), dihasilkan $M_3=C_5$ ($5$ simpul, $5$ sisi), lalu $M_4$ Grötzsch ($11$ simpul, $20$ sisi). Latihan: hitung $|V(M_5)|$ dan $|E(M_5)|$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam algoritme Welsh-Powell. Ruang subbab sebelumnya ("Mengurutkan menurut derajat") dan subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi berfokus pada pelestarian sifat bebas segitiga, bukan meminimalkan jumlah simpul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan menurut derajat" sebagai bekal masuk; tanpa bekal itu, mewarnai berurutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan algoritme Welsh-Powell dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghasilkan keluarga graf uji yang mematahkan dugaan batas bawah berbasis klik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mewarnai berurutan, kekeliruan khas pembaca adalah tertukar antara mewarnai berurutan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan simpul bayangan $u_i$ ke $u_j$ satu sama lain sehingga secara tidak sengaja membentuk segitiga baru.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh kecil</h3></summary>
+  <summary><h3>C. Bukti Pelestarian Sifat Bebas Segitiga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian algoritme Welsh-Powell. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa jika $G$ bebas segitiga ($\omega(G)\le 2$), maka $M(G)$ juga pasti bebas segitiga. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam algoritme Welsh-Powell</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Analisis kasus segitiga berdasarkan jumlah simpul yang berasal dari $V(G)$, $U$, dan $\{w\}$; ketiadaan sisi di dalam $U$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kecil, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — contoh kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di algoritme Welsh-Powell, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\omega(G)=2 \implies \omega(M(G))=2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bila ada segitiga di $M(G)$: tidak mungkin memuat $w$ karena tetangga $w$ semuanya di $U$ yang bebas; tidak mungkin memuat dua simpul di $U$ karena $U$ bebas; jika memuat satu $u_i$ dan dua $v_j,v_k$, ganti $u_i$ dengan $v_i$ untuk memperoleh segitiga di $G$ (kontradiksi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang algoritme Welsh-Powell yang memuat contoh kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada contoh kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada $M_3=C_5$ yang dibuat dari $K_2$, tidak ada satu pun segitiga; cek seluruh $5$ simpul secara langsung. Latihan: uji apa yang terjadi pada $\omega(M(K_3))$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini algoritme Welsh-Powell dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mewarnai berurutan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membuktikan bebas segitiga ($K_3$); bebas siklus lebih panjang seperti $C_4$ atau $C_5$ bukan tujuan Mycielski.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mewarnai berurutan" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berdampingan dengan Bab 6D untuk melengkapi teorema Mycielski.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira $M(G)$ juga selalu bebas $C_4$, padahal keberadaan $C_4$ sangat mungkin muncul melalui simpul bayangan dan puncak $w$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Bukti Kenaikan Nomor Kromatik chi(M(G)) = chi(G) + 1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian algoritme Welsh-Powell. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan kedua arah bahwa konstruksi Mycielski menaikkan nomor kromatik tepat sebesar satu. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam algoritme Welsh-Powell</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Arah atas: salin warna $v_i$ ke $u_i$ lalu beri $w$ warna baru $k+1$. Arah bawah: argumen pewarnaan ulang $v_i$ memakai warna $u_i$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di algoritme Welsh-Powell, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\chi(M(G))=\chi(G)+1$ untuk setiap graf sederhana $G$ berorde $n\ge 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk arah bawah, andaikan $M(G)$ memiliki pewarnaan $k$-warna dengan $c(w)=k$. Maka seluruh $u_i$ memakai warna dalam $\{1,\dots,k-1\}$. Setiap $v_i$ yang berwarna $k$ diwarnai ulang menjadi $c(u_i)$; periksa bahwa tidak ada sisi $v_iv_j$ menjadi sewarna, sehingga $G$ cukup $(k-1)$-warna (kontradiksi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk $G=C_5$ ($\chi=3$), pewarnaan $3$-warna pada $M_4$ gagal persis karena penggantian warna $3$ pada simpul $C_5$ dengan warna bayangan memaksa $C_5$ menjadi $2$-terwarnai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam algoritme Welsh-Powell. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Mencatat banyak warna") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menitikberatkan logika pembuktian induktif; varian Zykov tidak dibahas detail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat banyak warna", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menjawab tuntas bahwa selisih $\chi(G)-\omega(G)$ tidak terbatas.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam algoritme Welsh-Powell. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa memastikan bahwa $v_i$ dan $v_j$ bertetangga tidak mungkin keduanya berwarna $k$ sebelum mewarnai ulang ke $c(u_i)$ dan $c(u_j)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat banyak warna</h3></summary>
+  <summary><h3>E. Implikasi bagi Pemodelan dan Strategi Pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat banyak warna secara tepat dalam rangkaian algoritme Welsh-Powell. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat banyak warna dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyimpulkan makna praktis teorema Mycielski saat menganalisis graf konflik dunia nyata yang tampak jarang segitiga. Rujukan: Jensen & Toft (1995).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat banyak warna dalam algoritme Welsh-Powell</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Pertumbuhan ukuran graf Mycielski ($2, 5, 11, 23, 47, \dots$); akibat terhadap heuristik lokal; perlunya pandangan global dalam pewarnaan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat banyak warna, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — mencatat banyak warna — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam algoritme Welsh-Powell. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Orde $n_k = 2n_{k-1}+1 = 3\cdot 2^{k-2}-1$ untuk $M_k$ ($k\ge 2$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat banyak warna.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat banyak warna, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan rumus rekursi orde $n_2=2, n_3=5, n_4=11, n_5=23$ untuk melihat seberapa cepat graf bebas segitiga membesar ketika $\chi$ naik satu tingkat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang algoritme Welsh-Powell yang memuat mencatat banyak warna: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada mencatat banyak warna baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat banyak warna diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat banyak warna, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Graf $M_5$ bebas segitiga memiliki $23$ simpul dan membutuhkan $5$ warna. Latihan: hitung $n_6$ dan jumlah sisi $M_5$ serta $M_6$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini algoritme Welsh-Powell dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengklaim $M_k$ sebagai graf terkecil untuk $k\ge 5$; masalah ukuran minimum graf bebas segitiga bernomor kromatik $k$ tetap terbuka luas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat banyak warna kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal algoritme Welsh-Powell untuk dipakai pada bab berikutnya, "Pewarnaan peta". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup pembahasan batas bawah dan membuka transisi menuju algoritme pewarnaan praktis di Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat banyak warna ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyimpulkan bahwa graf bebas segitiga dengan $15$ simpul pasti bisa $4$-warna atau $3$-warna tanpa memeriksa struktur globalnya.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Pewarnaan peta</h2></summary>
+<summary><h2>Bab 7: Algoritme Rakus (Greedy Coloring) dan Pengaruh Urutan Simpul</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui wilayah bertetangga beda warna; Contoh pulau; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pewarnaan peta sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan algoritme pewarnaan paling sederhana—algoritme rakus berurutan—membuktikan batas atas $\chi(G)\le \Delta(G)+1$, sekaligus menunjukkan betapa drastisnya pengaruh urutan simpul terhadap jumlah warna yang dihasilkan (West, 2001; Rosen, 2019).</p>
 
   <details>
-  <summary><h3>A. Wilayah bertetangga beda warna</h3></summary>
+  <summary><h3>A. Mekanisme Algoritme Rakus Berurutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wilayah bertetangga beda warna secara tepat dalam rangkaian pewarnaan peta. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil wilayah bertetangga beda warna dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan langkah kerja algoritme rakus (first-fit greedy coloring) yang memproses simpul satu per satu dan memberi warna bulat terkecil yang masih sah. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok wilayah bertetangga beda warna dalam pewarnaan peta</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Urutan masukan $\sigma=(v_1,\dots,v_n)$; himpunan warna tetangga yang sudah diwarnai; pemilihan indeks terkecil yang belum dipakai; jaminan pewarnaan sejati.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti wilayah bertetangga beda warna sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — wilayah bertetangga beda warna — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$c(v_i)=\min\{k\in\mathbb{N}:k\notin\{c(v_j):j\text{ kurang dari }i,\ v_iv_j\in E\}\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur wilayah bertetangga beda warna diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi wilayah bertetangga beda warna pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk $i=1$ hingga $n$: kumpulkan warna dari seluruh tetangga $v_i$ yang indeksnya lebih kecil dari $i$, lalu tetapkan bilangan asli terkecil yang tidak ada dalam kumpulan tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus wilayah bertetangga beda warna dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada wilayah bertetangga beda warna, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data wilayah bertetangga beda warna yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang wilayah bertetangga beda warna dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jalankan pada $P_4: v_1-v_2-v_3-v_4$ dengan urutan $(v_1,v_4,v_2,v_3)$: $c(v_1)=1, c(v_4)=1, c(v_2)=2, c(v_3)=3$ (memakai $3$ warna walau $\chi(P_4)=2$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pewarnaan peta dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh pulau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pewarnaan sekuensial daring (online/first-fit) tanpa pengurutan awal khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, wilayah bertetangga beda warna meletakkan bekal bagi seluruh rangkaian pewarnaan peta. Ke depan, hasilnya diteruskan ke "Contoh pulau", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil wilayah bertetangga beda warna sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pulau</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pulau secara tepat dalam rangkaian pewarnaan peta. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pulau dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pulau dalam pewarnaan peta</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pulau sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — contoh pulau — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pulau diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pulau pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pulau dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada contoh pulau, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pulau yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pulau dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarnaan peta. Ruang subbab sebelumnya ("Wilayah bertetangga beda warna") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Wilayah bertetangga beda warna" sebagai bekal masuk; tanpa bekal itu, contoh pulau kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pulau sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pewarnaan peta. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pewarnaan peta</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pewarnaan peta dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pulau") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pulau" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pewarnaan peta. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pewarnaan peta</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarnaan peta. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mewarnai simpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mewarnai simpul</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mewarnai simpul secara tepat dalam rangkaian pewarnaan peta. Pada akhir subbab, pembaca sanggup membedakan latihan mewarnai simpul dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarnaan peta.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mewarnai simpul dalam pewarnaan peta</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan mewarnai simpul sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — latihan mewarnai simpul — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pewarnaan peta. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan mewarnai simpul diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan mewarnai simpul pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan mewarnai simpul dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada latihan mewarnai simpul, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan mewarnai simpul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan mewarnai simpul dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarnaan peta. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan mewarnai simpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan mewarnai simpul sebagai bahan mentahnya.</p>
+  <p>Menjadi mesin dasar yang disempurnakan oleh Welsh-Powell (Bab 9) dan DSATUR (Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan mewarnai simpul rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pewarnaan peta. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memeriksa warna tetangga yang belum diproses atau lupa selalu memulai pencarian warna dari angka $1$ (bukan melanjutkan angka terakhir).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa tetangga</h3></summary>
+  <summary><h3>B. Batas Atas Derajat Maksimum Delta(G) + 1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian pewarnaan peta. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tetangga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan batas atas klasik $\chi(G)\le \Delta(G)+1$ langsung dari cara kerja algoritme rakus pada urutan simpul sembarang. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam pewarnaan peta</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Definisi derajat maksimum $\Delta(G)$; paling banyak $\Delta(G)$ tetangga terlarang saat mewarnai satu simpul; keberadaan setidaknya satu warna tersisa di $\{1,\dots,\Delta(G)+1\}$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tetangga sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tetangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\chi(G)\le \Delta(G)+1$ untuk setiap graf sederhana berhingga $G$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tetangga diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tetangga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada langkah ke-$i$, simpul $v_i$ memiliki paling banyak $d(v_i)\le \Delta(G)$ tetangga berwarna. Dengan demikian, dari daftar warna $\{1,\dots,\Delta(G)+1\}$, minimal satu warna pasti belum terpakai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tetangga dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada memeriksa tetangga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tetangga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tetangga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Graf dengan $\Delta(G)=4$ pasti bisa diwarnai paling banyak $5$ warna oleh urutan apa pun. Latihan: beri contoh graf dengan $\Delta=4$ yang mencapai $\chi=5$ dan yang hanya $\chi=2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarnaan peta. Ruang subbab sebelumnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbaikan tajam menjadi $\Delta(G)$ untuk hampir semua graf terhubung dibahas khusus di Bab 8 (Teorema Brooks).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mewarnai simpul" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pewarnaan peta untuk dipakai pada bab berikutnya, "Teorema empat warna pengenalan". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tetangga sebagai bahan mentahnya.</p>
+  <p>Menjadi batas atas universal termudah untuk seluruh bab pewarnaan algoritmik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\Delta(G)+1$ adalah nilai eksak $\chi(G)$ untuk graf berderajat maksimum tinggi seperti bintang $K_{1,100}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ketergantungan Ekstrem pada Urutan: Graf Mahkota</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendemonstrasikan bagaimana urutan simpul buruk dapat menggagalkan algoritme rakus pada graf bipartit sederhana ($\chi=2$) hingga menghasilkan warna sebanyak mungkin. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Graf mahkota $K_{r,r}-M$ (khususnya $r=3$ yang isomorfik $C_6$); perbandingan urutan baik versus buruk; bukti bahwa algoritme rakus bisa memakai $r$ warna padahal $\chi=2$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $K_{r,r}-M$ ($\{a_1,\dots,a_r\}$ dan $\{b_1,\dots,b_r\}$, sisi $a_ib_j$ untuk $i\neq j$): urutan $(a_1,b_1,\dots,a_r,b_r)$ menghasilkan $r$ warna.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah $1$: $a_1,b_1$ tak bertetangga sehingga keduanya berwarna $1$. Langkah $i$: $a_i$ bertetangga dengan $b_1,\dots,b_{i-1}$ (warna $1..i-1$) sehingga terpaksa berwarna $i$, begitu pula $b_i$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terverifikasi untuk $r=3$ ($C_6$): urutan $(a_1,b_1,a_2,b_2,a_3,b_3)$ memberi $(1,1,2,2,3,3)$ ($3$ warna), sedangkan $(a_1,a_2,a_3,b_1,b_2,b_3)$ memberi $2$ warna.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada sifat batas rasio kompetitif yang buruk untuk algoritme daring tanpa tinjauan masa depan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Digunakan kembali pada Bab 9 untuk menunjukkan keterbatasan bahkan ketika derajat semua simpul seragam.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa karena urutan buruk memakai $3$ warna, maka $\chi(C_6)$ harus $3$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Keberadaan Urutan Optimal bagi Setiap Graf</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa untuk setiap graf $G$ selalu terdapat paling tidak satu urutan simpul $\sigma^*$ yang membuat algoritme rakus memakai tepat $\chi(G)$ warna. Rujukan: Bondy & Murty (2008).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mengurutkan simpul berdasarkan kelas warna dari pewarnaan optimal; sifat monokromatik setiap blok; mengapa menemukannya sulit secara komputasi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $V_1,\dots,V_{\chi(G)}$ adalah partisi optimal, susun semua simpul $V_1$ lebih dulu, disusul $V_2$, dst.; rakus memakai paling banyak $\chi(G)$ warna.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Karena semua simpul di $V_1$ tidak bertetangga, rakus memberi mereka warna $1$. Simpul di $V_2$ tidak bertetangga satu sama lain sehingga paling tinggi mendapat warna $2$, dan seterusnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $C_6$, urutan $(a_1,a_2,a_3,b_1,b_2,b_3)$ mengelompokkan kelas warna sehingga tepat $2$ warna keluar. Latihan: tuliskan satu urutan optimal untuk graf rumah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fakta eksistensi ini bersifat non-konstruktif karena memerlukan pewarnaan optimal lebih dulu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memberi alasan mengapa riset heuristik (Bab 9–10) berfokus pada perancangan urutan simpul cerdas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira eksistensi urutan optimal berarti mencoba semua urutan selalu praktis pada graf besar (padahal ada $n!$ urutan).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Urutan Berbasis BFS/DFS dan Degenerasi Pengenalan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperkenalkan konsep degenerasi $d(G)$ sebagai ukuran kerapatan lokal yang menajamkan batas atas rakus jauh melampaui $\Delta(G)+1$. Rujukan: Diestel (2017).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Definisi graf $d$-degenerasi (tiap subgraf tak kosong punya simpul berderajat $\le d$); urutan penghapusan derajat terkecil terbalik; batas $\chi(G)\le d(G)+1$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bilangan pewarnaan (coloring number) $\text{col}(G)=d(G)+1$; selalu berlaku $\chi(G)\le d(G)+1\le \Delta(G)+1$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hapus berulang kali simpul berderajat terkecil di graf tersisa dan dorong ke tumpukan; balikkan urutan tumpukan saat menjalankan algoritme rakus.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Setiap pohon $T$ bersifat $1$-degenerasi meski $\Delta(T)$ bisa sangat besar; maka urutan terbalik menjamin rakus memakai tepat $2$ warna. Latihan: cari degenerasi graf rumah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Detail penuh smallest-last ordering dibahas bersama DSATUR di Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan secara teoretis mengapa graf jarang (sparse) dapat diwarnai jauh lebih sedikit warna daripada batas derajat maksimum.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung degenerasi dari derajat minimum graf awal saja tanpa memperbarui derajat setelah simpul dihapus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Penelusuran Tabel Rakus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih pembaca menjalankan penelusuran langkah demi langkah algoritme rakus pada beberapa urutan berbeda dalam format tabel audit. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kolom tabel: langkah, simpul, tetangga berwarna, warna terlarang, warna terpilih; analisis perubahan hasil antarurutan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluaran berupa vektor warna lengkap dan jumlah warna $k_{\text{rakus}}(\sigma)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu isi kolom tetangga berwarna hanya dengan simpul dari baris-baris sebelumnya, hindari melirik baris berikutnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan dua urutan berbeda pada siklus $C_5$ dan satu pohon $6$ simpul: tunjukkan urutan mana yang menembus batas optimal dan mana yang memboroskan satu warna.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Seluruh soal dapat dieksekusi manual dalam beberapa menit.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar format pelaporan penelusuran untuk Welsh-Powell (Bab 9) dan DSATUR (Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah angka warna simpul sebelumnya di tengah proses (backtracking), yang melanggar definisi algoritme rakus murni.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Teorema empat warna pengenalan</h2></summary>
+<summary><h2>Bab 8: Batas Atas Derajat Maksimum dan Teorema Brooks</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui empat warna selalu cukup; Contoh peta; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teorema empat warna pengenalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini meningkatkan batas atas $\Delta(G)+1$ menjadi $\Delta(G)$ bagi hampir semua graf terhubung melalui Teorema Brooks (1941), termasuk analisis lengkap kasus pengecualian serta alur pembuktian terstruktur.</p>
 
   <details>
-  <summary><h3>A. Empat warna selalu cukup</h3></summary>
+  <summary><h3>A. Kasus Tak Reguler: Perbaikan Mudah dari Delta + 1 ke Delta</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan empat warna selalu cukup secara tepat dalam rangkaian teorema empat warna pengenalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai empat warna selalu cukup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan lebih dulu kasus paling mudah dari Teorema Brooks: jika graf terhubung $G$ tidak reguler, maka $\chi(G)\le \Delta(G)$. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok empat warna selalu cukup dalam teorema empat warna pengenalan</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Keberadaan simpul $x$ dengan $d(x)$ kurang dari $\Delta(G)$; pembangunan pohon rentang BFS berakar di $x$; urutan terbalik dari jarak terjauh ke $x$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti empat warna selalu cukup sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (empat warna selalu cukup) diurai lebih dulu, sebab kekeliruan pada teorema empat warna pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika $G$ terhubung dan $\delta(G)$ kurang dari $\Delta(G)$, maka $\chi(G)\le \Delta(G)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur empat warna selalu cukup diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi empat warna selalu cukup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Susun simpul menurut jarak menurun dari $x$ (diakhiri $x$ terakhir). Setiap simpul $v\neq x$ mempunyai minimal satu tetangga lebih dekat ke $x$ yang belum berwarna, jadi tetangga berwarnanya paling banyak $\Delta-1$. Terakhir $x$ memiliki $d(x)\le \Delta-1$ tetangga.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus empat warna selalu cukup dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada empat warna selalu cukup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data empat warna selalu cukup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang empat warna selalu cukup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Graf rumah ($\Delta=3, \delta=2$) langsung terjamin $\chi\le 3$ dengan mengurutkan mulai dari jarak terjauh terhadap $e$. Latihan: susun urutan BFS terbalik pada $P_4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema empat warna pengenalan. Ruang subbab berikutnya ("Contoh peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus graf terhubung tak reguler; graf reguler memerlukan argumen keterhubungan-2 dan pasangan cherry di Bab 8B–8D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, empat warna selalu cukup meletakkan bekal bagi seluruh rangkaian teorema empat warna pengenalan. Ke depan, hasilnya diteruskan ke "Contoh peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil empat warna selalu cukup sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh peta secara tepat dalam rangkaian teorema empat warna pengenalan. Pada akhir subbab, pembaca sanggup membedakan contoh peta dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teorema empat warna pengenalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh peta dalam teorema empat warna pengenalan</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh peta, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — contoh peta — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema empat warna pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh peta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh peta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema empat warna pengenalan yang memuat contoh peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada contoh peta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh peta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teorema empat warna pengenalan. Ruang subbab sebelumnya ("Empat warna selalu cukup") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Empat warna selalu cukup" sebagai bekal masuk; tanpa bekal itu, contoh peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan mengapa kasus sulit Teorema Brooks hanya tinggal graf reguler $\Delta\ge 3$.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh peta ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan urutan DFS atau BFS maju (akar di awal) alih-alih urutan terbalik (akar di akhir), sehingga sifat tetangga belum berwarna hilang.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Pernyataan Resmi Teorema Brooks dan Dua Pengecualian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teorema empat warna pengenalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan Teorema Brooks (1941) secara persis beserta verifikasi mengapa graf lengkap dan siklus ganjil menjadi satu-satunya pengecualian terhubung. Rujukan: Brooks (1941).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam teorema empat warna pengenalan</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Pernyataan resmi Brooks; pengecualian $K_n$ ($\chi=n, \Delta=n-1$); pengecualian $C_{2m+1}$ ($\chi=3, \Delta=2$); syarat graf terhubung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teorema empat warna pengenalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika $G$ graf sederhana terhubung dan bukan graf lengkap maupun siklus ganjil, maka $\chi(G)\le \Delta(G)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cek secara berurutan: (1) apakah $G$ terhubung? (2) apakah $G\cong K_n$? (3) apakah $G\cong C_{2m+1}$? Bila ketiga cek lolos (terhubung dan bukan dua pengecualian), klaim $\chi(G)\le \Delta(G)$ berlaku pasti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema empat warna pengenalan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Graf Petersen ($3$-reguler, bukan $K_4$, bukan siklus ganjil) langsung terjamin $\chi(\text{Petersen})\le 3$. Latihan: periksa apakah $K_{3,3}$ dan $Q_3$ memenuhi syarat Brooks.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema empat warna pengenalan. Ruang subbab sebelumnya ("Contoh peta") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada graf sederhana tanpa gelung atau sisi ganda; versi graf majemuk berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh peta" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan teorema empat warna pengenalan dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggabungkan batas bawah Bab 5 ($\omega=2, n/\alpha=3$) dan batas atas $\Delta=3$ untuk memastikan $\chi(\text{Petersen})=3$.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan Teorema Brooks pada graf tak terhubung tanpa memeriksa tiap komponen terhubung (komponen $K_4$ di tengah graf berderajat $3$ tetap melanggar jika tidak dipisah).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Graf Ber-Delta 2: Pembuktian Mandiri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian teorema empat warna pengenalan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teorema empat warna pengenalan.</p>
+  <p>Menuntaskan kasus kecil $\Delta(G)\le 2$ secara tuntas karena semua graf terhubung berderajat maksimum paling banyak $2$ hanyalah lintasan atau siklus. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam teorema empat warna pengenalan</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Kasus $\Delta=0$ ($K_1$); kasus $\Delta=1$ ($K_2$); kasus $\Delta=2$ (lintasan $P_n$ atau siklus $C_n$).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada teorema empat warna pengenalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk $\Delta(G)=2$: $\chi(G)=2$ kecuali bila $G$ memuat komponen siklus ganjil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan fakta bahwa setiap komponen terhubung dengan derajat maksimum $2$ pasti berupa lintasan atau siklus, lalu terapkan hasil eksak dari Bab 3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah graf terhubung $10$ simpul dengan semua simpul berderajat $2$ adalah $C_{10}$ sehingga $\chi=2\le \Delta$. Latihan: verifikasi semua kasus kecil $\Delta\le 2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teorema empat warna pengenalan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menyentuh kasus tak terhingga; semua graf diasumsikan berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menyisakan hanya kasus graf $\Delta$-reguler dengan $\Delta\ge 3$ untuk pembuktian utama Bab 8D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa $K_1$ ($\Delta=0, \chi=1$) dan $K_2$ ($\Delta=1, \chi=2$) sudah tercakup dalam pengecualian graf lengkap $K_n$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tetangga</h3></summary>
+  <summary><h3>D. Alur Bukti Kasus Reguler (Delta >= 3) dengan Pasangan Cherry</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian teorema empat warna pengenalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tetangga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan gagasan bukti Lovász yang ringkas untuk graf $\Delta$-reguler terhubung ($\Delta\ge 3$) menggunakan tiga simpul $x, y, z$ dengan $xy, xz\in E$ namun $yz\notin E$. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam teorema empat warna pengenalan</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Pembagian kasus memiliki simpul potong (cut-vertex) vs $2$-terhubung; pemanfaatan pasangan $(y,z)$ yang bertetangga ke $x$ tanpa saling bertetangga; pewarnaan $c(y)=c(z)=1$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tetangga sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — memeriksa tetangga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema empat warna pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika $G$ bukan klik dan terhubung, selalu terdapat $x,y,z$ dengan $xy,xz\in E$ dan $yz\notin E$ (cherry).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tetangga diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tetangga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Susun urutan simpul dengan $y$ dan $z$ di posisi $1$ dan $2$, sisanya diurutkan mundur dari jarak BFS ke $x$ (diakhiri $x$ terakhir). Saat mewarnai $x$, dua tetangganya ($y,z$) memakai warna $1$, menyisakan paling banyak $\Delta-1$ warna terlarang sehingga warna ke-$\Delta$ masih bebas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tetangga dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada memeriksa tetangga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tetangga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tetangga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada graf $Q_3$ ($3$-reguler), pilih $x=000, y=100, z=010$ ($yz\notin E$). Warnai $y=1, z=1$, selesaikan urutan ke arah $x$, sehingga $x$ selalu mendapat warna dari $\{2,3\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema empat warna pengenalan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kasus halus memilih $(x,y,z)$ agar $G-\{y,z\}$ tetap terhubung (kasus $2$-terhubung vs $3$-terhubung) diringkas tanpa mengorbankan logika utama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teorema empat warna pengenalan untuk dipakai pada bab berikutnya, "Pewarnaan dan penjadwalan". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tetangga sebagai bahan mentahnya.</p>
+  <p>Memperlihatkan kekuatan teknik memilih urutan khusus untuk algoritme rakus.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Beranggapan bahwa menghapus sebarang pasangan $(y,z)$ selalu meninggalkan $G-\{y,z\}$ tetap terhubung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh Penerapan Cepat Teorema Brooks</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih penentuan batas atas kromatik secara cepat pada graf reguler terkenal seperti prisma, Petersen, dan hiperkubus. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tabel pemeriksaan $\Delta(G)$, apakah $K_n$, apakah $C_{2m+1}$, dan batas Brooks; penggabungan dengan batas bawah $\omega(G)$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk graf prisma $C_n\square K_2$: graf $3$-reguler berorde $2n$, bukan $K_4$ ($n\ge 3$), sehingga $\chi\le 3$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi derajat tiap simpul terlebih dahulu; bila graf $d$-reguler dengan $d\ge 3$ dan bukan $K_{d+1}$, segera tulis $\chi(G)\le d$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Graf dodekahedron ($20$ simpul, $3$-reguler) langsung terjamin $\chi\le 3$ tanpa harus menggambar pewarnaannya. Latihan: tentukan batas Brooks untuk graf $K_{4,4}-M$ (graf kubus-mahkota).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menghasilkan batas atas $\chi\le \Delta$; menentukan apakah nilainya tepat $\Delta$ atau lebih kecil tetap memerlukan bukti tambahan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan tolok ukur ketika mengevaluasi keluaran Welsh-Powell di Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\chi(G)=\Delta(G)$ langsung dari Teorema Brooks padahal Brooks hanya menyatakan ketidaksamaan $\le$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Batas Kemungkinan Perbaikan di Bawah Delta</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membahas secara sekilas kapan $\chi(G)$ bisa jauh lebih kecil dari $\Delta(G)$ (seperti graf bipartit dan graf planar berderajat tinggi). Rujukan: Jensen & Toft (1995).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Selisih $\Delta(G)-\chi(G)$ bisa sebesar apa pun (contoh $K_{1,m}$); pengantar hubungan batas atas dengan struktur klik lokal (pengantar konjektur Reed secara deskriptif).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Contoh: $K_{1,m}$ mempunyai $\Delta=m$ dan $\chi=2$; selisih $\Delta-\chi=m-2\to\infty$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sebelum mempercayai batas Brooks sebagai nilai optimum, selalu uji apakah graf bebas siklus ganjil atau memiliki dekomposisi kelas warna sederhana.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Graf bipartit lengkap $K_{5,5}$ memiliki $\Delta=5$ dan Brooks memberi $\chi\le 5$, tetapi nilai sebenarnya hanya $\chi=2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teorema Reed ($\omega$-$\Delta$) hanya disebut sekilas sebagai wawasan lanjutan di luar target buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani batas atas teoretis (Bab 8) ke algoritme heuristik praktis (Bab 9–10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap graf berderajat maksimum $10$ yang bukan bipartit pasti mempunyai nomor kromatik mendekati $10$.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Pewarnaan dan penjadwalan</h2></summary>
+<summary><h2>Bab 9: Algoritme Welsh-Powell dan Evaluasi Batas Atasnya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui ujian tanpa bentrok waktu; Contoh kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pewarnaan dan penjadwalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas secara mendalam algoritme Welsh-Powell (1967)—metode pewarnaan berurutan derajat menurun per kelas warna—beserta rumus batas atasnya, peringatan bahwa hasil $k$ warna tidak berarti $\chi(G)=k$, dan kasus ketika Welsh-Powell tidak optimal.</p>
 
   <details>
-  <summary><h3>A. Ujian tanpa bentrok waktu</h3></summary>
+  <summary><h3>A. Langkah Kerja Algoritme Welsh-Powell per Kelas Warna</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ujian tanpa bentrok waktu secara tepat dalam rangkaian pewarnaan dan penjadwalan. Pada akhir subbab, pembaca sanggup membedakan ujian tanpa bentrok waktu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarnaan dan penjadwalan.</p>
+  <p>Menyajikan prosedur asli Welsh-Powell (1967): mengurutkan simpul berdasarkan derajat tak naik, lalu mengisi setiap kelas warna $1, 2, \dots$ hingga maksimal sebelum berpindah warna. Rujukan: Welsh & Powell (1967).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ujian tanpa bentrok waktu dalam pewarnaan dan penjadwalan</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Pengurutan derajat $d(v_1)\ge d(v_2)\ge\dots\ge d(v_n)$; pengisian rakus per warna; perbedaan cara isi terhadap rakus sekuensial biasa.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ujian tanpa bentrok waktu, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — ujian tanpa bentrok waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan dan penjadwalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Warna $k$ diberikan ke setiap simpul belum berwarna (mengikuti urutan derajat) yang tidak bertetangga dengan simpul mana pun yang sudah berwarna $k$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ujian tanpa bentrok waktu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ujian tanpa bentrok waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Daftar seluruh simpul beserta derajatnya dan urutkan menurun. 2) Ambil simpul tak berwarna pertama, beri warna $1$, lalu pindai daftar ke bawah dan beri warna $1$ ke semua simpul yang tidak bertetangga dengan kelompok warna $1$. 3) Ulangi dengan warna $2, 3, \dots$ sampai habis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarnaan dan penjadwalan yang memuat ujian tanpa bentrok waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada ujian tanpa bentrok waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ujian tanpa bentrok waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ujian tanpa bentrok waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada graf rumah ($c:3, d:3, a:2, b:2, e:2$), urutan $(c,d,a,b,e)$: kelas $1=\{c,a\}$, kelas $2=\{d,b\}$, kelas $3=\{e\}$ (total $3$ warna, optimal karena $\omega=3$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pewarnaan dan penjadwalan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Urutan seri (tie-breaking) derajat sama harus ditulis eksplisit agar penelusuran dapat direproduksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ujian tanpa bentrok waktu meletakkan bekal bagi seluruh rangkaian pewarnaan dan penjadwalan. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kecil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian pewarnaan dan penjadwalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam pewarnaan dan penjadwalan</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kecil, dibaca persis dalam pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (contoh kecil) diurai lebih dulu, sebab kekeliruan pada pewarnaan dan penjadwalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarnaan dan penjadwalan yang memuat contoh kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada contoh kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarnaan dan penjadwalan. Ruang subbab sebelumnya ("Ujian tanpa bentrok waktu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ujian tanpa bentrok waktu" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Merupakan inti praktis yang disebutkan langsung pada Batas Cakupan Buku 23.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghentikan pemindaian warna $1$ begitu menemukan satu simpul yang bertetangga, alih-alih terus memindai simpul lain yang lebih bawah.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Batas Atas Klasik Welsh-Powell dari Deret Derajat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pewarnaan dan penjadwalan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarnaan dan penjadwalan.</p>
+  <p>Membuktikan batas atas nomor kromatik $\chi(G)\le 1+\max_i \min\{d(v_i), i-1\}$ yang diturunkan langsung oleh Welsh dan Powell. Rujukan: Welsh & Powell (1967).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pewarnaan dan penjadwalan</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Indeks $i$ pada urutan derajat tak naik; paling banyak $\min(d(v_i), i-1)$ tetangga sebelumnya; kesesuaian dengan batas Brooks pada kasus khusus.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pewarnaan dan penjadwalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika $d(v_1)\ge d(v_2)\ge\dots\ge d(v_n)$, maka $\chi(G)\le \max_{1\le i\le n}\min\{d(v_i)+1, i\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tulis baris nilai $i$, baris $d(v_i)+1$, baris $\min(d(v_i)+1, i)$, lalu ambil nilai maksimum seluruh kolom sebagai batas atas Welsh-Powell.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada deret derajat $(4,4,3,3,2,1)$: nilai $\min(d+1,i)$ berturut-turut $(1,2,3,4,3,2)$, maksimumnya $4$ (lebih tajam dari $\Delta+1=5$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarnaan dan penjadwalan. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus berlaku pada nilai awal algoritme dan tidak memerlukan pembuktian ulang untuk tiap contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pewarnaan dan penjadwalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pewarnaan dan penjadwalan</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pewarnaan dan penjadwalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pewarnaan dan penjadwalan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarnaan dan penjadwalan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat banyak warna") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat banyak warna", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pewarnaan dan penjadwalan dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan keuntungan mengurutkan derajat menurun sebelum mewarnai dibanding urutan acak.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa menambahkan $+1$ pada $d(v_i)$ atau memulai indeks $i$ dari $0$ sehingga batas atas turun satu secara keliru.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat banyak warna</h3></summary>
+  <summary><h3>C. Peringatan Utama: k Warna dari Welsh-Powell bukan chi(G) = k</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat banyak warna secara tepat dalam rangkaian pewarnaan dan penjadwalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat banyak warna — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menegaskan peringatan kunci buku bahwa keberhasilan Welsh-Powell mewarnai graf dengan $k$ warna hanya membuktikan $\chi(G)\le k$, bukan $\chi(G)=k$. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat banyak warna dalam pewarnaan dan penjadwalan</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Contoh nyata kegagalan Welsh-Powell pada graf mahkota $C_6$ (semua simpul berderajat $2$) dan graf bipartit tak seragam; keharusan sertifikat batas bawah.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat banyak warna, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat banyak warna — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarnaan dan penjadwalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keluaran $k_{\text{WP}}(G)$ selalu memenuhi $\chi(G)\le k_{\text{WP}}(G)$, dan selisihnya bisa positif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat banyak warna.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat banyak warna, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada $C_6$ (derajat seragam $2$), urutan seri $(a_1,b_1,a_2,b_2,a_3,b_3)$ membuat kelas $1=\{a_1,b_1\}$, kelas $2=\{a_2,b_2\}$, kelas $3=\{a_3,b_3\}$ ($3$ warna padahal $\chi=2$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarnaan dan penjadwalan yang memuat mencatat banyak warna: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada mencatat banyak warna baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat banyak warna diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat banyak warna, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tunjukkan kedua hasil pada $C_6$ secara berdampingan: urutan seri buruk ($3$ warna) versus urutan seri baik ($2$ warna). Latihan: uji aturan pemecahan seri pada graf bipartit $8$ simpul.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarnaan dan penjadwalan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengklaim Welsh-Powell buruk pada semua graf; pada banyak graf kecil ia sering langsung optimal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat banyak warna kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pewarnaan dan penjadwalan untuk dipakai pada bab berikutnya, "Polinom kromatik awal". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Merupakan aturan wajib yang kembali diuji pada Bab 18 (Kesalahan Umum) dan Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kesimpulan berdasarkan Welsh-Powell bahwa nomor kromatik graf adalah 3 tanpa menyertakan bukti bahwa $2$ warna mustahil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menangani Aturan Pemecahan Seri (Tie-Breaking)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bagaimana perbedaan pemilihan di antara simpul berderajat sama mengubah jalannya pengelompokan kelas warna Welsh-Powell. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemecahan seri alfabetis; pemecahan seri berdasarkan ketetanggaan dengan kelas aktif; reproduksibilitas hasil untuk audit.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan deterministik: bila $d(u)=d(v)$, urutkan berdasarkan label terkecil secara leksikografis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu cantumkan urutan hasil pengurutan lengkap sebelum memulai pewarnaan warna $1$ agar pembaca dan penguji dapat memverifikasi setiap keputusan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada graf konflik ujian $6$ mata kuliah $3$-reguler ($B,E,F,K,M,S$), urutan alfabetis memberi kelas $1=\{B,F\}, 2=\{E,M\}, 3=\{K,S\}$ ($3$ warna). Latihan: ubah urutan seri menjadi $(M,F,K,B,S,E)$ dan catat hasilnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemecahan seri acak terkomputasi; penekanan pada keterlacakan manual.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan perbandingan adil terhadap algoritme DSATUR di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah aturan pemecahan seri di tengah jalan tanpa mencatatnya sehingga orang lain tidak dapat mengulang langkah yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Penelusuran Welsh-Powell dan Bukti Optimalitas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan menyeluruh menjalankan Welsh-Powell diikuti pengujian apakah keluaran $k_{\text{WP}}$ sudah sama dengan batas bawah $\chi(G)$. Rujukan: Welsh & Powell (1967).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga graf uji ($5$ sampai $8$ simpul); pencatatan tabel derajat, kelas warna, batas $\max\min(d+1,i)$, dan bukti batas bawah terpisah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Status akhir tiap soal: Terbukti optimal (jika $k_{\text{WP}}$ sama dengan batas bawah) atau Belum terbukti optimal (perlu uji lanjut).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap kali selesai memperoleh $k_{\text{WP}}$ warna, cari subgraf $K_k$, siklus ganjil (untuk $k=3$), atau batas $\lceil n/\alpha\rceil$ untuk menentukan apakah Anda benar-benar sudah menemukan $\chi(G)$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada graf rumah, Welsh-Powell memberi $3$ warna dan segitiga $cde$ memberi $\chi\ge 3$, jadi status Terbukti optimal. Latihan: kerjakan dua graf tambahan berorde $7$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Semua latihan tetap dibatasi pada pewarnaan simpul graf sederhana.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab inti Welsh-Powell sebelum beralih ke heuristik adaptif DSATUR di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada keluaran tabel Welsh-Powell tanpa menambahkan satu kalimat pun yang memeriksa optimalitasnya.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Polinom kromatik awal</h2></summary>
+<summary><h2>Bab 10: Heuristik Lanjutan: DSATUR dan Urutan Terkecil-Terakhir</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui banyak pewarnaan dengan k warna; Contoh kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan polinom kromatik awal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan algoritme dinamis DSATUR karya Brélaz (1979) serta urutan smallest-last (Matula-Beck) yang secara praktis sering mengungguli Welsh-Powell pada graf sulit dan graf bipartit.</p>
 
   <details>
-  <summary><h3>A. Banyak pewarnaan dengan k warna</h3></summary>
+  <summary><h3>A. Konsep Derajat Saturasi (Saturation Degree)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan banyak pewarnaan dengan k warna secara tepat dalam rangkaian polinom kromatik awal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil banyak pewarnaan dengan k warna dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendefinisikan derajat saturasi sebuah simpul belum berwarna sebagai banyak warna berbeda yang saat ini dipakai oleh tetangga-tetangganya. Rujukan: Brélaz (1979).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok banyak pewarnaan dengan k warna dalam polinom kromatik awal</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Perbedaan derajat biasa $d(v)$ vs derajat saturasi $\text{dsat}(v)$; dua tetangga berwarna sama hanya dihitung satu; pembaruan dinamis tiap langkah.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: banyak pewarnaan dengan k warna dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — banyak pewarnaan dengan k warna — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam polinom kromatik awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\text{dsat}(v)=|\{c(u):u\in N(v),\ u\text{ sudah berwarna}\}|$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada banyak pewarnaan dengan k warna bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal banyak pewarnaan dengan k warna dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Setelah satu simpul diberi warna baru, kunjungi setiap tetangga belum berwarna $v$ dan hitung ulang banyak warna unik di antara tetangga berwarnanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi polinom kromatik awal diambil kasus yang memuat banyak pewarnaan dengan k warna, lalu banyak pewarnaan dengan k warna dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data banyak pewarnaan dengan k warna dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga banyak pewarnaan dengan k warna harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika simpul $v$ punya tiga tetangga berwarna $(1, 1, 2)$, maka derajat biasa yang berwarna $3$, tetapi $\text{dsat}(v)=2$ (bukan $3$). Latihan: hitung $\text{dsat}$ seluruh simpul setelah langkah kedua pada graf rumah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini polinom kromatik awal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pewarnaan simpul biasa; bobot saturasi untuk pewarnaan daftar tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, banyak pewarnaan dengan k warna meletakkan bekal bagi seluruh rangkaian polinom kromatik awal. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan polinom kromatik awal dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi metrik pemilihan simpul utama dalam algoritme DSATUR di Bab 10B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung jumlah tetangga berwarna (bisa menghitung warna yang sama berulang kali) alih-alih jumlah warna berbeda.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kecil</h3></summary>
+  <summary><h3>B. Langkah Kerja Algoritme DSATUR (Brélaz, 1979)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian polinom kromatik awal. Pada akhir subbab, pembaca sanggup membedakan contoh kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam polinom kromatik awal.</p>
+  <p>Merinci prosedur pemilihan simpul dinamis DSATUR: pilih $\text{dsat}$ terbesar, pecah seri dengan derajat biasa terbesar (atau derajat sisa), lalu beri warna terkecil yang sah. Rujukan: Brélaz (1979).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam polinom kromatik awal</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Inisialisasi dari simpul berderajat maksimum; perulangan dinamis; aturan pemecahan seri leksikografis; sifat berhenti tepat waktu.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kecil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam polinom kromatik awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prioritas pilihan: $\arg\max_{v\notin S}(\text{dsat}(v), d(v))$ dengan pemecahan seri label terkecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kecil bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Warnai simpul berderajat terbesar dengan warna $1$. 2) Selama masih ada simpul tak berwarna: pilih yang memiliki $\text{dsat}$ tertinggi (seri: derajat terbesar, lalu alfabet), beri warna terkecil yang sah, lalu perbarui $\text{dsat}$ tetangganya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi polinom kromatik awal diambil kasus yang memuat contoh kecil, lalu contoh kecil dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada graf rumah: $c(d=3)\to 1$, lalu $d$ ($\text{dsat}=1, d=3$)$\to 2$, lalu $e$ ($\text{dsat}=2$)$\to 3$, lalu $a\to 1$, $b\to 2$ (total $3$ warna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam polinom kromatik awal. Ruang subbab sebelumnya ("Banyak pewarnaan dengan k warna") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Di sini ditampilkan varian klasik Brélaz (1979) memakai derajat penuh untuk pemecahan seri; catatan menyebutkan variasi derajat tak berwarna.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Banyak pewarnaan dengan k warna" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan polinom kromatik awal dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan heuristik statis Welsh-Powell (Bab 9) menuju pendekatan adaptif.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengurutkan daftar saturasi hanya sekali di awal tanpa memperbarui setelah setiap simpul diwarnai.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mengapa DSATUR Optimal pada Semua Graf Bipartit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian polinom kromatik awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan teorema penting Brélaz bahwa algoritme DSATUR selalu menghasilkan pewarnaan optimal $2$-warna pada setiap graf bipartit terhubung (termasuk $C_6$). Rujukan: Brélaz (1979).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam polinom kromatik awal</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pada graf bipartit, setiap simpul terhubung ke simpul berwarna hanya akan menerima $\text{dsat}=1$; keterbatasan warna ke $\{1,2\}$ selama komponen terhubung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam polinom kromatik awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika $G$ bipartit, maka $k_{\text{DSATUR}}(G)=\chi(G)\le 2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Begitu simpul pertama diwarnai $1$, setiap tetangganya mendapat $\text{dsat}=1$ dan menerima warna $2$ (karena tak ada sisi sesama warna $2$ di graf bipartit). Secara induktif, tidak ada simpul yang pernah mencapai $\text{dsat}=2$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi polinom kromatik awal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Berbeda dari rakus buruk dan Welsh-Powell buruk pada $C_6$, DSATUR langsung menghasilkan a1=1, b2=2, a3=1, b1=2, a2=1, b3=2 ($2$ warna optimal).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam polinom kromatik awal. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pernyataan berlaku pula pada siklus genap dan pohon; untuk graf $3$-warna DSATUR tidak selalu optimal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan polinom kromatik awal dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memberi perbandingan langsung keunggulan DSATUR terhadap Welsh-Powell pada kasus graf bipartit.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira karena DSATUR selalu optimal pada graf bipartit, maka DSATUR juga selalu optimal pada semua graf $3$-warna (tidak benar).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Urutan Terkecil-Terakhir (Smallest-Last Ordering)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian polinom kromatik awal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkenalkan heuristik penghapusan simpul berderajat terkecil secara berulang lalu mewarnai secara rakus dalam urutan terbalik. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam polinom kromatik awal</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Konstruksi tumpukan; kaitan langsung dengan bilangan degenerasi $d(G)$ dari Bab 7E; jaminan jumlah warna $\le d(G)+1$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada polinom kromatik awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada langkah penghapusan, pilih $v\in H$ dengan $d_H(v)=\delta(H)$ dan letakkan di depan urutan pewarnaan terbalik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Salin graf $H\leftarrow G$. Ulangi selama $H$ tak kosong: hapus simpul berderajat minimum dari $H$ dan dorong ke tumpukan. Setelah habis, keluarkan satu per satu dan beri warna rakus terkecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada setiap graf planar, selalu ada simpul berderajat paling banyak $5$ (akibat formula Euler di Buku 22), sehingga smallest-last langsung menjamin paling banyak $6$ warna.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam polinom kromatik awal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyentuh sifat graf planar hanya sebagai rujukan cepat ke Buku 22 sebelum dibahas khusus di Bab 11–12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mewarnai simpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menghubungkan ide degenerasi Bab 7E dengan algoritme pewarnaan praktis.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mewarnai simpul dalam urutan penghapusan (bukan urutan terbalik), sehingga kehilangan jaminan batas derajat sisa.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan mewarnai simpul</h3></summary>
+  <summary><h3>E. Perbandingan Langsung Welsh-Powell, DSATUR, dan Smallest-Last</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mewarnai simpul secara tepat dalam rangkaian polinom kromatik awal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan mewarnai simpul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum kelebihan, kompleksitas, dan contoh pemenang masing-masing dari ketiga heuristik pada kelas graf representatif. Rujukan: Jensen & Toft (1995).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mewarnai simpul dalam polinom kromatik awal</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Tabel perbandingan: sifat urutan (statis vs dinamis), kompleksitas dasar, optimalitas pada pohon/bipartit, hasil pada $C_6$ dan graf rumah.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan mewarnai simpul dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — latihan mewarnai simpul — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam polinom kromatik awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Welsh-Powell: $O(n\log n + m)$; DSATUR dasar: $O(n^2)$ atau $O((n+m)\log n)$ dengan antrean prioritas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan mewarnai simpul bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan mewarnai simpul dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan ketiga algoritme pada dua graf uji yang sama dengan mencatat urutan pemilihan simpul, jumlah warna, dan apakah terbukti optimal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi polinom kromatik awal diambil kasus yang memuat latihan mewarnai simpul, lalu latihan mewarnai simpul dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan mewarnai simpul dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan mewarnai simpul harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada graf konflik ujian $6$ mata kuliah, Welsh-Powell dan DSATUR sama-sama mencapai $3$ warna, sedangkan pada $C_6$ DSATUR menang $2$ vs $3$ warna.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam polinom kromatik awal. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengklaim satu heuristik mendominasi secara mutlak pada seluruh graf acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan mewarnai simpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan polinom kromatik awal dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bekal proyek perbandingan algoritme menyeluruh pada Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menilai kualitas heuristik hanya dari satu graf kecil tanpa mencatat batas bawah $\chi(G)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa tetangga</h3></summary>
+  <summary><h3>F. Latihan Penelusuran DSATUR Berdampingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian polinom kromatik awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tetangga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memberikan latihan penelusuran DSATUR menggunakan tabel pelacakan $\text{dsat}$ yang diperbarui setiap langkah. Rujukan: Brélaz (1979).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam polinom kromatik awal</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Format tabel: iterasi, simpul terpilih, nilai $(\text{dsat},d)$, warna terlarang, warna diberikan, pembaruan $\text{dsat}$ tetangga.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tetangga sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tetangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di polinom kromatik awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keluaran berupa vektor warna lengkap beserta verifikasi tidak adanya sisi sewarna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tetangga diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tetangga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan tanda bintang untuk menandai simpul yang sudah berwarna agar tidak terpilih dua kali saat mencari nilai $\text{dsat}$ terbesar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tetangga dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada memeriksa tetangga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tetangga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tetangga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Telusuri DSATUR pada graf Mycielski $M_4$ (Grötzsch) atau graf roda $W_5$ dan periksa bahwa keluaran DSATUR mencapai tepat $4$ warna.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam polinom kromatik awal. Ruang subbab sebelumnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk penelusuran manual, pilih graf berorde $\le 11$ agar bebas salah hitung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mewarnai simpul" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal polinom kromatik awal untuk dipakai pada bab berikutnya, "Batas bawah nomor kromatik". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tetangga sebagai bahan mentahnya.</p>
+  <p>Menutup rangkaian algoritme pewarnaan sebelum memasuki topik pewarnaan peta dan graf planar di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperbarui $\text{dsat}$ seluruh tetangga segera setelah simpul baru diwarnai sehingga memilih simpul urutan yang salah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Batas bawah nomor kromatik</h2></summary>
+<summary><h2>Bab 11: Pewarnaan Peta, Graf Dual, dan Pengantar Wilayah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui klik terbesar dalam graf; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas bawah nomor kromatik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghubungkan masalah klasik pewarnaan wilayah peta dengan pewarnaan simpul graf dualnya, sembari menjaga batas tegas bahwa teori planaritas, formula Euler, dan teorema Kuratowski menjadi milik Buku 22 (West, 2001; Rosen, 2019).</p>
 
   <details>
-  <summary><h3>A. Klik terbesar dalam graf</h3></summary>
+  <summary><h3>A. Aturan Pewarnaan Peta dan Perbedaan Berbatas Sisi vs Titik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klik terbesar dalam graf secara tepat dalam rangkaian batas bawah nomor kromatik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klik terbesar dalam graf dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menetapkan aturan bahwa dua wilayah pada peta harus berbeda warna hanya bila berbagi segmen batas sepanjang kurva (bukan sekadar satu titik sudut). Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok klik terbesar dalam graf dalam batas bawah nomor kromatik</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Wilayah bertetangga berbatas sisi; pengecualian titik sudut seperti papan catur atau pertemuan empat negara bagian; wilayah tak terhubung (eksklave).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klik terbesar dalam graf dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (klik terbesar dalam graf) diurai lebih dulu, sebab kekeliruan pada batas bawah nomor kromatik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Peta dianggap baik bila setiap wilayah berupa daerah terhubung tanpa eksklave dan pasangan wilayah bersebelahan berbagi busur batas berpanjang positif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klik terbesar dalam graf bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klik terbesar dalam graf dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa setiap perbatasan antarwilayah; abaikan pertemuan di satu titik seperti sudut kotak $2\times 2$ agar peta kotak $2\times 2$ tetap cukup $2$ warna seperti papan catur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas bawah nomor kromatik diambil kasus yang memuat klik terbesar dalam graf, lalu klik terbesar dalam graf dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klik terbesar dalam graf dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klik terbesar dalam graf harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Peta berupa potongan kue menjadi empat juring yang bertemu di pusat cukup diwarnai $2$ warna bergantian karena juring berseberangan hanya bertemu di satu titik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas bawah nomor kromatik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulang pembuktian formula Euler atau syarat Kuratowski yang telah dibahas lengkap di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klik terbesar dalam graf meletakkan bekal bagi seluruh rangkaian batas bawah nomor kromatik. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan batas bawah nomor kromatik dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan terjemahan peta ke graf dual pada Bab 11B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada klik terbesar dalam graf, kekeliruan khas pembaca adalah tertukar antara klik terbesar dalam graf dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memberi warna berbeda pada dua juring yang hanya bersentuhan di satu sudut pusat sehingga melambungkan jumlah warna secara keliru.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Konstruksi Graf Dual Peta G*</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian batas bawah nomor kromatik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerjemahkan persoalan pewarnaan wilayah peta menjadi persoalan pewarnaan simpul pada graf dual $G^*$ yang planar. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam batas bawah nomor kromatik</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Menempatkan satu simpul di dalam setiap wilayah; menarik sisi melintasi tiap segmen perbatasan bersama; membuang sisi ganda dan gelung untuk keperluan pewarnaan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas bawah nomor kromatik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pewarnaan sejati wilayah peta $M$ $\iff$ pewarnaan simpul sejati pada graf sederhana yang diperoleh dari $G^*$ setelah penyederhanaan sisi ganda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Letakkan titik ibu kota di tengah setiap negara, hubungkan dua ibu kota dengan sebuah jembatan melintasi perbatasan bersama, lalu lupakan garis peta lama dan warnai simpulnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Peta tiga negara berbentuk irisan segitiga di dalam lingkaran besar menghasilkan graf dual $K_4$ (termasuk wilayah luar) bila negara-negara tersebut juga berbatasan dengan laut luar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas bawah nomor kromatik. Ruang subbab sebelumnya ("Klik terbesar dalam graf") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat topologis graf dual secara penuh merupakan materi pengayaan graf planar di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klik terbesar dalam graf" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian batas bawah nomor kromatik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam batas bawah nomor kromatik</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas bawah nomor kromatik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas bawah nomor kromatik yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas bawah nomor kromatik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memungkinkan seluruh alat pewarnaan simpul (Bab 2–10) langsung berlaku pada peta geografis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa menghapus sisi ganda antara dua wilayah yang berbagi dua segmen perbatasan terpisah, atau memasukkan gelung saat wilayah mengelilingi dirinya sendiri.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Keterlibatan Wilayah Luar (Lautan) pada Pewarnaan Peta</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian batas bawah nomor kromatik. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas bawah nomor kromatik.</p>
+  <p>Menjelaskan kapan wilayah luar tak terbatas ikut dimasukkan sebagai simpul dalam graf dual dan kapan cukup diabaikan. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam batas bawah nomor kromatik</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Perbandingan peta bertema pulau (laut diberi warna tersendiri) versus peta pembagian administratif tanpa mewarnai wilayah luar; efek menurunkan atau menaikkan $\chi$ sebesar $1$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas bawah nomor kromatik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menghapus simpul wilayah luar $f_\infty$ dari $G^*$ menghasilkan graf dual terbatas $G^*-f_\infty$ dengan $\chi(G^*-f_\infty)\le \chi(G^*)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jika soal meminta laut atau ruang kosong diberi warna sama seperti satu warna negara atau tanpa batas khusus, hapus simpul $f_\infty$; jika laut wajib berbeda warna dari seluruh negara pesisir, pertahankan $f_\infty$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas bawah nomor kromatik yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Peta tiga wilayah berputar membentuk cincin memiliki $\chi(G^*-f_\infty)=3$ ($K_3$), tetapi jika lautan luar ikut wajib beda warna dengan ketiga wilayah, grafnya menjadi $K_4$ sehingga perlu $4$ warna.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas bawah nomor kromatik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pemodelan dual untuk pewarnaan wilayah sederhana tanpa eksklave.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah salah tafsir antara versi peta bebas dan versi peta berkonteks geografis nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mewarnai lautan dengan warna kelima di luar empat warna peta padahal lautan sendiri dapat menjadi salah satu dari empat warna.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tetangga</h3></summary>
+  <summary><h3>D. Batas Enam Warna Instan bagi Graf Planar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian batas bawah nomor kromatik. Pada akhir subbab, pembaca sanggup membedakan memeriksa tetangga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas bawah nomor kromatik.</p>
+  <p>Membuktikan Teorema Enam Warna dalam beberapa baris menggunakan fakta dari Buku 22 bahwa setiap graf planar sederhana mempunyai simpul berderajat paling banyak $5$. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam batas bawah nomor kromatik</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pemakaian hasil Buku 22 ($|E|\le 3|V|-6 \implies \delta(G)\le 5$); induksi matematis pada jumlah simpul $|V|$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tetangga, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memeriksa tetangga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas bawah nomor kromatik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk setiap graf planar sederhana $G$, berlaku $\chi(G)\le 6$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tetangga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tetangga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Basis $|V|\le 6$ jelas dengan warna berbeda. Langkah induksi: pilih $v$ dengan $d(v)\le 5$, hapus $v$, warnai $G-v$ dengan paling banyak $6$ warna (hipotesis induksi), lalu beri $v$ minimal satu warna tersisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas bawah nomor kromatik yang memuat memeriksa tetangga: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada memeriksa tetangga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tetangga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tetangga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Argumen yang persis sama menunjukkan mengapa urutan smallest-last (Bab 10D) selalu menghasilkan paling banyak $6$ warna pada setiap graf planar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas bawah nomor kromatik. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menerima fakta $\delta(G)\le 5$ dari Buku 22 tanpa mengulang penurunan formula Euler di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas bawah nomor kromatik untuk dipakai pada bab berikutnya, "Kesalahan umum pewarnaan". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pemanasan langsung sebelum bukti Teorema Lima Warna di Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira karena $\delta(G)\le 5$ berlaku di $G$, maka seluruh simpul $G$ berderajat paling banyak $5$ (salah; hanya dijamin minimal ada satu simpul).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Mengubah Peta Sederhana ke Graf Dual dan Mewarnai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan mengubah peta buatan (diagram blok kamar, peta provinsi skematis) menjadi graf dual, membuang sisi ganda, lalu menentukan nomor kromatiknya. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konversi peta ke daftar ketetanggaan; penentuan $\omega$ untuk batas bawah; pewarnaan valid untuk batas atas.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluaran berupa daftar sisi dual, pewarnaan simpul, dan terjemahan kembali menjadi label warna wilayah.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beri kode huruf tiap wilayah di peta, gambar simpul di area bebas, catat seluruh pasangan berbatasan sepanjang garis, lalu jalankan Welsh-Powell atau DSATUR.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada peta lima wilayah di mana wilayah tengah berbatasan dengan empat wilayah luar yang saling membentuk siklus $C_4$, graf dualnya $W_4$ sehingga $\chi=3$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Seluruh peta dijamin bebas eksklave dan berbatas segmen tegas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup pengantar peta sebelum memasuki teknik pewarnaan ulang rantai Kempe di Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan satu garis perbatasan pendek saat menyusun daftar sisi dual sehingga nomor kromatik yang didapat terlalu rendah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum pewarnaan</h2></summary>
+<summary><h2>Bab 12: Teorema Lima Warna dan Teknik Rantai Kempe</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui mengira berwarna k berarti tepat k; Salah urutan rakus; Melupakan tetangga; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum pewarnaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan bukti lengkap, mandiri, dan elegan dari Teorema Lima Warna (Heawood, 1890) dengan memperkenalkan teknik pewarnaan ulang rantai Kempe yang menjadi salah satu gagasan paling berpengaruh dalam teori graf.</p>
 
   <details>
-  <summary><h3>A. Mengira berwarna k berarti tepat k</h3></summary>
+  <summary><h3>A. Kendala Bukti Naif saat Mencoba Menurunkan dari 6 ke 5</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengira berwarna k berarti tepat k secara tepat dalam rangkaian kesalahan umum pewarnaan. Pada akhir subbab, pembaca sanggup membedakan mengira berwarna k berarti tepat k dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pewarnaan.</p>
+  <p>Menunjukkan persis di mana induksi sederhana Bab 11D macet ketika jumlah warna dibatasi menjadi $5$. Rujukan: Heawood (1890); West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengira berwarna k berarti tepat k dalam kesalahan umum pewarnaan</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Kasus aman ($d(v)\le 4$ atau ada warna berulang di tetangga $v$); kasus macet tunggal ($d(v)=5$ dan kelima tetangganya memakai lima warna berbeda).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengira berwarna k berarti tepat k, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — mengira berwarna k berarti tepat k — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pewarnaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Misalkan tetangga siklik $v$ searah jarum jam adalah $v_1,v_2,v_3,v_4,v_5$ dengan warna berturut-turut $(1,2,3,4,5)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengira berwarna k berarti tepat k.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengira berwarna k berarti tepat k, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Coba jalankan langkah induksi $5$-warna pada $G-v$: semua kasus langsung selesai kecuali ketika $d(v)=5$ dan seluruh warna $\{1,2,3,4,5\}$ terpakai tepat satu kali di sekeliling $v$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pewarnaan yang memuat mengira berwarna k berarti tepat k: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada mengira berwarna k berarti tepat k baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengira berwarna k berarti tepat k diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengira berwarna k berarti tepat k, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Apabila dua tetangga dari simpul berderajat $5$ sama-sama berwarna $1$, kita masih memiliki warna $5$ gratis untuk diberikan kepada $v$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum pewarnaan. Ruang subbab berikutnya ("Salah urutan rakus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulang pembuktian formula Euler; kita langsung memakai keberadaan simpul $v$ berderajat $\le 5$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengira berwarna k berarti tepat k meletakkan bekal bagi seluruh rangkaian kesalahan umum pewarnaan. Ke depan, hasilnya diteruskan ke "Salah urutan rakus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah urutan rakus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah urutan rakus secara tepat dalam rangkaian kesalahan umum pewarnaan. Pada akhir subbab, pembaca sanggup membedakan salah urutan rakus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pewarnaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah urutan rakus dalam kesalahan umum pewarnaan</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah urutan rakus, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (salah urutan rakus) diurai lebih dulu, sebab kekeliruan pada kesalahan umum pewarnaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah urutan rakus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah urutan rakus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pewarnaan yang memuat salah urutan rakus: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada salah urutan rakus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah urutan rakus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah urutan rakus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum pewarnaan. Ruang subbab sebelumnya ("Mengira berwarna k berarti tepat k") dan subbab berikutnya ("Melupakan tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengira berwarna k berarti tepat k" sebagai bekal masuk; tanpa bekal itu, salah urutan rakus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Melupakan tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Melupakan tetangga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melupakan tetangga secara tepat dalam rangkaian kesalahan umum pewarnaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil melupakan tetangga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok melupakan tetangga dalam kesalahan umum pewarnaan</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: melupakan tetangga dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — melupakan tetangga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum pewarnaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada melupakan tetangga bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal melupakan tetangga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum pewarnaan diambil kasus yang memuat melupakan tetangga, lalu melupakan tetangga dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data melupakan tetangga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga melupakan tetangga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum pewarnaan. Ruang subbab sebelumnya ("Salah urutan rakus") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah urutan rakus" sebagai bekal masuk; tanpa bekal itu, melupakan tetangga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kesalahan umum pewarnaan dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menciptakan motivasi langsung bagi definisi rantai Kempe pada Bab 12B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada melupakan tetangga, kekeliruan khas pembaca adalah tertukar antara melupakan tetangga dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan urutan siklik tetangga di sekitar $v$ ketika nanti memeriksa pemisahan kurva di bidang planar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>B. Definisi Rantai Kempe (a,b)-Alternating Subgraph</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum pewarnaan. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pewarnaan.</p>
+  <p>Mendefinisikan subgraf terinduksi oleh simpul berwarna $a$ atau $b$ dan menunjukkan mengapa menukar warna di satu komponen terhubung selalu menjaga keabsahan pewarnaan. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum pewarnaan</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Subgraf $H_{a,b}=G[V_a\cup V_b]$; komponen terhubung (rantai Kempe); sifat bebas konflik dengan warna lain di luar $\{a,b\}$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum pewarnaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk sebarang komponen $K$ dari $H_{a,b}$, definisikan $c'(u)=b$ jika $c(u)=a$, $c'(u)=a$ jika $c(u)=b$ pada $u\in K$, dan $c'(u)=c(u)$ di luar $K$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ambil dua warna tetap $a$ dan $b$, sorot seluruh simpul berwarna $a$ atau $b$ beserta sisi di antara mereka, pilih satu komponen terhubung $K$, lalu tukar label $a\leftrightarrow b$ hanya di dalam $K$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika $v_1$ berwarna $1$ dan $v_3$ berwarna $3$ berada di komponen berbeda dalam $H_{1,3}$, menukar $1\leftrightarrow 3$ di komponen milik $v_1$ mengubah warna $v_1$ menjadi $3$ tanpa mengubah $v_3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum pewarnaan. Ruang subbab sebelumnya ("Melupakan tetangga") dan subbab berikutnya ("Mencatat banyak warna") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik rantai Kempe berlaku umum untuk graf apa pun; hanya argumen perpotongan kurva di Bab 12C yang memakai sifat planaritas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melupakan tetangga" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat banyak warna", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
+  <p>Dipakai langsung untuk membebaskan satu warna pada Bab 12C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar warna hanya pada simpul $v_1$ tanpa ikut menukar seluruh komponen terhubungnya di $H_{1,3}$, sehingga merusak syarat pewarnaan sejati.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat banyak warna</h3></summary>
+  <summary><h3>C. Bukti Lengkap Teorema Lima Warna (Heawood, 1890)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat banyak warna secara tepat dalam rangkaian kesalahan umum pewarnaan. Pada akhir subbab, pembaca sanggup membedakan mencatat banyak warna dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pewarnaan.</p>
+  <p>Menyelesaikan bukti Teorema Lima Warna dengan menggabungkan rantai Kempe $H_{1,3}$ dan $H_{2,4}$ serta sifat tak-berpotongan di bidang planar. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat banyak warna dalam kesalahan umum pewarnaan</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Dua kasus: $v_1$ dan $v_3$ terpisah di $H_{1,3}$ vs terhubung oleh lintasan di $H_{1,3}$; siklus pemisah $v-v_1\leadsto v_3-v$ (teorema kurva Jordan) memisahkan $v_2$ dan $v_4$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat banyak warna, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — mencatat banyak warna — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pewarnaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika $v_1,v_3$ satu komponen di $H_{1,3}$, maka $v_2,v_4$ pasti berada pada komponen berbeda di $H_{2,4}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat banyak warna.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat banyak warna, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kasus 1: bila $v_1$ dan $v_3$ beda komponen di $H_{1,3}$, tukar $1\leftrightarrow 3$ di komponen $v_1$ lalu beri $v$ warna $1$. Kasus 2: bila terhubung, lintasan $v_1\leadsto v_3$ bersama $v$ menutup wilayah yang memisahkan $v_2$ dari $v_4$; tukar $2\leftrightarrow 4$ di komponen $v_2$ lalu beri $v$ warna $2$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pewarnaan yang memuat mencatat banyak warna: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada mencatat banyak warna baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat banyak warna diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat banyak warna, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Verifikasi mengapa lintasan $(2,4)$ tidak mungkin melintasi lintasan $(1,3)$ pada graf planar: karena kedua himpunan warna saling lepas sehingga tidak boleh berbagi simpul, dan sisi graf planar tidak boleh berpotongan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum pewarnaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan intuisi kurva Jordan untuk graf planar tertanam tanpa membahas analisis topologi riil secara formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat banyak warna kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum pewarnaan untuk dipakai pada bab berikutnya, "Latihan mewarnai". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan bagaimana celah halus pada bukti 4-warna Kempe dapat dihindari sepenuhnya bila tersedia warna kelima.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa pewarnaan ulang di $H_{1,3}$ harus mengosongkan warna $1$ atau $3$ pada tetangga $v$; menukar pasangan warna yang bersebelahan seperti $(1,2)$ justru tidak menjamin pemisahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Mengapa Celah Muncul di Bukti Kempe untuk Empat Warna</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara konseptual kesalahan terkenal Alfred Kempe (1879) yang ditemukan Percy Heawood (1890) sebelas tahun kemudian. Rujukan: Heawood (1890); West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Graf Heawood-Kempe (contoh penyangkal bukti Kempe, bukan peta yang butuh 5 warna); risiko dua pertukaran rantai saling mengganggu secara bersamaan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada kasus $4$ warna dengan $d(v)=5$, satu warna pasti muncul dua kali di tetangga $v$, tetapi dua rantai Kempe terpisah tidak selalu bebas satu sama lain.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tunjukkan bahwa mencoba melakukan dua penukaran warna berbeda sekaligus dapat memotong salah satu lintasan penghubung karena kedua pasangan warna berbagi satu warna bersama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Meski argumen Kempe (1879) keliru sebagai bukti Teorema Empat Warna, gagasannya cukup kuat bagi Heawood (1890) untuk membuktikan Teorema Lima Warna secara sah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguraikan konstruksi graf penyangkal Errera secara mendetail karena terlalu rumit bagi pengantar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan sejarah langsung ke Bab 13 (Teorema Empat Warna).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penemuan celah Heawood membuktikan Teorema Empat Warna salah (padahal hanya membuktikan *bukti* Kempe yang cacat).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Pertukaran Rantai Kempe pada Graf Kecil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan praktis mengidentifikasi komponen $H_{a,b}$, melakukan pertukaran warna, dan memverifikasi tidak adanya konflik baru. Rujukan: Bondy & Murty (2008).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Sorotan dua warna; daftar simpul dalam komponen; tabel warna sebelum dan sesudah pertukaran; pemeriksaan seluruh sisi graf.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluaran berupa pewarnaan baru yang tetap sejati dan berhasil membebaskan satu warna bagi simpul target $v$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Warnai ulang hanya simpul dalam satu komponen terhubung $H_{a,b}$, periksa setiap sisi yang menempel pada komponen tersebut untuk memastikan tidak ada konflik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada satu graf planar $8$ simpul yang sudah diwarnai $5$ warna, lakukan pertukaran $H_{1,3}$ untuk mengubah warna salah satu tetangga $v$ tanpa mengubah warna tetangga lain.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Latihan dibatasi pada graf tertanam kecil agar jalur rantai terlihat jelas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bukti konstruktif planar sebelum membahas status modern Teorema Empat Warna di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung dua simpul berwarna $1$ dan $3$ sebagai satu rantai walau keduanya hanya terhubung lewat simpul berwarna $2$.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan mewarnai</h2></summary>
+<summary><h2>Bab 13: Teorema Empat Warna: Sejarah, Gagasan, dan Status Pembuktian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui soal graf kecil; Soal peta; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan mewarnai sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum perjalanan sejarah Teorema Empat Warna dari dugaan Francis Guthrie (1852), bukti berbantuan komputer Appel dan Haken (1977), hingga penyederhanaan Robertson, Sanders, Seymour, dan Thomas (1997) beserta sifat unik pembuktiannya.</p>
 
   <details>
-  <summary><h3>A. Soal graf kecil</h3></summary>
+  <summary><h3>A. Asal Usul Masalah dan Formulasi dalam Graf Planar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal graf kecil secara tepat dalam rangkaian latihan mewarnai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal graf kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menceritakan kelahiran dugaan empat warna oleh Francis Guthrie (1852) dan terjemahan modernnya ke dalam bahasa nomor kromatik graf planar. Rujukan: Appel & Haken (1977).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal graf kecil dalam latihan mewarnai</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Konteks peta kabupaten Inggris; hubungan dengan graf dual Bab 11; pernyataan resmi $\chi(G)\le 4$ bagi setiap graf planar sederhana.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal graf kecil dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — soal graf kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan mewarnai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Teorema Empat Warna: setiap graf planar sederhana $G$ memenuhi $\chi(G)\le 4$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal graf kecil bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal graf kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Perhatikan bahwa batas $4$ bersifat tajam karena $K_4$ adalah graf planar dengan $\chi(K_4)=4$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan mewarnai diambil kasus yang memuat soal graf kecil, lalu soal graf kecil dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal graf kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal graf kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dugaan semula bertanya cukupkah empat warna untuk peta mana pun; setelah diterjemahkan ke graf dual tanpa gelung, pertanyaan itu sama dengan apakah $\chi(G)\le 4$ untuk semua graf planar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan mewarnai dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian formal non-planaritas $K_5$ dan $K_{3,3}$ tetap menjadi wilayah Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal graf kecil meletakkan bekal bagi seluruh rangkaian latihan mewarnai. Ke depan, hasilnya diteruskan ke "Soal peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan mewarnai dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi rangkaian batas graf planar dari $6$ (Bab 11D) ke $5$ (Bab 12C) hingga $4$.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada soal graf kecil, kekeliruan khas pembaca adalah tertukar antara soal graf kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyatakan Teorema Empat Warna berlaku bagi peta yang mengizinkan wilayah terputus (eksklave) tanpa batas tambahan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal peta</h3></summary>
+  <summary><h3>B. Konsep Himpunan Tak Terhindarkan dan Konfigurasi Tereduksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal peta secara tepat dalam rangkaian latihan mewarnai. Pada akhir subbab, pembaca sanggup membedakan soal peta dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan mewarnai.</p>
+  <p>Menjelaskan dua pilar logika yang menopang seluruh bukti modern Teorema Empat Warna tanpa tenggelam dalam rincian ribuan kasus. Rujukan: Appel & Haken (1977).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal peta dalam latihan mewarnai</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pengertian kontracontoh minimal; himpunan tak terhindarkan (unavoidable set); konfigurasi tereduksi (reducible configuration); analogi metode pengisian muatan (discharging).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal peta dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — soal peta — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan mewarnai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bukti kontradiksi: jika setiap graf planar memuat minimal satu konfigurasi dari himpunan tak terhindarkan, dan tak satu pun konfigurasi itu bisa muncul di kontracontoh minimal, maka kontracontoh tak pernah ada.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal peta bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal peta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Asumsikan ada graf planar terkecil yang gagal $4$-warna. 2) Buktikan lewat distribusi muatan (berdasar formula Euler) bahwa graf itu wajib memuat salah satu pola lokal tertentu. 3) Buktikan setiap pola tersebut dapat direduksi ke graf lebih kecil yang sudah $4$-warna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan mewarnai diambil kasus yang memuat soal peta, lalu soal peta dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal peta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada Teorema Lima Warna, himpunan tak terhindarkannya sangat sederhana: simpul berderajat $\le 5$; dan masing-masing bersifat tereduksi melalui rantai Kempe.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan mewarnai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal graf kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan tabel ribuan konfigurasi atau kode verifikasi komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal graf kecil" sebagai bekal masuk; tanpa bekal itu, soal peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan mewarnai dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan kesinambungan gagasan dari Bab 12 ke bukti modern.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira metode pewarnaan komputer bekerja dengan menguji *semua* peta di dunia (mustahil karena jumlahnya tak terhingga).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Bukti Appel-Haken (1977) dan Perdebatan Filosofis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan mewarnai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membahas terobosan Kenneth Appel dan Wolfgang Haken (1977) sebagai teorema besar pertama yang pembuktiannya mengandalkan verifikasi komputer skala luas. Rujukan: Appel & Haken (1977).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan mewarnai</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Dua bagian makalah: discharging dan reducibility; sekitar 1.936 konfigurasi awal; perdebatan filosofis mengenai bukti yang tak dapat dicek manual oleh satu manusia.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan mewarnai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Appel dan Haken (1977) membagi pembuktian dalam dua makalah besar yang saling melengkapi di Illinois Journal of Mathematics.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Baca struktur pembuktian secara konseptual: manusia merancang aturan discharging dan teori reduksi, lalu komputer memverifikasi apakah ratusan/ribuan kasus pewarnaan ulang berhasil tanpa celah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan mewarnai yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Setelah 1977, komunitas matematika mulai menerima bukti berbantuan komputer secara bertahap dengan syarat kode dan logika dapat diperiksa ulang secara independen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan mewarnai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal peta") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyajikan sejarah dan status keilmuan secara netral berbasis rujukan primer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal peta" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjembatani perkembangan penyederhanaan bukti di Bab 13D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa bukti Appel-Haken telah dibatalkan karena penemuan kesalahan kecil pada beberapa konfigurasi (kesalahan awal diperbaiki dalam edisi koreksi dan diverifikasi ulang oleh tim lain).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Penyederhanaan RSST (1997) dan Verifikasi Formal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan mewarnai. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan mewarnai.</p>
+  <p>Memperkenalkan bukti lebih bersih oleh Robertson, Sanders, Seymour, dan Thomas (1997) dengan 633 konfigurasi serta verifikasi formal berbasis Coq oleh Gonthier (2005). Rujukan: Robertson et al. (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan mewarnai</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Penurunan jumlah konfigurasi dari ribuan menjadi 633; aturan discharging yang jauh lebih pendek; keuntungan bukti yang terverifikasi mesin (formal proof assistant).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan mewarnai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Robertson, Sanders, Seymour, & Thomas (1997) merancang algoritme $O(n^2)$ untuk mewarnai setiap graf planar dengan paling banyak $4$ warna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan kemajuan dari 1977 ke 1997 dan 2005: fokus bergeser dari sekadar meyakinkan lewat kode ad-hoc menjadi bukti yang terverifikasi secara logika formal komputer.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan mewarnai diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Meski batas 4 warna sudah terbukti, menentukan apakah sebuah graf planar tertentu cukup $3$-warna (*planar 3-colorability*) tetap merupakan masalah NP-lengkap (Bab 16).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan mewarnai. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengajarkan sintaks Coq maupun implementasi algoritme $O(n^2)$ penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mewarnai simpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan mewarnai dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperbarui pengetahuan buku agar sejalan dengan literatur modern teori graf.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Teorema Empat Warna membuat penentuan $\chi(G)$ eksak bagi setiap graf planar menjadi mudah dalam waktu linear.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan mewarnai simpul</h3></summary>
+  <summary><h3>E. Ringkasan Praktis: Batas 3, 4, 5, 6 untuk Graf Planar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mewarnai simpul secara tepat dalam rangkaian latihan mewarnai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan mewarnai simpul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyatukan seluruh hasil pewarnaan graf planar dalam satu tabel keputusan ringkas agar pembaca tidak salah menerapkan teorema. Rujukan: Jensen & Toft (1995).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mewarnai simpul dalam latihan mewarnai</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Graf planar bipartit ($\chi\le 2$); graf planar bebas segitiga (Teorema Grötzsch $\chi\le 3$, hanya disebut sebagai fakta); graf planar umum ($\chi\le 4$).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan mewarnai simpul, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — latihan mewarnai simpul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan mewarnai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hierarki: $\chi(G)\le 4$ (RSST), $\chi(G)\le 5$ (Heawood), $\chi(G)\le 6$ (Euler+induksi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan mewarnai simpul.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan mewarnai simpul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk menentukan nomor kromatik graf planar: cek dulu apakah tanpa sisi ($1$), apakah bipartit ($2$), apakah ada $K_4$ ($4$), atau coba warnai $3$-warna; jangan lupa bahwa paling banyak pasti $4$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan mewarnai yang memuat latihan mewarnai simpul: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada latihan mewarnai simpul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan mewarnai simpul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan mewarnai simpul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Graf ikosahedron planar ($12$ simpul, $\omega=3$) memiliki $\chi=4$; graf oktahedron ($6$ simpul, $\omega=3$) memiliki $\chi=3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan mewarnai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema Grötzsch planar bebas segitiga ($\chi\le 3$) cukup disebut sebagai rujukan bacaan lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan mewarnai simpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup gugus bab planar dan mengalihkan fokus ke metode aljabar (polinom kromatik) di Bab 14.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tetangga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian latihan mewarnai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tetangga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam latihan mewarnai</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tetangga dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tetangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan mewarnai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tetangga bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tetangga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan mewarnai diambil kasus yang memuat memeriksa tetangga, lalu memeriksa tetangga dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tetangga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tetangga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan mewarnai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mewarnai simpul" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan mewarnai untuk dipakai pada bab berikutnya, "Latihan nomor kromatik". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan mewarnai dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menduga semua graf planar bebas segitiga memerlukan hingga $4$ warna karena tertukar dengan graf Grötzsch non-planar $M_4$ di Bab 6.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan nomor kromatik</h2></summary>
+<summary><h2>Bab 14: Polinom Kromatik P(G,k) dan Prinsip Hapus-Kontraksi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui soal graf lengkap; Soal siklus; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan nomor kromatik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan fungsi pencacahan pewarnaan $P(G,k)$ yang dirintis Birkhoff (1912), menunjukkan mengapa nilainya selalu berupa polinom dalam $k$, serta melatih penghitungan lewat teorema hapus-kontraksi (West, 2001; Diestel, 2017).</p>
 
   <details>
-  <summary><h3>A. Soal graf lengkap</h3></summary>
+  <summary><h3>A. Definisi Polinom Kromatik dan Nilai pada Graf Dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal graf lengkap secara tepat dalam rangkaian latihan nomor kromatik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal graf lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendefinisikan $P(G,k)$ sebagai banyak pewarnaan-$k$ sejati yang berbeda pada graf berlabel $G$ dengan $k$ warna tersedia. Rujukan: Birkhoff (1912).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal graf lengkap dalam latihan nomor kromatik</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Makna $P(G,k)=0$ bila $k$ kurang dari $\chi(G)$; perbedaan pewarnaan berbeda (simpul berlabel); contoh langsung untuk $\overline{K_n}, K_n, P_n$, dan pohon $T_n$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal graf lengkap, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — soal graf lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan nomor kromatik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$P(\overline{K_n},k)=k^n$; $P(K_n,k)=k(k-1)\cdots(k-n+1)$; $P(T_n,k)=k(k-1)^{n-1}$ untuk sebarang pohon berorde $n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal graf lengkap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal graf lengkap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk pohon $T_n$, pilih akar (ada $k$ pilihan warna), lalu warnai tiap simpul lain menurut urutan BFS (masing-masing ada $k-1$ pilihan karena hanya punya $1$ tetangga sebelumnya).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan nomor kromatik yang memuat soal graf lengkap: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada soal graf lengkap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal graf lengkap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal graf lengkap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk $P_4$: $P(P_4,k)=k(k-1)^3$. Dengan $k=3$ warna tersedia, ada $3\cdot 2^3=24$ pewarnaan sejati. Latihan: hitung banyak pewarnaan-$4$ pada $K_4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan nomor kromatik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi semua simpul berlabel dan warna berlabel; tidak membahas pewarnaan hingga isomorfisme.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal graf lengkap meletakkan bekal bagi seluruh rangkaian latihan nomor kromatik. Ke depan, hasilnya diteruskan ke "Soal siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas penghitungan $2$-warna Bab 4D ke sebarang bilangan bulat positif $k$.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal graf lengkap ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung pewarnaan untuk $k=3$ pada $P_4$ tanpa membedakan antara 'menggunakan paling banyak $3$ warna' dan 'menggunakan tepat $3$ warna'.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal siklus</h3></summary>
+  <summary><h3>B. Hubungan Langsung Polinom Kromatik dengan Nomor Kromatik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal siklus secara tepat dalam rangkaian latihan nomor kromatik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal siklus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menegaskan hubungan fundamental $\chi(G)=\min\{k\in\mathbb{N}:P(G,k)\text{ lebih dari }0\}$ dan akar-akar bulat non-negatifnya. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal siklus dalam latihan nomor kromatik</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Jika $k$ kurang dari $\chi(G)$, maka $P(G,k)=0$; nilai akar $0,1,\dots,\chi(G)-1$; informasi tambahan yang disimpan koefisien $P(G,k)$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal siklus, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (soal siklus) diurai lebih dulu, sebab kekeliruan pada latihan nomor kromatik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\chi(G)=\min\{k\ge 0: P(G,k)\text{ lebih dari }0\}$; untuk graf dengan $|E|\ge 1$, $P(G,0)=P(G,1)=0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal siklus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal siklus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setelah memperoleh bentuk polinom $P(G,k)$, substitusikan $k=1,2,3,\dots$ secara berurutan hingga menemukan bilangan bulat positif pertama yang memberi hasil positif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan nomor kromatik yang memuat soal siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada soal siklus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal siklus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada $C_4$: $P(C_4,k)=(k-1)^4+(k-1)$. Cek: $k=1\to 0$, $k=2\to 2$ (positif!), maka $\chi(C_4)=2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan nomor kromatik. Ruang subbab sebelumnya ("Soal graf lengkap") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi pada bilangan kompleks atau akar negatif ($P(G,-1)$ terkait orientasi asiklik) hanya disebut sebagai wawasan pengayaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal graf lengkap" sebagai bekal masuk; tanpa bekal itu, soal siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan alat aljabar ini kembali ke tujuan utama buku menentukan $\chi(G)$.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap dua graf berbeda yang kebetulan memiliki polinom kromatik sama pasti isomorfik (salah: semua pohon berorde $n$ berbagi polinom sama!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Teorema Hapus-Kontraksi (Deletion-Contraction)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan nomor kromatik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan rekurensi klasik $P(G,k)=P(G-e,k)-P(G/e,k)$ yang memisahkan pewarnaan $G-e$ berdasarkan apakah dua ujung sisi $e$ berbeda warna atau sewarna. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan nomor kromatik</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Definisi hapus sisi $G-e$; definisi kontraksi sisi $G/e$ (gabungkan $u,v$ menjadi satu simpul, hapus sisi ganda dan gelung yang terbentuk); pembagian kasus $c(u)\neq c(v)$ vs $c(u)=c(v)$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan nomor kromatik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$P(G,k)=P(G-e,k)-P(G/e,k)$ untuk setiap sisi $e\in E(G)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hapus satu sisi $e=uv$: semua pewarnaan sah $G-e$ terbagi atas dua kelompok saling lepas: (1) $c(u)\neq c(v)$ (yang tepat adalah pewarnaan sah $G$), dan (2) $c(u)=c(v)$ (yang berkorespondensi $1$-ke-$1$ dengan pewarnaan sah $G/e$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terapkan pada $C_4$: $P(C_4,k)=P(P_4,k)-P(C_3,k)=k(k-1)^3 - k(k-1)(k-2) = k(k-1)(k^2-3k+3) = (k-1)^4+(k-1)$. Verifikasi: $k=3\to 18, k=4\to 84$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan nomor kromatik. Ruang subbab sebelumnya ("Soal siklus") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kontraksi selalu menyederhanakan sisi ganda menjadi sisi tunggal karena dua sisi sejajar memberi larangan ketetanggaan yang sama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal siklus" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Menjadi alat utama untuk membuktikan sifat polinom dan menghitung $P(C_n,k)$ pada Bab 14D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda menjadi tambah ($+$) alih-alih kurang ($-$), atau membiarkan gelung pada $G/e$ yang memaksa hasil nol keliru.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Rumus Tertutup untuk Siklus C_n</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan nomor kromatik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan rumus tertutup $P(C_n,k)=(k-1)^n+(-1)^n(k-1)$ melalui induksi menggunakan rekurensi hapus-kontraksi. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan nomor kromatik</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Basis $C_3$ ($K_3$); langkah induksi dari $C_{n-1}$ ke $C_n$; pemeriksaan paritas untuk $k=2$ ($2$ jika $n$ genap, $0$ jika $n$ ganjil).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan nomor kromatik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$P(C_n,k)=(k-1)^n+(-1)^n(k-1)$ untuk semua $n\ge 3$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan $P(C_n,k)=P(P_n,k)-P(C_{n-1},k)=k(k-1)^{n-1}-[(k-1)^{n-1}+(-1)^{n-1}(k-1)]=(k-1)^{n-1}(k-1)+(-1)^n(k-1)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan nomor kromatik yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk $C_5$ ($n=5$ ganjil): $P(C_5,k)=(k-1)^5-(k-1)$. Cek $k=2\to 1-1=0$; cek $k=3\to 32-2=30$. Latihan: hitung $P(C_6,2)$ dan $P(C_6,3)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan nomor kromatik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penurunan induktif yang bersih; metode spektral matriks tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memverifikasi kembali rumus cabang $\chi(C_n)$ dari Bab 3D melalui kacamata aljabar.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan faktor tanda $(-1)^n$ sehingga mendapatkan nilai positif untuk $P(C_5,2)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tetangga</h3></summary>
+  <summary><h3>E. Sifat Dasar Koefisien Polinom Kromatik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian latihan nomor kromatik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tetangga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum ciri aljabar penting dari $P(G,k)$ sebagai alat uji cepat mendeteksi kesalahan hitung aljabar. Rujukan: Jensen & Toft (1995).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam latihan nomor kromatik</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Derajat sama dengan $|V(G)|$; koefisien pangkat tertinggi $1$ (monik); koefisien suku $k^{n-1}$ sama dengan $-|E(G)|$; tanda koefisien selalu bergantian; suku konstan $0$ bila $n\ge 1$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tetangga dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tetangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan nomor kromatik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$P(G,k)=k^n - |E(G)|k^{n-1} + a_{n-2}k^{n-2} - \dots + (-1)^{n-c}a_ck^c$, dengan $c$ banyak komponen terhubung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tetangga bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tetangga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Setelah menjabarkan $P(G,k)$ secara aljabar, selalu jalankan lima uji cepat: cek derajat $=n$, koefisien awal $=1$, koefisien kedua $=-m$, tanda selang-seling, dan $P(G,0)=0$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan nomor kromatik diambil kasus yang memuat memeriksa tetangga, lalu memeriksa tetangga dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tetangga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tetangga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada $C_4$: $P(C_4,k)=k^4-4k^3+6k^2-3k$. Derajat $4=|V|$, koefisien $k^3$ adalah $-4=-|E|$, tanda $+,-,+,-$, dan suku konstan $0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan nomor kromatik. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti lengkap pergantian tanda koefisien menggunakan induksi hapus-kontraksi disampaikan ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan nomor kromatik untuk dipakai pada bab berikutnya, "Soal cerita jadwal ujian". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan nomor kromatik dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berperan sebagai checklist audit aljabar pada Bab 14F dan Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil ekspansi polinom yang mempunyai suku konstan tak nol atau dua koefisien berurutan bertanda sama tanpa mengulang hitungan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Menghitung P(G,k) dengan Penggabungan Komponen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan menghitung polinom kromatik graf gabungan lepas ($P(G\sqcup H)=P(G)P(H)$) dan graf yang menempel pada satu simpul atau satu klik (clique-sum). Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Aturan kali untuk komponen lepas; aturan tempel pada satu simpul $P(G\cup_v H)=P(G)P(H)/k$; tempel pada satu sisi $P(G)P(H)/(k(k-1))$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $G_1$ dan $G_2$ beririsan tepat pada sebuah klik $K_r$, maka $P(G_1\cup G_2,k)=\frac{P(G_1,k)P(G_2,k)}{P(K_r,k)}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pecah graf rumit pada simpul potong atau jembatan/sisi pemisah, hitung polinom tiap potongan kecil secara mandiri, lalu kalikan dan bagi dengan polinom irisan kliknya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Graf rumah ($C_4$ menempel $K_3$ di satu sisi): $P(\text{rumah},k)=\frac{P(C_4,k)P(K_3,k)}{k(k-1)}=\big((k-1)^4+(k-1)\big)(k-2)$. Cek $k=2\to 0$, $k=3\to 18\cdot 1=18$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk irisan klik ($K_1, K_2, K_3$); irisan non-klik tidak boleh langsung dibagi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan transisi menuju operasi graf umum di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membagi dengan $P(G_1\cap G_2,k)$ ketika irisan bukan klik (misal dua simpul tidak bertetangga).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita jadwal ujian</h2></summary>
+<summary><h2>Bab 15: Operasi Graf, Pewarnaan Gabungan, dan Batas Produk</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui membaca data bentrok; Menyusun graf; Mewarnai; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jadwal ujian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis bagaimana nomor kromatik berubah ketika dua graf digabungkan melalui operasi gabungan lepas, join (sambungan lengkap), produk Kartesius, dan penyatuan sepanjang satu sisi atau simpul.</p>
 
   <details>
-  <summary><h3>A. Membaca data bentrok</h3></summary>
+  <summary><h3>A. Gabungan Lepas dan Penyatuan pada Satu Simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data bentrok secara tepat dalam rangkaian soal cerita jadwal ujian. Pada akhir subbab, pembaca sanggup membedakan membaca data bentrok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jadwal ujian.</p>
+  <p>Menunjukkan bahwa menggabungkan dua graf secara lepas maupun menempelkannya pada tepat satu simpul potong selalu menghasilkan $\chi=\max(\chi(G),\chi(H))$. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data bentrok dalam soal cerita jadwal ujian</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pemakaian ulang warna dengan permutasi label warna; ketiadaan konflik baru saat kedua graf hanya bertemu di satu simpul $v$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data bentrok sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (membaca data bentrok) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal ujian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\chi(G\sqcup H)=\max(\chi(G),\chi(H))$ dan $\chi(G\cup_v H)=\max(\chi(G),\chi(H))$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data bentrok diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data bentrok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Warnai $G$ dan $H$ secara mandiri dengan paling banyak $k=\max(\chi(G),\chi(H))$ warna; lalu tukar nama warna di $H$ sehingga label warna simpul tempel $v$ sama dengan di $G$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data bentrok dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada membaca data bentrok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data bentrok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data bentrok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menempelkan segitiga $K_3$ dan siklus $C_5$ di satu titik bersama tetap hanya membutuhkan $\max(3,3)=3$ warna. Latihan: buktikan aturan yang sama berlaku bila ditempel di satu sisi $K_2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal ujian. Ruang subbab berikutnya ("Menyusun graf") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penempelan graf pada banyak simpul tidak bertetangga (dapat menaikkan $\chi$).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data bentrok meletakkan bekal bagi seluruh rangkaian soal cerita jadwal ujian. Ke depan, hasilnya diteruskan ke "Menyusun graf", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data bentrok sebagai bahan mentahnya.</p>
+  <p>Memperluas sifat komponen terhubung Bab 2D ke struktur blok (biconnected components).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data bentrok rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jadwal ujian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjumlahkan nomor kromatik ketika dua graf berbagi satu simpul potong.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun graf</h3></summary>
+  <summary><h3>B. Operasi Join (G + H): Penjumlahan Tepat Nomor Kromatik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun graf secara tepat dalam rangkaian soal cerita jadwal ujian. Pada akhir subbab, pembaca sanggup membedakan menyusun graf dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jadwal ujian.</p>
+  <p>Membuktikan bahwa jika setiap simpul di $G$ dihubungkan ke setiap simpul di $H$, maka nomor kromatiknya tepat $\chi(G)+\chi(H)$. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun graf dalam soal cerita jadwal ujian</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Definisi join $G+H$; saling lepasnya himpunan warna $G$ dan $H$; pengulangan pola $W_n=C_n+K_1$ dan $K_{m,n}=\overline{K_m}+\overline{K_n}$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun graf, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyusun graf) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal ujian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\chi(G+H)=\chi(G)+\chi(H)$ untuk setiap pasangan graf $G,H$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun graf.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun graf, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Karena tidak ada simpul di $G$ yang boleh berbagi warna dengan simpul mana pun di $H$, kedua graf wajib menggunakan himpunan warna yang sepenuhnya saling lepas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal ujian yang memuat menyusun graf: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada menyusun graf baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun graf diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun graf, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>$K_3+C_5$ mempunyai $\chi=3+3=6$, sementara $\overline{K_3}+\overline{K_4}=K_{3,4}$ mempunyai $\chi=1+1=2$. Latihan: tentukan $\chi(C_4+P_3)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal ujian. Ruang subbab sebelumnya ("Membaca data bentrok") dan subbab berikutnya ("Mewarnai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berbeda dari gabungan himpunan sisi $G\cup H$ biasa; notasi join didefinisikan eksplisit untuk mencegah kebingungan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data bentrok" sebagai bekal masuk; tanpa bekal itu, menyusun graf kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mewarnai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan secara umum rumus graf roda Bab 3E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun graf ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tertukar antara notasi gabungan lepas ($\sqcup$) dan join ($+$) sehingga salah antara $\max$ dan jumlah.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mewarnai</h3></summary>
+  <summary><h3>C. Produk Kartesius Graf G square H</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mewarnai secara tepat dalam rangkaian soal cerita jadwal ujian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mewarnai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan rumus bersih $\chi(G\square H)=\max(\chi(G),\chi(H))$ memakai penjumlahan warna secara modular. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mewarnai dalam soal cerita jadwal ujian</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Definisi $G\square H$ (sisi jika sama di satu koordinat dan bertetangga di koordinat lain); konstruksi warna $c(u,v)=(c_G(u)+c_H(v))\bmod k$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mewarnai, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — mewarnai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jadwal ujian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\chi(G\square H)=\max(\chi(G),\chi(H))$ untuk setiap graf tak kosong $G,H$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mewarnai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mewarnai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ambil $k=\max(\chi(G),\chi(H))$, warnai $G$ dan $H$ dengan warna $\{0,\dots,k-1\}$, lalu definisikan $c(u,v)=(c_G(u)+c_H(v))\bmod k$. Jika $u$ berubah ke tetangga $u'$, $c_G(u')\neq c_G(u)$ sehingga jumlah mod $k$ pasti berubah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal ujian yang memuat mewarnai: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada mewarnai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mewarnai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mewarnai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Graf kisi $P_4\square P_5$ memiliki $\chi=\max(2,2)=2$, dan graf prisma $C_5\square K_2$ memiliki $\chi=\max(3,2)=3$. Latihan: buktikan $Q_d$ memiliki $\chi=2$ dengan induksi produk $Q_{d-1}\square K_2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal ujian. Ruang subbab sebelumnya ("Menyusun graf") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas konjektur Hedetniemi yang menyangkut produk tensor ($\times$), hanya produk Kartesius ($\square$).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun graf" sebagai bekal masuk; tanpa bekal itu, mewarnai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memberi cara cepat mewarnai kisi, kubus hiper, dan graf prisma.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mewarnai ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan perkalian $\chi(G)\chi(H)$ sebagai rumus produk Kartesius.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Gabungan Sisi (Subgraf Penjumlahan) dan Batas Atas Perkalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jadwal ujian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan batas atas klasik $\chi(G_1\cup G_2)\le \chi(G_1)\chi(G_2)$ untuk dua graf pada himpunan simpul $V$ yang sama. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jadwal ujian</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Teknik pewarnaan pasangan terurut $c(v)=(c_1(v),c_2(v))$; kapan ketidaksamaan menjadi tajam atau jauh longgar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal ujian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika $G_1=(V,E_1)$ dan $G_2=(V,E_2)$, maka $\chi(V, E_1\cup E_2)\le \chi(G_1)\chi(G_2)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk setiap simpul $v\in V$, beri label pasangan warna $(c_1(v),c_2(v))$. Setiap sisi $uv\in E_1$ membedakan koordinat pertama, dan setiap $uv\in E_2$ membedakan koordinat kedua.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal ujian diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika suatu graf dapat dipecah menjadi $t$ subgraf bipartit, maka $\chi(G)\le 2^t$. Latihan: nyatakan $K_4$ sebagai gabungan dua graf bipartit ($P_4$ atau $C_4$) dan cek batas $2^2=4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jadwal ujian. Ruang subbab sebelumnya ("Mewarnai") dan subbab berikutnya ("Mencatat banyak warna") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dekomposisi menjadi subgraf bipartit hanya dibahas sebagai penerapan langsung batas atas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mewarnai" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat banyak warna", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan soal cerita jadwal ujian dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan cara kreatif membangun batas atas baru dengan menguraikan sisi graf menjadi beberapa lapis konflik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis $\chi(G_1\cup G_2)\le \chi(G_1)+\chi(G_2)$, yang salah (contoh: gabungkan dua graf bipartit menjadi $K_4$).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat banyak warna</h3></summary>
+  <summary><h3>E. Latihan Analisis Nomor Kromatik Graf Gabungan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat banyak warna secara tepat dalam rangkaian soal cerita jadwal ujian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat banyak warna dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Latihan mengidentifikasi struktur operasi ($\sqcup, \cup_v, +, \square$) pada graf komposit untuk menemukan $\chi(G)$ tanpa penelusuran manual yang panjang. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat banyak warna dalam soal cerita jadwal ujian</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Soal dekomposisi graf; perbandingan batas perkalian terhadap nilai eksak; catatan batas buku terhadap pewarnaan sisi Buku 30.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat banyak warna, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (mencatat banyak warna) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal ujian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Semua rumus dinyatakan jelas bersama prasyaratnya (irisan kosong, satu simpul, satu sisi, atau join penuh).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat banyak warna.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat banyak warna, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sebelum menjalankan algoritme apa pun, amati apakah graf dapat ditulis sebagai gabungan lepas, join, prisma/kisi Kartesius, atau tempelan pada satu simpul/sisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal ujian yang memuat mencatat banyak warna: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada mencatat banyak warna baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat banyak warna diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat banyak warna, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung $\chi\big((C_5\square K_2)+K_2\big)=\max(3,2)+2=5$ dalam satu baris. Latihan: cari $\chi\big((P_4\square C_4)\sqcup W_5\big)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal ujian. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Operasi graf garis (*line graph*, yang menghubungkan pewarnaan simpul dan pewarnaan sisi) hanya disinggung sebagai tautan ke Buku 30.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat banyak warna kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jadwal ujian untuk dipakai pada bab berikutnya, "Membandingkan hasil algoritme". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup blok teori struktural pewarnaan graf sebelum memasuki kompleksitas komputasi di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus join ke graf yang hanya terhubung sebagian antarbagiannya.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Membandingkan hasil algoritme</h2></summary>
+<summary><h2>Bab 16: Pengantar Kompleksitas Pewarnaan dan Keputusan k-Warna</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui rakus versus urut derajat; Contoh pembanding; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan hasil algoritme sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan mengapa menentukan $\chi(G)$ menjadi sangat sulit pada graf besar meski $2$-pewarnaan begitu mudah, merujuk pada hasil klasik Karp (1972) tentang NP-kelengkapan masalah $k$-pewarnaan.</p>
 
   <details>
-  <summary><h3>A. Rakus versus urut derajat</h3></summary>
+  <summary><h3>A. Masalah Keputusan k-Colorability vs Pencarian chi(G)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rakus versus urut derajat secara tepat dalam rangkaian membandingkan hasil algoritme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rakus versus urut derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan versi keputusan (apakah $G$ memiliki pewarnaan-$k$?), versi pencarian (temukan pewarnaannya), dan versi optimasi (tentukan $\chi(G)$ minimum). Rujukan: Karp (1972).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rakus versus urut derajat dalam membandingkan hasil algoritme</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Masukan $(G,k)$; jawaban Ya/Tidak; sertifikat Ya berupa tabel warna $c:V\to[k]$ yang dapat diperiksa dalam waktu polinomial $O(|V|+|E|)$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rakus versus urut derajat, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Pembaca dikenalkan pada kosakata pokoknya — rakus versus urut derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan hasil algoritme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$k$-COL $\in \text{NP}$ karena pemeriksaan syarat $c(u)\neq c(v)$ untuk seluruh sisi $uv\in E$ berjalan dalam waktu linear.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rakus versus urut derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rakus versus urut derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk menunjukkan $k$-COL berada di kelas NP, nyatakan pewarnaan $c$ sebagai sertifikat dan tunjukkan bahwa loop pemeriksaan sisi selesai dalam $O(n+m)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan hasil algoritme yang memuat rakus versus urut derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada rakus versus urut derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rakus versus urut derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rakus versus urut derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika seseorang memberi kita pewarnaan $3$-warna pada graf $1000$ simpul, kita dapat memverifikasinya dengan cepat tanpa harus mencari pewarnaan itu sendiri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan hasil algoritme dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan definisi mesin Turing nondeterministik formal; penekanan pada verifikasi polinomial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rakus versus urut derajat meletakkan bekal bagi seluruh rangkaian membandingkan hasil algoritme. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian membandingkan hasil algoritme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam membandingkan hasil algoritme</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada membandingkan hasil algoritme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan hasil algoritme dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Rakus versus urut derajat") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rakus versus urut derajat" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian membandingkan hasil algoritme. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan hasil algoritme.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam membandingkan hasil algoritme</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada membandingkan hasil algoritme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan hasil algoritme diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan hasil algoritme dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan hasil algoritme dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membandingkan hasil algoritme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membandingkan hasil algoritme</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada membandingkan hasil algoritme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan hasil algoritme. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mewarnai simpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Mempersiapkan pembedaan $k=2$ versus $k\ge 3$ di Bab 16B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan hasil algoritme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyatakan NP berarti 'non-polinomial' (keliru; NP berarti *nondeterministic polynomial-time* atau mudah diverifikasi).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan mewarnai simpul</h3></summary>
+  <summary><h3>B. Jurang Besar antara 2-Warna (P) dan 3-Warna (NP-Lengkap)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mewarnai simpul secara tepat dalam rangkaian membandingkan hasil algoritme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan mewarnai simpul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyoroti lonjakan kompleksitas drastis dari $k=2$ yang selesai dalam waktu linear $O(n+m)$ menuju $k\ge 3$ yang termasuk NP-lengkap. Rujukan: Karp (1972).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mewarnai simpul dalam membandingkan hasil algoritme</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Ringkasan BFS 2-warna Bab 4C; klaim NP-kelengkapan $3$-COL dan $k$-COL umum (Karp, 1972); mengapa belum diketahui algoritme cepat untuk $3$-COL.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan mewarnai simpul dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — latihan mewarnai simpul — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan hasil algoritme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk $k=1,2$: $k$-COL $\in P$. Untuk setiap $k\ge 3$ tetap: $k$-COL bersifat NP-lengkap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan mewarnai simpul bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan mewarnai simpul dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Saat menghadapi soal pewarnaan besar, segera cek apakah $k\le 2$ (gunakan BFS eksak). Jika $k\ge 3$, sadari tidak ada jaminan algoritme polinomial umum sehingga perlu heuristik atau metode eksak bercabang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan hasil algoritme diambil kasus yang memuat latihan mewarnai simpul, lalu latihan mewarnai simpul dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan mewarnai simpul dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan mewarnai simpul harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bahkan ketika dibatasi pada graf planar berderajat maksimum $4$, masalah $3$-COL tetap NP-lengkap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan hasil algoritme. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi praktis; rincian penuh seluruh kelas kompleksitas berada pada cabang Ilmu Komputer Teoretis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan mewarnai simpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan hasil algoritme dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memberi alasan teoretis mengapa Welsh-Powell dan DSATUR (Bab 9–10) sangat dihargai dalam praktik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan mewarnai simpul, kekeliruan khas pembaca adalah tertukar antara latihan mewarnai simpul dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Beranggapan bahwa menambah sedikit langkah dari uji bipartit BFS akan otomatis menyelesaikan uji $3$-warna.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa tetangga</h3></summary>
+  <summary><h3>C. Gagasan Reduksi 3-SAT ke 3-Pewarnaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian membandingkan hasil algoritme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tetangga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan intuisi gadget segitiga (palet warna Benar, Salah, Netral) dalam reduksi standar dari masalah logika 3-SAT ke 3-pewarnaan graf. Rujukan: Karp (1972).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam membandingkan hasil algoritme</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Tiga simpul dasar $(T,F,B)$ saling membentuk segitiga; pasangan literal $(x_i,\neg x_i)$ terhubung ke $B$; gadget klausa OR yang memaksa minimal satu literal berwarna $T$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tetangga, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tetangga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan hasil algoritme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Palet segitiga $T-F-B-T$ mengunci tiga warna unik; setiap variabel $x_i$ dihubungkan ke $\neg x_i$ dan keduanya ke $B$ sehingga salah satu harus berwarna $T$ dan satunya $F$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tetangga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tetangga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tunjukkan bahwa formula Boolean terpenuhi jika dan hanya jika graf hasil konstruksi memiliki pewarnaan-$3$ sejati.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan hasil algoritme yang memuat memeriksa tetangga: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada memeriksa tetangga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tetangga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tetangga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dalam sebuah klausa $(x_1\lor x_2\lor x_3)$, apabila ketiganya berwarna $F$, maka simpul keluaran gadget OR terpaksa kehilangan warna yang sah sehingga pewarnaan gagal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan hasil algoritme. Ruang subbab sebelumnya ("Latihan mewarnai simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti kebenaran penuh seluruh gadget disampaikan ringkas sebagai gambaran cara ilmuwan membuktikan kesulitan komputasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mewarnai simpul" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan hasil algoritme untuk dipakai pada bab berikutnya, "Gabungan pewarnaan". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan topik Matematika Diskrit ini dengan logika proposisional pada cabang Logika Matematika.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gadget reduksi bertujuan mencari pewarnaan praktis, padahal tujuannya membuktikan kesetaraan kesulitan masalah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Strategi Eksak Sederhana: Backtracking dan Pemangkasan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperkenalkan algoritme pencarian mundur (*backtracking*) untuk graf berukuran kecil hingga menengah ketika jawaban eksak wajib diperoleh. Rujukan: Jensen & Toft (1995).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pencarian pohon keputusan; uji warna satu per satu; pemangkasan cabang ketika warna terpakai mencapai batas terbaik saat ini; pemilihan simpul awal berderajat tinggi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada kasus terburuk tanpa pemangkasan, pencarian menyeluruh memerlukan waktu eksponensial $O(k^n)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Tetapkan batas atas awal dengan DSATUR. 2) Coba warnai simpul secara rekursif memakai paling banyak $k_{\text{terbaik}}-1$ warna. 3) Bila bentrok, mundur dan coba warna berikutnya; bila seluruh simpul terwarnai, perbarui solusi terbaik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk memastikan $\chi(G)=3$ pada graf $10$ simpul, jalankan backtracking dengan batas $k=2$ (gagal cepat bila ada siklus ganjil) lalu simpan satu solusi valid $3$-warna.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas metode *integer linear programming* atau solver SAT industri secara mendalam.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pilihan alat pembaca antara heuristik cepat dan verifikasi eksak skala kecil.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menjalankan backtracking polos pada graf $100$ simpul padat tanpa pemangkasan atau batas atas awal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Praktis Menghadapi Graf Besar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyediakan panduan keputusan ringkas memilih metode pewarnaan sesuai ukuran graf dan kebutuhan ketepatan. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Graf sangat kecil ($n\le 15$): eksak; graf bipartit/planar/spesial: teorema struktural; graf besar umum: heuristik DSATUR/Welsh-Powell disertai batas bawah $\omega$ atau $n/\alpha$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selalu laporkan interval kepastian $\text{batas bawah}\le \chi(G)\le k_{\text{heuristik}}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika heuristik memberi $k$ warna dan batas bawah adalah $b$, laporkan bahwa solusi terbaik berada di selang $[b,k]$; jika $b=k$, sertifikat optimalitas telah lengkap.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada graf $200$ simpul di mana ditemukan $K_5$ dan DSATUR memakai $5$ warna, meski masalah umumnya NP-sulit, instans ini sudah terbukti optimal $\chi=5$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penjelasan berorientasi pemahaman praktis tanpa menuntut implementasi pustaka pemrograman.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani teori kompleksitas ke pemodelan konflik nyata pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira NP-lengkap berarti *setiap* instans graf berukuran besar pasti gagal diselesaikan secara optimal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan pewarnaan</h2></summary>
+<summary><h2>Bab 17: Pemodelan Graf Konflik: Jadwal Ujian, Frekuensi, dan Register</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui membaca graf; Mewarnai; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan pewarnaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendemonstrasikan bagaimana pewarnaan simpul memodelkan tiga persoalan klasik—penjadwalan ujian tanpa bentrok, alokasi frekuensi pemancar radio, dan pewarnaan register kompilator—seraya menegaskan bahwa optimasi penjadwalan terapan penuh menjadi milik cabang Matematika Terapan.</p>
 
   <details>
-  <summary><h3>A. Membaca graf</h3></summary>
+  <summary><h3>A. Pemodelan Jadwal Ujian Universitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca graf secara tepat dalam rangkaian gabungan pewarnaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca graf dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerjemahkan daftar peserta ujian yang mengambil lebih dari satu mata kuliah menjadi graf konflik dan menafsirkan setiap kelas warna sebagai satu slot waktu. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca graf dalam gabungan pewarnaan</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Simpul = mata kuliah; sisi = ada minimal satu mahasiswa mengambil keduanya; warna = slot waktu ujian; jumlah slot minimum = $\chi(G)$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca graf, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (membaca graf) diurai lebih dulu, sebab kekeliruan pada gabungan pewarnaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dua mata kuliah $u,v$ bertetangga jika $S(u)\cap S(v)\neq\emptyset$ dengan $S(u)$ himpunan peserta ujian $u$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca graf.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca graf, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Daftar mata kuliah. 2) Untuk tiap mahasiswa, hubungkan seluruh pasangan mata kuliah yang diambilnya. 3) Jalankan Welsh-Powell atau DSATUR. 4) Petakan tiap kelas warna ke sesi waktu ujian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan pewarnaan yang memuat membaca graf: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada membaca graf baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca graf diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca graf, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada contoh terverifikasi $6$ mata kuliah ($B,E,F,K,M,S$) yang $3$-reguler, kelas warna $\{B,F\}, \{E,M\}, \{K,S\}$ menjadwalkan seluruh ujian dalam $3$ slot tanpa bentrok.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan pewarnaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mewarnai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan batas kapasitas ruang, jadwal dosen, atau jeda istirahat mahasiswa yang menjadi kajian Matematika Terapan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca graf meletakkan bekal bagi seluruh rangkaian gabungan pewarnaan. Ke depan, hasilnya diteruskan ke "Mewarnai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mewarnai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mewarnai secara tepat dalam rangkaian gabungan pewarnaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mewarnai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mewarnai dalam gabungan pewarnaan</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mewarnai dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — mewarnai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan pewarnaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mewarnai bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mewarnai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan pewarnaan diambil kasus yang memuat mewarnai, lalu mewarnai dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mewarnai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mewarnai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan pewarnaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca graf") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca graf" sebagai bekal masuk; tanpa bekal itu, mewarnai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan pewarnaan dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan pewarnaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam gabungan pewarnaan</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada gabungan pewarnaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan pewarnaan yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan pewarnaan. Ruang subbab sebelumnya ("Mewarnai") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mewarnai" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan penggunaan langsung Welsh-Powell (Bab 9) dan DSATUR (Bab 10) pada soal cerita klasik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa memeriksa adanya segitiga konflik ($3$ mata kuliah diambil satu mahasiswa) atau menganggap hasil heuristik tanpa batas bawah sudah pasti minimum.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>B. Menafsirkan Kendala Tambahan sebagai Sisi atau Pra-pewarnaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gabungan pewarnaan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan pewarnaan.</p>
+  <p>Menunjukkan bagaimana kendala sederhana seperti 'mata kuliah A tidak boleh di slot 1' dapat dimodelkan lewat simpul fiktif atau pra-pewarnaan terbatas. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gabungan pewarnaan</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Simpul semu penanda slot tetap; larangan dua sesi berurutan; efek terhadap kenaikan batas bawah $\chi(G)$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gabungan pewarnaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika dua mata kuliah wajib beda slot dan sudah ada slot tetap $t_1,t_2$, tambahkan klik pembatas slot dan hubungkan tiap mata kuliah ke slot yang terlarang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tandai warna tetap terlebih dahulu pada simpul terkendala (pra-pewarnaan), perbarui $\text{dsat}$ seluruh tetangganya, lalu lanjutkan DSATUR pada sisa simpul.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan pewarnaan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika ujian $M$ wajib dilaksanakan pada slot $1$ dan bertetangga dengan $F,K,B$, maka ketiga mata kuliah tersebut dilarang memakai slot $1$ sejak awal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan pewarnaan. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa tetangga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kendala lunak (preferensi bobot kenyamanan) berada di luar model pewarnaan sejati dan dirujuk ke Matematika Terapan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tetangga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan pewarnaan dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas kegunaan dasar model pewarnaan simpul pada soal cerita realistis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menambahkan simpul fiktif lalu ikut menghitung simpul fiktif tersebut sebagai mata kuliah baru pada laporan akhir.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tetangga</h3></summary>
+  <summary><h3>C. Pembagian Kanal Frekuensi Pemancar Radio</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tetangga secara tepat dalam rangkaian gabungan pewarnaan. Pada akhir subbab, pembaca sanggup membedakan memeriksa tetangga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan pewarnaan.</p>
+  <p>Memodelkan masalah alokasi kanal bebas interferensi di antara menara pemancar sebagai pewarnaan simpul berbasis jarak ambang. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tetangga dalam gabungan pewarnaan</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Simpul = pemancar; sisi = jarak antar-pemancar kurang dari ambang gangguan $D$; warna = kanal frekuensi; tujuan = meminimalkan jumlah kanal.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tetangga dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (memeriksa tetangga) diurai lebih dulu, sebab kekeliruan pada gabungan pewarnaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$uv\in E \iff \text{jarak}(u,v)\text{ kurang dari }D$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tetangga bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tetangga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung jarak Euclidean antarpemancar, bentuk sisi untuk semua pasangan yang berada di dalam radius interferensi $D$, lalu cari pewarnaan simpul minimum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan pewarnaan diambil kasus yang memuat memeriksa tetangga, lalu memeriksa tetangga dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tetangga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tetangga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Empat pemancar berada di titik sudut persegi bersisi $6$ km dengan radius interferensi $9$ km: sisi persegi ($6$ km) dan diagonal ($6\sqrt{2}\approx 8{,}49$ km) semuanya di bawah $9$ km, sehingga grafnya $K_4$ dan perlu $4$ kanal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan pewarnaan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Versi berbobot jarak (*T-coloring* atau *L(2,1)-labeling*) hanya disinggung singkat sebagai perluasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa tetangga kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan pewarnaan untuk dipakai pada bab berikutnya, "Kajian kasus pembagian frekuensi radio". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan pewarnaan dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyediakan model geometri diskrit untuk kajian kasus frekuensi radio di Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menghitung panjang diagonal persegi saat menyusun daftar sisi interferensi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pewarnaan Register pada Kompilator (Pengantar)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara ringkas gagasan Chaitin tentang penggunaan pewarnaan graf interferensi untuk mengalokasikan variabel program ke register CPU yang terbatas. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Simpul = variabel aktif sementara; sisi = dua variabel hidup bersamaan (*live simultaneously*); warna = register fisik; *spilling* ke memori bila $\chi(G)$ melebihi jumlah register.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Graf interferensi $G$: $uv\in E$ jika rentang hidup variabel $u$ dan $v$ saling beririsan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan selang waktu hidup tiap variabel, hubungkan variabel yang hidup bersamaan, lalu jalankan pewarnaan heuristik (*simplify-select* mirip *smallest-last*) untuk menetapkan register.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tiga variabel `x`, `y`, `z` yang seluruhnya hidup bersamaan pada baris penjumlahan membentuk $K_3$ sehingga membutuhkan $3$ register berbeda; jika CPU hanya memiliki $2$ register, satu variabel wajib disimpan ke RAM (*spill*).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas konstruksi SSA (*Static Single Assignment*) maupun detail arsitektur perangkat keras.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan relevansi teori degenerasi dan *smallest-last* (Bab 10D) dalam teknik informatika.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan dua variabel yang saling tidak bertumpang tindih waktu hidupnya seolah-olah selalu bentrok.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kapan Masalah Terapan Bukan Pewarnaan Simpul?</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih kepekaan membedakan soal cerita yang cocok dimodelkan sebagai pewarnaan simpul versus yang sebenarnya merupakan pewarnaan sisi (Buku 30) atau penugasan/optimasi lain. Rujukan: Bondy & Murty (2008).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Uji objek yang diberi label: jika objek adalah *pasangan* entitas yang bertanding/terhubung, itu pewarnaan sisi; jika kendala berupa aliran atau biaya, itu Matematika Terapan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Contoh pembeda: penjadwalan babak turnamen *round-robin* (melabeli pertandingan = sisi) vs penjadwalan ujian mata kuliah (melabeli mata kuliah = simpul).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jawab dua pertanyaan sebelum membuat graf: (1) Apa yang menerima label warna/slot? (2) Kapan dua pemegang label dilarang sama? Jika pemegang label adalah hubungan antar-dua entitas, alihkan ke Buku 30.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menempatkan bahan kimia yang saling bereaksi ke lemari penyimpanan merupakan pewarnaan simpul (bahan = simpul, reaksi = sisi). Menjadwalkan pertandingan antar-tim merupakan pewarnaan sisi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Memegang batas tegas terhadap Buku 30 (pencocokan dan pewarnaan sisi) serta cabang Matematika Terapan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memastikan pembaca tidak memaksakan satu alat ke semua masalah diskrit.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah penjadwalan pertandingan menjadi graf tim lalu mewarnai tim (salah objek label).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Pemodelan Lengkap dari Teks ke Solusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan menyeluruh mengubah tiga narasi konflik (ujian, penyimpanan bahan kimia, dan menara sinyal) menjadi graf sederhana, mewarnainya, dan menuliskan kesimpulan disertai status optimalitas. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Translasi narasi ke tabel sisi; eksekusi Welsh-Powell dan DSATUR; sertifikasi batas bawah; penulisan rekomendasi slot/kanal dalam bahasa awam.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan memuat graf, daftar derajat, tabel pewarnaan, bukti batas bawah, dan peta terjemahan warna ke satuan nyata.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu tutup jawaban soal cerita dengan kalimat penerjemahan yang menyebut nama slot/kanal dan daftar objek pada masing-masing kelompok, bukan berhenti pada angka $c(v)$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus $5$ bahan kimia dengan konflik membentuk siklus $C_5$, laporkan kebutuhan minimum $3$ lemari penyimpanan beserta alasan tidak ada pembagian $2$ lemari yang aman.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Seluruh kendala bersifat biner (bentrok atau tidak bentrok).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan latihan audit akhir di Bab 18 dan proyek terpadu Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kesimpulan 'Diperlukan 4 slot' hanya karena algoritme berhenti di $4$, tanpa membuktikan apakah $3$ slot memang tidak mungkin.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus pembagian frekuensi radio</h2></summary>
+<summary><h2>Bab 18: Kesalahan Umum dan Audit Argumen Pewarnaan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pewarnaan Graf" (Bidang Matematika, cabang Matematika Diskrit, kelompok 04. Teori Graf Dasar). Isi bab bergerak melalui membaca data bentrok; Menyusun graf; Mewarnai; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pembagian frekuensi radio sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghimpun seluruh kekeliruan konseptual, kesalahan prosedur algoritme, dan jebakan pembuktian yang paling sering terjadi pada pewarnaan graf, lengkap dengan pasangan pengerjaan keliru versus perbaikan untuk diaudit pembaca.</p>
 
   <details>
-  <summary><h3>A. Membaca data bentrok</h3></summary>
+  <summary><h3>A. Salah Klaim: Pewarnaan k Warna Berarti chi(G) = k</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data bentrok secara tepat dalam rangkaian kajian kasus pembagian frekuensi radio. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data bentrok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis dan mematahkan kesalahan paling fatal dalam pewarnaan graf: menyimpulkan nilai eksak $\chi(G)=k$ dari satu pewarnaan valid tanpa bukti batas bawah. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data bentrok dalam kajian kasus pembagian frekuensi radio</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Perbedaan antara $\chi(G)\le k$ dan $\chi(G)=k$; contoh nyata dari rakus buruk dan Welsh-Powell buruk pada graf bipartit $C_6$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data bentrok, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — membaca data bentrok — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembagian frekuensi radio. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pernyataan benar: ada pewarnaan-$k$ sejati $\implies \chi(G)\le k$; perlu tambahan bukti $\chi(G)\ge k$ untuk menyimpulkan kesamaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data bentrok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data bentrok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Audit setiap paragraf bukti pewarnaan: cari apakah penulis menyertakan alasan ketidakmungkinan $(k-1)$-warna. Jika tidak ada, ubah tanda '$=$' menjadi '$\le$'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembagian frekuensi radio yang memuat membaca data bentrok: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada membaca data bentrok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data bentrok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data bentrok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pengerjaan keliru: 'Welsh-Powell pada $C_6$ menghasilkan 3 warna, jadi $\chi(C_6)=3$.' Perbaikan: 'Didapat $\chi(C_6)\le 3$; karena $C_6$ bebas siklus ganjil, sebenarnya $\chi(C_6)=2$.'</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pembagian frekuensi radio. Ruang subbab berikutnya ("Menyusun graf") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada ketepatan klaim logika dasar sepanjang buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data bentrok meletakkan bekal bagi seluruh rangkaian kajian kasus pembagian frekuensi radio. Ke depan, hasilnya diteruskan ke "Menyusun graf", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun graf</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun graf secara tepat dalam rangkaian kajian kasus pembagian frekuensi radio. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun graf — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun graf dalam kajian kasus pembagian frekuensi radio</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun graf sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyusun graf) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembagian frekuensi radio umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun graf diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun graf pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun graf dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada menyusun graf, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun graf yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun graf dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembagian frekuensi radio. Ruang subbab sebelumnya ("Membaca data bentrok") dan subbab berikutnya ("Mewarnai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data bentrok" sebagai bekal masuk; tanpa bekal itu, menyusun graf kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mewarnai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun graf sebagai bahan mentahnya.</p>
+  <p>Menegaskan kembali peringatan inti pada Batas Cakupan Buku 23.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun graf rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pembagian frekuensi radio. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap penggunaan kata 'algoritme derajat tertinggi' otomatis membebaskan penulis dari kewajiban membuktikan batas bawah.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mewarnai</h3></summary>
+  <summary><h3>B. Kesalahan Mekanis dalam Pelaksanaan Algoritme</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mewarnai secara tepat dalam rangkaian kajian kasus pembagian frekuensi radio. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mewarnai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengaudit empat salah langkah teknis ketika menjalankan rakus, Welsh-Powell, dan DSATUR secara manual. Rujukan: Brélaz (1979).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mewarnai dalam kajian kasus pembagian frekuensi radio</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Tidak memperbarui saturasi $\text{dsat}$; menghitung tetangga berwarna bukan warna berbeda; berhenti memindai kelas warna terlalu dini; mengurutkan terbalik saat *smallest-last*.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mewarnai dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — mewarnai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pembagian frekuensi radio, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cek silang wajib setelah pewarnaan: verifikasi setiap sisi $uv\in E$ memiliki $c(u)\neq c(v)$ dan hitung ulang indeks warna terkecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mewarnai bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mewarnai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jalankan audit baris demi baris terhadap tabel penelusuran seseorang; tandai baris pertama yang memilih simpul salah atau menetapkan warna bukan terkecil yang sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembagian frekuensi radio diambil kasus yang memuat mewarnai, lalu mewarnai dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mewarnai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mewarnai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dalam sebuah tabel DSATUR pada graf rumah, penulis salah memberi warna $2$ ke simpul $e$ (padahal tetangga $e$ adalah $c=1, d=2$, sehingga warna sah terkecilnya $3$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembagian frekuensi radio. Ruang subbab sebelumnya ("Menyusun graf") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kesalahan bug kode perangkat lunak spesifik bahasa pemrograman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun graf" sebagai bekal masuk; tanpa bekal itu, mewarnai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus pembagian frekuensi radio dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Meningkatkan ketelitian eksekusi sebelum proyek perbandingan Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mewarnai, kekeliruan khas pembaca adalah tertukar antara mewarnai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langsung menerima keluaran akhir algoritme tanpa memeriksa kembali apakah setiap simpul benar-benar mendapat warna terkecil yang tersedia.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Jebakan Klik, Siklus Ganjil, dan Graf Planar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus pembagian frekuensi radio. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengumpulkan tiga kekeliruan struktural populer: menduga $\chi(G)=\omega(G)$, menduga bebas segitiga pasti bipartit, dan menyalahgunakan Teorema Brooks. Rujukan: Mycielski (1955).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus pembagian frekuensi radio</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Contoh penyangkal $C_5$ ($\omega=2,\chi=3$) dan Grötzsch $M_4$ ($\omega=2,\chi=4$); syarat pengecualian Brooks ($K_n$ dan $C_{2m+1}$); komponen tak terhubung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembagian frekuensi radio. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Saksi penyangkal tunggal cukup untuk meruntuhkan klaim universal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Setiap kali menemukan klaim umum tentang $\chi(G)$, uji terhadap empat graf uji wajib: $K_n$, $C_5$, $K_{3,3}-M$ ($C_6$), dan Grötzsch $M_4$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Uji klaim: 'Graf tanpa segitiga selalu bisa $3$-warna.' Penyangkal: graf Grötzsch $M_4$ (bebas segitiga, $11$ simpul, $\chi=4$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembagian frekuensi radio. Ruang subbab sebelumnya ("Mewarnai") dan subbab berikutnya ("Mencatat banyak warna") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Graf penyangkal dijaga berorde sekecil mungkin agar mudah diverifikasi manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mewarnai" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat banyak warna", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat banyak warna</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat banyak warna secara tepat dalam rangkaian kajian kasus pembagian frekuensi radio. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat banyak warna — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat banyak warna dalam kajian kasus pembagian frekuensi radio</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat banyak warna dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — mencatat banyak warna — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pembagian frekuensi radio, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat banyak warna bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat banyak warna dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembagian frekuensi radio diambil kasus yang memuat mencatat banyak warna, lalu mencatat banyak warna dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat banyak warna dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat banyak warna harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembagian frekuensi radio dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat banyak warna kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Teori Graf Dasar. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus pembagian frekuensi radio dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan seluruh pelajaran batas bawah dan batas atas dari Bab 5, 6, dan 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat banyak warna, kekeliruan khas pembaca adalah tertukar antara mencatat banyak warna dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melupa memasukkan $C_5$ dan $M_4$ sebagai penguji cepat ketika membaca klaim struktural baru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kekeliruan Aljabar pada Polinom Kromatik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyajikan daftar audit cepat bagi pengerjaan polinom kromatik agar salah tanda hapus-kontraksi dan gelung tidak lolos. Rujukan: Diestel (2017).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tanda $+$ menggantikan $-$; membiarkan gelung di $G/e$; membagi dengan irisan non-klik; gagal melakukan uji substitusi $k=1,2,3$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist 5 uji: derajat $=n$, koefisien awal $=1$, koefisien $k^{n-1}=-m$, tanda bergantian, dan cocok dengan hitung manual di $k=2$ atau $k=3$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu hitung ulang nilai $P(G,k)$ dari formula akhir pada $k=\chi(G)$ dan $k=\chi(G)-1$ untuk menangkap kesalahan aritmetika segera.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Klaim keliru $P(C_4,k)=k^4-4k^3+6k^2-4k+1$ gagal uji $P(C_4,0)=0$ (hasilnya $+1$) karena lupa menghilangkan suku konstan saat mengurangkan $P(C_3,k)$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada kesalahan aljabar dasar polinom kromatik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar pemeriksaan bagi latihan Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada bentuk faktorisasi rumit tanpa mengujinya pada satu nilai kecil $k$ yang mudah dihitung dengan tangan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Audit Dokumen Pewarnaan Lengkap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyediakan dua lembar pengerjaan siswa simulasi yang mengandung tiga sampai empat kesalahan halus untuk ditemukan, diklasifikasikan, dan diperbaiki pembaca. Rujukan: Jensen & Toft (1995).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Audit klaim nomor kromatik; audit tabel Welsh-Powell; audit pemodelan peta/soal cerita; penyusunan ulang bukti yang sah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Format laporan audit: lokasi baris salah, jenis kekeliruan, bukti penyangkal/koreksi, dan pernyataan akhir yang tepat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa secara berurutan: (1) keabsahan model graf, (2) keabsahan pewarnaan sisi demi sisi, (3) kebenaran prosedur algoritme, (4) keabsahan klaim batas bawah dan kesimpulan '$=$' vs '$\le$'.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada lembar simulasi pemodelan jadwal ujian, temukan satu pasangan mata kuliah yang terlewat sisinya sehingga mengubah $\chi$ dari $2$ menjadi $3$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Latihan dikemas mandiri agar cocok untuk evaluasi kelas atau belajar mandiri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi gerbang persiapan akhir menuju proyek sintesis di Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memperbaiki angka jawaban akhir tanpa menjelaskan alasan mengapa langkah sebelumnya keliru.</p>
 
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Studi Kasus Sintesis dan Proyek Perbandingan Algoritme</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup menyatukan seluruh konsep Buku 23 melalui kajian kasus menyeluruh—pembagian frekuensi radio, pemetaan wilayah, perbandingan kinerja algoritme, dan proyek evaluasi mandiri—sebagai bekal transisi menuju buku-buku lanjutan di Matematika Diskrit.</p>
+
+  <details>
+  <summary><h3>A. Kajian Kasus Utama: Pembagian Frekuensi Radio Regional</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengolah skenario jaringan pemancar radio regional ($8$ menara dengan koordinat dan radius interferensi tertentu) dari data mentah hingga alokasi kanal frekuensi optimal yang terverifikasi. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konstruksi matriks jarak dan graf interferensi; identifikasi klik terbesar; eksekusi Welsh-Powell dan DSATUR; pembuktian $\chi(G)$ dan penafsiran jumlah kanal minimum.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Graf interferensi $G=(V,E)$ dengan ambang jarak $D$; laporan kanal $c:V\to[k]$ disertai saksi konflik minimum.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bentuk graf konflik dari tabel jarak, cari klik maksimum $\omega(G)$ dan derajat maksimum $\Delta(G)$, terapkan Teorema Brooks bila relevan, lalu bandingkan keluaran Welsh-Powell dan DSATUR.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika tiga menara saling berada dalam radius interferensi ($K_3$) dan sebuah pewarnaan $3$-kanal berhasil disusun untuk seluruh $8$ menara tanpa konflik, maka $\chi(G)=3$ terbukti eksak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Model mengasumsikan daya pancar seragam dan tanpa efek halangan geografis; optimasi spektrum dinamis masuk cabang Matematika Terapan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memenuhi langsung kajian kasus penutup frekuensi radio dari rancangan asli Buku 23.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menentukan batas interferensi dengan rumus jarak yang salah satuan (meter versus kilometer).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Perbandingan Eksperimental Tiga Algoritme pada Graf Uji</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyandingkan keluaran algoritme rakus berurutan, Welsh-Powell, dan DSATUR pada empat keluarga graf uji ($C_6$, graf rumah, graf Petersen, dan Grötzsch $M_4$). Rujukan: Brélaz (1979).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Metrik pembanding: jumlah warna keluar, selisih terhadap $\chi(G)$ sejati (*gap*), sensitivitas pemecahan seri, dan kemudahan penelusuran manual.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel perbandingan memuat kolom graf, $\chi(G)$, batas bawah terbaik, rakus buruk, Welsh-Powell, DSATUR, dan status optimalitas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan setiap algoritme dengan aturan pemecahan seri yang terdokumentasi jelas, periksa tidak adanya konflik sisi, lalu hitung selisih $k_{\text{alg}}-\chi(G)$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $C_6$ ($\chi=2$), rakus buruk dan Welsh-Powell seri buruk memberi $3$ warna (selisih $+1$), sedangkan DSATUR mencapai $2$ warna (selisih $0$). Pada $M_4$ ($\chi=4$), DSATUR tepat mencapai $4$ warna.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian berfokus pada graf kecil agar seluruh langkah dapat diaudit tanpa perangkat lunak.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan seluruh pembelajaran Bab 7, 9, dan 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyandingkan dua algoritme dengan aturan graf atau label yang berbeda sehingga perbandingan menjadi tidak adil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Uji Silang Pewarnaan Peta dan Polinom Kromatik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghubungkan kembali metode visual (graf dual peta), metode algoritmik (DSATUR), dan metode aljabar (polinom kromatik) pada satu graf planar yang sama. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konversi peta $5$ wilayah ke graf dual; perhitungan $P(G,k)$ dengan hapus-kontraksi; pengecekan $\chi(G)$ dari nilai positif pertama $P(G,k)$ vs DSATUR.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsistensi tiga jalur: $\chi_{\text{dual}}=\chi_{\text{DSATUR}}=\min\{k:P(G,k)\text{ lebih dari }0\}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selesaikan satu graf planar kecil ($5$ atau $6$ simpul) menggunakan tiga jalur berbeda, lalu verifikasi apakah ketiganya menghasilkan batas bawah dan $\chi(G)$ yang identik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk graf rumah ($5$ simpul, $6$ sisi): DSATUR memberi $3$ warna, segitiga $cde$ memberi $\chi\ge 3$, dan $P(\text{rumah},k)=((k-1)^4+(k-1))(k-2)$ bernilai $0$ di $k=2$ dan $18$ di $k=3$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya dilakukan pada graf planar kecil agar penghitungan $P(G,k)$ tetap ringkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 11, 12, 13, dan 14 menjadi satu kesimpulan terpadu.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berpuas diri ketika satu metode keluar angka $3$ tanpa melakukan uji silang sederhana dengan metode kedua.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyusun Laporan Analisis Pewarnaan yang Terstandar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memberi templat penulisan laporan solusi pewarnaan graf yang rapi, mudah diaudit, dan bebas klaim berlebihan. Rujukan: Bondy & Murty (2008).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Lima bagian wajib: definisi model & daftar sisi, batas bawah $\chi(G)$, batas atas/algoritme, pemeriksaan konflik, serta kesimpulan status optimalitas.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Templat status akhir: '$\chi(G)=k$ (terbukti optimal)' bila batas bawah = batas atas, atau '$b\le \chi(G)\le k$ (belum tertutup)' bila masih ada selisih.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ikuti kelima bagian secara berurutan tanpa melompati bagian pemeriksaan konflik dan jangan pernah menulis '$=$' sebelum celah antara batas bawah dan batas atas bernilai nol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Laporan analisis graf $6$ mata kuliah: batas bawah $3$ (karena ada segitiga atau $\lceil 6/2\rceil=3$), Welsh-Powell memberi $3$ slot, konflik $0$, maka status: $\chi=3$ terbukti optimal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Format difokuskan pada laporan akademik dan pembelajaran Matematika Diskrit.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pedoman penyajian untuk proyek mandiri di Bab 19E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan daftar sisi atau aturan pemecahan seri sehingga pembaca laporan tidak dapat memeriksa ulang kebenaran hasil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Proyek Mandiri: Merancang Graf Uji Jebakan Sendiri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menantang pembaca membangun sendiri satu graf uji berorde $6$–$10$ yang mampu menipu algoritme rakus atau Welsh-Powell namun dapat dipecahkan optimal oleh DSATUR atau analisis struktur. Rujukan: Jensen & Toft (1995).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kriteria proyek: minimal $6$ simpul, cantumkan bukti $\chi(G)$ sejati, buktikan urutan buruk menjebak rakus/Welsh-Powell, dan lampirkan verifikasi sisi demi sisi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dokumen proyek mencakup daftar simpul/sisi, bukti $\chi(G)=k$, tabel rakus gagal ($\ge k+1$), serta solusi optimal ($k$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mulai dari graf bipartit sederhana (atau graf $3$-warna yang simetris), susun dua simpul tak bertetangga dari belahan berbeda pada urutan awal agar rakus terkunci membuang warna baru.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh proyek sukses: konstruksi graf mahkota $K_{4,4}-M$ ($8$ simpul, $12$ sisi, $3$-reguler, bipartit $\chi=2$) di mana urutan buruk rakus menghasilkan $4$ warna sekaligus.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Proyek tetap dalam lingkup graf sederhana tanpa gelung atau sisi ganda.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguji pemahaman mendalam sekaligus kreativitas pembuktian pembaca sebelum menutup buku.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merancang graf jebakan yang terlalu besar tanpa memverifikasi sendiri seluruh sisinya sehingga bukti batas bawah justru bocor.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Peta Jalan Kelanjutan: Menuju Graf Lanjutan dan Terapan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyimpulkan capaian utama Buku 23 dan mengarahkan pembaca dengan jernih ke buku-buku lanjutan tanpa mengaburkan batas cakupan. Rujukan: Diestel (2017).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Ringkasan benang merah Buku 23 (pewarnaan simpul, $\chi$, Brooks, Welsh-Powell, DSATUR, 4/5 warna, polinom kromatik, kompleksitas); jembatan ke Buku 30 (pencocokan & pewarnaan sisi) dan Matematika Terapan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengingat notasi pembanding: $\chi(G)$ (simpul, Buku 23) vs $\chi'(G)$ (sisi, Buku 30) vs $\chi_l(G)$ (pewarnaan daftar, pengayaan lanjut).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun peta keterkaitan materi yang pernah dipelajari (Buku 17–22) menuju topik lanjutan (Buku 30 dan cabang Matematika Terapan).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika pembaca tertarik menentukan jumlah warna minimum kabel jaringan pada satu switch (pewarnaan sisi) atau pencocokan pekerja-tugas (matching), arahkan langsung ke Buku 30.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga disiplin batas cakupan sehingga buku ini tetap tuntas pada pewarnaan simpul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup keseluruhan Buku 23 dalam rumpun 04. Teori Graf Dasar.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penguasaan $\chi(G)$ sudah cukup menyelesaikan masalah pewarnaan sisi $\chi'(G)$ atau optimasi penjadwalan industri penuh.</p>
+
+  </details>
+
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Appel, K., &amp; Haken, W. (1977). Every planar map is four colorable. Part I: Discharging; Part II: Reducibility. <em>Illinois Journal of Mathematics</em>, 21(3), 429–567.</li>
+  <li>Birkhoff, G. D. (1912). A determinant formula for the number of ways of colouring a map. <em>Annals of Mathematics</em>, 14(1/4), 42–46.</li>
+  <li>Bondy, J. A., &amp; Murty, U. S. R. (2008). <em>Graph Theory</em> (GTM 244). Springer. ISBN 978-1-84628-969-9. DOI: 10.1007/978-1-84628-970-5.</li>
+  <li>Brélaz, D. (1979). New methods to color the vertices of a graph. <em>Communications of the ACM</em>, 22(4), 251–256.</li>
+  <li>Brooks, R. L. (1941). On colouring the nodes of a network. <em>Mathematical Proceedings of the Cambridge Philosophical Society</em>, 37(2), 194–197.</li>
+  <li>Diestel, R. (2017). <em>Graph Theory</em> (5th ed.). Springer Berlin Heidelberg. ISBN 978-3-662-53621-6. DOI: 10.1007/978-3-662-53622-3.</li>
+  <li>Heawood, P. J. (1890). Map-colour theorem. <em>Quarterly Journal of Pure and Applied Mathematics</em>, 24, 332–338.</li>
+  <li>Jensen, T. R., &amp; Toft, B. (1995). <em>Graph Coloring Problems</em>. John Wiley &amp; Sons. ISBN 0-471-02865-7.</li>
+  <li>Karp, R. M. (1972). Reducibility among combinatorial problems. Dalam R. E. Miller &amp; J. W. Thatcher (Ed.), <em>Complexity of Computer Computations</em> (hlm. 85–103). Plenum Press. DOI: 10.1007/978-1-4684-2001-2_9.</li>
+  <li>Mycielski, J. (1955). Sur le coloriage des graphes. <em>Colloquium Mathematicum</em>, 3(2), 161–162. DOI: 10.4064/cm-3-2-161-162.</li>
+  <li>Robertson, N., Sanders, D., Seymour, P., &amp; Thomas, R. (1997). The four-colour theorem. <em>Journal of Combinatorial Theory, Series B</em>, 70(1), 2–44.</li>
+  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed.). McGraw-Hill Education (Bagian 10.8 Graph Coloring).</li>
+  <li>Welsh, D. J. A., &amp; Powell, M. B. (1967). An upper bound for the chromatic number of a graph and its application to timetabling problems. <em>The Computer Journal</em>, 10(1), 85–86.</li>
+  <li>West, D. B. (2001). <em>Introduction to Graph Theory</em> (2nd ed.). Prentice Hall.</li>
+</ul>
