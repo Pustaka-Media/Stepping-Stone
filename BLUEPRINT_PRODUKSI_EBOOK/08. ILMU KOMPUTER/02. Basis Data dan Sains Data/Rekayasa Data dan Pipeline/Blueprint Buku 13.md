@@ -484,7 +484,7 @@
     <li>Terlalu sedikit berkas raksasa (> 5 GB) membatasi paralelisme worker.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca 5 GB data yang terpecah menjadi 100.000 berkas @ 50 KB dengan overhead buka-tutup object storage 30 ms/file (secara paralel 20 thread) memakan 100.000 / 20 &times; 0,03 s = 150 detik murni untuk overhead API, dibanding 20 file @ 250 MB yang hanya butuh 0,3 detik overhead.</p>
+  <p>Membaca 5 GB data yang terpecah menjadi 100.000 berkas @ 50 KB dengan overhead buka-tutup object storage 30 ms/file (secara paralel 20 thread) memakan 100.000 / 20 &times; 0,03 s = 150 detik murni untuk overhead API, dibanding 20 file @ 250 MB yang hanya butuh 0,03 detik overhead.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gabungkan berkas kecil hasil ekstraksi mikro-batch ke dalam berkas terkompresi 128–512 MB sebelum dimuat atau dianalisis lanjut. 2. Gunakan parameter ukuran partisi/maksimal baris per file saat menulis Parquet.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -878,7 +878,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan tabel dimensi SCD2 memiliki interval setengah terbuka <code>[valid_from, valid_to)</code> yang saling berkesinambungan. 2. Lakukan range join pada timestamp transaksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menghitung komisi historis bulan November menggunakan versi tarif <code>dim_sales</code> yang berlaku pada tanggal transaksi November, bukan tarif Desember saat ini. Latihan: Mengapa memakai <code>BETWEEN valid_from AND valid_to</code> berisiko menduplikasi baris? Jawaban: Karena jika satu versi berakhir pada tanggal sama dengan mulainya versi baru, kedua kondisi <code>&lt;=</code> dan <code>&gt;=</code> terpenuhi di titik batas.</p>
+  <p>Contoh: Sales A memiliki tarif komisi 5% pada 1–30 Nov dan naik menjadi 8% per 1 Des; untuk transaksi 20 Nov senilai Rp10.000.000, As-Of Join tepat menghitung komisi 5% &times; Rp10.000.000 = Rp500.000 (bukan Rp800.000). Latihan: Mengapa memakai <code>BETWEEN valid_from AND valid_to</code> berisiko menduplikasi baris? Jawaban: Karena jika satu versi berakhir pada tanggal sama dengan mulainya versi baru, kedua kondisi <code>&lt;=</code> dan <code>&gt;=</code> terpenuhi di titik batas.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas as-of join terhadap dimensi historis; pembuatan SCD2 dibahas di Bab 10.</p>
   <h4>Keterkaitan</h4>
@@ -1117,7 +1117,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas perbandingan Star vs Snowflake khusus lapisan penyajian warehouse.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 9A dan terhubung ke dimensi bertanggal di 10D.</p>
+  <p>Melengkapi Bab 9A dan terhubung ke dimensi bertanggal di Bab 9E.</p>
   <h4>Kesalahan umum</h4>
   <p>Membangun skema 3NF dengan 15 join berantai di lapisan mart BI sehingga dasbor lambat dan rentan bug pengguna.</p>
   <p><strong>Sumber:</strong> Kimball &amp; Ross (2013), <em>The Data Warehouse Toolkit</em> (ed. 3), Bab 1 &amp; 19 (<a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">kimballgroup.com</a>)</p>
@@ -1250,7 +1250,7 @@
   <p>Berkaitan erat dengan As-Of Join Bab 7C dan dbt snapshot.</p>
   <h4>Kesalahan umum</h4>
   <p>Memperbarui baris lama dan menyisipkan baris baru tanpa jaminan transaksi/atomik sehingga sejenak ada dua baris dengan <code>is_current = true</code>.</p>
-  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Materializations &amp; Incremental Models</em> (<a href="https://docs.getdbt.com/best-practices/materializations/4-incremental-models">docs.getdbt.com</a>)</p>
+  <p><strong>Sumber:</strong> dbt Labs, <em>dbt Developer Hub: Snapshots</em> (<a href="https://docs.getdbt.com/docs/build/snapshots">docs.getdbt.com</a>)</p>
   </details>
   <details>
   <summary><h3>C. SCD Tipe 3 (Kolom Sebelumnya) dan SCD Tipe 6 (Hybrid Tipe 1 + 2 + 3)</h3></summary>
@@ -1455,7 +1455,7 @@
   <p>Melengkapi Bab 5C dan meningkatkan performa kueri BI Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurutkan tabel saat load berdasarkan kolom yang tidak pernah dipakai di klausa <code>WHERE</code> atau <code>JOIN</code>.</p>
-  <p><strong>Sumber:</strong> Snowflake Documentation, <em>SQL Reference: MERGE</em> (<a href="https://docs.snowflake.com/en/sql-reference/sql/merge">docs.snowflake.com</a>)</p>
+  <p><strong>Sumber:</strong> Snowflake Documentation, <em>Micro-partitions &amp; Data Clustering</em> (<a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions">docs.snowflake.com</a>)</p>
   </details>
 </details>
 
@@ -2132,7 +2132,7 @@
   <h4>Batas Cakupan</h4>
   <p>Membahas arsitektur batch analitik e-commerce; pemrosesan real-time flash-sale streaming dibahas di Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 1–17 ke skenario e-commerce Indonesia.</p>
+  <p>Mengintegrasikan Bab 1–16 ke skenario e-commerce Indonesia.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaruh seluruh transformasi GMV keuangan dan analitik klik non-kritis dalam satu DAG serial yang saling memblokir.</p>
   <p><strong>Sumber:</strong> Kimball &amp; Ross (2013), <em>The Data Warehouse Toolkit</em> (ed. 3), Bab 18 (<a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/">kimballgroup.com</a>)</p>
