@@ -170,7 +170,7 @@
 <h4>Poin bahasan</h4><ul><li>Kontrol menyediakan kondisi pembanding.</li><li>Perlakuan berbeda pada faktor yang diuji.</li><li>Respons dan prosedur ukur dibuat sama.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Kelompok kontrol \(K\) menerima kondisi acuan, sedangkan kelompok perlakuan \(P\) menerima perubahan pada satu faktor yang ditetapkan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ukur \(Y_K\) dan \(Y_P\) dengan prosedur sama, lalu hitung selisih deskriptif \(\Delta Y=Y_P-Y_K\) tanpa langsung menyatakan sebab pasti.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: bandingkan gula dalam air diam dan air yang diaduk, dengan suhu, volume, serta massa gula sama; latihan: buat tabel pengukuran untuk lima ulangan tiap kondisi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bandingkan gula dalam air diam dan air yang diaduk, dengan suhu, volume, serta massa gula sama; latihan: buat tabel pengukuran untuk lima ulangan tiap kondisi. Contoh terhitung: jika waktu larut pada kondisi diam $Y_K = 62\text{ s}$ dan diaduk $Y_P = 38\text{ s}$, maka $\Delta Y = 38 - 62 = -24\text{ s}$ (lebih cepat $24\text{ s}$).</p>
 <h4>Batas Cakupan</h4><p>Contoh ini hanya menunjukkan pembandingan dasar dan tidak membuktikan sebab-akibat secara tuntas; rancangan kontrol kompleks dirujuk ke buku metode eksperimen.</p>
 <h4>Keterkaitan</h4><p>Rancangan kontrol menerapkan pembedaan perlakuan dan respons untuk menguji kekuatan alasan dari pengamatan (Magnus dkk., 2023).</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut kondisi tanpa perlakuan sebagai kontrol meskipun faktor lain, seperti suhu atau wadah, juga berbeda.</p>
@@ -217,7 +217,7 @@
 <h4>Poin bahasan</h4><ul><li>Ulangi pengukuran dengan kondisi tetap.</li><li>Amati rentang dan pola hasil.</li><li>Nyatakan jumlah ulangan sebagai keputusan praktis, bukan jaminan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk \(n\) ulangan, hasil dicatat sebagai \(y_1,\ldots,y_n\); kestabilan berarti hasil tidak berubah besar tanpa pola jelas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Lakukan sedikitnya tiga ulangan awal, bandingkan rentang hasil, dan tambah ulangan bila variasi masih besar.</p>
-<h4>Contoh &amp; latihan</h4><p>Waktu pelarutan tercatat 42, 45, dan 43 detik; hitung rentangnya dan usulkan dua ulangan tambahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Waktu pelarutan tercatat 42, 45, dan 43 detik; hitung rentangnya dan usulkan dua ulangan tambahan. Contoh terhitung variasi (tinggi pantulan bola): tiga ulangan tercatat $51\text{ cm}$, $54\text{ cm}$, dan $52\text{ cm}$ sehingga rentangnya $R = 54 - 51 = 3\text{ cm}$ (cukup stabil untuk uji awal).</p>
 <h4>Batas Cakupan</h4><p>Aturan tiga ulangan ialah latihan awal, bukan ukuran kecukupan statistik; penentuan formal dibahas dalam statistika.</p>
 <h4>Keterkaitan</h4><p>Pengulangan berguna setelah prosedur baku ditetapkan (Magnus dkk., 2023).</p>
 <h4>Kesalahan umum</h4><p>Menganggap hasil yang berulang selalu benar, padahal alat atau prosedur dapat memiliki bias tetap.</p>
@@ -297,7 +297,7 @@
 <h4>Poin bahasan</h4><ul><li>Simpan bacaan asli tanpa menimpanya dengan hasil koreksi atau pembulatan.</li><li>Labeli nilai turunan, misalnya rata-rata atau kecepatan, sebagai hasil hitung.</li><li>Catat rumus dan rujukan baris yang digunakan untuk memperoleh nilai.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Nilai olahan diperoleh dari operasi atas data mentah; misalnya rata-rata \( \bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i \).</p>
 <h4>Rumus &amp; prosedur</h4><p>Salin bacaan asli ke tabel mentah, hitung nilai pada tabel terpisah, lalu cocokkan rumus dan setiap masukan dengan baris sumber.</p>
-<h4>Contoh &amp; latihan</h4><p>Catat waktu tiga ayunan sebagai mentah, hitung rata-ratanya terpisah; dari empat bacaan panjang, tandai mana nilai asli dan mana rata-rata.</p>
+<h4>Contoh &amp; latihan</h4><p>Catat waktu tiga ayunan sebagai mentah, hitung rata-ratanya terpisah; dari empat bacaan panjang, tandai mana nilai asli dan mana rata-rata. Contoh terhitung: data mentah waktu tiga ayunan bandul ialah $1{,}8\text{ s}$, $2{,}0\text{ s}$, dan $1{,}9\text{ s}$, sehingga nilai olahan rata-rata ialah $\bar{x} = (1{,}8 + 2{,}0 + 1{,}9)/3 = 1{,}9\text{ s}$.</p>
 <h4>Batas Cakupan</h4><p>Bab ini tidak menentukan model statistik terbaik; pemilihan model dibahas dalam buku statistika dasar.</p>
 <h4>Keterkaitan</h4><p>Jejak data yang jelas mendukung evaluasi premis dan kesimpulan dalam argumen (Hansen, 2020).</p>
 <h4>Kesalahan umum</h4><p>Mengganti bacaan asli dengan nilai rata-rata menghilangkan informasi variasi dan menghambat pemeriksaan.</p>
@@ -656,7 +656,7 @@
 <h4>Poin bahasan</h4><ul><li>Berikan judul tabel yang menyatakan objek dan kondisi pengukuran.</li><li>Letakkan nama variabel dan satuan pada kepala kolom.</li><li>Catat anomali, seperti tumpahan atau pembacaan alat yang tidak stabil, tanpa mengubah nilai diam-diam.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Anomali adalah pengamatan yang menyimpang dari pola umum dan perlu dicatat, bukan otomatis dihapus sebagai kesalahan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Masukkan setiap pengukuran ke baris tersendiri, periksa satuan dan kelengkapan, lalu beri catatan terpisah pada data yang meragukan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: catat waktu larut 42 s, 44 s, dan 81 s, dengan keterangan bahwa gelas ketiga terguncang; latihan: susun tabel lima pengukuran suhu beserta satuan dan satu catatan anomali.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: catat waktu larut 42 s, 44 s, dan 81 s, dengan keterangan bahwa gelas ketiga terguncang; latihan: susun tabel lima pengukuran suhu beserta satuan dan satu catatan anomali. Variasi skenario (jarak luncur mobil mainan pada bidang miring): tiga ulangan tercatat $125\text{ cm}$, $128\text{ cm}$, dan $196\text{ cm}$ (pencilan diberi catatan dugaan dorongan awal tak rata, tidak dihapus).</p>
 <h4>Batas Cakupan</h4><p>Bagian ini berfokus pada penyajian data mentah dan tidak menetapkan uji statistik untuk pencilan.</p>
 <h4>Keterkaitan</h4><p>Tabel yang dapat ditelusuri menjadi dasar simpulan yang relevan dan mengurangi tafsir tanpa bukti (Hansen, 2020).</p>
 <h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah membuang nilai yang tidak cocok dengan dugaan tanpa mencatat alasan dan keputusan tersebut.</p>
@@ -667,7 +667,7 @@
 <h4>Poin bahasan</h4><ul><li>Jawab pertanyaan uji secara langsung dan spesifik.</li><li>Rujuk nilai, pola, atau perbandingan yang tercantum dalam tabel.</li><li>Nyatakan keterbatasan bila jumlah pengukuran atau kondisi uji membatasi tafsir.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Simpulan adalah klaim akhir yang ditopang data, bukan pengulangan hipotesis atau dugaan peneliti.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan pola “Data menunjukkan ..., sehingga untuk kondisi uji ini ...”, lalu cocokkan setiap klaim dengan hasil yang tercatat.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: “Rata-rata waktu larut pada air hangat lebih singkat daripada air dingin”; latihan: tulis simpulan dua kalimat dari tabel tiga pengukuran dan sebutkan nilainya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: “Rata-rata waktu larut pada air hangat lebih singkat daripada air dingin”; latihan: tulis simpulan dua kalimat dari tabel tiga pengukuran dan sebutkan nilainya. Data latihan konkret: waktu pendinginan air dari $80^\circ\text{C}$ ke $60^\circ\text{C}$ pada wadah tertutup ialah $14\text{ menit}$, $15\text{ menit}$, dan $14{,}5\text{ menit}$ (rata-rata $14{,}5\text{ menit}$), sedangkan wadah terbuka $9\text{ menit}$, $10\text{ menit}$, dan $9{,}5\text{ menit}$ (rata-rata $9{,}5\text{ menit}$).</p>
 <h4>Batas Cakupan</h4><p>Simpulan dibatasi pada kondisi dan data uji, bukan generalisasi luas yang belum diperiksa.</p>
 <h4>Keterkaitan</h4><p>Ketepatan simpulan bergantung pada hubungan logis antara bukti dan klaim (Howard-Snyder dkk., 2009).</p>
 <h4>Kesalahan umum</h4><p>Kekeliruan spesifik ialah menyatakan satu faktor sebagai penyebab pasti hanya karena dua hasil berubah bersama.</p>
@@ -863,7 +863,7 @@
 <h4>Poin bahasan</h4><ul><li>Nilai kejelasan variabel dan hubungan.</li><li>Periksa keterukuran serta kemungkinan pengujian.</li><li>Periksa batas kondisi dan kesesuaian prediksi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Rubrik memakai skor 0–2 per kriteria: 0 belum tampak, 1 sebagian, dan 2 jelas serta dapat diterapkan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Skor total \(S=\sum_{i=1}^{4}s_i\); nilai tiap kriteria, jumlahkan, lalu revisi aspek dengan skor terendah sebelum menilai ulang.</p>
-<h4>Contoh &amp; latihan</h4><p>Hipotesis tentang cahaya dan pertumbuhan mendapat skor rendah jika “pertumbuhan” tak diukur. Latihan: nilai hipotesis buatan sendiri pada empat kriteria, tulis bukti bagi tiap skor, lalu revisi hingga mencapai sedikitnya 6 dari 8.</p>
+<h4>Contoh &amp; latihan</h4><p>Hipotesis tentang cahaya dan pertumbuhan mendapat skor rendah jika “pertumbuhan” tak diukur. Latihan: nilai hipotesis buatan sendiri pada empat kriteria, tulis bukti bagi tiap skor, lalu revisi hingga mencapai sedikitnya 6 dari 8. Contoh terhitung rubrik: jika skor kejelasan $= 2$, keterukuran $= 1$, keterujian $= 2$, dan batas kondisi $= 0$, maka total $S = 2 + 1 + 2 + 0 = 5$ dari $8$; prioritas revisi ialah menambahkan batas kondisi.</p>
 <h4>Batas Cakupan</h4><p>Rubrik ini alat umpan balik belajar, bukan instrumen tervalidasi untuk menilai mutu penelitian; evaluasi formal dirujuk ke buku metodologi.</p>
 <h4>Keterkaitan</h4><p>Penilaian alasan dan kesimpulan melengkapi pemeriksaan hipotesis dalam penalaran (Howard-Snyder dkk., 2009).</p>
 <h4>Kesalahan umum</h4><p>Memberi skor tinggi karena kalimat terdengar ilmiah tanpa menunjukkan indikator, kondisi, atau cara pengujian.</p>
@@ -1071,9 +1071,9 @@
 <p><strong>Brief:</strong> Samakan perlakuan agar perbedaan hasil lebih mungkin berkaitan dengan jenis kertas.</p>
 <h4>Tujuan</h4><p>Peserta didik menyusun prosedur yang mengendalikan ukuran sampel, waktu pencelupan, dan lama penirisan.</p>
 <h4>Poin bahasan</h4><ul><li>Potong sampel berukuran sama dan catat massa keringnya.</li><li>Gunakan volume air, wadah, waktu pencelupan, serta cara penirisan yang sama.</li><li>Catat massa basah segera setelah penirisan dengan neraca yang sama.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Massa air tertahan \(m_a\) adalah selisih massa basah \(m_b\) dan massa kering \(m_k\), yaitu \(m_a=m_b-m_k\).</p>
+<h4>Definisi &amp; notasi</h4><p>Massa air tertahan \(m_a\) adalah selisih massa basah \(m_b\) dan massa kering \(m_k\), yaitu \(m_a=m_b-m_k\). Syarat domain penyebut: massa kertas kering wajib $m_k > 0$ agar rasio daya serap $S = (m_b - m_k)/m_k$ terdefinisi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Timbang sampel kering, celupkan misalnya 10 detik, tiriskan 30 detik tanpa diperas, timbang kembali, lalu hitung \(S=(m_b-m_k)/m_k\).</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: sampel 2,0 g menjadi 8,0 g, sehingga air tertahan 6,0 g; latihan: tulis prosedur seragam dan sebutkan tiga variabel kendali.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sampel 2,0 g menjadi 8,0 g, sehingga air tertahan 6,0 g; latihan: tulis prosedur seragam dan sebutkan tiga variabel kendali. Lanjutan hitung rasio lengkap: untuk $m_k = 2{,}0\text{ g}$ dan $m_b = 8{,}0\text{ g}$, diperoleh massa air terserap $m_a = 6{,}0\text{ g}$ dan rasio daya serap $S = (8{,}0 - 2{,}0)/2{,}0 = 3{,}0\text{ g/g}$.</p>
 <h4>Batas Cakupan</h4><p>Prosedur ini mengukur air tertahan secara operasional, bukan kapasitas serap maksimum; teknik penimbangan presisi dibahas dalam buku metode laboratorium.</p>
 <h4>Keterkaitan</h4><p>Prosedur baku membantu menghasilkan premis yang relevan untuk argumen berbasis bukti (Groarke, 2020).</p>
 <h4>Kesalahan umum</h4><p>Mengubah lama penirisan antarjenis kertas mencampur pengaruh bahan dengan pengaruh prosedur.</p>
@@ -1095,7 +1095,7 @@
 <h4>Poin bahasan</h4><ul><li>Periksa satuan, nilai ekstrem, dan konsistensi prosedur.</li><li>Bandingkan rata-rata serta rentang tiga ulangan untuk tiap jenis.</li><li>Gunakan bahasa “mendukung” atau “belum mendukung”, bukan “membuktikan”.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Rata-rata sampel ialah \(\bar S_j=(S_{j,1}+S_{j,2}+S_{j,3})/3\), sedangkan rentang ialah nilai maksimum dikurangi minimum.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung \(\bar S_j\) dan rentang setiap kelompok, bandingkan urutan rata-rata dengan prediksi, lalu periksa apakah sebaran membuat perbedaan sulit ditafsirkan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: rata-rata tisu 2,8, koran 1,9, dan HVS 1,2 g/g sejalan dengan dugaan tisu tertinggi; latihan: hitung rata-rata dan rentang dari tiga nilai tiap kelompok.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: rata-rata tisu 2,8, koran 1,9, dan HVS 1,2 g/g sejalan dengan dugaan tisu tertinggi; latihan: hitung rata-rata dan rentang dari tiga nilai tiap kelompok. Data latihan konkret rasio $S$ ($\text{g/g}$): tisu $[2{,}9; 3{,}1; 3{,}0]$, koran $[1{,}2; 1{,}4; 1{,}3]$, dan HVS $[0{,}6; 0{,}8; 0{,}7]$; hitung rata-rata dan rentang tiap kelompok.</p>
 <h4>Batas Cakupan</h4><p>Analisis deskriptif ini tidak menetapkan signifikansi statistik atau sebab-akibat; pengujian inferensial dirujuk ke buku statistika.</p>
 <h4>Keterkaitan</h4><p>Menimbang kekuatan bukti dan alternatif penjelasan memperbaiki evaluasi argumen (Groarke, 2020).</p>
 <h4>Kesalahan umum</h4><p>Menganggap rata-rata tertinggi sebagai bukti pasti mengabaikan ukuran sampel kecil dan sebaran data.</p>
