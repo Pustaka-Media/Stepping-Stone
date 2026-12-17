@@ -2,233 +2,190 @@
 
 <h2>Daftar Bab Buku 33</h2>
 
-<p><strong>Batas Cakupan:</strong> Transmissibilitas isolator dan kriteria isolasi (frekuensi gangguan di atas √2×frekuensi sistem); dasar anti-getar dan isolasi mesin serta perpipaan; pengukuran lapangan: akselerometer piezoelektrik, amplifier muatan, dan akuisisi data dasar; analisis spektrum FFT pengantar (fundamental, harmonik, noise floor); interpretasi zona A/B/C/D menurut ISO 20816 (bagian dan edisi [PERLU VERIFIKASI] saat penulisan; dasar besaran dan kelas mesin mengikuti Buku 25 — Ritme Mesin: Fondasi Getaran Mekanik, Besaran, dan Standar ISO 20816 (Konstruksi dan Perancangan Mekanikal)) — buku ini adalah acuan tunggal tabel zona dan interpretasinya untuk seluruh seri; prosedur balancing bukan cakupan buku ini — lihat Buku 54 (Konstruksi dan Perancangan Mekanikal); dokumentasi hasil pengukuran. TIDAK membahas penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini).</p>
+<p><strong>Batas Cakupan:</strong> Transmissibilitas isolator dan kriteria isolasi (frekuensi gangguan di atas √2 × frekuensi sistem); dasar anti-getar dan isolasi mesin serta perpipaan; pengukuran lapangan (akselerometer piezoelektrik, amplifier muatan/IEPE, pemasangan sesuai ISO 5348:2021, dan akuisisi data dasar); analisis spektrum FFT pengantar (fundamental, harmonik, noise floor); interpretasi zona A/B/C/D menurut ISO 20816-1:2016, ISO 20816-3:2022 (beserta catatan pembaruan ISO 20816-3:2026 Group 3 ≤ 15 kW), dan ISO 20816-8:2018 untuk kompresor resiprokal (dasar besaran dan kelas mesin mengikuti Buku 25: Ritme Mesin, Konstruksi dan Perancangan Mekanikal). Buku ini adalah acuan tunggal tabel zona dan interpretasinya untuk seluruh seri; prosedur balancing bukan cakupan buku ini (lihat Buku 54, Konstruksi dan Perancangan Mekanikal); dokumentasi hasil pengukuran. TIDAK membahas penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini).</p>
 
 <details>
 <summary><h2>Bab 1: Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem; Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem; Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem; Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini menurunkan persamaan transmissibilitas gaya dan perpindahan untuk dudukan isolator linier satu derajat kebebasan, sekaligus membuktikan ambang batas kritis r = √2 sebagai syarat awal isolasi efektif.</p>
 
   <details>
-  <summary><h3>A. Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>A. Definisi dan Penurunan Transmissibilitas Gaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transmissibilitas Isolator — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan rasio amplitudo gaya yang diteruskan ke fondasi F_T terhadap gaya gangguan harmonik F_0 pada sistem pegas-peredam paralel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk transmissibilitas Isolator</li>
-    <li>Pokok kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kurva faktor koreksi, pembulatan ke arah aman, satuan kepala kolom</li>
+    <li>Gaya pada fondasi adalah jumlah gaya pegas k·x dan gaya peredam c·ẋ.</li>
+    <li>Penyelesaian tunak sistem harmonik m·ẍ + c·ẋ + k·x = F_0 sin(ωt).</li>
+    <li>Identitas transmissibilitas gaya dan perpindahan (base excitation) bernilai sama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (transmissibilitas Isolator; kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>TR = F_T / F_0 adalah transmissibilitas tanpa dimensi; r = f_d / f_n = ω / ω_n rasio frekuensi; ζ = c / (2√(km)) rasio redaman viskos.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>TR = √[(1 + (2ζr)²) / ((1 - r²)² + (2ζr)²)].</li>
+    <li>Untuk sistem tanpa redaman (ζ = 0): TR = 1 / |1 - r²|.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem yang memuat transmissibilitas Isolator: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transmissibilitas Isolator diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada rasio frekuensi r = 3,0 dan redaman ζ = 0,05, diperoleh TR = 0,130 (sekitar 13,0% gaya diteruskan ke fondasi, atau efisiensi isolasi 87,0%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk isolator linier satu derajat kebebasan dengan fondasi diasumsikan kaku tak berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Ke depan, hasilnya diteruskan ke "Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar perhitungan seluruh Bab 2, Bab 3, dan latihan seleksi Bab 15.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10, hal. 865-870.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>B. Pembuktian Ambang Batas Isolasi r = √2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transmissibilitas Isolator dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan secara aljabar mengapa isolasi (TR &lt; 1) baru dimulai saat frekuensi gangguan melampaui √2 kali frekuensi alami dudukan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk transmissibilitas Isolator</li>
-    <li>Pokok kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: margin terhadap beban puncak, syarat diterima atau ditolak, kriteria kekakuan</li>
+    <li>Tetapkan syarat TR &lt; 1 pada rumus transmissibilitas.</li>
+    <li>Suku (2ζr)² saling menghapus di pembilang dan penyebut.</li>
+    <li>Menyisakan (1 - r²)² &gt; 1 yang menghasilkan r² &gt; 2 atau r &gt; √2 ≈ 1,414.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — transmissibilitas Isolator; kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>r_cross = √2 ≈ 1,414 adalah titik potong semua kurva TR lintas nilai redaman ζ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk r &lt; √2: TR &gt; 1 (zona amplifikasi getaran).</li>
+    <li>Untuk r = √2: TR = 1 tepat untuk semua ζ.</li>
+    <li>Untuk r &gt; √2: TR &lt; 1 (zona isolasi efektif).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem yang memuat transmissibilitas Isolator: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transmissibilitas Isolator diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mesin berputar 1.500 RPM (f_d = 25,0 Hz) wajib memiliki frekuensi alami dudukan f_n &lt; 25,0 / 1,414 = 17,68 Hz agar isolasi mulai bekerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Titik potong r = √2 hanya berlaku untuk model redaman viskos linier.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Landasan kriteria desain praktis pada Bab 3 dan Bab 15.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 5.2, hal. 442-448.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>C. Dampak Redaman ζ pada Zona Resonansi vs Zona Isolasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transmissibilitas Isolator — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan trade-off redaman tinggi yang menekan puncak resonansi saat start-up tetapi memperburuk isolasi pada kecepatan kerja.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk transmissibilitas Isolator</li>
-    <li>Pokok kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: bunyi tidak normal, perubahan warna permukaan, pola kegagalan tipikal</li>
+    <li>Pada r = 1, redaman tinggi menurunkan puncak TR ≈ 1 / (2ζ).</li>
+    <li>Pada r &gt; √2, redaman tinggi justru menaikkan nilai TR (menurunkan efisiensi isolasi).</li>
+    <li>Kompromi desain umumnya ζ = 0,03 sampai 0,10.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — transmissibilitas Isolator; kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>η_iso = (1 - TR) × 100% efisiensi isolasi; TR_max ≈ 1/(2ζ) di sekitar resonansi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Evaluasi TR pada r_operasi untuk dua nilai ζ ekstrem: ζ = 0,02 (pegas baja) dan ζ = 0,15 (karet teredam).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transmissibilitas Isolator dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data transmissibilitas Isolator yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada r = 3,0: pegas baja (ζ = 0,02) memberi TR = 0,126 (isolasi 87,4%), sedangkan karet teredam (ζ = 0,15) memberi TR = 0,167 (isolasi 83,3%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Redaman sangat rendah berbahaya bila mesin sering melintasi resonansi dengan akselerasi lambat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Menjelaskan perbedaan pemilihan pegas baja vs karet di Bab 2.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10, hal. 868-872.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>D. Kurva Efisiensi Isolasi dalam Persen dan Desibel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transmissibilitas Isolator dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengonversi nilai transmissibilitas TR menjadi pengurangan gaya dalam persen (% isolation) dan skala desibel (dB).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk transmissibilitas Isolator</li>
-    <li>Pokok kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ukuran pasang dan suaian, kelas toleransi komponen, alasan kandidat gugur</li>
+    <li>Efisiensi isolasi = (1 - TR) × 100%.</li>
+    <li>Reduksi getaran (dB) = 20 log₁₀(1 / TR) = -20 log₁₀(TR).</li>
+    <li>Target industri umum berada di rentang isolasi 80% sampai 95% (14–26 dB).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (transmissibilitas Isolator; kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>IL = -20 log₁₀(TR) insertion loss atau atenuasi (dB).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Untuk ζ kecil dan r ≥ 2: TR ≈ 1 / (r² - 1).</li>
+    <li>Untuk target isolasi 90% (TR = 0,10) tanpa redaman: r = √(1/0,10 + 1) = √11 = 3,32.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem yang memuat transmissibilitas Isolator: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transmissibilitas Isolator diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk r = 4,0 dan ζ = 0,05: TR = 0,072, sehingga efisiensi isolasi = 92,8% dan atenuasi = 22,9 dB.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai dB di atas mengasumsikan fondasi kaku; pada lantai lentur atenuasi nyata berkurang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan untuk mengevaluasi klaim katalog pabrikan isolator pada Bab 2 dan Bab 15.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>E. Isolasi Transmissibilitas Gaya vs Eksitasi Dasar (Base Isolation)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transmissibilitas Isolator dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan tujuan melindungi gedung dari getaran mesin (force isolation) dan melindungi instrumen presisi dari getaran lantai (base isolation).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk transmissibilitas Isolator</li>
-    <li>Pokok kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, kondisi batas idealisasi, catatan pada lembar hitung</li>
+    <li>Persamaan TR = X/Y pada base isolation identik secara matematis dengan F_T/F_0.</li>
+    <li>Pada base isolation, isolator lunak menurunkan amplitudo relatif pada frekuensi gangguan lantai tinggi.</li>
+    <li>Periksa gerak relatif maksimum z = x - y agar tidak menyentuh stopper.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (transmissibilitas Isolator; kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Y amplitudo getaran lantai (m); X amplitudo alat presisi (m); z = x - y simpangan relatif (m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan rumus TR yang sama untuk menghitung rasio X / Y.</li>
+    <li>Untuk frekuensi sangat tinggi (r ≫ 1), amplitudo relatif mendekati Y.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transmissibilitas Isolator dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data transmissibilitas Isolator yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mesin CNC presisi terpasang di lantai yang bergetar pada 30 Hz (Y = 20 μm). Dengan dudukan berfrekuensi alami f_n = 6 Hz (r = 5,0, ζ = 0,05), TR = 0,047 sehingga getaran meja turun ke 0,93 μm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Bila lantai memiliki frekuensi getar sangat rendah (&lt; 5 Hz), pegas baja biasa sulit mencukupi; beralih ke dudukan udara (Bab 2D).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem untuk dipakai pada bab berikutnya, "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam transmissibilitas Isolator dan Kriteria Frekuensi Gangguan di Atas Akar Dua Kali Frekuensi Sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem isolasi mulai efektif di atas akar 2 kali fn, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Dasar bagi sistem isolasi dua tahap mesin presisi di Bab 11.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 5.2, hal. 448-452.</p>
 
   </details>
 
@@ -237,281 +194,220 @@
 <details>
 <summary><h2>Bab 2: Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas; Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas; Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas; Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Setiap teknologi isolator memiliki rentang frekuensi alami efektif, rasio redaman, ketahanan lingkungan, dan keterbatasan gelombang internal. Bab ini membandingkan ketiganya secara praktis.</p>
 
   <details>
-  <summary><h3>A. Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>A. Isolator Elastomer (Karet Neoprena dan Karet Alam)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Isolator Karet dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengevaluasi karakteristik kekakuan dinamis, redaman intrinsik, dan batas suhu kerja bantalan karet industri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemilihan Isolator Karet</li>
-    <li>Pokok pegas Baja pada subbab ini</li>
-    <li>Pokok dan Dudukan Udara Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kelas toleransi komponen, ketersediaan suku cadang, perkakas pemasangan</li>
+    <li>Rasio redaman tipikal ζ = 0,05 sampai 0,15.</li>
+    <li>Rentang frekuensi alami kerja umumnya 6 Hz hingga 20 Hz.</li>
+    <li>Meredam kebisingan struktur frekuensi tinggi secara alami tanpa efek surge pegas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (pemilihan Isolator Karet; pegas Baja; dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>k_dyn kekakuan dinamis elastomer; k_stat kekakuan statik; rasio k_dyn / k_stat ≈ 1,2–1,8.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Selalu gunakan k_dyn (bukan k_stat) saat menghitung f_n isolator karet.</li>
+    <li>Periksa batas suhu operasi (-20°C sampai +70°C untuk karet alam; hingga +100°C untuk neoprena/silikon).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Isolator Karet dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Isolator Karet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bantalan karet dengan defleksi statik δ_st = 6 mm memberi f_n ≈ 6,4 Hz jika memakai k_stat, namun bila rasio k_dyn/k_stat = 1,44 maka frekuensi alami dinamis aktual naik 1,2× menjadi 7,7 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Karet dapat mengalami creep (mulur permanen) seiring waktu dan mengeras akibat paparan oli atau ozon.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Ke depan, hasilnya diteruskan ke "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Koreksi defleksi statik dibahas tepat pada Bab 3.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 32.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>B. Isolator Pegas Baja Heliks (Coil Spring)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Isolator Karet dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis keunggulan pegas baja untuk defleksi besar dan isolasi mesin berkecepatan rendah di bawah 1.000 RPM.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk pemilihan Isolator Karet</li>
-    <li>Pokok pegas Baja pada subbab ini</li>
-    <li>Pokok dan Dudukan Udara Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: sumber selisih utama, rumus perkiraan kasar, keputusan terima atau hitung ulang</li>
+    <li>Redaman internal sangat kecil (ζ ≈ 0,005–0,02) sehingga isolasi sangat tinggi pada r &gt; 3.</li>
+    <li>Frekuensi alami tipikal 1,5 Hz sampai 5 Hz (defleksi 10–100 mm).</li>
+    <li>Wajib dipasangkan pad karet tipis di alas untuk memutus rambat suara frekuensi tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — pemilihan Isolator Karet; pegas Baja; dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>k_s = G d⁴ / (8 D³ n_a) kekakuan pegas heliks; r_st rasio kekakuan lateral terhadap vertikal (k_h / k_v ≥ 1,0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Periksa kestabilan lateral: pegas tinggi kurus rentan tertekuk miring tanpa housing atau rasio D/h memadai.</li>
+    <li>Tambahkan snubber/pembatas gerak untuk menahan lonjakan saat start-up.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Isolator Karet dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Isolator Karet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kipas sentrifugal 720 RPM (12 Hz) diisolasi pegas baja berdefleksi 25 mm (f_n = 3,15 Hz, r = 3,81). Dengan ζ = 0,01, diperoleh TR = 0,074 (isolasi 92,6%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Gelombang lonjakan internal (coil surge) pada pegas baja dapat meneruskan frekuensi tinggi di atas 200–500 Hz jika tanpa pad elastomer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Diterapkan pada desain isolasi lantai atas Bab 21.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>C. Isolator Bantalan Kabel Baja (Wire Rope Isolator)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Pada akhir subbab, pembaca sanggup membedakan pemilihan Isolator Karet dari pegas Baja dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas.</p>
+  <p>Menjelaskan perilaku gesekan kering (Coulomb) pada isolator kabel baja untuk beban kejut berat dan lingkungan ekstrem.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemilihan Isolator Karet</li>
-    <li>Pokok pegas Baja pada subbab ini</li>
-    <li>Pokok dan Dudukan Udara Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: daftar periksa satu halaman, jejak kesalahan pada angka lain, baris tabel bergeser</li>
+    <li>Tahan suhu ekstrem (-180°C hingga +300°C), korosi, oli, dan radiasi.</li>
+    <li>Redaman tinggi berasal dari gesekan antar helai kawat baja (ζ efektif 0,10–0,20).</li>
+    <li>Cocok untuk alat militer, mesin kelautan, dan peredaman kejut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — pemilihan Isolator Karet; pegas Baja; dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ζ_eq rasio redaman ekuivalen gesekan antar helai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pilih kapasitas beban sesuai kurva defleksi nonlinier katalog pabrikan untuk arah kompresi, geser, dan roll.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas yang memuat pemilihan Isolator Karet: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Isolator Karet diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pompa dek kapal yang terpapar air laut dan getaran kejut gelombang memakai wire rope isolator stainless steel karena karet biasa retak dan pegas baja polos berkarat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kekakuan wire rope bersifat nonlinier sehingga kurva TR bergantung pada amplitudo eksitasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Alternatif khusus pada kasus gaya guncang besar di Bab 18.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 32.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>D. Dudukan Udara (Pneumatic / Air Spring Isolator)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Isolator Karet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan mekanisme pegas udara bertekanan dengan frekuensi alami sangat rendah (0,8–2,5 Hz) dan fitur perataan otomatis (self-leveling).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk pemilihan Isolator Karet</li>
-    <li>Pokok pegas Baja pada subbab ini</li>
-    <li>Pokok dan Dudukan Udara Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: perbandingan antar-kandidat, rekaman alasan teknis, margin keamanan terpilih</li>
+    <li>Frekuensi alami f_n udara nyaris konstan walaupun beban massa di atas meja berubah (k ∝ tekanan × luas ∝ m).</li>
+    <li>Sangat efektif untuk mesin metrologi presisi, mikroskop elektron, dan mesin fotolitografi.</li>
+    <li>Dilengkapi katup perata otomatis menjaga ketinggian meja tetap datar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (pemilihan Isolator Karet; pegas Baja; dan Dudukan Udara Sekilas: Keputusan Desain Akhir) diurai lebih dulu, sebab kekeliruan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P tekanan udara absolut (Pa); V volume ruang udara (m³); γ = 1,4 indeks politropik adiabatik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>f_n = (1/(2π)) √(γ A_e² P / (m V)) = (1/(2π)) √(γ g / h_eff).</li>
+    <li>Menambah tangki reservoir eksternal memperbesar V dan menurunkan f_n lebih jauh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas yang memuat pemilihan Isolator Karet: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Isolator Karet diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Meja optik berpegas udara dengan tinggi ekuivalen h_eff = 0,25 m memiliki f_n = (1/(2π))√(1,4×9,81/0,25) = 1,18 Hz, langsung mengisolasi gangguan lantai mulai frekuensi 1,67 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Membutuhkan suplai udara tekan kering bersih dan pemeliharaan katup leveling.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Komponen utama isolasi dua tahap meja presisi Bab 11.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 5.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>E. Matriks Pemilihan Awal Berdasarkan Putaran Mesin (RPM)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Isolator Karet tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun aturan praktis pemilihan jenis isolator cepat berdasarkan kecepatan putar kerja mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk pemilihan Isolator Karet</li>
-    <li>Pokok pegas Baja pada subbab ini</li>
-    <li>Pokok dan Dudukan Udara Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: modul atau diametral pitch, lebar muka (mm), modul atau diametral pitch</li>
+    <li>N &gt; 2.400 RPM (f_d &gt; 40 Hz): pad atau dudukan karet umumnya sudah mencukupi.</li>
+    <li>900–2.400 RPM (15–40 Hz): karet defleksi besar atau pegas baja.</li>
+    <li>N &lt; 900 RPM (&lt; 15 Hz): pegas baja berdefleksi tinggi (25–100 mm) atau pegas udara.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Isolator Karet; pegas Baja; dan Dudukan Udara Sekilas: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_d = N / 60 frekuensi fundamental eksitasi (Hz); target f_n ≤ f_d / 3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan frekuensi eksitasi terendah (1× RPM atau harmonik dominan).</li>
+    <li>Bagi dengan rasio r target (minimal 2,5–3,5) untuk memperoleh f_n maksimum.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas diambil kasus yang memuat pemilihan Isolator Karet, lalu pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Isolator Karet dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor kompresor 1.200 RPM (20 Hz) memerlukan f_n ≤ 20/3 = 6,67 Hz. Target ini paling ekonomis dipenuhi oleh pegas baja berdefleksi 15 mm (f_n = 4,07 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan pipa penghubung turut diberi sambungan fleksibel (Bab 19) agar tidak menjembatani isolator.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diterapkan langsung pada latihan Bab 15.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications (Sound and Vibration Control), Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>F. Kesalahan Umum Membeli Isolator Hanya Berdasarkan Kapasitas Berat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas. Pada akhir subbab, pembaca sanggup membedakan pemilihan Isolator Karet dari pegas Baja dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas.</p>
+  <p>Mencegah kekeliruan memilih isolator dengan rating beban terlalu besar sehingga pegas menjadi terlalu kaku dan kehilangan efek isolasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemilihan Isolator Karet</li>
-    <li>Pokok pegas Baja pada subbab ini</li>
-    <li>Pokok dan Dudukan Udara Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, sifat material pada suhu kerja, asumsi beban statis ekivalen</li>
+    <li>Pegas berkapasitas 500 kg yang hanya dibebani 100 kg hanya melendut 20% dari spesifikasi.</li>
+    <li>Defleksi mengecil → frekuensi alami f_n melonjak √5 = 2,24× lebih tinggi.</li>
+    <li>Dapat menarik titik kerja masuk tepat ke zona resonansi r ≈ 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (pemilihan Isolator Karet; pegas Baja; dan Dudukan Udara Sekilas: Persamaan Kerja) diurai lebih dulu, sebab kekeliruan pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m_aktual beban aktual (kg); m_rated kapasitas katalog (kg).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pilih beban kerja aktual di rentang 60% sampai 90% dari kapasitas maksimum isolator.</li>
+    <li>Hitung ulang defleksi aktual δ_aktual = δ_rated × (m_aktual / m_rated).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Isolator Karet dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Isolator Karet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Isolator katalog berdefleksi 25 mm pada 200 kg (f_n = 3,15 Hz) bila hanya dibebani 50 kg cuma melendut 6,25 mm sehingga f_n melonjak ke 6,30 Hz dan isolasi mesin 600 RPM (10 Hz) runtuh ke zona amplifikasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu timbang distribusi berat per kaki mesin, jangan sekadar membagi berat total dengan 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas untuk dipakai pada bab berikutnya, "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Isolator Karet, Pegas Baja, dan Dudukan Udara Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Menyiapkan pembahasan defleksi statik eksak pada Bab 3.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
@@ -520,316 +416,254 @@
 <details>
 <summary><h2>Bab 3: Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan; Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan; Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan; Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Hubungan langsung antara defleksi statik δ_st (mm) dan frekuensi alami f_n (Hz) menjadikan penggaris ukur di lapangan sebagai alat verifikasi isolasi paling cepat dan jujur.</p>
 
   <details>
-  <summary><h3>A. Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>A. Penurunan Rumus f_n = 15,76 / √δ_mm</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Pada akhir subbab, pembaca sanggup membedakan defleksi Statik Isolator dari hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan.</p>
+  <p>Menurunkan rumus standar konversi defleksi statik gravitasi menjadi frekuensi alami dudukan pegas linier.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk defleksi Statik Isolator</li>
-    <li>Pokok hubungannya dengan Frekuensi Alami Dudukan pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, biaya dan ketersediaan, syarat pembatal keputusan</li>
+    <li>Kesetimbangan statik: k · δ_st = m · g.</li>
+    <li>Substitusi k / m = g / δ_st ke ω_n = √(k/m).</li>
+    <li>Konversi ω_n ke Hz dengan satuan δ_mm dalam milimeter.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (defleksi Statik Isolator; hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>δ_st defleksi statik (m); δ_mm = 1000 δ_st (mm); g = 9,81 m/s².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>f_n = (1/(2π)) √(9,81 / (δ_mm × 10⁻³)) = 15,76 / √δ_mm (Hz).</li>
+    <li>Kebalikannya: δ_mm = (15,76 / f_n)² ≈ 248,4 / f_n² (mm).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan diambil kasus yang memuat defleksi Statik Isolator, lalu defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data defleksi Statik Isolator dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Isolator pegas baja dengan defleksi terukur δ_mm = 25 mm memiliki f_n = 15,76 / √25 = 3,15 Hz. Untuk mencapai f_n = 2,0 Hz dibutuhkan defleksi statik δ_mm = 248,4 / 4 = 62,1 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Eksak untuk pegas linier tanpa gesekan atau efek pengerasan dinamis elastomer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Ke depan, hasilnya diteruskan ke "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan terus-menerus pada latihan pemilihan isolator Bab 15.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 2.2 &amp; 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>B. Koreksi Kekakuan Dinamis pada Defleksi Isolator Karet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Pada akhir subbab, pembaca sanggup membedakan defleksi Statik Isolator dari hubungannya dengan Frekuensi Alami Dudukan: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan.</p>
+  <p>Menyesuaikan rumus f_n = 15,76 / √δ_mm dengan faktor kekakuan dinamis (k_dyn / k_stat) untuk bantalan elastomer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk defleksi Statik Isolator</li>
-    <li>Pokok hubungannya dengan Frekuensi Alami Dudukan pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), jari-jari fillet (mm), putaran poros (rpm)</li>
+    <li>Karet lebih kaku saat bergetar cepat dibanding saat dibebani berat statik.</li>
+    <li>Faktor pengali √(k_dyn / k_stat) berkisar 1,10 sampai 1,35.</li>
+    <li>Pengabaian faktor ini menaksir isolasi terlalu optimis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — defleksi Statik Isolator; hubungannya dengan Frekuensi Alami Dudukan: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_d = k_dyn / k_stat rasio kekakuan dinamis terhadap statik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>f_n,dyn = (15,76 / √δ_mm) × √R_d.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan diambil kasus yang memuat defleksi Statik Isolator, lalu defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data defleksi Statik Isolator dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bantalan karet defleksi statik δ_mm = 9 mm memberi f_n,stat = 5,25 Hz. Jika R_d = 1,44, maka f_n,dyn = 6,30 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Ambil nilai R_d dari lembar data resmi pabrikan elastomer pada suhu kerja aktual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menindaklanjuti sifat bahan elastomer dari Bab 2A.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 32.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>C. Tabel Hubungan Defleksi Statik terhadap Efisiensi Isolasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok defleksi Statik Isolator tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan defleksi minimum yang diperlukan untuk target efisiensi 80%, 90%, dan 95% pada berbagai kecepatan putar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk defleksi Statik Isolator</li>
-    <li>Pokok hubungannya dengan Frekuensi Alami Dudukan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: batas tegangan izin, asumsi beban statis ekivalen, asumsi beban statis ekivalen</li>
+    <li>Makin rendah RPM mesin, makin besar defleksi statik yang dituntut secara kuadratik (δ ∝ 1/f_n²).</li>
+    <li>Pada 600 RPM (10 Hz), isolasi 90% butuh defleksi ~27 mm.</li>
+    <li>Pada 3.000 RPM (50 Hz), isolasi 90% cukup ~1,1 mm.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — defleksi Statik Isolator; hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>δ_min defleksi minimum (mm) pada rasio r target.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung r dari TR tanpa redaman: r = √(1/TR + 1).</li>
+    <li>Hitung f_n = f_d / r, lalu δ_mm = 248,4 / f_n².</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus defleksi Statik Isolator dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data defleksi Statik Isolator yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk mesin 1.200 RPM (20 Hz) dengan target isolasi 90% (TR = 0,10 → r = 3,32): f_n = 6,03 Hz dan δ_mm = 6,83 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk instalasi di lantai atas gedung bertingkat yang lentur, ASHRAE menyarankan defleksi 2× nilai dasar lantai beton tanah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Berhubungan langsung dengan aturan fondasi gedung pada Bab 4 dan Bab 21.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Tabel Pemilihan Defleksi Statik Isolator, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>D. Ketidakseimbangan Distribusi Beban (Eksentrisitas Pusat Massa)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai defleksi Statik Isolator — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa isolator harus dipilih terpisah tiap titik tumpu bila pusat gravitasi mesin tidak berada tepat di tengah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk defleksi Statik Isolator</li>
-    <li>Pokok hubungannya dengan Frekuensi Alami Dudukan pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pencatatan hasil antara, pencatatan hasil antara</li>
+    <li>Mesin dengan motor berat di satu sisi menekan pegas sisi tersebut lebih dalam.</li>
+    <li>Jika keempat isolator identik, rangka mesin miring dan kopel mode roll/vertical meningkat.</li>
+    <li>Menghitung reaksi titik tumpu R₁ sampai R₄ dari posisi pusat massa (x_cg, y_cg).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — defleksi Statik Isolator; hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_i gaya reaksi statik isolator ke-i (N); (x_cg, y_cg) koordinat pusat massa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan kesetimbangan statik ΣF_z = 0 dan ΣM = 0 untuk menentukan beban tiap sudut.</li>
+    <li>Pilih kekakuan k_i proporsional terhadap R_i agar semua isolator memiliki defleksi δ_st yang seragam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan diambil kasus yang memuat defleksi Statik Isolator, lalu defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data defleksi Statik Isolator dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Unit pompa 400 kg dengan pusat massa berjarak 30% dari sisi motor dan 70% dari sisi pompa membebani tiap kaki sisi motor 140 kg dan sisi pompa 60 kg (rasio 2,33×).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Defleksi tidak rata yang melebihi 3 mm pada unit terkopel langsung dapat merusak penyelarasan poros (misalignment).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara defleksi Statik Isolator dan hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Diterapkan pada perancangan blok inersia Bab 20.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 5.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>E. Enam Mode Benda Tegar Mesin di Atas Isolator</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Pada akhir subbab, pembaca sanggup membedakan defleksi Statik Isolator dari hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan.</p>
+  <p>Mengenali keberadaan 6 frekuensi alami terkopel (translasi X, Y, Z serta rotasi roll, pitch, yaw) pada dudukan empat titik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk defleksi Statik Isolator</li>
-    <li>Pokok hubungannya dengan Frekuensi Alami Dudukan pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: catatan kaki tabel, nomor tabel dan edisi standar, pembulatan ke arah aman</li>
+    <li>Model 1-DOF vertikal hanya memprediksi satu dari enam mode.</li>
+    <li>Mode rocking (pitch/roll) sering kali muncul lebih tinggi dari mode vertikal bila tinggi pusat massa h_cg besar.</li>
+    <li>Tujuannya menjaga semua enam mode berada di bawah f_d / √2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (defleksi Statik Isolator; hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>f_z mode vertikal; f_x, f_y mode lateral; f_θ mode goyangan (rocking).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Perlebar jarak antar kaki isolator (rasio lebar terhadap tinggi pusat massa &gt; 1,5) untuk menurunkan kopling rocking.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan diambil kasus yang memuat defleksi Statik Isolator, lalu defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data defleksi Statik Isolator dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kompresor tinggi di atas 4 pegas lunak dengan jarak kaki sempit sering mengalami goyangan horizontal hebat walaupun uji perhitungan 1-DOF vertikal menunjukkan f_z aman di 4 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk analisis 6-DOF lengkap mesin besar gunakan perangkat lunak rotordinamika atau model matriks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kaitan langsung dengan prinsip blok inersia penurun pusat massa pada Bab 20.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>F. Pemeriksaan Lapangan Defleksi Nyata dengan Penggaris</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai defleksi Statik Isolator — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memvalidasi bahwa isolator yang terpasang benar-benar bekerja sesuai desain hanya dengan mengukur tinggi bebas vs tinggi terbebani.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk defleksi Statik Isolator</li>
-    <li>Pokok hubungannya dengan Frekuensi Alami Dudukan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: batas suhu operasi, faktor keamanan beban tak pasti, tegangan kerja terbesar</li>
+    <li>Ukur tinggi pegas sebelum beban diturunkan (h₀) dan setelah beroperasi (h₁).</li>
+    <li>Selisih δ_ukur = h₀ - h₁ langsung menunjukkan f_n aktual.</li>
+    <li>Periksa bahwa pegas tidak bottom out (kumparan saling bersentuhan).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — defleksi Statik Isolator; hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>h₀ tinggi bebas pegas (mm); h₁ tinggi terbebani (mm); δ_ukur = h₀ - h₁.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan δ_ukur dengan δ_desain; toleransi wajar ±15%.</li>
+    <li>Pastikan ruang sisa gerak pegas menuju posisi padat (solid height) minimal 50% dari δ_ukur.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan diambil kasus yang memuat defleksi Statik Isolator, lalu defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data defleksi Statik Isolator dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika gambar desain mensyaratkan δ = 25 mm namun di lapangan terukur 8 mm, maka isolator salah tipe atau baut pengunci pengiriman (shipping bolts) belum dilepas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan lupa melepas semua braket atau baut pengunci pengiriman sebelum mesin dinyalakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Daftar periksa komisioning sebelum pengukuran ISO 20816 Bab 9.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>G. Kesalahan Menganggap Isolator Berdefleksi Besar Aman Tanpa Stopper</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Pada akhir subbab, pembaca sanggup membedakan defleksi Statik Isolator dari hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan.</p>
+  <p>Menilai risiko gerak berlebih saat gempa kecil, start-up torsi tinggi, atau dorongan pipa pada sistem pegas sangat lunak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk defleksi Statik Isolator</li>
-    <li>Pokok hubungannya dengan Frekuensi Alami Dudukan pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: pola kegagalan tipikal, umur pakai tersisa, pitting atau skor</li>
+    <li>Pegas 2 Hz (δ = 62 mm) mudah bergoyang bila terdorong tangan.</li>
+    <li>Tambahkan penahan batas lateral dan vertikal (limit stops) berjarak aman.</li>
+    <li>Jangan biarkan limit stop bersentuhan saat operasi tunak karena memicu short-circuit getaran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — defleksi Statik Isolator; hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Celah bebas (clearance) stopper umumnya 3–6 mm di atas/bawah posisi kerja.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Periksa secara visual dan rasakan bahwa baut stopper tidak memikul beban saat mesin berjalan normal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus defleksi Statik Isolator dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data defleksi Statik Isolator yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah baut penahan yang menyentuh rangka mesin menciptakan jembatan kaku paralel yang langsung membatalkan efisiensi isolasi 90% menjadi hampir 0%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa ulang celah stopper setelah pengisian air pipa atau penambahan oli.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan untuk dipakai pada bab berikutnya, "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil defleksi Statik Isolator dan Hubungannya dengan Frekuensi Alami Dudukan: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Terhubung langsung ke pencegahan short-circuit pipa pada Bab 4 dan Bab 19.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
@@ -838,228 +672,180 @@
 <details>
 <summary><h2>Bab 4: Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung; Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung; Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung; Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Isolator sempurna di bawah mesin menjadi sia-sia jika pipa baja kaku, saluran listrik logam, atau baut jangkar langsung menancap ke dinding gedung dan menciptakan jalur pintas (flanking path) getaran.</p>
 
   <details>
-  <summary><h3>A. Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>A. Konsep Jalur Rambat Paralel (Vibration Short-Circuit)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Pada akhir subbab, pembaca sanggup membedakan dasar Anti-Getar untuk Mesin dari perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung.</p>
+  <p>Menjelaskan bagaimana satu koneksi kaku paralel menghilangkan manfaat isolator lunak di bawah rangka mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk dasar Anti-Getar untuk Mesin</li>
-    <li>Pokok perpipaan yang Terhubung ke Struktur Gedung pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: ukuran akhir siap gambar, pengulangan hitung bila margin tipis, data beban dan putaran</li>
+    <li>Dua elemen kekakuan paralel menjumlah langsung: k_total = k_isolator + k_pipa.</li>
+    <li>Pipa baja DN100 dapat memiliki kekakuan aksial ribuan kali lebih besar dari pegas karet.</li>
+    <li>Satu titik jembatan kaku cukup untuk menaikkan f_n melampaui batas √2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — dasar Anti-Getar untuk Mesin; perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>k_iso kekakuan isolator (N/m); k_pipe kekakuan pipa penghubung (N/m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Syarat agar pipa tidak merusak isolasi: k_pipe ≤ 0,05 k_iso.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung diambil kasus yang memuat dasar Anti-Getar untuk Mesin, lalu dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dasar Anti-Getar untuk Mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pompa di atas pegas 200 kN/m yang disambung langsung ke pipa baja kaku berkekakuan 20 MN/m berubah menjadi sistem 20,2 MN/m, sehingga frekuensi alami melonjak 10× lipat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa pula konduit listrik baja (rigid conduit) dan baut penahan pengiriman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Ke depan, hasilnya diteruskan ke "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara dasar Anti-Getar untuk Mesin dan perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsekuensi desain pipa fleksibel diuraikan tuntas pada Bab 19.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>B. Isolasi Gantung (Spring Hanger) untuk Pipa Dekat Mesin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dasar Anti-Getar untuk Mesin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan gantungan pegas pada tiga sampai empat penyangga pipa pertama yang keluar dari mesin terisolasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk dasar Anti-Getar untuk Mesin</li>
-    <li>Pokok perpipaan yang Terhubung ke Struktur Gedung pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: interpolasi antarbaris, baris beban terdekat, satuan kepala kolom</li>
+    <li>Tiga gantungan pertama menahan berat pipa sekaligus memberi kelenturan dinamis.</li>
+    <li>Defleksi hanger minimal sama dengan defleksi isolator mesin (biasanya 12–25 mm).</li>
+    <li>Hanger dekat dinding/lantai atas mencegah bunyi dengung menjalar ke ruang kantor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — dasar Anti-Getar untuk Mesin; perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>δ_hanger defleksi pegas gantungan pipa (mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pasang isolator hanger dengan rating defleksi ≥ δ_mesin pada minimal 3 titik pertama atau hingga jarak 15–20 diameter pipa dari mesin.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung diambil kasus yang memuat dasar Anti-Getar untuk Mesin, lalu dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dasar Anti-Getar untuk Mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pipa discharge chiller di atas pegas 25 mm wajib memakai hanger pegas 25 mm pada tiga penyangga awal sebelum beralih ke penyangga karet biasa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan batang gantungan (threaded rod) tidak menyentuh sisi lubang pelat baja (menghindari kontak logam).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sinergi bersama konektor fleksibel Bab 19.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>C. Saluran Listrik Fleksibel (Flexible Conduit Loop)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dasar Anti-Getar untuk Mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencegah transmisi getaran frekuensi tinggi melalui kabel daya berpelindung baja kaku (rigid EMT).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk dasar Anti-Getar untuk Mesin</li>
-    <li>Pokok perpipaan yang Terhubung ke Struktur Gedung pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, syarat diterima atau ditolak, tegangan kerja terbesar</li>
+    <li>Gunakan selang logam fleksibel sepanjang minimal 0,6–1,0 m berbentuk lengkung U atau S.</li>
+    <li>Posisi lengkungan mengabsorpsi gerak relatif tiga sumbu selama start-up dan berhenti.</li>
+    <li>Jangan menarik kabel kencang tegang antar motor dan dinding panel.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — dasar Anti-Getar untuk Mesin; perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Loop radius lengkung fleksibel minimum 6× diameter konduit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pasang flexible liquid-tight conduit di antara kotak terminal motor dan panel sakelar dinding.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dasar Anti-Getar untuk Mesin dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dasar Anti-Getar untuk Mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Getaran dengung 100 Hz (2× frekuensi listrik) dari motor listrik 3-fasa sering merambat ke ruang kontrol melalui pipa kabel kaku yang menempel langsung pada dinding partisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jaga agar selang fleksibel tidak tertekuk tajam (kink) saat perawatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
+  <p>Jalur flanking non-pipa yang kerap terlewat dalam audit lapangan.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>D. Isolasi Tumpuan Mesin Terkopel Satu Rangka (Common Base)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dasar Anti-Getar untuk Mesin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan kewajiban memasang motor dan pompa di atas satu pelat dasar kaku (common skid) sebelum diletakkan di atas isolator.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk dasar Anti-Getar untuk Mesin</li>
-    <li>Pokok perpipaan yang Terhubung ke Struktur Gedung pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, retak permukaan, bunyi tidak normal</li>
+    <li>Memasang motor dan pompa terpisah di atas isolator masing-masing membuat keduanya bergerak sendiri-sendiri.</li>
+    <li>Gerak relatif merusak penyelarasan poros (misalignment) dan kopling.</li>
+    <li>Pelat dasar baja kaku atau blok beton menjaga keselarasan konstan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (dasar Anti-Getar untuk Mesin; perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Common baseplate/inertia base rangka kaku bersama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Satukan driver (motor) dan driven machine (pompa/kipas) di atas satu skid kaku, lalu letakkan isolator di bawah skid tersebut.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dasar Anti-Getar untuk Mesin dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dasar Anti-Getar untuk Mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Unit kipas-motor terpisah di atas karet masing-masing cepat mengalami keausan sabuk (V-belt) dan misalignment akibat tarikan sabuk menarik kedua unit saling mendekat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Rangka skid harus cukup kaku agar frekuensi lentur pertamanya jauh di atas RPM kerja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Landasan bagi penggunaan blok beton inersia pada Bab 20.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>E. Daftar Periksa Jalur Rambat Sebelum Pengukuran Baseline</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dasar Anti-Getar untuk Mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun inspeksi visual lima menit guna memastikan tidak ada jembatan getaran sebelum menyimpulkan kinerja isolator gagal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk dasar Anti-Getar untuk Mesin</li>
-    <li>Pokok perpipaan yang Terhubung ke Struktur Gedung pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kelas toleransi komponen, alternatif merek setara, alasan kandidat gugur</li>
+    <li>Cek celah bebas di sekeliling rangka mesin dan blok beton.</li>
+    <li>Cek baut pengunci pengiriman sudah terlepas.</li>
+    <li>Cek sambungan pipa fleksibel tidak kaku atau terisi cat/semen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — dasar Anti-Getar untuk Mesin; perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Visual clearance check 360° sekeliling mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Selipkan kartu tipis atau cek dengan senter di setiap sudut pelat dasar dan dudukan pipa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung diambil kasus yang memuat dasar Anti-Getar untuk Mesin, lalu dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dasar Anti-Getar untuk Mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kebocoran coran semen lantai yang menyentuh sisi samping inertia base seluas telapak tangan sudah cukup menyalurkan getaran langsung ke struktur gedung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Inspeksi dilakukan dalam kondisi mesin mati maupun berjalan tunak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung untuk dipakai pada bab berikutnya, "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dasar Anti-Getar untuk Mesin dan Perpipaan yang Terhubung ke Struktur Gedung dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi syarat awal sebelum melakukan pengukuran lantai atas di Bab 21.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
@@ -1068,275 +854,218 @@
 <details>
 <summary><h2>Bab 5: Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan; Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan; Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan; Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kualitas evaluasi ISO 20816 dan spektrum FFT tidak pernah melampaui mutu rantai pengukuran sensor. Bab ini membahas prinsip kerja akselerometer piezoelektrik, pengondisian sinyal IEPE vs muatan, dan integrasi menjadi kecepatan.</p>
 
   <details>
-  <summary><h3>A. Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>A. Prinsip Kerja Piezoelektrik dan Sensitivitas Muatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil akselerometer Piezoelektrik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan pembangkitan muatan listrik q oleh kristal kuarsa/keramik saat menerima gaya inersia F = m_s · a.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk akselerometer Piezoelektrik</li>
-    <li>Pokok amplifier Muatan dalam Rantai Ukur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: keausan berlebih, deformasi permanen, umur pakai tersisa</li>
+    <li>Gaya inersia massa seismik menekan kristal menghasilkan muatan proporsional percepatan.</li>
+    <li>Desain shear mode lebih kebal terhadap perubahan suhu dan regangan alas dibanding compression mode.</li>
+    <li>Frekuensi resonansi internal sensor (f_res) membatasi batas atas frekuensi ukur (≈ f_res / 5).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (akselerometer Piezoelektrik; amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>S_q sensitivitas muatan (pC/g atau pC/(m/s²)); S_v sensitivitas tegangan (mV/g); f_res resonansi sensor (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>q = S_q · a.</li>
+    <li>Rentang frekuensi rata (±5%): f_max ≈ 0,20 f_res (untuk ±3 dB ≈ 0,30 f_res).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan diambil kasus yang memuat akselerometer Piezoelektrik, lalu akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akselerometer Piezoelektrik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Akselerometer dengan resonansi terpasang f_res = 25 kHz akurat (±5%) hingga sekitar 5.000 Hz, dan (±3 dB) hingga 7.500 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kristal piezoelektrik tidak mampu mengukur percepatan statik murni (DC / 0 Hz).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Ke depan, hasilnya diteruskan ke "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar bagi pemilihan tipe pemasangan sensor pada Bab 6.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.1, hal. 575-579.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>B. Amplifier Muatan (Charge Amplifier) vs Sensor IEPE / ICP</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok akselerometer Piezoelektrik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan kelebihan dan kelemahan rantai charge mode (impedansi tinggi) terhadap IEPE bawaan (sumber arus konstan).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk akselerometer Piezoelektrik</li>
-    <li>Pokok amplifier Muatan dalam Rantai Ukur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kode seri katalog, perkakas pemasangan, kelas toleransi komponen</li>
+    <li>Charge mode: tanpa elektronik di dalam sensor, tahan suhu tinggi (&gt;250°C), sensitif kapasitansi dan kabel triboelektrik.</li>
+    <li>IEPE/ICP: elektronik terpadu, keluaran impedansi rendah, tahan kabel panjang, suhu terbatas (~125°C).</li>
+    <li>Keduanya umum dalam pengujian getaran industri modern.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — akselerometer Piezoelektrik; amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>IEPE Integrated Electronics Piezo-Electric (eksitasi arus konstan 2–4 mA, 18–24 V DC).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Untuk charge amplifier: V_out = -q / C_f (bebas dari panjang kabel, namun peka kebocoran isolasi konektor).</li>
+    <li>Untuk IEPE: V_out = S_v · a.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus akselerometer Piezoelektrik dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data akselerometer Piezoelektrik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk pengukuran standar rumah bantalan pompa pada 60°C dengan kabel 10 m, sensor IEPE 100 mV/g jauh lebih praktis dan kebal noise daripada sensor charge-mode.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan konektor sensor charge-mode selalu bersih, kering, dan bebas minyak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Memengaruhi pemilihan kabel sensor agar bebas ayunan pada Bab 12.</p>
+  <p><strong>Sumber:</strong> Serridge, M., &amp; Licht, T. R. (1987), Piezoelectric Accelerometers and Vibration Preamplifiers (Brüel &amp; Kjær).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>C. Pemilihan Sensitivitas Sensor (10, 100, atau 500 mV/g)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai akselerometer Piezoelektrik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan sensitivitas akselerometer sesuai tingkat getaran mesin agar sinyal tidak terpotong (clipping) maupun tenggelam derau.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk akselerometer Piezoelektrik</li>
-    <li>Pokok amplifier Muatan dalam Rantai Ukur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, rumus perkiraan kasar, pembanding dua kriteria</li>
+    <li>100 mV/g adalah standar serbaguna mesin industri (rentang ±50 g atau ±80 g).</li>
+    <li>10 mV/g untuk tumbukan keras/gearbox berisik (&gt; 50 g).</li>
+    <li>500 mV/g untuk getaran sangat lemah (bangunan lantai atas, mesin presisi &lt; 1 g).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — akselerometer Piezoelektrik; amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Full-scale range (±g); noise floor sensor (μg/√Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa tegangan puncak V_peak = S_v × a_peak harus di bawah batas tegangan linier ADC (biasanya ±5 V).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan diambil kasus yang memuat akselerometer Piezoelektrik, lalu akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akselerometer Piezoelektrik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Akselerometer 100 mV/g (0,1 V/g) pada mesin bergetar 2,0 g puncak menghasilkan tegangan 0,2 V, aman jauh di bawah batas clipping 5,0 V sekaligus jauh di atas noise floor 0,5 mV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sensor 500 mV/g memiliki massa lebih besar dan resonansi internal lebih rendah sehingga batas frekuensi atasnya menyempit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara akselerometer Piezoelektrik dan amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Relevan untuk pengukuran getaran lantai gedung sangat kecil pada Bab 21.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021 &amp; Panduan Aplikasi Sensor IEPE (PCB Piezotronics).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>D. Integrasi Sinyal Percepatan ke Kecepatan (mm/s RMS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil akselerometer Piezoelektrik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan konversi sinyal domain waktu atau spektrum percepatan menjadi kecepatan untuk evaluasi ISO 20816.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk akselerometer Piezoelektrik</li>
-    <li>Pokok amplifier Muatan dalam Rantai Ukur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, koreksi setempat yang sah, pemeriksaan sebelum rakit</li>
+    <li>Pada domain frekuensi: V(f) = A(f) / (2πf).</li>
+    <li>Pembagian oleh frekuensi f memperbesar derau frekuensi sangat rendah (efek ski-slope).</li>
+    <li>Wajib memasang high-pass filter (HPF) pada 2 Hz atau 10 Hz sebelum integrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — akselerometer Piezoelektrik; amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>a percepatan (m/s²); v kecepatan (mm/s); f frekuensi (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Untuk sinyal harmonik murni: v_rms (mm/s) = 1.000 × a_rms (m/s²) / (2πf).</li>
+    <li>Dengan 1 g = 9,80665 m/s²: v_rms (mm/s) = 1.560,8 × a_rms (g) / f.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan diambil kasus yang memuat akselerometer Piezoelektrik, lalu akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akselerometer Piezoelektrik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Getaran harmonik 0,10 g RMS pada frekuensi 25 Hz (1.500 RPM) menghasilkan kecepatan v_rms = 1.560,8 × 0,10 / 25 = 6,24 mm/s RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Integrasi ganda ke perpindahan memperparah noise frekuensi rendah sebagai 1/f².</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara akselerometer Piezoelektrik dan amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan keluaran akselerometer langsung ke tabel zona ISO 20816 Bab 9.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 10.7.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>E. Kalibrasi Lapangan dan Verifikasi Polaritas/Gain</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok akselerometer Piezoelektrik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memastikan keakuratan rantai ukur sebelum turun ke lapangan menggunakan calibrator genggam standar (1 g RMS @ 159,2 Hz).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk akselerometer Piezoelektrik</li>
-    <li>Pokok amplifier Muatan dalam Rantai Ukur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, alasan kandidat gugur, rekaman alasan teknis</li>
+    <li>Frekuensi 159,2 Hz dipilih karena ω = 2πf = 1.000 rad/s sehingga memudahkan konversi manual.</li>
+    <li>Bandingkan pembacaan alat terhadap 1,00 g RMS (9,81 m/s² RMS).</li>
+    <li>Toleransi terima lapangan umumnya ±5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — akselerometer Piezoelektrik; amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f_cal = 159,155 Hz (ω = 1.000 rad/s); v_cal = 9,81 mm/s RMS pada 1 g RMS.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Catat nomor seri sensor, tanggal kalibrasi tahunan ISO 17025, dan nilai sensitivitas aktual.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus akselerometer Piezoelektrik dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data akselerometer Piezoelektrik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika sensor 100 mV/g yang diuji pada calibrator 1 g RMS @ 159,2 Hz hanya membaca 0,82 g, periksa pengaturan gain input atau indikasi sensor rusak akibat jatuh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menjatuhkan akselerometer ke lantai beton karena kejut ribuan g dapat menggeser sensitivitas kristal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Bagian wajib jaminan mutu dokumentasi hasil ukur di Bab 10.</p>
+  <p><strong>Sumber:</strong> ISO 16063-21 (Methods for the calibration of vibration and shock transducers).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>F. Batas Bawah Frekuensi (Low-Frequency Cut-Off)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok akselerometer Piezoelektrik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami penurunan penguatan (roll-off) rantai ukur di sekitar 0,5–2 Hz akibat konstanta waktu discharge RC.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk akselerometer Piezoelektrik</li>
-    <li>Pokok amplifier Muatan dalam Rantai Ukur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: jari-jari fillet (mm), putaran poros (rpm), tegangan izin (MPa)</li>
+    <li>Titik -3 dB bawah (f_L) ditentukan oleh 1 / (2π R C).</li>
+    <li>Untuk mesin &lt; 600 RPM (&lt; 10 Hz), pastikan f_L sensor dan ADC minimal ≤ 0,5 Hz.</li>
+    <li>Hindari memotong sinyal kecepatan rendah saat mengukur ISO 20816 pita 2–1.000 Hz.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — akselerometer Piezoelektrik; amplifier Muatan dalam Rantai Ukur Lapangan: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_L frekuensi potong bawah (-3 dB); τ = RC konstanta waktu peluruhan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pilih f_L ≤ f_min / 3 agar galat amplitudo di f_min kurang dari 5%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan yang memuat akselerometer Piezoelektrik: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada akselerometer Piezoelektrik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk mengevaluasi kipas 300 RPM (5 Hz) pada pita 2–1.000 Hz, rantai ukur wajib memiliki f_L ≤ 0,5 Hz agar harmonik 1× RPM tidak terpotong.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan AC coupling standar audio (f_L = 20 Hz) menghilangkan seluruh sinyal unbalance mesin 900 RPM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal akselerometer Piezoelektrik dan Amplifier Muatan dalam Rantai Ukur Lapangan untuk dipakai pada bab berikutnya, "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kunci akurasi evaluasi mesin lambat di Bab 9 dan lantai gedung di Bab 21.</p>
+  <p><strong>Sumber:</strong> Serridge, M., &amp; Licht, T. R. (1987), Piezoelectric Accelerometers and Vibration Preamplifiers.</p>
 
   </details>
 
@@ -1345,326 +1074,253 @@
 <details>
 <summary><h2>Bab 6: Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi; Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi; Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi; Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Cara menempelkan akselerometer bertindak sebagai filter mekanik lolos-rendah (low-pass filter). Mengacu pada ISO 5348:2021, bab ini membandingkan pita frekuensi andal untuk setiap metode pemasangan.</p>
 
   <details>
-  <summary><h3>A. Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>A. Pemasangan Baut Tanam (Threaded Stud) sebagai Acuan Baku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemasangan Sensor: Magnet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan standar pemasangan permanen dengan kekakuan kontak maksimum dan rentang frekuensi paling lebar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemasangan Sensor: Magnet</li>
-    <li>Pokok stud pada subbab ini</li>
-    <li>Pokok dan Lem serta Pengaruhnya pada Frekuensi Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: pembacaan alat ukur, pembacaan alat ukur, pemeriksaan sebelum rakit</li>
+    <li>Permukaan dibor, ditap, dan diratakan (spot-face).</li>
+    <li>Oleskan lapisan tipis gemuk/oli penghubung (coupling fluid) untuk menutup celah udara mikro.</li>
+    <li>Pita ukur andal hingga batas atas sensor (sering ≥ 10 kHz).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — pemasangan Sensor: Magnet; stud; dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>k_mount kekakuan sambungan; f_mount resonansi terpasang (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan torsi pengencangan sesuai rekomendasi pabrikan (misal M5 ≈ 1,8 N·m, hindari over-torque).</li>
+    <li>Pastikan permukaan rata tegak lurus sumbu lubang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemasangan Sensor: Magnet dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemasangan Sensor: Magnet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Akselerometer stud-mount yang dikalibrasi pada 10 kHz mempertahankan respons datar (±5% hingga ±10%) hingga ~10 kHz ketika dipasang dengan film minyak tipis pada rumah bantalan baja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak praktis untuk survei keliling sementara atau titik yang dilarang dibor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Ke depan, hasilnya diteruskan ke "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Metode rujukan utama dalam ISO 5348:2021.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021 (Mechanical vibration and shock - Mechanical mounting of accelerometers).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>B. Pemasangan Lem Kaku (Cyanoacrylate / Epoxy Stud Pad)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Pada akhir subbab, pembaca sanggup membedakan pemasangan Sensor: Magnet dari stud dan memilih pendekatan yang tepat untuk masing-masing di dalam pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi.</p>
+  <p>Menggunakan lem tipis keras atau bantalan baut tempel (mounting pad) bila pengeboran tidak diizinkan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk pemasangan Sensor: Magnet</li>
-    <li>Pokok stud pada subbab ini</li>
-    <li>Pokok dan Lem serta Pengaruhnya pada Frekuensi Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: margin keamanan terpilih, penentu akhir suku cadang, syarat pembatal keputusan</li>
+    <li>Lem tipis epoxy atau cyanoacrylate memberi respons hingga sekitar 5–8 kHz.</li>
+    <li>Lem lunak, pita busa, atau lapisan lem tebal menurunkan frekuensi resonansi drastis.</li>
+    <li>Pad logam yang dilem permanen menjaga keterulangan titik ukur rute bulanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — pemasangan Sensor: Magnet; stud; dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mounting pad cakram logam kecil berulir yang dilem ke mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bersihkan cat, oli, dan karat hingga logam dasar sebelum mengelem pad.</li>
+    <li>Tekan pad kuat agar ketebalan lapisan lem sekecil mungkin.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemasangan Sensor: Magnet dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemasangan Sensor: Magnet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Penggunaan mounting pad berlem epoxy keras pada pompa stainless steel memungkinkan pembacaan magnetik dan stud yang sangat konsisten hingga 5 kHz tanpa melubangi casing.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Perhatikan batas suhu lem (cyanoacrylate melemah di atas 80°C).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Solusi terbaik untuk penandaan titik ukur permanen pada Bab 16.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021, Subbab adhesive mounting.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>C. Pemasangan Magnet (Two-Pole Rail vs Flat Magnet)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemasangan Sensor: Magnet tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengevaluasi kemudahan survei keliling menggunakan magnet beserta batas frekuensi atas akibat kelenturan muka kontak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk pemasangan Sensor: Magnet</li>
-    <li>Pokok stud pada subbab ini</li>
-    <li>Pokok dan Lem serta Pengaruhnya pada Frekuensi Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: sudut tekan (derajat), sudut tekan (derajat), kekasaran permukaan Ra (µm)</li>
+    <li>Magnet dua-kutub (rail magnet) untuk permukaan lengkung memberi pita andal ~2 kHz pada titik bersih.</li>
+    <li>Magnet datar (flat magnet) pada permukaan rata memberi pita ~1–1,5 kHz.</li>
+    <li>Cukup untuk evaluasi ISO 20816 (10–1.000 Hz) tetapi lemah untuk deteksi dini bantalan (&gt; 3 kHz).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (pemasangan Sensor: Magnet; stud; dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi) diurai lebih dulu, sebab kekeliruan pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Two-pole magnet base; pull force gaya tarik magnet (N).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Turunkan magnet secara menyamping/bergulir agar tidak menghentak kristal sensor.</li>
+    <li>Jangan gunakan magnet di permukaan baja tahan karat austenitik non-magnetik atau aluminium.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemasangan Sensor: Magnet dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemasangan Sensor: Magnet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Magnet dua-kutub di atas rumah bantalan motor baja rata bersih menangkap frekuensi 1× RPM (25 Hz) dan harmonik 2×–5× dengan akurat, namun dapat membesar-besarkan puncak palsu di sekitar 2,5 kHz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Lapisan cat tebal atau kerak karat di bawah magnet dapat memotong pita frekuensi hingga separuhnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+  <p>Acuan utama pemilihan alat ukur untuk evaluasi zona Bab 9.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021, Subbab magnetic mounting.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>D. Lilin Lebah (Beeswax) untuk Uji Laboratorium Cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemasangan Sensor: Magnet tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan beeswax tipis untuk uji modal cepat suhu ruang pada benda ringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemasangan Sensor: Magnet</li>
-    <li>Pokok stud pada subbab ini</li>
-    <li>Pokok dan Lem serta Pengaruhnya pada Frekuensi Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: beban kerja terukur, kondisi tumpuan ujung, pengaruh beban kejut</li>
+    <li>Sangat mudah dipasang dan dilepas tanpa merusak permukaan cat/benda uji.</li>
+    <li>Lapisan sangat tipis pada suhu ruang (≤ 40°C) cukup andal hingga beberapa kHz.</li>
+    <li>Tidak cocok untuk mesin panas atau survei jangka panjang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — pemasangan Sensor: Magnet; stud; dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas suhu maksimum beeswax ≈ 40°C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tekan sensor memutar perlahan hingga lapisan lilin merata tipis tanpa rongga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemasangan Sensor: Magnet dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemasangan Sensor: Magnet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Uji palu impak cepat pada rangka motor dingin di laboratorium sering memakai beeswax untuk menggeser titik ukur akselerometer dalam hitungan detik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Daya lekat melemah drastis bila suhu permukaan melampaui 40°C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Metode cepat untuk uji laboratorium pengantar dan verifikasi lokal.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021 (Mounting with wax).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>E. Probe Genggam (Hand-Held Stinger) dan Batasannya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemasangan Sensor: Magnet tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membatasi pemakaian probe tekan tangan hanya untuk pengecekan awal kasar, bukan pengambilan tren atau ISO 20816 resmi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk pemasangan Sensor: Magnet</li>
-    <li>Pokok stud pada subbab ini</li>
-    <li>Pokok dan Lem serta Pengaruhnya pada Frekuensi Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemeriksaan satuan tiap langkah, pengulangan hitung bila margin tipis</li>
+    <li>Tekanan tangan dan gerak tubuh menghasilkan respons yang tidak berulang.</li>
+    <li>Batas frekuensi andal sering di bawah 1 kHz (bahkan 300–500 Hz).</li>
+    <li>Dilarang dipakai untuk data tren maupun keputusan Zona C/D resmi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — pemasangan Sensor: Magnet; stud; dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Stinger batang perpanjangan tekan tangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan hanya untuk membedakan secara cepat komponen mana yang bergetar paling kuat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemasangan Sensor: Magnet dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemasangan Sensor: Magnet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua teknisi berbeda menekan probe tangan pada pompa yang sama dapat memperoleh selisih pembacaan kecepatan RMS sebesar 30% sampai 50%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memenuhi keterulangan yang disyaratkan evaluasi tren ISO 20816.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Peringatan langsung sebelum menyusun laporan resmi pada Bab 10 dan Bab 22.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021 &amp; ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>F. Pengaruh Persiapan Permukaan (Cat, Karat, dan Lengkung)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemasangan Sensor: Magnet tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan penurunan drastis kekakuan kontak bila sensor dipasang langsung di atas lapisan cat tebal atau permukaan kotor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemasangan Sensor: Magnet</li>
-    <li>Pokok stud pada subbab ini</li>
-    <li>Pokok dan Lem serta Pengaruhnya pada Frekuensi Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: pembulatan ke arah aman, pembulatan ke arah aman, interpolasi antarbaris</li>
+    <li>Cat lunak berfungsi sebagai bantal karet tipis antara mesin dan sensor.</li>
+    <li>Bersihkan cat hingga logam rata minimal seluas diameter dasar magnet.</li>
+    <li>Oleskan pelumas tipis untuk mengusir udara mikro.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — pemasangan Sensor: Magnet; stud; dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Spot-facing perataan area dudukan sensor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tandai lingkaran cat permanen atau tempel pad logam tepat pada area yang sudah dikikis bersih.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemasangan Sensor: Magnet dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemasangan Sensor: Magnet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Magnet yang menempel di atas cat epoxy tebal 1 mm dapat menurunkan resonansi terpasang dari 2,5 kHz menjadi 900 Hz, tepat mengganggu ujung atas pita ISO 20816 (1.000 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Di lingkungan korosif, lindungi area logam terbuka dengan gemuk tipis setelah pengukuran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
+  <p>Prosedur baku pembuatan rute ukur Bab 16.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>G. Tabel Ringkas Batas Frekuensi Atas Tiap Metode Pasang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemasangan Sensor: Magnet tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyajikan panduan cepat memilih metode pemasangan sesuai frekuensi cacat tertinggi yang ingin diamati.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk pemasangan Sensor: Magnet</li>
-    <li>Pokok stud pada subbab ini</li>
-    <li>Pokok dan Lem serta Pengaruhnya pada Frekuensi Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: margin terhadap beban puncak, margin terhadap beban puncak, faktor keamanan beban tak pasti</li>
+    <li>Stud baut: hingga batas sensor (≥ 10 kHz).</li>
+    <li>Lem keras / pad: ~5–8 kHz.</li>
+    <li>Magnet dua-kutub: ~2 kHz; magnet datar: ~1–1,5 kHz; probe tangan: &lt; 1 kHz.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — pemasangan Sensor: Magnet; stud; dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_target frekuensi tertinggi yang dianalisis (Hz); syarat f_mount ≥ 3–5 f_target.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Cek pita frekuensi target: untuk ISO 20816 (≤ 1.000 Hz) magnet bersih memadai; untuk frekuensi gigi/bantalan (&gt; 2 kHz) wajib stud atau lem keras.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemasangan Sensor: Magnet dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemasangan Sensor: Magnet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika mesin memiliki frekuensi meshing roda gigi 3.200 Hz, pemasangan magnet biasa tidak layak dan harus dinaikkan menjadi stud atau pad epoxy keras.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Batas angka bersifat kisaran tipikal tergantung massa sensor dan mutu permukaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi untuk dipakai pada bab berikutnya, "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemasangan Sensor: Magnet, Stud, dan Lem serta Pengaruhnya pada Frekuensi Tinggi: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
+  <p>Ringkasan operasional yang menjembatani Bab 6 ke analisis spektrum Bab 8.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021.</p>
 
   </details>
 
@@ -1673,233 +1329,182 @@
 <details>
 <summary><h2>Bab 7: Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum; Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum; Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum; Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pengaturan parameter akuisisi digital menentukan apakah puncak spektrum FFT tajam, bebas aliasing, dan stabil dari derau acak. Bab ini merangkum empat rumus dasar akuisisi data lapangan.</p>
 
   <details>
-  <summary><h3>A. Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>A. Teorema Nyquist dan Pemilihan Laju Sampel f_s</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai akuisisi Data Dasar: Laju Sampel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan laju sampel minimum agar sinyal tidak terlipat balik (aliasing) ke frekuensi rendah palsu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk akuisisi Data Dasar: Laju Sampel</li>
-    <li>Pokok durasi Rekam pada subbab ini</li>
-    <li>Pokok dan Rata-Rata Spektrum pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: beban kerja terukur, batas tegangan izin, beban kerja terukur</li>
+    <li>Secara teori f_s &gt; 2 f_max; dalam praktik industri dipakai f_s = 2,56 × f_max.</li>
+    <li>Filter anti-aliasing analog wajib menyaring energi di atas f_max sebelum ADC.</li>
+    <li>Faktor 2,56 muncul karena 1.024 garis / 400 garis spektrum yang bersih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (akuisisi Data Dasar: Laju Sampel; durasi Rekam; dan Rata-Rata Spektrum: Persamaan Kerja) diurai lebih dulu, sebab kekeliruan pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>f_s laju sampel (sampel/s atau Hz); f_max frekuensi maksimum spektrum (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>f_s = 2,56 × f_max (contoh: f_max = 1.000 Hz → f_s = 2.560 Hz).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum diambil kasus yang memuat akuisisi Data Dasar: Laju Sampel, lalu akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akuisisi Data Dasar: Laju Sampel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bila laju sampel diset 1.000 Hz tanpa filter anti-aliasing, sinyal getaran 800 Hz akan terlipat balik dan tampak palsu pada frekuensi 200 Hz (1.000 - 800 Hz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan pernah mematikan filter anti-aliasing analog pada analyzer modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Ke depan, hasilnya diteruskan ke "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan data sinyal bersih bagi perhitungan FFT Bab 8.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.2, hal. 579-583.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>B. Resolusi Frekuensi Δf dan Durasi Rekam T</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Pada akhir subbab, pembaca sanggup membedakan akuisisi Data Dasar: Laju Sampel dari durasi Rekam dan memilih pendekatan yang tepat untuk masing-masing di dalam akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum.</p>
+  <p>Menghitung panjang waktu perekaman yang diperlukan agar dua puncak frekuensi berdekatan dapat dipisahkan jelas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk akuisisi Data Dasar: Laju Sampel</li>
-    <li>Pokok durasi Rekam pada subbab ini</li>
-    <li>Pokok dan Rata-Rata Spektrum pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: ukuran akhir siap gambar, pengulangan hitung bila margin tipis, pembulatan ukuran ke standar</li>
+    <li>Δf = 1 / T = f_max / N_lines.</li>
+    <li>Makin halus Δf, makin lama durasi perekaman T yang dibutuhkan.</li>
+    <li>Contoh penting: memisahkan 2× RPM (99 Hz) dari 2× frekuensi listrik (100 Hz) pada motor 2 kutub.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — akuisisi Data Dasar: Laju Sampel; durasi Rekam; dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Δf resolusi frekuensi (Hz); T waktu rekam per blok (s); N_lines jumlah garis spektrum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>T = 1 / Δf.</li>
+    <li>N_lines = f_max / Δf (pilih N_lines = 400, 800, 1.600, atau 3.200).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus akuisisi Data Dasar: Laju Sampel dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data akuisisi Data Dasar: Laju Sampel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk memisahkan 99 Hz dan 100 Hz pada f_max = 1.000 Hz, dibutuhkan minimal Δf ≤ 0,3125 Hz (N_lines = 3.200 garis), sehingga waktu rekam satu blok T = 1 / 0,3125 = 3,2 detik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Resolusi terlalu halus pada mesin berkecepatan naik-turun dapat mengaburkan puncak (smearing).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Esensial bagi evaluasi puncak berdekatan pada Bab 8.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 10.7.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>C. Pemilihan Fungsi Jendela (Hanning vs Flat-Top vs Uniform)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai akuisisi Data Dasar: Laju Sampel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencegah kebocoran spektral (spectral leakage) akibat pemotongan sinyal waktu yang tidak pas satu periode penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk akuisisi Data Dasar: Laju Sampel</li>
-    <li>Pokok durasi Rekam pada subbab ini</li>
-    <li>Pokok dan Rata-Rata Spektrum pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, pembulatan ke arah aman, kurva faktor koreksi</li>
+    <li>Hanning: standar terbaik untuk sinyal kontinu mesin (resolusi dan akurasi amplitudo seimbang).</li>
+    <li>Flat-Top: akurasi amplitudo sangat tinggi (±1%), namun lebar puncak lebih besar.</li>
+    <li>Uniform (Rectangular): hanya untuk sinyal transien yang meluruh ke nol (uji palu impak).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (akuisisi Data Dasar: Laju Sampel; durasi Rekam; dan Rata-Rata Spektrum: Pembacaan Tabel) diurai lebih dulu, sebab kekeliruan pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Spectral leakage melebarnya energi puncak ke bin frekuensi sebelah; scallop loss penurunan puncak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan Hanning untuk hampir seluruh pengukuran rutin mesin berputar.</li>
+    <li>Pakai Flat-Top hanya bila kalibrasi amplitudo presisi absolut menjadi prioritas utama.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum yang memuat akuisisi Data Dasar: Laju Sampel: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada akuisisi Data Dasar: Laju Sampel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menggunakan jendela Rectangular pada sinyal sinus kontinu yang tidak sinkron dengan jendela rekam menyebarkan energi puncak dan memberi kesalahan baca amplitudo hingga -36% (scallop loss).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan faktor koreksi energi jendela diterapkan otomatis oleh perangkat lunak FFT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Diterapkan pada pembuatan spektrum FFT Bab 8.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>D. Perataan Spektrum (Linear Averaging) dan Overlap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Pada akhir subbab, pembaca sanggup membedakan akuisisi Data Dasar: Laju Sampel dari durasi Rekam dan memilih pendekatan yang tepat untuk masing-masing di dalam akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum.</p>
+  <p>Mengurangi fluktuasi derau acak dengan merata-ratakan beberapa blok spektrum secara berurutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk akuisisi Data Dasar: Laju Sampel</li>
-    <li>Pokok durasi Rekam pada subbab ini</li>
-    <li>Pokok dan Rata-Rata Spektrum pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: pencatatan angka penentu, tegangan kerja terbesar, tegangan luluh material</li>
+    <li>Linear RMS averaging menstabilkan energi acak sambil mempertahankan puncak periodik.</li>
+    <li>Gunakan minimal 4 sampai 8 rata-rata (averages) untuk pengukuran ISO 20816 rutin.</li>
+    <li>Overlap 50% mempercepat pengambilan data tanpa membuang sinyal yang ditekan tepi Hanning.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — akuisisi Data Dasar: Laju Sampel; durasi Rekam; dan Rata-Rata Spektrum: Kriteria Batas Aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>N_avg jumlah rata-rata spektrum; rasio reduksi varians derau sebanding √N_avg.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Waktu total dengan overlap 50%: T_total ≈ T × [1 + 0,5 (N_avg - 1)].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum diambil kasus yang memuat akuisisi Data Dasar: Laju Sampel, lalu akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akuisisi Data Dasar: Laju Sampel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada durasi blok T = 1,6 detik dan N_avg = 8 dengan overlap 50%, total waktu tunggu pengambilan satu titik hanya 1,6 × 4,5 = 7,2 detik (bukan 12,8 detik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan memakai Peak Hold averaging untuk membandingkan terhadap batas zona RMS ISO 20816.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Meningkatkan keterulangan data rute ukur pada Bab 16.</p>
+  <p><strong>Sumber:</strong> Ewins, D. J. (2000), Modal Testing: Theory, Practice and Application (Ed. 2), Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>E. Rentang Dinamis ADC dan Pencegahan Clipping (Overload)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Pada akhir subbab, pembaca sanggup membedakan akuisisi Data Dasar: Laju Sampel dari durasi Rekam dan memilih pendekatan yang tepat untuk masing-masing di dalam akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum.</p>
+  <p>Menjaga penguatan input (range) agar puncak impulsif tidak memotong sinyal dan merusak seluruh spektrum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk akuisisi Data Dasar: Laju Sampel</li>
-    <li>Pokok durasi Rekam pada subbab ini</li>
-    <li>Pokok dan Rata-Rata Spektrum pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: pitting atau skor, jadwal pemeriksaan berkala, jadwal pemeriksaan berkala</li>
+    <li>Gunakan ADC 16-bit atau 24-bit untuk rentang dinamis lebar (90–110 dB).</li>
+    <li>Indikator overload/clipping memaksa pengulangan pengukuran titik tersebut.</li>
+    <li>Sinyal terpotong menciptakan deretan harmonik palsu yang menyerupai kelonggaran mekanis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (akuisisi Data Dasar: Laju Sampel; durasi Rekam; dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>DR ≈ 6,02 × B + 1,76 (dB) rentang dinamis ideal ADC B-bit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Periksa bahwa nilai puncak sinyal berada di kisaran 20% sampai 80% skala penuh input (full-scale).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus akuisisi Data Dasar: Laju Sampel dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data akuisisi Data Dasar: Laju Sampel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>ADC 24-bit modern sangat toleran terhadap perbedaan sinyal besar dan kecil dalam satu waktu sehingga jarang membutuhkan penyesuaian attenuator manual di lapangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu ulangi perekaman jika lampu overload berkedip meski hanya satu kali.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum untuk dipakai pada bab berikutnya, "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil akuisisi Data Dasar: Laju Sampel, Durasi Rekam, dan Rata-Rata Spektrum: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Menjaga integritas data mentah untuk laporan evaluasi Bab 10.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.2.</p>
 
   </details>
 
@@ -1908,281 +1513,216 @@
 <details>
 <summary><h2>Bab 8: Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau; Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau; Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau; Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Setelah memperoleh nilai keseluruhan (overall RMS) untuk ISO 20816, pembacaan spektrum FFT tingkat pengantar membantu membedakan energi getaran pada putaran utama (1× RPM), harmonik, dan lantai derau.</p>
 
   <details>
-  <summary><h3>A. Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>A. Hubungan Sinyal Waktu dan Spektrum Frekuensi FFT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis Spektrum FFT Tingkat Pengantar: Garis Dasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami dekomposisi sinyal kompleks rumah bantalan menjadi penjumlahan komponen sinusoid diskrit berdasarkan frekuensinya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar</li>
-    <li>Pokok harmonik pada subbab ini</li>
-    <li>Pokok dan Lantai Derau pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: syarat diterima atau ditolak, pencatatan angka penentu, tegangan luluh material</li>
+    <li>Sumbu horizontal FFT: frekuensi (Hz atau CPM/order).</li>
+    <li>Sumbu vertikal FFT: amplitudo kecepatan (mm/s RMS) atau percepatan (g).</li>
+    <li>Konservasi energi total (Teorema Parseval) menghubungkan overall RMS dengan akar jumlah kuadrat puncak spektrum.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (analisis Spektrum FFT Tingkat Pengantar: Garis Dasar; harmonik; dan Lantai Derau: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Overall_RMS = √[Σ A_i²] (dengan koreksi lebar pita jendela ENBW).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Ubah kecepatan putar RPM ke Hz: f_1x = RPM / 60.</li>
+    <li>Tandai frekuensi 1× RPM sebagai referensi utama sumbu horizontal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau yang memuat analisis Spektrum FFT Tingkat Pengantar: Garis Dasar: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mesin 1.480 RPM (f_1x = 24,67 Hz) yang memiliki puncak 1× = 2,0 mm/s RMS dan 2× = 1,5 mm/s RMS (sinyal lain diabaikan) menghasilkan overall RMS = √(2,0² + 1,5²) = 2,50 mm/s RMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menjumlahkan puncak FFT secara aritmetika biasa (2,0 + 1,5 ≠ 2,5).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Ke depan, hasilnya diteruskan ke "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar penghubung antara nilai zona keseluruhan Bab 9 dan bacaan spektrum.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 10.7.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>B. Frekuensi Fundamental 1× RPM dan Deret Harmonik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai analisis Spektrum FFT Tingkat Pengantar: Garis Dasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenali pola puncak kelipatan bulat (1×, 2×, 3×, ...) dari kecepatan putar poros sebagai ciri umum getaran sinkron.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar</li>
-    <li>Pokok harmonik pada subbab ini</li>
-    <li>Pokok dan Lantai Derau pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: perubahan warna permukaan, retak permukaan, pitting atau skor</li>
+    <li>1× RPM mewakili gerak sekali setiap putaran poros.</li>
+    <li>2× dan 3× RPM umum muncul sebagai harmonik orde rendah.</li>
+    <li>Menggunakan satuan Orders (f / f_1x) mempermudah perbandingan saat kecepatan berubah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (analisis Spektrum FFT Tingkat Pengantar: Garis Dasar; harmonik; dan Lantai Derau: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>f_n = n × (RPM / 60) frekuensi harmonik ke-n (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan kursor harmonik pada perangkat lunak untuk langsung menandai deret 1×, 2×, 3×, 4×.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau yang memuat analisis Spektrum FFT Tingkat Pengantar: Garis Dasar: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada motor 1.800 RPM (30 Hz), puncak harmonik berada tepat di 30, 60, 90, dan 120 Hz. Bila terlihat puncak tajam di 47,5 Hz, puncak itu bersifat non-sinkron (bukan harmonik poros).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai batas cakupan buku ini, prosedur balancing detail dan diagnosis kerusakan lanjut merujuk ke Buku 54 dan rumpun Perawatan Prediktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membangun kosakata dasar spektrum tanpa melompat ke diagnosis dini (Bab 23).</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 7.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>C. Sub-Harmonik dan Frekuensi Non-Sinkron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Spektrum FFT Tingkat Pengantar: Garis Dasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan puncak di bawah 1× RPM (&lt; f_1x) dan puncak pecahan tidak bulat dari deret harmonik poros.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar</li>
-    <li>Pokok harmonik pada subbab ini</li>
-    <li>Pokok dan Lantai Derau pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kelas toleransi komponen, alternatif merek setara, kelas toleransi komponen</li>
+    <li>Puncak 0,5× RPM atau 0,42×–0,48× RPM tergolong sub-sinkron.</li>
+    <li>Puncak bukan kelipatan bulat bisa berasal dari mesin sebelah yang bergetar (background vibration).</li>
+    <li>Lakukan uji matikan mesin (OFF) untuk memisahkan getaran dari luar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — analisis Spektrum FFT Tingkat Pengantar: Garis Dasar; harmonik; dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sub-sinkron (f &lt; f_1x); non-sinkron (f/f_1x bukan bilangan bulat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Catat semua puncak non-sinkron beramplitudo &gt; 0,5 mm/s RMS pada lembar pengukuran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau diambil kasus yang memuat analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, lalu analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis Spektrum FFT Tingkat Pengantar: Garis Dasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada unit pompa 25 Hz (1.500 RPM) yang menunjukkan puncak tinggi di 20 Hz, pemeriksaan saat pompa dimatikan dapat membuktikan apakah 20 Hz berasal dari kompresor tetangga 1.200 RPM.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya identifikasi lokasi frekuensi; langkah diagnosis kerusakan diserahkan ke spesialis perawatan prediktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung pemisahan getaran eksternal di Bab 14 dan Bab 21.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>D. Lantai Derau (Noise Floor) dan Karpet Energi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Spektrum FFT Tingkat Pengantar: Garis Dasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan derau elektronik datar dasar dari peningkatan lantai derau nyata (broadband raised noise floor).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar</li>
-    <li>Pokok harmonik pada subbab ini</li>
-    <li>Pokok dan Lantai Derau pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: catatan pada lembar hitung, catatan pada lembar hitung, keputusan terima atau hitung ulang</li>
+    <li>Noise floor normal berada sangat rendah (misal &lt; 0,05 mm/s RMS per bin).</li>
+    <li>Lantai derau yang naik merata di rentang frekuensi tinggi menandakan energi acak lebar pita (seperti kavitasi fluida atau gesekan).</li>
+    <li>Menggunakan skala logaritmik (dB) membantu melihat sinyal kecil di atas noise floor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Unsur istilah yang menyusunnya (analisis Spektrum FFT Tingkat Pengantar: Garis Dasar; harmonik; dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Noise floor tingkat energi rata-rata pada bin frekuensi tanpa puncak tajam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bandingkan ketinggian noise floor terhadap pengukuran baseline mesin baru pada pengaturan N_lines yang sama.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus analisis Spektrum FFT Tingkat Pengantar: Garis Dasar dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data analisis Spektrum FFT Tingkat Pengantar: Garis Dasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Peningkatan lantai derau dari 0,02 mm/s menjadi 0,3 mm/s pada pita 500–2.000 Hz segera terlihat jelas pada perbandingan spektrum walaupun puncak 1× RPM tidak berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan membandingkan tinggi noise floor dari spektrum dengan Δf berbeda (pengaturan garis berbeda).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Penting dalam dokumentasi baseline pada Bab 10.</p>
+  <p><strong>Sumber:</strong> Ewins, D. J. (2000), Modal Testing: Theory, Practice and Application (Ed. 2), Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>E. Perbandingan Pita Frekuensi ISO 20816 vs Spektrum Lebar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok analisis Spektrum FFT Tingkat Pengantar: Garis Dasar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa nilai RMS pita ISO 20816 (10–1.000 Hz) dapat tampak aman walaupun ada energi frekuensi tinggi di 3–8 kHz.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar</li>
-    <li>Pokok harmonik pada subbab ini</li>
-    <li>Pokok dan Lantai Derau pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, koreksi setempat yang sah, diameter dalam dan luar tertukar</li>
+    <li>ISO 20816-3 mengukur pita lebar 10–1.000 Hz (atau 2–1.000 Hz untuk mesin &lt; 600 RPM).</li>
+    <li>Energi tumbukan mikro bantalan atau gigi berada di atas 1 kHz dan tidak banyak menambah mm/s RMS.</li>
+    <li>Perlu melihat spektrum percepatan terpisah bila ingin memantau kondisi komponen internal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — analisis Spektrum FFT Tingkat Pengantar: Garis Dasar; harmonik; dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pita ISO (10–1.000 Hz) vs pita frekuensi tinggi (&gt; 1 kHz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Laporkan selalu batas pita frekuensi yang dipakai bersama nilai mm/s RMS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau diambil kasus yang memuat analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, lalu analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data analisis Spektrum FFT Tingkat Pengantar: Garis Dasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah motor dapat memiliki overall kecepatan 1,8 mm/s RMS (Zona B) pada 10–1.000 Hz, tetapi memiliki puncak percepatan kuat di 4.000 Hz yang tidak masuk ke hitungan zona ISO.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Peringatan langsung ISO 20816-3 bahwa tabel zona mengevaluasi getaran mesin menyeluruh, bukan kondisi lokal bantalan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara analisis Spektrum FFT Tingkat Pengantar: Garis Dasar dan harmonik, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadi pengantar kritis sebelum membaca tabel zona Bab 9.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 4 &amp; Annex A.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>F. Kesalahan Umum Mengubah Pengaturan Skala &amp; Satuan Spektrum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil analisis Spektrum FFT Tingkat Pengantar: Garis Dasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah salah tafsir akibat tertukarnya amplitudo RMS, Peak (0-P), dan Peak-to-Peak (P-P).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar</li>
-    <li>Pokok harmonik pada subbab ini</li>
-    <li>Pokok dan Lantai Derau pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, perbandingan antar-kandidat, tanggal serta pemberi persetujuan</li>
+    <li>ISO 20816 menggunakan satuan kecepatan mm/s RMS.</li>
+    <li>Untuk gelombang sinus murni: Peak = √2 × RMS = 1,414 × RMS; P-P = 2√2 × RMS = 2,828 × RMS.</li>
+    <li>Membaca nilai Peak ke dalam tabel RMS menggelembungkan tingkat keparahan +41%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — analisis Spektrum FFT Tingkat Pengantar: Garis Dasar; harmonik; dan Lantai Derau: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>RMS root mean square; 0-P nol-ke-puncak; P-P puncak-ke-puncak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Konversi sebelum membandingkan ke tabel zona: v_RMS = v_Peak / 1,414.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau yang memuat analisis Spektrum FFT Tingkat Pengantar: Garis Dasar: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pembacaan puncak 3,5 mm/s Peak (0-P) setara dengan 2,47 mm/s RMS. Kesalahan menganggapnya RMS dapat menaikkan penilaian secara keliru dari Zona B menjadi Zona C.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Faktor √2 hanya tepat untuk sinyal sinus tunggal; untuk sinyal multi-frekuensi gunakan pengukuran RMS sejati (true RMS).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal analisis Spektrum FFT Tingkat Pengantar: Garis Dasar, Harmonik, dan Lantai Derau untuk dipakai pada bab berikutnya, "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kesalahan paling umum dalam pelaporan ISO 20816 di Bab 10 dan Bab 22.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
@@ -2191,322 +1731,257 @@
 <details>
 <summary><h2>Bab 9: Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar; Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar; Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar; Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan rujukan tunggal tabel batas zona evaluasi A, B, C, dan D seri buku Getaran Mekanik berdasarkan ISO 20816-1:2016 dan ISO 20816-3:2022 (serta pembaruan ISO 20816-3:2026 untuk mesin kecil Group 3).</p>
 
   <details>
-  <summary><h3>A. Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>A. Arsitektur Seri ISO 20816 dan Penggantian ISO 10816</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok interpretasi Zona A tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan ruang lingkup tiap bagian seri ISO 20816 agar pembaca tidak mengutip angka batas dari bagian standar yang salah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk interpretasi Zona A</li>
-    <li>Pokok dan D menurut ISO 20816 untuk Kelas Mesin Berputar pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: pembanding dua kriteria, kondisi batas idealisasi, kondisi batas idealisasi</li>
+    <li>ISO 20816-1:2016 memuat panduan umum tanpa tabel batas angka mesin spesifik.</li>
+    <li>ISO 20816-3:2022 menggantikan ISO 10816-3 &amp; ISO 7919-3 untuk mesin industri &gt; 15 kW (120–30.000 RPM).</li>
+    <li>ISO 20816-3:2026 (terbit Oktober 2026) menambahkan Group 3 untuk mesin kecil ≤ 15 kW.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — interpretasi Zona A; dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bagian seri lain: Bagian 2 (turbin pembangkit &gt; 40 MW), Bagian 4 (turbin gas 3–40 MW), Bagian 8 (kompresor resiprokal).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pilih bagian standar sesuai jenis mesin dan daya sebelum membaca angka mm/s RMS.</li>
+    <li>Jangan mengklaim batas angka bersumber dari ISO 20816-1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar yang memuat interpretasi Zona A: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada interpretasi Zona A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Motor listrik 75 kW penggerak kipas pada 1.480 RPM masuk ke cakupan ISO 20816-3 (Group 2), sedangkan kompresor piston gas masuk ke ISO 20816-8:2018.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pompa sentrifugal terkopel tertentu juga dapat merujuk kriteria spesifik pompa bila disepakati kontrak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Ke depan, hasilnya diteruskan ke "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Diperjelas kembali hubungan fondasi besarannya dengan Buku 25 di Bab 13.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 20816-3:2022 / ISO 20816-3:2026.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>B. Definisi Resmi Zona A, B, C, dan D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai interpretasi Zona A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan makna operasional setiap zona evaluasi pada kondisi kerja tunak (steady-state).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk interpretasi Zona A</li>
-    <li>Pokok dan D menurut ISO 20816 untuk Kelas Mesin Berputar pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: arah beban terbalik, koreksi setempat yang sah, satuan tertukar</li>
+    <li>Zona A: tingkat getaran khas mesin yang baru dikomisioning.</li>
+    <li>Zona B: dapat diterima untuk operasi kontinu tanpa batas waktu.</li>
+    <li>Zona C: tidak memuaskan untuk operasi kontinu jangka panjang; perlu jadwal perbaikan.</li>
+    <li>Zona D: tingkat keparahan cukup besar untuk menyebabkan kerusakan langsung pada mesin.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (interpretasi Zona A; dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Criterion I nilai absolut zona; hanya berlaku pada kecepatan kerja stabil dan beban nominal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Zona A bukanlah target wajib pemeliharaan rutin; usaha mengejar Zona A pada mesin tua sering tidak ekonomis.</li>
+    <li>Evaluasi zona mengecualikan lonjakan transien saat start-up atau stop.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar diambil kasus yang memuat interpretasi Zona A, lalu interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data interpretasi Zona A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pompa yang stabil berjalan di 2,1 mm/s RMS (Zona B untuk Group 2 kaku) tidak perlu dibongkar hanya untuk mengejar angka 1,0 mm/s (Zona A).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Keputusan tindak lanjut praktis untuk Zona C dan D dirinci tanpa diagnosis prematur di Bab 23.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara interpretasi Zona A dan dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Acuan tunggal definisi zona untuk seluruh seri Getaran Mekanik.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 20816-3:2022, Klausul 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>C. Tabel Batas Zona ISO 20816-3:2022 untuk Group 1 dan Group 2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Pada akhir subbab, pembaca sanggup membedakan interpretasi Zona A dari dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar.</p>
+  <p>Menyajikan batas resmi kecepatan RMS pita lebar (10–1.000 Hz) rumah bantalan untuk mesin industri menengah dan besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk interpretasi Zona A</li>
-    <li>Pokok dan D menurut ISO 20816 untuk Kelas Mesin Berputar pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: penentu akhir suku cadang, penentu akhir suku cadang, angka terpilih untuk gambar kerja</li>
+    <li>Group 1 (&gt; 300 kW, tinggi poros ≥ 315 mm), kaku: A/B = 2,3; B/C = 4,5; C/D = 7,1 mm/s RMS.</li>
+    <li>Group 1, lentur: A/B = 3,5; B/C = 7,1; C/D = 11,0 mm/s RMS.</li>
+    <li>Group 2 (15–300 kW, tinggi poros 160–&lt;315 mm), kaku: A/B = 1,4; B/C = 2,8; C/D = 4,5 mm/s RMS.</li>
+    <li>Group 2, lentur: A/B = 2,3; B/C = 4,5; C/D = 7,1 mm/s RMS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — interpretasi Zona A; dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Satuan mm/s RMS broadband (10–1.000 Hz; atau 2–1.000 Hz bila putaran &lt; 600 RPM).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan Group (1 atau 2) lalu kelas tumpuan (kaku atau lentur) sebelum membaca baris batas.</li>
+    <li>Catat bahwa nilai batas Group 1 dan Group 2 tetap tidak berubah pada revisi ISO 20816-3:2026.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar diambil kasus yang memuat interpretasi Zona A, lalu interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data interpretasi Zona A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pembacaan 4,1 mm/s RMS pada motor 90 kW (Group 2): berstatus Zona C bila di atas fondasi beton kaku (&gt; 2,8 mm/s), tetapi masih Zona B bila di atas struktur rangka baja lentur (&lt; 4,5 mm/s).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk mesin kecil ≤ 15 kW (Group 3 baru pada ISO 20816-3:2026), rujuk langsung Tabel A.3 standar terbaru resmi saat penerimaan unit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diterapkan langsung pada studi kasus kipas dan pompa Bab 14.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Annex A, Tabel A.1 &amp; A.2; ISO 20816-3:2026.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>D. Kriteria II: Perubahan Besaran dari Nilai Dasar (Baseline)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai interpretasi Zona A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa lonjakan mendadak getaran dari 0,8 ke 2,2 mm/s RMS tetap penting diselidiki walaupun masih di dalam Zona B.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk interpretasi Zona A</li>
-    <li>Pokok dan D menurut ISO 20816 untuk Kelas Mesin Berputar pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: sudut tekan (derajat), jari-jari fillet (mm), diameter nominal (mm)</li>
+    <li>Criterion I menilai nilai absolut (zona); Criterion II menilai perubahan relatif dibanding baseline stabil.</li>
+    <li>Pedoman praktis lama (ISO 10816-3) memakai lonjakan ≥ 25% dari batas atas Zona B sebagai pemicu perhatian.</li>
+    <li>Perubahan tren sering mendahului kerusakan jauh sebelum mesin memasuki Zona C.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — interpretasi Zona A; dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>V₀ nilai baseline awal (mm/s RMS); V_BC batas atas Zona B; ΔV = V - V₀.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Untuk Group 2 kaku (V_BC = 2,8 mm/s): 25% × 2,8 = 0,70 mm/s RMS.</li>
+    <li>Bila V₀ = 0,90 mm/s, alarm peringatan awal dapat diset di V₀ + 0,70 = 1,60 mm/s RMS (dibatasi maks 1,25 × V_BC).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar diambil kasus yang memuat interpretasi Zona A, lalu interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data interpretasi Zona A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mesin Group 2 kaku dengan baseline sehat 0,90 mm/s melonjak menjadi 2,00 mm/s dalam dua minggu. Meskipun masih Zona B (&lt; 2,8 mm/s), kenaikan +1,10 mm/s (+39% V_BC) wajib memicu investigasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Batas alarm operasional dan trip harus spesifik per mesin, bukan angka seragam seluruh pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penjelasan batas cakupan pemeliharaan prediktif ada di header buku.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 (Criterion II) &amp; praktik Alarm Setting.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>E. Kriteria Kaku (Rigid) vs Lentur (Flexible) Secara Fisik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai interpretasi Zona A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan fondasi kaku dan lentur berdasarkan rasio frekuensi alami dudukan terhadap putaran kerja, bukan tampilan beton semata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk interpretasi Zona A</li>
-    <li>Pokok dan D menurut ISO 20816 untuk Kelas Mesin Berputar pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: faktor beban aplikasi, batas tegangan izin, beban kerja terukur</li>
+    <li>Tumpuan kaku: frekuensi alami sistem mesin-fondasi di atas 1,25× frekuensi putar kerja.</li>
+    <li>Tumpuan lentur: frekuensi alami sistem mesin-fondasi di bawah 1,0× frekuensi putar kerja.</li>
+    <li>Contoh: mesin di atas isolator pegas lunak biasanya tergolong tumpuan lentur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (interpretasi Zona A; dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>f_n,sys frekuensi alami terpasang; f_op kecepatan putar (RPM / 60).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cek f_n,sys / f_op: ≥ 1,25 → kaku (rigid); &lt; 1,0 → lentur (flexible).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar diambil kasus yang memuat interpretasi Zona A, lalu interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data interpretasi Zona A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Motor 1.500 RPM (25 Hz) yang diletakkan di atas pegas baja berfrekuensi alami 4,0 Hz memiliki rasio 0,16 sehingga masuk kategori tumpuan lentur (batas B/C Group 2 menjadi 4,5 mm/s).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menyebut lantai baja tipis sebagai rigid hanya karena bautnya kencang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan langsung topik isolasi Bab 1–3 dengan standar evaluasi Bab 9.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 3 &amp; 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>F. Pengukuran Relatif Poros vs Absolut Rumah Bantalan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai interpretasi Zona A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan penggunaan akselerometer pada rumah bantalan (mm/s RMS) terhadap proximity probe pada poros (μm P-P).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk interpretasi Zona A</li>
-    <li>Pokok dan D menurut ISO 20816 untuk Kelas Mesin Berputar pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: ukuran akhir siap gambar, pembulatan ukuran ke standar, data beban dan putaran</li>
+    <li>Bantalan gelinding (ball/roller) mentransfer energi dengan baik ke rumah bantalan sehingga diukur dengan akselerometer.</li>
+    <li>Bantalan luncur minyak (fluid-film) meredam gerak poros; diukur dengan proximity probe relatif (μm P-P).</li>
+    <li>ISO 20816-3 menyatukan kedua metode evaluasi ini.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (interpretasi Zona A; dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>S_(p-p) perpindahan relatif poros puncak-ke-puncak (μm); v_rms kecepatan rumah bantalan (mm/s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan selalu metode sesuai jenis bantalan mesin; jangan membandingkan μm P-P poros ke tabel mm/s RMS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar diambil kasus yang memuat interpretasi Zona A, lalu interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data interpretasi Zona A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada turbin besar berbantalan luncur, getaran rumah bantalan dapat tampak tenang (1,5 mm/s) padahal poros di dalamnya bergetar besar relatif terhadap bantalan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pengukuran probe poros berada di luar fokus peralatan dasar Buku 33.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara interpretasi Zona A dan dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi gambaran utuh standar ISO 20816-3:2022.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Annex B (Shaft relative vibration).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>G. Kesalahan Umum Membaca Tabel Zona ISO 20816</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar. Pada akhir subbab, pembaca sanggup membedakan interpretasi Zona A dari dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar.</p>
+  <p>Menghindari empat kesalahan fatal saat mengutip status zona dalam laporan manajemen atau penerimaan mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk interpretasi Zona A</li>
-    <li>Pokok dan D menurut ISO 20816 untuk Kelas Mesin Berputar pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: satuan kepala kolom, satuan kepala kolom, satuan kepala kolom</li>
+    <li>Mengutip nilai mm/s tanpa menyebut Group dan status fondasi (kaku/lentur).</li>
+    <li>Membandingkan nilai Peak (0-P) langsung ke tabel RMS.</li>
+    <li>Mengukur saat beban kosong atau saat start-up.</li>
+    <li>Menerapkan tabel ISO 20816-3 pada kompresor resiprokal (seharusnya Bagian 8).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (interpretasi Zona A; dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kelengkapan laporan zona: [Angka RMS] + [Pita Hz] + [Group] + [Rigid/Flexible] + [Arah/Titik] + [Beban].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Selalu tulis lengkap: contoh &#x27;2,4 mm/s RMS (10–1.000 Hz), Group 2 rigid, NDE Horizontal, beban 85% -&gt; Zona B&#x27;.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar yang memuat interpretasi Zona A: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada interpretasi Zona A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kalimat laporan &#x27;Getaran pompa 4,1 mm/s, aman&#x27; tidak sahih secara teknik karena bisa berarti Zona C pada Group 2 rigid.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Wajib dipatuhi dalam seluruh laporan evaluasi pada Bab 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal interpretasi Zona A, B, C, dan D menurut ISO 20816 untuk Kelas Mesin Berputar untuk dipakai pada bab berikutnya, "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Standar mutu laporan yang digunakan ulang pada studi kasus Bab 14.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 20816-3:2022.</p>
 
   </details>
 
@@ -2515,245 +1990,180 @@
 <details>
 <summary><h2>Bab 10: Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin; Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin; Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin; Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Angka getaran yang sama bisa berbeda dua kali lipat jika beban turun, pintu kipas tertutup, atau arah sensor bergeser. Dokumentasi kondisi ukur yang disiplin membuat perbandingan data antar bulan bermakna.</p>
 
   <details>
-  <summary><h3>A. Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>A. Konvensi Penamaan Titik Ukur (DE/NDE dan H/V/A)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi Hasil Pengukuran: Titik Ukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menstandarkan kode lokasi pengukuran pada setiap rumah bantalan agar teknisi berbeda selalu mengukur titik yang sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk dokumentasi Hasil Pengukuran: Titik Ukur</li>
-    <li>Pokok arah Ukur pada subbab ini</li>
-    <li>Pokok dan Kondisi Operasi Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: torsi terpasang (N·m), lebar muka (mm), sudut tekan (derajat)</li>
+    <li>Motor: M-DE (Drive End), M-NDE (Non-Drive End).</li>
+    <li>Mesin yang digerakkan: P-DE, P-NDE (atau F-DE, F-NDE untuk kipas).</li>
+    <li>Tiga arah ortogonal: H (Horizontal), V (Vertikal), A (Aksial).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi Hasil Pengukuran: Titik Ukur; arah Ukur; dan Kondisi Operasi Mesin: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>DE sisi dekat kopling; NDE sisi belakang; H horizontal tegak lurus poros; V vertikal; A sejajar poros.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Format kode baku: [Aset]-[Titik]-[Arah], contoh: P101-MDE-H.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin yang memuat dokumentasi Hasil Pengukuran: Titik Ukur: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi Hasil Pengukuran: Titik Ukur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Satu set pengukuran lengkap unit motor-pompa kopling lurus menghasilkan 4 titik × 3 arah = 12 pembacaan (sebagian aksial cukup 1 per unit bila rumah bantalan kaku).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan posisi DE/NDE tidak tertukar saat mencatat pompa dengan kedua ujung menghadap kopling.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Ke depan, hasilnya diteruskan ke "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan = jumlah koordinat bebas penentu gerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Diterapkan secara visual dalam sketsa laporan Bab 22.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016, Klausul 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>B. Pencatatan Kondisi Operasi (RPM, Beban, Suhu, Tekanan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Pada akhir subbab, pembaca sanggup membedakan dokumentasi Hasil Pengukuran: Titik Ukur dari arah Ukur dan memilih pendekatan yang tepat untuk masing-masing di dalam dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin.</p>
+  <p>Menyimpan parameter proses bersamaan dengan data getaran untuk menghindari salah tafsir perubahan beban sebagai kerusakan mekanis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk dokumentasi Hasil Pengukuran: Titik Ukur</li>
-    <li>Pokok arah Ukur pada subbab ini</li>
-    <li>Pokok dan Kondisi Operasi Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, rentang putaran operasi</li>
+    <li>Catat RPM aktual (tachometer), arus listrik motor (Ampere), laju alir, tekanan hisap/buang, dan bukaan katup.</li>
+    <li>Pada mesin bertenaga variabel (VFD), catat frekuensi inverter tepat saat akuisisi.</li>
+    <li>Catat suhu rumah bantalan dengan termometer inframerah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi Hasil Pengukuran: Titik Ukur; arah Ukur; dan Kondisi Operasi Mesin: Persamaan Kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Steady-state kondisi tunak termal dan beban (umumnya setelah mesin berjalan ≥ 30–60 menit).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hindari membandingkan data bulan ini (beban 100%) dengan data bulan lalu (beban 40%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin diambil kasus yang memuat dokumentasi Hasil Pengukuran: Titik Ukur, lalu dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi Hasil Pengukuran: Titik Ukur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pompa sentrifugal yang diuji saat katup buang hampir tertutup (deadhead/resirkulasi) dapat mencatat kenaikan getaran 2× lipat dibanding saat beroperasi pada Best Efficiency Point (BEP).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Bila kondisi operasi tidak dapat disamakan, catat deviasinya secara eksplisit pada lembar laporan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya, kekeliruan khas pembaca adalah tertukar antara dokumentasi Hasil Pengukuran: Titik Ukur dan arah Ukur, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Syarat wajib integritas data pada studi kasus Bab 14.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>C. Metadata Instrumen dan Rantai Kalibrasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dokumentasi Hasil Pengukuran: Titik Ukur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencantumkan identitas alat ukur, sensitivitas sensor, dan tanggal jatuh tempo kalibrasi untuk audit teknis maupun klaim garansi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk dokumentasi Hasil Pengukuran: Titik Ukur</li>
-    <li>Pokok arah Ukur pada subbab ini</li>
-    <li>Pokok dan Kondisi Operasi Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: ukuran akhir siap gambar, pembulatan ukuran ke standar, data beban dan putaran</li>
+    <li>Nomor seri analyzer dan akselerometer.</li>
+    <li>Tipe pemasangan (stud, pad epoxy, magnet 2-kutub).</li>
+    <li>Pita frekuensi (Hz), resolusi garis (N_lines), window, dan jumlah rata-rata (N_avg).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi Hasil Pengukuran: Titik Ukur; arah Ukur; dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jejak audit (traceability) kalibrasi alat sesuai ISO/IEC 17025.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Lampirkan status lulus uji calibrator genggam 1 g @ 159,2 Hz sebelum pengukuran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin diambil kasus yang memuat dokumentasi Hasil Pengukuran: Titik Ukur, lalu dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi Hasil Pengukuran: Titik Ukur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dalam sengketa penerimaan mesin baru dengan pemasok (Factory Acceptance Test), laporan tanpa nomor seri sensor dan bukti kalibrasi aktif dapat ditolak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu simpan arsip data digital mentah bersama laporan PDF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara dokumentasi Hasil Pengukuran: Titik Ukur dan arah Ukur, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi prosedur verifikasi lapangan Bab 5E.</p>
+  <p><strong>Sumber:</strong> ISO 16063-21 &amp; ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>D. Lembar Catatan Lapangan Baku (Field Data Sheet)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dokumentasi Hasil Pengukuran: Titik Ukur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun struktur lembar isian ringkas yang dapat dibawa teknisi di papan jalan atau tablet lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk dokumentasi Hasil Pengukuran: Titik Ukur</li>
-    <li>Pokok arah Ukur pada subbab ini</li>
-    <li>Pokok dan Kondisi Operasi Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, kolom putaran atau ukuran</li>
+    <li>Header aset, tanggal/jam, nama teknisi, kondisi cuaca/sekitar.</li>
+    <li>Tabel 12 baris pembacaan mm/s RMS beserta kolom catatan anomali (suara kasar, bocor oli, baut kendor).</li>
+    <li>Kolom verifikasi visual jalur rambat isolator.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (dokumentasi Hasil Pengukuran: Titik Ukur; arah Ukur; dan Kondisi Operasi Mesin: Pembacaan Tabel) diurai lebih dulu, sebab kekeliruan pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Template catatan standar inspeksi getaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Isi seluruh kolom wajib segera di lokasi sebelum berpindah ke mesin berikutnya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi Hasil Pengukuran: Titik Ukur dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi Hasil Pengukuran: Titik Ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mencatat bunyi mendesis atau getaran pipa di dekat pompa pada kolom catatan lapangan sering kali lebih cepat menjelaskan puncak non-sinkron dibanding menebak dari layar komputer.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menunda penulisan kondisi operasi sampai kembali ke kantor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi bahan mentah langsung pembuatan laporan Bab 22.</p>
+  <p><strong>Sumber:</strong> Praktik standar ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>E. Kesalahan Umum Dokumentasi yang Menghancurkan Tren</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dokumentasi Hasil Pengukuran: Titik Ukur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencegah kesalahan pencatatan sederhana yang membuat grafik tren multi-bulan tidak dapat dibaca.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk dokumentasi Hasil Pengukuran: Titik Ukur</li>
-    <li>Pokok arah Ukur pada subbab ini</li>
-    <li>Pokok dan Kondisi Operasi Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, tegangan kerja terbesar, faktor keamanan akibat gagal</li>
+    <li>Mengganti arah sumbu atau titik tempel magnet tiap bulan.</li>
+    <li>Mencatat angka overall tanpa menyebut apakah memakai pita 2–1.000 Hz atau 10–1.000 Hz.</li>
+    <li>Menggabungkan data dari dua unit sejenis dalam satu folder aset.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi Hasil Pengukuran: Titik Ukur; arah Ukur; dan Kondisi Operasi Mesin: Kriteria Batas Aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keterbandingan tren historis (data repeatability).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan foto titik ukur dan penandaan cat/pad permanen pada Bab 16.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi Hasil Pengukuran: Titik Ukur dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi Hasil Pengukuran: Titik Ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Peralihan diam-diam dari magnet ke probe tangan menurunkan pembacaan dari 3,2 mm/s menjadi 2,0 mm/s sehingga seolah-olah kondisi mesin membaik secara ajaib.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jika metode pemasangan terpaksa berubah, tandai titik putus (step change) pada grafik tren.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin untuk dipakai pada bab berikutnya, "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin: Kriteria Batas Aman dan Faktor Keamanannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dokumentasi Hasil Pengukuran: Titik Ukur, Arah Ukur, dan Kondisi Operasi Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghubungkan disiplin pencatatan ke rute ukur berkala Bab 16.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
@@ -2762,269 +2172,216 @@
 <details>
 <summary><h2>Bab 11: Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas; Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas; Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas; Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ketika satu tahap isolator pegas masih meneruskan terlalu banyak getaran frekuensi menengah/tinggi atau dibutuhkan atenuasi sangat tajam (laju peluruhan -80 dB/dekade), perancang memakai sistem isolasi dua tahap (double-stage isolation).</p>
 
   <details>
-  <summary><h3>A. Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>A. Konsep Sistem Dua Derajat Kebebasan (2-DOF) Seri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan susunan mesin (m₁) di atas isolator tahap atas (k₁), massa antara / pelat perantara (m₂), lalu isolator tahap bawah (k₂).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, satuan kepala kolom, skala sumbu grafik</li>
+    <li>Isolasi satu tahap meluruh dengan kemiringan -40 dB/dekade pada f ≫ f_n.</li>
+    <li>Isolasi dua tahap meluruh dua kali lebih curam (-80 dB/dekade) di atas mode kedua.</li>
+    <li>Massa antara m₂ bertindak sebagai blok penyangga energi dinamis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>m₁ massa mesin (kg); m₂ massa perantara (kg); k₁, k₂ kekakuan isolator atas dan bawah (N/m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Rasio massa ideal biasanya m₂ / m₁ ≈ 0,5 hingga 2,0 agar efektif tanpa terlalu berat.</li>
+    <li>Gunakan rasio kekakuan k₁/k₂ yang menjaga kedua mode alami terpisah baik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada f = 100 Hz di atas dua frekuensi alami rendah (3 Hz dan 8 Hz), isolasi dua tahap dapat memberikan pengurangan tambahan 25–35 dB melampaui isolasi satu tahap biasa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Diperlukan ruang pemasangan lebih tinggi dan kontrol kestabilan lateral ekstra.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
+  <p>Pengembangan lanjutan sistem satu tahap Bab 1 dan Bab 2D.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>B. Dua Frekuensi Alami Sistem Dua Tahap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami kemunculan dua puncak resonansi (f_n1 sefasa dan f_n2 berlawanan fasa) yang harus keduanya berada di bawah f_d / √2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: syarat diterima atau ditolak, pencatatan angka penentu, pencatatan angka penentu</li>
+    <li>Pada mode 1, m₁ dan m₂ bergerak bersama sefasa.</li>
+    <li>Pada mode 2, m₁ dan m₂ bergerak saling berlawanan arah.</li>
+    <li>Pastikan f_n2 tetap jauh di bawah frekuensi operasi atau gangguan lantai terendah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f_n1 mode terendah; f_n2 mode tertinggi (dua-duanya diukur dengan model 2-DOF).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Sebagai aturan awal: r_2 = f_d / f_n2 ≥ 2,0 agar manfaat kemiringan curam -80 dB/dekade tercapai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas diambil kasus yang memuat isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman, lalu isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika mesin CMM presisi bekerja di lingkungan lantai yang bergetar pada 25 Hz, dudukan dua tahap dengan f_n1 = 2,5 Hz dan f_n2 = 7,0 Hz memberi rasio r₂ = 3,57 sehingga kedua resonansi jauh di bawah gangguan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan desain sering membiarkan f_n2 tepat menyentuh frekuensi gangguan lantai sehingga getaran justru berlipat ganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Terhubung dengan pemeriksaan dua mode pada Bab 3E.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Bab 5 &amp; 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>C. Aplikasi Nyata: Meja Metrologi, CMM, dan Mesin Presisi Tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencontohkan pemakaian blok granit di atas pegas udara yang diletakkan di atas lantai apung beton (floating slab).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: umur pakai tersisa, jadwal pemeriksaan berkala, perubahan warna permukaan</li>
+    <li>Tahap bawah: pelat beton apung di atas bantalan karet/pegas baja.</li>
+    <li>Tahap atas: meja granit berat di atas dudukan udara (air spring).</li>
+    <li>Sangat lazim di ruang laboratorium kalibrasi dan semikonduktor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Floating slab lantai beton terpisah dari struktur gedung dengan celah elastomer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Selaraskan kedua tahap agar memiliki isolasi terbaik pada pita 10–100 Hz yang paling mengganggu alat optik/metrologi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas yang memuat isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laboratorium metrologi di lantai gedung pabrik memanfaatkan floating slab (f_n ≈ 6–8 Hz) sebagai tahap 1 dan meja granit berpegas udara (f_n ≈ 1,5 Hz) sebagai tahap 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan celah di sekeliling floating slab tidak terisi debu beton keras atau terinjak pipa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghindari jalur rambat gedung sebagaimana prinsip Bab 4A.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>D. Peran Redaman pada Tahap Atas vs Tahap Bawah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Pada akhir subbab, pembaca sanggup membedakan isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas.</p>
+  <p>Menempatkan redaman secukupnya di tahap yang tepat agar puncak f_n1 dan f_n2 terkendali tanpa merusak isolasi tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: syarat pelumasan awal, kode seri katalog, syarat pelumasan awal</li>
+    <li>Tahap bawah sering memakai redaman moderat (karet atau pegas dengan damper) untuk menahan goyangan lantai.</li>
+    <li>Tahap atas biasanya redaman rendah (pegas udara/baja) untuk mengejar atenuasi maksimal.</li>
+    <li>Kombinasi hibrida sering kali paling hemat biaya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ζ₁ redaman tahap atas; ζ₂ redaman tahap bawah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hindari redaman kental berlebih pada kedua tahap sekaligus karena mengembalikan kemiringan peluruhan menjadi -40 dB/dekade.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kombinasi bantalan elastomer di bawah blok antara dan pegas udara di atasnya meredam gangguan transien langkah kaki sekaligus mengisolasi dengung mesin 50–100 Hz secara optimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi kurva TR terhadap frekuensi gangguan dominan di lokasi sebelum membeli sistem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Menerapkan prinsip trade-off redaman dari Bab 1C.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 5.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>E. Kapan Isolasi Dua Tahap Tidak Diperlukan (Alternatif Ekonomis)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menilai kapan satu tahap berdefleksi tinggi atau blok inersia tunggal sudah cukup dan jauh lebih murah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, pemeriksaan orde besaran, toleransi selisih persen</li>
+    <li>Untuk pompa, kipas, dan kompresor umum, isolasi satu tahap sudah mencukupi.</li>
+    <li>Gunakan dua tahap hanya bila efisiensi &gt; 98% (&gt; 35 dB) mutlak diperlukan atau untuk perlindungan instrumen ultra-sensitif.</li>
+    <li>Pengukuran spektrum lantai awal wajib dilakukan sebelum menetapkan sistem dua tahap.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Target efisiensi &gt; 98% sebagai pemicu pertimbangan dua tahap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Bandingkan biaya dan tinggi ruang antara blok inersia tunggal vs dua tahap.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas yang memuat isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Memasang isolasi dua tahap di bawah kipas exhaust gudang umum biasanya berlebihan; pegas baja 25 mm satu tahap sudah memberikan isolasi &gt; 90% dengan biaya seperlima.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kajian biaya-manfaat ini menjaga fokus desain tepat sasaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan = jumlah koordinat bebas penentu gerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghubungkan keputusan isolasi ke blok beton Bab 20.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>F. Kesalahan Umum: Massa Antara Terlalu Ringan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan kegagalan sistem dua tahap apabila pelat perantara m₂ jauh lebih ringan dari mesin m₁.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: koreksi setempat yang sah, pembacaan alat ukur, jejak kesalahan pada angka lain</li>
+    <li>Jika m₂ ≪ m₁, kedua isolator praktis berperilaku seperti dua pegas seri tunggal.</li>
+    <li>Manfaat peluruhan -80 dB/dekade hilang dan biaya tambahan menjadi percuma.</li>
+    <li>Mode kedua melonjak sangat tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio kritis m₂ / m₁ ≥ 0,3 (ideal 0,5–1,5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Periksa berat rangka perantara terhadap berat mesin sebelum memesan isolator dua tahap.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas yang memuat isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Meletakkan rangka baja tipis 30 kg di antara kompresor 500 kg dan pegas bawah hanya menghasilkan rasio 0,06 sehingga tidak bertindak sebagai sistem dua tahap efektif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan pelat beton bertulang atau pelat baja tebal untuk menambah m₂ secara ekonomis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas untuk dipakai pada bab berikutnya, "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada isolasi Getaran Dua Tahap untuk Mesin Presisi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyiapkan dasar teori penambahan massa beton pada Bab 20.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
@@ -3033,322 +2390,250 @@
 <details>
 <summary><h2>Bab 12: Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun; Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun; Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun; Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pengukuran getaran paling mahal sekalipun akan menghasilkan data sampah bila sensor diletakkan di atas penutup kipas tipis yang beresonansi lokal atau kabelnya dibiarkan melayang menghasilkan sinyal triboelektrik palsu.</p>
 
   <details>
-  <summary><h3>A. Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>A. Mengapa Pengukuran di Atas Cover Tipis Tidak Sahih</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Titik Ukur di Atas Penutup Tipis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan perbedaan besar antara getaran rumah bantalan (jalur beban kaku) dan getaran pelat penutup kipas tipis (shroud).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Titik Ukur di Atas Penutup Tipis</li>
-    <li>Pokok kabel Sensor yang Berayun pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: perkakas pemasangan, kelas toleransi komponen, syarat pelumasan awal</li>
+    <li>Pelat pelindung motor atau penutup sabuk mudah beresonansi secara lokal.</li>
+    <li>Pembacaan mm/s RMS bisa melonjak 5× sampai 10× lebih besar dari rumah bantalan sebenarnya.</li>
+    <li>ISO 20816 mewajibkan pengukuran pada bagian struktur kaku terdekat ke bantalan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (kesalahan Titik Ukur di Atas Penutup Tipis; kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jalur transmisi beban kaku (stiff load path) poros → bantalan → rumah bantalan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jangan pernah menempelkan sensor di atas fan guard, tutup kotak terminal, atau rangka tipis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Titik Ukur di Atas Penutup Tipis dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Titik Ukur di Atas Penutup Tipis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah fan cowl yang bergetar 12 mm/s RMS (tampak Zona D ekstrem) ternyata memiliki getaran rumah bantalan asli hanya 1,9 mm/s RMS (Zona B aman).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jika pelat penutup terlalu bergetar dan berisiko retak, tangani sebagai masalah lokal terpisah dari zona mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Ke depan, hasilnya diteruskan ke "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Menegaskan aturan titik ukur sahih dari Bab 10A.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016, Klausul 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>B. Efek Triboelektrik dan Ayunan Kabel Sensor (Cable Whip)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Titik Ukur di Atas Penutup Tipis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan timbulnya muatan listrik palsu berfrekuensi rendah saat kabel sensor bergetar atau bergesekan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Titik Ukur di Atas Penutup Tipis</li>
-    <li>Pokok kabel Sensor yang Berayun pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: kondisi batas idealisasi, catatan pada lembar hitung, toleransi selisih persen</li>
+    <li>Pergeseran dielektrik di dalam kabel koaksial membangkitkan tegangan palsu.</li>
+    <li>Paling parah terjadi pada kabel charge-mode, namun tetap memengaruhi IEPE beramplitudo sangat kecil.</li>
+    <li>Muncul sebagai lonjakan palsu besar di bawah 10 Hz (efek ski-slope setelah integrasi).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Titik Ukur di Atas Penutup Tipis; kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Triboelectric effect pembangkitan muatan oleh gesekan internal kabel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Kencangkan kabel ke rangka kaku mesin berjarak 5–10 cm dari konektor sensor menggunakan selotip atau cable tie tanpa menekuk tajam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun diambil kasus yang memuat kesalahan Titik Ukur di Atas Penutup Tipis, lalu kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Titik Ukur di Atas Penutup Tipis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kabel charge-mode yang tergantung bebas tertiup angin kipas pendingin motor menimbulkan lonjakan palsu di 2–5 Hz yang menggelembungkan nilai kecepatan RMS menjadi 2× lipat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan kabel low-noise khusus bila memakai akselerometer charge-mode.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara kesalahan Titik Ukur di Atas Penutup Tipis dan kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langkah preventif langsung untuk mencegah kerusakan sinyal Bab 5B dan Bab 5D.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021 (Cabling recommendations) &amp; Serridge &amp; Licht (1987).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>C. Ground Loop dan Interferensi Medan Elektromagnetik (EMI)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Pada akhir subbab, pembaca sanggup membedakan kesalahan Titik Ukur di Atas Penutup Tipis dari kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun.</p>
+  <p>Mencegah kemunculan puncak palsu 50 Hz / 100 Hz (atau 60 Hz / 120 Hz) akibat selisih potensial tanah listrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Titik Ukur di Atas Penutup Tipis</li>
-    <li>Pokok kabel Sensor yang Berayun pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: tanda tegangan terbalik, satuan tertukar, satuan tertukar</li>
+    <li>Bodi sensor yang menyentuh casing motor terhubung ke ground daya.</li>
+    <li>Bila analyzer juga terhubung ke ground lain, arus loop masuk ke jalur sinyal.</li>
+    <li>Gunakan isolator base elektrik atau analyzer bertenaga baterai mengambang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Titik Ukur di Atas Penutup Tipis; kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EMI gangguan gelombang elektromagnetik; ground loop arus balik antara dua titik tanah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan mounting pad terisolasi listrik (anodized/keramik) pada instalasi permanen bertegangan tinggi atau dekat VFD.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun yang memuat kesalahan Titik Ukur di Atas Penutup Tipis: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Titik Ukur di Atas Penutup Tipis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Motor induksi 4-kutub yang diukur menggunakan alat tersambung listrik gedung langsung memunculkan puncak besar di 50 Hz tepat menyamai 2× RPM; beralih ke baterai langsung menghilangkan puncak palsu tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jauhkan kabel sensor dari kabel daya VFD yang tidak berpelindung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencegah kesalahan interpretasi puncak listrik sebagai unbalance pada Bab 8B.</p>
+  <p><strong>Sumber:</strong> Serridge, M., &amp; Licht, T. R. (1987), Piezoelectric Accelerometers and Vibration Preamplifiers.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>D. Kesalahan Pengukuran di Atas Sirip Pendingin (Cooling Fins)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Titik Ukur di Atas Penutup Tipis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengevaluasi mengapa sirip pendingin motor bukan permukaan datar yang kaku dan rentan melentur seperti garpu tala.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk kesalahan Titik Ukur di Atas Penutup Tipis</li>
-    <li>Pokok kabel Sensor yang Berayun pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: biaya dan ketersediaan, margin keamanan terpilih, tanggal serta pemberi persetujuan</li>
+    <li>Sirip pendingin melentur tajam dan merusak kontak datar magnet.</li>
+    <li>Pemasangan di ujung sirip menambah efek pengungkit lentur.</li>
+    <li>Selalu ukur pada bodi blok rumah bantalan (endbell) di luar area sirip.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (kesalahan Titik Ukur di Atas Penutup Tipis; kabel Sensor yang Berayun: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Endbell rumah tutup bantalan motor listrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pilih area logam padat di sekeliling rumah bantalan untuk lokasi magnet atau pad permanen.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun yang memuat kesalahan Titik Ukur di Atas Penutup Tipis: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Titik Ukur di Atas Penutup Tipis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sensor magnet di atas sirip pendingin motor 30 kW dapat membaca frekuensi lokal 800 Hz yang tidak ada sama sekali pada poros atau bantalan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jika endbell tertutup fan shroud, gunakan lubang akses yang aman atau pad permanen berkabel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi panduan pemasangan pada Bab 6F.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022 &amp; ISO 5348:2021.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>E. Efek Massa Sensor pada Struktur Ringan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Titik Ukur di Atas Penutup Tipis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan akselerometer berat tidak membebani dan menggeser frekuensi getaran komponen kecil/tipis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk kesalahan Titik Ukur di Atas Penutup Tipis</li>
-    <li>Pokok kabel Sensor yang Berayun pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), putaran poros (rpm), modul atau diametral pitch</li>
+    <li>Akselerometer industri berat (50–100 g) mengubah perilaku dinamis komponen ringan (&lt; 2 kg).</li>
+    <li>Aturan praktis: massa sensor ≤ 10% dari massa efektif lokal struktur.</li>
+    <li>Untuk pelat/pipa tipis kecil gunakan sensor miniatur 2–10 g.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — kesalahan Titik Ukur di Atas Penutup Tipis; kabel Sensor yang Berayun: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mass loading pergeseran frekuensi akibat berat sensor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Periksa rasio massa m_sensor / m_lokal sebelum merekam data pipa instrumentasi tipis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun yang memuat kesalahan Titik Ukur di Atas Penutup Tipis: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Titik Ukur di Atas Penutup Tipis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menempelkan sensor 80 g ke pipa kapiler tembaga 100 g menurunkan frekuensi alaminya drastis dan memberi nilai getaran palsu jauh lebih rendah dari kondisi aslinya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menjadi masalah pada rumah bantalan besi cor seberat puluhan kilogram.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kaitan langsung dengan efek massa terpusat Buku 32 Bab 21D.</p>
+  <p><strong>Sumber:</strong> ISO 7626-1:2011 &amp; Ewins, D. J. (2000), Bab 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>F. Kesalahan Menempatkan Sensor pada Arah yang Tidak Tegak Lurus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Titik Ukur di Atas Penutup Tipis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghindari kemiringan sumbu sensor yang mencampur komponen horizontal dan vertikal serta merusak konsistensi tren.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Titik Ukur di Atas Penutup Tipis</li>
-    <li>Pokok kabel Sensor yang Berayun pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: beban kerja terukur, batas tegangan izin, beban kerja terukur</li>
+    <li>Akselerometer satu sumbu mengukur proyeksi cos θ dari getaran sebenarnya.</li>
+    <li>Kemiringan 30° memotong sinyal arah utama hingga 13,4% (cos 30° = 0,866).</li>
+    <li>Gunakan penanda sumbu H, V, A yang jelas pada mesin.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (kesalahan Titik Ukur di Atas Penutup Tipis; kabel Sensor yang Berayun: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>θ sudut deviasi pemasangan sensor terhadap sumbu target (derajat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jaga kemiringan pemasangan di bawah 10° (galat &lt; 1,5%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun diambil kasus yang memuat kesalahan Titik Ukur di Atas Penutup Tipis, lalu kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Titik Ukur di Atas Penutup Tipis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sensor yang ditempel miring 45° di sudut rumah bantalan pompa menghasilkan bacaan campuran 70,7% H dan 70,7% V yang tidak cocok dibandingkan dengan tren bulan lalu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Akselerometer triaksial meminimalkan risiko ini tetapi tetap perlu orientasi konsisten.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Meningkatkan keterulangan data rute Bab 16.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>G. Kesalahan Membiarkan Sensor Terbentur Saat Menurunkan Magnet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Titik Ukur di Atas Penutup Tipis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melindungi kristal piezoelektrik dan mencegah spike saturasi ADC akibat melepaskan tarikan magnet kuat secara mendadak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk kesalahan Titik Ukur di Atas Penutup Tipis</li>
-    <li>Pokok kabel Sensor yang Berayun pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pemeriksaan tegangan yang terjadi, pemeriksaan satuan tiap langkah</li>
+    <li>Magnet neodymium kuat yang menghantam baja menghasilkan kejut ratusan hingga ribuan g.</li>
+    <li>Kejut tersebut memicu saturasi amplifier (settling time beberapa detik).</li>
+    <li>Tunggu minimal 5–10 detik hingga sinyal DC bias kembali stabil sebelum merekam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Titik Ukur di Atas Penutup Tipis; kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Settling time waktu pemulihan elektronik IEPE setelah kejut listrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gulirkan (roll) dasar magnet dari pinggir ke permukaan logam secara perlahan dan tunggu stabilisasi layar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun diambil kasus yang memuat kesalahan Titik Ukur di Atas Penutup Tipis, lalu kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Titik Ukur di Atas Penutup Tipis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Merekam spektrum tepat 1 detik setelah magnet menempel keras pada baja menghasilkan energi DC palsu sangat besar yang mendominasi pita rendah 2–20 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Cek selalu bahwa indikator bias tegangan IEPE berada di zona normal (sekitar 8–12 V) sebelum merekam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun untuk dipakai pada bab berikutnya, "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Titik Ukur di Atas Penutup Tipis dan Kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara kesalahan Titik Ukur di Atas Penutup Tipis dan kabel Sensor yang Berayun: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Daftar periksa disiplin kerja operator lapangan.</p>
+  <p><strong>Sumber:</strong> Panduan Praktis Pengukuran Sensor IEPE &amp; ISO 5348:2021.</p>
 
   </details>
 
@@ -3357,223 +2642,181 @@
 <details>
 <summary><h2>Bab 13: Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona; Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona; Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona; Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengikat arsitektur seri buku Getaran Mekanik: Buku 25 membangun definisi besaran dasar (perpindahan, kecepatan, percepatan), sedangkan Buku 33 ini menjadi acuan tunggal tabel zona ISO 20816 dan cara menafsirkannya.</p>
 
   <details>
-  <summary><h3>A. Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>A. Pembagian Peran Antara Buku 25 dan Buku 33</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan batas tegas agar penulis dan pembaca tahu tepat di buku mana definisi besaran dan tabel zona disimpan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, alasan kandidat gugur, alasan kandidat gugur</li>
+    <li>Buku 25: besaran dasar (x, v, a), konversi RMS/Peak/P-P, dan kerangka pengantar getaran mekanik.</li>
+    <li>Buku 33: tabel zona resmi ISO 20816, tata cara pemasangan sensor (ISO 5348), isolasi getaran, dan pelaporan.</li>
+    <li>Menghindari konflik angka ganda di antara buku dalam satu seri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Single source of truth (sumber rujukan tunggal) tabel zona evaluasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Seluruh buku lanjutan di seri ini merujuk balik ke Bab 9 Buku 33 saat menyebut batas Zona A/B/C/D.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona diambil kasus yang memuat hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir, lalu hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat Buku 54 (balancing) atau buku Perawatan Prediktif menilai keberhasilan penurunan getaran, mereka merujuk batas 1,4 / 2,8 / 4,5 mm/s RMS dari Bab 9C Buku 33.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Bila standar ISO diperbarui di masa depan, hanya tabel pada Buku 33 yang perlu disinkronkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Ke depan, hasilnya diteruskan ke "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsistensi langsung dengan Batas Cakupan utama header buku.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 20816-3:2022 / 2026.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>B. Mengapa Kecepatan (mm/s RMS) Dipilih sebagai Besaran Utama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Meninjau kembali alasan fisika mengapa ISO 20816 memakai kecepatan getaran untuk pita 10–1.000 Hz.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), tegangan izin (MPa), torsi terpasang (N·m)</li>
+    <li>Perpindahan (μm) terlalu peka pada frekuensi rendah (&lt; 10 Hz).</li>
+    <li>Percepatan (g) terlalu peka pada frekuensi tinggi (&gt; 1.000 Hz).</li>
+    <li>Kecepatan (mm/s) berbanding lurus energi kinetik dan tegangan lelah pada pita menengah 10–1.000 Hz.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>v = ω x = a / ω; energi getaran proporsional v².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan v_rms (mm/s) untuk evaluasi keparahan umum mesin 600–15.000 RPM.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada tingkat keparahan 2,8 mm/s RMS yang sama: di 10 Hz perpindahannya 44,6 μm RMS (0,045 mm), sedangkan di 1.000 Hz hanya 0,45 μm RMS (100× lebih kecil!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk mesin sangat lambat (&lt; 600 RPM), ISO tetap menyarankan pemantauan perpindahan tambahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+  <p>Melengkapi fondasi kinematika getaran Buku 25.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 4 &amp; Annex A.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>C. Konversi Cepat Antar Besaran (μm, mm/s, g) pada Frekuensi Tunggal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Pada akhir subbab, pembaca sanggup membedakan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona.</p>
+  <p>Menyediakan rumus praktis konversi cepat untuk memeriksa ulang pembacaan alat di lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, batas tegangan izin, beban kerja terukur</li>
+    <li>v_rms (mm/s) = 2πf × d_rms (mm) = 0,006283 × f × d_rms (μm).</li>
+    <li>a_rms (g) = 0,0006407 × f × v_rms (mm/s).</li>
+    <li>Hanya eksak untuk satu frekuensi sinus dominan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>f frekuensi (Hz); d_rms (μm); v_rms (mm/s); a_rms (g).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>d_rms (μm) = 159,15 × v_rms / f.</li>
+    <li>d_(p-p) (μm) = 450,16 × v_rms / f.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona yang memuat hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Getaran dominan 1× RPM pada 25 Hz sebesar 2,8 mm/s RMS setara dengan d_rms = 17,8 μm RMS atau d_(p-p) = 50,4 μm P-P.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menerapkan rumus frekuensi tunggal ini pada sinyal broadband acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Jembatan hitungan tangan terhadap integrasi sinyal di Bab 5D.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 1.6 &amp; Buku 25.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>D. Batas Cakupan Terhadap Prosedur Balancing (Buku 54)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menegaskan bahwa Buku 33 hanya menilai status zona dan kelayakan operasi, bukan menghitung bobot koreksi balancing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pemeriksaan satuan tiap langkah, margin terhadap batas izin</li>
+    <li>Buku 33 mendeteksi apakah mesin berada di Zona A, B, C, atau D.</li>
+    <li>Bila dominan 1× RPM dan diputuskan perlu balancing, prosedur dua bidang/koefisien pengaruh ada di Buku 54.</li>
+    <li>Menjaga buku tetap ramping dan fokus pada isolasi, pengukuran, dan evaluasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Balancing: topik Buku 54 (Konstruksi dan Perancangan Mekanikal).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Sertakan catatan rujukan silang ke Buku 54 pada laporan tindak lanjut Zona C/D bila ada indikasi getaran 1× dominan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona yang memuat hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Evaluasi Zona C pada kipas yang menunjukkan puncak dominan 1× RPM dilaporkan sebagai &#x27;memerlukan penjadwalan pemeriksaan lebih lanjut (kandidat balancing, lihat Buku 54)&#x27;.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menulis instruksi bobot koreksi balancing di dalam laporan evaluasi awal Buku 33.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan = jumlah koordinat bebas penentu gerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Selaras penuh dengan header Batas Cakupan.</p>
+  <p><strong>Sumber:</strong> ISO 21940-11:2016 &amp; arsitektur seri buku.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>E. Sinkronisasi Revisi Standar ISO 20816-3:2022 ke 2026</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Pada akhir subbab, pembaca sanggup membedakan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona.</p>
+  <p>Menjelaskan dampak praktis penerbitan edisi ISO 20816-3:2026 bagi pemakai tabel Buku 33.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, baris beban terdekat, pembulatan ke arah aman</li>
+    <li>Edisi 2026 terbit 28 Oktober 2026 menggantikan edisi 2022.</li>
+    <li>Nilai batas Group 1 dan Group 2 tetap identik dengan edisi 2022.</li>
+    <li>Pembaruan utama adalah penambahan Group 3 untuk mesin kecil berdaya ≤ 15 kW.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ISO 20816-3:2022 (Group 1 &amp; 2) vs ISO 20816-3:2026 (Group 1, 2 &amp; 3).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Untuk penerimaan resmi mesin kecil ≤ 15 kW baru, selalu rujuk langsung Tabel A.3 dokumen ISO 20816-3:2026.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona diambil kasus yang memuat hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel, lalu hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tabel batas 1,4 / 2,8 / 4,5 mm/s RMS untuk motor pompa 45 kW (Group 2 kaku) tetap sahih tanpa perubahan pada edisi 2022 maupun 2026.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Cantumkan selalu tahun edisi ISO yang dipakai dalam kontrak maupun laporan uji.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona untuk dipakai pada bab berikutnya, "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Evaluasi Zona dengan Fondasi Besaran Buku 25 sebagai Rujukan Tunggal Tabel Zona dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memastikan informasi Buku 33 mutakhir terhadap edisi terbaru.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2026 (menggantikan ISO 20816-3:2022).</p>
 
   </details>
 
@@ -3582,275 +2825,215 @@
 <details>
 <summary><h2>Bab 14: Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816; Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816; Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816; Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab studi kasus terpadu ini menerapkan seluruh rantai kerja Buku 33 (verifikasi isolator, pemasangan sensor, akuisisi data, bacaan RMS dan FFT dasar, hingga keputusan zona ISO 20816-3) pada satu unit kipas 75 kW dan satu unit pompa 45 kW.</p>
 
   <details>
-  <summary><h3>A. Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>A. Profil Unit dan Klasifikasi Mesin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Menilai Kipas dari pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816.</p>
+  <p>Mendata spesifikasi motor, kecepatan kerja, daya, tipe isolator, dan kelas tumpuan kedua unit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Menilai Kipas</li>
-    <li>Pokok pompa Satu Unit dengan Zona ISO 20816 pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pengulangan hitung bila margin tipis, pembulatan ukuran ke standar</li>
+    <li>Unit A: Kipas sentrifugal 75 kW, 1.480 RPM (24,67 Hz), di atas pegas baja defleksi 25 mm.</li>
+    <li>Unit B: Pompa sentrifugal 45 kW, 2.950 RPM (49,17 Hz), terpasang langsung di atas fondasi beton masif.</li>
+    <li>Keduanya masuk Group 2 (15–300 kW) ISO 20816-3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Menilai Kipas; pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Unit A = Group 2 Flexible (2,3 / 4,5 / 7,1 mm/s); Unit B = Group 2 Rigid (1,4 / 2,8 / 4,5 mm/s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pastikan status isolator Unit A bebas short-circuit (celah stopper dan konektor fleksibel).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Menilai Kipas dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Menilai Kipas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Karena Unit A berada di atas pegas 25 mm (f_n = 3,15 Hz, rasio 0,13 terhadap 24,67 Hz), statusnya jelas Flexible. Unit B di atas beton tebal berstatus Rigid.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kedua unit diukur saat kondisi tunak beban normal ≥ 80%.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Ke depan, hasilnya diteruskan ke "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menerapkan klasifikasi Group dan tumpuan dari Bab 9C dan 9E.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Annex A, Tabel A.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>B. Rencana Pengukuran dan Pengaturan Analyzer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Menilai Kipas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan titik ukur, jenis sensor, cara pemasangan, dan parameter akuisisi FFT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Menilai Kipas</li>
-    <li>Pokok pompa Satu Unit dengan Zona ISO 20816 pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, skala sumbu grafik, skala sumbu grafik</li>
+    <li>Sensor: akselerometer IEPE 100 mV/g terkalibrasi (1 g @ 159,2 Hz).</li>
+    <li>Pemasangan: magnet dua-kutub pada area bersih rumah bantalan M-DE, M-NDE, F-DE/P-DE, F-NDE/P-NDE.</li>
+    <li>Pengaturan: pita 10–1.000 Hz, f_s = 2.560 Hz, 1.600 garis (Δf = 0,625 Hz), Hanning, 8 rata-rata.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Menilai Kipas; pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>12 titik pengukuran (H, V, A) per unit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Lakukan cek kebisingan latar (background) saat unit sedang mati bila memungkinkan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Menilai Kipas dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Menilai Kipas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada Δf = 0,625 Hz, waktu rekam per blok T = 1,6 detik; dengan 8 rata-rata overlap 50%, total waktu per titik ≈ 7,2 detik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan kabel sensor diikat rapi ke rangka agar bebas ayunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
+  <p>Menerapkan prosedur Bab 5, 6, 7, dan 12.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021 &amp; ISO 20816-3:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>C. Hasil Pengukuran Unit A (Kipas 75 kW, Flexible)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Menilai Kipas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengevaluasi nilai overall RMS seluruh arah pada kipas sentrifugal dan mengklasifikasikan zonanya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Menilai Kipas</li>
-    <li>Pokok pompa Satu Unit dengan Zona ISO 20816 pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, syarat diterima atau ditolak, batas defleksi fungsional</li>
+    <li>M-DE: H = 2,1; V = 1,6; A = 1,4 mm/s RMS.</li>
+    <li>F-DE: H = 3,8; V = 2,4; A = 1,9 mm/s RMS.</li>
+    <li>F-NDE: H = 4,1; V = 2,6; A = 1,8 mm/s RMS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — studi Penutup: Menilai Kipas; pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Nilai maksimum menentukan status zona unit: 4,1 mm/s RMS.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan 4,1 mm/s RMS ke batas Group 2 Flexible (2,3 / 4,5 / 7,1 mm/s).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 diambil kasus yang memuat studi Penutup: Menilai Kipas, lalu studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Menilai Kipas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Walaupun angka 4,1 mm/s RMS terdengar tinggi, pada kategori Group 2 Flexible nilai tersebut masih masuk **Zona B** (di bawah 4,5 mm/s), tetapi sudah mendekati batas atas Zona B (91% dari batas B/C).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Karena sudah dekat batas B/C (4,5 mm/s), unit perlu dipantau lebih rapat dan diperiksa spektrumnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan betapa krusialnya klasifikasi kaku vs lentur Bab 9E.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Tabel A.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>D. Hasil Pengukuran Unit B (Pompa 45 kW, Rigid)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Menilai Kipas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengevaluasi nilai overall RMS pada pompa 45 kW yang dipasang kaku di atas beton.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Menilai Kipas</li>
-    <li>Pokok pompa Satu Unit dengan Zona ISO 20816 pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: pitting atau skor, retak permukaan, pitting atau skor</li>
+    <li>M-DE: H = 1,9; V = 1,5; A = 1,8 mm/s RMS.</li>
+    <li>P-DE: H = 3,6; V = 2,2; A = 3,1 mm/s RMS.</li>
+    <li>P-NDE: H = 2,9; V = 1,8; A = 2,4 mm/s RMS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (studi Penutup: Menilai Kipas; pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Nilai maksimum: 3,6 mm/s RMS pada P-DE Horizontal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan 3,6 mm/s RMS ke batas Group 2 Rigid (1,4 / 2,8 / 4,5 mm/s).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 diambil kasus yang memuat studi Penutup: Menilai Kipas, lalu studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Menilai Kipas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Meskipun nilai maksimum Unit B (3,6 mm/s) lebih kecil dari Unit A (4,1 mm/s), Unit B berstatus **Zona C** (melampaui 2,8 mm/s!) karena berdiri di atas fondasi kaku.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Operasi hanya diperbolehkan terbatas sambil menjadwalkan pemeriksaan lebih lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pelajaran kunci mengapa membandingkan angka antar mesin tanpa status fondasi selalu keliru.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Tabel A.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>E. Ringkasan Spektrum FFT Dasar Kedua Unit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Menilai Kipas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencatat puncak dominan spektrum kedua unit untuk memperkaya laporan tanpa melompat ke diagnosis pasti.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Menilai Kipas</li>
-    <li>Pokok pompa Satu Unit dengan Zona ISO 20816 pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ketersediaan suku cadang, batas putaran katalog, alternatif merek setara</li>
+    <li>Unit A (F-NDE H): puncak dominan 1× RPM (24,67 Hz) sebesar 3,7 mm/s RMS, harmonik kecil lainnya.</li>
+    <li>Unit B (P-DE H &amp; A): puncak 1× RPM (49,17 Hz) sebesar 2,0 mm/s dan 2× RPM (98,3 Hz) sebesar 2,8 mm/s RMS.</li>
+    <li>Lantai derau kedua unit normal (&lt; 0,05 mm/s).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — studi Penutup: Menilai Kipas; pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Overall RMS Unit A = √(3,7² + kecil) ≈ 4,1 mm/s; Unit B ≈ √(2,0² + 2,8²) = 3,44 mm/s (ditambah harmonik kecil menjadi 3,6 mm/s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Laporkan rasio komponen 1× dan 2× secara objektif sebagai data masukan tim diagnosis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 diambil kasus yang memuat studi Penutup: Menilai Kipas, lalu studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Menilai Kipas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Data spektrum mengindikasikan Unit A didominasi komponen sinkron 1× (bisa dirujuk untuk pemeriksaan lanjut seperti Buku 54), sementara Unit B memiliki komponen kuat di 2× dan arah aksial.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai prinsip Bab 23, laporan evaluasi awal tidak mengklaim penyebab pasti sebelum inspeksi mekanik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Bab 8 ke keputusan tindak lanjut Bab 23.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>F. Rekomendasi Dokumentasi dan Tindak Lanjut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Menilai Kipas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun tabel keputusan akhir yang jelas untuk manajemen pabrik dari hasil evaluasi kedua unit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk studi Penutup: Menilai Kipas</li>
-    <li>Pokok pompa Satu Unit dengan Zona ISO 20816 pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: kondisi batas idealisasi, nama pemeriksa dan tanggal, nama pemeriksa dan tanggal</li>
+    <li>Unit A (Zona B atas): lanjutkan operasi dengan pemantauan lebih sering (misal 2 minggu sekali).</li>
+    <li>Unit B (Zona C): jadwalkan pemeriksaan mendalam (alignment, baut dasar, dan perpipaan) pada kesempatan berhenti terdekat.</li>
+    <li>Lampirkan foto posisi sensor dan status isolator.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — studi Penutup: Menilai Kipas; pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Aksi tindak lanjut proporsional berbasis zona dan tren.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan tanggal evaluasi ulang dan penanggung jawab jelas untuk setiap temuan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Menilai Kipas dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Menilai Kipas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan menyajikan tabel evaluasi berdampingan beserta alasan Rigid/Flexible, manajer pemeliharaan dapat memprioritaskan perbaikan pada Unit B walaupun angka mm/s-nya lebih kecil daripada Unit A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Semua data disimpan sebagai arsip tren tahunan unit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816 untuk dipakai pada bab berikutnya, "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Menilai Kipas dan Pompa Satu Unit dengan Zona ISO 20816. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Penutup studi kasus terintegrasi sebelum latihan pemilihan isolator Bab 15.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 20816-3:2022.</p>
 
   </details>
 
@@ -3859,327 +3042,251 @@
 <details>
 <summary><h2>Bab 15: Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi; Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi; Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi; Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab latihan terpandu ini melatih pembaca memilih isolator nyata untuk kompresor 600 kg (1.200 RPM) ketika ruang dan fondasi membatasi defleksi statik maksimum.</p>
 
   <details>
-  <summary><h3>A. Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>A. Pengumpulan Data Mesin dan Batas Defleksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendata berat total, distribusi titik tumpu, RPM kerja, dan batas defleksi izin pipa fleksibel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: umur pakai tersisa, deformasi permanen, panas berlebih</li>
+    <li>Massa unit total: m = 600 kg (4 kaki merata → 150 kg per kaki).</li>
+    <li>Putaran kerja: N = 1.200 RPM (f_d = 20,0 Hz).</li>
+    <li>Batas defleksi statik izin oleh koneksi pipa: δ_max = 12 mm.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Unsur istilah yang menyusunnya (latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m_kaki = 150 kg; beban W = 150 × 9,81 = 1.471,5 N per isolator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung frekuensi alami minimum yang dapat dicapai dalam batas δ_max = 12 mm.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada batas δ_max = 12 mm, frekuensi alami terendah adalah f_n = 15,76 / √12 = 4,55 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jika pusat massa eksentris, hitung reaksi tiap kaki terlebih dahulu (Bab 3D).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Langkah awal mengikuti rumus Bab 3A.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>B. Menghitung Kekakuan Target per Isolator k</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Pada akhir subbab, pembaca sanggup membedakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi.</p>
+  <p>Mengonversi beban per kaki dan defleksi statik target menjadi kekakuan pegas k (N/mm atau kN/m).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: batas putaran katalog, ukuran pasang dan suaian, alternatif merek setara</li>
+    <li>Pilih target kerja aman δ_target = 10 mm (memberi ruang di bawah batas 12 mm).</li>
+    <li>k = W / δ_target.</li>
+    <li>Cek bahwa frekuensi alami masih memenuhi r &gt; √2 dan target isolasi ≥ 85%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>k kekakuan satu isolator (N/mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>k = (m_kaki × 9,81) / δ_target (N/mm).</li>
+    <li>f_n = 15,76 / √δ_target.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi yang memuat latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan δ_target = 10 mm: k = 1.471,5 / 10 = 147,2 N/mm (147,2 kN/m). Frekuensi alami f_n = 4,98 Hz, rasio r = 4,01.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Total kekakuan keempat isolator paralel = 4 × 147,2 = 588,6 kN/m.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Input langsung untuk memilih nomor seri katalog pabrikan.</p>
+  <p><strong>Sumber:</strong> Inman, D. J. (2014), Engineering Vibration (Ed. 4), Subbab 5.2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>C. Evaluasi Transmissibilitas &amp; Efisiensi Isolasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi berapa persen gaya gangguan 20 Hz yang berhasil dicegah masuk ke lantai gedung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: data ukur lapangan, rumus perkiraan kasar, pembanding dua kriteria</li>
+    <li>Hitung TR pada r = 4,01 untuk pegas baja (ζ = 0,02) dan karet (ζ = 0,10).</li>
+    <li>Hitung efisiensi isolasi (1 - TR) × 100% dan atenuasi (dB).</li>
+    <li>Pastikan memenuhi target minimal 85%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>r = 20,0 / 4,98 = 4,01.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>TR = √[(1 + (2ζr)²) / ((1 - r²)² + (2ζr)²)].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi yang memuat latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk pegas baja (ζ = 0,02): TR = 0,067 (isolasi 93,3%, 23,5 dB). Untuk karet (ζ = 0,10): TR = 0,085 (isolasi 91,5%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pada karet, cek ulang kekakuan dinamis R_d = 1,3–1,5 yang menaikkan f_n menjadi ~5,8 Hz.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menerapkan langsung rumus Bab 1A dan Bab 3B.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>D. Seleksi dari Rentang Kapasitas Katalog (Margin 60–90%)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Pada akhir subbab, pembaca sanggup membedakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi.</p>
+  <p>Memilih ukuran katalog isolator yang tepat agar pegas bekerja di zona beban optimal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: baris tabel bergeser, arah beban terbalik, pemeriksaan sebelum rakit</li>
+    <li>Beban aktual per kaki = 150 kg.</li>
+    <li>Cari katalog berkapasitas maksimum antara 167 kg (150/0,9) dan 250 kg (150/0,6).</li>
+    <li>Hindari memilih pegas kapasitas 500 kg karena terlalu kaku.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Utilization ratio = m_aktual / m_rated ∈ [0,60; 0,90].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Cek defleksi aktual pada katalog terpilih: δ_aktual = δ_rated × (m_aktual / m_rated).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi yang memuat latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika katalog menyediakan seri Pegas-A (kapasitas 200 kg, δ_rated = 13,5 mm), beban 150 kg menghasilkan rasio pemanfaatan 75% dan defleksi aktual 13,5 × 0,75 = 10,1 mm (pas target!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi bahwa rasio kekakuan lateral terhadap vertikal k_h / k_v ≥ 1,0 agar unit tidak mudah miring.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencegah kesalahan pembelian isolator Bab 2F.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>E. Pengecekan Gaya Transien Saat Start-Up dan Stop</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan isolator tidak menghantam batas padat (solid height) saat motor melintasi resonansi f_n ≈ 5 Hz.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, syarat pembatal keputusan, margin keamanan terpilih</li>
+    <li>Selama start-up singkat, frekuensi eksitasi melewati r = 1.</li>
+    <li>Ruang gerak sisa pegas (travel to solid) sebaiknya minimal 50% dari defleksi kerja.</li>
+    <li>Pasang limit stop bila gaya kejut torsi sangat besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Solid height tinggi pegas saat seluruh kumparan rapat menyentuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pastikan tinggi bebas dikurangi defleksi kerja menyisakan jarak ≥ 5–8 mm sebelum solid height.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi yang memuat latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada seri Pegas-A (δ_aktual = 10,1 mm), pastikan ruang gerak sisa menuju solid height minimal 10 mm lagi agar tidak terjadi bunyi benturan logam saat start-up.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Percepat waktu ramp-up VFD melintasi pita resonansi 3–7 Hz bila mesin memakai inverter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menindaklanjuti peringatan stopper Bab 3G.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>F. Skenario Bila Target Isolasi Tidak Tercapai di Batas δ_max</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memberikan jalan keluar rekayasa ketika batas defleksi fondasi/pipa terlalu sempit untuk mencapai target isolasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), tegangan izin (MPa), jari-jari fillet (mm)</li>
+    <li>Opsi 1: ganti pipa kaku menjadi konektor fleksibel berkapasitas gerak lebih besar.</li>
+    <li>Opsi 2: tambahkan blok beton inersia (Bab 20) untuk menurunkan amplitudo gerak.</li>
+    <li>Opsi 3: naikkan efisiensi dengan pegas baja rendah redaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Trade-off defleksi izin vs efisiensi isolasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: derajat kebebasan = jumlah koordinat bebas penentu gerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung ulang r dan TR untuk setiap opsi sebelum merekomendasikan revisi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi diambil kasus yang memuat latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, lalu latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika batas δ_max diperketat menjadi hanya 3 mm (f_n = 9,1 Hz, r = 2,2), efisiensi isolasi turun ke ~75%; untuk mempertahankan 90%, konektor pipa harus ditingkatkan agar mengizinkan δ ≥ 10 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan mengorbankan fleksibilitas pipa demi memaksakan pegas keras.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya, kekeliruan khas pembaca adalah tertukar antara latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi dan simbol, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyiapkan pembahasan blok inersia Bab 20 dan pipa fleksibel Bab 19.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>G. Latihan Mandiri dan Kunci Pemeriksaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyediakan latihan variasi pompa 900 RPM dengan kunci angka cepat untuk pengujian pemahaman pembaca.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: faktor beban aplikasi, faktor beban aplikasi, rentang putaran operasi</li>
+    <li>Soal: pompa 400 kg (4 kaki merata), 900 RPM (15 Hz), target isolasi ≥ 90% dengan pegas baja (ζ = 0,02).</li>
+    <li>Tentukan f_n maksimum, δ_min, dan k per kaki.</li>
+    <li>Bandingkan hasil Anda dengan kunci.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>m_kaki = 100 kg (W = 981 N); f_d = 15 Hz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>r_min ≈ √(1/0,10 + 1) = 3,32 → f_n ≤ 15 / 3,32 = 4,52 Hz.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kunci: δ_min = 248,4 / 4,52² = 12,2 mm (pilih katalog 15 mm); f_n = 4,07 Hz; k = 981 / 15 = 65,4 N/mm per isolator; TR = 0,080.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa ulang dengan berat air penuh di dalam rumah pompa saat operasi nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi untuk dipakai pada bab berikutnya, "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi: Persamaan Kerja dan Asumsi Pemakaiannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Memilih Kekakuan Isolator dari Defleksi Statik yang Diizinkan Fondasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menguatkan penguasaan seluruh alur seleksi Bab 1–3.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
@@ -4188,231 +3295,180 @@
 <details>
 <summary><h2>Bab 16: Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan; Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan; Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan; Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pengukuran satu kali hanya memberikan potret sesaat. Penandaan titik ukur permanen dan penyusunan rute ukur yang rapi memastikan data dari bulan ke bulan selalu konsisten dan efisien.</p>
 
   <details>
-  <summary><h3>A. Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>A. Penandaan Titik Permanen (Cat Stensil vs Mounting Pad)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rute Ukur Berkala tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih metode penandaan titik ukur agar setiap teknisi menempelkan sensor pada posisi tepat yang sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk rute Ukur Berkala</li>
-    <li>Pokok penandaan Titik Ukur Permanen pada Rumah Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: baris tabel bergeser, jejak kesalahan pada angka lain, daftar periksa satu halaman</li>
+    <li>Stensil cat tahan panas: murah dan cepat untuk rute magnet.</li>
+    <li>Cakram baja (mounting pad) berlem epoxy keras: akurasi dan keterulangan tertinggi.</li>
+    <li>Lubang ulir permanen (stud): standar wajib untuk mesin kritis &gt; 300 kW.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — rute Ukur Berkala; penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mounting pad cakram baja bundar/heksagonal dengan ulir 1/4-28 atau M6.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bersihkan permukaan hingga logam mengilap sebelum mengelem pad atau mengecat lingkaran penanda.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan diambil kasus yang memuat rute Ukur Berkala, lalu rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rute Ukur Berkala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penggunaan mounting pad pada 20 pompa proses menurunkan variasi pembacaan antar teknisi dari ±25% menjadi kurang dari ±4%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan meletakkan pad tepat di atas garis sambungan las kasar atau lubang baut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Ke depan, hasilnya diteruskan ke "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara rute Ukur Berkala dan penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi teknik pemasangan Bab 6B.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>B. Penyusunan Urutan Rute Ukur Berdasarkan Zona Pabrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rute Ukur Berkala tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengelompokkan daftar mesin secara geografis agar waktu tempuh teknisi efisien dan risiko terlewat minimal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk rute Ukur Berkala</li>
-    <li>Pokok penandaan Titik Ukur Permanen pada Rumah Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: perbandingan antar-kandidat, kemudahan pasang dan ganti, angka terpilih untuk gambar kerja</li>
+    <li>Kelompokkan aset per lantai/ruangan/proses (misal Ruang Pompa Chiller, Atap AHU, Ruang Kompresor).</li>
+    <li>Tentukan titik mulai dan urutan arah jarum jam.</li>
+    <li>Catat syarat keselamatan khusus tiap zona (panas, bising, area bertekanan).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (rute Ukur Berkala; penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Route list daftar berurutan mesin dan titik ukur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Rancang satu rute selesai dalam 1–2 jam kerja agar konsentrasi teknisi tetap terjaga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan diambil kasus yang memuat rute Ukur Berkala, lalu rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rute Ukur Berkala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengurutkan 15 unit pompa dari sisi timur ke barat memangkas waktu jalan kaki dan mengurangi kelelahan hingga 35% dibanding daftar berdasarkan nomor inventaris acak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Hindari melewati jalur panas atau sabuk berputar terbuka saat berpindah titik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Efisiensi operasional pengumpulan data sebelum evaluasi zona Bab 9.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>C. Penentuan Interval Pengukuran Awal Berdasarkan Zona</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rute Ukur Berkala — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan jadwal ukur berkala sederhana secara proporsional terhadap tingkat kritis mesin dan zona ISO terkini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk rute Ukur Berkala</li>
-    <li>Pokok penandaan Titik Ukur Permanen pada Rumah Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: tegangan izin (MPa), torsi terpasang (N·m), putaran poros (rpm)</li>
+    <li>Zona A/B stabil: ukur berkala (misal bulanan atau triwulanan).</li>
+    <li>Zona B tinggi (dekat batas B/C): perpendek interval (misal 2 mingguan).</li>
+    <li>Zona C: pantau ketat mingguan sampai perbaikan terlaksana.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — rute Ukur Berkala; penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Interval inspeksi berbasis kondisi dan kekritisan aset.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Sesuaikan interval bila terjadi perubahan suara, suhu bantalan, atau perbaikan besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan yang memuat rute Ukur Berkala: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rute Ukur Berkala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada studi kasus Bab 14, Unit A (Zona B atas) dijadwalkan ulang tiap 2 minggu sementara Unit B (Zona C) dipantau mingguan hingga jadwal perbaikan tiba.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Penyusunan program manajemen alarm otomatis dan predictive maintenance menyeluruh berada di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsisten dengan Batas Cakupan header buku.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>D. Validasi Cepat di Lokasi Sebelum Meninggalkan Mesin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Pada akhir subbab, pembaca sanggup membedakan rute Ukur Berkala dari penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan.</p>
+  <p>Melakukan pemeriksaan layar 10 detik sebelum mencopot sensor untuk memastikan data bebas cacat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk rute Ukur Berkala</li>
-    <li>Pokok penandaan Titik Ukur Permanen pada Rumah Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: kondisi tumpuan ujung, faktor beban aplikasi, faktor beban aplikasi</li>
+    <li>Cek angka overall RMS masuk akal dibanding bulan sebelumnya.</li>
+    <li>Cek tidak ada indikator overload atau bias tegangan IEPE error.</li>
+    <li>Cek kurva spektrum tidak didominasi lonjakan palsu di bawah 5 Hz (ski-slope).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — rute Ukur Berkala; penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>In-field data quality gate (gerbang kualitas data di tempat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Ulangi titik ukur saat itu juga bila muncul lonjakan mencurigakan &gt; 50% dibanding data terakhir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan yang memuat rute Ukur Berkala: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rute Ukur Berkala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menemukan puncak ski-slope palsu akibat kabel belum diikat langsung di ruang pompa menghemat satu kali perjalanan balik inspeksi lapangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu bandingkan pembacaan pada kondisi beban operasi yang sama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah masuknya kesalahan Bab 12 ke dalam arsip tren.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>E. Pengarsipan Penamaan Berkas dan Foto Referensi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rute Ukur Berkala — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuat konvensi penamaan folder dan berkas digital agar mudah ditelusuri siapa saja saat audit atau serah terima.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk rute Ukur Berkala</li>
-    <li>Pokok penandaan Titik Ukur Permanen pada Rumah Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemilihan ukuran awal dari tabel, pemeriksaan defleksi atau kekakuan</li>
+    <li>Gunakan pola YYYY-MM-DD_[KodeAset]_[Titik]_[Arah].</li>
+    <li>Sertakan satu foto jelas lokasi tempel sensor pada setiap aset baru.</li>
+    <li>Simpan cadangan di drive bersama perusahaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — rute Ukur Berkala; penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Naming convention baku file data getaran dan foto.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Contoh nama berkas: 2026-12-17_P101_PDE_H.csv.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan yang memuat rute Ukur Berkala: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rute Ukur Berkala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Saat teknisi baru menggantikan rute, foto titik ukur memastikan tidak ada kesalahan penempatan sensor di sisi casing yang salah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu sertakan berkas catatan kondisi operasi berdampingan dengan data spektrum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan untuk dipakai pada bab berikutnya, "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rute Ukur Berkala dan Penandaan Titik Ukur Permanen pada Rumah Bantalan: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi bahan utama penyusunan laporan foto pada Bab 22.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
@@ -4421,272 +3477,215 @@
 <details>
 <summary><h2>Bab 17: Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur; Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur; Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur; Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Tidak semua mesin bergetar sehalus pompa sentrifugal. Mesin bolak-balik (resiprokal) dan unit berfondasi lentur memiliki karakteristik getaran berbeda yang membutuhkan bagian standar dan pita frekuensi tersendiri.</p>
 
   <details>
-  <summary><h3>A. Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>A. Mengapa Mesin Resiprokal Tidak Dinilai dengan ISO 20816-3</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Pada akhir subbab, pembaca sanggup membedakan batas Evaluasi Zona untuk Mesin Resiprokal dari mesin Berfondasi Lentur: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur.</p>
+  <p>Menjelaskan perbedaan sifat gaya guncang inersia piston bolak-balik dibanding rotor putar seimbang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Evaluasi Zona untuk Mesin Resiprokal</li>
-    <li>Pokok mesin Berfondasi Lentur pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, kondisi tumpuan ujung, pengaruh beban kejut</li>
+    <li>Gerak piston membangkitkan gaya harmonik primer (1×) dan sekunder (2×) yang secara alami jauh lebih besar.</li>
+    <li>Energi getaran dominan berada di frekuensi rendah (2–300 Hz).</li>
+    <li>Gunakan ISO 20816-8:2018 (kompresor resiprokal) atau ISO 10816-6 (mesin resiprokal umum &gt; 100 kW).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — batas Evaluasi Zona untuk Mesin Resiprokal; mesin Berfondasi Lentur: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ISO 20816-8:2018 berlaku untuk kecepatan 120–1.800 RPM, pita lebar 2–1.000 Hz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jangan pernah menerapkan batas 2,8 mm/s RMS (ISO 20816-3 Group 2 kaku) pada blok silinder kompresor piston.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Evaluasi Zona untuk Mesin Resiprokal dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Evaluasi Zona untuk Mesin Resiprokal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kompresor udara piston yang sehat wajar memiliki getaran rangka 5–8 mm/s RMS; memakainya di tabel ISO 20816-3 akan melabelinya secara keliru sebagai Zona D berbahaya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Motor listrik penggerak kompresor tetap dinilai terpisah memakai bagian ISO 20816-3 yang sesuai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Ke depan, hasilnya diteruskan ke "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Menghubungkan batas evaluasi ke desain isolator mesin resiprokal Bab 18.</p>
+  <p><strong>Sumber:</strong> ISO 20816-8:2018, Klausul 1 &amp; 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>B. Pita Frekuensi 2–1.000 Hz pada ISO 20816-8:2018</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Pada akhir subbab, pembaca sanggup membedakan batas Evaluasi Zona untuk Mesin Resiprokal dari mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur.</p>
+  <p>Menetapkan rentang frekuensi dan besaran tambahan (perpindahan/kecepatan) saat mengukur sistem kompresor bolak-balik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk batas Evaluasi Zona untuk Mesin Resiprokal</li>
-    <li>Pokok mesin Berfondasi Lentur pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pengulangan hitung bila margin tipis, pembulatan ukuran ke standar</li>
+    <li>Pita keseluruhan wajib 2–1.000 Hz (bukan 10–1.000 Hz).</li>
+    <li>Bila dominan di bawah frekuensi sudut 10 Hz, ukur pula perpindahan RMS (mm atau μm).</li>
+    <li>Titik ukur mencakup fondasi, bagian atas rangka (frame), silinder, dan bejana peredam pulsasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — batas Evaluasi Zona untuk Mesin Resiprokal; mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Corner frequency 10 Hz dan 200 Hz pada kurva evaluasi ISO 20816-8:2018.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pastikan rantai ukur (sensor &amp; ADC) memiliki batas bawah f_L ≤ 0,5 Hz agar pita 2–10 Hz tidak terpotong.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur diambil kasus yang memuat batas Evaluasi Zona untuk Mesin Resiprokal, lalu batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Evaluasi Zona untuk Mesin Resiprokal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada kompresor gas 300 RPM (5 Hz), gaya guncang utama berada tepat di 5 Hz dan 10 Hz sehingga filter HPF 10 Hz akan menghapus seluruh gejala utama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Kriteria evaluasi ISO 20816-8 bertujuan mencegah retak lelah pipa dan fondasi, bukan memantau katup internal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara batas Evaluasi Zona untuk Mesin Resiprokal dan mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menerapkan peringatan batas bawah frekuensi Bab 5F.</p>
+  <p><strong>Sumber:</strong> ISO 20816-8:2018, Klausul 4.2 &amp; 4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>C. Karakteristik Pengukuran pada Mesin Berfondasi Lentur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Pada akhir subbab, pembaca sanggup membedakan batas Evaluasi Zona untuk Mesin Resiprokal dari mesin Berfondasi Lentur: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur.</p>
+  <p>Mengevaluasi mengapa mesin di atas lantai baja bertingkat atau pegas lunak secara alami menunjukkan simpangan lebih besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Evaluasi Zona untuk Mesin Resiprokal</li>
-    <li>Pokok mesin Berfondasi Lentur pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: baris beban terdekat, nomor tabel dan edisi standar, baris beban terdekat</li>
+    <li>Fondasi lentur kurang menahan gerak rumah bantalan dibanding blok beton masif.</li>
+    <li>Energi getaran sama menghasilkan kecepatan mm/s lebih tinggi karena kekakuan lokal lebih kecil.</li>
+    <li>Oleh sebab itu batas zona Flexible (ISO 20816-3) naik satu tingkat di atas Rigid.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — batas Evaluasi Zona untuk Mesin Resiprokal; mesin Berfondasi Lentur: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Group 2 Flexible (2,3 / 4,5 / 7,1 mm/s) vs Rigid (1,4 / 2,8 / 4,5 mm/s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Ukur selalu rasio frekuensi alami dudukan terhadap RPM sebelum menaikkan kelas fondasi ke Flexible.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur diambil kasus yang memuat batas Evaluasi Zona untuk Mesin Resiprokal, lalu batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Evaluasi Zona untuk Mesin Resiprokal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah AHU di atap gedung di atas pegas baja dengan getaran 3,8 mm/s RMS (Group 2 Flexible) masih berstatus Zona B, sedangkan bila di atas beton masif masuk Zona C.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menaikkan status mesin menjadi Flexible tanpa bukti teknis bahwa f_n,sys &lt; f_op.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menindaklanjuti studi kasus Unit A Bab 14C.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 4 &amp; Annex A.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>D. Perbedaan Getaran Struktur vs Getaran Mesin di Atas Pegas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Evaluasi Zona untuk Mesin Resiprokal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan tujuan batas aman mekanis mesin (mm/s di rumah bantalan) terhadap kenyamanan penghuni lantai (di lantai bawah pegas).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk batas Evaluasi Zona untuk Mesin Resiprokal</li>
-    <li>Pokok mesin Berfondasi Lentur pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: batas suhu operasi, pencatatan angka penentu, margin terhadap beban puncak</li>
+    <li>Mesin di atas pegas bisa tenang atau sedang (2–4 mm/s) sementara lantai di bawahnya jauh lebih kecil (&lt; 0,2 mm/s) jika isolator bekerja.</li>
+    <li>Sebaliknya, lantai tipis bisa beresonansi hebat meski mesin bergetar rendah.</li>
+    <li>Ukur kedua titik (di atas rangka mesin dan di lantai beton di luar isolator).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — batas Evaluasi Zona untuk Mesin Resiprokal; mesin Berfondasi Lentur: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Insertion loss = 20 log₁₀(v_mesin / v_lantai) (dB).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung rasio v_lantai / v_mesin untuk memverifikasi kinerja isolator aktual di lapangan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur diambil kasus yang memuat batas Evaluasi Zona untuk Mesin Resiprokal, lalu batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Evaluasi Zona untuk Mesin Resiprokal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika rangka kipas bergetar 3,5 mm/s dan lantai beton di sebelahnya 0,30 mm/s, rasio transmisi terukur 0,086 membuktikan isolasi efektif sebesar 91,4% (~21 dB).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pengukuran di lantai harus dilakukan saat mesin tetangga dimatikan bila memungkinkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur dengan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diperdalam pada pengukuran bangunan lantai atas Bab 21.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 2631-2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>E. Evaluasi Pipa dan Peralatan Tambahan (Pulsation Damper)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Evaluasi Zona untuk Mesin Resiprokal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyoroti titik rawan retak lelah pada pipa cabang kecil, gauge tekanan, dan flange di sekitar kompresor resiprokal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk batas Evaluasi Zona untuk Mesin Resiprokal</li>
-    <li>Pokok mesin Berfondasi Lentur pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: deformasi permanen, keausan berlebih, panas berlebih</li>
+    <li>Pipa kecil yang menggantung dari silinder sering beresonansi akibat pulsasi gas.</li>
+    <li>Getaran pipa sering melebihi getaran rangka kompresor itu sendiri.</li>
+    <li>Klasifikasi terpisah membantu menentukan kebutuhan klem pengaku (pipe support).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — batas Evaluasi Zona untuk Mesin Resiprokal; mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Overall RMS 2–1.000 Hz pada flange masuk/keluar pipa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Ukur arah tegak lurus sumbu pipa pada bentang bebas terpanjang di antara dua tumpuan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur diambil kasus yang memuat batas Evaluasi Zona untuk Mesin Resiprokal, lalu batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem isolasi mulai efektif di atas akar 2 kali fn sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Evaluasi Zona untuk Mesin Resiprokal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada unit kompresor gas, rangka utama dapat berstatus aman di Zona B sementara saluran pengukur tekanan kecil bergetar keras dan terancam patah lelah ulir.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan membebani pipa kecil dengan akselerometer magnet berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menekankan pentingnya inspeksi pipa fleksibel Bab 19.</p>
+  <p><strong>Sumber:</strong> ISO 20816-8:2018, Klausul 4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>F. Batas Penerimaan Kontrak Pabrikan vs Standar ISO Umum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur. Pada akhir subbab, pembaca sanggup membedakan batas Evaluasi Zona untuk Mesin Resiprokal dari mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur.</p>
+  <p>Menjelaskan kapan spesifikasi ketat OEM (seperti API 610 atau kontrak FAT) mengesampingkan angka batas zona ISO umum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk batas Evaluasi Zona untuk Mesin Resiprokal</li>
-    <li>Pokok mesin Berfondasi Lentur pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: syarat pelumasan awal, batas putaran katalog, batas putaran katalog</li>
+    <li>Batas ISO 20816 bersifat umum untuk populasi mesin industri luas.</li>
+    <li>Pabrikan atau standar sektor (misal API 610 untuk pompa minyak/gas) sering menetapkan batas penerimaan jauh lebih rendah.</li>
+    <li>Selalu cek dokumen spesifikasi proyek sebelum memutuskan lulus/gagal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — batas Evaluasi Zona untuk Mesin Resiprokal; mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>FAT Factory Acceptance Test; SAT Site Acceptance Test.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan batas yang lebih ketat antara kontrak OEM dan ISO 20816-3 saat komisioning unit baru.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur yang memuat batas Evaluasi Zona untuk Mesin Resiprokal: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Evaluasi Zona untuk Mesin Resiprokal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mesin baru di FAT umumnya diminta mencapai Zona A (≤ 1,4 mm/s untuk Group 2 rigid atau sesuai API), walaupun untuk operasi jangka panjang ISO mengizinkan Zona B (≤ 2,8 mm/s).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Catat selalu rujukan dokumen pembanding secara eksplisit pada lembar evaluasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas Evaluasi Zona untuk Mesin Resiprokal dan Mesin Berfondasi Lentur untuk dipakai pada bab berikutnya, "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi tata tertib pelaporan Bab 22.</p>
+  <p><strong>Sumber:</strong> ISO 20816-3:2022, Klausul 5.</p>
 
   </details>
 
@@ -4695,312 +3694,250 @@
 <details>
 <summary><h2>Bab 18: Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas; Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas; Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas; Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kompresor piston dan genset diesel menghasilkan gaya dan momen guncang periodik beramplitudo besar pada frekuensi rendah. Isolasinya membutuhkan kombinasi pegas rendah frekuensi dan massa blok beton besar.</p>
 
   <details>
-  <summary><h3>A. Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>A. Karakteristik Gaya Inersia Primer (1×) dan Sekunder (2×)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenali dua sumber utama getaran mekanis pada mekanisme engkol-piston (slider-crank).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: tegangan luluh material, tegangan kerja terbesar, syarat diterima atau ditolak</li>
+    <li>Gaya inersia primer (1× RPM): F₁ = m_rec r ω² cos(ωt).</li>
+    <li>Gaya inersia sekunder (2× RPM): F₂ = m_rec r ω² (r/l) cos(2ωt).</li>
+    <li>Pada mesin 1 silinder, kedua gaya ini tidak saling meniadakan secara internal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>m_rec massa bolak-balik (kg); r jari-jari engkol (m); l panjang batang torak (m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Rasio panjang r/l umumnya 0,25–0,30 sehingga gaya sekunder sekitar 25–30% dari gaya primer.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas yang memuat isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kompresor 1 silinder pada 600 RPM membangkitkan gaya guncang kuat di 10 Hz (primer) dan 20 Hz (sekunder), menuntut isolator berfrekuensi alami ≤ 3 Hz.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Torsi pembakaran/kompresi juga membangkitkan momen guncang (rocking torque) terhadap sumbu poros.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan kebutuhan blok inersia Bab 20.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.8.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>B. Mengapa Mesin Silinder Tunggal Lebih Sulit Diisolasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan tingkat ketidakseimbangan bawaan mesin 1–2 silinder terhadap mesin 4–6 silinder sejajar atau V.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, umur pakai tersisa, pola kegagalan tipikal</li>
+    <li>Konfigurasi 4 silinder inline meniadakan gaya primer tetapi masih menyisakan gaya sekunder 2×.</li>
+    <li>Konfigurasi 6 silinder inline seimbang penuh untuk gaya primer dan sekunder.</li>
+    <li>Makin sedikit silinder, makin besar rasio massa blok beton yang diperlukan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>F_unbal gaya tak seimbang residu mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Untuk kompresor 1–2 silinder, gunakan blok inersia bermassa 3–5× massa mesin.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Genset diesel 6 silinder di ruang basement sering cukup memakai pegas baja 25 mm di atas rangka skid kaku, sedangkan kompresor 1 silinder menuntut blok beton berat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Konsultasikan data gaya dan momen tak seimbang langsung dari lembar data pabrikan mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Acuan praktis sebelum menetapkan ukuran blok beton Bab 20.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>C. Pemilihan Defleksi Tinggi dan Snubber Lateral</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Pada akhir subbab, pembaca sanggup membedakan isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas.</p>
+  <p>Menerapkan isolator pegas baja berdefleksi 25–50 mm yang dilengkapi penahan gerak samping (snubber).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: alternatif merek setara, ukuran pasang dan suaian, alternatif merek setara</li>
+    <li>Gaya guncang rendah frekuensi membutuhkan f_n di kisaran 2–3,5 Hz.</li>
+    <li>Tanpa snubber, mesin akan bergoyang terlalu jauh saat melintasi resonansi start/stop.</li>
+    <li>Jarak celah snubber dijaga agar tidak menyentuh saat kondisi tunak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>δ_st = 25–50 mm (f_n = 2,2–3,1 Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pastikan isolator memiliki rumah penahan lateral yang kaku atau peredam viskos opsional (viscous damper) untuk mesin besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas yang memuat isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kompresor 600 RPM (10 Hz) di atas pegas baja 40 mm (f_n = 2,49 Hz) memiliki rasio r = 4,01 sehingga efisiensi isolasi mencapai ~93%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa ruang gerak fleksibel pada seluruh pipa hisap, buang, dan selang bahan bakar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Terhubung langsung dengan Bab 3G dan Bab 19.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>D. Peran Redaman Tambahan (Viscous Damper) untuk Start/Stop</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan damper viskos paralel bersama pegas baja agar lonjakan resonansi singkat saat mesin dimatikan terkendali.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: toleransi selisih persen, pemeriksaan orde besaran, rumus perkiraan kasar</li>
+    <li>Pegas baja murni memiliki redaman sangat kecil (ζ ≈ 0,01).</li>
+    <li>Damper minyak/elastomer menaikkan ζ ke kisaran 0,08–0,15.</li>
+    <li>Mencegah mesin mengayun liar ketika putaran melambat melewati f_n.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ζ_opt kompromi redaman 0,08–0,15.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Evaluasi kenaikan kecil TR pada frekuensi operasi dibanding pengurangan besar puncak resonansi start/stop.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Penambahan damper ringan menaikkan TR di r = 4 dari 0,067 menjadi 0,085, namun memangkas lonjakan puncak saat resonansi (r = 1) dari 50× menjadi hanya 5×.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa kebocoran segel oli pada damper viskos secara berkala.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem isolasi mulai efektif di atas akar 2 kali fn, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Aplikasi langsung kurva trade-off Bab 1C.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>E. Isolasi Kompresor Terpasang di Atas Tangki (Tank-Mounted)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan keterbatasan unit kompresor kecil yang dibaut di atas tangki udara receiver dan cara menanganinya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: satuan tertukar, tanda tegangan terbalik, pembacaan alat ukur</li>
+    <li>Letakkan isolator di bawah kaki tangki receiver (bukan hanya di antara pompa dan tangki) agar pipa pengisi tetap aman.</li>
+    <li>Pastikan baut penahan lantai tidak dikencangkan mati hingga menekan karet habis.</li>
+    <li>Gunakan selang fleksibel untuk sambungan keluar tangki ke jaringan udara gedung.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Unit tank-mounted kompresor bengkel kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pasang pad elastomer tebal atau isolator karet di bawah keempat pelat kaki tangki.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas yang memuat isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Unit kompresor bengkel 5 HP yang dibaut kaku langsung ke lantai beton tipis menyebarkan dengung 15–30 Hz ke seluruh dinding ruang kerja di sebelahnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan kaki tangki diberi celah pengurasan air kondensasi di bagian bawah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan = jumlah koordinat bebas penentu gerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (isolasi mulai efektif di atas akar 2 kali fn); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kasus praktis yang sering ditemui pada industri skala kecil.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 32.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>F. Pembatasan Amplitudo Pipa Keluar Kompresor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencegah retak lelah pipa akibat goyangan besar rangka kompresor bolak-balik di atas pegas lunak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: margin keamanan terpilih, angka terpilih untuk gambar kerja, biaya dan ketersediaan</li>
+    <li>Simpangan dinamis kompresor: X = F_unbal / (m_total ω²).</li>
+    <li>Makin besar massa blok beton m_total, makin kecil simpangan X.</li>
+    <li>Target umum simpangan puncak rangka mesin &lt; 0,5–1,0 mm untuk melindungi pipa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Pembaca dikenalkan pada kosakata pokoknya — isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>X = F_unbal / (m_total ω²) pendekatan frekuensi tinggi (r ≫ 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Periksa apakah simpangan puncak X masih di bawah batas gerak lateral yang diizinkan konektor fleksibel pipa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas yang memuat isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) diterapkan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika gaya guncang F_unbal = 2.000 N pada 10 Hz (ω = 62,8 rad/s) dan massa total unit 500 kg, simpangan X ≈ 2.000/(500×3.948) = 1,01 mm; menambah blok beton 1.500 kg memangkas gerak menjadi 0,25 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus ini menjadi dasar penentuan rasio massa blok beton pada Bab 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 18 langsung ke Bab 19 dan Bab 20.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>G. Kesalahan Umum Mengisolasi Mesin Resiprokal Tanpa Blok Massa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengevaluasi bahaya meletakkan kompresor 1 silinder ringan langsung di atas pegas empuk tanpa tambahan inertia base.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: gaya tangensial (N), torsi terpasang (N·m), tegangan izin (MPa)</li>
+    <li>Gerak guncang bisa mencapai beberapa milimeter sehingga mematahkan konektor pipa dan kabel.</li>
+    <li>Menaikkan keausan dudukan motor dan memicu alarm trip getaran palsu.</li>
+    <li>Tidak direkomendasikan di luar unit kecil berperedam internal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio massa blok terhadap mesin ≥ 3:1 untuk mesin bolak-balik tak seimbang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tambahkan selalu massa inersia (beton atau baja) untuk menjinakkan amplitudo mesin bolak-balik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Memasang kompresor piston 300 kg langsung di atas pegas tanpa blok beton membuatnya melompat kasar setiap kali mulai bekerja dan segera merobek selang fleksibel dalam beberapa bulan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Perhatikan daya dukung lantai gedung terhadap tambahan berat blok beton.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas untuk dipakai pada bab berikutnya, "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi Getaran Mesin Reciprocating dengan Gaya Guncang Tak Merata Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+  <p>Pengantar langsung menuju perancangan blok beton Bab 20.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
@@ -5009,226 +3946,181 @@
 <details>
 <summary><h2>Bab 19: Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan; Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan; Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan; Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Konektor fleksibel pipa adalah pasangan wajib isolator mesin. Tanpa pemutus rambat pada pipa masuk dan keluar, getaran pompa atau kompresor langsung meloncat menuju dinding dan plafon gedung.</p>
 
   <details>
-  <summary><h3>A. Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>A. Jenis Konektor Fleksibel: Karet Bellow vs Braided Metal Hose</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan kemampuan isolasi, batas tekanan, dan batas suhu sambungan fleksibel karet terhadap selang anyaman baja tahan karat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: toleransi selisih persen, data ukur lapangan, toleransi selisih persen</li>
+    <li>Karet bellow (twin-sphere EPDM): atenuasi suara/getaran frekuensi tinggi sangat baik, terbatas suhu ~100°C dan tekanan moderat.</li>
+    <li>Braided metal hose (stainless steel): tahan suhu tinggi, uap, bahan kimia, dan tekanan tinggi.</li>
+    <li>Pemasangan harus memperhatikan arah arus aliran dan bebas puntir (torsion).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pressure thrust gaya dorong akibat tekanan internal pipa × luas efektif bellow.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pilih konektor sesuai media fluida, tekanan desain, suhu maksimum, dan kebutuhan gerak lateral.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan yang memuat perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF diterapkan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pompa air dingin chiller umumnya memakai twin-sphere EPDM rubber connector untuk memutus dengung 50–1.000 Hz, sedangkan kompresor gas panas wajib memakai braided stainless steel hose.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menekuk braided hose lebih tajam dari radius lengkung minimum pabrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Ke depan, hasilnya diteruskan ke "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melengkapi pencegahan vibration short-circuit Bab 4A.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>B. Bahaya Gaya Dorong Tekanan (Pressure Thrust) &amp; Tie Rods</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa konektor fleksibel menggelembung dan mendorong pompa secara aksial bila tidak ditahan jangkar pipa atau tie-rod.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: baris tabel bergeser, pembacaan alat ukur, pemeriksaan sebelum rakit</li>
+    <li>Gaya aksial hidrolik F_p = P × A_eff (dapat mencapai puluhan kN pada pipa besar).</li>
+    <li>Pada instalasi di atas pegas, gaya dorong ini dapat memiringkan pompa keluar dari sumbu kopling.</li>
+    <li>Solusi: gunakan control rod/tie-rod beralas bushing karet (elastomer grommet).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Istilah penyusunnya — perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P tekanan kerja (Pa); A_eff luas penampang efektif bellow (m²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>F_p = P × π D_eff² / 4.</li>
+    <li>Jangan pernah mengencangkan tie-rod dengan ring baja langsung tanpa bushing karet karena memicu short-circuit getaran!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan yang memuat perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pipa DN150 (D_eff ≈ 0,16 m, A_eff ≈ 0,020 m²) bertekanan 10 bar (1 MPa) menghasilkan gaya dorong aksial sebesar 20.000 N (2 ton!) pada pompa jika tanpa tie-rod atau jangkar pipa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa ketebalan dan kelenturan grommet karet pada control rod secara berkala.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem isolasi mulai efektif di atas akar 2 kali fn dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghindari kegagalan mekanis akibat pemasangan konektor fleksibel yang keliru.</p>
+  <p><strong>Sumber:</strong> Expansion Joint Manufacturers Association (EJMA) Standards &amp; ASHRAE Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>C. Pemasangan Tegak Lurus (90°) untuk Braided Hose</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa selang anyaman baja bekerja jauh lebih efektif meredam getaran bila dipasang tegak lurus terhadap arah getaran utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, syarat pembatal keputusan, margin keamanan terpilih</li>
+    <li>Braided metal hose kaku terhadap tarikan aksial tetapi sangat lentur terhadap lenturan lateral (geser).</li>
+    <li>Pasang pipa fleksibel tegak lurus terhadap arah gerak dominan mesin.</li>
+    <li>Bila butuh isolasi tiga sumbu, susun dua selang membentuk konfigurasi siku L.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kekakuan aksial k_ax ≫ kekakuan lateral k_lat pada selang logam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Orientasikan panjang selang paralel arah sumbu yang paling diam agar getaran dominan bekerja sebagai gerak geser.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem isolasi mulai efektif di atas akar 2 kali fn pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada pompa dengan getaran dominan horizontal tegak lurus poros, selang baja yang dipasang vertikal menyerap getaran jauh lebih baik dibanding dipasang lurus mendatar searah getaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sediakan ruang bebas agar selang tidak bergesekan dengan braket atau dinding.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Mengoptimalkan efektivitas pemutus rambat pada kompresor Bab 18.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>D. Isolasi Penembusan Dinding dan Lantai (Pipe Sleeves)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencegah pipa yang melewati lubang beton dinding/lantai bersentuhan langsung dengan struktur bangunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), lebar muka (mm), kekasaran permukaan Ra (µm)</li>
+    <li>Beri selubung pipa (sleeve) berdiameter 25–50 mm lebih besar dari pipa luar.</li>
+    <li>Isi celah melingkar dengan bahan elastis (karet sel tertutup, rockwool rapat, dan sealant fleksibel).</li>
+    <li>Dilarang keras menyemen mati celah pipa ke dinding.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Pembaca dikenalkan pada kosakata pokoknya — perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Resilient pipe sleeve pemutus kontak akustik pipa-gedung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pastikan pipa berada tepat di tengah sleeve tanpa kontak logam-ke-beton di sisi mana pun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan yang memuat perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pipa riser pompa yang menyentuh tepi lubang coran lantai beton ruang mekanikal langsung mengubah pelat lantai ruang di atasnya menjadi membran speaker raksasa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Gunakan firestop elastomeric khusus pada dinding tahan api (fire-rated wall).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian tak terpisahkan dari isolasi bangunan lantai atas Bab 21.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>E. Daftar Periksa Pemeliharaan Konektor Karet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali tanda penuaan elastomer (retak rambut, menggelembung, mengeras) sebelum terjadi pecah mendadak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, rentang putaran operasi, sifat material pada suhu kerja</li>
+    <li>Inspeksi visual tiap 6 bulan untuk mencari retak ozon, perubahan bentuk, atau rembesan.</li>
+    <li>Jadwalkan penggantian preventif umumnya tiap 5–8 tahun tergantung suhu dan tekanan.</li>
+    <li>Jangan pernah mengecat bagian karet konektor karena pelarut cat mempercepat kerapuhan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Istilah penyusunnya — perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Inspeksi visual preventif elastomer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Catat tanggal pemasangan pada tag logam kecil di dekat flange konektor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Konektor karet yang telah mengeras akibat suhu tinggi kehilangan kelenturannya dan berubah menjadi jembatan kaku yang menaikkan kebisingan pipa secara bertahap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Penggantian konektor wajib diikuti pemeriksaan ulang alignment pompa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan untuk dipakai pada bab berikutnya, "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem isolasi mulai efektif di atas akar 2 kali fn; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perpipaan Fleksibel sebagai Pemutus Rambat Getaran ke Struktur Bangunan: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
+  <p>Menjaga kinerja isolasi jangka panjang bersama Bab 4E.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 32.</p>
 
   </details>
 
@@ -5237,266 +4129,216 @@
 <details>
 <summary><h2>Bab 20: Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas; Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas; Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas; Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Blok inersia beton (inertia base) menambah massa m secara ekonomis di atas isolator. Langkah ini menurunkan amplitudo goyangan mesin, merendahkan pusat massa, dan menjaga keselarasan rangka pompa.</p>
 
   <details>
-  <summary><h3>A. Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>A. Tiga Fungsi Utama Blok Inersia Beton</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan manfaat dinamis penambahan massa beton bertulang di bawah rangka mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: torsi terpasang (N·m), modul atau diametral pitch, modul atau diametral pitch</li>
+    <li>Memperkecil amplitudo gerak mesin pada frekuensi kerja (X = F / (m ω²)).</li>
+    <li>Menurunkan titik pusat gravitasi (h_cg) sehingga mengurangi goyangan rocking.</li>
+    <li>Memberikan dudukan sangat kaku yang menjaga alignment motor-pompa dan menahan dorongan pipa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Inertia base rangka baja berisi coran beton bertulang (ρ ≈ 2.400 kg/m³).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Volume beton V = m_target / 2.400 (m³).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas diambil kasus yang memuat pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, lalu pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menambahkan blok beton 1.200 kg (0,5 m³) di bawah pompa 400 kg membuat total massa menjadi 1.600 kg sehingga amplitudo gerak dinamis pompa anjlok menjadi hanya ¼ (25%) dari semula.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Blok beton harus mampu didukung oleh kapasitas beban mati lantai struktur gedung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Ke depan, hasilnya diteruskan ke "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengikuti prinsip penurunan amplitudo mesin Bab 18F.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>B. Rasio Massa Blok Rekomendasi untuk Berbagai Mesin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Pada akhir subbab, pembaca sanggup membedakan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas.</p>
+  <p>Menyajikan panduan cepat menentukan massa blok beton sebagai kelipatan massa mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: sifat material pada suhu kerja, rentang putaran operasi, koefisien gesek permukaan kontak</li>
+    <li>Pompa sentrifugal: 1,5–2,0× massa unit (termasuk air).</li>
+    <li>Kipas sentrifugal / AHU besar: 1,5–2,0× massa unit.</li>
+    <li>Kompresor resiprokal / genset: 3,0–5,0× massa unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_m = m_blok / m_mesin rasio massa blok.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>m_total = m_mesin + m_blok.</li>
+    <li>Periksa ulang pilihan kapasitas isolator untuk memikul m_total (bukan m_mesin saja!).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas yang memuat pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan diterapkan pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Unit pompa 400 kg memakai blok beton 800 kg (rasio 2,0×) sehingga keempat isolator dipilih untuk total 1.200 kg (300 kg per kaki, bukan 100 kg).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Di lantai atas gedung, periksa beban per m² terhadap batas desain insinyur sipil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi proses pemilihan katalog isolator Bab 15.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>C. Mengapa Blok Beton Tidak Mengubah Nilai r Jika Defleksi Tetap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Meluruskan salah paham umum bahwa menambah beton otomatis memperbaiki efisiensi isolasi TR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: ukuran akhir siap gambar, ukuran akhir siap gambar, data beban dan putaran</li>
+    <li>Frekuensi alami f_n ditentukan oleh defleksi statik δ_st = m·g / k.</li>
+    <li>Jika isolator disesuaikan agar δ_st tetap sama (misal 25 mm), maka f_n, r, dan TR tidak berubah.</li>
+    <li>Keuntungan blok beton adalah menurunkan amplitudo gerak X mesin dan menstabilkan pusat massa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f_n = 15,76 / √δ_mm tetap konstan selama δ_mm tetap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: isolasi mulai efektif di atas akar 2 kali fn. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan blok beton untuk meredam goyangan mesin/gaya pipa, bukan sebagai pengganti defleksi isolator.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pompa 400 kg di atas pegas 25 mm maupun pompa + blok beton 1.600 kg di atas pegas 25 mm sama-sama memiliki f_n = 3,15 Hz dan TR yang identik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Bila beton hanya diletakkan di atas pegas lama yang sama tanpa diganti, defleksi pegas akan meningkat 4× dan berisiko membuat pegas rapat (bottom out).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem isolasi mulai efektif di atas akar 2 kali fn, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menguatkan pemahaman fisika dasar Bab 1 dan Bab 3.</p>
+  <p><strong>Sumber:</strong> Rao, S. S. (2018), Mechanical Vibrations (Ed. 6 SI), Subbab 9.10.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>D. Menurunkan Titik Pusat Gravitasi (h_cg) terhadap Rocking</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung posisi pusat massa gabungan mesin + blok beton agar stabilitas terhadap momen guncang meningkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: baris beban terdekat, nomor tabel dan edisi standar, satuan kepala kolom</li>
+    <li>Pusat massa gabungan z_cg = (m₁ z₁ + m₂ z₂) / (m₁ + m₂).</li>
+    <li>Blok tebal yang diletakkan rendah menarik z_cg jauh mendekati bidang isolator.</li>
+    <li>Mengurangi lengan momen goyangan akibat gaya horizontal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>z_cg tinggi pusat massa gabungan dari bidang tumpuan isolator (m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Target praktis: rasio lebar kaki isolator terhadap tinggi pusat massa gabungan B / z_cg ≥ 1,5.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas yang memuat pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan = jumlah koordinat bebas penentu gerak diterapkan pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mesin tinggi (z₁ = 0,8 m, 400 kg) di atas blok beton rendah (z₂ = 0,15 m, 800 kg) memiliki pusat massa gabungan turun tajam ke z_cg = (400×0,8 + 800×0,15)/1.200 = 0,37 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk stabilitas ekstra pada mesin sangat tinggi, isolator dapat dipasang sejajar tepi atas blok (recessed pocket mount).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyelesaikan masalah mode goyangan 6-DOF Bab 3E.</p>
+  <p><strong>Sumber:</strong> Harris, C. M., &amp; Piersol, A. G. (2002), Harris&#x27; Shock and Vibration Handbook (Ed. 5), Bab 30.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>E. Penempatan Blok di Atas Lantai Tanah vs Lantai Atas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan blok beton tertanam (floor slab foundation) di lantai dasar terhadap inertia base mengambang di atas pegas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: tegangan kerja terbesar, kriteria kekakuan, syarat diterima atau ditolak</li>
+    <li>Di lantai dasar tanah, blok beton masif beristirahat di atas tanah/bantalan elastomer penuh.</li>
+    <li>Di lantai atas, inertia base diletakkan di atas pegas baja dengan celah udara bebas di bawahnya.</li>
+    <li>Sediakan celah minimal 25–50 mm di bawah inertia base untuk memudahkan inspeksi dan pembersihan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Istilah penyusunnya — pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Clearance bawah inertia base ≥ 25 mm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan rangka baja saluran (channel steel frame) dengan tulangan besi menyilang untuk mencegah retak beton.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas diambil kasus yang memuat pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman, lalu pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Rangka inertia base standar berketebalan 150–250 mm diisi beton K-300 yang dicor di tempat setelah pelat baja diratakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Tunggu pengeringan beton minimal 7–14 hari sebelum menurunkan beban mesin berat di atasnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas dengan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Jembatan praktis menuju topik isolasi lantai atas Bab 21.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>F. Kesalahan Umum Mengabaikan Beban Dinamis Sambungan Lantai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan berat blok beton tidak menyebabkan lendutan statik lantai atas yang menurunkan frekuensi alami gedung mendekati RPM mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: perubahan warna permukaan, perubahan warna permukaan, retak permukaan</li>
+    <li>Tambahan beban berat di tengah bentang lantai beton menurunkan frekuensi alami pelat lantai (f_lantai).</li>
+    <li>Jika f_lantai turun mendekati f_d mesin, lantai akan beresonansi.</li>
+    <li>Konsultasikan posisi blok kepada insinyur struktur (sedapat mungkin dekat kolom atau balok utama).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f_lantai frekuensi alami lentur pelat lantai (Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Letakkan unit berat bermassa beton tepat di atas balok induk atau dekat kolom penyangga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Meletakkan inertia base 3 ton tepat di tengah bentang pelat lantai tipis meningkatkan risiko lendutan berlebih dan transmisi dengung ke ruangan di bawahnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai batas cakupan, analisis seismik dan struktur bangunan lengkap berada di luar seri ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas untuk dipakai pada bab berikutnya, "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pondasi Blok Beton sebagai Penambah Massa Sistem Isolasi Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Selaras dengan prinsip penempatan beban balok Buku 32.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
@@ -5505,312 +4347,250 @@
 <details>
 <summary><h2>Bab 21: Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas; Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas; Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas; Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mesin yang lulus Zona B di ruang atap atau lantai atas tetap dapat memicu keluhan pusing atau dengung pada penghuni kantor di bawahnya. Bab ini membahas cara mengukur getaran rendah lantai gedung dengan benar.</p>
 
   <details>
-  <summary><h3>A. Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>A. Perbedaan Tingkat Getaran Mesin vs Kenyamanan Lantai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan orde magnitudo getaran mesin (1–5 mm/s) terhadap ambang batas kepekaan manusia di lantai gedung (~0,1–0,5 mm/s).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: satuan kepala kolom, kolom putaran atau ukuran, satuan kepala kolom</li>
+    <li>Manusia mulai merasakan getaran lantai pada kecepatan sekitar 0,10–0,15 mm/s RMS.</li>
+    <li>Pada 0,30–0,50 mm/s RMS, penghuni kantor mulai terganggu dan merasa tidak nyaman.</li>
+    <li>Evaluasi kenyamanan manusia merujuk pedoman seperti ISO 2631-2 (bukan ISO 20816-3!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ambang persepsi manusia (~0,1 mm/s RMS); evaluasi kenyamanan ISO 2631-2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jangan menggunakan batas ISO 20816-3 (2,8 mm/s) untuk menjawab keluhan getaran lantai kantor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas diambil kasus yang memuat pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel, lalu pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Ruang kerja yang mengalami getaran lantai 0,6 mm/s RMS akibat chiller di lantai atas sangat aman secara struktur dan mesin, tetapi sudah memicu keluhan berat dari pegawai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Batas kenyamanan sangat bergantung pada jenis ruang (rumah sakit/laboratorium jauh lebih ketat dari gudang).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas wawasan aplikasi pengukuran di luar rumah bantalan.</p>
+  <p><strong>Sumber:</strong> ISO 2631-2 (Evaluation of human exposure to whole-body vibration - Continuous and shock-induced vibrations in buildings).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>B. Pemilihan Sensor Sensitivitas Tinggi (500 mV/g – 1 V/g)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa akselerometer industri 100 mV/g kurang peka untuk mengukur getaran lantai gedung sangat halus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: tegangan luluh material, faktor keamanan beban tak pasti, batas defleksi fungsional</li>
+    <li>Getaran lantai 0,1 mm/s pada 20 Hz hanya memiliki percepatan ~0,0013 g RMS (1,3 mg).</li>
+    <li>Sensor 100 mV/g hanya mengeluarkan tegangan 0,13 mV (hampir tenggelam di noise floor).</li>
+    <li>Sensor seismik 500–1.000 mV/g menghasilkan sinyal 5–10× lebih besar dan jauh lebih bersih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sensor seismik / low-noise accelerometer (500 mV/g atau 1.000 mV/g, f_L ≤ 0,2 Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan dudukan tiga kaki berat atau lem tipis langsung ke lantai beton terbuka (bukan di atas karpet tebal!).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengukur lantai di atas karpet atau lantai kayu berongga dapat mendistorsi pembacaan hingga 50%; singkap karpet atau ukur pada alas beton/kolom terdekat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan tidak ada langkah kaki orang berjalan di sekitar sensor selama perekaman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
+  <p>Menerapkan panduan sensitivitas sensor dari Bab 5C.</p>
+  <p><strong>Sumber:</strong> ISO 5348:2021 &amp; Panduan Aplikasi Sensor Seismik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
+  <summary><h3>C. Uji Mati-Nyala (ON/OFF Test) untuk Membuktikan Sumber</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan perbandingan spektrum FFT lantai saat mesin mati (background) vs hidup guna membuktikan keterkaitan sebab-akibat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: retak permukaan, retak permukaan, retak permukaan</li>
+    <li>Rekam spektrum lantai saat mesin target mati sebagai noise floor lingkungan (lalu lintas, lift, dll.).</li>
+    <li>Nyalakan mesin target hingga stabil lalu rekam ulang pada titik lantai yang sama.</li>
+    <li>Puncak tajam tepat di f_1x mesin yang muncul hanya saat ON menjadi bukti kuat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Pembaca dikenalkan pada kosakata pokoknya — pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ΔA = A_ON - A_OFF kontribusi murni mesin target.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bandingkan frekuensi puncak lantai terhadap 1× dan 2× RPM seluruh mesin di lantai atas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika lantai ruang rapat bergetar pada 24,7 Hz tepat saat kipas 1.480 RPM (24,67 Hz) dinyalakan dan menghilang saat dimatikan, sumber gangguan terkonfirmasi tanpa keraguan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Lakukan uji ON/OFF minimal dua kali untuk memastikan konsistensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
+  <p>Penerapan langsung pengenalan puncak non-sinkron Bab 8C.</p>
+  <p><strong>Sumber:</strong> ISO 2631-2 &amp; ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>D. Aturan Praktis Defleksi Isolator Lantai Atas (2× Lantai Tanah)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa mesin di lantai beton bentang panjang menuntut isolator lebih lunak dibanding di lantai dasar tanah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: batas putaran katalog, alternatif merek setara, ukuran pasang dan suaian</li>
+    <li>Pelat lantai atas bersifat lentur sehingga kekakuan tumpuan gedung ikut bekerja seri dengan isolator.</li>
+    <li>Defleksi isolator harus jauh lebih besar dari lendutan statik pelat lantai (biasanya δ_iso ≥ 10 × δ_lantai).</li>
+    <li>ASHRAE menyarankan pemilihan defleksi 2× lebih besar dari standar lantai dasar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>δ_lantai lendutan statik pelat lantai akibat beban unit (mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Jika lantai dasar cukup dengan karet 6 mm, gunakan pegas baja 25–50 mm di lantai atas bentang lebar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kipas 1.200 RPM di lantai atap beton bentang 9 m yang semula memakai karet 8 mm (memicu dengung ruang bawah) menjadi tenang total setelah dinaikkan ke pegas baja 50 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Periksa pula seluruh sambungan pipa riser dan gantungan pegasnya (Bab 4B &amp; 19D).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
+  <p>Melengkapi tabel defleksi statik Bab 3C.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>E. Pemetaan Titik Ukur Lantai dan Deteksi Resonansi Pelat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengukur grid sederhana (tengah bentang vs dekat kolom) untuk memastikan apakah pelat lantai sedang beresonansi lokal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: pembanding dua kriteria, data ukur lapangan, nama pemeriksa dan tanggal</li>
+    <li>Amplitudo puncak selalu berada di tengah bentang antar kolom (antinode mode 1 lantai).</li>
+    <li>Dekat kolom utama, getaran lantai paling kecil.</li>
+    <li>Rekomendasi praktis: geser posisi mesin mendekati balok induk/kolom bila memungkinkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Peta getaran grid lantai (mm/s RMS).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Ukur minimal 3 titik: di bawah mesin, tengah bentang lantai, dan dekat kolom struktural.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila tengah bentang bergetar 5× lebih besar dari bawah kolom pada frekuensi tunggal 15 Hz, hal tersebut menandakan resonansi lokal pelat lantai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Modifikasi struktur pelat lantai harus selalu dirancang oleh insinyur struktur bersertifikat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Sejalan dengan konsep antinode balok Buku 32 Bab 7.</p>
+  <p><strong>Sumber:</strong> ISO 2631-2.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>F. Memisahkan Getaran Struktural dari Kebisingan Udara (Airborne)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan apakah keluhan penghuni disebabkan rambat getaran struktur atau bunyi bising yang lolos lewat pintu/ducting.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: koreksi setempat yang sah, pembacaan alat ukur, daftar periksa satu halaman</li>
+    <li>Bila getaran lantai tinggi dan terasa di kaki/kursi → structure-borne vibration (fokus isolator &amp; hanger).</li>
+    <li>Bila getaran lantai sangat kecil (&lt; 0,05 mm/s) namun suara dengung keras → airborne noise (fokus insulasi akustik dinding/ducting).</li>
+    <li>Menghindari biaya mahal mengganti isolator bila masalah aslinya adalah celah pintu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Getaran Mekanik — isolasi mulai efektif di atas akar 2 kali fn. Unsur istilah yang menyusunnya (pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Structure-borne (rambat padat) vs airborne (rambat udara).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Ukur getaran lantai menggunakan akselerometer seismik dan suara ruangan menggunakan sound level meter (dBA) secara bersamaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas diambil kasus yang memuat pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengganti pegas mesin tidak akan menurunkan kebisingan dengung bila suara justru bocor lewat lubang ducting tanpa peredam suara (silencer).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan akustik udara lengkap berada di luar cakupan Buku 33.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas dengan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Diagnosis jalur rambat sebelum melakukan investasi perbaikan besar.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>G. Batas Cakupan Terhadap Getaran Seismik Bangunan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan bahwa teknik isolasi mesin Buku 33 tidak dirancang untuk menggantikan rekayasa tahan gempa struktur gedung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, biaya dan ketersediaan, syarat pembatal keputusan</li>
+    <li>Isolasi mesin bertujuan menahan gangguan harmonik kontinu frekuensi tinggi (&gt; 5 Hz).</li>
+    <li>Isolasi seismik gedung menghadapi gempa frekuensi sangat rendah (0,2–3 Hz) dengan simpangan ratusan milimeter.</li>
+    <li>Pegas mesin hanya perlu dilengkapi seismic restraint (penahan gempa) agar tidak terlempar saat gempa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Seismic snubber / restraint untuk mesin di daerah rawan gempa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pastikan penahan gempa memiliki celah bebas agar tidak menghambat isolasi selama operasi normal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada bangunan di zona gempa, pegas terbuka wajib menggunakan tipe housed/restrained spring isolator yang bersertifikat tahan gaya lateral gempa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Sesuai Batas Cakupan header buku: isolasi getaran seismik bangunan berada di luar cakupan seri ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas untuk dipakai pada bab berikutnya, "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran Getaran Bangunan akibat Mesin di Lantai Atas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Menjaga disiplin batas ruang lingkup seluruh buku.</p>
+  <p><strong>Sumber:</strong> ASHRAE Handbook - HVAC Applications, Bab 48.</p>
 
   </details>
 
@@ -5819,231 +4599,180 @@
 <details>
 <summary><h2>Bab 22: Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor; Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor; Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor; Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sebuah laporan evaluasi getaran yang baik harus dapat dibaca dan ditindaklanjuti oleh manajer pabrik dalam 2 menit, sekaligus cukup lengkap secara teknis untuk diaudit insinyur lain satu tahun kemudian.</p>
 
   <details>
-  <summary><h3>A. Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
+  <summary><h3>A. Anatomi Laporan Evaluasi ISO 20816 Satu Halaman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok laporan Evaluasi Zona dengan Foto Titik Ukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun struktur baku laporan ringkas mulai dari ringkasan eksekutif, tabel status zona, hingga tindakan selanjutnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk laporan Evaluasi Zona dengan Foto Titik Ukur</li>
-    <li>Pokok sketsa Arah Sensor pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: perkakas pemasangan, perkakas pemasangan, ketersediaan suku cadang</li>
+    <li>Bagian 1: Identitas mesin, tanggal ukur, kondisi operasi (RPM, beban), dan standar acuan beserta edisinya.</li>
+    <li>Bagian 2: Tabel pembacaan mm/s RMS (H, V, A) diberi warna status Zona A/B/C/D.</li>
+    <li>Bagian 3: Foto titik ukur + sketsa arah sensor + ringkasan tindak lanjut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — laporan Evaluasi Zona dengan Foto Titik Ukur; sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Executive summary status zona warna (A=hijau tua, B=hijau/kuning muda, C=oranye, D=merah).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Sajikan angka tertinggi (worst-case reading) dan status zona di baris paling atas laporan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor yang memuat laporan Evaluasi Zona dengan Foto Titik Ukur: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada laporan Evaluasi Zona dengan Foto Titik Ukur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Manajer operasional dapat langsung melihat bahwa 1 unit berstatus Zona C memerlukan penjadwalan inspeksi tanpa harus membolak-balik 15 halaman grafik spektrum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Lampiran spektrum FFT mentah tetap disisipkan di halaman belakang untuk referensi teknis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Ke depan, hasilnya diteruskan ke "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mewujudkan standar kelengkapan Bab 9G dan Bab 10.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
+  <summary><h3>B. Standar Foto Titik Ukur dan Pemberian Label Digital</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai laporan Evaluasi Zona dengan Foto Titik Ukur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan aturan pengambilan foto dokumentasi mesin agar posisi tempel sensor selalu jelas dan tidak ambigu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk laporan Evaluasi Zona dengan Foto Titik Ukur</li>
-    <li>Pokok sketsa Arah Sensor pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, data ukur lapangan, catatan pada lembar hitung</li>
+    <li>Ambil satu foto keseluruhan unit (wide shot) yang menampilkan motor, kopling, mesin, dan isolator.</li>
+    <li>Tambahkan tanda panah/lingkaran digital bertuliskan kode titik (M-DE, M-NDE, P-DE, P-NDE).</li>
+    <li>Ambil foto jarak dekat apabila ada anomali visual (baut longgar, karet isolator retak, atau stopper menyentuh).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Getaran Mekanik: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — laporan Evaluasi Zona dengan Foto Titik Ukur; sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Visual mapping pemetaan foto kode titik ukur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pastikan pencahayaan cukup dan tidak ada tangan/kabel yang menutupi rumah bantalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laporan Evaluasi Zona dengan Foto Titik Ukur dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laporan Evaluasi Zona dengan Foto Titik Ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Memberi label digital &#x27;P-DE-H: 3,6 mm/s (Zona C)&#x27; tepat di atas foto pompa menghilangkan 100% keraguan tim mekanik tentang sisi mana yang harus diperiksa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu ikuti izin kamera dan kebijakan keselamatan area pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan = jumlah koordinat bebas penentu gerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menerapkan hasil arsip foto dari Bab 16E.</p>
+  <p><strong>Sumber:</strong> Praktik terbaik pelaporan ISO 20816.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
+  <summary><h3>C. Sketsa Arah Sensor Ortogonal (H, V, A)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Pada akhir subbab, pembaca sanggup membedakan laporan Evaluasi Zona dengan Foto Titik Ukur dari sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor.</p>
+  <p>Menyertakan diagram panah arah sumbu sederhana agar pembacaan horizontal, vertikal, dan aksial tidak pernah tertukar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk laporan Evaluasi Zona dengan Foto Titik Ukur</li>
-    <li>Pokok sketsa Arah Sensor pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: baris tabel bergeser, satuan tertukar, satuan tertukar</li>
+    <li>Tandai arah poros sebagai sumbu Aksial (A).</li>
+    <li>Arah tegak lurus poros mendatar sebagai Horizontal (H), dan tegak ke atas sebagai Vertikal (V).</li>
+    <li>Sertakan pula keterangan sisi kiri/kanan atau arah pandang (misal &#x27;dilihat dari belakang motor&#x27;).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Pembaca dikenalkan pada kosakata pokoknya — laporan Evaluasi Zona dengan Foto Titik Ukur; sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Diagram sistem koordinat lokal unit mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan simbol standar segitiga/panah kecil di atas foto atau sketsa kotak blok sederhana.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor yang memuat laporan Evaluasi Zona dengan Foto Titik Ukur: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada laporan Evaluasi Zona dengan Foto Titik Ukur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pompa vertikal (vertical inline pump), arah Horizontal perlu diberi keterangan tambahan (misal H1 sejajar pipa, H2 tegak lurus pipa) agar konsisten tiap bulan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Arah aksial pada satu sisi bisa berlawanan tanda positif/negatif tergantung orientasi sensor; konsistensikan sisi hadap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencegah kebingungan koordinat Bab 10A.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016, Klausul 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>D. Menyajikan Grafik Tren Sederhana dan Perbandingan Baseline</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok laporan Evaluasi Zona dengan Foto Titik Ukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menampilkan perkembangan nilai mm/s RMS dari 3–6 pengukuran terakhir agar pembaca langsung melihat apakah masalah stabil atau memburuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk laporan Evaluasi Zona dengan Foto Titik Ukur</li>
-    <li>Pokok sketsa Arah Sensor pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: perbandingan antar-kandidat, biaya dan ketersediaan, perbandingan antar-kandidat</li>
+    <li>Tampilkan garis batas B/C dan C/D secara horizontal di grafik tren.</li>
+    <li>Beri penanda vertikal bila pernah dilakukan perbaikan (penggantian bantalan, alignment, atau isolator).</li>
+    <li>Jangan memotong sumbu Y di atas nol karena melebih-lebihkan perubahan kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Istilah penyusunnya — laporan Evaluasi Zona dengan Foto Titik Ukur; sketsa Arah Sensor: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Grafik tren deret waktu (time-series trend).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Sertakan nilai perubahan dari baseline (+ΔV mm/s dan +%) pada kotak keterangan grafik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus laporan Evaluasi Zona dengan Foto Titik Ukur dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan = jumlah koordinat bebas penentu gerak pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data laporan Evaluasi Zona dengan Foto Titik Ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua mesin sama-sama di 2,7 mm/s RMS (Zona B): mesin pertama stabil di 2,6–2,7 selama 2 tahun (aman), sedangkan mesin kedua melonjak dari 1,0 ke 2,7 dalam 1 bulan (darurat diselidiki).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan seluruh titik pada grafik memakai pita frekuensi dan metode pemasangan yang sama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+  <p>Visualisasi langsung Criterion II Bab 9D.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 (Criterion II).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>E. Bahasa Laporan Objektif Tanpa Spekulasi Berlebih</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Pada akhir subbab, pembaca sanggup membedakan laporan Evaluasi Zona dengan Foto Titik Ukur dari sketsa Arah Sensor: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor.</p>
+  <p>Menjaga kredibilitas laporan evaluasi dengan memisahkan secara tegas antara fakta terukur dan hipotesis pemeriksaan lanjutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk laporan Evaluasi Zona dengan Foto Titik Ukur</li>
-    <li>Pokok sketsa Arah Sensor pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: putaran poros (rpm), torsi terpasang (N·m), gaya tangensial (N)</li>
+    <li>Tulis fakta: &#x27;P-DE Horizontal tercatat 3,6 mm/s RMS pada pita 10–1.000 Hz, melampaui batas Zona B/C (2,8 mm/s)&#x27;.</li>
+    <li>Hindari klaim tanpa bukti: &#x27;Bantalan pasti pecah minggu depan&#x27;.</li>
+    <li>Gunakan frasa rekomendasi berbasis bukti untuk tahap pemeriksaan berikutnya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF. Unsur istilah yang menyusunnya (laporan Evaluasi Zona dengan Foto Titik Ukur; sketsa Arah Sensor: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemisahan tegas antara observasi terukur, status zona, dan saran inspeksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Akhiri setiap laporan dengan tabel aksi: No | Temuan | Prioritas | Rekomendasi Pemeriksaan | Target Tanggal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor diambil kasus yang memuat laporan Evaluasi Zona dengan Foto Titik Ukur, lalu laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem derajat kebebasan = jumlah koordinat bebas penentu gerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data laporan Evaluasi Zona dengan Foto Titik Ukur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Laporan yang objektif dan terukur memudahkan tim manajemen menyetujui anggaran perbaikan serta menjaga kepercayaan jangka panjang terhadap hasil inspeksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menghindari tanggung jawab hukum atau bongkar-pasang sia-sia akibat diagnosis dini yang salah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor untuk dipakai pada bab berikutnya, "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan laporan Evaluasi Zona dengan Foto Titik Ukur dan Sketsa Arah Sensor dengan pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan prinsip pengambilan keputusan akhir di Bab 23.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
@@ -6052,272 +4781,218 @@
 <details>
 <summary><h2>Bab 23: Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sunyi yang Dirancang: Isolasi Getaran, Pengukuran, dan Evaluasi ISO 20816" (rumpun Getaran Mekanik). Isi bab bergerak melalui keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis; Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis; Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis; Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi getaran, pengukuran, dan evaluasi ISO 20816 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum protokol keputusan yang aman dan disiplin ketika sebuah mesin tercatat memasuki Zona C atau Zona D, memisahkan evaluasi keparahan dari diagnosis akar masalah.</p>
 
   <details>
-  <summary><h3>A. Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
+  <summary><h3>A. Prinsip Emas: Evaluasi Zona ≠ Diagnosis Akar Masalah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan Tindak Lanjut dari Zona C dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan batas profesional antara mengatakan &#x27;seberapa parah mesin bergetar&#x27; dengan &#x27;apa penyebab pastinya&#x27;.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk keputusan Tindak Lanjut dari Zona C</li>
-    <li>Pokok d tanpa Melompat ke Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, rekaman alasan teknis, perbandingan antar-kandidat</li>
+    <li>ISO 20816 adalah alat saring keparahan (severity screening), bukan alat diagnosis otomatis.</li>
+    <li>Satu nilai 5,0 mm/s RMS dapat disebabkan oleh unbalance, misalignment, baut kendor, atau resonansi.</li>
+    <li>Membongkar mesin tanpa pemeriksaan awal sering mengulang masalah yang sama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Getaran Mekanik — resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Pembaca dikenalkan pada kosakata pokoknya — keputusan Tindak Lanjut dari Zona C; d tanpa Melompat ke Diagnosis: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Screening (evaluasi zona) vs Diagnosis (analisis akar masalah lanjutan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Laporkan status zona terlebih dahulu, lalu arahkan pemeriksaan awal yang berisiko rendah dan cepat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis diambil kasus yang memuat keputusan Tindak Lanjut dari Zona C, lalu keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan Tindak Lanjut dari Zona C dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tim yang langsung mengganti bantalan saat melihat Zona C pada pompa tanpa memeriksa kelonggaran baut kaki hanya mendapati pompa kembali ke Zona C sehari setelah dinyalakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnosis mendalam (envelope, fase, ODS, FEA) masuk ke ranah Perawatan Prediktif dan buku lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Ke depan, hasilnya diteruskan ke "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis dengan pakem isolasi mulai efektif di atas akar 2 kali fn; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sejalan dengan Batas Cakupan header buku ini.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya</h3></summary>
+  <summary><h3>B. Protokol Aksi Cepat Saat Mesin Masuk Zona C</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan Tindak Lanjut dari Zona C dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun urutan lima langkah pemeriksaan cepat dan aman ketika hasil pengukuran pertama kali menembus batas B/C.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk keputusan Tindak Lanjut dari Zona C</li>
-    <li>Pokok d tanpa Melompat ke Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: torsi terpasang (N·m), lebar muka (mm), tegangan izin (MPa)</li>
+    <li>1. Validasi pengukuran (ulangi titik ukur, pastikan kabel terikat, bebas overload, kondisi beban normal).</li>
+    <li>2. Periksa visual sekitar (baut jangkar longgar, isolator rusak/short-circuit, pipa bergetar).</li>
+    <li>3. Perpendek interval pemantauan (misal mingguan).</li>
+    <li>4. Rujuk spektrum ke tim diagnosis/alignment.</li>
+    <li>5. Jadwalkan perbaikan terencana sebelum mencapai Zona D.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%. Unsur istilah yang menyusunnya (keputusan Tindak Lanjut dari Zona C; d tanpa Melompat ke Diagnosis: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Zona C: operasi terbatas hingga kesempatan perbaikan terdekat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Catat nilai tertinggi dan pastikan tidak ada kenaikan cepat harian yang menuju Zona D.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis diambil kasus yang memuat keputusan Tindak Lanjut dari Zona C, lalu keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan Tindak Lanjut dari Zona C dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Verifikasi ulang cepat pada pompa 45 kW yang baru terbaca Zona C berhasil menemukan bahwa satu baut pelat dasar kendor setengah putaran; setelah dikencangkan sesuai torsi, getaran turun ke 1,9 mm/s (Zona B).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan menunda penjadwalan perbaikan bila grafik tren terus menanjak tajam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Operasionalisasi langsung definisi Zona C Bab 9B.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 20816-3:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
+  <summary><h3>C. Protokol Aksi Darurat Saat Mesin Masuk Zona D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Pada akhir subbab, pembaca sanggup membedakan keputusan Tindak Lanjut dari Zona C dari d tanpa Melompat ke Diagnosis: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis.</p>
+  <p>Menetapkan langkah pengendalian risiko segera ketika getaran cukup besar untuk merusak mesin secara cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk keputusan Tindak Lanjut dari Zona C</li>
-    <li>Pokok d tanpa Melompat ke Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: rentang putaran operasi, pengaruh beban kejut, asumsi beban statis ekivalen</li>
+    <li>Validasi cepat (tanpa berdiri di garis lemparan komponen berputar berbahaya!).</li>
+    <li>Segera lapor supervisor operasi dan pemeliharaan untuk evaluasi pengurangan beban atau penghentian terkendali (controlled shutdown).</li>
+    <li>Dilarang menjalankan mesin tanpa pengawasan sampai sumber bahaya diamankan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Getaran Mekanik — rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Pembaca dikenalkan pada kosakata pokoknya — keputusan Tindak Lanjut dari Zona C; d tanpa Melompat ke Diagnosis: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Zona D: risiko kerusakan tinggi; tidak layak dioperasikan terus-menerus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: isolasi mulai efektif di atas akar 2 kali fn. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
   <ul>
-    <li>Tulis ulang soal keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa sekaligus suhu rumah bantalan, suara ketukan keras, dan kebocoran oli/seal sebagai tanda bahaya tambahan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis diambil kasus yang memuat keputusan Tindak Lanjut dari Zona C, lalu keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan Tindak Lanjut dari Zona C dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bila kipas utama pabrik melonjak ke 9,5 mm/s RMS (Zona D pada Group 2 flexible &gt; 7,1 mm/s) disertai suhu bantalan naik drastis, penghentian terkendali menyelamatkan poros dari bengkok permanen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Keputusan mematikan mesin proses kritis selalu berkoordinasi dengan prosedur K3 (LOTO) dan operasi pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis dengan pakem frekuensi natural fn = (1/2pi) akar(k/m) sistem SDOF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Operasionalisasi langsung definisi Zona D Bab 9B.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 20816-3:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah</h3></summary>
+  <summary><h3>D. Daftar Periksa Faktor Luar Sebelum Membongkar Mesin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keputusan Tindak Lanjut dari Zona C — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan masalah eksternal yang murah diperbaiki telah disingkirkan sebelum mengeluarkan biaya bongkar besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk keputusan Tindak Lanjut dari Zona C</li>
-    <li>Pokok d tanpa Melompat ke Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: ukuran akhir siap gambar, margin terhadap batas izin, pencatatan hasil antara</li>
+    <li>Apakah ada baut pengiriman/stopper isolator yang masih mengunci?</li>
+    <li>Apakah beban proses atau bukaan katup berubah drastis (kavitasi)?</li>
+    <li>Apakah ada getaran menular dari mesin tetangga yang sedang rusak?</li>
+    <li>Apakah baut kaki/fondasi longgar (soft foot)?</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Getaran Mekanik: derajat kebebasan = jumlah koordinat bebas penentu gerak. Unsur istilah yang menyusunnya (keputusan Tindak Lanjut dari Zona C; d tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Quick external checklist 5 menit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Uji satu per satu faktor eksternal berbiaya nol sebelum mengeluarkan perintah kerja bongkar kopling/bantalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis yang memuat keputusan Tindak Lanjut dari Zona C: diketahui dan ditanyakan ditulis lebih dulu, pakem isolasi mulai efektif di atas akar 2 kali fn diterapkan pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan Tindak Lanjut dari Zona C diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Memeriksa bukaan katup hisap yang setengah tertutup langsung menghilangkan kavitasi pompa yang tadinya sempat menggeser pembacaan menuju Zona C.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu lakukan pemeriksaan dengan memperhatikan keselamatan bagian berputar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Sintesis seluruh pelajaran praktis jalur rambat dan kondisi operasi (Bab 4, 10, 12).</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar</h3></summary>
+  <summary><h3>E. Pengukuran Ulang Pasca-Perbaikan (Verifikasi Penutupan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keputusan Tindak Lanjut dari Zona C tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menutup siklus evaluasi Zona C/D dengan melakukan pengukuran konfirmasi di bawah kondisi beban dan titik ukur yang persis sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk keputusan Tindak Lanjut dari Zona C</li>
-    <li>Pokok d tanpa Melompat ke Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, pembulatan ke arah aman, interpolasi antarbaris</li>
+    <li>Setelah tindakan perbaikan selesai, jalankan mesin hingga kondisi tunak termal.</li>
+    <li>Ukur kembali seluruh 12 titik (H, V, A) dengan sensor dan parameter yang sama.</li>
+    <li>Bandingkan hasil sebelum vs sesudah untuk memverifikasi penurunan ke Zona A/B.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Getaran Mekanik: isolasi mulai efektif di atas akar 2 kali fn. Istilah penyusunnya — keputusan Tindak Lanjut dari Zona C; d tanpa Melompat ke Diagnosis: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Before-after verification sebagai syarat resmi penutupan perintah kerja (work order).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Target penerimaan pasca-perbaikan: kembali ke Zona B (ideal Zona A untuk mesin baru/overhaul).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis yang memuat keputusan Tindak Lanjut dari Zona C: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93% diterapkan pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan Tindak Lanjut dari Zona C diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Setelah penggantian konektor karet dan penyelarasan ulang pompa Unit B (Bab 14D), pengukuran ulang menunjukkan P-DE H turun dari 3,6 mm/s (Zona C) menjadi 1,5 mm/s (Zona B bawah).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Simpan data pasca-perbaikan sebagai baseline baru mesin pada grafik tren.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan kembali hasil ke siklus dokumentasi Bab 16 dan Bab 22.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016 &amp; ISO 20816-3:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
+  <summary><h3>F. Penutup Seri Buku 33 dan Peta Rujukan Lanjutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan Tindak Lanjut dari Zona C dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum posisi Buku 33 sebagai fondasi isolasi, pengukuran, dan evaluasi zona ISO 20816 yang mengantar pembaca ke buku spesialis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk keputusan Tindak Lanjut dari Zona C</li>
-    <li>Pokok d tanpa Melompat ke Diagnosis pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: pencatatan angka penentu, batas defleksi fungsional, faktor keamanan akibat gagal</li>
+    <li>Kembali ke Buku 25 untuk fondasi besaran kinematik.</li>
+    <li>Lanjut ke Buku 54 bila keputusan mengarah pada prosedur balancing rotor.</li>
+    <li>Lanjut ke rumpun Perawatan Prediktif untuk program manajemen alarm otomatis dan diagnosis bantalan/gigi lanjutan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Getaran Mekanik: rasio redaman zeta = c/(2 akar(km)) menentukan peluruhan. Istilah penyusunnya — keputusan Tindak Lanjut dari Zona C; d tanpa Melompat ke Diagnosis: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Peta keterkaitan seri buku Getaran Mekanik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: derajat kebebasan = jumlah koordinat bebas penentu gerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
   <ul>
-    <li>Berangkat dari definisi keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan selalu tabel zona Bab 9 Buku 33 sebagai rujukan tunggal lintas buku dan laporan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keputusan Tindak Lanjut dari Zona C dari awal sampai akhir: rumusan soal, penerapan pakem resonansi omega-r = omega-n akar(1 - 2 zeta kuadrat) pada keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keputusan Tindak Lanjut dari Zona C yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan menyelesaikan seluruh alur Buku 33, insinyur dapat merancang isolasi getaran yang bekerja, mengukur secara sahih sesuai ISO 5348, menilai zona secara akurat menurut ISO 20816, dan mengambil keputusan tindak lanjut yang tenang serta profesional.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis. Hal-hal di luar itu, termasuk perluasan ke penyusunan program predictive maintenance dan alarm management (milik rumpun Perawatan Prediktif dan Condition Monitoring), serta isolasi getaran seismik bangunan (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup keseluruhan cakupan Buku 33 tanpa melampaui batas buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Getaran Mekanik. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rasio frekuensi 4:1 memangkas gaya tertransmisi sekitar 93%; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keputusan Tindak Lanjut dari Zona C dan D tanpa Melompat ke Diagnosis: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
+  <p>Menyelaraskan seluruh isi Bab 1 sampai Bab 23 ke dalam ekosistem seri Stepping-Stone.</p>
+  <p><strong>Sumber:</strong> ISO 20816-1:2016, ISO 20816-3:2022 / 2026, ISO 20816-8:2018 &amp; ISO 5348:2021.</p>
 
   </details>
 
