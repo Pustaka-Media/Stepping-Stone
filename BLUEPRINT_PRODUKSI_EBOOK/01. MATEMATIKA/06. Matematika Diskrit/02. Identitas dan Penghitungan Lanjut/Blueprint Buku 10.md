@@ -2,4377 +2,2554 @@
 
 <h2>Daftar Bab Buku 10</h2>
 
-<p><strong>Batas Cakupan:</strong> derangemen dan aplikasi prinsip inklusi-eksklusi pada perhitungan susunan; rumus dasar menjadi milik Buku 09, permutasi sebagai dasarnya menjadi milik Buku 03–04, probabilitas penyusunan acak menjadi milik cabang Probabilitas.</p>
+<p><strong>Batas Cakupan:</strong> derangemen (permutasi tanpa titik tetap), bilangan rencontres, polinomial benteng, masalah ménages, permanen matriks larangan, algoritma pembangkitan derangemen acak seragam, serta aplikasi prinsip inklusi-eksklusi pada surjeksi, teori bilangan, dan larangan berdampingan. Bukti dasar prinsip inklusi-eksklusi menjadi milik Buku 09, teorema binomial dan multinomial menjadi milik Buku 07–08, prinsip dan pemilihan dasar menjadi milik Buku 01–06, pembuktian bijektif umum menjadi milik Buku 11, teori fungsi pembangkit formal lengkap menjadi milik Buku 16, identitas operasi himpunan abstrak menjadi milik cabang Logika Matematika Buku 23, dan distribusi Poisson kontinu menjadi milik cabang Probabilitas Buku 03.</p>
+
+<p><strong>Standar Disiplin (01. Matematika):</strong> seluruh definisi formal, domain, notasi (<code>D_n</code>, <code>D_{n,k}</code>, <code>M_n</code>, <code>R_B(x)</code>, <code>S(m,n)</code>, <code>φ(n)</code>, <code>μ(d)</code>, <code>perm(A)</code>), contoh tandingan, dan verifikasi numerik diselaraskan dengan konvensi literatur kombinatorika akademik dan barisan OEIS A000166.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan derangemen</h2></summary>
+<summary><h2>Bab 1: Permutasi Tanpa Titik Tetap dan Masalah Montmort</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui tak ada objek di tempat aslinya; Contoh tiga surat; Menghitung manual; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan derangemen sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tak ada objek di tempat aslinya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tak ada objek di tempat aslinya secara tepat dalam rangkaian gagasan derangemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tak ada objek di tempat aslinya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tak ada objek di tempat aslinya dalam gagasan derangemen</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tak ada objek di tempat aslinya, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (tak ada objek di tempat aslinya) diurai lebih dulu, sebab kekeliruan pada gagasan derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tak ada objek di tempat aslinya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tak ada objek di tempat aslinya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan derangemen yang memuat tak ada objek di tempat aslinya: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada tak ada objek di tempat aslinya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tak ada objek di tempat aslinya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tak ada objek di tempat aslinya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan derangemen. Ruang subbab berikutnya ("Contoh tiga surat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tak ada objek di tempat aslinya meletakkan bekal bagi seluruh rangkaian gagasan derangemen. Ke depan, hasilnya diteruskan ke "Contoh tiga surat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab pembuka ini mendefinisikan derangemen secara formal melalui fungsi bijektif tanpa titik tetap, memetakannya ke teka-teki historis kartu Montmort, serta membedakan himpunan berlarangan dari permutasi bebas. Kasus berjumlah besar dan rumus inklusi-eksklusi analitis belum diturunkan di sini karena akan dibangun pada Bab 3.</p>
 
   <details>
-  <summary><h3>B. Contoh tiga surat</h3></summary>
-
+  <summary><h3>A. Konsep Titik Tetap pada Bijeksi Himpunan Hingga</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tiga surat secara tepat dalam rangkaian gagasan derangemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh tiga surat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merumuskan kriteria titik tetap pada permutasi himpunan berhingga dan memilah permutasi berdasarkan ada tidaknya elemen yang tetap di indeks semula (Stanley, 2011, Bab 1).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh tiga surat dalam gagasan derangemen</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Representasi permutasi σ pada S_n sebagai pemetaan satu-satu dari {1, …, n} ke dirinya sendiri</li>
+    <li>Identifikasi elemen x yang memenuhi persamaan σ(x) = x beserta himpunan titik tetap Fix(σ)</li>
+    <li>Pencirian derangemen sebagai anggota S_n dengan kardinalitas Fix(σ) bernilai nol</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh tiga surat sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — contoh tiga surat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan derangemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk bilangan bulat taknegatif n, [n] = {1, 2, …, n}, S_n adalah grup simetri atas [n], dan Fix(σ) = {i ∈ [n] : σ(i) = i}. Suatu σ ∈ S_n disebut derangemen bila Fix(σ) = ∅ (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh tiga surat diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh tiga surat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji keanggotaan derangemen dilakukan lewat tiga langkah: (1) tulis σ dalam notasi dua baris, (2) bandingkan tiap entri kolom bawah dengan indeks kolom atas, (3) terima σ bila tidak ada satu pasang pun yang identik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh tiga surat dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada contoh tiga surat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh tiga surat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh tiga surat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Periksa apakah σ = (2, 3, 1, 4) merupakan derangemen pada [4]. Karena σ(4) = 4, elemen 4 adalah titik tetap sehingga σ bukan derangemen. Latihan: klasifikasikan tiga permutasi (3, 1, 4, 2), (4, 2, 1, 3), dan (2, 1, 4, 3) berdasarkan anggota Fix(σ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan derangemen. Ruang subbab sebelumnya ("Tak ada objek di tempat aslinya") dan subbab berikutnya ("Menghitung manual") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada pengenalan titik tetap dan klasifikasi biner; belum membahas probabilitas kemunculan titik tetap atau distribusi jumlah titik tetap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tak ada objek di tempat aslinya" sebagai bekal masuk; tanpa bekal itu, contoh tiga surat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung manual", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh tiga surat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung manual</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung manual secara tepat dalam rangkaian gagasan derangemen. Pada akhir subbab, pembaca sanggup membedakan menghitung manual dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan derangemen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung manual dalam gagasan derangemen</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung manual dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — menghitung manual — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan derangemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung manual bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung manual dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan derangemen diambil kasus yang memuat menghitung manual, lalu menghitung manual dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung manual dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung manual harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan derangemen. Ruang subbab sebelumnya ("Contoh tiga surat") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tiga surat" sebagai bekal masuk; tanpa bekal itu, menghitung manual kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan derangemen dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bertumpu pada permutasi dasar dari Buku 03–04 dan menjadi fondasi terminologis bagi seluruh uraian Montmort serta subfaktorial di bab berikutnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung manual, kekeliruan khas pembaca adalah tertukar antara menghitung manual dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kekeliruan yang kerap muncul adalah menganggap σ(i) ≠ i hanya perlu dicek pada elemen pertama dan terakhir, padahal syarat ketiadaan titik tetap berlaku menyeluruh atas setiap i ∈ [n].</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>B. Asal-Usul Teka-Teki Kartu Montmort Tahun 1708</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gagasan derangemen. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan derangemen.</p>
-
+  <p>Menghubungkan permainan kartu 'le problème des rencontres' karya Pierre Rémond de Montmort dengan perumusan matematis derangemen modern (Montmort, 1708; Stanley, 2011).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gagasan derangemen</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Aturan penarikan kartu berpasangan dari dua dek berlabel 1 sampai n pada edisi Paris 1708</li>
+    <li>Peran surat-menyurat Montmort dan Nicolas Bernoulli (1713) dalam memperumum persoalan</li>
+    <li>Kaitan historis antara peluang menang permainan kartu dan rasio D_n/n!</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan derangemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam istilah Montmort (1708, 1713), suatu 'rencontre' terjadi tatkala kartu pada urutan ke-k menyandang label k. Ketiadaan rencontre persis sepadan dengan kejadian komplemen tidak adanya titik tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pemetaan historis dilakukan dengan menerjemahkan aturan permainan: (1) tetapkan urutan acuan dek pertama 1..n, (2) nyatakan dek kedua sebagai σ ∈ S_n, (3) hitung peluang sekurang-kurangnya satu kecocokan sebagai 1 − D_n/n!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada versi mini permainan Montmort dengan 4 kartu bernomor 1 hingga 4, dari 4! = 24 susunan hanya 9 susunan tanpa satu pun kecocokan; artinya peluang muncul minimal satu rencontre sebesar 15/24 = 5/8. Latihan: terjemahkan versi 5 kartu berlabel A, K, Q, J, 10 ke dalam model S_5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung manual") dan subbab berikutnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada konteks historis dan pemodelan permainan kartu tunggal; bukti Euler 1751 tentang rekurens ditunda ke Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung manual" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun larangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
+  <p>Memperluas definisi titik tetap dari Subbab A menjadi narasi masalah klasik yang mengantar pembaca pada enumerasi eksplisit di Bab 2.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Perbandingan Himpunan Derangemen dan Permutasi Bebas</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan ukuran serta karakter struktural himpunan derangemen D(n) terhadap himpunan permutasi penuh S_n (Brualdi, 2010, Bab 6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencacahan selisih himpunan S_n \ D(n) sebagai kumpulan permutasi bersekurang-kurangnya satu titik tetap</li>
+    <li>Pertumbuhan rasio |D(n)| / |S_n| terhadap n kecil mulai n = 1 hingga n = 6</li>
+    <li>Pengamatan bahwa pembatasan σ(i) ≠ i tidak membagi ruang sampel secara merata per posisi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>D(n) ⊆ S_n menyatakan himpunan seluruh derangemen pada [n], sementara D_n = |D(n)| disebut bilangan derangemen atau subfaktorial !n (Graham, Knuth, & Patashnik, 1994).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk membandingkan ukuran kedua himpunan: (1) hitung |S_n| = n!, (2) tentukan |D(n)| melalui daftar atau rumus, (3) evaluasi proporsi p_n = D_n/n! serta komplemen q_n = 1 − D_n/n!.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 3 diperoleh |S_3| = 6 dan |D(3)| = 2, sehingga tepat 2 permutasi bebas titik tetap dan 4 memuat titik tetap (rasio 1/3). Latihan: susun tabel perbandingan |S_n|, |D(n)|, dan |S_n \ D(n)| bagi n = 1, 2, 3, 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pembuktian limit e^{-1} secara analitis; nilai batas dibahas khusus pada Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan definisi Subbab A dengan kesadaran kuantitatif awal sebelum pembaca menghitung nilai-nilai kecil secara rinci pada Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan derangemen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Banyak pemula mengira menghapus satu pilihan per posisi memberi (n−1)!; padahal |D(3)| = 2 kebetulan sama dengan 2!, tetapi |D(4)| = 9 jauh melampaui 3! = 6.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun larangan</h3></summary>
-
+  <summary><h3>D. Notasi Satu Baris, Dua Baris, dan Dekomposisi Siklus</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun larangan secara tepat dalam rangkaian gagasan derangemen. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun larangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan derangemen.</p>
-
+  <p>Menerjemahkan permutasi ke tiga notasi baku guna mendeteksi titik tetap secara cepat tanpa kesalahan pembacaan (Bóna, 2017, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun larangan dalam gagasan derangemen</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Konversi antara notasi dua baris, notasi kata satu baris (one-line), dan notasi siklus disjoin</li>
+    <li>Ketiadaan siklus berpanjang satu (1-cycle) sebagai ciri khas derangemen</li>
+    <li>Pemilihan notasi paling efisien saat memeriksa permutasi berdimensi sedang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun larangan sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (latihan menyusun larangan) diurai lebih dulu, sebab kekeliruan pada gagasan derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Siklus panjang 1 ditulis (k) bila σ(k) = k. Menurut konvensi Bóna (2017), permutasi σ ∈ S_n adalah derangemen tepat ketika dekomposisi siklus disjoinnya hanya memuat siklus berpanjang ≥ 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun larangan diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun larangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur deteksi berbasis siklus: (1) mulai dari i = 1, telusuri orbit i → σ(i) → σ²(i) hingga kembali ke i, (2) ulangi bagi elemen yang belum dikunjungi, (3) periksa apakah panjang minimum siklus sekurang-kurangnya 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun larangan dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada latihan menyusun larangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun larangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun larangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Permutasi satu baris 3412 terurai menjadi siklus (1 3)(2 4) yang berpanjang 2 dan 2, sehingga ia derangemen. Latihan: uraikan 51243 dan 23154 ke dalam siklus disjoin lalu nyatakan apakah keduanya terbebas dari 1-siklus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan derangemen. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas enumerasi tipe siklus berdasarkan bilangan Stirling pertama; sifat struktur siklus mendalam ditempatkan di Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, latihan menyusun larangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun larangan sebagai bahan mentahnya.</p>
+  <p>Menjadi alat baca utama bagi Subbab E dan pemeriksaan manual Bab 2 serta analisis siklus pada Bab 7.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Penyusunan Syarat Larangan Posisi secara Sistematis</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan himpunan sifat terlarang A_i sebagai prasyarat penerapan prinsip inklusi-eksklusi pada masalah derangemen (Rosen, 2019, Bab 8).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pendefinisian kejadian buruk A_i = {σ ∈ S_n : σ(i) = i} untuk setiap indeks i ∈ [n]</li>
+    <li>Penafsiran gabungan ⋃_{i=1}^{n} A_i sebagai seluruh permutasi yang melanggar syarat derangemen</li>
+    <li>Kesesuaian antara komplemen gabungan dan himpunan derangemen D(n)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika U = S_n adalah semesta permutasi dan P_i menyatakan sifat 'elemen i berada di posisi aslinya', maka A_i = {σ ∈ U : σ memenuhi P_i} sehingga D(n) = U \ ⋃_{i=1}^{n} A_i (Rosen, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah perumusan larangan: (1) tetapkan indeks objek 1..n yang memiliki posisi baku, (2) tuliskan tepat satu syarat pelanggaran A_i per objek, (3) nyatakan irisan A_{i_1} ∩ … ∩ A_{i_k} sebagai penguncian k posisi sekaligus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pemasangan 4 label map arsip {1,2,3,4}, A_2 berarti map ke-2 menempati slot ke-2, sedangkan A_2 ∩ A_4 berarti slot ke-2 dan ke-4 sama-sama tepat; sisa 2 slot masih dapat bertukar 2! = 2 cara. Latihan: definisikan A_i dan hitung |A_1 ∩ A_3 ∩ A_5| untuk n = 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berhenti pada perumusan himpunan A_i dan ukuran irisan tunggal; penjumlahan inklusi-eksklusi menyeluruh dibahas pada Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan teori dasar inklusi-eksklusi Buku 09 dengan objek spesifik derangemen yang diolah tuntas pada Bab 3.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Distingsi Derangemen terhadap Kombinasi dan Permutasi Siklik</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan syarat ketiadaan titik tetap dari penghitungan siklik meja bundar serta pemilihan tak berurutan agar model tidak tertukar (Brualdi, 2010, Bab 3 & 6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan antara permutasi siklik (n−1)! dan derangemen D_n</li>
+    <li>Alasan urutan posisi mutlak diperlukan untuk mendefinisikan kecocokan objek-tempat</li>
+    <li>Peringatan terhadap penyamaan masalah duduk melingkar tanpa acuan posisi dengan derangemen</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua permutasi siklik dianggap identik bila satu merupakan rotasi dari yang lain sehingga jumlahnya (n−1)!. Sebaliknya, derangemen selalu diukur terhadap pemetaan identitas id ∈ S_n (Brualdi, 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji pembeda model: (1) tanyakan apakah ada label posisi tetap atau mitra acuan (kursi bernomor, amplop bernama), (2) bila ya gunakan kerangka S_n dan D_n, (3) bila rotasi dianggap ekuivalen gunakan kelas ekuivalensi siklik terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 4, banyak susunan meja bundar bebas rotasi adalah (4−1)! = 6, sedangkan derangemen terhadap label kursi 1–4 berjumlah D_4 = 9. Latihan: identifikasi mana dari tiga kasus—pindah kursi bernomor, lingkaran tari tanpa nomor, dan tukar topi berpemilik—yang termasuk model derangemen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup rotasi dengan pasangan suami-istri (ménages); masalah meja bundar berlarangan pasangan dikaji penuh pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dengan pagar konseptual tegas sebelum pembaca memulai pencacahan tangan pada Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun larangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan derangemen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda bergantian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian gagasan derangemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda bergantian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda bergantian dalam gagasan derangemen</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda bergantian sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda bergantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda bergantian diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda bergantian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda bergantian dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada memeriksa tanda bergantian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda bergantian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda bergantian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan derangemen. Ruang subbab sebelumnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun larangan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan derangemen untuk dipakai pada bab berikutnya, "Derangemen bilangan kecil". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda bergantian sebagai bahan mentahnya.</p>
-
+  <p>Kesalahan klasik terjadi ketika siswa menyamakan jumlah derangemen n objek dengan (n−1)! karena mengira 'setiap orang bergeser satu langkah' mencakup seluruh derangemen.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Derangemen bilangan kecil</h2></summary>
+<summary><h2>Bab 2: Nilai Awal Subfaktorial dan Enumerasi Langsung</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui nilai untuk n satu; Nilai untuk n dua; Nilai untuk n tiga; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan derangemen bilangan kecil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan verifikasi enumeratif lengkap untuk n kecil dari n = 0 hingga n = 4 beserta pengamatan tanda bergantian pada selisih terhadap faktorial. Pendekatan daftar eksplisit membangun intuisi kuat sebelum rumus umum diperkenalkan di Bab 3.</p>
 
   <details>
-  <summary><h3>A. Nilai untuk n satu</h3></summary>
-
+  <summary><h3>A. Konvensi Kosong D_0 = 1 dan Alasan Teknisnya</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai untuk n satu secara tepat dalam rangkaian derangemen bilangan kecil. Pada akhir subbab, pembaca sanggup membedakan nilai untuk n satu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derangemen bilangan kecil.</p>
-
+  <p>Menjelaskan penetapan nilai D_0 = 1 pada himpunan kosong berdasarkan definisi logis vakuus serta konsistensi deret eksponensial (OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nilai untuk n satu dalam derangemen bilangan kecil</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tafsiran bijeksi tunggal dari himpunan kosong ∅ ke dirinya sendiri</li>
+    <li>Ketiadaan elemen dalam ∅ yang dapat melanggar kondisi σ(x) ≠ x (vacuously true)</li>
+    <li>Kebutuhan nilai D_0 = 1 agar rumus jumlah bergantian dan fungsi pembangkit tetap berlaku di n = 0</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai untuk n satu sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — nilai untuk n satu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen bilangan kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi OEIS A000166 mencatat barisan derangemen mulai dari n = 0: 1, 0, 1, 2, 9, 44, 265, …. Pemetaan kosong f : ∅ → ∅ adalah satu-satunya anggota S_0 dan tidak memuat titik tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai untuk n satu diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai untuk n satu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memeriksa konsistensi D_0 = 1: (1) substitusi n = 0 ke jumlah bergantian n! ∑_{k=0}^n (−1)^k/k!, (2) pastikan 0!·(−1)^0/0! = 1, (3) bandingkan dengan syarat awal rekurens D_2 = 1·(D_1 + D_0) = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai untuk n satu dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada nilai untuk n satu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai untuk n satu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai untuk n satu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Apabila D_0 keliru ditetapkan bernilai 0, maka D_2 = (2−1)(D_1 + D_0) menghasilkan 0, padahal (2, 1) jelas merupakan derangemen atas {1, 2}. Latihan: tunjukkan nilai D_n yang salah pada n = 2, 3, 4 akibat mengasumsikan D_0 = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen bilangan kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Nilai untuk n dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada justifikasi n = 0 dan dampaknya pada syarat awal; deret pangkat lengkap baru dibentuk di Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nilai untuk n satu meletakkan bekal bagi seluruh rangkaian derangemen bilangan kecil. Ke depan, hasilnya diteruskan ke "Nilai untuk n dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai untuk n satu sebagai bahan mentahnya.</p>
+  <p>Menjadi jangkar awal bagi nilai D_1 sampai D_4 di sisa bab ini serta bagi rekurens orde dua di Bab 4.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Kasus Tunggal n = 1 dan Sepasang Objek n = 2</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan secara langsung D_1 = 0 dan D_2 = 1 dengan mendaftar seluruh anggota S_1 dan S_2 tanpa rumus bantu (Rosen, 2019, Bab 8).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencatatan S_1 = {(1)} dan ketiadaan permutasi bebas titik tetap</li>
+    <li>Pencatatan S_2 = {(1, 2), (2, 1)} serta identifikasi satu-satunya siklus transposisi (1 2)</li>
+    <li>Analisis peluang 0% pada n = 1 versus 50% pada n = 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk n = 1 berlaku D_1 = 0 karena identitas satu-satunya peta di S_1. Untuk n = 2 berlaku D_2 = 1 karena (2, 1) merupakan satu-satunya derangemen (Rosen, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah enumerasi mini: (1) tulis semua n! urutan yang mungkin, (2) tandai posisi cocok dengan garis bawah, (3) kumpulkan hanya urutan tanpa garis bawah sebagai anggota D(n).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua kurir bertukar paket tanpa boleh memegang paket semula: hanya ada 1 cara sah (silang). Latihan: nyatakan selisih n!/e − D_n untuk n = 1 dan n = 2 hingga empat angka desimal (e ≈ 2,7183).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum menggunakan metode diagram pohon atau inklusi-eksklusi; kasus n = 3 dan n = 4 dibedah di subbab selanjutnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan basis induksi paling sederhana untuk pembuktian rekurens Bab 4.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Enumerasi Enam Permutasi pada S_3</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memilah seluruh 6 permutasi dari {1, 2, 3} menurut jumlah titik tetap dan memverifikasi D_3 = 2 (Bóna, 2017, Bab 6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar lengkap 3! = 6 permutasi dalam notasi satu baris dan siklus</li>
+    <li>Pengelompokan: 1 permutasi dengan 3 titik tetap, 3 dengan 1 titik tetap, 0 dengan 2 titik tetap</li>
+    <li>Konfirmasi bahwa D_3 = 2 terdiri atas dua 3-siklus: (1 2 3) dan (1 3 2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Partisi S_3 menurut k = |Fix(σ)| memenuhi ∑_{k=0}^3 D_{3,k} = 2 + 3 + 0 + 1 = 6 = 3!, dengan mustahilnya tepat n−1 titik tetap (Bóna, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk mempartisi S_3 secara rapi: (1) susun keenam permutasi secara leksikografis, (2) hitung |Fix(σ)| masing-masing, (3) periksa jumlah frekuensi terhadap 3! = 6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari 123, 132, 213, 231, 312, 321, hanya 231 = (1 2 3) dan 312 = (1 3 2) yang tidak memiliki titik tetap; jadi D_3 = 2 dan D_3/3! = 1/3. Latihan: jelaskan secara langsung mengapa mustahil ada permutasi di S_3 dengan tepat 2 titik tetap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membedah n = 3; perumuman partisi tepat k titik tetap ke sembarang n dikerjakan pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan enumerasi Subbab B dan memberi bahan pembanding nyata untuk pohon keputusan n = 4 pada Subbab D.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pohon Keputusan dan Daftar Sembilan Derangemen pada S_4</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mendaftar kesembilan derangemen pada {1, 2, 3, 4} secara sistematis dengan pohon keputusan dan mengelompokkan tipe siklusnya (Brualdi, 2010, Bab 6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembangunan pohon bercabang berdasarkan pilihan posisi pertama σ(1) ∈ {2, 3, 4}</li>
+    <li>Pencacahan tepat 3 derangemen pada tiap cabang σ(1) = 2, 3, 4 sehingga total 3 × 3 = 9</li>
+    <li>Pemisahan sembilan derangemen menjadi enam 4-siklus dan tiga produk dua 2-siklus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga cabang simetris menghasilkan D_4 = 3·3 = 9. Dalam notasi tipe siklus: terdapat enam siklus tunggal panjang 4 dan tiga pasangan transposisi (1 2)(3 4), (1 3)(2 4), (1 4)(2 3) (Brualdi, 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cara menelusuri cabang σ(1) = 2: (1) isi σ(2) dengan 1, 3, atau 4; (2) bila σ(2) = 1 sisa {3, 4} wajib menjadi (4, 3); (3) bila σ(2) = 3 atau 4 tentukan posisi 4 agar tidak jatuh di indeks 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cabang σ(1) = 2 memuat tepat: 2143, 2341, dan 2413. Cabang σ(1) = 3 dan σ(1) = 4 masing-masing juga berisi 3 anggota. Latihan: tuliskan keenam derangemen pada cabang σ(1) = 3 dan σ(1) = 4 lalu tandai mana yang merupakan produk dua transposisi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Enumerasi langsung dihentikan pada n = 4 karena n = 5 memiliki 44 derangemen; kasus n ≥ 5 memanfaatkan rumus Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi verifikasi konkret saat rumus jumlah bergantian diuji pada Bab 3 dan saat tipe siklus dibahas ulang di Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada nilai untuk n satu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derangemen bilangan kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Saat menggunakan pohon keputusan, siswa kerap memasukkan 2431 padahal posisi ke-3 terisi 3 (titik tetap); verifikasi tiap entri terhadap indeks kolom selalu diwajibkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Nilai untuk n dua</h3></summary>
-
+  <summary><h3>E. Pengamatan Pola Selisih n D_{n-1} − D_n untuk n Kecil</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai untuk n dua secara tepat dalam rangkaian derangemen bilangan kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nilai untuk n dua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menemukan pola tanda bergantian pada selisih D_n − n·D_{n-1} dari data n = 1 sampai n = 4 sebelum pembuktian formal (Graham, Knuth, & Patashnik, 1994).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nilai untuk n dua dalam derangemen bilangan kecil</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penyusunan tabel n, D_n, n·D_{n-1}, serta selisih Δ_n = D_n − n·D_{n-1}</li>
+    <li>Identifikasi barisan selisih −1, +1, −1, +1 seiring bertambahnya n</li>
+    <li>Dugaan awal rumus rekurens orde satu D_n = n·D_{n-1} + (−1)^n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai untuk n dua sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (nilai untuk n dua) diurai lebih dulu, sebab kekeliruan pada derangemen bilangan kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dari Graham, Knuth, & Patashnik (1994), pengamatan empiris n ≤ 5 memperlihatkan D_n − n·D_{n-1} = (−1)^n, yang menandakan osilasi D_n di sekitar kelipatan n·D_{n-1}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai untuk n dua diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai untuk n dua pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah eksplorasi numerik: (1) hitung nilai D_n hingga n = 4 dari enumerasi, (2) kalikan D_{n-1} dengan n, (3) kurangkan untuk melihat pola tanda +1 dan −1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai untuk n dua dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada nilai untuk n dua, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai untuk n dua yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai untuk n dua dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk n = 2: 1 − 2(0) = +1; n = 3: 2 − 3(1) = −1; n = 4: 9 − 4(2) = +1. Dengan pola tersebut, tebakan untuk n = 5 adalah 5(9) − 1 = 44. Latihan: gunakan dugaan sama untuk memperkirakan D_6 dan D_7, lalu bandingkan dengan OEIS A000166.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen bilangan kecil. Ruang subbab sebelumnya ("Nilai untuk n satu") dan subbab berikutnya ("Nilai untuk n tiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya bersifat dugaan induktif dari tabel awal; pembuktian deduktif baru diberikan di Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai untuk n satu" sebagai bekal masuk; tanpa bekal itu, nilai untuk n dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai untuk n tiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai untuk n dua sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada nilai untuk n dua rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derangemen bilangan kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Nilai untuk n tiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai untuk n tiga secara tepat dalam rangkaian derangemen bilangan kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nilai untuk n tiga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok nilai untuk n tiga dalam derangemen bilangan kecil</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai untuk n tiga dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — nilai untuk n tiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen bilangan kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai untuk n tiga bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nilai untuk n tiga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen bilangan kecil diambil kasus yang memuat nilai untuk n tiga, lalu nilai untuk n tiga dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai untuk n tiga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai untuk n tiga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen bilangan kecil. Ruang subbab sebelumnya ("Nilai untuk n dua") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai untuk n dua" sebagai bekal masuk; tanpa bekal itu, nilai untuk n tiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen bilangan kecil dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian derangemen bilangan kecil. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derangemen bilangan kecil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam derangemen bilangan kecil</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada derangemen bilangan kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen bilangan kecil diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen bilangan kecil. Ruang subbab sebelumnya ("Nilai untuk n tiga") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai untuk n tiga" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen bilangan kecil dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa tanda bergantian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian derangemen bilangan kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda bergantian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda bergantian dalam derangemen bilangan kecil</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda bergantian dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (memeriksa tanda bergantian) diurai lebih dulu, sebab kekeliruan pada derangemen bilangan kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bergantian bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda bergantian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen bilangan kecil diambil kasus yang memuat memeriksa tanda bergantian, lalu memeriksa tanda bergantian dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda bergantian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda bergantian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen bilangan kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal derangemen bilangan kecil untuk dipakai pada bab berikutnya, "Rumus derangemen". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen bilangan kecil dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa tanda bergantian, kekeliruan khas pembaca adalah tertukar antara memeriksa tanda bergantian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menjembatani data numerik Bab 2 menuju formulasi inklusi-eksklusi di Bab 3 dan pembuktian rekurens di Bab 4.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Rumus derangemen</h2></summary>
+<summary><h2>Bab 3: Penurunan Rumus Tertutup Derangemen melalui Inklusi-Eksklusi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui bentuk jumlah bergantian; Contoh n sama dengan empat; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rumus derangemen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus eksplisit D_n = n! ∑_{k=0}^n (−1)^k/k! secara penuh menggunakan prinsip inklusi-eksklusi pada himpunan sifat larangan A_i. Bukti rekurens maupun bentuk integral tidak dimasukkan di sini agar fokus tetap pada penalaran inklusi-eksklusi.</p>
 
   <details>
-  <summary><h3>A. Bentuk jumlah bergantian</h3></summary>
-
+  <summary><h3>A. Pernyataan Bentuk Komplemen Prinsip Inklusi-Eksklusi pada S_n</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk jumlah bergantian secara tepat dalam rangkaian rumus derangemen. Pada akhir subbab, pembaca sanggup membedakan bentuk jumlah bergantian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rumus derangemen.</p>
-
+  <p>Menulis ulang prinsip inklusi-eksklusi versi komplemen tepat untuk menghitung anggota S_n yang lolos dari seluruh himpunan larangan A_1, …, A_n (van Lint & Wilson, 2001, Bab 10).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk jumlah bergantian dalam rumus derangemen</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bentuk umum |U \ ⋃ A_i| = ∑_{S ⊆ [n]} (−1)^{|S|} |⋂_{i ∈ S} A_i|</li>
+    <li>Pengelompokan suku menurut ukuran himpunan bagian k = |S|</li>
+    <li>Alasan simetri yang menyamakan nilai |⋂_{i ∈ S} A_i| bagi seluruh S berukuran k</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bentuk jumlah bergantian dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — bentuk jumlah bergantian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rumus derangemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Berdasarkan van Lint & Wilson (2001), untuk keluarga himpunan A_1, …, A_n ⊆ U berlaku |⋂_{i=1}^n A_i^c| = |U| + ∑_{k=1}^n (−1)^k S_k dengan S_k = ∑_{|I|=k} |⋂_{i ∈ I} A_i|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bentuk jumlah bergantian bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bentuk jumlah bergantian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur penerapan: (1) tetapkan U = S_n sehingga |U| = n!, (2) bentuk suku koreksi S_1 sampai S_n, (3) pastikan tanda (−1)^k bergantian mulai dari pengurangan S_1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rumus derangemen diambil kasus yang memuat bentuk jumlah bergantian, lalu bentuk jumlah bergantian dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bentuk jumlah bergantian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bentuk jumlah bergantian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 3: S_0 = 6, S_1 = 3·2! = 6, S_2 = 3·1! = 3, S_3 = 1·0! = 1, maka |D(3)| = 6 − 6 + 3 − 1 = 2. Latihan: uraikan S_0 hingga S_4 untuk n = 4 dan verifikasi hasilnya sama dengan 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam rumus derangemen. Ruang subbab berikutnya ("Contoh n sama dengan empat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengasumsikan teorema dasar inklusi-eksklusi telah dibuktikan pada Buku 09 sehingga tidak mengulang bukti umum induksi/koefisien binomialnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk jumlah bergantian meletakkan bekal bagi seluruh rangkaian rumus derangemen. Ke depan, hasilnya diteruskan ke "Contoh n sama dengan empat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan rumus derangemen dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerjemahkan kerangka himpunan Bab 1 Subbab E menjadi penjumlahan aljabar yang siap disederhanakan di Subbab B dan C.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh n sama dengan empat</h3></summary>
-
+  <summary><h3>B. Menghitung Kardinalitas Irisan k Himpunan Larangan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh n sama dengan empat secara tepat dalam rangkaian rumus derangemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh n sama dengan empat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menentukan nilai eksak |A_{i_1} ∩ … ∩ A_{i_k}| serta jumlah seluruh irisan berukuran k pada ruang S_n (Stanley, 2011, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh n sama dengan empat dalam rumus derangemen</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penguncian tepat k titik tetap σ(i_r) = i_r menyisakan n − k elemen bebas</li>
+    <li>Total cara memilih k indeks tetap dari [n] sebanyak C(n, k)</li>
+    <li>Perkalian C(n, k) · (n − k)! yang menyederhana menjadi n! / k!</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh n sama dengan empat sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — contoh n sama dengan empat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rumus derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk setiap subset I ⊆ [n] dengan |I| = k, irisan ⋂_{i ∈ I} A_i berisi seluruh permutasi yang memfiksasi I; kardinalitasnya tepat (n − k)! dan tidak bergantung pada anggota I (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh n sama dengan empat diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh n sama dengan empat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah perhitungan S_k: (1) kunci k posisi tertentu sebagai titik tetap, (2) susun sisa n − k objek secara bebas dalam (n − k)! cara, (3) kalikan dengan banyak pemilihan I yakni C(n, k).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh n sama dengan empat dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada contoh n sama dengan empat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh n sama dengan empat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh n sama dengan empat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada n = 6 dan k = 2, banyak cara memilih dua titik tetap adalah C(6, 2) = 15, dan setiap pilihan memiliki 4! = 24 permutasi sehingga S_2 = 15 × 24 = 360 = 6!/2!. Latihan: hitung S_3 dan S_4 untuk n = 6 serta periksa identitas S_k = 6!/k!.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rumus derangemen. Ruang subbab sebelumnya ("Bentuk jumlah bergantian") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada kondisi larangan simetris σ(i) = i; posisi terlarang tak simetris dibahas dengan polinomial benteng di Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk jumlah bergantian" sebagai bekal masuk; tanpa bekal itu, contoh n sama dengan empat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh n sama dengan empat sebagai bahan mentahnya.</p>
+  <p>Menyediakan suku S_k yang langsung dimasukkan ke penjumlahan tertutup pada Subbab C.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Penyederhanaan ke Rumus Jumlah Bergantian n! ∑ (−1)^k / k!</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggabungkan ekspresi S_k ke bentuk ringkas subfaktorial !n = n! ∑_{k=0}^n (−1)^k / k! dan memverifikasi pembatalan suku (Rosen, 2019, Bab 8).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi S_k = n!/k! ke dalam rumus komplemen inklusi-eksklusi</li>
+    <li>Faktorisasi n! ke luar tanda sigma dan pembacaan suku k = 0 serta k = 1 yang saling meniadakan</li>
+    <li>Bentuk ringkas alternatif !n = n! ∑_{k=2}^n (−1)^k / k! untuk n ≥ 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema Derangemen menyatakan bahwa bagi setiap bilangan bulat n ≥ 0 berlaku D_n = n! ∑_{k=0}^n (−1)^k / k! (Rosen, 2019). Karena suku k = 0 bernilai +1 dan suku k = 1 bernilai −1, keduanya saling menghapus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutan penyederhanaan: (1) tulis D_n = ∑_{k=0}^n (−1)^k C(n,k)(n−k)!, (2) ganti C(n,k)(n−k)! = n!/k!, (3) keluarkan n! sebagai faktor bersama dan mulai penjumlahan dari k = 2 bila n ≥ 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 5: D_5 = 120·(1/2 − 1/6 + 1/24 − 1/120) = 60 − 20 + 5 − 1 = 44. Latihan: jabarkan perhitungan serupa untuk n = 6 guna memperoleh D_6 = 265 tanpa kalkulator.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada manipulasi aljabar hingga n berhingga; perilaku batas ketika n → ∞ dianalisis secara khusus pada Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan puncak analitis paruh awal buku yang menjadi rujukan perhitungan bagi Bab 6, 12, 13, dan 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh n sama dengan empat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam rumus derangemen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jangan menghentikan jumlah bergantian sebelum k = n atau lupa memasukkan tanda negatif pada k ganjil karena kekeliruan satu suku akhir langsung membalik hasil sebanyak ±1.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Komputasi Eksak n = 5, 6, 7 Menggunakan Pembatalan Faktorial</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian rumus derangemen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Melatih perhitungan aritmetika eksak D_n tanpa pembagian pecahan berlebih dengan mengalikan faktor n!/k! secara berurutan (Brualdi, 2010, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam rumus derangemen</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penulisan n!/k! sebagai hasil kali turun n(n−1)…(k+1)</li>
+    <li>Pembangunan suku berantai dari belakang (k = n menuju k = 0) agar seluruh angka bulat</li>
+    <li>Verifikasi nilai D_5 = 44, D_6 = 265, dan D_7 = 1854</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada rumus derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dengan mendefinisikan t_k = n!/k!, tiap suku sebelumnya diperoleh lewat relasi bulat t_{k-1} = k · t_k dimulai dari t_n = 1 (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Algoritma kertas bersih: (1) mulai dari t_n = 1 dan jumlah S = (−1)^n, (2) untuk k turun dari n−1 ke 2 hitung t_k = (k+1)·t_{k+1}, (3) tambahkan (−1)^k · t_k ke S.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rumus derangemen diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 7: t_7 = 1, t_6 = 7, t_5 = 42, t_4 = 210, t_3 = 840, t_2 = 2520; jumlah bertanda menghasilkan 2520 − 840 + 210 − 42 + 7 − 1 = 1854. Latihan: gunakan algoritma sama guna membuktikan D_8 = 14833.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam rumus derangemen. Ruang subbab sebelumnya ("Contoh n sama dengan empat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kompleksitas komputasi big-integer untuk n sangat besar; topik algoritmik dibahas di Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh n sama dengan empat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan rumus derangemen dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan ketangkasan komputasi manual sebelum relasi rekurens yang lebih ringkas diperkenalkan di Bab 4.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Verifikasi Silang dengan Metode Perhitungan Dua Sisi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji kebenaran rumus inklusi-eksklusi melalui identitas partisi total permutasi ∑_{k=0}^n C(n, k) D_{n-k} = n! (Stanley, 2011, Bab 1).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemecahan S_n menjadi himpunan saling lepas berdasarkan jumlah titik tetap k</li>
+    <li>Kaitan bahwa bila k titik tetap dipilih, sisa n − k elemen wajib mengalami derangemen</li>
+    <li>Substitusi hasil D_0 hingga D_5 ke sisi kiri dan pemeriksaan kesamaan dengan n!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas partisi dasar berbunyi ∑_{k=0}^n C(n, k) D_{n-k} = n!, atau setara ∑_{k=0}^n C(n, k) D_k = n! karena simetri C(n, k) = C(n, n−k) (Stanley, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur uji silang: (1) pilih nilai n, (2) hitung suku C(n, k) D_k bagi k = 0..n, (3) jumlahkan semuanya lalu cocokkan dengan nilai faktorial n!.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada n = 5: 1(1) + 5(0) + 10(1) + 10(2) + 5(9) + 1(44) = 1 + 0 + 10 + 20 + 45 + 44 = 120 = 5!. Latihan: verifikasi identitas serupa pada n = 6 memakai D_6 = 265 dan cocokkan terhadap 6! = 720.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memakai identitas sebagai verifikasi; inversi binomial formal dari identitas ini untuk menurunkan ulang D_n dikaji pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan alami menuju bilangan rencontres D_{n,k} pada Bab 6 dan inversi binomial pada Bab 8.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Variasi Rumus dengan Larangan Bersifat Terbatas pada m Objek</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperluas rumus inklusi-eksklusi ketika syarat σ(i) ≠ i hanya diberlakukan pada tepat m objek dari total n objek (Bóna, 2017, Bab 6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembedaan antara objek yang dilarang berada di posisi asli (m buah) dan objek bebas (n − m buah)</li>
+    <li>Pembangunan jumlah S_k = C(m, k) (n − k)! untuk 0 ≤ k ≤ m</li>
+    <li>Kasus ekstrem m = n (derangemen penuh) dan m = 0 (permutasi bebas n!)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika himpunan terlarang hanya M ⊆ [n] berukuran m, maka banyaknya permutasi tanpa titik tetap pada M adalah f(n, m) = ∑_{k=0}^m (−1)^k C(m, k) (n − k)! (Bóna, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah penyelesaian: (1) tentukan m sebagai jumlah posisi berlarangan, (2) ubah batas atas sigma menjadi m alih-alih n, (3) hitung suku (−1)^k C(m, k)(n − k)! untuk tiap k = 0..m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Misal 5 berkas diurutkan, tetapi hanya 3 berkas rahasia (m = 3) yang dilarang kembali ke loker asalnya: f(5, 3) = 120 − 3(24) + 3(6) − 1(2) = 120 − 72 + 18 − 2 = 64. Latihan: hitung f(6, 2) dan periksa menggunakan komplemen langsung |S_6| − |A_1 ∪ A_2|.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menangani larangan diagonal σ(i) ≠ i pada subset indeks; larangan umum i → j berpola bebas diselesaikan dengan polinomial benteng Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kelenturan rumus Bab 3 saat menghadapi masalah penugasan parsial di Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian rumus derangemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam rumus derangemen</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada rumus derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rumus derangemen yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rumus derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian rumus derangemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam rumus derangemen</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rumus derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rumus derangemen diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam rumus derangemen. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rumus derangemen untuk dipakai pada bab berikutnya, "Derangemen lewat inklusi-eksklusi". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan rumus derangemen dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kekeliruan sering terjadi ketika siswa tetap memakai rumus C(m,k)D_{m-k}(n−m)! seolah posisi bebas tidak boleh bertukar dengan posisi berlarangan; model itu salah karena m objek tetap bisa menempati slot n − m.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Derangemen lewat inklusi-eksklusi</h2></summary>
+<summary><h2>Bab 4: Dua Relasi Rekurens Derangemen dan Pembuktiannya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui menyusun syarat larangan; Menerapkan rumus; Contoh empat; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan derangemen lewat inklusi-eksklusi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membuktikan dua relasi rekurens paling penting pada subfaktorial: rekurens orde dua D_n = (n−1)(D_{n-1} + D_{n-2}) melalui analisis elemen 1, dan rekurens orde satu D_n = n D_{n-1} + (−1)^n melalui aljabar. Konvergensi rasio D_n/n! dibahas di Bab 5.</p>
 
   <details>
-  <summary><h3>A. Menyusun syarat larangan</h3></summary>
-
+  <summary><h3>A. Bukti Kombinatorial Rekurens Orde Dua D_n = (n−1)(D_{n-1} + D_{n-2})</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun syarat larangan secara tepat dalam rangkaian derangemen lewat inklusi-eksklusi. Pada akhir subbab, pembaca sanggup membedakan menyusun syarat larangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derangemen lewat inklusi-eksklusi.</p>
-
+  <p>Membuktikan D_n = (n−1)(D_{n-1} + D_{n-2}) untuk n ≥ 2 dengan membagi derangemen menurut posisi citra elemen 1 (Brualdi, 2010, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun syarat larangan dalam derangemen lewat inklusi-eksklusi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemilihan k = σ(1) yang memiliki tepat n − 1 kemungkinan</li>
+    <li>Kasus saling tukar σ(k) = 1 yang menyisakan derangemen atas n − 2 elemen</li>
+    <li>Kasus tak saling tukar σ(k) ≠ 1 yang berbijeksi dengan derangemen atas n − 1 elemen</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun syarat larangan, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (menyusun syarat larangan) diurai lebih dulu, sebab kekeliruan pada derangemen lewat inklusi-eksklusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Relasi Euler-Montmort orde dua berbunyi D_n = (n−1)(D_{n-1} + D_{n-2}) untuk n ≥ 2 dengan syarat awal D_0 = 1 dan D_1 = 0 (Brualdi, 2010; Euler, 1753).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun syarat larangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun syarat larangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alur pembuktian: (1) tetapkan k = σ(1) ∈ {2, …, n}, (2) pada kasus σ(k) = 1 derangemen sisa berjumlah D_{n-2}, (3) pada kasus σ(k) ≠ 1 ganti larangan 'k dilarang ke 1' menjadi 'k dilarang ke k' sehingga terhitung D_{n-1}, (4) kalikan jumlah dengan (n−1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen lewat inklusi-eksklusi yang memuat menyusun syarat larangan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada menyusun syarat larangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun syarat larangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun syarat larangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 4: pilih k = 2. Jika σ(2) = 1 ada D_2 = 1 derangemen (2143); jika σ(2) ≠ 1 ada D_3 = 2 derangemen (2341 dan 2413). Total tiap cabang 1 + 2 = 3, sehingga D_4 = 3·3 = 9. Latihan: tuliskan padanan kasus σ(3) = 1 dan σ(3) ≠ 1 pada S_5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen lewat inklusi-eksklusi. Ruang subbab berikutnya ("Menerapkan rumus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemecahan umum rekurens linear koefisien tak konstan melalui fungsi pembangkit; aspek EGF dibahas di Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun syarat larangan meletakkan bekal bagi seluruh rangkaian derangemen lewat inklusi-eksklusi. Ke depan, hasilnya diteruskan ke "Menerapkan rumus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengesahkan dugaan dari Bab 2 dan menyediakan fondasi bagi penurunan rekurens orde satu di Subbab B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun syarat larangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Saat membuktikan kasus σ(k) ≠ 1, siswa kadang lupa mengklarifikasi mengapa elemen k tetap tidak boleh memeta ke 1; perlu ditegaskan bahwa 'posisi 1' kini berperan sebagai posisi terlarang baru bagi k.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menerapkan rumus</h3></summary>
-
+  <summary><h3>B. Penurunan Aljabar Rekurens Orde Satu D_n = n D_{n-1} + (−1)^n</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menerapkan rumus secara tepat dalam rangkaian derangemen lewat inklusi-eksklusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menerapkan rumus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menurunkan D_n = n D_{n-1} + (−1)^n baik dari rumus tertutup inklusi-eksklusi maupun dari pengurangan rekurens orde dua (Graham, Knuth, & Patashnik, 1994).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menerapkan rumus dalam derangemen lewat inklusi-eksklusi</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Trik selisih Δ_n = D_n − n D_{n-1} untuk mereduksi rekurens orde dua menjadi rasio −Δ_{n-1}</li>
+    <li>Induksi tanda (−1)^n sejak n = 1 di mana Δ_1 = 0 − 1(1) = −1</li>
+    <li>Verifikasi langsung dari pemisahan suku ke-n rumus tertutup n! ∑ (−1)^k/k!</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menerapkan rumus dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — menerapkan rumus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen lewat inklusi-eksklusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dari D_n = (n−1)D_{n-1} + (n−1)D_{n-2} diperoleh D_n − n D_{n-1} = −(D_{n-1} − (n−1)D_{n-2}). Iterasi ke bawah menghasilkan D_n − n D_{n-1} = (−1)^n (Graham, Knuth, & Patashnik, 1994).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menerapkan rumus bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menerapkan rumus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah penurunan langsung: (1) tulis D_n = n·[(n−1)! ∑_{k=0}^{n-1} (−1)^k/k!] + n!·(−1)^n/n!, (2) kenali ekspresi dalam kurung sebagai D_{n-1}, (3) sederhanakan suku akhir menjadi (−1)^n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen lewat inklusi-eksklusi diambil kasus yang memuat menerapkan rumus, lalu menerapkan rumus dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menerapkan rumus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menerapkan rumus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Uji n = 6: D_6 = 6·44 + (−1)^6 = 264 + 1 = 265. Uji n = 7: D_7 = 7·265 + (−1)^7 = 1855 − 1 = 1854. Latihan: gunakan rekurens orde satu dari D_7 untuk menghitung D_8, D_9, dan D_10 lalu cocokkan dengan OEIS A000166.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen lewat inklusi-eksklusi. Ruang subbab sebelumnya ("Menyusun syarat larangan") dan subbab berikutnya ("Contoh empat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas interpretasi bijektif langsung dari selisih ±1; bukti bijektif Remmel disediakan di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun syarat larangan" sebagai bekal masuk; tanpa bekal itu, menerapkan rumus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh empat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen lewat inklusi-eksklusi dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menerapkan rumus, kekeliruan khas pembaca adalah tertukar antara menerapkan rumus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memperkuat hubungan antara rumus jumlah Bab 3 dan sifat osilasi ganjil-genap yang dianalisis di Bab 5 serta Bab 7.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh empat</h3></summary>
-
+  <summary><h3>C. Ekuivalensi Dua Rekurens dan Syarat Awal Minimal</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh empat secara tepat dalam rangkaian derangemen lewat inklusi-eksklusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh empat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menunjukkan bahwa kedua rekurens secara aljabar saling mengimplikasikan asalkan syarat awal D_0 = 1 dan D_1 = 0 dipenuhi (Stanley, 2011, Bab 1).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh empat dalam derangemen lewat inklusi-eksklusi</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Arah maju: dari orde dua ke orde satu lewat substitusi telescoping</li>
+    <li>Arah balik: penjumlahan D_n − n D_{n-1} = (−1)^n dengan D_{n-1} − (n−1)D_{n-2} = (−1)^{n-1}</li>
+    <li>Alasan orde satu cukup memakai satu nilai awal D_0 = 1, sedangkan orde dua memerlukan D_0 dan D_1</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh empat, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — contoh empat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen lewat inklusi-eksklusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menjumlahkan D_n − n D_{n-1} = (−1)^n dan D_{n-1} − (n−1)D_{n-2} = (−1)^{n-1} meniadakan sisi kanan menjadi 0, sehingga langsung menghasilkan D_n = (n−1)(D_{n-1} + D_{n-2}) (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh empat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh empat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah verifikasi kesetaraan: (1) pastikan D_0 = 1 pada kedua rumus, (2) buktikan D_1 = 1·1 − 1 = 0 pada orde satu, (3) tunjukkan selisih dua suku berurutan orde satu memulihkan orde dua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen lewat inklusi-eksklusi yang memuat contoh empat: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada contoh empat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh empat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh empat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika nilai awal diganti menjadi sembarang konstanta c pada orde dua dengan b_0 = c, b_1 = 0, barisan yang dihasilkan tidak lagi sepadan dengan orde satu yang memaksa b_1 = c − 1. Latihan: buktikan bahwa barisan bilangan Fibonacci tak memenuhi sifat reduksi tanda serupa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen lewat inklusi-eksklusi. Ruang subbab sebelumnya ("Menerapkan rumus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada rekurens derangemen standar; rekurens generalized r-derangemen tidak diuraikan pada subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menerapkan rumus" sebagai bekal masuk; tanpa bekal itu, contoh empat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan pembaca agar luwes memilih rekurens paling hemat saat menghadapi soal pembuktian keterbagian di Bab 7.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Strategi Komputasi Iteratif Berbasis Rekurens</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian derangemen lewat inklusi-eksklusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan efisiensi waktu hitung antara rumus inklusi-eksklusi dan rekurens orde satu dalam menyusun tabel D_n hingga n = 12 (OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam derangemen lewat inklusi-eksklusi</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kompleksitas jumlah operasi aritmetika O(n) pada iterasi orde satu</li>
+    <li>Kebutuhan penyimpanan hanya satu nilai sebelumnya D_{n-1} tanpa tabel faktorial</li>
+    <li>Pemeriksaan digit satuan nilai D_n untuk deteksi cepat kesalahan hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada derangemen lewat inklusi-eksklusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menggunakan D_n = n D_{n-1} + (−1)^n, tabel OEIS A000166 dari n = 0 hingga n = 10 dapat dibangun hanya lewat 10 perkalian dan 10 penambahan/pengurangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur kerja tabel: (1) siapkan kolom n, D_{n-1}, n·D_{n-1}, (−1)^n, dan D_n, (2) iterasikan baris demi baris, (3) lakukan cek silang setiap kelipatan 3 memakai rekurens orde dua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Melanjutkan D_8 = 14833: D_9 = 9(14833) − 1 = 133497 − 1 = 133496; D_10 = 10(133496) + 1 = 1334961. Latihan: susun baris n = 11 dan n = 12 serta periksa angka satuannya (0 dan 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen lewat inklusi-eksklusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh empat") dan subbab berikutnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aritmetika presisi ganda berbasis komputer atau implementasi bahasa pemrograman.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh empat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun larangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derangemen lewat inklusi-eksklusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyediakan data numerik teruji yang dibutuhkan saat menaksir kesalahan aproksimasi n!/e di Bab 5.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun larangan</h3></summary>
-
+  <summary><h3>E. Identitas Jumlah Derangemen Berantai dari Rekurens</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun larangan secara tepat dalam rangkaian derangemen lewat inklusi-eksklusi. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun larangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derangemen lewat inklusi-eksklusi.</p>
-
+  <p>Memanfaatkan rekurens orde dua dan orde satu guna menurunkan identitas turunan seperti D_n + D_{n-1} = A000255(n−1) (OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun larangan dalam derangemen lewat inklusi-eksklusi</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengenalan barisan pembantu a_n = D_{n+1} + D_n yang bernilai 1, 1, 3, 11, 53, …</li>
+    <li>Hubungan langsung D_n = (n−1) a_{n-2} yang mengindikasikan faktor (n−1) membagi D_n</li>
+    <li>Penerapan aljabar sederhana pada jumlah berujung n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun larangan, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — latihan menyusun larangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen lewat inklusi-eksklusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk setiap n ≥ 1 berlaku D_{n+1} = n(D_n + D_{n-1}), sehingga n selalu membagi D_{n+1} (Euler, 1753; OEIS Foundation Inc., 2026).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun larangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun larangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah mencari pola pembagian: (1) tulis D_n sebagai kelipatan (n−1) dikali jumlah dua suku sebelumnya, (2) periksa sisa pembagian D_n oleh (n−1), (3) manfaatkan untuk membuktikan sifat genap-ganjil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen lewat inklusi-eksklusi yang memuat latihan menyusun larangan: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada latihan menyusun larangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun larangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun larangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 6, D_6 = 265 = 5 × (44 + 9) = 5 × 53, sehingga 5 | 265. Untuk n = 7, D_7 = 1854 = 6 × (265 + 44) = 6 × 309, sehingga 6 | 1854. Latihan: buktikan bahwa 2n selalu membagi D_{2n+1} untuk setiap n ≥ 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen lewat inklusi-eksklusi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan teori bilangan lebih lanjut (seperti kongruensi modulo 8) disimpan terpisah pada Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun larangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun larangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda bergantian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian derangemen lewat inklusi-eksklusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda bergantian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda bergantian dalam derangemen lewat inklusi-eksklusi</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda bergantian sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda bergantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen lewat inklusi-eksklusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda bergantian diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda bergantian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda bergantian dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada memeriksa tanda bergantian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda bergantian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda bergantian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen lewat inklusi-eksklusi. Ruang subbab sebelumnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun larangan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal derangemen lewat inklusi-eksklusi untuk dipakai pada bab berikutnya, "Relasi rekursi derangemen". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda bergantian sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 4 dengan kaitan struktural langsung menuju sifat keterbagian Bab 7 dan deret pembulatan Bab 5.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Relasi rekursi derangemen</h2></summary>
+<summary><h2>Bab 5: Aproksimasi Eksponensial, Fungsi Pembulatan, dan Peluang Konvergensi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui hubungan dua suku sebelumnya; Contoh perhitungan; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan relasi rekursi derangemen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghubungkan derangemen dengan bilangan Euler e melalui deret Maclaurin e^{-1}, membuktikan rumus pembulatan D_n = ⌊n!/e + 1/2⌋ untuk n ≥ 1, dan mengkuantifikasi laju konvergensi peluang P(derangemen). Deret fungsi pembangkit formal untuk variabel bebas x baru dibahas di Bab 9.</p>
 
   <details>
-  <summary><h3>A. Hubungan dua suku sebelumnya</h3></summary>
-
+  <summary><h3>A. Deret Maclaurin e^{-1} dan Hubungannya dengan Rasio D_n/n!</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dua suku sebelumnya secara tepat dalam rangkaian relasi rekursi derangemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan dua suku sebelumnya — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan mengapa rasio D_n/n! merupakan jumlah parsial ke-n dari deret Taylor e^{-1} (Stanley, 2011, Bab 1).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hubungan dua suku sebelumnya dalam relasi rekursi derangemen</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penguraian e^{-x} = ∑_{k=0}^∞ (−1)^k x^k/k! dan substitusi x = 1</li>
+    <li>Identifikasi D_n/n! sebagai jumlah parsial s_n = ∑_{k=0}^n (−1)^k/k!</li>
+    <li>Nilai numerik e^{-1} ≈ 0,36787944117…</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan dua suku sebelumnya sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (hubungan dua suku sebelumnya) diurai lebih dulu, sebab kekeliruan pada relasi rekursi derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membagi rumus tertutup dengan n! menghasilkan D_n/n! = ∑_{k=0}^n (−1)^k/k!, yang konvergen menuju e^{-1} = 1/e ≈ 0,3678794412 (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan dua suku sebelumnya diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan dua suku sebelumnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan perbandingan: (1) hitung rasio D_n/n! hingga n = 6, (2) bandingkan dengan nilai acuan e^{-1}, (3) perhatikan bahwa rasio bergantian lebih kecil (n ganjil) dan lebih besar (n genap) dari limitnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan dua suku sebelumnya dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada hubungan dua suku sebelumnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan dua suku sebelumnya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan dua suku sebelumnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk n = 4: D_4/4! = 9/24 = 0,375000 (di atas e^{-1}); untuk n = 5: D_5/5! = 44/120 ≈ 0,366667 (di bawah e^{-1}). Latihan: hitung D_6/6! dan D_7/7! hingga enam angka desimal lalu ukur selisih mutlaknya terhadap 0,367879.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini relasi rekursi derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh perhitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang pembuktian konvergensi deret Maclaurin dari kalkulus; cukup mengutip hasil standar uji deret bergantian.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan dua suku sebelumnya meletakkan bekal bagi seluruh rangkaian relasi rekursi derangemen. Ke depan, hasilnya diteruskan ke "Contoh perhitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan dua suku sebelumnya sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar pembuktian batas galat pada Subbab B dan rumus bilangan bulat terdekat pada Subbab C.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh perhitungan</h3></summary>
-
+  <summary><h3>B. Batas Galat Deret Bergantian |n!/e − D_n| &lt; 1/2</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh perhitungan secara tepat dalam rangkaian relasi rekursi derangemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh perhitungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan secara ketat bahwa selisih mutlak antara n!/e dan D_n selalu kurang dari 1/(n+1) sehingga kurang dari 1/2 untuk semua n ≥ 1 (Brualdi, 2010, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh perhitungan dalam relasi rekursi derangemen</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Representasi sisa deret R_n = n!/e − D_n = n! ∑_{k=n+1}^∞ (−1)^k/k!</li>
+    <li>Penerapan teorema Leibniz pada deret bergantian dengan suku mutlak turun monoton menuju nol</li>
+    <li>Penyederhanaan batas atas |R_n| &lt; n!/(n+1)! = 1/(n+1)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh perhitungan dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — contoh perhitungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di relasi rekursi derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menurut estimasi deret bergantian, untuk tiap n ≥ 0 berlaku |n!/e − D_n| &lt; n!/(n+1)! = 1/(n+1). Bagi seluruh n ≥ 1, 1/(n+1) ≤ 1/2 (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh perhitungan bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh perhitungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pembuktian: (1) tulis n!/e − D_n = n! ∑_{k=n+1}^∞ (−1)^k/k!, (2) verifikasi |suku| turun dan menuju 0, (3) simpulkan galat lebih kecil daripada magnitudo suku pertama yang dibuang yakni 1/(n+1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi relasi rekursi derangemen diambil kasus yang memuat contoh perhitungan, lalu contoh perhitungan dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh perhitungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh perhitungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 2, batas galat 1/3 ≈ 0,3333 sementara galat sebenarnya |2/e − 1| ≈ |0,7358 − 1| = 0,2642 &lt; 1/3. Latihan: bandingkan batas 1/(n+1) dengan galat eksak |n!/e − D_n| pada n = 3, 4, dan 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam relasi rekursi derangemen. Ruang subbab sebelumnya ("Hubungan dua suku sebelumnya") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada ketaksamaan batas atas mutlak; penguraian asimtotik halus suku kedua 1/(n+1) − 1/(n+1)(n+2) dibahas terpisah di Subbab E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan dua suku sebelumnya" sebagai bekal masuk; tanpa bekal itu, contoh perhitungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan relasi rekursi derangemen dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langsung mengantarkan pada keabsahan rumus pembulatan ⌊n!/e + 1/2⌋ di Subbab C.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Bukti Rumus Bilangan Bulat Terdekat D_n = ⌊n!/e + 1/2⌋</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa untuk setiap n ≥ 1, D_n merupakan satu-satunya bilangan bulat terdekat terhadap n!/e (Graham, Knuth, & Patashnik, 1994; Stanley, 2011).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat ketidaksamaan −1/2 &lt; n!/e − D_n &lt; 1/2</li>
+    <li>Penambahan 1/2 pada kedua ruas sehingga D_n &lt; n!/e + 1/2 &lt; D_n + 1</li>
+    <li>Pengecualian eksplisit untuk n = 0 di mana ⌊1/e + 1/2⌋ = 0 ≠ 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena D_n bilangan bulat dan |n!/e − D_n| &lt; 1/2 bagi n ≥ 1, nilai floor dari n!/e + 1/2 tepat sama dengan D_n: D_n = ⌊n!/e + 1/2⌋ = round(n!/e) (Graham, Knuth, & Patashnik, 1994).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah evaluasi cepat: (1) pastikan n ≥ 1, (2) hitung nilai desimal n!/e, (3) bulatkan ke bilangan bulat terdekat (tambahkan 0,5 lalu ambil bagian bulat bawah).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 5: 120/2,7182818 ≈ 44,1455, sehingga ⌊44,6455⌋ = 44 = D_5. Untuk n = 6: 720/2,7182818 ≈ 264,873, sehingga ⌊265,373⌋ = 265 = D_6. Latihan: gunakan rumus ini untuk memperoleh D_7 dan D_8 lalu cek silang dengan hasil Bab 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku pada n = 0! Wajib diingatkan sebagai batas domain agar rumus tidak diterapkan membabi buta.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan cara hitung tertutup paling ringkas yang melengkapi bentuk penjumlahan Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh perhitungan, kekeliruan khas pembaca adalah tertukar antara contoh perhitungan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Banyak pembaca lupa syarat n ≥ 1 lalu terkejut ketika ⌊0!/e + 1/2⌋ = ⌊0,8679⌋ = 0 gagal menghasilkan D_0 = 1.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Bentuk Eksponensial Alternatif Menggunakan Ceiling dan Floor</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian relasi rekursi derangemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menurunkan varian rumus D_n = ⌊(n! + 1)/e⌋ untuk semua n ≥ 1 dan membandingkan stabilitas tanda galatnya (OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam relasi rekursi derangemen</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pemeriksaan tanda selisih n!/e − D_n pada n genap versus n ganjil</li>
+    <li>Penambahan 1/e untuk menggeser interval galat ke [0, 1)</li>
+    <li>Uji kesamaan nilai ⌊(n! + 1)/e⌋ dan ⌈(n! − 1)/e⌉</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada relasi rekursi derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk n ≥ 1, rumus alternatif OEIS A000166 menyatakan D_n = ⌊(n! + 1)/e⌋, sebab 1/e ≈ 0,3679 berada di antara 1/(n+1) untuk n ≥ 2 (OEIS Foundation Inc., 2026).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur verifikasi: (1) cek n = 1, 2, 3 secara terpisah, (2) untuk n ≥ 3 gunakan |n!/e − D_n| ≤ 1/4 &lt; 1/e sehingga 0 &lt; (n! + 1)/e − D_n &lt; 2/e &lt; 1, (3) simpulkan floor tepat sama dengan D_n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk n = 3: (6 + 1)/e = 7/2,71828 ≈ 2,5751 → floor = 2 = D_3. Untuk n = 4: (24 + 1)/e = 25/2,71828 ≈ 9,197 → floor = 9 = D_4. Latihan: uji rumus pada n = 1 (nilai 2/e ≈ 0,7358) dan n = 2 (nilai 3/e ≈ 1,1036).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam relasi rekursi derangemen. Ruang subbab sebelumnya ("Contoh perhitungan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menyajikan varian floor murni tanpa membahas algoritma komputasi titik-mengambang berpresisi tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh perhitungan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Memperkaya pemahaman pembaca tentang hubungan D_n dan konstanta transenden e sebelum menuju interpretasi peluang.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>E. Peluang Kemunculan Derangemen Acak dan Laju Konvergensi Cepat</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian relasi rekursi derangemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menafsirkan D_n/n! sebagai peluang kejadian acak seragam serta membandingkan laju konvergensi faktorial terhadap ukuran sampel n (Rosen, 2019, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam relasi rekursi derangemen</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Model peluang seragam di mana setiap σ ∈ S_n memiliki peluang 1/n!</li>
+    <li>Alasan peluang P(derangemen) hampir konstan ≈ 36,79% mulai n = 5 ke atas</li>
+    <li>Aplikasi praktis: probabilitas minimal satu amplop benar tetap sekitar 63,21% tidak peduli jumlah peserta</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada relasi rekursi derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika σ dipilih seragam dari S_n, P(Fix(σ) = ∅) = D_n/n! → e^{-1} ≈ 0,367879. Peluang sedikitnya satu kecocokan mendekati 1 − e^{-1} ≈ 0,632121 (Rosen, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cara menghitung batas kepercayaan desimal: (1) tentukan presisi ε yang diinginkan, (2) cari n terkecil sehingga 1/(n+1)! ≤ ε, (3) nyatakan berapa digit desimal P_n yang sudah sama dengan e^{-1}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi relasi rekursi derangemen diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Agar P(derangemen) akurat hingga enam angka di belakang koma (ε = 10^{-6}), cukup 1/(n+1)! &lt; 10^{-6}; karena 10! = 3.628.800, n = 9 sudah memadai! Latihan: tentukan n terkecil agar peluang derangemen stabil hingga 4 digit desimal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam relasi rekursi derangemen. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya fokus pada P(X = 0); distribusi Poisson penuh bagi variabel acak jumlah titik tetap X disediakan pada Buku Probabilitas cabang terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan relasi rekursi derangemen dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan intuisi peluang yang berguna saat menganalisis efisiensi rejection sampling pada Bab 17.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda bergantian</h3></summary>
-
+  <summary><h3>F. Ekspansi Asimtotik Halus Galat dan Konsekuensi Pembulatan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian relasi rekursi derangemen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanda bergantian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan suku dominan dari sisa R_n = n!/e − D_n untuk memprediksi arah pembulatan n!/e pada n besar (Graham, Knuth, & Patashnik, 1994).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda bergantian dalam relasi rekursi derangemen</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penguraian suku pertama dan kedua sisa: R_n = (−1)^{n+1}/(n+1) + (−1)^{n+2}/((n+1)(n+2)) + …</li>
+    <li>Interpretasi tanda: untuk n genap n!/e sedikit lebih kecil dari D_n; untuk n ganjil sedikit lebih besar</li>
+    <li>Hubungan batas presisi floating-point saat menghitung n!/e untuk n ≥ 18</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda bergantian dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — memeriksa tanda bergantian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam relasi rekursi derangemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sisa R_n memenuhi R_n = (−1)^{n+1}/(n+1) · (1 − 1/(n+2) + O(n^{-2})), sehingga besar galat mengecil sebanding 1/n (Graham, Knuth, & Patashnik, 1994).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bergantian bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda bergantian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Analisis arah pembulatan: (1) lihat paritas n, (2) untuk n genap bulatkan ke atas (D_n > n!/e), (3) untuk n ganjil bulatkan ke bawah (D_n &lt; n!/e).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi relasi rekursi derangemen diambil kasus yang memuat memeriksa tanda bergantian, lalu memeriksa tanda bergantian dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda bergantian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda bergantian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada n = 4 (genap), 24/e ≈ 8,8291 → dibulatkan ke atas menjadi 9; pada n = 5 (ganjil), 120/e ≈ 44,1455 → dibulatkan ke bawah menjadi 44. Latihan: prediksi selisih 10!/e − D_10 memakai suku pertama (−1)^{11}/11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini relasi rekursi derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup metode titik pelana atau analisis kompleks; fokus pada deret bergantian dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal relasi rekursi derangemen untuk dipakai pada bab berikutnya, "Derangemen dan faktorial". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan relasi rekursi derangemen dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 5 dengan kesiapan numerik penuh sebelum beralih ke derangemen parsial di Bab 6.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Derangemen dan faktorial</h2></summary>
+<summary><h2>Bab 6: Bilangan Rencontres dan Derangemen Parsial</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui perbandingan nilai keduanya; Contoh pembanding; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan derangemen dan faktorial sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Perbandingan nilai keduanya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan nilai keduanya secara tepat dalam rangkaian derangemen dan faktorial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan nilai keduanya — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan nilai keduanya dalam derangemen dan faktorial</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan nilai keduanya, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — perbandingan nilai keduanya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen dan faktorial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan nilai keduanya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan nilai keduanya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen dan faktorial yang memuat perbandingan nilai keduanya: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada perbandingan nilai keduanya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan nilai keduanya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan nilai keduanya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen dan faktorial. Ruang subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan nilai keduanya meletakkan bekal bagi seluruh rangkaian derangemen dan faktorial. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memperluas derangemen penuh menjadi derangemen parsial — yaitu permutasi dengan tepat k titik tetap — yang dihitung oleh bilangan rencontres D_{n,k}. Fokus tetap pada penghitungan kombinasi tepat k serta sifat rata-rata dan varians dasar tanpa masuk ke distribusi Poisson asimtotik lengkap.</p>
 
   <details>
-  <summary><h3>B. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Rumus Eksak Bilangan Rencontres D_{n,k} = C(n, k) D_{n-k}</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian derangemen dan faktorial. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derangemen dan faktorial.</p>
-
+  <p>Menurunkan rumus permutasi dengan tepat k titik tetap melalui dua tahap pemilihan berurutan (Riordan, 1958, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam derangemen dan faktorial</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tahap pertama: memilih tepat k elemen sebagai titik tetap sebanyak C(n, k) cara</li>
+    <li>Tahap kedua: menyusun sisa n − k elemen tanpa satu pun titik tetap sebanyak D_{n-k} cara</li>
+    <li>Pengecekan kasus batas k = 0 (D_n), k = n−1 (selalu 0), dan k = n (selalu 1)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada derangemen dan faktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan rencontres D_{n,k} (atau d_{n,k}) menyatakan jumlah permutasi di S_n dengan tepat k titik tetap: D_{n,k} = C(n, k) D_{n-k} = (n!/k!) ∑_{j=0}^{n-k} (−1)^j/j! (Riordan, 1958).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah perhitungan: (1) identifikasi total objek n dan jumlah kecocokan wajib k, (2) hitung C(n, k), (3) cari nilai D_{n-k} lalu kalikan keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen dan faktorial yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari 5 surat, banyak cara tepat 2 surat masuk ke amplop benar adalah D_{5,2} = C(5, 2) D_3 = 10 × 2 = 20 cara. Latihan: hitung D_{6,1}, D_{6,2}, D_{6,3}, dan D_{6,4} lalu pastikan jumlah bersama D_{6,0} dan D_{6,6} tepat 720.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen dan faktorial. Ruang subbab sebelumnya ("Perbandingan nilai keduanya") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menangani titik tetap tunggal σ(i) = i; pembatasan umum posisi tidak terlarang dibahas lewat polinomial benteng Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan nilai keduanya" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian derangemen dan faktorial. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derangemen dan faktorial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam derangemen dan faktorial</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada derangemen dan faktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen dan faktorial diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen dan faktorial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen dan faktorial dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian derangemen dan faktorial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam derangemen dan faktorial</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada derangemen dan faktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen dan faktorial. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan rumus tertutup Bab 3 dengan soal cerita kecocokan sebagian pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derangemen dan faktorial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan populer adalah menganggap 'tepat k tetap' sama dengan 'minimal k tetap' yang bernilai C(n,k)(n−k)!; pengali yang benar haruslah D_{n-k} agar tidak terjadi kelebihan titik tetap.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>B. Segitiga Rencontres untuk n = 0 sampai n = 6</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian derangemen dan faktorial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyusun tabel segitiga bilangan rencontres D_{n,k} dan mengidentifikasi pola kolom diagonal serta jumlah barisnya (Riordan, 1958; OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam derangemen dan faktorial</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembentukan baris demi baris mulai n = 0 hingga n = 6</li>
+    <li>Kolom k = n selalu bernilai 1 dan kolom k = n−1 selalu bernilai 0</li>
+    <li>Verifikasi jumlah tiap baris ∑_{k=0}^n D_{n,k} = n!</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada derangemen dan faktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Baris ke-n segitiga rencontres memenuhi sifat baris ∑_{k=0}^n D_{n,k} = n! dan sifat relasi vertikal D_{n,k} = (n/k) D_{n-1,k-1} untuk k ≥ 1 (Riordan, 1958).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cara mengisi segitiga dengan cepat: (1) isi kolom k = 0 dengan barisan subfaktorial D_n, (2) isi entri k ≥ 1 lewat perkalian n/k · D_{n-1,k-1}, (3) cek jumlah baris terhadap n!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen dan faktorial yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada baris n = 4: D_{4,0}=9, D_{4,1}=8, D_{4,2}=6, D_{4,3}=0, D_{4,4}=1 (jumlah = 24). Pada baris n = 5: 44, 45, 20, 10, 0, 1 (jumlah = 120). Latihan: isi baris n = 6 dan buktikan hubungan D_{6,2} = (6/2) D_{5,1}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen dan faktorial. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas matriks koefisien Riordan secara umum; fokus terbatas pada segitiga rencontres.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal derangemen dan faktorial untuk dipakai pada bab berikutnya, "Derangemen sebagian". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi referensi nilai siap pakai saat menjawab soal variasi parsial di Bab 19.</p>
+  </details>
 
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <details>
+  <summary><h3>C. Ketidaksamaan Mode pada n ≥ 3 dan Fenomena D_{n,0} ≈ D_{n,1}</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menganalisis perbandingan antara D_{n,0} dan D_{n,1} untuk menjelaskan mengapa tepat 0 dan tepat 1 titik tetap memiliki banyak kasus hampir sama (Brualdi, 2010, Bab 6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi rumus: D_{n,1} = n D_{n-1} sedangkan D_{n,0} = D_n</li>
+    <li>Penerapan rekurens orde satu sehingga D_{n,0} − D_{n,1} = (−1)^n</li>
+    <li>Kesimpulan: |D_{n,0} − D_{n,1}| selalu tepat bernilai 1 bagi seluruh n ≥ 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena D_{n,1} = C(n,1)D_{n-1} = n D_{n-1}, rekurens orde satu langsung menghasilkan D_{n,0} = D_{n,1} + (−1)^n untuk semua n ≥ 1 (Brualdi, 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk menentukan modus baris n: (1) periksa paritas n, (2) jika n genap D_{n,0} = D_{n,1} + 1 sehingga k = 0 tunggal maksimum, (3) jika n ganjil D_{n,1} = D_{n,0} + 1 sehingga k = 1 tunggal maksimum.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada n = 5 (ganjil), D_{5,0} = 44 dan D_{5,1} = 45 (tepat 1 titik tetap unggul 1 kasus). Pada n = 6 (genap), D_{6,0} = 265 dan D_{6,1} = 264 (0 titik tetap unggul 1 kasus). Latihan: tentukan nilai modus untuk n = 7 dan n = 8 tanpa menghitung ulang dari nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membandingkan k = 0 dan k = 1; perbandingan ekor k ≥ 2 dengan aproksimasi 1/k! diringkas di Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi interpretasi kombinatorial elegan bagi rekurens orde satu yang dibuktikan secara aljabar di Bab 4.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Menghitung Kejadian 'Minimal k' dan 'Maksimal k' Titik Tetap</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan bilangan rencontres untuk menyelesaikan soal kumulatif 'paling sedikit k' atau 'paling banyak k' kecocokan secara tepat (Rosen, 2019, Bab 8).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan antara penjumlahan inklusi-eksklusi berbatas versus penjumlahan langsung ∑_{j=k}^n D_{n,j}</li>
+    <li>Penerapan strategi komplemen untuk memilih jumlah suku yang lebih sedikit</li>
+    <li>Koreksi salah paham bahwa 'minimal 2 tetap' bukan C(n,2)(n−2)!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyaknya permutasi dengan sekurang-kurangnya k titik tetap ialah ∑_{j=k}^n D_{n,j} = n! − ∑_{j=0}^{k-1} C(n, j) D_{n-j}. Untuk 'paling banyak k', jumlahkan D_{n,j} dari j = 0 hingga k (Rosen, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Strategi hemat hitung: (1) bandingkan k terhadap n/2, (2) bila k kecil hitung lewat komplemen n! − ∑_{j=0}^{k-1} D_{n,j}, (3) bila k dekat ke n jumlahkan langsung dari j = k ke n.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada n = 6, banyak permutasi dengan paling sedikit 2 titik tetap adalah 720 − D_{6,0} − D_{6,1} = 720 − 265 − 264 = 191 cara. Latihan: hitung banyak permutasi pada S_6 yang memiliki paling banyak 2 titik tetap dan bandingkan hasilnya dengan komplemen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup formulasi Bonferroni untuk batas bawah-atas bila nilai pasti tak diketahui.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung dipakai pada kasus praktis ujian dan penyortiran berkas di Bab 16.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Nilai Harapan dan Varians Jumlah Titik Tetap</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa rata-rata jumlah titik tetap pada permutasi acak selalu bernilai 1 dan variansnya juga bernilai 1 untuk setiap n ≥ 2 (Bóna, 2017, Bab 6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pendefinisian variabel acak indikator X_i = 1 jika σ(i) = i dan 0 selainnya</li>
+    <li>Penerapan linearitas harapan E[X] = ∑ E[X_i] = n · (1/n) = 1</li>
+    <li>Perhitungan E[X_i X_j] = 1/(n(n−1)) bagi i ≠ j guna membuktikan Var(X) = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika X = |Fix(σ)| pada σ acak seragam di S_n, maka E[X] = 1 untuk n ≥ 1 dan Var(X) = 1 untuk n ≥ 2, tak bergantung pada nilai n (Bóna, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti menggunakan indikator: (1) tulis X = ∑_{i=1}^n X_i, (2) hitung E[X_i] = (n−1)!/n! = 1/n, (3) hitung E[X^2] = E[X] + ∑_{i≠j} E[X_i X_j] = 1 + n(n−1)/(n(n−1)) = 2, (4) simpulkan Var(X) = 2 − 1^2 = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji pada n = 4 (data baris Bab 6 Subbab B): E[X] = (0·9 + 1·8 + 2·6 + 3·0 + 4·1)/24 = 24/24 = 1; E[X^2] = (0 + 8 + 24 + 0 + 16)/24 = 48/24 = 2; Var(X) = 2 − 1 = 1. Latihan: verifikasi E[X] = 1 dan Var(X) = 1 pada baris n = 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga fokus pada dua momen pertama secara kombinatorial; momen orde tinggi dan konvergensi ke Poisson(1) dialihkan ke cabang Probabilitas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 dengan jembatan penting ke teorema probabilitas diskrit sebelum memasuki sifat aritmetika di Bab 7.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Derangemen sebagian</h2></summary>
+<summary><h2>Bab 7: Sifat Aritmetika, Keterbagian, dan Pola Struktur Siklus Derangemen</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui tepat k objek tetap; Gabungan pemilihan dan derangemen; Contoh kecil; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan derangemen sebagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyelidiki pola modulo pada barisan subfaktorial D_n, hubungan pembagian dengan bilangan bulat berurutan, serta dekomposisi tipe siklus derangemen menurut panjang orbitnya. Pembuktian bijective formal mengenai tanda bergantian disimpan terpisah pada Bab 8.</p>
 
   <details>
-  <summary><h3>A. Tepat k objek tetap</h3></summary>
-
+  <summary><h3>A. Paritas D_n dan Kongruensi Modulo 2, 4, serta 8</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tepat k objek tetap secara tepat dalam rangkaian derangemen sebagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tepat k objek tetap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan sifat genap-ganjil D_n serta menguji residu modulo 8 bagi setiap n ≥ 0 menggunakan rekurens orde satu (OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tepat k objek tetap dalam derangemen sebagian</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pola paritas: D_n genap bila n ganjil dan D_n ganjil bila n genap</li>
+    <li>Pemeriksaan D_{2m} ≡ 1 (mod 8) bagi n = 2, 4, 6, 8</li>
+    <li>Pengamatan residu modulo p prima dan periodisitas barisan D_n mod p</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tepat k objek tetap, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (tepat k objek tetap) diurai lebih dulu, sebab kekeliruan pada derangemen sebagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Berdasarkan rekurens orde satu, D_n ≡ (−1)^n (mod n). Untuk n genap berlaku D_n ganjil, sedangkan bagi n ganjil berlaku D_n genap; bahkan D_{2m} ≡ 1 (mod 8) untuk semua m ≥ 0 (OEIS Foundation Inc., 2026).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tepat k objek tetap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tepat k objek tetap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cara membuktikan paritas lewat induksi: (1) periksa basis D_0 = 1 (ganjil) dan D_1 = 0 (genap), (2) asumsikan D_{n-1} ≡ n (mod 2), (3) hitung D_n = n D_{n-1} + (−1)^n ≡ n^2 + 1 ≡ n + 1 (mod 2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen sebagian yang memuat tepat k objek tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada tepat k objek tetap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tepat k objek tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tepat k objek tetap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Periksa modulo 8: D_0 = 1 ≡ 1, D_2 = 1 ≡ 1, D_4 = 9 ≡ 1, D_6 = 265 = 8·33 + 1 ≡ 1, D_8 = 14833 = 8·1854 + 1 ≡ 1 (mod 8). Latihan: hitung sisa pembagian D_1, D_3, D_5, D_7 oleh 4 lalu rumuskan dugaan residu D_{2m+1} (mod 4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen sebagian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Gabungan pemilihan dan derangemen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema Wolstenholme atau kongruensi p-adik lanjut atas bilangan subfaktorial.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tepat k objek tetap meletakkan bekal bagi seluruh rangkaian derangemen sebagian. Ke depan, hasilnya diteruskan ke "Gabungan pemilihan dan derangemen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas sifat tanda bergantian dari Bab 4 menjadi alat verifikasi aritmetika pada soal olimpiade maupun komputasi manual.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Sifat Keterbagian D_{n+1} oleh n dan Periodisitas Modulo m</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa untuk setiap bilangan asli n berlaku n | D_{n+1} serta memanfaatkan sifat ini untuk mencari faktor prima bersama D_n dan D_{n+1} (Euler, 1753; OEIS Foundation Inc., 2026).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti langsung dari D_{n+1} = n(D_n + D_{n-1})</li>
+    <li>Analisis FPB(D_n, D_{n+1}) dan kaitannya dengan pembagian Euclid</li>
+    <li>Implikasi bahwa D_{2m+1} selalu habis dibagi 2m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dari D_{n+1} = n(D_n + D_{n-1}) diperoleh n | D_{n+1} bagi tiap n ≥ 1. Akibatnya untuk prima p, D_{p+1} ≡ 0 (mod p) dan dari D_p = p D_{p-1} − 1 diperoleh D_p ≡ −1 (mod p) bila p ganjil (OEIS Foundation Inc., 2026).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji keterbagian cepat: (1) tuliskan indeks sebagai n + 1, (2) periksa faktor-faktor pembentuk n, (3) simpulkan tiap faktor tersebut wajib membagi D_{n+1}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 6, D_7 = 1854 habis dibagi 6 (1854/6 = 309). Untuk p = 5, D_5 = 44 ≡ 4 ≡ −1 (mod 5) dan D_6 = 265 ≡ 0 (mod 5). Latihan: buktikan bahwa D_10 = 1334961 ≡ 1 (mod 9) dan tanpa menghitung D_11 tentukan sisa D_11 dibagi 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada keterbagian dasar dan modulo prima; tidak mencakup klasifikasi bilangan prima subfaktorial (hipotesis Kurepa).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat cek kilat kesalahan tabel nilai D_n sebelum dipakai pada pemodelan Bab 16.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Klasifikasi Derangemen Berdasarkan Panjang Siklus Terpendek</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung derangemen yang seluruh siklusnya berpanjang tetap, misalnya involusi tanpa titik tetap maupun siklus tunggal berpanjang n (Bóna, 2017, Bab 6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jumlah derangemen berjenis satu siklus tunggal (n-siklus) sebanyak (n−1)!</li>
+    <li>Involusi tanpa titik tetap pada n genap: jumlahnya (n−1)!! = (n−1)(n−3)…1</li>
+    <li>Perbandingan banyak n-siklus terhadap total D_n saat n membesar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk n = 2m, banyaknya derangemen berupa produk m transposisi disjoin adalah (2m)! / (2^m m!) = (2m−1)!!. Sementara derangemen satu siklus utuh selalu berjumlah (n−1)! (Bóna, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pencacahan tipe siklus (λ_2, λ_3, …, λ_n): (1) pastikan ∑ k λ_k = n dan λ_1 = 0, (2) gunakan rumus Cauchy n! / ∏ (k^{λ_k} · λ_k!), (3) jumlahkan semua partisi tanpa bagian 1 untuk memverifikasi total D_n.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada n = 5, partisi tanpa 1 hanya (5) dan (3, 2). Jumlah tipe (5): 5!/5 = 24; jumlah tipe (3, 2): 5!/(3·2) = 20. Total = 24 + 20 = 44 = D_5! Latihan: uraikan semua tipe siklus derangemen pada n = 6 dan buktikan jumlahnya sama dengan 265.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum menggunakan fungsi pembangkit eksponensial untuk kelas siklus; alat analitis umum itu ditaruh pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pengenalan siklus dari Bab 1 Subbab D dan memberi landasan konkret bagi struktur permutasi di Bab 11.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Masalah Konjugasi, Derangemen Genap, dan Derangemen Ganjil</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan jumlah derangemen genap E_n dan derangemen ganjil O_n pada S_n serta membuktikan selisih E_n − O_n = (−1)^{n-1}(n−1) (Stanley, 2011, Bab 1).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanda permutasi sgn(σ) = (−1)^{n − c(σ)} dengan c(σ) jumlah siklus disjoin</li>
+    <li>Penghitungan selisih E_n − O_n lewat determinan matriks J_n − I_n</li>
+    <li>Fakta bahwa selisih E_n − O_n tepat bernilai det(J_n − I_n) = (−1)^{n-1}(n−1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisikan E_n = |{σ ∈ D(n) : sgn(σ) = +1}| dan O_n = |{σ ∈ D(n) : sgn(σ) = −1}|. Karena det(J_n − I_n) = ∑_{σ ∈ D(n)} sgn(σ) = (−1)^{n-1}(n−1), berlaku E_n + O_n = D_n dan E_n − O_n = (−1)^{n-1}(n−1) (Stanley, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cara memperoleh E_n dan O_n secara langsung: (1) hitung D_n, (2) hitung determinan det(J_n − I_n) = (−1)^{n-1}(n−1), (3) pecahkan sistem linear E_n = (D_n + (−1)^{n-1}(n−1))/2 dan O_n = (D_n − (−1)^{n-1}(n−1))/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada n = 4: D_4 = 9 dan E_4 − O_4 = −3, maka E_4 = (9 − 3)/2 = 3 (tiga produk dua transposisi) dan O_4 = (9 + 3)/2 = 6 (enam 4-siklus). Latihan: hitung E_5 dan O_5 lalu cocokkan terhadap hasil partisi tipe (5) dan (3, 2) dari Subbab C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menggunakan determinan J_n − I_n sebagai jembatan aljabar; permanen matriks umum dikupas menyeluruh di Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkaya pemahaman atas perbedaan determinan (bertanda) dan permanen (tak bertanda) pada matriks larangan.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Masalah Kuasa Sempurna dan Dugaan Klasik pada Barisan D_n</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi nilai-nilai unik pada barisan D_n seperti D_4 = 9 = 3^2 dan membedakan fakta terbukti dari konjektur terbuka (OEIS Foundation Inc., 2026).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencarian nilai D_n berupa kuadrat sempurna atau pangkat sempurna pada n ≤ 12</li>
+    <li>Nilai khusus D_4 = 3^2 sebagai satu-satunya pangkat sempurna diketahui untuk n > 2</li>
+    <li>Pembedaan disiplin antara teorema terbukti dan konjektur terverifikasi numerik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tercatat dalam catatan OEIS A000166, selain kasus trivial D_0 = D_2 = 1 dan D_1 = 0, nilai D_4 = 9 = 3^2 adalah satu-satunya pangkat sempurna yang teramati hingga verifikasi numerik n ≤ 1000 (konjektur Zhi-Wei Sun, 2025).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah evaluasi kritis: (1) pisahkan pernyataan bukti umum dari hasil pencarian komputer berhingga, (2) periksa keterbagian/modulo untuk menyingkirkan kemungkinan kuadrat pada n tertentu, (3) catat batas verifikasi secara jujur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji residu modulo 4 memperlihatkan D_3 = 2 ≡ 2, D_5 = 44 ≡ 0, D_7 = 1854 ≡ 2 (mod 4), sehingga nilai modulo 4 pada indeks ganjil bergantian dan harus dihitung langsung. Latihan: periksa apakah D_5, D_6, D_7, dan D_8 merupakan kuadrat sempurna lewat uji digit terakhir modulo 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencoba membuktikan konjektur terbuka tentang pangkat sempurna; menekankan ketelitian klasifikasi bukti versus dugaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dengan sikap ilmiah disiplin dalam membaca barisan integer sebelum beralih ke teknik bukti kombinatorial di Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tepat k objek tetap ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Gabungan pemilihan dan derangemen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gabungan pemilihan dan derangemen secara tepat dalam rangkaian derangemen sebagian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gabungan pemilihan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok gabungan pemilihan dalam derangemen sebagian</li>
-    <li>Pokok derangemen pada subbab ini</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gabungan pemilihan dan derangemen sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — gabungan pemilihan; derangemen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen sebagian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gabungan pemilihan dan derangemen diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gabungan pemilihan dan derangemen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gabungan pemilihan dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada gabungan pemilihan dan derangemen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gabungan pemilihan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gabungan pemilihan dan derangemen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen sebagian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tepat k objek tetap") dan subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tepat k objek tetap" sebagai bekal masuk; tanpa bekal itu, gabungan pemilihan dan derangemen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gabungan pemilihan dan derangemen sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kecil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian derangemen sebagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam derangemen sebagian</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kecil dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (contoh kecil) diurai lebih dulu, sebab kekeliruan pada derangemen sebagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kecil bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen sebagian diambil kasus yang memuat contoh kecil, lalu contoh kecil dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen sebagian. Ruang subbab sebelumnya ("Gabungan pemilihan dan derangemen") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gabungan pemilihan dan derangemen" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen sebagian dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian derangemen sebagian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam derangemen sebagian</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada derangemen sebagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen sebagian diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen sebagian. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun larangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen sebagian dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun larangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun larangan secara tepat dalam rangkaian derangemen sebagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun larangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun larangan dalam derangemen sebagian</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun larangan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — latihan menyusun larangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen sebagian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun larangan diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun larangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun larangan dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada latihan menyusun larangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun larangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun larangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen sebagian. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun larangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun larangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun larangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derangemen sebagian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda bergantian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian derangemen sebagian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda bergantian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda bergantian dalam derangemen sebagian</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda bergantian, dibaca persis dalam pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda bergantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen sebagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda bergantian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda bergantian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen sebagian yang memuat memeriksa tanda bergantian: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada memeriksa tanda bergantian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda bergantian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda bergantian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen sebagian. Ruang subbab sebelumnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun larangan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal derangemen sebagian untuk dipakai pada bab berikutnya, "Derangemen pada amplop". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Jangan menggeneralisasi pola dari beberapa suku awal menjadi teorema umum tanpa bukti, misalnya mengasumsikan semua D_{2m+1} bersisa 2 modulo 4 padahal D_5 = 44 habis dibagi 4.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Derangemen pada amplop</h2></summary>
+<summary><h2>Bab 8: Bukti Kombinatorial dan Metode Inversi Tanda untuk Derangemen</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui surat dan amplop tertukar; Contoh empat amplop; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan derangemen pada amplop sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Surat dan amplop tertukar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surat dan amplop tertukar secara tepat dalam rangkaian derangemen pada amplop. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok surat dalam derangemen pada amplop</li>
-    <li>Pokok amplop tertukar pada subbab ini</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti surat dan amplop tertukar sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — surat; amplop tertukar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen pada amplop, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur surat dan amplop tertukar diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi surat dan amplop tertukar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus surat dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada surat dan amplop tertukar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data surat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang surat dan amplop tertukar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen pada amplop dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh empat amplop") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, surat dan amplop tertukar meletakkan bekal bagi seluruh rangkaian derangemen pada amplop. Ke depan, hasilnya diteruskan ke "Contoh empat amplop", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil surat dan amplop tertukar sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menyajikan teknik pembuktian visual dan involusi berpasangan tanda (sign-reversing involution) serta inversi binomial untuk mendapatkan kembali rumus D_n tanpa sekadar mengutip prinsip inklusi-eksklusi. Semua pembuktian berfokus pada korespondensi langsung antar-objek diskrit.</p>
 
   <details>
-  <summary><h3>B. Contoh empat amplop</h3></summary>
-
+  <summary><h3>A. Prinsip Inversi Tanda (DIE: Description, Involution, Exception)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh empat amplop secara tepat dalam rangkaian derangemen pada amplop. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh empat amplop — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan kerangka pembuktian jumlah bergantian ala Benjamin–Quinn melalui pencarian involusi pembalik tanda (Benjamin & Quinn, 2003, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh empat amplop dalam derangemen pada amplop</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tiga komponen wajib: Description (himpunan objek bertanda), Involution (pasangan berlawanan tanda), Exception (sisa tak berpasangan)</li>
+    <li>Penerjemahan ∑_{k=0}^n (−1)^k C(n, k) (n−k)! sebagai pasangan (S, σ) dengan S ⊆ Fix(σ)</li>
+    <li>Identifikasi bahwa satu-satunya objek tanpa pasangan adalah (∅, σ) dengan σ ∈ D(n)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh empat amplop dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (contoh empat amplop) diurai lebih dulu, sebab kekeliruan pada derangemen pada amplop umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam metode DIE (Benjamin & Quinn, 2003), setiap pasangan (S, σ) dengan S ⊆ Fix(σ) diberi bobot tanda (−1)^{|S|}. Total bobot di seluruh objek tepat sama dengan jumlah bobot titik tetap involusi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh empat amplop bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh empat amplop dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Konstruksi involusi baku: (1) bila S ∪ Fix(σ) ≠ ∅, ambil elemen terkecil m = min(Fix(σ)), (2) jika m ∈ S hapus m dari S, jika m ∉ S masukkan m ke S, (3) karena ukuran S berubah tepat ±1 maka tanda (−1)^{|S|} berbalik, (4) pengecualian tunggal terjadi saat Fix(σ) = ∅.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen pada amplop diambil kasus yang memuat contoh empat amplop, lalu contoh empat amplop dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh empat amplop dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh empat amplop harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Uji pada n = 3 dengan σ = (1, 3, 2): Fix(σ) = {1}, jadi ada dua pasangan (∅, σ) bertanda +1 dan ({1}, σ) bertanda −1 yang saling meniadakan. Hanya σ ∈ {231, 312} yang tidak berpasangan sehingga total bobot = 2. Latihan: tuliskan semua pasangan (S, σ) pada n = 3 untuk σ = (1, 2, 3) dan pasangkan dengan involusi m terkecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen pada amplop. Ruang subbab sebelumnya ("Surat dan amplop tertukar") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup involusi pada ruang matriks atau determinan; fokus pada pembuktian langsung rumus subfaktorial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Surat dan amplop tertukar" sebagai bekal masuk; tanpa bekal itu, contoh empat amplop kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen pada amplop dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian derangemen pada amplop. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam derangemen pada amplop</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada derangemen pada amplop umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen pada amplop yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen pada amplop. Ruang subbab sebelumnya ("Contoh empat amplop") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh empat amplop" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian derangemen pada amplop. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam derangemen pada amplop</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen pada amplop. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen pada amplop dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Memberi penjelasan visual mengapa suku-suku inklusi-eksklusi Bab 3 saling menghapus menyisakan tepat derangemen.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derangemen pada amplop. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pastikan himpunan m diambil dari Fix(σ) — bukan hanya dari S — agar involusi terdefinisi baik pada seluruh domain termasuk saat S kosong dan σ memiliki titik tetap.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda bergantian</h3></summary>
-
+  <summary><h3>B. Bukti Bijektif Langsung untuk Identitas n! = ∑ C(n, k) D_{n-k}</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian derangemen pada amplop. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda bergantian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membangun pemetaan satu-satu antara S_n dan gabungan disjoin ⋃_{k=0}^n [k] × D(n−k) lewat pengodean titik tetap (Stanley, 2011, Bab 1).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda bergantian dalam derangemen pada amplop</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Konstruksi dua bagian: himpunan titik tetap I = Fix(σ) dan permutasi terinduksi pada [n] \ I</li>
+    <li>Standarisasi label (order-preserving relabeling) dari [n] \ I ke [n − |I|]</li>
+    <li>Pembuktian invers fungsi untuk menjamin bijeksi penuh tanpa hitung ganda</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda bergantian sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda bergantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen pada amplop, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pemetaan Φ : S_n → ⋃_{I ⊆ [n]} ({I} × D(n − |I|)) didefinisikan oleh Φ(σ) = (Fix(σ), std(σ|_{[n]\Fix(σ)})) di mana std melabeli ulang elemen tersisa secara menaik (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda bergantian diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda bergantian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cara menghitung peta balik Φ^{-1}(I, τ): (1) tetapkan σ(i) = i untuk setiap i ∈ I, (2) urutkan sisa indeks [n] \ I sebagai a_1 &lt; a_2 &lt; … &lt; a_m, (3) tetapkan σ(a_j) = a_{τ(j)}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda bergantian dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada memeriksa tanda bergantian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda bergantian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda bergantian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Misal n = 5, I = {2, 5}, dan τ = (2, 3, 1) ∈ D(3). Elemen tersisa ialah (a_1, a_2, a_3) = (1, 3, 4). Maka σ(2)=2, σ(5)=5, σ(1)=a_2=3, σ(3)=a_3=4, σ(4)=a_1=1 sehingga σ = (3, 2, 4, 1, 5). Latihan: tentukan σ untuk n = 6, I = {1, 4}, dan τ = (3, 4, 1, 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen pada amplop. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berbeda dengan Buku 11 yang mengupas bijeksi umum lintas topik; subbab ini khusus mengonstruksi bijeksi titik tetap untuk subfaktorial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal derangemen pada amplop untuk dipakai pada bab berikutnya, "Derangemen pada kursi". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda bergantian sebagai bahan mentahnya.</p>
+  <p>Memperdalam verifikasi dua sisi Bab 3 Subbab E menjadi bukti formal dua arah.</p>
+  </details>
 
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa tanda bergantian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derangemen pada amplop. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <details>
+  <summary><h3>C. Inversi Binomial untuk Menurunkan Rumus D_n</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengaplikasikan teorema inversi binomial pada hubungan a_n = ∑_{k=0}^n C(n, k) b_k dengan a_n = n! dan b_k = D_k (Graham, Knuth, &amp; Patashnik, 1994; Stanley, 2011).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk pasangan inversi: a_n = ∑_{k=0}^n C(n, k) b_k ⟺ b_n = ∑_{k=0}^n (−1)^{n-k} C(n, k) a_k</li>
+    <li>Substitusi langsung a_k = k! dan penyederhanaan C(n, k) k! = n! / (n − k)!</li>
+    <li>Penggantian indeks j = n − k untuk memulihkan rumus baku n! ∑_{j=0}^n (−1)^j / j!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Inversi binomial menyatakan apabila n! = ∑_{k=0}^n C(n, k) D_k bagi setiap n ≥ 0, maka D_n = ∑_{k=0}^n (−1)^{n-k} C(n, k) k! = n! ∑_{j=0}^n (−1)^j / j! (Graham, Knuth, &amp; Patashnik, 1994; Stanley, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutan manipulasi aljabar: (1) pastikan identitas asal berlaku untuk seluruh k dari 0 sampai n, (2) terapkan koefisien tanda (−1)^{n-k} C(n, k), (3) lakukan substitusi j = n − k dan keluarkan n!.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 4: D_4 = C(4,0)0! − C(4,1)1! + C(4,2)2! − C(4,3)3! + C(4,4)4! = 1 − 4 + 12 − 24 + 24 = 9. Latihan: jalankan perhitungan inversi binomial yang sama pada n = 5 dan pastikan hasilnya sama dengan 44.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pemakaian inversi pada hubungan binomial biasa; inversi Möbius umum pada poset dipisahkan dari lingkup buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan bahwa inklusi-eksklusi dan inversi binomial menghasilkan rumus derangemen yang identik dari dua perspektif aljabar.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Bukti Kombinatorial Identitas ∑ D_n dan D_n = (n−1)(D_{n-1} + D_{n-2}) lewat Blok Siklus</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memvisualisasikan pemetaan pelepasan elemen n dari siklus disjoin guna memahami rekurens orde dua secara struktural (Benjamin & Quinn, 2003, Bab 2).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembedaan apakah elemen n berada di dalam 2-siklus atau siklus berpanjang ≥ 3</li>
+    <li>Saat n ada di 2-siklus (n, k): hapus siklus tersebut menyisakan derangemen ukuran n − 2</li>
+    <li>Saat n ada di siklus berpanjang ≥ 3: keluarkan n dan sambungkan pendahulu ke penerusnya menyisakan derangemen ukuran n − 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penghapusan elemen n dari siklus disjoin σ ∈ D(n) mempartisi D(n) menjadi dua kelas berukuran (n−1)D_{n-2} (bila panjang siklus n tepat 2) dan (n−1)D_{n-1} (bila panjang siklus n ≥ 3) (Benjamin & Quinn, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Proses rekonstruksi balik (memasukkan n): (1) untuk kasus n−2, pasangkan n dengan salah satu dari n−1 elemen bebas membentuk 2-siklus; (2) untuk kasus n−1, sisipkan n tepat setelah salah satu dari n−1 elemen pada siklus yang ada.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada D(3) = {(1 2 3), (1 3 2)} dan D(2) = {(1 2)}: untuk membentuk D(4), ada 3 cara memasangkan 4 membentuk 2-siklus (masing-masing 1 cara sisa = 3 derangemen) dan 3 posisi menyisipkan 4 ke tiap derangemen di D(3) (3 × 2 = 6 derangemen), total 3 + 6 = 9. Latihan: gambar hasil penyisipan angka 5 ke siklus (1 3)(2 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Melengkapi bukti elemen-1 di Bab 4 dengan sudut pandang dekomposisi siklus; tidak mengulang bukti tabel angka.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi intuisi penting untuk algoritma pembangkitan acak berbasis siklus di Bab 17.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Identitas Jumlah Berbobot Titik Tetap ∑ k · D_{n,k} = n!</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan identitas jumlah berbobot titik tetap secara kombinatorial dengan teknik perhitungan ganda (double counting) (Stanley, 2011, Bab 1).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penafsiran ruas kiri sebagai total banyaknya pasangan (i, σ) dengan σ(i) = i</li>
+    <li>Penafsiran ruas kanan: pilih terlebih dahulu indeks i (n cara), lalu susun sisa (n−1)! cara</li>
+    <li>Hubungan langsung dengan nilai harapan E[|Fix(σ)|] = 1 dari Bab 6</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas jumlah berbobot berbunyi ∑_{k=0}^n k · D_{n,k} = n! untuk semua n ≥ 1. Secara setara, ∑_{k=1}^n k C(n, k) D_{n-k} = n! (Stanley, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur perhitungan ganda: (1) definisikan H = {(i, σ) ∈ [n] × S_n : σ(i) = i}, (2) hitung |H| dengan mengelompokkan berdasarkan σ sehingga diperoleh ∑ k D_{n,k}, (3) hitung |H| berdasarkan i sehingga diperoleh n·(n−1)! = n!.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada n = 5: 0(44) + 1(45) + 2(20) + 3(10) + 4(0) + 5(1) = 45 + 40 + 30 + 0 + 5 = 120 = 5!. Latihan: turunkan identitas orde dua ∑ k(k−1) D_{n,k} = n! untuk n ≥ 2 dengan metode pasangan (i, j, σ).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengupas dua momen pertama (k dan k(k−1)); tidak memperluas ke momen faktorial ke-r secara umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan sudut pandang peluang Bab 6 dan ketelitian bukti dua arah Bab 8.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan Bukti Kombinatorial vs Inklusi-Eksklusi pada Larangan Kompleks</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menilai kapan bukti bijektif/involusi lebih efektif daripada inklusi-eksklusi dan sebaliknya (van Lint & Wilson, 2001, Bab 10).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keunggulan inklusi-eksklusi saat larangan simetris dan ukuran irisan mudah dihitung</li>
+    <li>Keunggulan involusi tanda dalam menjelaskan mengapa hasil akhir selalu taknegatif</li>
+    <li>Contoh masalah di mana bijeksi jauh lebih sederhana dibanding perluasan PIE</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Secara umum, PIE unggul sebagai mesin komputasi rumus tertutup, sedangkan metode involusi dan bijeksi unggul sebagai penjelasan struktural mengapa suatu ekspresi bergantian bernilai bulat positif tertentu (van Lint & Wilson, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pedoman pemilihan metode: (1) bila soal meminta rumus eksplisit cepat dari syarat 'hindari semua A_i', mulai dengan PIE; (2) bila soal meminta bukti identitas ringkas seperti D_n = n D_{n-1} + (−1)^n, cari pasangan involusi atau penghapusan elemen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Membuktikan n! = ∑ C(n,k) D_{n-k} hanya butuh 2 kalimat via bijeksi Subbab B, sementara lewat aljabar PIE memerlukan dua kali pergantian urutan sigma. Latihan: pilih metode terbaik untuk membuktikan ∑_{k=0}^n D_{n,k} = n! dan jelaskan alasannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pemilihan strategi bukti dalam rumpun derangemen tanpa mengulang katalog umum teknik bukti Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 dengan peta metode sebelum masuk ke pendekatan analitis fungsi pembangkit eksponensial di Bab 9.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Derangemen pada kursi</h2></summary>
+<summary><h2>Bab 9: Fungsi Pembangkit Eksponensial Derangemen dan Generalisasinya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui peserta tak di kursi semula; Contoh lima kursi; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan derangemen pada kursi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan penurunan fungsi pembangkit eksponensial (EGF) untuk derangemen D(x) = e^{-x}/(1−x) dan generalisasinya untuk rencontres D(x, u) sebagai alat penguat identitas. Pembahasan teori umum fungsi pembangkit biasa maupun eksponensial lintas masalah menjadi milik Buku 16.</p>
 
   <details>
-  <summary><h3>A. Peserta tak di kursi semula</h3></summary>
-
+  <summary><h3>A. Penurunan EGF Derangemen D(x) = e^{-x} / (1 − x)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peserta tak di kursi semula secara tepat dalam rangkaian derangemen pada kursi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peserta tak di kursi semula tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menurunkan deret pangkat eksponensial ∑_{n=0}^∞ D_n x^n/n! = e^{-x}/(1−x) melalui konvolusi binomial dengan e^x (Stanley, 2011, Bab 5).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok peserta tak di kursi semula dalam derangemen pada kursi</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penulisan identitas n! = ∑_{k=0}^n C(n, k) D_k dalam bentuk perkalian Cauchy dua deret eksponensial</li>
+    <li>Faktorisasi (∑ D_k x^k/k!) · (∑ x^m/m!) = ∑ n! x^n/n!</li>
+    <li>Penyederhanaan menjadi D(x) · e^x = 1/(1 − x) sehingga D(x) = e^{-x}/(1 − x)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peserta tak di kursi semula sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (peserta tak di kursi semula) diurai lebih dulu, sebab kekeliruan pada derangemen pada kursi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fungsi pembangkit eksponensial derangemen didefinisikan sebagai D(x) = ∑_{n=0}^∞ D_n x^n/n!. Identitas konvolusi menghasilkan D(x) = e^{-x}/(1 − x) sebagai deret pangkat formal di ℚ[[x]] (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peserta tak di kursi semula diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peserta tak di kursi semula pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah ekstraksi koefisien balik: (1) kalikan ekspansi e^{-x} = ∑ (−1)^k x^k/k! dengan 1/(1−x) = ∑ x^m, (2) kumpulkan koefisien x^n sebagai ∑_{k=0}^n (−1)^k/k!, (3) kalikan dengan n! untuk memulihkan D_n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peserta tak di kursi semula dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada peserta tak di kursi semula, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peserta tak di kursi semula yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peserta tak di kursi semula dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Ambil koefisien x^4/4! dari (1 − x + x^2/2 − x^3/6 + x^4/24)(1 + x + x^2 + x^3 + x^4): koefisien x^4 = 1 − 1 + 1/2 − 1/6 + 1/24 = 9/24, sehingga D_4 = 4!·(9/24) = 9. Latihan: ekstrak D_5 dari perkalian Cauchy kedua deret hingga orde 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen pada kursi. Ruang subbab berikutnya ("Contoh lima kursi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Memperlakukan D(x) sebagai deret pangkat formal; analisis jari-jari konvergensi dan residu di pole z = 1 disisipkan sekilas tanpa masuk ke analisis kompleks penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peserta tak di kursi semula meletakkan bekal bagi seluruh rangkaian derangemen pada kursi. Ke depan, hasilnya diteruskan ke "Contoh lima kursi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peserta tak di kursi semula sebagai bahan mentahnya.</p>
-
+  <p>Mengubah identitas partisi Bab 3 dan Bab 8 menjadi objek aljabar tunggal yang ringkas.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh lima kursi</h3></summary>
-
+  <summary><h3>B. Menurunkan Ulang Rekurens Orde Satu dan Dua via Turunan D(x)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lima kursi secara tepat dalam rangkaian derangemen pada kursi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh lima kursi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mendiferensiasikan D(x) = e^{-x}/(1−x) secara formal untuk memulihkan kembali kedua rekurens derangemen tanpa gambar kombinatorial (Graham, Knuth, &amp; Patashnik, 1994; Stanley, 2011).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh lima kursi dalam derangemen pada kursi</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Persamaan diferensial (1 − x) D'(x) = x D(x)</li>
+    <li>Pencocokan koefisien x^n/n! untuk memperoleh D_{n+1} − n D_n = D_{n-1} · n</li>
+    <li>Versi alternatif D'(x) − D(x) = e^{-x}/(1−x)^2 atau (1−x)D'(x) − (1−x)D(x) = D(x)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh lima kursi, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh lima kursi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen pada kursi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Mendiferensiasikan (1 − x) D(x) = e^{-x} memberi (1 − x) D'(x) − D(x) = −e^{-x}. Menyamakan koefisien x^n/n! langsung menghasilkan D_{n+1} − n D_n − D_n = (−1)^{n+1}, atau D_{n+1} = n(D_n + D_{n-1}) (Graham, Knuth, &amp; Patashnik, 1994; Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh lima kursi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh lima kursi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah ekstraksi persamaan diferensial: (1) tulis D(x)·(1−x) = e^{-x}, (2) turunkan kedua sisi terhadap x, (3) ganti e^{-x} di sisi kanan dengan −(−1)^n x^n/n! atau substitusi kembali (1−x)D(x), (4) bandingkan koefisien x^n/n!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen pada kursi yang memuat contoh lima kursi: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada contoh lima kursi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh lima kursi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh lima kursi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada orde x^3/3!: suku (1−x)D'(x) memberi D_4/3! − D_3/2!, sedangkan D(x) memberi D_3/3!, dan −e^{-x} memberi −(−1)^3/3! = +1/6. Mengalikan 6 menghasilkan D_4 − 3D_3 − D_3 = 1 → D_4 = 4(2) + 1 = 9. Latihan: turunkan persamaan D'(x) = D(x) + ... untuk koefisien x^4/4!.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen pada kursi. Ruang subbab sebelumnya ("Peserta tak di kursi semula") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menggunakan turunan deret formal; tidak masuk ke teknik integrasi kompleks untuk koefisien asimtotik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peserta tak di kursi semula" sebagai bekal masuk; tanpa bekal itu, contoh lima kursi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan secara mulus alat EGF dengan rekurens Bab 4.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. EGF Dua Variabel untuk Bilangan Rencontres D(x, u)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian derangemen pada kursi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyusun fungsi pembangkit eksponensial bivariat bagi jumlah titik tetap pada permutasi S_n (Riordan, 1958, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam derangemen pada kursi</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengodean u untuk setiap titik tetap dan eksponensial siklus panjang ≥ 2</li>
+    <li>Bentuk ringkas D(x, u) = exp((u − 1)x) / (1 − x)</li>
+    <li>Pengecekan kasus khusus u = 0 (derangemen) dan u = 1 (semua permutasi n!)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen pada kursi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dengan variabel penanda u bagi jumlah titik tetap, D(x, u) = ∑_{n≥0} ∑_{k=0}^n D_{n,k} u^k x^n/n! = e^{(u-1)x}/(1 − x) (Riordan, 1958).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah memanfaatkan D(x, u): (1) substitusikan u = 0 untuk memulihkan D(x) = e^{-x}/(1−x), (2) substitusikan u = 1 untuk memulihkan 1/(1−x) = ∑ n! x^n/n!, (3) ambil turunan parsial terhadap u pada u = 1 guna menghitung rata-rata E[X].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Turunan ∂D/∂u|_{u=1} = x e^0/(1−x) = ∑ n x^n / n! · (n−1)!; koefisien x^n dari x/(1−x) = ∑_{n≥1} x^n adalah 1 untuk n ≥ 1, sehingga koefisien x^n/n! bernilai n!; membagi dengan n! langsung memulihkan E[X] = 1 untuk seluruh n ≥ 1. Latihan: hitung turunan kedua ∂²D/∂u²|_{u=1} untuk mengonfirmasi E[X(X−1)] = 1 (n ≥ 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini derangemen pada kursi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh lima kursi") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada penandaan titik tetap tunggal (1-siklus); tidak menandai seluruh panjang siklus ke-k.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh lima kursi" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Menyatukan seluruh properti bilangan rencontres Bab 6 ke dalam satu rumus tertutup padat.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Rumus Eksponensial untuk Derangemen tanpa Siklus Panjang 1 sampai r</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian derangemen pada kursi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menggeneralisasi EGF derangemen untuk melarang seluruh siklus berpanjang ≤ r, misalnya tanpa 1-siklus maupun 2-siklus (Stanley, 2011, Bab 5).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam derangemen pada kursi</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Teorema eksponensial permutasi: EGF siklus terizinkan F(x) = exp(∑_{k ∈ L} x^k/k)</li>
+    <li>Untuk L = {2, 3, 4, …}: exp(−ln(1−x) − x) = e^{-x}/(1−x)</li>
+    <li>Untuk L = {3, 4, 5, …} (tanpa 1-siklus dan 2-siklus): exp(−x − x^2/2)/(1 − x)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen pada kursi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika sebuah permutasi hanya boleh memuat siklus berpanjang dalam himpunan L ⊆ ℤ_{≥1}, maka EGF-nya adalah exp(∑_{k ∈ L} x^k/k). Untuk larangan siklus panjang 1..r, diperoleh D^{(r)}(x) = exp(−∑_{k=1}^r x^k/k) / (1 − x) (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menghitung beberapa suku awal untuk r = 2: (1) ekspansikan e^{-x − x^2/2} hingga x^4, (2) kalikan dengan 1 + x + x^2 + x^3 + x^4, (3) kalikan koefisien x^n dengan n!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen pada kursi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk r = 2 (tanpa titik tetap dan tanpa pertukaran dua arah), e^{-x - x^2/2} = 1 − x + 0·x^2 + (1/3)x^3 − (1/8)x^4 + …; dikali 1/(1−x) menghasilkan koefisien x^3: 1/3 → 3!·(1/3) = 2 (hanya dua 3-siklus!), dan koefisien x^4 dari (1 − x + 0·x^2 + (1/3)x^3 − (1/8)x^4)(1 + x + x^2 + x^3 + x^4) adalah 1 − 1 + 0 + 1/3 − 1/8 = 5/24? Koreksi: suku kuadrat dalam exp(−x−x^2/2) ialah x^4(1/24 − 1/4 + 1/8) = −(2/24)x^4 = −(1/12)x^4! Jadi koefisien x^4 = 1 − 1 + 0 + 1/3 − 1/12 = 3/12 = 1/4 → 4!·(1/4) = 6 (enam 4-siklus!). Latihan: verifikasi pula koefisien x^5/5! untuk memperoleh 24 buah 5-siklus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen pada kursi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup generalisasi asimtotik exp(−H_r) pada r sangat besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen pada kursi dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperluas struktur siklus Bab 7 Subbab C menjadi mesin enumerasi fleksibel.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Representasi Integral Euler-Gamma untuk Subfaktorial</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian derangemen pada kursi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derangemen pada kursi.</p>
-
+  <p>Menghubungkan derangemen dengan integral tak wajar ∫_0^∞ (t − 1)^n e^{-t} dt sebagai perwujudan analitis dari transformasi Laplace (OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam derangemen pada kursi</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Identitas fungsi Gamma n! = ∫_0^∞ t^n e^{-t} dt</li>
+    <li>Ekspansi binomial (t − 1)^n = ∑ C(n, k) t^{n-k} (−1)^k</li>
+    <li>Integrasi suku demi suku untuk memulihkan ∑ C(n, k) (n−k)! (−1)^k = D_n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada derangemen pada kursi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk setiap bilangan bulat n ≥ 0 berlaku representasi integral D_n = ∫_0^∞ (t − 1)^n e^{-t} dt = (1/e) ∫_{-1}^∞ u^n e^{-u} du = Γ(n+1, −1)/e (OEIS Foundation Inc., 2026).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pembuktian langsung: (1) uraikan (t − 1)^n memakai teorema binomial, (2) pindahkan integral ke dalam sigma berhingga, (3) evaluasi ∫_0^∞ t^{n-k} e^{-t} dt = (n−k)!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen pada kursi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 2: ∫_0^∞ (t^2 − 2t + 1) e^{-t} dt = 2! − 2(1!) + 0! = 2 − 2 + 1 = 1 = D_2. Latihan: evaluasi integral serupa bagi n = 3 dan n = 4 guna memastikan hasilnya 2 dan 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen pada kursi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menunjukkan kaitan formal dengan fungsi Gamma tanpa membahas integral kontur atau metode steepest descent.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal derangemen pada kursi untuk dipakai pada bab berikutnya, "Derangemen pada penugasan". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menutup Bab 9 dengan tautan lintas bidang ke kalkulus integral sebelum memasuki alat kombinatorial grafis di Bab 10.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Derangemen pada penugasan</h2></summary>
+<summary><h2>Bab 10: Polinomial Benteng (Rook Polynomials) dan Posisi Terlarang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui tugas tak sesuai penugasan awal; Contoh tiga tugas; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan derangemen pada penugasan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas masalah posisi terlarang dari sekadar larangan diagonal σ(i) ≠ i (derangemen) menjadi himpunan posisi terlarang sembarang pada papan catur B ⊆ [n]×[n]. Metode ini memuncak pada teorema perluasan benteng sebelum dipakai menaklukkan masalah ménages di Bab 11.</p>
 
   <details>
-  <summary><h3>A. Tugas tak sesuai penugasan awal</h3></summary>
-
+  <summary><h3>A. Konsep Papan Terlarang B dan Penempatan Benteng Tak Saling Serang</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tugas tak sesuai penugasan awal secara tepat dalam rangkaian derangemen pada penugasan. Pada akhir subbab, pembaca sanggup membedakan tugas tak sesuai penugasan awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derangemen pada penugasan.</p>
-
+  <p>Memodelkan syarat permutasi dengan posisi terlarang sebagai papan kotak hitam B pada kisi n × n beserta angka benteng r_k(B) (Brualdi, 2010, Bab 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tugas tak sesuai penugasan awal dalam derangemen pada penugasan</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemetaan permutasi σ ∈ S_n ke penempatan n benteng tak saling serang pada papan n × n</li>
+    <li>Penandaan posisi terlarang σ(i) = j sebagai kotak hitam (i, j) ∈ B</li>
+    <li>Definisi r_k(B) sebagai banyak cara menempatkan tepat k benteng tak saling serang seluruhnya di dalam B</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tugas tak sesuai penugasan awal sebagaimana dirumuskan pakem cabang Matematika Diskrit: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Unsur istilah yang menyusunnya (tugas tak sesuai penugasan awal) diurai lebih dulu, sebab kekeliruan pada derangemen pada penugasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Polinomial benteng dari papan B didefinisikan oleh R_B(x) = ∑_{k=0}^∞ r_k(B) x^k, dengan konvensi r_0(B) = 1 dan r_k(B) = 0 bila k melebihi jumlah baris/kolom B (Brualdi, 2010; Riordan, 1958).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tugas tak sesuai penugasan awal diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tugas tak sesuai penugasan awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pembentukan R_B(x): (1) gambarkan kisi n × n dan arsir seluruh kotak terlarang B, (2) hitung r_1(B) sebagai banyak kotak terarsir, (3) cacah r_2(B), r_3(B), … sebagai pasangan/tripel kotak terarsir di baris dan kolom berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tugas tak sesuai penugasan awal dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada tugas tak sesuai penugasan awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tugas tak sesuai penugasan awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tugas tak sesuai penugasan awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk papan derangemen ukuran 3×3 (hanya tiga kotak diagonal (1,1), (2,2), (3,3) yang terarsir), r_0 = 1, r_1 = 3, r_2 = 3, r_3 = 1 sehingga R_B(x) = (1 + x)^3. Latihan: susun polinomial benteng papan 3×3 bila hanya empat kotak (1,1), (1,2), (2,2), (3,3) yang terlarang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen pada penugasan. Ruang subbab berikutnya ("Contoh tiga tugas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menangani papan berukuran n × n penuh; papan persegi panjang umum m × n dibatasi pada kasus aplikasi injeksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tugas tak sesuai penugasan awal meletakkan bekal bagi seluruh rangkaian derangemen pada penugasan. Ke depan, hasilnya diteruskan ke "Contoh tiga tugas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tugas tak sesuai penugasan awal sebagai bahan mentahnya.</p>
-
+  <p>Mengeneralisasi himpunan larangan A_i dari Bab 1 dan Bab 3 ke tata letak matriks dua dimensi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh tiga tugas</h3></summary>
-
+  <summary><h3>B. Teorema Inklusi-Eksklusi Berbasis Polinomial Benteng</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tiga tugas secara tepat dalam rangkaian derangemen pada penugasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh tiga tugas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan rumus banyak permutasi yang menghindari seluruh kotak terlarang B melalui koefisien r_k(B) (Riordan, 1958, Bab 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh tiga tugas dalam derangemen pada penugasan</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Identifikasi bahwa tepat k pelanggaran pada B berkorespondensi dengan penempatan k benteng di B</li>
+    <li>Sisa n − k baris dan kolom dapat diisi secara bebas sebanyak (n − k)! cara</li>
+    <li>Substitusi S_k = r_k(B)(n − k)! ke rumus komplemen inklusi-eksklusi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh tiga tugas, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — contoh tiga tugas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen pada penugasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika papan terlarang B ⊆ [n] × [n] memiliki polinomial benteng R_B(x) = ∑_{k=0}^n r_k(B) x^k, maka banyak permutasi σ ∈ S_n dengan (i, σ(i)) ∉ B untuk seluruh i adalah ∑_{k=0}^n (−1)^k r_k(B) (n − k)! (Riordan, 1958).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh tiga tugas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh tiga tugas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan penerapan: (1) bangun R_B(x) dari kotak terlarang, (2) ganti tiap suku r_k(B) x^k dengan (−1)^k r_k(B) (n − k)!, (3) jumlahkan semua suku mulai k = 0 sampai k = n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen pada penugasan yang memuat contoh tiga tugas: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada contoh tiga tugas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh tiga tugas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh tiga tugas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk papan diagonal 4×4, R_B(x) = (1 + x)^4 = 1 + 4x + 6x^2 + 4x^3 + x^4. Hasil permutasi sah = 1·4! − 4·3! + 6·2! − 4·1! + 1·0! = 24 − 24 + 12 − 4 + 1 = 9 = D_4! Latihan: gunakan hasil Subbab A untuk menghitung banyak permutasi pada S_3 yang menghindari (1,1), (1,2), (2,2), (3,3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen pada penugasan. Ruang subbab sebelumnya ("Tugas tak sesuai penugasan awal") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada koefisien untuk menghindari 0 pelanggaran; varian 'tepat m pelanggaran' disinggung sebagai catatan latihan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tugas tak sesuai penugasan awal" sebagai bekal masuk; tanpa bekal itu, contoh tiga tugas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi alat terpenting untuk menyelesaikan soal penempatan berlarangan asimetris pada Bab 11 dan Bab 16.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Sifat Faktorisasi Papan Disjoin dan Reduksi Baris/Kolom</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian derangemen pada penugasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecah papan terlarang besar menjadi subpapan disjoin baris-kolom sehingga polinomial benteng cukup dikalikan (Brualdi, 2010, Bab 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam derangemen pada penugasan</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Invariansi R_B(x) terhadap permutasi baris dan permutasi kolom</li>
+    <li>Teorema dekomposisi: bila B = B_1 ∪ B_2 disjoin baris-kolom maka R_B(x) = R_{B_1}(x) · R_{B_2}(x)</li>
+    <li>Penerapan teorema rekursi pemilihan kotak tunggal c: R_B(x) = R_{B \ {c}}(x) + x · R_{B_c}(x)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen pada penugasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Apabila subpapan B_1 dan B_2 tidak berbagi baris maupun kolom, penempatan k benteng di B terurai independen sehingga R_{B_1 ∪ B_2}(x) = R_{B_1}(x) R_{B_2}(x) (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur dekomposisi: (1) tukar urutan baris dan kolom untuk membentuk blok-blok terpisah, (2) hitung R_{B_i}(x) tiap blok kecil, (3) kalikan polinomial blok-blok tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derangemen pada penugasan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Papan diagonal ukuran n terdiri atas n blok tunggal 1×1 dengan R(x) = 1 + x; maka R_{diag}(x) = (1 + x)^n. Latihan: faktorkan papan dengan kotak terlarang {(1,3), (2,1), (3,2), (3,3), (4,1)} menjadi dua subpapan disjoin lalu hitung R_B(x).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen pada penugasan. Ruang subbab sebelumnya ("Contoh tiga tugas") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas matriks permanen yang berhubungan dengan sifat faktorisasi; dibahas terpisah di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tiga tugas" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan derangemen pada penugasan dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian derangemen pada penugasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam derangemen pada penugasan</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di derangemen pada penugasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derangemen pada penugasan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen pada penugasan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun larangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyederhanakan perhitungan polinomial papan tangga dan papan lingkaran pada Subbab D dan Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jangan pernah memfaktorkan dua blok yang masih berbagi satu baris atau satu kolom saja — meskipun tampak hanya bersentuhan sudut diagonal, periksa kesamaan indeks baris dan kolomnya terlebih dahulu.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun larangan</h3></summary>
-
+  <summary><h3>D. Polinomial Benteng Papan Penuh dan Papan Jalur (Path Board)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun larangan secara tepat dalam rangkaian derangemen pada penugasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun larangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menurunkan rumus tertutup polinomial benteng untuk papan penuh m×n serta papan tangga jalur linear P_m guna persiapan masalah ménages (Kaplansky, 1943).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun larangan dalam derangemen pada penugasan</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Papan persegi panjang penuh m × n: r_k = C(m, k) C(n, k) k!</li>
+    <li>Papan jalur linear m kotak saling terhubung seperti garis tangga: r_k(P_m) = C(m + 1 − k, k)</li>
+    <li>Pembuktian induktif memakai rekursi ekspansi kotak ujung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun larangan sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (latihan menyusun larangan) diurai lebih dulu, sebab kekeliruan pada derangemen pada penugasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada papan jalur linear P_m terdiri atas m kotak di mana tiap kotak berbagi baris atau kolom tepat dengan tetangganya, berlaku R_{P_m}(x) = ∑_{k=0}^{⌊(m+1)/2⌋} C(m + 1 − k, k) x^k (Kaplansky, 1943; Riordan, 1958).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun larangan diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun larangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cara menurunkan r_k(P_m): (1) gunakan sifat korespondensi memilih k elemen tak berurutan dari [m] tanpa dua elemen bersebelahan, (2) terapkan rumus stars-and-bars / penggeseran indeks, (3) periksa m = 1, 2, 3, 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun larangan dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada latihan menyusun larangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun larangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun larangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk m = 4 (jalur 4 kotak): R_{P_4}(x) = C(5,0) + C(4,1)x + C(3,2)x^2 = 1 + 4x + 3x^2. Cek manual: 1 cara 0 benteng, 4 cara 1 benteng, dan 3 pasangan tak bertetangga ((1,3),(1,4),(2,4)). Latihan: hitung R_{P_5}(x) dan R_{P_6}(x) serta verifikasi lewat ekspansi kotak ujung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derangemen pada penugasan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sampai papan jalur terbuka; versi jalur tertutup (siklus 2n kotak) diselesaikan pada Bab 11 Subbab B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun larangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun larangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun larangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derangemen pada penugasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjadi blok bangunan langsung bagi polinomial Touchard-Kaplansky pada masalah ménages.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa tanda bergantian</h3></summary>
-
+  <summary><h3>E. Jumlah Permutasi dengan Tepat m Pelanggaran pada Papan B</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian derangemen pada penugasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda bergantian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memperluas rumus polinomial benteng menggunakan inklusi-eksklusi berbatas untuk menghitung jumlah susunan yang melanggar tepat m posisi terlarang (Brualdi, 2010, Bab 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda bergantian dalam derangemen pada penugasan</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hubungan e_m = ∑_{k=m}^n (−1)^{k-m} C(k, m) r_k(B) (n − k)!</li>
+    <li>Polinomial hitung pelanggaran E(t) = ∑ e_m t^m = ∑_{k=0}^n r_k(B) (n − k)! (t − 1)^k</li>
+    <li>Verifikasi kembali rumus derangemen parsial D_{n,m} tatkala R_B(x) = (1+x)^n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda bergantian sebagaimana dirumuskan pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — memeriksa tanda bergantian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derangemen pada penugasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Berdasarkan prinsip inklusi-eksklusi umum, banyak permutasi dengan tepat m benteng di dalam papan terlarang B adalah e_m = ∑_{k=m}^n (−1)^{k-m} C(k, m) r_k(B) (n − k)! (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda bergantian diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda bergantian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah praktis: (1) hitung N_k = r_k(B)(n − k)! untuk k = 0..n, (2) substitusikan ke rumus sigma dengan bobot (−1)^{k-m} C(k, m), (3) periksa jumlah seluruh e_m untuk m = 0..n tepat sama dengan n!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda bergantian dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada memeriksa tanda bergantian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda bergantian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda bergantian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika 3 karyawan punya larangan B = {(1,1),(1,2),(2,2),(3,3)} dengan R_B(x) = 1 + 4x + 4x^2 + x^3: N_0 = 1·3! = 6, N_1 = 4·2! = 8, N_2 = 4·1! = 4, N_3 = 1·0! = 1. Maka e_0 = 6 − 8 + 4 − 1 = 1, e_1 = 8 − 2(4) + 3(1) = 3, e_2 = 4 − 3(1) = 1, e_3 = 1 (total 1 + 3 + 1 + 1 = 6 = 3!). Latihan: verifikasi keempat e_m tersebut dengan mendaftar 6 permutasi S_3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derangemen pada penugasan. Ruang subbab sebelumnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menekankan ketelitian verifikasi koefisien r_k dengan jumlah total n! sebagai pengaman mutlak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun larangan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal derangemen pada penugasan untuk dipakai pada bab berikutnya, "Hubungan derangemen dan permutasi". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda bergantian sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 10 dengan kesiapan penuh menuju masalah meja bundar ménages di Bab 11.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Hubungan derangemen dan permutasi</h2></summary>
+<summary><h2>Bab 11: Masalah Ménages (Problème des Ménages) dan Sirkulan Terlarang</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui perbandingan banyak kasus; Contoh pembanding; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan derangemen dan permutasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkaji perluasan paling terkenal dari derangemen: masalah ménages yang diajukan Édouard Lucas (1891) dan diselesaikan oleh Touchard (1934) serta Kaplansky (1943). Kasus umum posisi larangan tak teratur di luar dua diagonal siklik tetap menjadi cakupan Bab 10.</p>
 
   <details>
-  <summary><h3>A. Perbandingan banyak kasus</h3></summary>
-
+  <summary><h3>A. Perumusan Masalah Ménages dan Pengurangan ke Permutasi Diskordan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan banyak kasus secara tepat dalam rangkaian hubungan derangemen dan permutasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan banyak kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerjemahkan masalah tempat duduk n pasangan suami-istri selang-seling di meja bundar menjadi penghitungan permutasi yang menghindari dua permutasi acuan sekaligus (van Lint & Wilson, 2001, Bab 10).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan banyak kasus dalam hubungan derangemen dan permutasi</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengaturan awal n istri pada kursi genap (atau ganjil) di meja bundar sebanyak 2·n! cara</li>
+    <li>Syarat tiap suami tidak boleh duduk di kursi kiri maupun kanan istrinya: σ(i) ≠ i dan σ(i) ≠ i + 1 (mod n)</li>
+    <li>Pemisahan faktor konfigurasi istri 2·n! dan faktor ménage murni M_n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan banyak kasus dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Istilah penyusunnya — perbandingan banyak kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan derangemen dan permutasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Suatu permutasi σ ∈ S_n disebut diskordan dengan identitas dan siklus geser (1 2 … n) bila σ(i) ∉ {i, i+1 (mod n)} untuk seluruh i ∈ [n]. Banyaknya dilambangkan M_n (atau U_n) (Kaplansky, 1943; van Lint & Wilson, 2001).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan banyak kasus bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan banyak kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah reduksi model: (1) dudukkan istri di selang satu kursi (2 pilihan paritas × n! permutasi), (2) nomori n kursi tersisa mengikuti nomor istri di kirinya, (3) suami ke-i dilarang mengambil kursi i atau i+1 (mod n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan derangemen dan permutasi diambil kasus yang memuat perbandingan banyak kasus, lalu perbandingan banyak kasus dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan banyak kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan banyak kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 3 pasangan di meja bundar (6 kursi): dudukkan 3 istri dalam 2·3! = 12 cara, lalu suami hanya punya M_3 = 1 cara (suami ke-i wajib duduk di kursi berseberangan dengan istrinya, yakni i+2 mod 3), total 12 cara. Latihan: gambar konfigurasi untuk n = 4 pasangan dan temukan secara manual nilai M_4 = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan derangemen dan permutasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Memisahkan dengan tegas antara M_n (jumlah ménage tereduksi) dan 2·n!·M_n (total cara duduk di meja bundar berlabel).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan banyak kasus meletakkan bekal bagi seluruh rangkaian hubungan derangemen dan permutasi. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan hubungan derangemen dan permutasi dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi pengembangan langsung dari derangemen satu larangan menuju dua larangan siklik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh pembanding</h3></summary>
-
+  <summary><h3>B. Polinomial Benteng Siklus C_{2n} dari Lemma Kaplansky</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian hubungan derangemen dan permutasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menurunkan jumlah cara memilih k kotak tak bertetangga dari lingkaran 2n kotak sebagai polinomial benteng papan ménages (Kaplansky, 1943).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam hubungan derangemen dan permutasi</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembentukan papan larangan sirkulan dua diagonal: (i, i) dan (i, i+1 mod n)</li>
+    <li>Penataan ulang baris-kolom menjadi siklus tunggal C_{2n} berisi 2n kotak bertetangga</li>
+    <li>Bukti Lemma Kaplansky kedua: g(2n, k) = (2n / (2n − k)) · C(2n − k, k)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan derangemen dan permutasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Berdasarkan Lemma Kaplansky (1943), banyaknya cara memilih k objek tak bersebelahan dari lingkaran berisi m = 2n objek adalah g(2n, k) = (2n / (2n − k)) · C(2n − k, k) untuk 0 ≤ k ≤ n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah bukti dari lemma jalur linear: (1) bagi menjadi dua kasus — kotak ke-1 tidak dipilih (jalur panjang 2n−1) atau kotak ke-1 dipilih (sisa jalur 2n−3 memilih k−1), (2) jumlahkan C(2n−k, k) + C(2n−k−1, k−1), (3) sederhanakan menjadi (2n/(2n−k)) C(2n−k, k).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk n = 4 (m = 8): r_0 = 1, r_1 = 8, r_2 = (8/6)C(6,2) = 20, r_3 = (8/5)C(5,3) = 16, r_4 = (8/4)C(4,4) = 2. Latihan: hitung seluruh koefisien r_0 hingga r_5 untuk n = 5 (siklus C_{10}).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hubungan derangemen dan permutasi. Ruang subbab sebelumnya ("Perbandingan banyak kasus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada siklus dua-diagonal rapat; sirkulan tiga-diagonal tidak dibahas di buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan banyak kasus" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
+  <p>Menjembatani papan jalur Bab 10 Subbab D ke rumus tertutup Touchard di Subbab C.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Rumus Tertutup Touchard untuk Bilangan Ménages M_n</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hubungan derangemen dan permutasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan derangemen dan permutasi.</p>
-
+  <p>Memasukkan polinomial benteng siklus ke teorema inklusi-eksklusi guna menghasilkan rumus klasik Touchard tahun 1934 (Kaplansky & Riordan, 1946).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam hubungan derangemen dan permutasi</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Substitusi r_k = (2n / (2n − k)) C(2n − k, k) ke rumus ∑ (−1)^k r_k (n − k)!</li>
+    <li>Pengecekan nilai M_3 = 1, M_4 = 2, M_5 = 13, dan M_6 = 80</li>
+    <li>Nilai khusus konvensi M_0 = 1, M_1 = 0, M_2 = 0</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan derangemen dan permutasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rumus Touchard (1934) menyatakan untuk setiap n ≥ 2 berlaku M_n = ∑_{k=0}^n (−1)^k · (2n / (2n − k)) · C(2n − k, k) · (n − k)! (Kaplansky & Riordan, 1946; van Lint & Wilson, 2001).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur komputasi M_n: (1) bangun barisan r_k dari Lemma Kaplansky untuk k = 0..n, (2) kalikan tiap r_k dengan (−1)^k (n − k)!, (3) jumlahkan seluruh suku dan pastikan bernilai taknegatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan derangemen dan permutasi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 4: M_4 = 1·4! − 8·3! + 20·2! − 16·1! + 2·0! = 24 − 48 + 40 − 16 + 2 = 2. Latihan: hitung M_5 memakai koefisien r_0..r_5 dari Subbab B untuk membuktikan M_5 = 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan derangemen dan permutasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup penurunan rekurens orde lima Touchard; fokus pada rumus tertutup inklusi-eksklusi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan hubungan derangemen dan permutasi dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjukkan puncak kegunaan metode polinomial benteng dari Bab 10 pada soal klasik dunia nyata.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Aproksimasi Asimtotik M_n / n! → e^{-2}</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hubungan derangemen dan permutasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menganalisis rasio peluang ménage acak M_n/n! saat jumlah pasangan membesar dan membandingkannya dengan derangemen e^{-1} (Kaplansky & Riordan, 1946).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam hubungan derangemen dan permutasi</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbandingan heuristik: 2 larangan per orang memberi faktor (1 − 1/n)^2 per posisi → (1 − 2/n)^n ≈ e^{-2}</li>
+    <li>Evaluasi suku-suku awal rasio M_n/n! dari n = 3 sampai n = 7</li>
+    <li>Perbandingan nilai numerik e^{-2} ≈ 0,135335 terhadap e^{-1} ≈ 0,367879</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada hubungan derangemen dan permutasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada batas n → ∞, peluang permutasi acak memenuhi syarat ménages memenuhi M_n / n! → e^{-2} ≈ 0,135335, sedangkan rasio derangemen mendekati e^{-1} ≈ 0,367879 (Kaplansky & Riordan, 1946).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji kesesuaian numerik: (1) hitung rasio M_n/n! untuk n = 4, 5, 6, (2) catat selisih mutlaknya terhadap 0,135335, (3) amati bahwa laju konvergensi lebih lambat dibandingkan D_n/n!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan derangemen dan permutasi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 5: 13/120 ≈ 0,1083; untuk n = 6: 80/720 ≈ 0,1111; untuk n = 7: 579/5040 ≈ 0,1149. Rasio mendekati 0,1353 dari bawah. Latihan: hitung peluang total duduk acak suami-istri tak bersebelahan di meja bundar 10 kursi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan derangemen dan permutasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menyajikan bukti analitis penuh konvergensi term-by-term; disajikan sebagai perbandingan kuantitatif terhadap Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan konstanta e^{-1} pada derangemen dengan e^{-2} pada dua himpunan larangan saling lepas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda bergantian</h3></summary>
-
+  <summary><h3>E. Variasi Meja Lurus (Pasangan Berderet di Bangku Panjang)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian hubungan derangemen dan permutasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda bergantian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengubah tata letak ménages dari meja bundar menjadi deretan kursi lurus di mana ujung kiri dan kanan tidak bertemu (Riordan, 1958, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda bergantian dalam hubungan derangemen dan permutasi</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perbedaan papan larangan: siklus tertutup C_{2n} terbuka menjadi jalur linear P_{2n-1}</li>
+    <li>Larangan suami ke-n hanya kursi n (bukan n dan 1)</li>
+    <li>Peningkatan jumlah susunan sah akibat berkurangnya satu syarat terlarang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda bergantian dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda bergantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan derangemen dan permutasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada kasus meja lurus, papan larangan memiliki tepat 2n − 1 kotak membentuk jalur linear P_{2n-1}, sehingga koefisien benteng berubah menjadi r_k = C(2n − k, k) (Riordan, 1958).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bergantian bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda bergantian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah penyelesaian: (1) hapus kotak (n, 1) dari papan ménages sirkulan, (2) ganti r_k dengan C(2n−k, k), (3) evaluasi L_n = ∑_{k=0}^n (−1)^k C(2n − k, k) (n − k)!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan derangemen dan permutasi diambil kasus yang memuat memeriksa tanda bergantian, lalu memeriksa tanda bergantian dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda bergantian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda bergantian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 3 di bangku lurus (papan jalur P_5): r_0 = 1, r_1 = 5, r_2 = 6, r_3 = 1, sehingga L_3 = 1·6 − 5·2 + 6·1 − 1·1 = 1 cara sah (satu-satunya σ = (3, 1, 2), sebab suami 1 dilarang {1,2} memaksa σ(1)=3, suami 2 dilarang {2,3} memaksa σ(2)=1, dan suami 3 tersisa di kursi 2). Latihan: hitung L_4 untuk 4 pasangan di bangku lurus dan bandingkan terhadap M_4 = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan derangemen dan permutasi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya membandingkan konfigurasi bundar dan lurus satu baris.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan derangemen dan permutasi untuk dipakai pada bab berikutnya, "Kesalahan umum derangemen". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan hubungan derangemen dan permutasi dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan sensitivitas nilai enumerasi terhadap perubahan satu kotak terlarang di perbatasan model.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Perbandingan Derangemen, Ménages, dan Masalah Lucas Umum</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merangkum hierarki masalah permutasi diskordan terhadap k permutasi acuan dari k = 1 (derangemen) ke k = 2 (ménages) hingga k ≥ 3 (Kaplansky, 1943).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Derangemen sebagai 1-diskordan: rasio limit e^{-1}</li>
+    <li>Ménages sebagai 2-diskordan siklik: rasio limit e^{-2}</li>
+    <li>Konsekuensi untuk k larangan independen: heuristik e^{-k} dan keterbatasan papan tak terfaktor</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suatu permutasi σ ∈ S_n dikatakan diskordan terhadap π_1, …, π_k bila σ(i) ≠ π_r(i) untuk seluruh i ∈ [n] dan 1 ≤ r ≤ k. Derangemen adalah kasus k = 1 dan ménages adalah kasus k = 2 dengan π_1 = id, π_2 = (1 2 … n) (Kaplansky, 1943).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Analisis perbandingan: (1) identifikasi berapa permutasi acuan yang dilarang, (2) periksa apakah larangan saling tumpang tindih atau membentuk siklus rapat, (3) gunakan D_n untuk k=1, M_n untuk k=2 siklik, atau polinomial benteng langsung untuk kasus tak seragam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Apabila 2 permutasi acuan π_1 dan π_2 membentuk siklus genap lebih pendek (misal dua siklus terpisah), papan larangan terfaktor menjadi dua subpapan lebih kecil sehingga lebih mudah dihitung dari M_n. Latihan: klasifikasikan masalah menghindari tepat tiga pergeseran siklik (i, i+1, i+2) untuk n = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup bab ménages dengan peta umum tanpa memasuki riset Latin rectangles berdimensi tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi transisi tepat menuju aplikasi inklusi-eksklusi pada pemetaan antar-himpunan di Bab 12.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum derangemen</h2></summary>
+<summary><h2>Bab 12: Aplikasi Inklusi-Eksklusi pada Fungsi Surjektif dan Bilangan Stirling Kedua</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui mengira sama dengan faktorial; Salah tanda suku; Lupa kasus tepat k; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum derangemen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan prinsip inklusi-eksklusi di luar ruang permutasi S_n, yaitu untuk mencacah fungsi onto (surjektif) dari domain m elemen ke kodomain n elemen serta menghubungkannya dengan bilangan Stirling jenis kedua S(m, n). Kaitan lanjutan ke partisi bilangan bulat disimpan di cabang lain.</p>
 
   <details>
-  <summary><h3>A. Mengira sama dengan faktorial</h3></summary>
-
+  <summary><h3>A. Perumusan Himpunan Larangan pada Pemetaan Surjektif</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengira sama dengan faktorial secara tepat dalam rangkaian kesalahan umum derangemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengira sama dengan faktorial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mendefinisikan sifat terlarang 'elemen kodomain j terlewat' guna menghitung total fungsi onto dari [m] ke [n] (Rosen, 2019, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengira sama dengan faktorial dalam kesalahan umum derangemen</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ukuran semesta seluruh fungsi f : [m] → [n] sebanyak n^m</li>
+    <li>Himpunan buruk A_j = {f : j ∉ Im(f)} untuk masing-masing j ∈ [n]</li>
+    <li>Kardinalitas irisan k himpunan larangan: (n − k)^m</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengira sama dengan faktorial, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — mengira sama dengan faktorial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suatu fungsi f : [m] → [n] bersifat surjektif jika dan hanya jika tidak ada satu pun j ∈ [n] yang terlewat dari daerah hasil. Oleh karena itu Sur(m, n) = U \ ⋃_{j=1}^n A_j dengan |⋂_{j ∈ I} A_j| = (n − |I|)^m (Rosen, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengira sama dengan faktorial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengira sama dengan faktorial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan penyusunan rumus: (1) pastikan domain dan kodomain keduanya berlabel (berbeda), (2) tulis S_k = C(n, k) (n − k)^m, (3) evaluasi ∑_{k=0}^n (−1)^k C(n, k) (n − k)^m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum derangemen yang memuat mengira sama dengan faktorial: diketahui dan ditanyakan ditulis lebih dulu, pakem kaidah pencacahan penjumlahan dan perkalian bertingkat diterapkan pada mengira sama dengan faktorial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengira sama dengan faktorial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengira sama dengan faktorial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Banyak fungsi surjektif dari 5 tugas berbeda ke 3 staf berbeda (m=5, n=3): C(3,0)3^5 − C(3,1)2^5 + C(3,2)1^5 − 0 = 243 − 96 + 3 = 150. Latihan: hitung banyak fungsi onto dari [4] ke [3] dan dari [4] ke [4] (cek apakah sama dengan 4! = 24).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum derangemen. Ruang subbab berikutnya ("Salah tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku khusus untuk distribusi objek berbeda ke wadah berbeda tanpa wadah kosong; kasus wadah identik diselesaikan di Subbab B.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengira sama dengan faktorial meletakkan bekal bagi seluruh rangkaian kesalahan umum derangemen. Ke depan, hasilnya diteruskan ke "Salah tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengira sama dengan faktorial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menunjukkan paralelisme langsung struktur PIE antara derangemen (Bab 3) dan fungsi onto.</p>
   </details>
 
   <details>
-  <summary><h3>B. Salah tanda suku</h3></summary>
-
+  <summary><h3>B. Rumus Eksplisit Bilangan Stirling Jenis Kedua S(m, n)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda suku secara tepat dalam rangkaian kesalahan umum derangemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah tanda suku — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghubungkan cacah fungsi surjektif dengan partisi himpunan m elemen menjadi n blok tak kosong melalui pembagian n! (Stanley, 2011, Bab 1).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tanda suku dalam kesalahan umum derangemen</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hubungan Sur(m, n) = n! · S(m, n) karena pelabelan n wadah</li>
+    <li>Rumus tertutup S(m, n) = (1/n!) ∑_{k=0}^n (−1)^k C(n, k) (n − k)^m</li>
+    <li>Pengecekan kasus batas S(m, 1) = 1, S(m, m) = 1, dan S(m, n) = 0 bila m &lt; n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah tanda suku sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — salah tanda suku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan Stirling jenis kedua S(m, n) (atau {m \atop n}) menghitung banyaknya partisi [m] menjadi tepat n subset tak kosong: S(m, n) = (1/n!) ∑_{k=0}^n (−1)^k C(n, k) (n − k)^m (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah tanda suku diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah tanda suku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah penggunaan rumus: (1) hitung terlebih dahulu jumlah fungsi surjektif Sur(m, n), (2) bagi dengan n! untuk menghapus label blok, (3) pastikan hasilnya merupakan bilangan bulat positif bila 1 ≤ n ≤ m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tanda suku dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada salah tanda suku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah tanda suku yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah tanda suku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari hasil Subbab A, Sur(5, 3) = 150 sehingga S(5, 3) = 150/3! = 150/6 = 25 partisi. Latihan: gunakan rumus PIE untuk menghitung S(5, 2) dan S(6, 3), lalu cocokkan dengan rekurens S(m, n) = S(m−1, n−1) + n S(m−1, n).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengira sama dengan faktorial") dan subbab berikutnya ("Lupa kasus tepat k") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas bilangan Stirling jenis pertama (siklus permutasi); fokus pada jenis kedua terkait surjeksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengira sama dengan faktorial" sebagai bekal masuk; tanpa bekal itu, salah tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa kasus tepat k", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah tanda suku sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi dasar fungsi pembangkit dan partisi yang melintasi Bab 12 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah tanda suku rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum derangemen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jangan lupa membagi n! saat berpindah dari 'membagi tugas ke staf bernama' menjadi 'membagi tugas ke kelompok tanpa nama'.</p>
   </details>
 
   <details>
-  <summary><h3>C. Lupa kasus tepat k</h3></summary>
-
+  <summary><h3>C. Identitas Pembatalan Beda Hingga untuk m Lebih Kecil dari n dan m = n</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa kasus tepat k secara tepat dalam rangkaian kesalahan umum derangemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa kasus tepat k dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan identitas jumlah bergantian ∑_{k=0}^n (−1)^k C(n, k) (n − k)^m = 0 untuk 0 ≤ m kurang dari n serta n! untuk m = n. Sumber: Graham, Knuth, &amp; Patashnik (1994); Stanley (2011).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa kasus tepat k dalam kesalahan umum derangemen</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tafsiran kombinatorial: mustahil membentuk fungsi surjektif bila ukuran domain lebih kecil dari kodomain</li>
+    <li>Kasus m = n: fungsi dari [n] ke [n] bersifat surjektif tepat bila bijektif sehingga jumlahnya n!</li>
+    <li>Hubungan dengan beda hingga ke-n dari fungsi polinomial x^m</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa kasus tepat k dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — lupa kasus tepat k — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk bilangan bulat taknegatif m dan n berlaku ∑_{k=0}^n (−1)^k C(n, k) (n − k)^m = 0 (bila m lebih kecil dari n) dan = n! (bila m = n) (Graham, Knuth, &amp; Patashnik, 1994; Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa kasus tepat k bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa kasus tepat k dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji identitas dengan operator selisih: (1) terapkan rumus PIE pada pasangan m &lt; n yang kecil, (2) verifikasi seluruh suku saling menghilangkan tepat ke nol, (3) manfaatkan hasil ini untuk menyederhanakan penjumlahan polinomial diskrit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum derangemen diambil kasus yang memuat lupa kasus tepat k, lalu lupa kasus tepat k dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa kasus tepat k dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa kasus tepat k harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Uji n = 4, m = 2: 1·4^2 − 4·3^2 + 6·2^2 − 4·1^2 + 0 = 16 − 36 + 24 − 4 = 0. Uji n = 3, m = 3: 27 − 24 + 3 = 6 = 3!. Latihan: tunjukkan ∑_{k=0}^4 (−1)^k C(4, k) (4 − k)^3 = 0 dan jelaskan maknanya dalam istilah fungsi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum derangemen. Ruang subbab sebelumnya ("Salah tanda suku") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada makna kombinatorial beda hingga; tidak masuk ke kalkulus beda hingga lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda suku" sebagai bekal masuk; tanpa bekal itu, lupa kasus tepat k kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kesalahan umum derangemen dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi dasar verifikasi aljabar ketika mengolah kasus distribusi terbatas di Subbab D.</p>
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Distribusi Objek Berbeda ke Wadah Berbeda dengan Kapasitas Minimal r</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum derangemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memodifikasi syarat larangan pada pemetaan sehingga setiap wadah menerima sedikitnya r objek atau paling banyak q objek (Brualdi, 2010, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum derangemen</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penerjemahan syarat 'wadah ke-j berisi minimal 1' ke fungsi onto biasa</li>
+    <li>Syarat 'wadah berisi maksimal q objek' membutuhkan pembatasan koefisien multinomial atau kombinasi PIE</li>
+    <li>Contoh pencacahan komposisi bilangan bulat dengan batas atas tiap bagian</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk mendistribusikan m objek identik ke n wadah berbeda dengan batas atas 0 ≤ x_j ≤ q, kejadian buruk A_j berarti x_j ≥ q + 1; sehingga jumlah solusi = ∑_{k=0}^n (−1)^k C(n, k) C(m − k(q+1) + n − 1, n − 1) (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah penyelesaian batas atas: (1) ubah tiap larangan x_j ≤ q menjadi komplemen x_j ≥ q+1, (2) kurangi m sebanyak k(q+1) sebelum menerapkan stars-and-bars, (3) hentikan sigma segera saat m − k(q+1) &lt; 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum derangemen yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Banyak solusi bulat x_1 + x_2 + x_3 = 12 dengan 0 ≤ x_j ≤ 5: C(14,2) − 3·C(8,2) + 3·C(2,2) = 91 − 3(28) + 3(1) = 91 − 84 + 3 = 10. Latihan: cari banyak cara membagi 15 koin identik ke 4 kotak berbeda dengan tiap kotak maksimum 6 koin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum derangemen. Ruang subbab sebelumnya ("Lupa kasus tepat k") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup partisi bilangan bulat tanpa label kotak; hanya solusi berlabel (komposisi).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa kasus tepat k" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cara memperbaiki ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memperluas penggunaan PIE dari permutasi menuju persamaan Diophantine linear berbatas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Perbandingan Derangemen, Surjeksi, dan Solusi Berbatas</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum derangemen. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum derangemen.</p>
-
+  <p>Menyatukan pola dasar S_k pada tiga aplikasi utama inklusi-eksklusi agar pembaca mudah mengenali struktur masalah (Rosen, 2019, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum derangemen</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tabel kontras bentuk semesta |U| dan bentuk irisan S_k di antara ketiganya</li>
+    <li>Derangemen: |U| = n!, S_k = C(n, k)(n−k)!</li>
+    <li>Surjeksi: |U| = n^m, S_k = C(n, k)(n−k)^m; Komposisi berbatas: |U| = C(m+n−1, n−1)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kesalahan umum derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Meskipun objeknya berbeda jauh, ketiganya mematuhi pola simetri penuh: S_k = C(n, k) · |irisan k sifat terlarang| sehingga seluruh analisis cukup bertumpu pada perhitungan satu irisan perwakilan (Rosen, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Algoritma diagnosis masalah: (1) periksa apakah objek/posisi berlabel, (2) tentukan apakah aturan bersifat 'satu-ke-satu' (S_n → derangemen), 'penuh ke kodomain' (fungsi → surjeksi), atau 'distribusi identik' (stars-and-bars berbatas), (3) rumuskan S_k yang tepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Membedakan tiga soal mirip berisi angka 5 dan 3: 3 posisi dilarang pada 5 permutasi memberi 64; 5 tugas ke 3 staf semua kebagian memberi 150; 5 koin identik ke 3 kotak maks 2 memberi 3. Latihan: rancang satu soal cerita baru untuk tiap kategori memakai angka 6 dan 4 lalu hitung jawabannya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada sintesis kerangka; tidak menambah rumus baru di luar ketiga model.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum derangemen untuk dipakai pada bab berikutnya, "Latihan derangemen dasar". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum derangemen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menutup Bab 12 dengan kesiapan beralih ke aplikasi teori bilangan pada Bab 13.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan derangemen dasar</h2></summary>
+<summary><h2>Bab 13: Aplikasi Inklusi-Eksklusi pada Teori Bilangan: Fungsi Euler dan Bebas Kuadrat</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui soal n kecil; Soal memakai rumus; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan derangemen dasar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menunjukkan daya jangkau inklusi-eksklusi dalam mencacah bilangan bulat: penurunan rumus totien Euler φ(n), penghitungan bilangan bebas kuadrat (square-free), serta kaitan eratnya dengan fungsi Möbius μ(n). Pendekatan teori bilangan lanjutan seperti fungsi Riemann zeta berada di luar lingkup buku ini.</p>
 
   <details>
-  <summary><h3>A. Soal n kecil</h3></summary>
-
+  <summary><h3>A. Penurunan Rumus Totien Euler φ(n) melalui Inklusi-Eksklusi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal n kecil secara tepat dalam rangkaian latihan derangemen dasar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal n kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan rumus perkalian φ(n) = n ∏_{p|n} (1 − 1/p) dengan mengeliminasi kelipatan setiap faktor prima berbeda dari n (Rosen, 2019, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal n kecil dalam latihan derangemen dasar</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Faktorisasi prima berbeda n = p_1^{a_1} p_2^{a_2} … p_r^{a_r}</li>
+    <li>Himpunan larangan A_i = {m ∈ [n] : p_i | m} dengan |A_i| = n / p_i</li>
+    <li>Bukti sifat saling bebas kelipatan: |A_{i_1} ∩ … ∩ A_{i_k}| = n / (p_{i_1} … p_{i_k})</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal n kecil sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — soal n kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan derangemen dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fungsi totien Euler φ(n) menghitung banyaknya bilangan bulat dalam [n] yang relatif prima dengan n. Inklusi-eksklusi menghasilkan φ(n) = n ∑_{S ⊆ {p_1,…,p_r}} (−1)^{|S|} / ∏_{p ∈ S} p = n ∏_{i=1}^r (1 − 1/p_i) (Rosen, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal n kecil diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal n kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah perhitungan φ(n): (1) faktorkan n menjadi bilangan prima berbeda saja (abaikan eksponen a_i ≥ 2), (2) susun suku PIE atau langsung kalikan n dengan (p_i − 1)/p_i, (3) pastikan hasil berupa bilangan bulat positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal n kecil dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada soal n kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal n kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal n kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk n = 60 = 2^2 · 3 · 5: faktor prima berbeda adalah {2, 3, 5}. Lewat PIE: 60 − (30+20+12) + (10+6+4) − 2 = 60 − 62 + 20 − 2 = 16; lewat perkalian: 60·(1/2)·(2/3)·(4/5) = 16. Latihan: hitung φ(210) dan φ(360) memakai kedua cara lalu cocokkan hasilnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan derangemen dasar. Ruang subbab berikutnya ("Soal memakai rumus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menurunkan rumus dari PIE; pembuktian sifat multiplikatif lewat teorema sisa Cina berada di cabang Teori Bilangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal n kecil meletakkan bekal bagi seluruh rangkaian latihan derangemen dasar. Ke depan, hasilnya diteruskan ke "Soal memakai rumus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal n kecil sebagai bahan mentahnya.</p>
-
+  <p>Menjadi contoh elegan struktur irisan perkalian yang serupa dengan derangemen.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal memakai rumus</h3></summary>
-
+  <summary><h3>B. Menghitung Bilangan Bulat Relatif Prima dalam Rentang Terbatas [1, M]</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal memakai rumus secara tepat dalam rangkaian latihan derangemen dasar. Pada akhir subbab, pembaca sanggup membedakan soal memakai rumus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan derangemen dasar.</p>
-
+  <p>Memperluas saringan inklusi-eksklusi saat batas atas rentang M bukan kelipatan dari n sehingga memerlukan fungsi floor ⌊M/d⌋ (van Lint & Wilson, 2001, Bab 10).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal memakai rumus dalam latihan derangemen dasar</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penggantian n/p_i menjadi ⌊M/p_i⌋ ketika M tidak habis dibagi pembagi d</li>
+    <li>Mengapa rumus perkalian M ∏ (1 − 1/p_i) hanya menjadi taksiran jika M bukan kelipatan radikal n</li>
+    <li>Saringan Eratosthenes sebagai wujud inklusi-eksklusi hingga √M</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal memakai rumus dipahami mengikuti pakem cabang Matematika Diskrit — stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — soal memakai rumus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan derangemen dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk menghitung banyak bilangan di [M] yang tak habis dibagi oleh prima-prima berbeda p_1, …, p_r, digunakan formula tepat ∑_{S ⊆ [r]} (−1)^{|S|} ⌊M / ∏_{i ∈ S} p_i⌋ (van Lint & Wilson, 2001).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal memakai rumus bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal memakai rumus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur saringan eksak: (1) daftarkan seluruh pembagi bebas kuadrat d dari hasil kali p_1…p_r, (2) beri tanda + bila banyak faktor prima genap dan − bila ganjil, (3) jumlahkan (−1)^{ω(d)} ⌊M/d⌋.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan derangemen dasar diambil kasus yang memuat soal memakai rumus, lalu soal memakai rumus dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal memakai rumus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal memakai rumus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Banyak bilangan dalam 1..100 yang tidak habis dibagi 2, 3, maupun 5: 100 − (50 + 33 + 20) + (16 + 10 + 6) − 3 = 100 − 103 + 32 − 3 = 26. Perhatikan taksiran polos 100·(1/2)(2/3)(4/5) ≈ 26,67. Latihan: hitung jumlah bilangan prima di rentang [1, 120] dengan menyaring kelipatan 2, 3, 5, 7 (jangan lupa tambahkan kembali 2, 3, 5, 7 dan buang 1!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan derangemen dasar. Ruang subbab sebelumnya ("Soal n kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menekankan perbedaan rumus eksak berbasis floor dengan aproksimasi kepadatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal n kecil" sebagai bekal masuk; tanpa bekal itu, soal memakai rumus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan derangemen dasar dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal memakai rumus, kekeliruan khas pembaca adalah tertukar antara soal memakai rumus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyiapkan teknik saringan floor untuk perhitungan bilangan bebas kuadrat di Subbab C.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Saringan Bilangan Bebas Kuadrat (Square-Free Integers)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan derangemen dasar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung jumlah bilangan bulat di [1, M] yang tidak habis dibagi kuadrat prima mana pun p^2 ≤ M menggunakan inklusi-eksklusi (Stanley, 2011, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan derangemen dasar</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Himpunan larangan A_p = {m ∈ [M] : p^2 | m} untuk setiap prima p ≤ √M</li>
+    <li>Irisan beberapa himpunan: p_1^2 p_2^2 … p_k^2 membagi m sebanyak ⌊M / (p_1 … p_k)^2⌋</li>
+    <li>Kaitan kerapatan asimtotik ∏ (1 − 1/p^2) = 1/ζ(2) = 6/π^2 ≈ 0,6079</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan derangemen dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suatu bilangan bulat positif disebut bebas kuadrat (square-free) bila tidak ada bilangan prima p dengan p^2 | m. Cacah bilangan bebas kuadrat dalam [M] tepat sama dengan ∑_{d=1}^{⌊√M⌋} μ(d) ⌊M/d^2⌋ (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah manual untuk M sedang (M ≤ 100): (1) daftarkan prima p dengan p^2 ≤ M, (2) bentuk suku koreksi −⌊M/p^2⌋ untuk tiap prima, (3) tambahkan kembali +⌊M/(p_i p_j)^2⌋ bila (p_i p_j)^2 ≤ M.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan derangemen dasar yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk M = 50, prima dengan p^2 ≤ 50 ialah 2, 3, 5, 7 (4, 9, 25, 49). Pasangan terkecil (2·3)^2 = 36 ≤ 50, lainnya > 50. Jadi cacah bebas kuadrat = 50 − (12 + 5 + 2 + 1) + 1 = 31. Latihan: hitung tepat jumlah bilangan bebas kuadrat dalam [1, 100] dan bandingkan terhadap taksiran 100 × 6/π^2 ≈ 60,79.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan derangemen dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal memakai rumus") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan identitas Euler ∏(1−p^{-2}) = 6/π^2 secara analitis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal memakai rumus" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengenalkan fungsi tanda μ(d) yang dikodifikasi formal pada Subbab D.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Fungsi Möbius μ(n) sebagai Generalisasi Tanda Inklusi-Eksklusi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan derangemen dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghubungkan tanda bergantian (−1)^k pada PIE langsung dengan nilai fungsi Möbius μ(d) pada pembagi bilangan bulat (van Lint & Wilson, 2001, Bab 10).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan derangemen dasar</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi μ(1) = 1, μ(p_1…p_k) = (−1)^k untuk prima berbeda, dan μ(n) = 0 bila ada p^2 | n</li>
+    <li>Penulisan ulang φ(n) = n ∑_{d|n} μ(d)/d</li>
+    <li>Hubungan paralel antara inversi binomial (Bab 8) dan inversi Möbius pada kisi pembagi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan derangemen dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fungsi Möbius μ : ℤ_{≥1} → {−1, 0, 1} memenuhi sifat saringan fundamental ∑_{d|n} μ(d) = 1 jika n = 1 dan 0 jika n > 1 (van Lint & Wilson, 2001).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji identitas φ(n) = ∑_{d|n} μ(d)(n/d): (1) daftarkan seluruh pembagi positif d dari n, (2) evaluasi μ(d) untuk tiap pembagi (abaikan yang memuat kuadrat), (3) jumlahkan μ(d)·(n/d).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan derangemen dasar yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 12, pembagi bebas kuadrat ialah 1, 2, 3, 6 dengan μ = +1, −1, −1, +1. Maka φ(12) = 1(12) − 1(6) − 1(4) + 1(2) = 4. Latihan: terapkan cara sama untuk n = 18 dan n = 30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan derangemen dasar. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memetakan μ pada bilangan bulat dan kaitannya dengan PIE; kisi poset umum berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun larangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyatukan pola tanda bergantian PIE pada himpunan dan aritmetika bilangan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun larangan</h3></summary>
-
+  <summary><h3>E. Perhitungan Coprime pada Pasangan Bilangan dan Matriks Titik Kisi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun larangan secara tepat dalam rangkaian latihan derangemen dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun larangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung banyaknya titik kisi (a, b) ∈ [N]×[N] yang terlihat dari titik asal (FPB(a, b) = 1) menggunakan saringan inklusi-eksklusi (Graham, Knuth, &amp; Patashnik, 1994; Stanley, 2011).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun larangan dalam latihan derangemen dasar</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Korespondensi titik terlihat dari (0, 0) dengan pasangan (a, b) ber-FPB 1</li>
+    <li>Sifat simetri: cacah titik = 2 ∑_{k=1}^N φ(k) − 1 atau ∑_{d=1}^N μ(d) ⌊N/d⌋^2</li>
+    <li>Peluang asimtotik dua bilangan acak saling prima sebesar 6/π^2 ≈ 60,79%</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun larangan sebagaimana dirumuskan pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Unsur istilah yang menyusunnya (latihan menyusun larangan) diurai lebih dulu, sebab kekeliruan pada latihan derangemen dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Banyaknya pasangan terurut (a, b) ∈ [N]^2 dengan gcd(a, b) = 1 diberikan oleh V(N) = ∑_{d=1}^N μ(d) ⌊N/d⌋^2 (Graham, Knuth, &amp; Patashnik, 1994; Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun larangan diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun larangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah evaluasi: (1) tetapkan N, (2) hitung nilai μ(d) dan ⌊N/d⌋^2 untuk setiap d dari 1 hingga N, (3) jumlahkan seluruh suku dan bandingkan dengan 2∑_{k=1}^N φ(k) − 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun larangan dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada latihan menyusun larangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun larangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun larangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk N = 5: μ(1)·25 + μ(2)·4 + μ(3)·1 + μ(4)·0 + μ(5)·1 = 25 − 4 − 1 + 0 − 1 = 19 pasangan coprime. Cek via totien: 2(1+1+2+2+4) − 1 = 2(10) − 1 = 19! Latihan: hitung V(6) dan V(7) memakai kedua rumus tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan derangemen dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup titik kisi berdimensi tiga atau masalah lingkaran Gauss.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun larangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun larangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun larangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan derangemen dasar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda bergantian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian latihan derangemen dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda bergantian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda bergantian dalam latihan derangemen dasar</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda bergantian, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — memeriksa tanda bergantian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan derangemen dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda bergantian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda bergantian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan derangemen dasar yang memuat memeriksa tanda bergantian: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada memeriksa tanda bergantian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda bergantian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda bergantian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan derangemen dasar. Ruang subbab sebelumnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun larangan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan derangemen dasar untuk dipakai pada bab berikutnya, "Latihan derangemen sebagian". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 13 dengan aplikasi geometris indah dari inklusi-eksklusi sebelum beralih ke pola berdekatan di Bab 14.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan derangemen sebagian</h2></summary>
+<summary><h2>Bab 14: Aplikasi Inklusi-Eksklusi pada Permutasi dengan Pola Terlarang Berdampingan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui soal tepat satu tetap; Soal tepat dua tetap; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan derangemen sebagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan inklusi-eksklusi pada larangan pola relatif antar-elemen, khususnya larangan suksesi i diikuti i+1, pasangan bersebelahan tak terpisah, serta blok kata berlarangan. Pola permutasi terhindar (pattern avoidance) tipe 132 atau 231 berada di luar cakupan buku ini.</p>
 
   <details>
-  <summary><h3>A. Soal tepat satu tetap</h3></summary>
-
+  <summary><h3>A. Permutasi Tanpa Suksesi Naik (i Diikuti i + 1)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tepat satu tetap secara tepat dalam rangkaian latihan derangemen sebagian. Pada akhir subbab, pembaca sanggup membedakan soal tepat satu tetap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan derangemen sebagian.</p>
-
+  <p>Menghitung jumlah permutasi di S_n yang tidak memuat substring berurutan (i, i+1) melalui penyatuan blok dan inklusi-eksklusi (Brualdi, 2010, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal tepat satu tetap dalam latihan derangemen sebagian</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pendefinisian n − 1 sifat terlarang A_i: elemen i tepat di sebelah kiri i + 1</li>
+    <li>Penggabungan k blok pasangan terlarang membentuk tepat n − k entitas bebas yang dapat disusun (n − k)! cara</li>
+    <li>Hubungan langsung Q_n = D_n + D_{n-1} = A000255(n−1) dengan barisan derangemen</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tepat satu tetap dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — soal tepat satu tetap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan derangemen sebagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Banyaknya permutasi σ ∈ S_n tanpa suksesi naik (σ(j+1) ≠ σ(j) + 1 bagi seluruh j) diberikan oleh Q_n = ∑_{k=0}^{n-1} (−1)^k C(n−1, k) (n−k)! = D_n + D_{n-1} untuk n ≥ 1 (Brualdi, 2010; OEIS Foundation Inc., 2026).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tepat satu tetap bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tepat satu tetap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah penurunan cepat: (1) perhatikan irisan k sifat A_{i_1} ∩ … ∩ A_{i_k} selalu menyisakan n − k objek blok (karena dua blok bertaut membentuk rantai tunggal yang tetap mengurangi jumlah objek sebesar 1 per ikatan), (2) kalikan C(n−1, k) dengan (n−k)!, (3) bandingkan dengan D_n + D_{n-1} via identitas Pascal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan derangemen sebagian diambil kasus yang memuat soal tepat satu tetap, lalu soal tepat satu tetap dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tepat satu tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tepat satu tetap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 4: Q_4 = C(3,0)4! − C(3,1)3! + C(3,2)2! − C(3,3)1! = 24 − 18 + 6 − 1 = 11. Cek silang: D_4 + D_3 = 9 + 2 = 11! Latihan: hitung Q_5 memakai rumus sigma dan pastikan tepat sama dengan D_5 + D_4 = 53.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan derangemen sebagian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal tepat dua tetap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya melarang suksesi naik satu arah (i diikuti i+1); larangan dua arah |σ(j+1) − σ(j)| = 1 dianalisis terpisah di Subbab B.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tepat satu tetap meletakkan bekal bagi seluruh rangkaian latihan derangemen sebagian. Ke depan, hasilnya diteruskan ke "Soal tepat dua tetap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan derangemen sebagian dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjukkan kejutan matematis bahwa Q_n tepat membangun suku rekurens D_{n+1} = n·Q_n dari Bab 4.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal tepat dua tetap</h3></summary>
-
+  <summary><h3>B. Permutasi Tanpa Pasangan Bertetangga |σ(j+1) − σ(j)| = 1 (Masalah Hertzsprung)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tepat dua tetap secara tepat dalam rangkaian latihan derangemen sebagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal tepat dua tetap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan larangan suksesi satu arah dari larangan dua arah |σ(j+1) − σ(j)| = 1 yang dikenal sebagai masalah penempatan raja/Hertzsprung (Stanley, 2011, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal tepat dua tetap dalam latihan derangemen sebagian</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa |A_i ∩ A_j| tidak selalu (n−2)! saat dua pasangan dapat membentuk rantai naik atau turun</li>
+    <li>Nilai awal barisan: H_1 = 1, H_2 = 0, H_3 = 0, H_4 = 2, H_5 = 14</li>
+    <li>Perbedaan nyata antara H_4 = 2 (hanya 2413 dan 3142) versus Q_4 = 11</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tepat dua tetap dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — soal tepat dua tetap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan derangemen sebagian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada masalah Hertzsprung, dicari σ ∈ S_n dengan |σ(j+1) − σ(j)| ≠ 1 bagi semua 1 ≤ j ≤ n−1. Barisan nilainya dimulai H_4 = 2, H_5 = 14, H_6 = 90 (Stanley, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tepat dua tetap bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tepat dua tetap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah memeriksa kasus kecil: (1) pastikan tidak ada pasangan naik (i, i+1) maupun turun (i+1, i), (2) pada n = 4 lakukan pencarian pohon yang berawal dari 2 atau 3 karena 1 dan 4 tak memiliki cukup tetangga non-bertetangga, (3) verifikasi hasil 2413 dan 3142.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan derangemen sebagian diambil kasus yang memuat soal tepat dua tetap, lalu soal tepat dua tetap dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tepat dua tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tepat dua tetap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Mengapa 1 tidak boleh di posisi awal pada n = 4? Bila σ(1) = 1, sisa {2,3,4} harus memuat 3 atau 4 di posisi ke-2: 13-- hanya bisa 1324(X) atau 1342(X); 14-- hanya bisa 1423(X) atau 1432(X). Latihan: temukan seluruh 14 susunan sah Hertzsprung untuk n = 5 dengan mengeksploitasi simetri pembalikan urutan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan derangemen sebagian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal tepat satu tetap") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menyajikan rumus rekurens orde tinggi Hertzsprung; menyoroti kehati-hatian ketika irisan syarat larangan memuat faktor arah 2^c.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tepat satu tetap" sebagai bekal masuk; tanpa bekal itu, soal tepat dua tetap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan derangemen sebagian dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi analisis larangan berdekatan sebelum beralih ke pasangan pasangan-tetap di Subbab C.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Masalah n Pasangan Tidak Duduk Bersebelahan (Deretan Lurus)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan derangemen sebagian. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan derangemen sebagian.</p>
-
+  <p>Menghitung banyaknya cara menyusun n pasangan orang (2n individu berbeda) dalam satu baris lurus tanpa satu pun pasangan duduk berdampingan (Rosen, 2019, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan derangemen sebagian</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Himpunan semesta |U| = (2n)!</li>
+    <li>Ukuran irisan k pasangan berdampingan: C(n, k) · (2n − k)! · 2^k</li>
+    <li>Faktor 2^k berasal dari kemungkinan tukar kiri-kanan di dalam masing-masing k pasangan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan derangemen sebagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika n pasangan berbeda berbaris lurus tanpa satu pun pasangan bersebelahan, jumlah susunan sah adalah ∑_{k=0}^n (−1)^k C(n, k) 2^k (2n − k)! (Rosen, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan penyusunan rumus: (1) pilih k pasangan yang akan direkatkan dengan C(n, k) cara, (2) perlakukan tiap pasangan rekat sebagai 1 blok sehingga ada 2n − k objek disusun (2n − k)! cara, (3) kalikan 2^k untuk orientasi internal setiap blok pasangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan derangemen sebagian yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 3 pasangan (6 orang): 6! − 3·2·5! + 3·4·4! − 1·8·3! = 720 − 720 + 288 − 48 = 240 cara. Latihan: hitung untuk n = 2 pasangan (4 orang) dan verifikasi lewat daftar eksplisit bahwa tepat ada 8 cara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan derangemen sebagian. Ruang subbab sebelumnya ("Soal tepat dua tetap") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya mengatur barisan lurus; perubahan ke meja bundar dibahas khusus di Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tepat dua tetap" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memperluas masalah ménages (Bab 11) menuju larangan pasangan bebas tanpa batasan selang-seling gender.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Pasangan Tidak Duduk Bersebelahan di Meja Bundar</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan derangemen sebagian. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan derangemen sebagian.</p>
-
+  <p>Menyesuaikan rumus Subbab C bagi tata letak melingkar bebas rotasi dengan membagi jumlah blok melingkar (2n − k − 1)! (Brualdi, 2010, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan derangemen sebagian</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penggantian (2n − k)! menjadi (2n − k − 1)! untuk kelas ekuivalensi rotasi</li>
+    <li>Perhatian ekstra pada kasus k = n di mana (n − 1)! · 2^n tetap tepat</li>
+    <li>Perbandingan rasio peluang pada meja bundar versus baris lurus</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan derangemen sebagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk n ≥ 2 pasangan berbeda duduk melingkar (dianggap sama bila saling rotasi), jumlah susunan tanpa satu pun pasangan berdampingan adalah ∑_{k=0}^n (−1)^k C(n, k) 2^k (2n − k − 1)! (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur hitung: (1) pastikan n ≥ 2 agar tidak terjadi pembagian faktorial negatif pada k = n, (2) ganti faktor susunan blok baris lurus (2n−k)! dengan permutasi siklik (2n−k−1)!, (3) lakukan cek manual untuk n = 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan derangemen sebagian yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 2 pasangan (4 orang) melingkar: 3! − 2·2·2! + 1·4·1! = 6 − 8 + 4 = 2 cara (yakni A-B-a-b dan A-b-a-B bebas rotasi). Untuk n = 3: 5! − 3·2·4! + 3·4·3! − 8·2! = 120 − 144 + 72 − 16 = 32 cara. Latihan: hitung kasus n = 4 pasangan di meja bundar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan derangemen sebagian. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berbeda dari ménages Bab 11 karena di sini kedua anggota pasangan bebas menempati kursi berdekatan selama bukan pasangan sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan konsep permutasi siklik Bab 1 dengan faktor blok ganda Subbab C.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda bergantian</h3></summary>
-
+  <summary><h3>E. Menghindari Substring Terlarang pada Pengaturan Huruf Berulang</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian latihan derangemen sebagian. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda bergantian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan derangemen sebagian.</p>
-
+  <p>Menerapkan inklusi-eksklusi pada kata/multiset huruf untuk melarang kemunculan blok substring tertentu yang dapat saling tumpang tindih (van Lint & Wilson, 2001, Bab 10).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda bergantian dalam latihan derangemen sebagian</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengurangan jumlah huruf menjadi blok multiset saat satu kata terlarang diikat</li>
+    <li>Pemeriksaan apakah dua kemunculan substring bisa tumpang tindih (overlap) atau tidak</li>
+    <li>Contoh kata 'MATEMATIKA' atau blok berulang 'AA', 'BB', 'CC'</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda bergantian, dibaca persis dalam pakem cabang Matematika Diskrit: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda bergantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan derangemen sebagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada penyusunan anagram multiset yang melarang setiap kelompok huruf identik berkumpul utuh, banyaknya irisan k kelompok terikat dihitung dengan permutasi multiset atas ukuran blok yang menyusut (van Lint & Wilson, 2001).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda bergantian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda bergantian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah penyusunan: (1) pastikan semua blok larangan disjoin secara jenis huruf (misal 'AA', 'BB', 'CC'), (2) hitung permutasi multiset total |U|, (3) kurangi 1-blok, tambahkan 2-blok, kurangi 3-blok secara bergantian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan derangemen sebagian yang memuat memeriksa tanda bergantian: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada memeriksa tanda bergantian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda bergantian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda bergantian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Berapa susunan huruf dari 'AABBCC' tanpa ada dua huruf sama berdampingan (tanpa AA, BB, maupun CC)? |U| = 6!/(2!2!2!) = 90. S_1 = 3·(5!/(2!2!)) = 90. S_2 = 3·(4!/2!) = 36. S_3 = 1·3! = 6. Maka hasil = 90 − 90 + 36 − 6 = 30 cara. Latihan: hitung susunan huruf 'AAABBB' tanpa blok AAA dan tanpa blok BBB.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan derangemen sebagian. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada larangan blok disjoin antar-jenis huruf; blok tumpang tindih seperti 'ABA' dikelola metode Goulden–Jackson di luar buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan derangemen sebagian untuk dipakai pada bab berikutnya, "Soal cerita amplop tertukar". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan adaptasi inklusi-eksklusi dari permutasi elemen berbeda ke multiset.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Derangemen Berbobot Warna dan Pasangan Kembar</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengeneralisasi derangemen ketika terdapat dua salinan identik atau beberapa blok tipe objek dengan larangan menempati blok asalnya (Stanley, 2011, Bab 2).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembedaan derangemen atas 2n elemen berlabel versus multiset {1,1,2,2,…,n,n}</li>
+    <li>Kasus 'kartu kembar': tidak ada kartu menempati slot jenis asalnya</li>
+    <li>Penggunaan inklusi-eksklusi pada jumlah slot yang cocok dengan jenis kartu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika terdapat n jenis kartu masing-masing 2 salinan disusun ke n kotak berukuran 2 tanpa satu pun kartu berada di kotak jenisnya, jumlah susunan berlabel dapat dihitung lewat polinomial benteng atau fungsi pembangkit koefisien (Stanley, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur kasus sederhana n = 2, 3 jenis kembar: (1) hitung total cara menempatkan 2n objek ke slot, (2) rumuskan kejadian buruk A_i sebagai 'minimal 1 kartu jenis i berada di kotak i', (3) bedakan kasus tepat 1 cocok vs 2 cocok saat menghitung |A_i|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada n = 2 jenis ({A, A, B, B}) ke 2 kotak berkapasitas 2 (kotak A dan kotak B): hanya ada 1 cara agar tidak ada kartu di kotak asalnya, yakni {B, B} di kotak A dan {A, A} di kotak B. Latihan: tentukan banyak cara untuk n = 3 jenis ({A,A,B,B,C,C}) ke 3 kotak berkapasitas 2 tanpa satu pun kartu di kotak asalnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi ukuran blok kecil (m = 2) sebagai jembatan menuju masalah permanen matriks berentri tak biner di Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14 dengan memperlihatkan ragam variasi posisi terlarang selain derangemen klasik.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita amplop tertukar</h2></summary>
+<summary><h2>Bab 15: Permanen Matriks Biner dan Representasi Aljabar Larangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca kasus; Menyusun model; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita amplop tertukar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan masalah posisi terlarang dan derangemen ke bahasa aljabar linear kombinatorial melalui permanen matriks (0, 1). Topik lanjut seperti konjektur Van der Waerden dan algoritme permanen pendekatan (FPRAS) berada di luar lingkup buku ini.</p>
 
   <details>
-  <summary><h3>A. Membaca kasus</h3></summary>
-
+  <summary><h3>A. Definisi Permanen Matriks dan Kontrasnya terhadap Determinan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca kasus secara tepat dalam rangkaian soal cerita amplop tertukar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mendefinisikan permanen perm(A) untuk matriks persegi n × n dan membedakannya dari determinan yang menyertakan faktor tanda sgn(σ) (Brualdi, 2010, Bab 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca kasus dalam soal cerita amplop tertukar</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rumus perm(A) = ∑_{σ ∈ S_n} ∏_{i=1}^n a_{i, σ(i)} tanpa faktor (−1)^{sgn}</li>
+    <li>Makna kombinatorial bagi matriks biner (0, 1): a_{i,j} = 1 bila posisi (i, j) diizinkan</li>
+    <li>Alasan perm(A) tidak berubah saat baris atau kolom ditukar namun berubah saat operasi penjumlahan baris</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca kasus, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (membaca kasus) diurai lebih dulu, sebab kekeliruan pada soal cerita amplop tertukar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk matriks persegi A = [a_{i,j}] berukuran n × n, permanennya ialah perm(A) = ∑_{σ ∈ S_n} ∏_{i=1}^n a_{i, σ(i)}. Jika A berentri 0 dan 1, perm(A) tepat sama dengan banyak permutasi yang menghindari seluruh posisi bernilai 0 (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah evaluasi matriks kecil (n ≤ 4): (1) daftarkan semua permutasi σ ∈ S_n yang hanya mengambil entri bernilai 1, (2) jumlahkan hasil kali entri-entri tersebut (masing-masing bernilai 1), (3) perhatikan tidak ada tanda negatif dalam penjumlahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita amplop tertukar yang memuat membaca kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada membaca kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk matriks A berukuran 3×3 dengan diagonal utama 0 dan seluruh entri lain 1: hanya (1 2 3) dan (1 3 2) yang memilih seluruh entri 1, sehingga perm(A) = 2 (sedangkan det(A) = +2). Latihan: hitung perm(B) dan det(B) untuk matriks 3×3 berentri [[0,1,1],[1,0,1],[1,1,1]].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita amplop tertukar. Ruang subbab berikutnya ("Menyusun model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menghindari klaim bahwa eliminasi Gauss berlaku untuk permanen — aturan penjumlahan baris hanya valid pada determinan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca kasus meletakkan bekal bagi seluruh rangkaian soal cerita amplop tertukar. Ke depan, hasilnya diteruskan ke "Menyusun model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengubah papan terlarang Bab 10 ke notasi matriks yang lebih kompak.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menyusun model</h3></summary>
-
+  <summary><h3>B. Matriks Derangemen J_n − I_n dan Permanennya</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun model secara tepat dalam rangkaian soal cerita amplop tertukar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan bahwa bilangan derangemen D_n persis sama dengan permanen dari matriks J_n − I_n (seluruh entri 1 kecuali diagonal utama 0) (OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun model dalam soal cerita amplop tertukar</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Konstruksi matriks J_n (semua entri 1) dikurangi matriks identitas I_n</li>
+    <li>Pembuktian 1-ke-1: produk ∏ (J_n − I_n)_{i, σ(i)} bernilai 1 tepat bila σ(i) ≠ i untuk semua i</li>
+    <li>Perbandingan perm(J_n − I_n) = D_n versus det(J_n − I_n) = (−1)^{n-1}(n − 1)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun model, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (menyusun model) diurai lebih dulu, sebab kekeliruan pada soal cerita amplop tertukar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menurut sifat permanen biner, D_n = perm(J_n − I_n) untuk seluruh n ≥ 1. Hasil ini menyediakan pengodean tunggal derangemen dalam aljabar matriks (Stanley, 2011; OEIS Foundation Inc., 2026).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cara melakukan ekspansi Laplace permanen pada baris pertama J_n − I_n: (1) pilih entri ke-(1, j) bernilai 1 untuk salah satu dari n−1 kolom j ≠ 1, (2) hitung permanen submatriks (n−1)×(n−1) sisa yang memiliki satu kolom penuh 1 dan n−2 nol di diagonal, (3) simpulkan kembali rekurens D_n = (n−1)(D_{n-1} + D_{n-2}).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita amplop tertukar yang memuat menyusun model: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada menyusun model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 4, perm(J_4 − I_4) = D_4 = 9 sedangkan det(J_4 − I_4) = (−1)^3·(3) = −3. Cek baris pertama: 3 × perm(submatriks 3×3 berdiagonal [1,0,0]!) yang bernilai 3 × 3 = 9. Latihan: tuliskan submatriks 4×4 dari ekspansi baris pertama J_5 − I_5 dan buktikan permanennya bernilai 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita amplop tertukar. Ruang subbab sebelumnya ("Membaca kasus") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada matriks biner simetris J_n − I_n; hubungan permanen dan konvergensi polinomial karakteristik tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca kasus" sebagai bekal masuk; tanpa bekal itu, menyusun model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun model ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghubungkan secara utuh selisih derangemen genap-ganjil Bab 7 Subbab D dengan rumus matriks.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>C. Matriks Sirkulan Ménages dan Teorema Ryser untuk Permanen</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita amplop tertukar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan rumus inklusi-eksklusi Ryser (1963) untuk menghitung permanen matriks biner umum termasuk matriks ménages (van Lint & Wilson, 2001, Bab 11).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam soal cerita amplop tertukar</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pernyataan rumus Ryser: perm(A) = (−1)^n ∑_{S ⊆ [n]} (−1)^{|S|} ∏_{i=1}^n ∑_{j ∈ S} a_{i,j}</li>
+    <li>Makna tiap faktor ∏ ∑ a_{i,j} sebagai banyak fungsi dengan citra di dalam S</li>
+    <li>Keunggulan komputasi Ryser O(n·2^n) dibanding jumlah n! permutasi langsung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita amplop tertukar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rumus Ryser (van Lint & Wilson, 2001) menyatakan perm(A) = ∑_{k=0}^n (−1)^k ∑_{|T|=k} ∏_{i=1}^n (∑_{j ∉ T} a_{i,j}), yang menurunkan penghitungan permanen langsung dari O(n!) menjadi O(n·2^n) dengan inklusi-eksklusi atas kolom yang dibuang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah menerapkan Ryser pada matriks kecil 3×3: (1) hitung jumlah baris penuh r_i(∅), kalikan untuk semua baris; (2) buang 1 kolom T={j}, kalikan jumlah baris tersisa, jumlahkan semua j lalu beri tanda −; (3) ulangi untuk membuang 2 kolom (+); (4) jumlahkan semuanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita amplop tertukar yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Uji Ryser pada A = J_3 − I_3: T = ∅ memberi jumlah baris (2, 2, 2) sehingga hasil kali 8; masing-masing dari 3 pilihan |T| = 1 memberi jumlah baris (2, 1, 1) dengan hasil kali 2 (total suku −3·2 = −6); masing-masing dari 3 pilihan |T| = 2 menyisakan satu kolom berentri nol di satu baris sehingga hasil kali 0. Total Ryser: 8 − 6 + 0 = 2 = D_3. Latihan: jalankan rumus Ryser untuk matriks ménages berukuran 4×4 dan pastikan hasilnya sama dengan M_4 = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita amplop tertukar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun model") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menjelaskan mekanisme Ryser dasar pada n kecil; versi Gray code O(n·2^{n-1}) cukup dicatat sebagai optimasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun model" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menunjukkan bahwa inklusi-eksklusi tidak hanya menghitung jumlah, tetapi juga mempercepat komputasi permanen matriks.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Representasi Masalah Larangan sebagai Matching Sempurna Graf Bipartit</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita amplop tertukar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerjemahkan derangemen dan matriks biner ke pencocokan sempurna (perfect matching) pada graf bipartit K_{n,n} \ M (Brualdi, 2010, Bab 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita amplop tertukar</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Simpul kiri mewakili objek/orang, simpul kanan mewakili tempat/slot</li>
+    <li>Sisi (i, j) ada tepat bila a_{i,j} = 1 (posisi diizinkan)</li>
+    <li>Derangemen setara dengan jumlah matching sempurna pada K_{n,n} setelah satu matching penuh dihapus</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita amplop tertukar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suatu matching sempurna pada graf bipartit G = (X ∪ Y, E) dengan |X| = |Y| = n adalah himpunan n sisi disjoin. Banyaknya matching sempurna tepat sama dengan perm(A_G) di mana A_G adalah matriks bi-adjasensi G (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pemodelan graf bipartit: (1) gambarkan dua kolom simpul X dan Y masing-masing n buah, (2) gambar sisi terlarang putus-putus atau langsung hapus dari K_{n,n}, (3) terjemahkan derajat sisa tiap simpul ke syarat larangan matriks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada masalah derangemen n = 4, hapus sisi lurus (1,1'), (2,2'), (3,3'), (4,4') dari K_{4,4} sehingga diperoleh graf bipartit 3-reguler; banyak matching sempurnanya adalah D_4 = 9. Latihan: gambarkan graf bipartit bagi masalah ménages n = 3 (siklus 6 simpul) dan hitung matching sempurnanya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita amplop tertukar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pembuktian Teorema Hall atau algoritma Hopcroft-Karp; fokus pada hubungan pencacahan dengan permanen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menyediakan intuisi visual graf untuk memodelkan penugasan nyata di Bab 16.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Batas Atas dan Bawah Sederhana pada Permanen Matriks Larangan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita amplop tertukar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenalkan ketaksamaan praktis seperti batas Minc-Brégman untuk memperkirakan urutan besar jumlah penugasan sah tanpa menghitung eksak (van Lint & Wilson, 2001, Bab 11).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam soal cerita amplop tertukar</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Teorema Brégman: perm(A) ≤ ∏_{i=1}^n (r_i!)^{1/r_i} dengan r_i jumlah angka 1 di baris ke-i</li>
+    <li>Pengujian ketat batas Brégman pada matriks derangemen J_n − I_n</li>
+    <li>Konsekuensi praktis bahwa batas atas sering sangat dekat dengan nilai eksak pada matriks teratur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada soal cerita amplop tertukar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk matriks (0,1) berukuran n×n dengan jumlah baris r_i, ketaksamaan Brégman menjamin perm(A) ≤ ∏_{i=1}^n (r_i!)^{1/r_i}. Pada J_n − I_n dengan semua r_i = n − 1, diperoleh D_n ≤ (n − 1)!^{n/(n−1)} (van Lint & Wilson, 2001).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah perhitungan taksiran atas: (1) hitung banyaknya pilihan sah r_i di setiap baris, (2) hitung (r_i!)^{1/r_i} untuk masing-masing baris, (3) kalikan seluruh nilai tersebut lalu bandingkan dengan D_n atau M_n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita amplop tertukar yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk n = 4 (r_i = 3): batas Brégman = (3!)^{4/3} = 6^{4/3} ≈ 10,90, dibandingkan nilai eksak D_4 = 9. Untuk ménages n = 4 (r_i = 2): batas = (2!)^{4/2} = 4, dibandingkan M_4 = 2. Latihan: hitung batas Brégman untuk J_5 − I_5 (D_5 = 44) dan ménages n = 5 (M_5 = 13).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita amplop tertukar. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menggunakan ketaksamaan sebagai alat cek kewajaran angka; pembuktian entropi Radhakrishnan tidak dimasukkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita amplop tertukar untuk dipakai pada bab berikutnya, "Menaksir nilai derangemen". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 15 dengan jembatan kuat menuju aplikasi desain sistem dan evaluasi kasus nyata di Bab 16.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Menaksir nilai derangemen</h2></summary>
+<summary><h2>Bab 16: Pemodelan Kasus Nyata: Tukar Kado, Penugasan, Kursi, dan Amplop Tertukar</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membandingkan dengan faktorial; Contoh pembanding; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir nilai derangemen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan menerjemahkan soal cerita nyata menjadi model derangemen penuh, derangemen parsial, larangan terbatas m objek, atau polinomial benteng. Fokus terletak pada ketepatan identifikasi asumsi serta pencegahan salah tafsir aturan dunia nyata.</p>
 
   <details>
-  <summary><h3>A. Membandingkan dengan faktorial</h3></summary>
-
+  <summary><h3>A. Tukar Kado (Secret Santa) Tanpa Pasangan Sendiri dan Tanpa Pasangan Rumah</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dengan faktorial secara tepat dalam rangkaian menaksir nilai derangemen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan dengan faktorial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memodelkan aturan tukar kado Secret Santa baik versi dasar (tidak mengambil nama sendiri) maupun versi tambahan (tidak mengambil nama pasangan sendiri) (OEIS Foundation Inc., 2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dengan faktorial dalam menaksir nilai derangemen</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Versi dasar n peserta: tepat sama dengan derangemen D_n</li>
+    <li>Versi larangan ganda tanpa pasangan: bila ada m pasangan terlarang, pemodelan lewat polinomial benteng</li>
+    <li>Distingsi antara Secret Santa satu siklus penuh (n−1)! versus sembarang derangemen D_n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan dengan faktorial sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Pembaca dikenalkan pada kosakata pokoknya — membandingkan dengan faktorial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir nilai derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tukar kado n peserta yang hanya melarang penarikan nama sendiri memiliki tepat D_n susunan sah (OEIS Foundation Inc., 2026). Jika setiap orang juga membentuk pasangan tetap (n = 2m) dan dilarang menarik pasangan sendiri, papan larangan terdiri atas m blok persegi 2×2 disjoin dengan R_B(x) = (1 + 4x + 2x^2)^m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan dengan faktorial diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan dengan faktorial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pemodelan tukar kado: (1) periksa apakah boleh terbentuk 2-siklus 'A memberi B, B memberi A', (2) bila ya gunakan D_n, bila dilarang gunakan hitungan siklus ≥ 3 dari Bab 9 Subbab D, (3) bila ada pasangan rumah tangga terlarang faktorkan papan 2×2 disjoin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan dengan faktorial dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada membandingkan dengan faktorial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan dengan faktorial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan dengan faktorial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada acara tukar kado 2 pasangan suami-istri (4 orang, m = 2 blok 2×2): R_B(x) = (1 + 4x + 2x^2)^2 = 1 + 8x + 20x^2 + 16x^3 + 4x^4. Jumlah susunan sah = 1·24 − 8·6 + 20·2 − 16·1 + 4·1 = 24 − 48 + 40 − 16 + 4 = 4 cara. Latihan: bandingkan hasil tersebut terhadap D_4 = 9 dan 3-siklus? Untuk 4 peserta tanpa 2-siklus jumlahnya tepat 6 buah 4-siklus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir nilai derangemen. Ruang subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup batasan anggaran atau histori pertukaran multi-tahun.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membandingkan dengan faktorial meletakkan bekal bagi seluruh rangkaian menaksir nilai derangemen. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan dengan faktorial sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan dengan faktorial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir nilai derangemen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengaplikasikan teorema faktorisasi papan Bab 10 pada kasus yang sangat akrab di masyarakat.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh pembanding</h3></summary>
-
+  <summary><h3>B. Penyaluran Surat dan Amplop Tertukar dengan Syarat Khusus</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir nilai derangemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyelesaikan variasi klasik surat-amplop termasuk kasus sebagian surat sudah pasti benar atau sebagian salah secara bersyarat (Rosen, 2019, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir nilai derangemen</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Peluang semua surat salah amplop (derangemen penuh D_n/n!)</li>
+    <li>Peluang tepat k surat masuk amplop benar (bilangan rencontres D_{n,k}/n!)</li>
+    <li>Peluang bersyarat: jika surat pertama pasti benar, sisa surat mengikuti D_{n-1}/(n−1)!</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai derangemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Apabila k surat tertentu telah dikunci masuk ke amplop benarnya masing-masing, peluang sisa n − k surat semuanya salah adalah D_{n-k}/(n − k)!. Sebaliknya bila hanya diketahui 'minimal k benar' tanpa identitas suratnya, ruang sampel wajib disesuaikan (Rosen, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah penyelesaian soal bersyarat: (1) pisahkan informasi 'surat berlabel tertentu benar' versus 'jumlah tak berlabel k surat benar', (2) hitung ruang sampel kejadian syarat B dan irisan A ∩ B, (3) evaluasi P(A | B) = |A ∩ B| / |B|.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai derangemen yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Lima surat dimasukkan acak ke lima amplop. Jika diketahui surat 1 dan 2 sudah benar, peluang ketiga surat lain semuanya salah = D_3/3! = 2/6 = 1/3. Namun jika hanya diketahui 'sedikitnya 2 surat benar', peluang tepat 2 benar = D_{5,2} / (D_{5,2} + D_{5,3} + D_{5,4} + D_{5,5}) = 20 / (20 + 10 + 0 + 1) = 20/31. Latihan: hitung peluang tepat 0 surat benar apabila diketahui surat 1 masuk ke amplop 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir nilai derangemen. Ruang subbab sebelumnya ("Membandingkan dengan faktorial") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada interpretasi ruang sampel diskrit tanpa teorema Bayes berparameter kontinu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dengan faktorial" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melatih kewaspadaan perbedaan frasa di soal ujian mengenai tepat k vs tertentu vs minimal k.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa</h3></summary>
-
+  <summary><h3>C. Penukaran Kursi Sesi Ujian dan Kelas dengan Blok Meja Tetap</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian menaksir nilai derangemen. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai derangemen.</p>
-
+  <p>Memodelkan aturan pindah kursi peserta agar tidak duduk di kursi sesi pertama maupun kursi dalam kelompok awal yang sama (Brualdi, 2010, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam menaksir nilai derangemen</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kasus dasar: tiap peserta berpindah dari kursi bernomor i ke kursi j ≠ i (model D_n)</li>
+    <li>Kasus blok: n kursi dibagi menjadi b meja masing-masing s kursi dengan larangan pindah ke meja sama</li>
+    <li>Deteksi instan saat aturan tidak mungkin dipenuhi (misal satu meja berisi > n/2 peserta)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir nilai derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika peserta di meja terbesar berjumlah m_max > n/2, maka menurut prinsip sarang merpati mustahil semua peserta berpindah ke meja berbeda sehingga jumlah susunan sah sama dengan 0 (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah verifikasi kelayakan: (1) hitung ukuran setiap meja larangan, (2) periksa kondisi perlu m_max ≤ n/2 sebelum menyusun rumus, (3) jika seluruh meja berukuran sama, gunakan faktorisasi papan blok atau fungsi pembangkit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai derangemen yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Enam peserta duduk di 2 meja berisi masing-masing 3 orang. Pada sesi kedua tak seorang pun boleh kembali ke meja semula: semua 3 orang meja A wajib ke 3 kursi meja B (3! = 6 cara) dan sebaliknya (3! = 6 cara), sehingga total 36 cara. Latihan: hitung banyak cara bila 6 peserta duduk di 3 meja masing-masing 2 orang dan tiap orang dilarang duduk di meja asalnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada ukuran kelas kecil hingga menengah agar masih dapat diverifikasi manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan prinsip sarang merpati Buku 06 dengan pengecekan kelayakan model larangan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Penugasan Peer-Review Naskah dan Pemeriksaan Ujian Silang</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir nilai derangemen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyusun model distribusi koreksi silang di mana tidak seorang pun mengoreksi karyanya sendiri serta tiap karya diperiksa tepat r pengoreksi berbeda (van Lint & Wilson, 2001, Bab 10).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir nilai derangemen</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kasus r = 1 pengoreksi per naskah: tepat D_n skema penugasan</li>
+    <li>Kasus r = 2 pengoreksi per naskah: matriks biner dua-per-baris-dan-kolom tanpa diagonal</li>
+    <li>Pencegahan bias resiprokal (A memeriksa B sekaligus B memeriksa A)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai derangemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada peer-review dengan r = 1 penilai per penulis dan larangan meninjau naskah sendiri, total skema valid adalah D_n. Bila evaluasi timbal-balik (2-siklus) juga dilarang demi independensi buta ganda, jumlahnya menyusut menjadi D_n^{(2)} (tanpa 1-siklus maupun 2-siklus) (van Lint & Wilson, 2001).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah perancangan sistem review: (1) pastikan jumlah peserta n ≥ r + 1, (2) untuk r = 1 bebas timbal-balik hitung D_n, (3) untuk r = 1 bebas timbal-balik sekaligus bebas 2-siklus gunakan koefisien EGF Bab 9 Subbab D (n ≥ 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai derangemen yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk 4 penulis (n = 4) dengan r = 1: jika 2-siklus diizinkan ada D_4 = 9 skema; jika 2-siklus dilarang hanya tersisa 6 skema (enam 4-siklus). Latihan: hitung banyak skema untuk n = 5 penulis jika peninjauan timbal-balik A ↔ B dilarang keras (gunakan partisi siklus tanpa 1 dan 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pembobotan keahlian topik atau konflik kepentingan institusional ganda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun larangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan langsung materi struktur siklus Bab 7 dan EGF Bab 9 pada manajemen editorial nyata.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun larangan</h3></summary>
-
+  <summary><h3>E. Masalah Penempatan Posisi Berbeda pada Jadwal Shift dan Tugas Proyek</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun larangan secara tepat dalam rangkaian menaksir nilai derangemen. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun larangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai derangemen.</p>
-
+  <p>Memodelkan rotasi jadwal piket selama beberapa periode dengan syarat tidak ada pegawai mengulang pos yang sama dengan periode sebelumnya (Brualdi, 2010, Bab 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun larangan dalam menaksir nilai derangemen</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Dua periode berturut-turut: periode ke-2 adalah derangemen terhadap periode ke-1 (D_n cara)</li>
+    <li>Tiga periode tanpa pengulangan pos sama sekali: setara persegi Latin tereduksi 3 × n</li>
+    <li>Hubungan antara jumlah rotasi 3 periode dengan bilangan ménages M_n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun larangan dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (latihan menyusun larangan) diurai lebih dulu, sebab kekeliruan pada menaksir nilai derangemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Apabila jadwal periode 1 ditetapkan id = (1, 2, …, n), maka jadwal periode 2 memiliki D_n pilihan. Jika periode 3 juga dilarang menyamai baik periode 1 maupun periode 2, maka untuk periode 2 tetap tertentu banyaknya pilihan periode 3 tepat bernilai perm(A) terhadap dua permutasi tersebut — dan bernilai M_n bila periode 2 berupa n-siklus tunggal (Brualdi, 2010; Kaplansky, 1943).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun larangan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun larangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah merancang jadwal 3 shift: (1) kunci jadwal shift 1 sebagai urutan baku, (2) pilih shift 2 berbentuk pergeseran siklik (misal 2, 3, …, n, 1) agar papan larangan shift 3 seragam, (3) gunakan M_n untuk menghitung pilihan shift 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai derangemen diambil kasus yang memuat latihan menyusun larangan, lalu latihan menyusun larangan dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun larangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun larangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 4 pegawai dan 3 shift tanpa seorang pun mengulang pos: bila shift 1 = (1,2,3,4) dan shift 2 = (2,3,4,1), maka pilihan shift 3 tepat M_4 = 2 (yakni 3,4,1,2 dan 4,1,2,3). Namun bila shift 2 = (2, 1, 4, 3) (dua 2-siklus), pegawai 1 dan 2 wajib mengisi pos {3, 4} (2! = 2 cara) sedangkan pegawai 3 dan 4 wajib mengisi pos {1, 2} (2! = 2 cara), sehingga terdapat 4 pilihan shift 3. Latihan: bandingkan hasil ini dengan total persegi Latin 3×4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membatasi kajian pada 3 periode; eksistensi dan jumlah persegi Latin n×n penuh berada di luar lingkup buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun larangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan menaksir nilai derangemen dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun larangan, kekeliruan khas pembaca adalah tertukar antara latihan menyusun larangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memperlihatkan mengapa struktur siklus shift ke-2 menentukan jumlah opsi shift ke-3 (2 vs 4).</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa tanda bergantian</h3></summary>
-
+  <summary><h3>F. Uji Acak Topi, Kunci Loker, dan Pemeriksaan Ekspektasi Kecocokan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian menaksir nilai derangemen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanda bergantian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggabungkan rumus peluang D_n/n!, rencontres D_{n,k}/n!, dan ekspektasi E[X] = 1 dalam membedah soal cerita massal (Rosen, 2019, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda bergantian dalam menaksir nilai derangemen</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Peluang tepat nol pemilik mendapat topi aslinya pada n = 10 atau n = 100 tetap ≈ 36,79%</li>
+    <li>Rata-rata jumlah orang mendapat topi benar selalu tepat 1, berapa pun jumlah orang di ruangan</li>
+    <li>Mengapa intuisi awam keliru mengira 100 orang hampir pasti nol yang cocok</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda bergantian dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda bergantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir nilai derangemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada penukaran acak seragam n barang berpemilik, peluang tak seorang pun menerima miliknya P(X = 0) ≈ e^{-1} ≈ 0,3679 dan rata-rata yang tepat menerima miliknya selalu E[X] = 1 (Rosen, 2019; Bóna, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bergantian bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda bergantian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah menjawab soal intuisi massal: (1) periksa syarat seragam penuh di S_n, (2) nyatakan bahwa E[X] = 1 tidak mengecil maupun membesar terhadap n, (3) bedakan antara probabilitas 'minimal satu benar' (≈ 63,21%) dan 'semua benar' (1/n!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai derangemen diambil kasus yang memuat memeriksa tanda bergantian, lalu memeriksa tanda bergantian dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda bergantian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda bergantian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebanyak 50 kunci loker dicampur acak. Peluang tidak satu pun cocok mendekati 0,367879; peluang tepat 1 cocok juga ≈ 0,367879; peluang tepat 2 cocok ≈ e^{-1}/2! ≈ 0,183940; dan peluang semuanya cocok = 1/50! ≈ 3,3 × 10^{-65}. Latihan: hitung peluang tepat 3 pengunjung mengambil payung miliknya sendiri pada pesta berisi 20 orang memakai taksiran e^{-1}/k!.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai derangemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun larangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memakai aproksimasi Poisson untuk k kecil dengan verifikasi syarat n besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun larangan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir nilai derangemen untuk dipakai pada bab berikutnya, "Gabungan derangemen dan inklusi". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan menaksir nilai derangemen dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 16 dengan pemantapan intuisi peluang sebelum masuk ke algoritma komputasi di Bab 17.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan derangemen dan inklusi</h2></summary>
+<summary><h2>Bab 17: Algoritma Pembangkitan dan Pengujian Derangemen Acak Seragam</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca soal; Menyusun kasus; Menghitung; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan derangemen dan inklusi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan aspek komputasional terapan: bagaimana membangkitkan satu derangemen acak yang benar-benar seragam dari D(n) secara efisien tanpa bias. Analisis pembangkitan bilangan acak perangkat keras (PRNG/CSPRNG) tidak dibahas di luar asumsi sumber acak ideal.</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Metode Penolakan (Rejection Sampling) Berbasis Fisher–Yates</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan derangemen dan inklusi. Pada akhir subbab, pembaca sanggup membedakan membaca soal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan derangemen dan inklusi.</p>
-
+  <p>Menganalisis algoritma paling sederhana untuk memperoleh derangemen acak seragam menggunakan pengacakan Fisher–Yates dan uji ulang (Martínez, Panholzer, & Prodinger, 2008).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan derangemen dan inklusi</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Langkah kerja: acak permutasi σ ∈ S_n memakai Fisher–Yates, tolak bila ada σ(i) = i, ulangi</li>
+    <li>Bukti keseragaman sempurna: peluang tiap anggota D(n) terpilih sama yakni 1/D_n</li>
+    <li>Harapan jumlah iterasi: n!/D_n → e ≈ 2,71828 sehingga waktu rata-rata tetap linear O(n)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca soal sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — membaca soal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan derangemen dan inklusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rejection sampling atas pengacakan seragam S_n selalu menghasilkan distribusi tepat seragam pada D(n) dengan rata-rata percobaan E[T] = n!/D_n ≈ e ≈ 2,71828 dan varians geometris terbatas (Martínez, Panholzer, & Prodinger, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca soal diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca soal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pseudokode konseptual: (1) lakukan Fisher–Yates shuffle pada array A[1..n], (2) pindai apakah ada i dengan A[i] == i, (3) bila tidak ada kembalikan A, bila ada ulangi dari langkah 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca soal dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada membaca soal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca soal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca soal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk n = 100, rata-rata dibutuhkan sekitar 2,72 kali pengacakan hingga lolos tanpa titik tetap. Peluang butuh lebih dari 10 kali percobaan hanyalah (1 − 1/e)^{10} ≈ 0,0104 (sekitar 1%). Latihan: hitung peluang rejection sampling selesai tepat pada percobaan ke-3 untuk n besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan derangemen dan inklusi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menyoroti bahwa meskipun rata-rata O(n), waktu kasus terburuk tidak berbatas secara deterministik (unbounded worst-case).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan derangemen dan inklusi. Ke depan, hasilnya diteruskan ke "Menyusun kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca soal sebagai bahan mentahnya.</p>
-
+  <p>Langsung memanfaatkan hasil konvergensi D_n/n! → e^{-1} dari Bab 5.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menyusun kasus</h3></summary>
-
+  <summary><h3>B. Kekeliruan Algoritma Naif 'Tukar Elemen Bila Sama' dan Bias Distribusi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kasus secara tepat dalam rangkaian gabungan derangemen dan inklusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan secara matematis mengapa trik perbaikan lokal (swap dengan elemen berikutnya bila A[i] = i) gagal menghasilkan derangemen seragam (Bóna, 2017, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun kasus dalam gabungan derangemen dan inklusi</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengapa perbaikan pasca-shuffle merusak simetri probabilitas D(n)</li>
+    <li>Uji nyata pada n = 3: hanya ada 2 derangemen sah, tetapi algoritma perbaikan mudah menghasilkan rasio 4:2 bukan 3:3</li>
+    <li>Cara mendeteksi bias memakai tabel frekuensi seluruh permutasi keluaran</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun kasus dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — menyusun kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan derangemen dan inklusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suatu pembangkit disebut seragam (uniform) jika dan hanya jika P(output = σ) = 1/D_n untuk setiap σ ∈ D(n). Algoritma naif penukaran pasca-titik-tetap melanggar syarat ini pada hampir semua n ≥ 3 (Martínez, Panholzer, & Prodinger, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun kasus bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji pembuktian bias pada n = 3: (1) jalankan logika 'acak 1..6 permutasi, jika posisi i cocok tukar dengan (i mod 3)+1', (2) petakan tiap 6 permutasi awal ke keluaran akhirnya, (3) hitung apakah dua derangemen (2,3,1) dan (3,1,2) muncul masing-masing tepat 3 kali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan derangemen dan inklusi diambil kasus yang memuat menyusun kasus, lalu menyusun kasus dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Misal aturan: mulai dari hasil Fisher–Yates, bila A[1]=1 tukar A[1],A[2]; lalu bila A[2]=2 tukar A[2],A[3]; lalu bila A[3]=3 tukar A[3],A[1]. Peta keenam masukan: 123→231, 132→213→(X), 213→231, 231→231, 312→312, 321→312! Lihat hasilnya: empat keluaran jadi 231 dan dua jadi 312 (rasio 2:1 alih-alih 1:1!). Latihan: buktikan pula mengapa algoritma 'acak satu demi satu dengan membuang i' dapat macet di indeks terakhir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan derangemen dan inklusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfungsi sebagai peringatan keamanan/keadilan terutama pada aplikasi undian atau kriptografi sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menyusun kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan derangemen dan inklusi dengan pakem relasi rekurens karakteristik: akar kembar memberi suku n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjukkan pentingnya pembuktian keseragaman matematis di balik setiap algoritma kombinatorial.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun kasus, kekeliruan khas pembaca adalah tertukar antara menyusun kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jangan pernah memakai heuristik 'tukar saja kalau bentrok' untuk undian Secret Santa daring karena peserta tertentu menjadi lebih sering berpasangan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>C. Perbedaan Algoritma Sattolo (Hanya n-Siklus) dan Derangemen Umum</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian gabungan derangemen dan inklusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan keluaran algoritma Sattolo (khusus siklus tunggal panjang n) dari pembangkitan seragam seluruh D(n) (Martínez, Panholzer, & Prodinger, 2008).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam gabungan derangemen dan inklusi</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mekanisme Sattolo: tukar i dengan indeks acak j ∈ {1, …, i−1} (tidak termasuk i sendiri)</li>
+    <li>Ukuran ruang sampel keluaran Sattolo hanyalah (n−1)!, bukan D_n</li>
+    <li>Alasan Sattolo selalu gagal menghasilkan derangemen dengan ≥ 2 siklus disjoin</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan derangemen dan inklusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Algoritma Sattolo memilih secara seragam dari kelas n-siklus berjumlah (n−1)!. Karena (n−1)!/D_n ≈ e/(n−1) → 0, Sattolo melewatkan hampir seluruh derangemen pada n besar (Martínez, Panholzer, & Prodinger, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji pembeda: (1) cek apakah batas atas pemilihan indeks j adalah i−1 (Sattolo) atau i (Fisher–Yates), (2) periksa apakah keluaran selalu satu siklus tunggal, (3) simpulkan apakah proyek membutuhkan siklus tunggal (Sattolo) atau derangemen umum (rejection / MPP).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan derangemen dan inklusi diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada n = 4, Sattolo hanya dapat menghasilkan 3! = 6 derangemen bertipe 4-siklus dan sama sekali tidak pernah mengeluarkan tiga produk dua-siklus (2143, 3412, 4321). Latihan: hitung persentase ruang D(n) yang hilang bila Sattolo dipakai untuk n = 5 dan n = 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan derangemen dan inklusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun kasus") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sattolo justru ideal apabila aplikasi memang mengharuskan tepat satu rantai penuh tanpa sub-lingkaran tertutup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kasus" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan derangemen dan inklusi dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghubungkan langsung struktur tipe siklus Bab 7 dengan pilihan algoritma produksi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Algoritma In-Place Martínez–Panholzer–Prodinger (2008)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan derangemen dan inklusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memahami garis besar algoritma MPP (2008) yang membangkitkan derangemen acak seragam secara in-place dengan kompleksitas ekspektasi linear O(n) (Martínez, Panholzer, & Prodinger, 2008).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan derangemen dan inklusi</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ide utama: memanfaatkan rekurens orde dua D_n = (n−1)(D_{n-1} + D_{n-2}) sebagai aturan probabilitas</li>
+    <li>Peluang menutup 2-siklus pada langkah ukuran u adalah (u−1)D_{u-2} / D_u</li>
+    <li>Peluang mempertahankan elemen ke dalam siklus panjang ≥ 3 adalah 1 − peluang 2-siklus</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan derangemen dan inklusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Berdasarkan teorema Martínez, Panholzer, & Prodinger (2008, ANALCO), dengan menandai elemen yang sudah ditugaskan dan memutuskan probabilitas penutupan 2-siklus lewat rasio (u−1)D_{u-2}/D_u, derangemen acak seragam dihasilkan in-place dalam waktu ekspektasi linear.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Garis besar prosedur: (1) inisialisasi array A = [1..n] dan penghitung elemen belum ditandai u = n, (2) iterasi dari i = n turun, bila elemen belum ditandai pilih pasangan j acak di antara yang tersisa lalu tukar, (3) lempar koin dengan peluang p = (u−1)D_{u-2}/D_u untuk langsung menandai j dan mengurangi u sebesar 2, atau membiarkan j tetap aktif dan mengurangi u sebesar 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan derangemen dan inklusi diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 4 saat memulai dengan u = 4: peluang langsung menutup 2-siklus ialah (3·D_2)/D_4 = (3·1)/9 = 1/3, tepat sesuai fakta bahwa 3 dari 9 derangemen S_4 memiliki 4 di dalam 2-siklus! Latihan: hitung probabilitas penutupan 2-siklus pada langkah pertama untuk u = 5 dan u = 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan derangemen dan inklusi. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa tanda bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memuat bukti lengkap analisis singularitas atau kode bahasa C/Python siap produksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan derangemen dan inklusi dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mewujudkan rekurens orde dua Bab 4 dan blok siklus Bab 8 langsung menjadi algoritma modern.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda bergantian</h3></summary>
-
+  <summary><h3>E. Pengujian Keseragaman dan Verifikasi Sifat Derangemen</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda bergantian secara tepat dalam rangkaian gabungan derangemen dan inklusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda bergantian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merancang uji otomatis sederhana untuk memvalidasi implementasi derangemen pada n kecil maupun sedang (Martínez, Panholzer, & Prodinger, 2008).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda bergantian dalam gabungan derangemen dan inklusi</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Invarian mutlak: panjang sama, merupakan permutasi [n], dan nol indeks dengan A[i] = i</li>
+    <li>Uji distribusi frekuensi chi-square untuk n = 4 (D_4 = 9 kelas sama besar)</li>
+    <li>Pengecekan rasio empiris keberadaan 2-siklus terhadap ekspektasi teoritis 1/2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda bergantian sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Unsur istilah yang menyusunnya (memeriksa tanda bergantian) diurai lebih dulu, sebab kekeliruan pada gabungan derangemen dan inklusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada derangemen acak seragam D(n), rata-rata jumlah 2-siklus mendekati 1/2 untuk n besar (karena peluang i dan j saling bertukar adalah D_{n-2}/D_n ≈ 1/(n(n−1)), dikali C(n,2) pasangan menjadi ≈ 1/2) (Bóna, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda bergantian diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda bergantian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Daftar periksa pengujian: (1) uji 10.000 sampel untuk invarian titik tetap = 0, (2) pada n = 4 hitung frekuensi tiap 9 derangemen lalu bandingkan dengan ekspektasi 10.000/9 ≈ 1.111, (3) pada n besar periksa rata-rata jumlah siklus mendekati H_n − 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda bergantian dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada memeriksa tanda bergantian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda bergantian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda bergantian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika dari 9.000 kali eksekusi pada n = 4 muncul tiga permutasi berjenis (1 2)(3 4) sebanyak 1.500 kali masing-masing (total 4.500 alih-alih 3.000), algoritma terbukti bias. Latihan: susun ekspektasi jumlah kemunculan enam 4-siklus dan tiga pasang 2-siklus dalam 1.800 sampel acak seragam D(4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan derangemen dan inklusi. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pengujian statistik NIST atau uji keacakan kriptografis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda bergantian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan derangemen dan inklusi untuk dipakai pada bab berikutnya, "Kajian kasus tukar kado". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda bergantian sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 17 dengan verifikasi numerik menyeluruh sebelum menelaah jebakan konseptual di Bab 18.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus tukar kado</h2></summary>
+<summary><h2>Bab 18: Jebakan Konseptual dan Analisis Kesalahan Umum pada Penghitungan Terlarang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Derangemen dan Aplikasi Inklusi-Eksklusi" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca aturan; Menyusun model; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus tukar kado sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah secara sistematis lima miskonsepsi paling sering muncul pada pembelajaran derangemen dan prinsip inklusi-eksklusi — masing-masing disertai contoh tandingan konkret serta prosedur koreksi agar kesalahan dapat dikenali sejak dini.</p>
 
   <details>
-  <summary><h3>A. Membaca aturan</h3></summary>
-
+  <summary><h3>A. Jebakan Menyamakan Derangemen dengan Faktorial atau (n − 1)!</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca aturan secara tepat dalam rangkaian kajian kasus tukar kado. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca aturan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menganalisis dan mematahkan anggapan salah bahwa menghapus 1 opsi di tiap posisi menghasilkan (n−1)^n atau (n−1)! (Brualdi, 2010, Bab 6).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca aturan dalam kajian kasus tukar kado</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Alasan (n−1)^n gagal: mengabaikan syarat injektif (tidak boleh dua objek memilih tempat sama)</li>
+    <li>Alasan (n−1)! gagal: hanya benar kebetulan untuk n = 1, 2, 3 lalu melenceng jauh mulai n = 4</li>
+    <li>Tabel perbandingan (n−1)!, D_n, dan (n−1)^n dari n = 1 sampai n = 6</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca aturan dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — membaca aturan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus tukar kado, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ketidaksamaan ketat berlaku mulai n ≥ 4: (n−1)! &lt; D_n &lt; (n−1)^n &lt; n!. Pada n = 4 nilainya adalah 6 &lt; 9 &lt; 24 &lt; 81 (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca aturan bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca aturan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur koreksi saat melihat jawaban (n−1)!: (1) uji pada n = 4 apakah hasilnya 6 atau 9, (2) tanyakan apakah pilihan elemen ke-2 berubah tergantung apakah elemen ke-1 memilih 2 atau memilih selain 2, (3) alihkan ke model rekurens atau PIE.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus tukar kado diambil kasus yang memuat membaca aturan, lalu membaca aturan dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca aturan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca aturan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk n = 5: (5−1)! = 24 padahal D_5 = 44 (selisih 20 kasus!), sedangkan (5−1)^5 = 1024 jauh melampaui bahkan 5! = 120. Latihan: identifikasi alasan mengapa n = 3 memberi ilusi (3−1)! = D_3 = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus tukar kado. Ruang subbab berikutnya ("Menyusun model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya membandingkan rumus tebakan klasik terhadap derangemen murni.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca aturan meletakkan bekal bagi seluruh rangkaian kajian kasus tukar kado. Ke depan, hasilnya diteruskan ke "Menyusun model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus tukar kado dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat kewaspadaan pemula dari Bab 1 dan Bab 2 menggunakan contoh tandingan tegas.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menyusun model</h3></summary>
-
+  <summary><h3>B. Kesalahan Tanda Bergantian dan Penghentian Dini pada Sigma PIE</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun model secara tepat dalam rangkaian kajian kasus tukar kado. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mendeteksi kekeliruan tanda minus/plus pada suku inklusi-eksklusi serta bahaya menghentikan penjumlahan sebelum k = n (Rosen, 2019, Bab 8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun model dalam kajian kasus tukar kado</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ketiadaan tanda (−1)^k atau tertukarnya urutan mulai k = 0 vs k = 1</li>
+    <li>Kasus 'keluar batas bawah negatif' atau 'melebihi n!' sebagai indikator alarm cepat</li>
+    <li>Prosedur audit tanda untuk suku terakhir k = n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun model dipahami mengikuti pakem cabang Matematika Diskrit — stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Pembaca dikenalkan pada kosakata pokoknya — menyusun model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus tukar kado, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bentuk komplemen PIE selalu dimulai dengan tanda positif (+|U|), lalu negatif (−S_1), positif (+S_2), hingga (−1)^n S_n. Nilai akhir selalu wajib memenuhi 0 ≤ hasil ≤ |U| (Rosen, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun model bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Checklist audit tanda: (1) pastikan k = 0 bertanda +, (2) pastikan seluruh k ganjil bertanda − dan k genap bertanda +, (3) lakukan cek batas 0 ≤ hasil ≤ |U| sebelum menyerahkan jawaban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus tukar kado diambil kasus yang memuat menyusun model, lalu menyusun model dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Seorang siswa menghitung D_4 = 24 − 24 + 12 − 4 = 8 karena berhenti di k = 3 dan lupa suku terakhir +(−1)^4·1 = +1. Alarm paritas dari Bab 7 langsung mendeteksinya: karena n = 4 genap, D_4 wajib ganjil, sehingga 8 pasti keliru! Latihan: perbaiki kesalahan tanda pada klaim salah Sur(4, 3) = 81 − 48 + 3 = 36.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus tukar kado. Ruang subbab sebelumnya ("Membaca aturan") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada deteksi kesalahan tanda manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca aturan" sebagai bekal masuk; tanpa bekal itu, menyusun model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus tukar kado dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun model, kekeliruan khas pembaca adalah tertukar antara menyusun model dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghubungkan sifat paritas Bab 7 sebagai pengaman otomatis kesalahan aljabar Bab 3.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>C. Tertukar antara 'Tepat k Tetap', 'Minimal k Tetap', dan 'k Tertentu Tetap'</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus tukar kado. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memilah tiga frasa soal yang sering tertukar karena sama-sama memakai bilangan k (Riordan, 1958, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam kajian kasus tukar kado</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>'k objek tertentu tetap': objek sudah ditunjuk sehingga hasilnya (n − k)!</li>
+    <li>'Tepat k objek tetap': objek dipilih dulu lalu sisanya derangemen sehingga C(n, k) D_{n-k}</li>
+    <li>'Minimal k objek tetap': jumlah ∑_{j=k}^n C(n, j) D_{n-j}, BUKAN C(n, k)(n−k)!</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada kajian kasus tukar kado umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ketidaksetaraan berlaku untuk 1 ≤ k ≤ n−2: (n−k)! &lt; C(n, k) D_{n-k} &lt; ∑_{j=k}^n C(n, j) D_{n-j} &lt; C(n, k)(n−k)! (Riordan, 1958). Ketidaksetaraan terakhir menunjukkan besarnya hitung ganda bila C(n,k)(n−k)! dipakai sebagai 'minimal k'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pembacaan soal: (1) garis bawahi kata kunci 'tertentu', 'tepat', atau 'paling sedikit', (2) cocokkan dengan rumus dari ketiga kelas berbeda di atas, (3) verifikasi bahwa nilai 'minimal k' tidak melampaui n!.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada n = 4, k = 1: (a) 'objek 1 tetap' = 3! = 6; (b) 'tepat 1 tetap' = C(4,1)D_3 = 8; (c) 'minimal 1 tetap' = 4! − D_4 = 24 − 9 = 15; (d) tebakan keliru C(4,1)·3! = 24 (hitung ganda parah!). Latihan: hitung keempat nilai yang sama bagi n = 5, k = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus tukar kado dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun model") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berfokus pada tiga frasa klasik di atas untuk titik tetap tunggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun model" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus tukar kado. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menguji pemahaman langsung dari Bab 6 dan Bab 16 Subbab B.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Salah Mengaplikasikan Rumus Pembulatan pada n = 0 atau n Terlalu Besar</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus tukar kado. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan batas domain n ≥ 1 dan bahaya presisi floating-point ketika menghitung ⌊n!/e + 1/2⌋ di komputer/kalkulator (Graham, Knuth, & Patashnik, 1994).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus tukar kado</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kegagalan rumus di n = 0 karena ⌊1/e + 1/2⌋ = 0 ≠ 1</li>
+    <li>Keterbatasan presisi IEEE-754 double (53 bit) saat n ≥ 19 di mana n! melampaui 10^{16}</li>
+    <li>Solusi aman untuk n besar: gunakan aritmetika integer murni via rekurens orde satu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus tukar kado. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rumus D_n = ⌊n!/e + 1/2⌋ valid secara eksak di ℝ untuk setiap n ≥ 1, tetapi hanya valid secara komputasional pada floating-point 64-bit selama n! dapat direpresentasikan eksak hingga sekitar n ≤ 18 (Graham, Knuth, & Patashnik, 1994).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan aman evaluasi: (1) tangani n = 0 secara terpisah sebagai konstanta 1, (2) untuk perhitungan manual n ≤ 10 gunakan ⌊n!/e + 1/2⌋ dengan minimal 8 digit e, (3) untuk kode program n ≥ 15 wajib gunakan rekurens bilangan bulat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus tukar kado yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada n = 0, kalkulator menghasilkan 0,867879 sehingga floor bernilai 0 padahal D_0 = 1. Pada n = 15, nilai eksak 15! = 1.307.674.368.000 membutuhkan minimal 13 digit signifikan agar digit satuannya tak bergeser oleh pembulatan e. Latihan: cek berapa digit desimal e yang dibutuhkan agar ⌊8!/e + 1/2⌋ tepat sama dengan 14833.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus tukar kado. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas pustaka big-float eksternal seperti MPFR.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga agar rumus elegan Bab 5 tidak salah dipakai pada kode komputer atau kasus batas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Kekeliruan Faktorisasi Papan Benteng yang Masih Berbagi Garis</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus tukar kado. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi kesalahan umum saat membagi papan terlarang menjadi subpapan disjoin padahal masih ada satu baris atau kolom yang dipakai bersama (Brualdi, 2010, Bab 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus tukar kado</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Syarat mutlak faktorisasi R_{B_1∪B_2}(x) = R_{B_1}(x) R_{B_2}(x) adalah baris dan kolom saling lepas total</li>
+    <li>Contoh tandingan papan huruf L berisi 3 kotak {(1,1),(1,2),(2,1)}</li>
+    <li>Cara memperbaiki dengan ekspansi kotak persimpangan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus tukar kado. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika dua kotak terlarang berbagi indeks baris yang sama atau indeks kolom yang sama, maka keduanya tidak boleh dipisahkan ke blok berbeda karena penempatan benteng di satu kotak langsung membatalkan kotak lain (Brualdi, 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji bebas tumpang tindih sebelum mengalikan polinomial: (1) tuliskan himpunan indeks baris R(B_1), R(B_2) dan kolom C(B_1), C(B_2), (2) periksa R(B_1) ∩ R(B_2) = ∅ DAN C(B_1) ∩ C(B_2) = ∅, (3) bila salah satu tidak kosong gunakan ekspansi c = kotak simpul.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada papan L = {(1,1),(1,2),(2,1)}, jika dipisah keliru jadi {(1,1),(1,2)} dan {(2,1)} akan memberi (1+2x)(1+x) = 1+3x+2x^2, padahal r_2 sebenarnya hanyalah 1 yakni pasangan {(1,2),(2,1)} → R_L(x) = 1 + 3x + x^2! Latihan: identifikasi pemisahan salah pada papan jalur P_4 dan hitung nilai R_{P_4}(x) yang benar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus tukar kado dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup bab kesalahan dengan audit papan benteng sebagai pelengkap Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Identitas dan Penghitungan Lanjut. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Mencegah kegagalan berantai pada soal studi kasus terpadu di Bab 19.</p>
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Studi Kasus Terpadu dan Soal Latihan Sintesis Lintas Teknik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan rangkaian studi kasus terpadu yang mengharuskan pembaca memilih dan memadukan derangemen, incontri/rencontres, polinomial benteng, rekurens, serta prinsip inklusi-eksklusi secara fleksibel tanpa petunjuk metode langsung.</p>
+
+  <details>
+  <summary><h3>A. Studi Kasus 1: Penjadwalan Penguji Sidang Lintas Departemen</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan model penugasan 6 penguji lintas dua departemen yang menggabungkan derangemen parsial dan larangan blok (Brualdi, 2010, Bab 7).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga penguji dari Dept A dan tiga dari Dept B masing-masing menguji satu mahasiswa</li>
+    <li>Larangan ganda: tak ada penguji menilai bimbingan sendiri dan tak ada mahasiswa dinilai departemen asalnya</li>
+    <li>Reduksi menjadi dua subpapan 3×3 bebas larangan diagonal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika dua syarat larangan berinteraksi (bukan satu blok saja), pisahkan terlebih dahulu syarat global (lintas departemen) sehingga tiap departemen memetakan penuh ke departemen lawan, lalu periksa apakah masih tersisa larangan internal (Brualdi, 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah penyelesaian: (1) pastikan apakah 'bimbingan sendiri' otomatis sudah dicegah oleh syarat lintas departemen, (2) bila ya maka setiap himpunan bebas penuh sebesar 3! × 3! = 36 cara, (3) tambahkan bila ada konflik tambahan tertentu (misal penguji 1 tak boleh menilai mahasiswa 4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika ditambah syarat satu konflik (penguji 1 ≠ mahasiswa 4), maka subpapan Dept A → mahasiswa Dept B menjadi 3! − 2! = 4 cara, sehingga total 4 × 6 = 24 cara. Latihan: hitung total penjadwalan bila terdapat dua konflik tak sebaris-sekolom di antara penguji A dan mahasiswa B.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi ukuran kasus pada 6×6 agar seluruh pengecekan tetap transparan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji kepekaan pembaca membedakan syarat larangan yang saling tumpang tindih versus saling bebas.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Studi Kasus 2: Audit Soal Olimpiade Gabungan Derangemen dan Inklusi-Eksklusi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan masalah kompetisi yang menggabungkan bilangan rencontres, keterbagian, serta larangan posisi bertingkat (Stanley, 2011, Bab 2).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh tipe soal: permutasi pada S_6 dengan tepat 1 titik tetap dan elemen 1 tidak boleh di posisi 2</li>
+    <li>Pemisahan kasus berdasarkan apakah titik tetapnya adalah elemen 1 atau elemen lain</li>
+    <li>Penggunaan bilangan rencontres D_{5,0} dan papan benteng kecil 5×5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Masalah derangemen dengan larangan ekstra pada satu pasangan (i, j) umumnya diselesaikan dengan mengurangkan kasus terlarang ekstra menggunakan pemetaan/rekurens, atau membagi kasus terhadap letak elemen khusus (Stanley, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur kerja solusi: (1) pecah kasus atas identitas satu-satunya titik tetap k: kasus k = 1 (sisa 5 elemen bebas dari 1→2 secara otomatis!) dan kasus k ∈ {2,3,4,5,6}, (2) pada kasus k = 1 hitung D_5 = 44, (3) pada kasus k = 2 sisa {1,3,4,5,6} tak lagi terhalang posisi 2 sehingga hitung D_5 = 44, (4) pada k ∈ {3,4,5,6} gunakan sifat simetri bahwa 1 tidak boleh di posisi 1 maupun posisi 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila kita hitung total derangemen S_6 dengan σ(1) ≠ 2 menggunakan simetri: dari D_6 = 265 derangemen, posisi citra 1 terbagi rata pada {2,3,4,5,6}, sehingga tepat 265/5 = 53 memiliki σ(1) = 2 dan 212 memiliki σ(1) ≠ 2! Latihan: selesaikan secara lengkap jumlah permutasi di S_6 dengan tepat 1 titik tetap dan σ(1) ≠ 2 memakai pembagian kasus di atas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada metodologi pemecahan masalah; tidak melampirkan bank soal olimpiade eksternal panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kombinasi cerdas simetri, rencontres Bab 6, dan larangan ekstra.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Studi Kasus 3: Kombinasi Surjeksi dan Derangemen pada Distribusi Kunci</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memecahkan masalah penugasan dua lapis yang menyatukan surjeksi (Bab 12) dan derangemen (Bab 3) dalam satu skenario (Rosen, 2019, Bab 8).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skenario: 6 berkas berlabel dikirim ke 4 petugas berbeda sehingga setiap petugas menerima minimal 1 berkas</li>
+    <li>Ditambah aturan: empat berkas pertama masing-masing memiliki pemilik awal dan tak boleh diterima pemilik awalnya</li>
+    <li>Strategi inklusi-eksklusi gabungan dua keluarga sifat (A_i kosong, B_j salah pemilik)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila terdapat dua jenis sifat buruk A = {A_1, …, A_n} (wadah kosong) dan B = {B_1, …, B_m} (objek salah tempat), prinsip inklusi-eksklusi berlaku langsung atas seluruh keluarga gabungan A ∪ B berukuran n + m (Rosen, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah merumuskan irisan campuran: (1) pilih k wadah kosong dari n, (2) pilih r objek yang dipaksa masuk ke wadah pemiliknya (pastikan pemiliknya tidak termasuk k wadah kosong!), (3) susun sisa objek bebas ke n − k wadah yang tersisa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk kasus lebih ringkas 3 berkas ke 3 petugas (masing-masing 1 berkas, pemilik tak menerima miliknya): surjeksi 3→3 sekaligus derangemen menyusut menjadi D_3 = 2. Untuk 4 berkas ke 3 petugas (pemilik 1,2,3 dilarang mendapat berkas 1,2,3, berkas 4 bebas): gunakan irisan campuran atas A_1,A_2,A_3 dan B_1,B_2,B_3. Latihan: uraikan seluruh suku |A_i|, |B_j|, |A_i ∩ B_j| (untuk i ≠ j) pada kasus 4 berkas ke 3 petugas hingga memperoleh hasil bulat positif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga ukuran contoh kecil agar irisan campuran dapat diperiksa satu per satu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan secara penuh konsep Bab 3 dan Bab 12 dalam satu masalah terpadu.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Studi Kasus 4: Perbandingan Eksak vs Asimtotik pada Simulasi Risiko Kolisi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung risiko sedikitnya satu kecocokan acak (event komplemen derangemen) dan membandingkannya dengan risiko dua larangan ménages dalam evaluasi desain sistem (Kaplansky & Riordan, 1946).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skenario: acak ulang PIN/ID sementara untuk 8, 12, dan 20 pengguna</li>
+    <li>Perhitungan peluang eksak tidak ada kolisi identitas untuk n = 8 (D_8/8!)</li>
+    <li>Batas perbandingan dengan dua permutasi larangan sekaligus (≈ e^{-2} ≈ 13,5%)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada sistem yang merotasi n pengenal unik tanpa izin kembali ke ID sesi sebelumnya, peluang pengacakan acak lolos sekaligus sebesar D_n/n! ≈ 0,3679 (dan rata-rata 2,72 kali percobaan bila diulang). Bila dilarang kembali ke 2 sesi sebelumnya, peluang lolos turun menjadi mendekati e^{-2} ≈ 0,1353 (rata-rata ≈ 7,39 kali percobaan) (Kaplansky & Riordan, 1946; Martínez, Panholzer, & Prodinger, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah analisis risiko: (1) hitung jumlah percobaan acak rata-rata = 1/p, (2) bandingkan dengan batas toleransi waktu sistem, (3) putuskan kapan rejection sampling cukup atau kapan pembangkit terstruktur MPP (Bab 17) diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 8, D_8/8! = 14833/40320 ≈ 0,367882 (sudah sama dengan e^{-1} hingga 5 digit desimal!). Untuk 3 sesi larangan berturut-turut, heuristik e^{-3} ≈ 0,0498 berarti sekitar 20 kali percobaan acak rata-rata. Latihan: hitung peluang lolos acak dalam maksimal 5 kali percobaan apabila dipakai 2 syarat larangan (ménages).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pemodelan pada pengacakan uniform ideal tanpa bias perangkat keras.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan secara strategis teori asimtotik Bab 5, Bab 11, dan algoritma Bab 17.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Sintesis Berjenjang: Dari Pengecekan Dasar hingga Bukti Analitis</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyajikan paket soal evaluasi mandiri lintas bab dengan tingkat kesulitan menanjak dari komputasi langsung hingga pembuktian umum (Bóna, 2017; Stanley, 2011).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tier 1 (Komputasi): menghitung D_6, D_{7,2}, dan M_5 secara tepat</li>
+    <li>Tier 2 (Pemodelan): merancang polinomial benteng papan 4×4 asimetris</li>
+    <li>Tier 3 (Pembuktian): membuktikan identitas baru melibatkan subfaktorial dan totien Euler</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguasaan penuh atas materi buku ini diukur melalui kemampuan memilih metode terpendek di antara: enumerasi/simetri, PIE langsung, rekurens, EGF, polinomial benteng, dan permanen matriks (Stanley, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panduan mengerjakan latihan sintesis: (1) tentukan terlebih dahulu apakah jawaban dapat dicek dengan uji batas 0 ≤ hasil ≤ n!, (2) pilih satu metode utama dan satu metode verifikasi independen, (3) tuliskan secara eksplisit asumsi label dan batas ruang sampel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Soal Sintesis 1: buktikan bahwa untuk n ≥ 2 berlaku D_n + D_{n-1} = Q_n (tanpa suksesi naik) tanpa menggunakan EGF. Soal Sintesis 2: hitung banyak permutasi pada S_5 dengan tepat 1 titik tetap dan tidak memuat 2-siklus. Soal Sintesis 3: evaluasi jumlah ∑_{d|30} μ(d) · (30/d) dan verifikasi hasilnya sama dengan φ(30) = 8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyertakan kunci jawaban panjang di dalam Blueprint agar struktur tetap berupa cetak biru buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat ukur akhir ketercapaian tujuan belajar dari Bab 1 sampai Bab 18.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Peta Jalan Lanjutan Menuju Materi Berikutnya dalam Rumpun Matematika Diskrit</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merangkum kompetensi yang sudah tuntas di Buku 10 serta memetakan batas transisi menuju Buku 11 (Bijeksi) dan rumpun berikutnya (Rekursi dan Fungsi Pembangkit) (van Lint & Wilson, 2001).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ringkasan tiga pilar yang telah dikuasai: derangemen & rencontres, polinomial benteng & ménages, serta aplikasi PIE lintas topik</li>
+    <li>Daftar pustaka utama yang terverifikasi sebagai rujukan penulisan naskah final</li>
+    <li>Arah pengembangan ke Buku 11 (pembuktian bijektif umum) dan Buku 16 (fungsi pembangkit formal)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku 10 melengkapi poros utama inklusi-eksklusi setelah Buku 09 (prinsip dasar) dan sebelum Buku 11 (bijeksi dan bukti kombinatorial umum). Pembahasan fungsi pembangkit lanjutan serta poset/inversi Möbius abstrak dirujuk secara penuh ke buku yang relevan (van Lint & Wilson, 2001; Stanley, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah penutup sebelum produksi naskah: (1) pastikan semua notasi (D_n, D_{n,k}, M_n, R_B(x), S(m,n), φ(n), μ(d), perm(A)) konsisten di seluruh bab, (2) verifikasi ulang setiap tabel angka kecil terhadap OEIS A000166, (3) selaraskan batas cakupan agar tidak mengulang pembuktian dari Buku 07–09.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Daftar rujukan inti untuk penulisan naskah akhir mencakup Montmort (1708, 1713), Euler (1753), Touchard (1934), Kaplansky (1943), Riordan (1958), Graham–Knuth–Patashnik (1994), van Lint & Wilson (2001), Benjamin & Quinn (2003), Martínez–Panholzer–Prodinger (2008), Brualdi (2010), Stanley (2011), Bóna (2017), Rosen (2019), serta OEIS A000166. Latihan: petakan masing-masing dari 19 bab ke minimal dua referensi utama di atas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjadi penutup navigasional cetak biru tanpa menambah teorema atau contoh hitungan baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian 19 bab Blueprint Buku 10 sekaligus menyiapkan kesinambungan seri Matematika Diskrit.</p>
+  </details>
+
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ol>
+<li>Benjamin, A. T., &amp; Quinn, J. J. (2003). <em>Proofs That Really Count: The Art of Combinatorial Proof</em>. Mathematical Association of America.</li>
+<li>Bóna, M. (2017). <em>A Walk Through Combinatorics: An Introduction to Enumeration and Graph Theory</em> (4th ed.). World Scientific. ISBN 978-9-81314-884-0.</li>
+<li>Brualdi, R. A. (2010). <em>Introductory Combinatorics</em> (5th ed.). Pearson Education. ISBN 978-0-13-602040-0.</li>
+<li>Euler, L. (1753; dipresentasikan 1751). Calcul de la probabilité dans le jeu de rencontre. <em>Mémoires de l'Académie des sciences de Berlin</em>, 7, 255–270.</li>
+<li>Graham, R. L., Knuth, D. E., &amp; Patashnik, O. (1994). <em>Concrete Mathematics: A Foundation for Computer Science</em> (2nd ed.). Addison-Wesley. ISBN 978-0-201-55802-9.</li>
+<li>Kaplansky, I. (1943). Solution of the "problème des ménages". <em>Bulletin of the American Mathematical Society</em>, 49, 784–785.</li>
+<li>Kaplansky, I., &amp; Riordan, J. (1946). The problème des ménages. <em>Scripta Mathematica</em>, 12, 113–124.</li>
+<li>Martínez, C., Panholzer, A., &amp; Prodinger, H. (2008). Generating Random Derangements. <em>Proceedings of the Fifth Workshop on Analytic Algorithmics and Combinatorics (ANALCO)</em>, hlm. 234–240. DOI: 10.1137/1.9781611972986.7.</li>
+<li>Montmort, P. R. de (1708; ed. ke-2 1713). <em>Essay d'analyse sur les jeux de hazard</em>. Paris: Jacque Quillau.</li>
+<li>OEIS Foundation Inc. (2026). <em>Sequence A000166: Subfactorial or rencontres numbers, or derangements</em>. URL: https://oeis.org/A000166.</li>
+<li>Riordan, J. (1958). <em>An Introduction to Combinatorial Analysis</em>. John Wiley &amp; Sons.</li>
+<li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed.). McGraw-Hill Education. ISBN 978-1-260-09199-1.</li>
+<li>Stanley, R. P. (2011). <em>Enumerative Combinatorics, Volume 1</em> (2nd ed.). Cambridge University Press.</li>
+<li>van Lint, J. H., &amp; Wilson, R. M. (2001). <em>A Course in Combinatorics</em> (2nd ed.). Cambridge University Press. ISBN 978-0-521-80340-3.</li>
+</ol>
