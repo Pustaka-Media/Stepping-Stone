@@ -1101,21 +1101,21 @@
   <p>Menganggap tanda negasi di depan konsekuen otomatis membuat argumen menjadi Modus Tollens.</p>
   </details>
   <details>
-  <summary><h3>E. Latihan pembedaan cepat: MP, MT, atau Mengafirmasi Konsekuen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab penutup bab melatih kecepatan dan akurasi dalam membedakan tiga pola implikasi yang paling sering tertukar.</p>
+  <summary><h3>E. Latihan audit AC: urutan premis terbalik dan syarat cukup vs perlu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab penutup bab memfokuskan latihan pada dua penyamaran khas Affirming the Consequent: fakta konsekuen yang diletakkan di depan aturan serta salah baca syarat cukup menjadi syarat perlu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengklasifikasikan enam argumen campuran dalam hitungan detik beserta alasan semantisnya.</p>
+  <p>Pembaca mampu membongkar klaim AC yang urutan premisnya dibalik dan menjelaskan letak kekeliruannya lewat uji syarat cukup versus syarat perlu.</p>
   <h4>Poin bahasan</h4>
-  <p>Tabel perbandingan 3 pola (MP, MT, AC); protokol 2 pertanyaan cepat (apakah premis kedua menegaskan/menyangkal anteseden/konsekuen?).</p>
+  <p>Normalisasi urutan premis (fakta dulu lalu implikasi); identifikasi syarat cukup (anteseden) dibanding syarat perlu (konsekuen); uji penyebab alternatif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>MP: p → q, p ⊢ q (valid). MT: p → q, ¬q ⊢ ¬p (valid). AC: p → q, q ⊬ p (tidak valid).</p>
+  <p>Urutan terbalik q, p → q ⊬ p identik secara logis dengan p → q, q ⊬ p (AC). Pada p → q, p cukup untuk q tetapi q bukan syarat cukup bagi p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan apakah premis kedua bicara tentang anteseden (A) atau konsekuen (K). 2. Tentukan apakah premis kedua mengafirmasi (+) atau menegasikan (−). 3. Pasangkan: A+ = MP (valid), K− = MT (valid), K+ = AC (salah).</p>
+  <p>1. Letakkan implikasi p → q di baris pertama dan fakta q di baris kedua. 2. Identifikasi apakah p hanya satu dari beberapa penyebab yang mungkin menghasilkan q. 3. Tolak kesimpulan p dengan menyusun satu contoh penyebab alternatif r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Jika hujan, jalan basah. Jalan basah → hujan' (K+ = AC, salah). 'Tidak basah → tidak hujan' (K− = MT, benar). Latihan: Klasifikasikan delapan argumen pendek campuran dengan indikator A+/A−/K+/K−.</p>
+  <p>Contoh: 'Nilai proyek naik. Memang, jika manajer mengganti vendor, nilai proyek naik. Jadi manajer pasti mengganti vendor.' Normalisasi: 1. V → N; 2. N; ∴ V (AC, salah — kenaikan bisa dipicu inflasi bahan atau perluasan cakupan). Latihan: Normalisasi dan sanggah empat argumen AC berurutan terbalik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kategori A− (Menegasi Anteseden) dibahas secara khusus pada Bab 11.</p>
+  <p>Matriks penuh 4 pola implikasi (termasuk Denying the Antecedent) dirangkum utuh pada Bab 11E.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 10 dan melengkapi matriks 4 kombinasi implikasi bersama Bab 11 (Hurley &amp; Watson, 2018; Epp, 2020).</p>
   <h4>Kesalahan umum</h4>
@@ -1600,7 +1600,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Temukan kesimpulan utama paragraf terlebih dahulu. 2. Cari kalimat yang memberi alasan bagi kesimpulan tersebut. 3. Buang retorika emosional dan tulis ulang premis dalam kalimat baku yang konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari paragraf opini 5 kalimat tentang kenaikan tarif parkir, ekstrak 3 premis inti dan 1 kesimpulan yang siap disimbolkan menjadi P → Q, ¬Q ∨ R, dst. Latihan: Standarisasi dua paragraf opini pendek berbahasa Indonesia.</p>
+  <p>Contoh: Paragraf: 'Jika tarif parkir naik (T), jumlah mobil turun (M). Saat ini tarif parkir naik. Jika jumlah mobil turun, ruang trotoar lebih lega (L). Jadi ruang trotoar lebih lega.' Standarisasi: 1. T → M; 2. T; 3. M → L; ∴ L. Bukti verifikasi: 4. M (MP 1, 2); 5. L (MP 3, 4). Latihan: Standarisasi dua paragraf opini pendek berbahasa Indonesia lengkap dengan kamus variabel.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas penerjemahan ke rumus kuantor predikat (Buku 11).</p>
   <h4>Keterkaitan</h4>
@@ -1841,7 +1841,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Terjemahkan semua pernyataan aturan menjadi implikasi/disjungsi. 2. Masukkan fakta pengamatan lapangan sebagai premis literal. 3. Jalankan rantai deduksi MT/DS/MP/Conj hingga tersangka atau penyebab pasti tersisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Teka-teki 'Siapa mematikan alarm?' dengan 5 petunjuk (A → B, ¬C → ¬B, C → D ∨ E, ¬D, A) berhasil diselesaikan dalam 5 baris bukti formal menuju E. Latihan: Selesaikan dua soal cerita detektif 6 premis lengkap dengan bukti dua kolom.</p>
+  <p>Contoh: Teka-teki 'Siapa mematikan alarm?' dengan 5 petunjuk (A = akses pintu dibuka, B = catatan log muncul, C = kamera lorong aktif, D = sakelar utama putus, E = kabel panel dicabut): 1. A → B; 2. B → C; 3. C → (D ∨ E); 4. ¬D; 5. A; Target: E. Bukti: 6. B (MP 1, 5); 7. C (MP 2, 6); 8. D ∨ E (MP 3, 7); 9. E (DS 8, 4). Latihan: Selesaikan dua soal cerita detektif 6 premis tanpa memakai aturan DN lengkap dengan bukti dua kolom.</p>
   <h4>Batas Cakupan</h4>
   <p>Teka-teki Knights and Knaves yang menuntut bikondisional penuh atau bukti kasus panjang hanya disinggung sebagai pengayaan.</p>
   <h4>Keterkaitan</h4>
@@ -1862,7 +1862,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ubah seluruh syarat ketergantungan menjadi implikasi/disjungsi. 2. Daftar ketersediaan sumber daya sebagai fakta. 3. Uji konsekuensi logis untuk melihat tugas mana yang pasti jalan atau pasti tertunda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengiriman paket ekspres 6 aturan melibatkan ketersediaan kurir, verifikasi pembayaran, dan cuaca hujan; bukti formal menunjukkan kapan paket tertunda atau wajib dialihkan. Latihan: Selesaikan dua kasus penjadwalan logistik 5–7 premis.</p>
+  <p>Contoh: Pengiriman paket ekspres (K = kurir tersedia, V = pembayaran terverifikasi, B = paket berangkat hari ini, H = hujan deras, T = pengiriman ditunda, A = rute dialihkan): 1. (K ∧ V) → B; 2. H → T; 3. K ∧ V; 4. B → (T → A); 5. H; Target: A. Bukti: 6. B (MP 1, 3); 7. T (MP 2, 5); 8. T → A (MP 4, 6); 9. A (MP 8, 7). Latihan: Selesaikan dua kasus penjadwalan logistik 5–7 premis dengan bukti dua kolom ketat.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma penjadwalan CPM/PERT numerik atau optimasi waktu.</p>
   <h4>Keterkaitan</h4>
@@ -1883,7 +1883,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Simbolkan seluruh kesaksian/aturan sebagai premis. 2. Jalankan deduksi terarah untuk melihat apakah muncul X di satu jalur dan ¬X di jalur lain. 3. Nyatakan kontradiksi yang ditemukan beserta dua baris sumbernya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tiga aturan proyek yang jika dijalankan bersama menghasilkan baik 'Lembur diizinkan' maupun 'Lembur dilarang' pada kondisi tenggat mendesak. Latihan: Temukan dan buktikan kontradiksi tersembunyi pada satu cerita 5 kesaksian.</p>
+  <p>Contoh: Tiga aturan proyek (M = tenggat mendesak, L = lembur diizinkan, B = anggaran cukup): 1. M → L; 2. M → ¬B; 3. ¬B → ¬L; 4. M. Bukti kontradiksi: 5. L (MP 1, 4); 6. ¬B (MP 2, 4); 7. ¬L (MP 3, 6). Muncul baik L (baris 5) maupun ¬L (baris 7) sehingga keempat pernyataan tidak konsisten! Latihan: Temukan dan buktikan kontradiksi tersembunyi pada satu cerita 5 kesaksian.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode reductio ad absurdum penuh dengan sub-bukti asumsi.</p>
   <h4>Keterkaitan</h4>
@@ -1904,7 +1904,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tulis bukti formal valid sepanjang 5–6 baris menggunakan minimal 4 aturan berbeda. 2. Beri makna kontekstual yang realistis pada setiap huruf. 3. Ubah setiap baris premis menjadi kalimat cerita natural lalu uji pada teman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rangka bukti 5 baris (Simp, MP, DS, Conj) diterjemahkan menjadi skenario penyiapan acara kampus 5 kalimat lengkap dengan kunci pembuktiannya. Latihan: Rancang satu soal cerita orisinal bertema lokal beserta kunci bukti dua kolom.</p>
+  <p>Contoh: Rangka bukti (P = proyektor siap, S = sound system siap, G = gedung penuh, R = acara dimulai tepat waktu): 1. P ∧ S; 2. P → (G ∨ R); 3. ¬G; Target: R ∧ S. Bukti: 4. P (Simp 1); 5. S (Simp 1); 6. G ∨ R (MP 2, 4); 7. R (DS 6, 3); 8. R ∧ S (Conj 7, 5). Terjemahan cerita: 'Proyektor dan sound system sudah siap. Jika proyektor siap, gedung penuh atau acara dimulai tepat waktu. Ternyata gedung tidak penuh. Buktikan bahwa acara dimulai tepat waktu dan sound system siap.' Latihan: Rancang satu soal cerita orisinal bertema lokal beserta kunci bukti dua kolom.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik penulisan soal pilihan ganda psikometri.</p>
   <h4>Keterkaitan</h4>
@@ -1972,7 +1972,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa setiap kalimat 'karena X tidak terjadi, maka Y batal' terhadap risiko DA. 2. Periksa setiap kalimat 'Y tercapai, jadi pasti karena X' terhadap risiko AC. 3. Jalankan cek Resolusi untuk menguji konsistensi dua divisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Catatan rapat berbunyi 'Karena tim tidak memakai vendor luar, biaya pasti aman' diidentifikasi sebagai DA apabila lembur internal juga dapat melampaui anggaran. Konflik dua divisi ditemukan lewat Resolusi pada syarat libur akhir pekan. Latihan: Audit satu halaman draf notulen kedua untuk mencari cacat AC/DA atau kontradiksi.</p>
+  <p>Contoh: Catatan rapat 'Jika pakai vendor luar maka biaya melebihi pagu (V → P). Tim tidak memakai vendor luar (¬V). Jadi biaya aman (¬P)' adalah DA ilegal. Konflik dua divisi pada syarat libur akhir pekan (W = staf wajib masuk akhir pekan, K = kontrak dipercepat): 1. K ∨ W (Divisi Operasi: kontrak dipercepat atau staf wajib masuk); 2. ¬K ∨ W (Divisi Layanan: jika kontrak tidak dipercepat, staf tetap wajib masuk untuk inventaris); 3. ¬W (Kebijakan HR: staf tidak wajib masuk akhir pekan). Bukti konflik via Resolusi: 4. W ∨ W (Res 1, 2) yang menuntut W, bertentangan langsung dengan baris 3 (¬W)! Latihan: Audit satu halaman draf notulen kedua untuk mencari cacat AC/DA atau kontradiksi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik negosiasi atau mediasi politik antarmanajer.</p>
   <h4>Keterkaitan</h4>
