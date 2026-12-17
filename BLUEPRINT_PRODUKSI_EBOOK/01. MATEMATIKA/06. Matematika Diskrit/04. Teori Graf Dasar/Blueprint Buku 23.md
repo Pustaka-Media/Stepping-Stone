@@ -1113,7 +1113,7 @@
   <p>Susun satu graf bipartit (χ=2) di mana dua simpul dari partisi berbeda memiliki derajat tertinggi sehingga sama-sama mendapat urutan awal dan memicu konflik pada warna ke-3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh konkret: graf 6 simpul H dengan sisi {a-d, a-e, b-c, b-f, c-e, d-f} (ini adalah C_6: a-d-f-b-c-e-a, sehingga χ(H)=2). Ambil graf 6 simpul K_{3,3}−M (sisi: a_1-b_2, a_1-b_3, a_2-b_1, a_2-b_3, a_3-b_1, a_3-b_2): semua derajat 2. Dengan urutan seri (a_1, b_1, a_2, b_2, a_3, b_3), Welsh-Powell memberi Warna 1={a_1, b_1}, Warna 2={a_2, b_2}, Warna 3={a_3, b_3} → 3 warna! Padahal bipartit {a_1,a_2,a_3} dan {b_1,b_2,b_3} memberi χ = 2. Latihan: uji contoh graf 7 simpul tak reguler di mana Welsh-Powell gagal.</p>
+  <p>Contoh konkret: ambil graf 6 simpul K_{3,3}−M (isomorfik dengan C_6; sisi: a_1-b_2, a_1-b_3, a_2-b_1, a_2-b_3, a_3-b_1, a_3-b_2) di mana seluruh simpul berderajat 2. Dengan urutan seri (a_1, b_1, a_2, b_2, a_3, b_3), Welsh-Powell memberi Warna 1={a_1, b_1}, Warna 2={a_2, b_2}, Warna 3={a_3, b_3} sehingga menghasilkan 3 warna, padahal partisi bipartit {a_1, a_2, a_3} dan {b_1, b_2, b_3} memberi χ = 2. Latihan: uji contoh graf 7 simpul tak reguler di mana Welsh-Powell menghasilkan lebih dari χ(G) warna.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menegaskan bahwa Welsh-Powell adalah heuristik, bukan algoritme eksak.</p>
@@ -2530,7 +2530,7 @@
   <p>Coret secara fisik warna yang dipakai tetangga terdahulu pada tiap baris tabel agar tidak terjadi salah pilih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada graf amplop (5 simpul: segitiga a-b-e + persegi a-b-c-d) dengan urutan (c, e, d, a, b): c=1, e=1, d=2, a=3 (tetangga {e=1,d=2} terlarang), dan b=2 (tetangga {a=3,c=1,e=1} terlarang). Total 3 warna. Latihan: uji ulang dengan urutan (a, b, e, c, d).</p>
+  <p>Contoh: pada graf amplop (5 simpul: segitiga a-b-e + persegi a-b-c-d) dengan urutan (c, e, d, a, b): c=1, e=1, d=2, a=3 (tetangga {e=1, d=2} terlarang), dan b=2 (tetangga {a=3, c=1, e=1} terlarang). Total 3 warna. Latihan: uji ulang dengan urutan (a, b, e, c, d).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membandingkan waktu eksekusi program.</p>
@@ -3302,19 +3302,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Definisi singkat G □ H: simpul (u,v), bertetangga bila satu koordinat sama dan koordinat lain bertetangga</li>
-    <li>Bukti pewarnaan modular: c(u,v) = ((c_G(u) + c_H(v)) mod k) + 1 dengan k = max(χ(G), χ(H)) (menggunakan himpunan warna {1, 2, …, k})</li>
+    <li>Bukti pewarnaan modular: c(u,v) = ((c_G(u) + c_H(v)) mod k) + 1 dengan k = max(χ(G), χ(H)) pada himpunan warna {1, …, k}</li>
     <li>Penerapan pada kisi P_m □ P_n (χ=2), hiperkubus Q_d (χ=2), dan prisma C_n □ K_2</li>
     <li>Kontras terhadap hasil kali leksikografi atau join</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk hasil kali Kartesius dua graf G dan H berlaku χ(G □ H) = max(χ(G), χ(H)). Pewarnaan eksplisit memakai k = max(χ(G), χ(H)) warna adalah c(u, v) = ((c_G(u) + c_H(v)) mod k) + 1 (menghasilkan label dalam {1, 2, …, k}). Sumber: West (2001, Bab 5.1).</p>
+  <p>Untuk hasil kali Kartesius dua graf G dan H berlaku χ(G □ H) = max(χ(G), χ(H)). Pewarnaan eksplisit memakai k = max(χ(G), χ(H)) warna dengan label {1, 2, …, k} adalah c(u, v) = ((c_G(u) + c_H(v)) mod k) + 1. Sumber: West (2001, Bab 5.1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari χ(G) dan χ(H) terpisah, ambil k = max(χ(G), χ(H)), lalu gunakan penjumlahan modulo k untuk menghasilkan pewarnaan bebas konflik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: prisma segi-5 adalah C_5 □ K_2 → χ = max(3, 2) = 3. Kisi 4×5 adalah P_4 □ P_5 → χ = max(2, 2) = 2. Hiperkubus Q_4 = Q_3 □ K_2 → χ = max(2, 2) = 2. Latihan: tulis pewarnaan eksplisit C_5 □ K_2 memakai c(u,v) = (c_C(u) + c_K(v)) mod 3.</p>
+  <p>Contoh: prisma segi-5 adalah C_5 □ K_2 → χ = max(3, 2) = 3. Kisi 4×5 adalah P_4 □ P_5 → χ = max(2, 2) = 2. Hiperkubus Q_4 = Q_3 □ K_2 → χ = max(2, 2) = 2. Latihan: tulis pewarnaan eksplisit C_5 □ K_2 memakai c(u,v) = ((c_C(u) + c_K(v)) mod 3) + 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hasil kali kuat (strong product) atau hasil kali tensor (Konjektur Hedetniemi).</p>
