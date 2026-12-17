@@ -991,7 +991,7 @@
   <h4>Poin bahasan</h4><p>Soal aljabar dua komponen; konversi ke bentuk {{a}, {a, b}}; pemetaan titik pada kuadran bidang ℝ²; soal jebakan {a, b} vs (a, b). Sumber: [S3]</p>
   <h4>Definisi &amp; notasi</h4><p>Kriteria lulus: seluruh nilai peubah memenuhi kedua koordinat secara serentak setelah substitusi balik. Sumber: [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Strategi pengerjaan: (1) tulis dua persamaan terpisah dari kesamaan pasangan; (2) periksa domain bilangan (ℕ, ℤ, atau ℝ); (3) uji balik ke bentuk awal; (4) untuk Kuratowski, periksa kurung ganda. Sumber: [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: (1) cari semua (x, y) ∈ ℤ² agar (x² − 4, 2x + y) = (5, 7); (2) tulis bentuk Kuratowski dari (3, 3) dan (3, 5); (3) tentukan apakah (a, b) = {a, b} mungkin terjadi. Sumber: [S3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk (x + 1, y − 2) = (5, 3), diperoleh x + 1 = 5 ⇒ x = 4 dan y − 2 = 3 ⇒ y = 5; uji balik: (4+1, 5−2) = (5, 3), dan bentuk Kuratowski (4, 5) = {{4}, {4, 5}}. Latihan inti: (1) cari semua (x, y) ∈ ℤ² agar (x² − 4, 2x + y) = (5, 7); (2) tulis bentuk Kuratowski dari (3, 3) dan (3, 5); (3) tentukan apakah (a, b) = {a, b} mungkin terjadi. Sumber: [S3]</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang penjelasan teori Bab 1; fokus murni pada eksekusi soal dan verifikasi hasil. Sumber: [S3]</p>
   <h4>Keterkaitan</h4><p>Menguji kembali seluruh capaian Bab 1 dalam satu set latihan progresif. Sumber: [S3]</p>
   <h4>Kesalahan umum</h4><p>Menyisakan solusi kuadrat negatif saat soal secara tegas meminta domain bilangan asli ℕ. Sumber: [S3]</p>
@@ -1004,7 +1004,7 @@
   <h4>Poin bahasan</h4><p>Daftar leksikografis; identifikasi (A × B) ∩ (B × A) = (A ∩ B)²; sketsa daerah [a, b] × {c, d} dan (a, b) × [c, d]. Sumber: [S4]</p>
   <h4>Definisi &amp; notasi</h4><p>Identitas pengecekan cepat: (A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B). Sumber: [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur pengerjaan: (1) urutkan elemen A dan B; (2) tulis A × B dan B × A secara terblok; (3) cocokkan jumlah anggota terhadap |A|·|B|; (4) tandai batas terbuka/tertutup dengan garis putus-putus atau utuh saat menggambar. Sumber: [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: untuk A = {−1, 0, 2} dan B = {0, 2, 4}, daftar A × B, B × A, dan irisannya lalu cocokkan dengan (A ∩ B)². Selanjutnya sketsakan [−1, 2) × {1, 3} pada ℝ². Sumber: [S4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk A = {1, 2} dan B = {2, 3}, A × B = {(1,2),(1,3),(2,2),(2,3)} dan B × A = {(2,1),(2,2),(3,1),(3,2)}, sehingga irisannya tepat {(2,2)} = (A ∩ B)². Latihan inti: untuk A = {−1, 0, 2} dan B = {0, 2, 4}, daftar A × B, B × A, dan irisannya lalu cocokkan dengan (A ∩ B)². Selanjutnya sketsakan [−1, 2) × {1, 3} pada ℝ². Sumber: [S4]</p>
   <h4>Batas Cakupan</h4><p>Tidak menyertakan perhitungan luas integral karena berada di luar cakupan teori himpunan dasar. Sumber: [S4]</p>
   <h4>Keterkaitan</h4><p>Menguji capaian praktis Bab 2 sebelum naik ke tiga dimensi pada subbab C. Sumber: [S4]</p>
   <h4>Kesalahan umum</h4><p>Mencampur arah batas garis (tertutup digambar putus-putus) atau melupakan salah satu pasangan diagonal saat menghitung irisan. Sumber: [S4]</p>
@@ -1017,7 +1017,7 @@
   <h4>Poin bahasan</h4><p>Pohon cabang 3 lapis; penyusunan tripel terurut; uji dimensi balok ℝ³; penulisan ulang ((a, b), c) ↔ (a, (b, c)). Sumber: [S5]</p>
   <h4>Definisi &amp; notasi</h4><p>Total daun pohon wajib persis |A|·|B|·|C|; setiap tripel berbeda minimal pada satu posisi koordinat. Sumber: [S5]</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pengerjaan: (1) gambar akar A, perluas ke B, lalu C; (2) baca setiap lintasan ke bawah; (3) untuk soal balok, verifikasi tiga pertidaksamaan batas secara terpisah. Sumber: [S5]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: (1) daftar lengkap {P, Q} × {1, 2} × {+, −}; (2) hitung volume [−2, 3] × [1, 4] × [0, 5] dan sebutkan 4 titik sudutnya; (3) jelaskan mengapa ({a} × {b}) × {c} ≠ {a} × ({b} × {c}). Sumber: [S5]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: [0, 2] × [1, 3] × [0, 4] membentuk balok dengan rusuk 2, 2, dan 4 sehingga bervolume 2 × 2 × 4 = 16; titik (1, 2, 3) termasuk di dalamnya sedangkan (3, 2, 3) tidak. Latihan inti: (1) daftar lengkap {P, Q} × {1, 2} × {+, −}; (2) hitung volume [−2, 3] × [1, 4] × [0, 5] dan sebutkan 4 titik sudutnya; (3) jelaskan mengapa ({a} × {b}) × {c} ≠ {a} × ({b} × {c}). Sumber: [S5]</p>
   <h4>Batas Cakupan</h4><p>Fokus tetap pada tripel berhingga kecil dan balok dasar tanpa perhitungan vektor 3D. Sumber: [S5]</p>
   <h4>Keterkaitan</h4><p>Menguji keterampilan Bab 3 secara menyeluruh. Sumber: [S5]</p>
   <h4>Kesalahan umum</h4><p>Menghapus satu pasang kurung secara diam-diam sehingga menganggap ((a, b), c) identik dengan (a, (b, c)). Sumber: [S5]</p>
@@ -1030,7 +1030,7 @@
   <h4>Poin bahasan</h4><p>Format bukti "Ambil sebarang (x, y) ∈ …"; pemanfaatan ekuivalensi logika; uji apakah asumsi A ≠ ∅ dipakai dengan jujur. Sumber: [S3]</p>
   <h4>Definisi &amp; notasi</h4><p>Kunci sah bukti: setiap baris perubahan memakai tepat satu definisi (×, ∪, ∩, \) atau hukum logika proposisi. Sumber: [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah menulis bukti: (1) tulis tujuan "akan dibuktikan L = R"; (2) kerjakan arah L ⊆ R; (3) kerjakan arah R ⊆ L (atau rantai ⇔ bila seluruh langkah reversibel); (4) tutup dengan kesimpulan tegas. Sumber: [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: buktikan (1) (A \ B) × C = (A × C) \ (B × C); (2) A × (B ∩ C) = (A × B) ∩ (A × C); (3) jika A ≠ ∅ dan A × B ⊆ A × C, maka B ⊆ C. Sumber: [S3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk A = {1}, B = {2}, C = {3}, ruas kiri A × (B ∩ C) = {1} × ∅ = ∅ dan ruas kanan (A × B) ∩ (A × C) = {(1,2)} ∩ {(1,3)} = ∅; pada bukti formal, (x,y) ∈ A × (B ∩ C) ⇔ x ∈ A ∧ (y ∈ B ∧ y ∈ C) ⇔ (x,y) ∈ (A × B) ∩ (A × C). Latihan inti: buktikan (1) (A \ B) × C = (A × C) \ (B × C); (2) A × (B ∩ C) = (A × B) ∩ (A × C); (3) jika A ≠ ∅ dan A × B ⊆ A × C, maka B ⊆ C. Sumber: [S3]</p>
   <h4>Batas Cakupan</h4><p>Pembuktian induksi matematika dan kontradiksi abstrak umum merupakan materi Buku 16–19. Sumber: [S3]</p>
   <h4>Keterkaitan</h4><p>Menguji kemampuan bukti formal Bab 4 secara terukur. Sumber: [S3]</p>
   <h4>Kesalahan umum</h4><p>Menulis bukti hanya untuk satu arah (L ⊆ R) lalu langsung menyimpulkan L = R tanpa membuktikan R ⊆ L. Sumber: [S3]</p>
@@ -1043,7 +1043,7 @@
   <h4>Poin bahasan</h4><p>Strategi uji himpunan 1-elemen dan ∅; menuliskan verifikasi lengkap ruas kiri vs ruas kanan untuk menyangkal klaim; memperbaiki klaim palsu menjadi versi bersyarat yang benar. Sumber: [S1]</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk menyangkal "∀A,B,C pernyataan P(A,B,C)", cukup satu contoh konkret (A₀, B₀, C₀) di mana P bernilai salah. Sumber: [S1]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pengerjaan: (1) uji A = ∅ atau B = ∅ terlebih dahulu; (2) bila masih benar, coba A = {1}, B = {2}, C = {3}; (3) hitung ruas kiri dan kanan secara eksplisit; (4) tunjukkan satu elemen pembeda. Sumber: [S1]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: sangkal dengan contoh minimal (1) (A ∪ B) × (C ∪ D) = (A × C) ∪ (B × D); (2) jika A × B = A × C maka B = C; (3) (A × B)ᶜ = Aᶜ × Bᶜ pada semesta U = {1, 2}. Sumber: [S1]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh penyangkal: klaim "A × B ⊆ B × A" disangkal oleh A = {1} dan B = {2}, sebab (1, 2) ∈ A × B tetapi (1, 2) ∉ B × A = {(2, 1)}. Latihan inti: sangkal dengan contoh minimal (1) (A ∪ B) × (C ∪ D) = (A × C) ∪ (B × D); (2) jika A × B = A × C maka B = C; (3) (A × B)ᶜ = Aᶜ × Bᶜ pada semesta U = {1, 2}. Sumber: [S1]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada penyangkalan klaim perkalian Kartesian; penyangkalan identitas himpunan biasa sudah di Buku 23. Sumber: [S1]</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 14 sebelum beralih ke paket latihan himpunan kuasa Bab 15. Sumber: [S1]</p>
   <h4>Kesalahan umum</h4><p>Memberikan argumen narasi panjang alih-alih satu contoh konkret yang langsung menunjukkan ruas kiri ≠ ruas kanan. Sumber: [S1]</p>
@@ -1061,7 +1061,7 @@
   <h4>Poin bahasan</h4><p>Daftar lengkap |A| ≤ 4; iterasi 𝒫(𝒫(∅)) dan 𝒫(𝒫({a})); identifikasi pernyataan benar/salah melibatkan ∈ dan ⊆ pada 𝒫(A). Sumber: [S3]</p>
   <h4>Definisi &amp; notasi</h4><p>Cek keabsahan: jumlah anggota daftar wajib tepat 2^{|A|}, dengan ∅ di posisi awal dan A sendiri di posisi akhir. Sumber: [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah aman: (1) pastikan |A| dengan tepat; (2) tulis baris ukuran 0 (∅), ukuran 1, …, ukuran |A|; (3) bungkus semua dengan sepasang kurung kurawal luar; (4) verifikasi setiap entri benar-benar subhimpunan dari A. Sumber: [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: (1) tuliskan 𝒫({∅, 1}); (2) tentukan apakah {∅} ∈ 𝒫({∅, 1}) dan {∅} ⊆ 𝒫({∅, 1}); (3) tuliskan seluruh 8 anggota 𝒫({x, {y}, z}). Sumber: [S3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 𝒫({∅}) = {∅, {∅}} beranggota 2¹ = 2, dan pernyataan ∅ ∈ 𝒫({∅}) maupun {∅} ∈ 𝒫({∅}) keduanya benar. Latihan inti: (1) tuliskan 𝒫({∅, 1}); (2) tentukan apakah {∅} ∈ 𝒫({∅, 1}) dan {∅} ⊆ 𝒫({∅, 1}); (3) tuliskan seluruh 8 anggota 𝒫({x, {y}, z}). Sumber: [S3]</p>
   <h4>Batas Cakupan</h4><p>Tidak meminta penulisan eksplisit 𝒫(A) untuk |A| ≥ 5 agar tetap efisien dan fokus pada ketepatan konsep. Sumber: [S3]</p>
   <h4>Keterkaitan</h4><p>Menguji kembali seluruh materi Bab 5.A–C. Sumber: [S3]</p>
   <h4>Kesalahan umum</h4><p>Menganggap 1 ∈ 𝒫({1, 2}) benar padahal anggota himpunan kuasa berupa {1}, bukan bilangan 1. Sumber: [S3]</p>
@@ -1074,7 +1074,7 @@
   <h4>Poin bahasan</h4><p>Subhimpunan sejati (2ⁿ − 1); subhimpunan wajib memuat x (2^{n−1}); subhimpunan tanpa y (2^{n−1}); subhimpunan berukuran tepat k (C(n, k)). Sumber: [S4]</p>
   <h4>Definisi &amp; notasi</h4><p>Bila dari n elemen ada r elemen wajib-ikut dan s elemen wajib-dikeluarkan (saling lepas), sisa elemen bebas berjumlah n − r − s sehingga banyak subhimpunan = 2^{n−r−s}. Sumber: [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pengerjaan: (1) pisahkan elemen A ke kelompok wajib-ikut, wajib-tolak, dan bebas; (2) hitung m = banyak elemen bebas; (3) hitung 2ᵐ; (4) bila masih ada syarat "tak kosong" atau "sejati", periksa apakah ∅ atau A masih ikut dalam 2ᵐ pilihan lalu kurangkan bila perlu. Sumber: [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: dari A = {1, 2, 3, 4, 5, 6, 7}, hitung banyak subhimpunan yang: (a) memuat 1 dan 2 tetapi tidak memuat 7; (b) berukuran minimal 2; (c) memiliki tepat 3 elemen genap atau ganjil. Sumber: [S4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari {1, 2, 3, 4}, banyak subhimpunan yang wajib memuat 1 dan tidak memuat 4 adalah 2^{4−2} = 4, yakni {1}, {1,2}, {1,3}, dan {1,2,3}. Latihan inti: dari A = {1, 2, 3, 4, 5, 6, 7}, hitung banyak subhimpunan yang: (a) memuat 1 dan 2 tetapi tidak memuat 7; (b) berukuran minimal 2; (c) memiliki tepat 3 elemen genap atau ganjil. Sumber: [S4]</p>
   <h4>Batas Cakupan</h4><p>Soal lanjutan kombinatorika berulang/stars-and-bars berada di Matematika Diskrit, bukan di sini. Sumber: [S4]</p>
   <h4>Keterkaitan</h4><p>Memperkuat penguasaan praktis Bab 6.A–D. Sumber: [S4]</p>
   <h4>Kesalahan umum</h4><p>Mengurangkan 1 untuk syarat "tak kosong" meskipun sudah ada syarat "wajib memuat elemen 1" (padahal himpunan yang memuat 1 mustahil kosong!). Sumber: [S4]</p>
@@ -1087,7 +1087,7 @@
   <h4>Poin bahasan</h4><p>Bukti dua arah A = B ⇔ 𝒫(A) = 𝒫(B); bukti 𝒫(A ∩ B) = 𝒫(A) ∩ 𝒫(B); penyangkalan 𝒫(A ∪ B) = 𝒫(A) ∪ 𝒫(B) dan pencarian syarat kapan kesamaan itu berlaku! Sumber: [S3]</p>
   <h4>Definisi &amp; notasi</h4><p>Fakta menarik untuk diuji: 𝒫(A ∪ B) = 𝒫(A) ∪ 𝒫(B) ⇔ (A ⊆ B atau B ⊆ A). Sumber: [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Strategi bukti: (1) untuk membuktikan X ⊆ Y pada level kuasa, ambil S ∈ 𝒫(X) lalu tunjukkan S ⊆ Y; (2) untuk menurunkan kesimpulan A ⊆ B dari 𝒫(A) ⊆ 𝒫(B), gunakan fakta kunci A ∈ 𝒫(A). Sumber: [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: (1) buktikan jika 𝒫(A) = 𝒫(B), maka A = B; (2) buktikan 𝒫(A) ∪ 𝒫(B) ⊆ 𝒫(A ∪ B); (3) buktikan 𝒫(A ∪ B) = 𝒫(A) ∪ 𝒫(B) hanya terjadi jika salah satu himpunan merupakan bagian dari yang lain. Sumber: [S3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh uji: untuk A = {1} dan B = {1, 2}, berlaku A ⊆ B dan 𝒫(A) = {∅, {1}} ⊆ {∅, {1}, {2}, {1,2}} = 𝒫(B); untuk menyangkal 𝒫(A ∪ B) = 𝒫(A) ∪ 𝒫(B), ambil A = {1}, B = {2} sehingga {1,2} ∈ 𝒫(A ∪ B) \ (𝒫(A) ∪ 𝒫(B)). Latihan inti: (1) buktikan jika 𝒫(A) = 𝒫(B), maka A = B; (2) buktikan 𝒫(A) ∪ 𝒫(B) ⊆ 𝒫(A ∪ B); (3) buktikan 𝒫(A ∪ B) = 𝒫(A) ∪ 𝒫(B) hanya terjadi jika salah satu himpunan merupakan bagian dari yang lain. Sumber: [S3]</p>
   <h4>Batas Cakupan</h4><p>Teori kategori funcktor kuasa P : Set → Set melampaui cakupan buku ini. Sumber: [S2]</p>
   <h4>Keterkaitan</h4><p>Menguji ketajaman bukti formal Bab 5.D. Sumber: [S3]</p>
   <h4>Kesalahan umum</h4><p>Menulis S ∈ A saat seharusnya S ⊆ A, karena mengacaukan elemen S dari 𝒫(A) dengan elemen x dari A. Sumber: [S3]</p>
@@ -1100,7 +1100,7 @@
   <h4>Poin bahasan</h4><p>Evaluasi 2^{mn}, 2^{m+n}, dan 2^{2ⁿ}; penentuan nilai m, n yang membuat dua konstruksi berukuran sama; inspeksi visual kurung elemen. Sumber: [S1]</p>
   <h4>Definisi &amp; notasi</h4><p>Jika |A| = m, maka |𝒫(𝒫(A))| = 2^{2ᵐ} (perhatikan sifat kanan-ke-kiri pangkat!). Sumber: [S1]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah analisis: (1) hitung ukuran himpunan paling dalam lebih dulu; (2) naik satu lapis per operator 𝒫 atau ×; (3) tulis minimal 1 anggota contoh sambil mengecek kedalaman kurung kurawal dan kurung lengkungnya. Sumber: [S1]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: untuk A = {0, 1} dan B = {a}, hitung ukuran |𝒫(A×B)|, |𝒫(A)×𝒫(B)|, |𝒫(𝒫(A))|, dan |𝒫(𝒫(B))|, lalu beri dua anggota sah dari masing-masing himpunan. Sumber: [S1]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila |A| = 2 dan |B| = 1, maka |𝒫(A × B)| = 2^{2·1} = 4, |𝒫(A) × 𝒫(B)| = 2^{2+1} = 8, sedangkan |𝒫(𝒫(A))| = 2^{2²} = 2⁴ = 16. Latihan inti: untuk A = {0, 1} dan B = {a}, hitung ukuran |𝒫(A×B)|, |𝒫(A)×𝒫(B)|, |𝒫(𝒫(A))|, dan |𝒫(𝒫(B))|, lalu beri dua anggota sah dari masing-masing himpunan. Sumber: [S1]</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas hierarki kumulatif V_α dalam aksioma keteraturan ZF (cakupan S2). Sumber: [S6]</p>
   <h4>Keterkaitan</h4><p>Menguji penguasaan gabungan Bab 5.E dan Bab 10.E. Sumber: [S1]</p>
   <h4>Kesalahan umum</h4><p>Menghitung |𝒫(𝒫(A))| sebagai (2ᵐ)² = 2^{2m} alih-alih 2^{2ᵐ} (untuk m = 3: salah 64, benar 256!). Sumber: [S1]</p>
@@ -1113,7 +1113,7 @@
   <h4>Poin bahasan</h4><p>Pemodelan tombol toggle on/off sebagai string biner {0,1}ⁿ; pencarian n minimum via log₂(T) agar 2ⁿ ≥ T; pemfilteran paket minimal 1 fitur. Sumber: [S4]</p>
   <h4>Definisi &amp; notasi</h4><p>Agar 2ⁿ ≥ T, diperlukan n ≥ ⌈log₂ T⌉. Sumber: [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah kerja: (1) tentukan apakah setiap item bersifat opsional (ya/tidak) dan saling bebas; (2) identifikasi target jumlah konfigurasi T; (3) cari pangkat dua terkecil ≥ T; (4) periksa apakah konfigurasi kosong ∅ diizinkan. Sumber: [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: (1) sebuah kamera memiliki 5 pengaturan filter yang bisa dinyalakan/dimatikan bebas — hitung total kombinasi; (2) berapa banyak lampu LED minimum yang diperlukan untuk menampilkan minimal 100 pola nyala-mati berbeda (termasuk semua mati)? Sumber: [S4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: agar minimal tersedia 50 variasi konfigurasi biner (termasuk kondisi semua mati), dibutuhkan n = ⌈log₂ 50⌉ = 6 fitur karena 2⁵ = 32 < 50 ≤ 64 = 2⁶. Latihan inti: (1) sebuah kamera memiliki 5 pengaturan filter yang bisa dinyalakan/dimatikan bebas — hitung total kombinasi; (2) berapa banyak lampu LED minimum yang diperlukan untuk menampilkan minimal 100 pola nyala-mati berbeda (termasuk semua mati)? Sumber: [S4]</p>
   <h4>Batas Cakupan</h4><p>Optimasi kompresi kode Huffman dan kode koreksi galat berada di Teori Informasi/Ilmu Komputer. Sumber: [S4]</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 15 dan menjadi pemanasan langsung bagi soal cerita Bab 17–18. Sumber: [S4]</p>
   <h4>Kesalahan umum</h4><p>Membulatkan ke bawah (floor) nilai log₂ T sehingga jumlah kombinasi jatuh di bawah target T yang diminta! Sumber: [S4]</p>
@@ -1131,7 +1131,7 @@
   <h4>Poin bahasan</h4><p>Deduplikasi ekspresi setara (mis. 2/4 dan 0,5); pembacaan kurung tingkat-1; konversi himpunan alfabetis atau kuadrat bulat. Sumber: [S3]</p>
   <h4>Definisi &amp; notasi</h4><p>Kriteria lulus: setiap elemen yang dihitung terbukti unik dan berada tepat pada kedalaman kurung paling luar. Sumber: [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur pengerjaan: (1) sederhanakan setiap ekspresi numerik di dalam kurung; (2) beri label unik untuk subhimpunan; (3) buang duplikat; (4) hitung total label akhir. Sumber: [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: tentukan kardinalitas (1) {2, 4/2, √4, {2}}; (2) {x ∈ ℤ : x² < 10}; (3) {∅, {∅}, {{∅}}, {∅, ∅}}; (4) huruf unik dalam frasa "KARDINALITAS". Sumber: [S3]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: |{3, 6/2, √9, {3}}| = |{3, {3}}| = 2 karena 3, 6/2, dan √9 merupakan bilangan yang sama, sedangkan {3} adalah himpunan berbeda. Latihan inti: tentukan kardinalitas (1) {2, 4/2, √4, {2}}; (2) {x ∈ ℤ : x² < 10}; (3) {∅, {∅}, {{∅}}, {∅, ∅}}; (4) huruf unik dalam frasa "KARDINALITAS". Sumber: [S3]</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan kompleks bilangan imajiner; fokus domain dasar ℤ, ℚ, ℝ. Sumber: [S3]</p>
   <h4>Keterkaitan</h4><p>Menguji kembali capaian Bab 7.A–C. Sumber: [S3]</p>
   <h4>Kesalahan umum</h4><p>Menganggap √4 dan 2 sebagai dua elemen terpisah pada himpunan bilangan real. Sumber: [S3]</p>
@@ -1144,7 +1144,7 @@
   <h4>Poin bahasan</h4><p>Rumus inklusif U − L + 1; kelipatan d di [L, U] = ⌊U/d⌋ − ⌊(L−1)/d⌋; pemetaan objek ke kategori pada sarang merpati. Sumber: [S4]</p>
   <h4>Definisi &amp; notasi</h4><p>Prinsip sarang merpati: bila M objek dibagi ke N wadah dengan M > N, ada wadah berisi minimal 2 objek (umumnya ⌈M/N⌉). Sumber: [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah kerja: (1) cek apakah batas ujung masuk; (2) uji rumus pada rentang kecil; (3) untuk sarang merpati, tuliskan jelas apa "objek" dan apa "wadah"-nya. Sumber: [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: (1) banyak bilangan genap pada (10, 50); (2) banyak kelipatan 8 pada [40, 200]; (3) buktikan di antara 6 bilangan asli berbeda dari {1..10}, minimal ada dua yang berjumlah 11. Sumber: [S4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: banyak kelipatan 5 pada [15, 45] inklusif adalah ⌊45/5⌋ − ⌊14/5⌋ = 9 − 2 = 7 (daftar: 15, 20, 25, 30, 35, 40, 45). Latihan inti: (1) banyak bilangan genap pada (10, 50); (2) banyak kelipatan 8 pada [40, 200]; (3) buktikan di antara 6 bilangan asli berbeda dari {1..10}, minimal ada dua yang berjumlah 11. Sumber: [S4]</p>
   <h4>Batas Cakupan</h4><p>Versi Ramsey theory dari sarang merpati berada jauh di luar cakupan buku ini. Sumber: [S4]</p>
   <h4>Keterkaitan</h4><p>Menguji capaian Bab 7.D–E dan memperbaiki celah Bab 13.E. Sumber: [S4]</p>
   <h4>Kesalahan umum</h4><p>Memilih himpunan wadah terlalu besar sehingga gagal menunjukkan ketidaksetaraan M > N. Sumber: [S4]</p>
@@ -1157,7 +1157,7 @@
   <h4>Poin bahasan</h4><p>Penerapan |A ∪ B| = |A| + |B| − |A ∩ B|; pencarian "hanya A", "tepat satu", "tidak keduanya"; batas bawah max(0, |A|+|B|−|U|) dan atas min(|A|, |B|). Sumber: [S4]</p>
   <h4>Definisi &amp; notasi</h4><p>Uji konsistensi: 0 ≤ |A ∩ B| ≤ min(|A|, |B|) dan |A| + |B| − |A ∩ B| ≤ |U|. Sumber: [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) petakan angka soal ke |U|, |A|, |B|, |A∩B|, atau |A∪B|; (2) hitung nilai yang hilang dengan rumus PIE; (3) gambar sketsa 4 wilayah untuk verifikasi jumlah = |U|. Sumber: [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: dari 90 pengguna aplikasi, 62 memakai fitur dark mode dan 48 memakai notifikasi push. (a) Jika 10 tidak memakai keduanya, berapa yang memakai keduanya? (b) Tanpa info "tidak memakai keduanya", tentukan nilai terkecil dan terbesar bagi irisan! Sumber: [S4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika |U| = 50, |A| = 30, dan |B| = 28, maka |A ∩ B|_min = max(0, 30 + 28 − 50) = 8 dan |A ∩ B|_maks = min(30, 28) = 28. Latihan inti: dari 90 pengguna aplikasi, 62 memakai fitur dark mode dan 48 memakai notifikasi push. (a) Jika 10 tidak memakai keduanya, berapa yang memakai keduanya? (b) Tanpa info "tidak memakai keduanya", tentukan nilai terkecil dan terbesar bagi irisan! Sumber: [S4]</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas korelasi atau peluang bersyarat dua kejadian. Sumber: [S4]</p>
   <h4>Keterkaitan</h4><p>Menguji keterampilan Bab 8.B–D dan Bab 12.A. Sumber: [S4]</p>
   <h4>Kesalahan umum</h4><p>Langsung menganggap |A ∪ B| = |U| tanpa mengecek apakah ada anggota di luar kedua kategori. Sumber: [S4]</p>
@@ -1170,7 +1170,7 @@
   <h4>Poin bahasan</h4><p>Pengisian pusat-ke-tepi; pemecahan peubah x pada irisan pusat; evaluasi klaim data yang mustahil (wilayah negatif). Sumber: [S5]</p>
   <h4>Definisi &amp; notasi</h4><p>S₁ = ∑|A|, S₂ = ∑|A∩B|, S₃ = |A∩B∩C|; Tepat 2 = S₂ − 3S₃; Minimal 2 = S₂ − 2S₃; Tepat 1 = S₁ − 2S₂ + 3S₃. Sumber: [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah kerja: (1) buat diagram Venn 3 lingkaran atau tabel 8 wilayah; (2) isi S₃ (atau x); (3) hitung tiga kelopak lalu tiga pinggir; (4) cek jumlah total = |U| dan seluruh sel ≥ 0. Sumber: [S5]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: survei 150 mahasiswa tentang bahasa pemrograman menunjukkan P=80, J=70, C=60, P∩J=30, P∩C=25, J∩C=20, dan 15 tidak memakai ketiganya. Tentukan banyak pemakai ketiganya, tepat dua bahasa, dan hanya Python! Sumber: [S5]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada |U| = 40 dengan |A ∪ B ∪ C| = 35, S₁ = 60, dan S₂ = 32, diperoleh S₃ = |A ∩ B ∩ C| = 35 − 60 + 32 = 7; bila |A ∩ B| = 10, kelopak hanya A∩B bernilai 10 − 7 = 3 ≥ 0 (layak). Latihan inti: survei 150 mahasiswa tentang bahasa pemrograman menunjukkan P=80, J=70, C=60, P∩J=30, P∩C=25, J∩C=20, dan 15 tidak memakai ketiganya. Tentukan banyak pemakai ketiganya, tepat dua bahasa, dan hanya Python! Sumber: [S5]</p>
   <h4>Batas Cakupan</h4><p>Diagram untuk ≥ 4 kategori diselesaikan murni secara aljabar di cabang Matematika Diskrit. Sumber: [S5]</p>
   <h4>Keterkaitan</h4><p>Menguji gabungan Bab 9.A–D dan Bab 12.B–D. Sumber: [S5]</p>
   <h4>Kesalahan umum</h4><p>Mengurangi |P∩J| dari |P| tanpa menyadari elemen |P∩J∩C| ikut terkurangi di dalam kelopak sehingga harus ditambahkan kembali. Sumber: [S5]</p>
@@ -1183,7 +1183,7 @@
   <h4>Poin bahasan</h4><p>KPK pasangan dan KPK bertiga; kasus pembagi tidak saling prima; penyesuaian batas bawah [L, U] memakai ⌊(L−1)/d⌋. Sumber: [S4]</p>
   <h4>Definisi &amp; notasi</h4><p>Banyak bilangan di [1, N] yang tidak habis dibagi p, q, maupun r adalah N − |M_p ∪ M_q ∪ M_r|. Sumber: [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pengerjaan: (1) faktorkan prima pembagi; (2) cari seluruh KPK yang dibutuhkan; (3) terapkan rumus PIE bertanda (+, −, +); (4) kurangkan dari panjang rentang bila ditanya komplemen. Sumber: [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: (1) hitung banyak bilangan bulat 1..500 yang habis dibagi 3, 5, atau 7; (2) hitung banyak bilangan bulat 100..400 inklusif yang habis dibagi 4 atau 6 tetapi bukan keduanya. Sumber: [S4]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada [1, 60], banyak bilangan yang habis dibagi 4 atau 6 (KPK(4, 6) = 12) adalah ⌊60/4⌋ + ⌊60/6⌋ − ⌊60/12⌋ = 15 + 10 − 5 = 20. Latihan inti: (1) hitung banyak bilangan bulat 1..500 yang habis dibagi 3, 5, atau 7; (2) hitung banyak bilangan bulat 100..400 inklusif yang habis dibagi 4 atau 6 tetapi bukan keduanya. Sumber: [S4]</p>
   <h4>Batas Cakupan</h4><p>Fungsi totien Euler untuk n umum tidak diujikan di sini. Sumber: [S4]</p>
   <h4>Keterkaitan</h4><p>Menguji keterampilan Bab 8.E, Bab 9.E, dan Bab 13.E. Sumber: [S4]</p>
   <h4>Kesalahan umum</h4><p>Memakai hasil kali langsung pembagi saat FPB(p, q) > 1 (mis. memakai 24 untuk 4 dan 6 alih-alih 12). Sumber: [S4]</p>
@@ -1196,7 +1196,7 @@
   <h4>Poin bahasan</h4><p>Bijeksi ℕ → bilangan ganjil positif; bijeksi (0, 1) → (a, b) via pemetaan linier; konstruksi angka baru d yang berbeda dari daftar 5 bilangan desimal pertama. Sumber: [S3]</p>
   <h4>Definisi &amp; notasi</h4><p>Pemetaan linier f(x) = a + (b − a)x adalah bijeksi dari (0, 1) ke (a, b), sehingga |(a, b)| = |(0, 1)| = c. Sumber: [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pengerjaan: (1) untuk membuktikan |A| = |B|, rumuskan f(x) eksplisit lalu cek injektif dan surjektif; (2) untuk latihan diagonal, baca digit ke-k dari baris ke-k lalu pilih digit aman (4 atau 5) agar unik. Sumber: [S8]</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan inti: (1) bangun bijeksi eksplisit antara ℕ dan {5, 10, 15, …}; (2) tunjukkan |(0, 1)| = |(2, 10)|; (3) diberi 4 bilangan r₁=0,1234…, r₂=0,5432…, r₃=0,8765…, r₄=0,4444…, tentukan 4 digit pertama bilangan diagonal d dengan aturan 4/5. Sumber: [S8]</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pemetaan linier f(x) = 3x + 1 bersifat bijektif dari (0, 1) ke (1, 4) (dengan invers f⁻¹(y) = (y − 1)/3), membuktikan |(0, 1)| = |(1, 4)| = c. Latihan inti: (1) bangun bijeksi eksplisit antara ℕ dan {5, 10, 15, …}; (2) tunjukkan |(0, 1)| = |(2, 10)|; (3) diberi 4 bilangan r₁=0,1234…, r₂=0,5432…, r₃=0,8765…, r₄=0,4444…, tentukan 4 digit pertama bilangan diagonal d dengan aturan 4/5. Sumber: [S8]</p>
   <h4>Batas Cakupan</h4><p>Bukti lengkap teorema Schröder–Bernstein berada di jenjang lanjut / Analisis Real. Sumber: [S6]</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 16 sekaligus menguji materi puncak Bab 11. Sumber: [S3]</p>
   <h4>Kesalahan umum</h4><p>Menyusun rumus f(n) yang hanya injektif (tidak surjektif) lalu langsung mengklaim telah membuktikan kesetaraan kardinalitas. Sumber: [S3]</p>
