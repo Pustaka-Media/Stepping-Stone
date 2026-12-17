@@ -136,7 +136,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada σ1=100 MPa dan σ3=−20 MPa, τmaks=60 MPa; nilai itu dapat menjadi indikator lokasi pemeriksaan, bukan putusan gagal. Latihan: σ1=50 dan σ3=10 MPa (kunci: τmaks=20 MPa).</p>
 <h4>Batas Cakupan</h4><p>Penilaian kelayakan wajib merujuk data material, riwayat beban, lingkungan, dan standar terkait. Analisis retak rinci berada di luar bab ini.</p>
 <h4>Keterkaitan</h4><p>Pengenalan gejala membantu menentukan kebutuhan inspeksi setelah perhitungan tegangan lokal.</p>
-<p><strong>Sumber:</strong> Gere dan Goodno, Mechanics of Materials; standar inspeksi dan material yang berlaku.</p>
+<p><strong>Sumber:</strong> Gere dan Goodno, Mechanics of Materials; ASME BPVC Section VIII Div. 1 dan API 510.</p>
 </details>
 <details><summary><h3>G. Tegangan Tiga Dimensi dan Tegangan Utama Terurut Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -270,8 +270,8 @@
 <h4>Tujuan</h4><p>Merangkum persamaan operasional dan menyatakan syarat penggunaannya pada masalah tegangan bidang maupun konteks terkait.</p>
 <h4>Poin bahasan</h4><ul><li>Gunakan komponen pada satu titik dan sistem koordinat yang sama.</li><li>Tegangan bidang mengasumsikan komponen luar bidang yang relevan dapat diabaikan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tegangan bidang adalah keadaan dengan komponen tegangan pada arah ketiga dianggap nol atau tidak diperlukan dalam model yang sedang digunakan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pada silinder tipis, σh=pr/t dan σl=pr/(2t); pada bola tipis, σ=pr/(2t). Untuk tegangan tiga dimensi, nilai utama diperoleh dari akar persamaan karakteristik tensor tegangan, bukan langsung dari lingkaran bidang.</p>
-<h4>Contoh &amp; latihan</h4><p>Silinder bertekanan p=2 MPa, berjari-jari r=0,5 m, dan tebal t=0,01 m memiliki σh=100 MPa serta σl=50 MPa. Latihan: hitung σh bila p=1 MPa, r=0,4 m, t=0,008 m (kunci: 50 MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk elemen tegangan bidang kontinu, hitung pusat lingkaran C = (σx + σy)/2 dan jari-jari R = √[((σx - σy)/2)² + τxy²], lalu plot titik acuan (σx, τxy) dan (σy, -τxy) pada bidang σ-τ.</p>
+<h4>Contoh &amp; latihan</h4><p>Elemen pelat menerima σx = 70 MPa, σy = -10 MPa, dan τxy = 30 MPa, sehingga C = 30 MPa dan R = √(40² + 30²) = 50 MPa (σ1 = 80 MPa, σ2 = -20 MPa). Latihan: hitung C dan R bila σx = 50 MPa, σy = 10 MPa, τxy = 15 MPa (kunci: C = 30 MPa; R = 25 MPa).</p>
 <h4>Batas Cakupan</h4><p>Rumus bejana memerlukan dinding tipis, respons elastis, dan tekanan internal; efek ujung, sambungan, serta konsentrasi tegangan tidak tercakup.</p>
 <h4>Keterkaitan</h4><p>Tegangan hoop dan longitudinal dapat menjadi komponen normal awal sebelum analisis transformasi bidang.</p>
 <p><strong>Sumber:</strong> Engineering LibreTexts, Thin-Walled Pressure Vessels; Gere dan Goodno, Mechanics of Materials.</p>
@@ -724,7 +724,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada tabung lain, hasil perhitungan memberi σh=72 MPa, σl=36 MPa, dan τ=18 MPa. R=√(18²+18²)=25,46 MPa; tegangan utama terbesar 79,46 MPa. Jika spesifikasi proyek membatasi tegangan utama tarik pada 90 MPa, hasil ini memenuhi batas tersebut. Latihan: bila batas proyek 75 MPa, apa rekomendasinya? (kunci: jangan terima tanpa perubahan atau evaluasi lanjutan).</p>
 <h4>Batas Cakupan</h4><p>Batas izin harus berasal dari spesifikasi, kode desain yang berlaku, atau persetujuan penanggung jawab; bab ini tidak menetapkan faktor keselamatan.</p>
 <h4>Keterkaitan</h4><p>Setelah keputusan dicatat, lampirkan lembar hitung dan data masukan untuk penelaahan desain independen.</p>
-<p><strong>Sumber:</strong> Rujukan: Hibbeler, Mechanics of Materials; dokumen spesifikasi proyek yang berlaku.</p>
+<p><strong>Sumber:</strong> Rujukan: Hibbeler, Mechanics of Materials; ASME PCC-2 dan ASME BPVC Section VIII Div. 1.</p>
 </details>
 <details><summary><h3>D. Gabungan Tekanan Dalam dan Torsi pada Tabung Dinding Tipis: Notasi, Simbol, dan Satuannya</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -986,7 +986,7 @@
 <h4>Poin bahasan</h4><ul><li>Nyatakan tegangan normal tarik sebagai positif dan tekan sebagai negatif.</li><li>Plot pasangan bidang saling tegak lurus sebagai dua titik berdiameter.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Keputusan akhir adalah ringkasan nilai tegangan utama, geser maksimum dalam bidang, dan orientasi bidangnya menurut konvensi yang dinyatakan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk σx=72 MPa, σy=−18 MPa, dan τxy=24 MPa: C=(72−18)/2=27 MPa; R=√[((72+18)/2)²+24²]=√(45²+24²)=51 MPa. Maka σ1=78 MPa, σ2=−24 MPa, dan τmaks,dalam=51 MPa.</p>
-<h4>Contoh &amp; latihan</h4><p>Pusat positif menunjukkan rata-rata normal tarik; jari-jari menentukan jarak ke kedua tegangan utama. Latihan: jika σx=40 MPa, σy=10 MPa, τxy=0, berapa σ1 dan σ2? (kunci: 40 MPa dan 10 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Pusat positif menunjukkan rata-rata normal tarik; jari-jari menentukan jarak ke kedua tegangan utama. Latihan: jika σx=55 MPa, σy=-15 MPa, τxy=24 MPa, hitung C dan R (kunci: C = 20 MPa; R = 42,4 MPa).</p>
 <h4>Batas Cakupan</h4><p>Hasil ini berlaku untuk tegangan bidang dan tidak menyatakan aman atau gagal; penilaian tersebut berada di luar cakupan bab.</p>
 <h4>Keterkaitan</h4><p>Nilai yang diputuskan menjadi acuan pemeriksaan angka pada prosedur hitung dan pembacaan grafik di subbab berikutnya.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials, pembahasan transformasi tegangan bidang dan lingkaran Mohr.</p>
@@ -1008,7 +1008,7 @@
 <h4>Poin bahasan</h4><ul><li>Tegangan rata-rata menentukan absis pusat lingkaran.</li><li>Selisih normal dan komponen geser bersama-sama menentukan radius.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Lingkaran Mohr adalah representasi grafis keadaan tegangan pada berbagai orientasi bidang di satu titik material.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hubungan kerja: C=(σx+σy)/2; R=√[((σx−σy)/2)²+τxy²]; σ1,2=C±R; τmaks,dalam=R. Untuk σx=σy=36 MPa dan τxy=15 MPa, C=36 MPa, R=15 MPa, sehingga σ1=51 MPa dan σ2=21 MPa.</p>
-<h4>Contoh &amp; latihan</h4><p>Kesamaan tegangan normal menempatkan pusat tepat pada σ=36 MPa; geser menjadi radius. Latihan: untuk σx=σy=12 MPa dan τxy=5 MPa, tentukan radius. (kunci: 5 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Kesamaan tegangan normal menempatkan pusat tepat pada σ=36 MPa; geser menjadi radius. Latihan: untuk σx=σy=28 MPa dan τxy=9 MPa, tentukan jari-jari lingkaran Mohr (kunci: R = 9 MPa).</p>
 <h4>Batas Cakupan</h4><p>Persamaan ini menganggap keadaan tegangan bidang pada titik, material kontinu, dan komponen dinyatakan dalam sistem sumbu yang sama.</p>
 <h4>Keterkaitan</h4><p>Asumsi tersebut perlu diperiksa sebelum memakai prosedur numerik, terutama ketika soal mencampur kondisi bidang dan tiga dimensi.</p>
 <p><strong>Sumber:</strong> Gere dan Goodno, Mechanics of Materials, transformasi tegangan dan hubungan sudut Mohr.</p>
@@ -1102,7 +1102,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk σ=100 MPa, pusat lingkaran Mohr 50 MPa dan jari-jari 50 MPa; tegangan utama 100 MPa serta 0 MPa. Latihan: σ=60 MPa (kunci: C=30 MPa, R=30 MPa).</p>
 <h4>Batas Cakupan</h4><p>Kesepakatan hitungan tidak membuktikan asumsi beban sentris atau kualitas las; validasi model fisik tetap diperlukan.</p>
 <h4>Keterkaitan</h4><p>Komponen bidang las harus konsisten dengan lingkaran Mohr, termasuk tegangan geser maksimum dalam bidang sebesar R.</p>
-<p><strong>Sumber:</strong> Bandingkan transformasi dengan Gere dan Goodno atau Hibbeler, lalu lakukan pemeriksaan numerik memakai satuan MPa dan mm² secara seragam.</p>
+<p><strong>Sumber:</strong> AWS D1.1 Structural Welding Code; Hibbeler, Mechanics of Materials (10th ed., Bab 9).</p>
 </details>
 </details>
 <details><summary><h2>Bab 17: Pusat Lingkaran Mohr sebagai Tegangan Hidrostatik Bidang</h2></summary>
@@ -1298,7 +1298,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika ketebalan efektif turun dari 8 mm menjadi 6 mm sementara p dan r tetap, tegangan naik dengan rasio 8/6. Dari 48 MPa menjadi 64 MPa. Latihan: tebal turun dari 10 mm menjadi 8 mm, mula-mula 40 MPa (kunci: 50 MPa).</p>
 <h4>Batas Cakupan</h4><p>Daftar ini tidak menetapkan metode inspeksi, probabilitas kerusakan, atau penilaian retak; gunakan prosedur keselamatan yang disahkan.</p>
 <h4>Keterkaitan</h4><p>Perubahan tegangan nominal memberi petunjuk lokasi dan kondisi yang layak ditinjau lebih lanjut.</p>
-<p><strong>Sumber:</strong> Engineering LibreTexts, Thin-Walled Pressure Vessels; pedoman inspeksi bejana tekan yang berlaku.</p>
+<p><strong>Sumber:</strong> Engineering LibreTexts, Thin-Walled Pressure Vessels; API 510 Pressure Vessel Inspection Code.</p>
 </details>
 <details><summary><h3>F. Tegangan pada Bejana Bola dan Kepala Elipsoida Dinding Tipis Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
 <p><strong>Brief:</strong></p>
