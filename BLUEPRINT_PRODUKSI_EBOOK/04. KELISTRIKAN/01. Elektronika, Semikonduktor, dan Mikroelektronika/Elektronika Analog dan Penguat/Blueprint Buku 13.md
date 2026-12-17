@@ -67,7 +67,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Distorsi harmonik tertutup: $D_{cl} = \frac{D_{ol}}{1+A_{ol}\beta}$. Impedansi masukan series: $Z_{in,cl}=Z_{in}(1+T)$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Tahap penguat memiliki $Z_o=100\ \Omega$, $A_{ol}=1000$, $\beta=0{,}1$ ($T=100$). Impedansi keluaran turun drastis menjadi $Z_{out,cl}=100/101=0{,}99\ \Omega$. Latihan: Jika $Z_o$ op-amp adalah $150\ \Omega$ pada $1\text{ MHz}$ saat $T$ turun ke $10$, hitung $Z_{out,cl}$ pada frekuensi tersebut.</p>
   <h4>Batas Cakupan</h4><p>Reduksi distorsi hanya berlaku untuk frekuensi di mana *loop gain* masih besar ($|T| \gg 1$); tidak memperbaiki *slew-rate limiting* (non-linearitas sinyal besar).</p>
-  <h4>Keterkaitan</h4><p>Menyambung ke perilaku *open-loop output impedance* $Z_o$ kompleks saat mengemudikan beban kapasitif di Bab 11. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke perilaku *open-loop output impedance* $Z_o$ kompleks saat mengemudikan beban kapasitif di Bab 12. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
   <h4>Kesalahan umum</h4><p>Menganggap $Z_{out,cl}$ selalu nol pada frekuensi tinggi padahal $T(f)$ terus turun $-20\text{ dB/dek}$ sehingga $Z_{out,cl}$ naik menyerupai induktor.</p>
   </details>
   <details>
@@ -93,7 +93,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tegangan keluaran terbebani: $V_{out} = V_{ol} \cdot \frac{Z_L}{Z_o + Z_L}$, yang menciptakan kutub tambahan $f_{p,load} = \frac{1}{2\pi Z_o C_L}$ pada beban kapasitif.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Op-amp memiliki $Z_o=100\ \Omega$ menggerakkan beban kapasitif $C_L=10\text{ nF}$. Kutub tambahan terbentuk di $f_{p,load}=1/(2\pi\times 100\times 10^{-8})=159{,}2\text{ kHz}$. Jika GBW op-amp adalah $1\text{ MHz}$, kutub ini jatuh di bawah $f_{gc}$ dan menggerus margin fasa secara tajam. Latihan: Hitung frekuensi kutub beban jika $C_L=1\text{ nF}$ dan $Z_o=50\ \Omega$.</p>
   <h4>Batas Cakupan</h4><p>Tidak memodelkan parasitik paket PCB (induktansi bondwire) di atas $500\text{ MHz}$.</p>
-  <h4>Keterkaitan</h4><p>Menjadi model utama untuk seluruh Bab 11 (beban kapasitif) dan Bab 12 (transimpedance amplifier). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
+  <h4>Keterkaitan</h4><p>Menjadi model utama untuk seluruh Bab 11 (transimpedance amplifier) dan Bab 12 (beban kapasitif). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
   <h4>Kesalahan umum</h4><p>Memakai model op-amp ideal ($Z_o=0$, $C_{in}=0$) dalam simulasi stabilitas sehingga rangkaian yang tampak stabil di simulasi malah berosilasi di PCB.</p>
   </details>
 </details>
@@ -163,7 +163,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pergeseran fasa delay murni: $\Delta\phi_d(f) = -360^\circ \cdot f \cdot \tau_d$. RHP zero: $\angle(1-jf/f_z) = -\arctan(f/f_z)$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Loop kontrol analog-digital memiliki latensi $t_d=1\,\mu\text{s}$. Pada frekuensi crossover $f_{gc}=100\text{ kHz}$, kehilangan margin fasa mencapai $\Delta\phi = -360^\circ(10^5)(10^{-6}) = -36^\circ$ tanpa mengubah magnitudo sama sekali. Latihan: Tentukan batas maksimum $f_{gc}$ agar kehilangan fasa akibat delay $2\,\mu\text{s}$ tidak melebihi $15^\circ$.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan kompensasi *nulling resistor* RHP zero dalam IC CMOS difokuskan pada level aplikasi, bukan tata letak silikon.</p>
-  <h4>Keterkaitan</h4><p>Menyambung ke efek latensi loop kontrol dan stabilitas LDO/SMPS di Bab 17. Sumber: <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a> dan <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a>.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke efek latensi loop kontrol dan stabilitas LDO pada Bab 14. Sumber: <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a> dan <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a>.</p>
   <h4>Kesalahan umum</h4><p>Mencoba menstabilkan loop dengan RHP zero menggunakan kompensasi *lead* biasa yang malah memperparah lonjakan magnitudo di frekuensi tinggi.</p>
   </details>
 </details>
@@ -264,7 +264,7 @@
   <h4>Rumus &amp; prosedur</h4><p>$\angle(A_{ol}\beta) = \angle A_{ol} - \angle(1/\beta)$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika $1/\beta$ memiliki nol (naik $+20\text{ dB/dek}$) di $f_z=10\text{ kHz}$, maka pada kurva *loop gain* $A_{ol}\beta$ titik $10\text{ kHz}$ tersebut muncul sebagai <strong>kutub</strong> (turun $-20\text{ dB/dek}$, geseran fasa $-90^\circ$). Latihan: Gambarkan kemiringan $A_{ol}\beta$ antara $10\text{ kHz}$ dan $1\text{ MHz}$ jika $A_{ol}$ turun $-20\text{ dB/dek}$ dan $1/\beta$ naik $+20\text{ dB/dek}$.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada konfigurasi satu loop utama.</p>
-  <h4>Keterkaitan</h4><p>Menyambung ke analisis kapasitansi input $C_{in}$ (Bab 12) dan beban kapasitif (Bab 11). Sumber: <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke analisis kapasitansi input $C_{in}$ (Bab 11) dan beban kapasitif (Bab 12). Sumber: <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
   <h4>Kesalahan umum</h4><p>Menambahkan fasa $1/\beta$ ke fasa $A_{ol}$ alih-alih mengurangkannya saat menghitung fasa loop gain.</p>
   </details>
   <details>
@@ -290,7 +290,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk $C_f \ll C_{in}$: $C_f = \sqrt{\frac{C_{in}}{2\pi R_f f_u}}$ (target $\text{PM} \approx 45^\circ$); kalikan $2\times$ untuk $\text{PM} \approx 65^\circ$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Rangkaian I/V memiliki $R_f=100\text{ k}\Omega$, $C_{in}=100\text{ pF}$, op-amp $f_u=1\text{ MHz}$. Diperoleh $C_f = \sqrt{10^{-10}/(2\pi\cdot 10^5\cdot 10^6)} = 0{,}399\text{ pF}$ ($\text{PM}=45^\circ$). Digandakan menjadi $\approx 0{,}8\text{ pF}$–$1{,}0\text{ pF}$ untuk $\text{PM} \approx 65^\circ$. Latihan: Hitung $C_f$ jika $R_f$ dinaikkan menjadi $1\text{ M}\Omega$.</p>
   <h4>Batas Cakupan</h4><p>Pada nilai $C_f < 1\text{ pF}$, kapasitansi parasitik papan PCB ($0{,}2\text{--}1\text{ pF}$) sudah setara atau lebih besar dari nilai teoritis.</p>
-  <h4>Keterkaitan</h4><p>Menyambung langsung ke Bab 12 (TIA) dan Analog Devices MT-059. Sumber: <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke Bab 11 (TIA) dan Analog Devices MT-059. Sumber: <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
   <h4>Kesalahan umum</h4><p>Memasang $C_f$ terlalu besar sehingga lebar pita sinyal terpotong jauh di bawah kebutuhan sistem.</p>
   </details>
   <details>
@@ -417,7 +417,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kondisi aman memerlukan dua batas Gain Margin: $\text{GM}_{\text{low}} < 0\text{ dB}$ dan $\text{GM}_{\text{high}} > 0\text{ dB}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Rangkaian komposit dua op-amp memiliki fasa $-195^\circ$ di $50\text{ kHz}$ (saat $|T|=+20\text{ dB}$), lalu pulih menjadi $-125^\circ$ di $500\text{ kHz}$ ($|T|=0\text{ dB}$). Secara linear sistem stabil ($\text{PM}=55^\circ$), namun jika transien besar memangkas gain sebesar $20\text{ dB}$, titik potong jatuh ke $50\text{ kHz}$ dan rangkaian langsung berosilasi. Latihan: Gambarkan sketsa kurva Nyquist sistem stabil bersyarat.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup analisis siklus batas non-linear (*describing function* dibahas singkat di Bab 19).</p>
-  <h4>Keterkaitan</h4><p>Sangat relevan bagi desain penguat komposit (Bab 14) dan loop audio presisi. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a>.</p>
+  <h4>Keterkaitan</h4><p>Sangat relevan bagi desain penguat komposit (Bab 13) dan loop audio presisi. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a>.</p>
   <h4>Kesalahan umum</h4><p>Menganggap sistem dengan $\text{PM}=55^\circ$ pasti aman dari osilasi tanpa memeriksa apakah fasa pernah melewati $-180^\circ$ di bawah $f_{gc}$.</p>
   </details>
   <details>
@@ -430,7 +430,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Closed-loop magnitude: $M(j\omega) = \left|\frac{T(j\omega)}{1+T(j\omega)}\right|$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pada Nichols Chart, jarak vertikal kurva ke garis $0\text{ dB}$ pada sudut $-180^\circ$ langsung menunjukkan GM, sedangkan jarak horizontal ke $-180^\circ$ pada garis $0\text{ dB}$ menunjukkan PM. Latihan: Tentukan koordinat titik kritis dan arti kurva yang menyentuh kontur $M=+3\text{ dB}$.</p>
   <h4>Batas Cakupan</h4><p>Digunakan sebagai referensi pelengkap visualisasi.</p>
-  <h4>Keterkaitan</h4><p>Menyambung ke alat simulasi perangkat lunak (MATLAB/Python control) di Bab 19. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a>.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke simulasi injeksi loop gain SPICE di Bab 7 serta verifikasi studi kasus di Bab 19. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/4080254925001.mp4/subassets/opamps-stability-phase-margin-presentation-quiz.pdf">TI Precision Labs Stability</a>.</p>
   <h4>Kesalahan umum</h4><p>Menggambar kurva fasa tanpa *unwrap* saat menggunakan skrip komputer sehingga grafik melompat dari $-180^\circ$ ke $+180^\circ$.</p>
   </details>
   <details>
@@ -483,7 +483,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengimplementasikan *Tian probe* di SPICE menggunakan <code>.step param</code> untuk menghitung *loop gain* eksak dari matriks 2x2.</p>
   <h4>Poin bahasan</h4><p>Keunggulan metode Tian (2001) dibanding Middlebrook (akurat untuk *forward path* dan ketidakcocokan impedansi ekstrem); sintaks <code>.measure</code> dan *waveform arithmetic* pada LTspice; penempatan probe di dalam loop.</p>
-  <h4>Definisi &amp; notasi</h4><p>Return ratio eksak Tian: $T_{\text{Tian}} = -\frac{1}{1 - 2(A D - B C) + A + D}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Return ratio eksak Tian: $T_{\text{Tian}} = -\frac{1}{1 - 2(A D - B C) + A + D}$, dengan $A, B, C, D$ merupakan komponen respons tegangan dan arus yang diukur dari dua simulasi injeksi terpisah (sumber tegangan dan sumber arus).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ekspresi praktis LTspice: <code>1 / (1 / (2*(I(Vi)@1*V(x)@2 - V(x)@1*I(Vi)@2) + V(x)@1 + I(Vi)@2) - 1)</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pada penguat transimpedansi dengan $C_f$ besar, jalur umpan balik memiliki *feedforward* signifikan dari input ke output. Metode Tian berhasil memisahkan efek tersebut sehingga pembacaan PM selaras dengan *step response* transien ($\text{PM}=52^\circ$ vs prediksi naif $44^\circ$). Latihan: Sebutkan dua parameter <code>.step</code> yang dijalankan metode Tian.</p>
   <h4>Batas Cakupan</h4><p>Memerlukan titik potong tunggal yang memutus semua jalur umpan balik aktif.</p>
@@ -614,7 +614,7 @@
   <h4>Rumus &amp; prosedur</h4><p>$\sin(\phi_{\max}) = \frac{1-\alpha}{1+\alpha}$; frekuensi puncak fasa: $\omega_m = \sqrt{\omega_z \omega_p}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk menyuntikkan fasa tambahan $\phi_{\max}=45^\circ$, dibutuhkan $\alpha = (1-\sin 45^\circ)/(1+\sin 45^\circ) = 0{,}1716$ (rasio $\omega_p/\omega_z=5{,}83$). Jika $f_{gc}$ baru di $100\text{ kHz}$, maka $f_z = 100/\sqrt{5{,}83} = 41{,}4\text{ kHz}$ dan $f_p = 241{,}4\text{ kHz}$. Latihan: Hitung nilai $\alpha$ untuk tambahan fasa maksimum $30^\circ$.</p>
   <h4>Batas Cakupan</h4><p>Sulit menghasilkan dorongan fasa $>60^\circ$ dalam satu tahap karena menuntut rasio $\alpha < 0{,}07$ (penguatan derau $>23\text{ dB}$).</p>
-  <h4>Keterkaitan</h4><p>Menyambung ke kompensator Tipe II dan Tipe III (Bab 17) serta *feedback capacitor* (Bab 12). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke kompensasi *feedback capacitor* pada Bab 10 dan Bab 11. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
   <h4>Kesalahan umum</h4><p>Lupa memperhitungkan bahwa penguatan *lead* mendorong $f_{gc}$ bergeser ke kanan sehingga $\phi_{\max}$ meleset dari titik crossover aktual.</p>
   </details>
   <details>
@@ -627,7 +627,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sama seperti kombinasi rumus Subbab 9.A dan 9.B yang dipisahkan minimal satu dekade.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Loop kontrol servo memerlukan *error steady-state* nol (gain DC besar) dan $\text{PM}=60^\circ$ pada $f_{gc}=500\text{ Hz}$. Jaringan lag bekerja di $1\text{--}10\text{ Hz}$ sedangkan jaringan lead memusatkan dorongan fasa $+45^\circ$ di $500\text{ Hz}$. Latihan: Jelaskan urutan langkah perancangan *lead-lag* yang tidak saling mengganggu.</p>
   <h4>Batas Cakupan</h4><p>Kompensasi ruang keadaan/digital dibahas di bidang kendali lanjut.</p>
-  <h4>Keterkaitan</h4><p>Cikal bakal langsung kompensator Tipe III pada regulator switching (Bab 17). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke implementasi kompensasi eksternal op-amp (Bab 10) serta stabilitas regulator linier LDO (Bab 14). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan $\omega_{z1}$ dan $\omega_{z2}$ terlalu rapat sehingga saling mendistorsi perhitungan sudut fasa maksimum.</p>
   </details>
   <details>
@@ -640,7 +640,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika jalur *feedforward* murni di luar loop, penyebut $1+T(s)$ tetap sama; hanya pembilang yang memperoleh nol baru.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Menambahkan $C_{ff}$ paralel resistor atas pembagi tegangan umpan balik LDO menciptakan pasangan zero-pole yang menaikkan PM lokal tanpa harus mengubah kompensasi internal IC. Latihan: Mengapa nilai $C_{ff}$ yang terlalu besar tetap berisiko menaikkan *ripple* keluaran?</p>
   <h4>Batas Cakupan</h4><p>Kompensasi *feedforward* sensitif terhadap akurasi pencocokan parameter komponen.</p>
-  <h4>Keterkaitan</h4><p>Berkaitan dengan *Miller feedforward* dan Bab 17 (regulator LDO). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan dengan *Miller feedforward* dan Bab 14 (regulator LDO). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.analog.com/media/en/training-seminars/tutorials/mt-033.pdf">ADI MT-033</a>.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan *feedforward* dengan *positive feedback* tanpa memeriksa topologi penjumlahannya.</p>
   </details>
   <details>
@@ -670,8 +670,8 @@
   <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut kapasitor umpan balik: $f_f = \frac{1}{2\pi R_f C_f}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Nilai awal praktis (target $\text{PM}\approx 65^\circ$): $C_f \approx \sqrt{\frac{C_{in}}{\pi R_f f_u}}$ atau $C_f = C_{in} \cdot (R_i/R_f)$ untuk kompensasi *pole-zero cancellation* pada penguat resistif.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Penguat non-inverting $R_i=1\text{ k}\Omega$, $R_f=9\text{ k}\Omega$, dengan $C_{in}=10\text{ pF}$. Untuk menyamakan konstanta waktu $R_f C_f = R_i C_{in}$, diperlukan $C_f = 10\text{ pF} \times (1/9) = 1{,}11\text{ pF}$. Latihan: Hitung $C_f$ jika $R_f=100\text{ k}\Omega$ dan $R_i=10\text{ k}\Omega$ dengan $C_{in}=15\text{ pF}$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak efektif bila penyebab osilasi adalah beban kapasitif $C_L$ murni di output tanpa isolasi (lihat Bab 11).</p>
-  <h4>Keterkaitan</h4><p>Menyambung langsung ke Bab 12 (TIA) dan Analog Devices MT-059. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.ti.com/lit/pdf/SLVA381">TI SLVA381B</a>.</p>
+  <h4>Batas Cakupan</h4><p>Tidak efektif bila penyebab osilasi adalah beban kapasitif $C_L$ murni di output tanpa isolasi (lihat Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke Bab 11 (TIA) dan Analog Devices MT-059. Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.ti.com/lit/pdf/SLVA381">TI SLVA381B</a>.</p>
   <h4>Kesalahan umum</h4><p>Memakai kapasitor terlalu kecil yang ternyata kalah besar oleh kapasitansi parasitik *pad* SMD $0805$ ($\sim 0{,}5\text{ pF}$).</p>
   </details>
   <details>
@@ -696,8 +696,8 @@
   <h4>Definisi &amp; notasi</h4><p>Dual-feedback compensation: $R_f$ besar mengambil sinyal DC di belakang $R_{iso}$, sedangkan $C_f$ mengambil sinyal AC cepat langsung dari pin output op-amp.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan pemilihan frekuensi peralihan: $\frac{1}{2\pi R_f C_f} \ll \frac{1}{2\pi R_{iso} C_L}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Beban $C_L=100\text{ nF} \parallel R_L=1\text{ k}\Omega$. Jika hanya memakai $R_{iso}=100\ \Omega$ di luar loop, galat tegangan DC mencapai $-9{,}1\%$. Dengan *dual-feedback*, galat DC kembali menjadi $\approx 0\%$ karena $R_f$ terhubung di simpul beban. Latihan: Mengapa $R_{iso}$ tidak boleh terlalu kecil ($<5\ \Omega$) meski memakai *dual-feedback*?</p>
-  <h4>Batas Cakupan</h4><p>Analisis mendalam perhitungan optimum $R_{iso}$, $R_f$, dan $C_f$ disajikan penuh di Bab 11.</p>
-  <h4>Keterkaitan</h4><p>Jembatan langsung menuju Bab 11 (Stabilitas Beban Kapasitif). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.ti.com/lit/pdf/SLVA381">TI SLVA381B</a>.</p>
+  <h4>Batas Cakupan</h4><p>Analisis mendalam perhitungan optimum $R_{iso}$, $R_f$, dan $C_f$ disajikan penuh di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung menuju Bab 12 (Stabilitas Beban Kapasitif). Sumber: <a href="https://www.ti.com/lit/wp/sboa626/sboa626.pdf?ts=1774367708944">TI SBOA626</a> dan <a href="https://www.ti.com/lit/pdf/SLVA381">TI SLVA381B</a>.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan $R_f$ dan $C_f$ ke simpul yang sama sehingga jalur AC cepat tidak terpisah dari beban $C_L$.</p>
   </details>
   <details>
