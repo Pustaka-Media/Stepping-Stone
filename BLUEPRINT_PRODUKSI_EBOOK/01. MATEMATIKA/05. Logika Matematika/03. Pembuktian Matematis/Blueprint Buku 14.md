@@ -833,7 +833,7 @@
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Klaim: jika $n$ bilangan bulat genap, maka $n^2$ genap. Andaikan $n$ genap. Menurut definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $m=3k$. Maka $n^2=(2k)^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb{Z}$, definisi genap memberi bahwa $n^2$ genap. Seluruh kesimpulan ini berada di bawah asumsi bahwa $n$ genap.</li>
+<li><strong>Contoh:</strong> Klaim: jika $n$ bilangan bulat genap, maka $n^2$ genap. Andaikan $n$ genap. Menurut definisi bilangan genap, terdapat $k\in\mathbb{Z}$ sehingga $n=2k$. Maka $n^2=(2k)^2=4k^2=2(2k^2)$. Karena $2k^2\in\mathbb{Z}$, definisi genap memberi bahwa $n^2$ genap. Seluruh kesimpulan ini berada di bawah asumsi bahwa $n$ genap.</li>
 <li><strong>Latihan 1:</strong> Dalam klaim “jika $x>2$, maka $x+1>3$”, tandai asumsi sementara. <strong>Kunci:</strong> Asumsinya ialah $x>2$. Dari kedua ruas dapat ditambah $1$, sehingga $x+1>3$; hasil ditulis sebagai konsekuensi asumsi itu.</li>
 <li><strong>Latihan 2:</strong> Apakah “andaikan $m$ ganjil” menyatakan bahwa semua bilangan bulat $m$ ganjil? <strong>Kunci:</strong> Tidak. Frasa itu membatasi argumen pada nilai $m$ yang memenuhi asumsi, atau menjadi premis dalam klaim bersyarat yang sedang dibahas.</li>
 </ul>
@@ -876,7 +876,7 @@
 <ul>
 <li><strong>Contoh:</strong> Kurang jelas: “Misalkan $x>0$. Maka $x^2>0$. Jadi, untuk semua bilangan real, kuadratnya positif.” Perbaikan: “Tetapkan $x\in\mathbb{R}$ dengan $x>0$. Karena hasil kali dua bilangan positif positif, $x^2=x\cdot x>0$. Jadi, setiap bilangan real positif memiliki kuadrat positif.” Perbaikan menghindari kesimpulan keliru tentang semua bilangan real, karena $0^2=0$.</li>
 <li><strong>Latihan 1:</strong> Perbaiki “Ambil $a\ne0$. Maka $1/a$ terdefinisi. Semua bilangan memiliki kebalikan.” <strong>Kunci:</strong> “Untuk setiap $a\in\mathbb{R}$ dengan $a\ne0$, invers perkalian $1/a$ terdefinisi. Pernyataan ini tidak mencakup $a=0$.”</li>
-<li><strong>Latihan 2:</strong> Identifikasi cakupan pada “Untuk $n$ genap, tulis $m=3k$ dengan $k\in\mathbb{Z}$.” <strong>Kunci:</strong> Premis lokalnya adalah $n$ bilangan genap; definisi genap menjamin adanya bilangan bulat $k$. Pernyataan itu tidak menyatakan representasi tersebut bagi setiap bilangan bulat.</li>
+<li><strong>Latihan 2:</strong> Identifikasi cakupan pada “Untuk $n$ genap, tulis $n=2k$ dengan $k\in\mathbb{Z}$.” <strong>Kunci:</strong> Premis lokalnya adalah $n$ bilangan genap; definisi genap menjamin adanya bilangan bulat $k$. Pernyataan itu tidak menyatakan representasi tersebut bagi setiap bilangan bulat.</li>
 </ul>
 
 <h4>Batas Cakupan</h4>
@@ -908,7 +908,7 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p><strong>Hipotesis</strong> adalah premis yang diberikan atau diasumsikan dalam klaim tertentu. <strong>Kesimpulan</strong> adalah pernyataan yang hendak diperoleh dari premis. <strong>Teorema</strong> adalah pernyataan yang telah dibuktikan berdasarkan dasar yang diakui. <strong>Definisi</strong> menetapkan arti suatu istilah, misalnya bilangan bulat $n$ disebut genap jika terdapat $k\in\mathbb{Z}$ sehingga $m=3k$. Label-label ini menandai fungsi kalimat, bukan tingkat kebenaran intuitifnya.</p>
+<p><strong>Hipotesis</strong> adalah premis yang diberikan atau diasumsikan dalam klaim tertentu. <strong>Kesimpulan</strong> adalah pernyataan yang hendak diperoleh dari premis. <strong>Teorema</strong> adalah pernyataan yang telah dibuktikan berdasarkan dasar yang diakui. <strong>Definisi</strong> menetapkan arti suatu istilah, misalnya bilangan bulat $n$ disebut genap jika terdapat $k\in\mathbb{Z}$ sehingga $n=2k$. Label-label ini menandai fungsi kalimat, bukan tingkat kebenaran intuitifnya.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk memeriksa status suatu kalimat: (1) tanyakan apakah kerangka menetapkannya sebagai dasar; (2) jika tidak, periksa apakah kalimat itu mendefinisikan istilah; (3) jika bukan, tentukan apakah ia premis, hasil terdahulu, atau sasaran; (4) bila menjadi sasaran, jangan menggunakannya sebagai alasan sebelum dibuktikan; (5) cantumkan rujukan atau bukti bagi hasil terdahulu yang dipakai.</p>
@@ -916,7 +916,7 @@
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Klaim “jumlah dua bilangan genap adalah genap” bukan definisi bilangan genap. Untuk membuktikannya, misalkan $a$ dan $b$ genap. Berdasarkan definisi, ada $k,m\in\mathbb{Z}$ sehingga $a=2k$ dan $b=2m$. Maka $a+b=2k+2m=2(k+m)$. Karena $k+m\in\mathbb{Z}$, definisi genap menunjukkan $a+b$ genap. Definisi dipakai sebagai dasar istilah; klaim jumlahnya diperoleh melalui argumen.</li>
-<li><strong>Latihan 1:</strong> Kelompokkan kalimat “$n$ genap jika ada $k\in\mathbb{Z}$ dengan $m=3k$.” <strong>Kunci:</strong> Definisi bilangan genap, bukan teorema tentang jumlah atau hasil operasi.</li>
+<li><strong>Latihan 1:</strong> Kelompokkan kalimat “$n$ genap jika ada $k\in\mathbb{Z}$ dengan $n=2k$.” <strong>Kunci:</strong> Definisi bilangan genap, bukan teorema tentang jumlah atau hasil operasi.</li>
 <li><strong>Latihan 2:</strong> Dalam pembuktian klaim $P\Rightarrow Q$, apakah $Q$ boleh dipakai sebagai alasan sebelum diturunkan? <strong>Kunci:</strong> Tidak, kecuali $Q$ telah tersedia sebagai hasil terdahulu yang sah dan konteksnya sesuai. Jika $Q$ adalah sasaran, penggunaannya sebagai premis akan mengandaikan hal yang perlu dibuktikan.</li>
 </ul>
 
@@ -2653,7 +2653,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 <h4>Contoh &amp; latihan</h4>
 <ul>
 <li><strong>Contoh:</strong> Klaim: jika $r=p/q$ rasional dan $r>0$, maka $r+1>0$. Pembukaan dan bukti: “Misalkan $r=p/q$ dengan $p,q\in\mathbb{Z}$, $q\ne0$, dan $r>0$. Akan ditunjukkan bahwa $r+1>0$. Karena $r>0$ dan $1>0$, menambahkan $1$ pada kedua ruas dari $r>0$ memberi $r+1>1$, dan karena $1>0$, sifat transitif menghasilkan $r+1>0$. Jadi, $r+1>0$.” Pembukaan menyebut objek, syarat, dan sasaran secara langsung.</li>
-<li><strong>Latihan 1:</strong> Tulis pembukaan untuk membuktikan bahwa jika $x>4$, maka $2x-3>5$. <strong>Kunci:</strong> “Misalkan $x>2$. Akan ditunjukkan bahwa $3x+1>7$.”</li>
+<li><strong>Latihan 1:</strong> Tulis pembukaan untuk membuktikan bahwa jika $x>2$, maka $3x+1>7$. <strong>Kunci:</strong> “Misalkan $x>2$. Akan ditunjukkan bahwa $3x+1>7$.”</li>
 <li><strong>Latihan 2:</strong> Tulis pembukaan untuk klaim $r+2$ rasional ketika $r=p/q$ rasional. <strong>Kunci:</strong> “Misalkan $r=p/q$ dengan $p,q\in\mathbb{Z}$ dan $q\ne0$. Akan ditunjukkan bahwa $r+2$ rasional.”</li>
 </ul>
 
@@ -2775,7 +2775,7 @@ Setiap baris mempertahankan nilai ekspresi.</li>
 
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Klaim: jika $x>4$, maka $2x-3>5$. Bukti: “Misalkan $x>2$. Karena $3>0$, diperoleh $3x>6$. Menambahkan $1$ pada kedua ruas memberi $3x+1>7$. Jadi, klaim tersebut terbukti. $\square$” Simpulan merujuk pada klaim, kemudian penanda mengakhiri bukti.</li>
+<li><strong>Contoh:</strong> Klaim: jika $x>2$, maka $3x+1>7$. Bukti: “Misalkan $x>2$. Karena $3>0$, diperoleh $3x>6$. Menambahkan $1$ pada kedua ruas memberi $3x+1>7$. Jadi, klaim tersebut terbukti. $\square$” Simpulan merujuk pada klaim, kemudian penanda mengakhiri bukti.</li>
 <li><strong>Latihan 1:</strong> Tambahkan penutup pada bukti bahwa $x>1$ mengakibatkan $2x+4>6$. <strong>Kunci:</strong> “Dari $x>1$, karena $2>0$ diperoleh $2x>2$. Setelah menambahkan $4$, didapat $2x+4>6$. Jadi, klaim terbukti. $\square$”</li>
 <li><strong>Latihan 2:</strong> Perbaiki akhir bukti berikut: “Karena $r=p/q$, maka $r+1=(p+q)/q$.” <strong>Kunci:</strong> Tambahkan syarat $q\ne0$ dan simpulan: “Misalkan $r=p/q$ dengan $q\ne0$. Maka $r+1=(p+q)/q$, yang merupakan bilangan rasional. Jadi, $r+1$ rasional. $\square$”</li>
 </ul>
