@@ -1,9 +1,6 @@
 <h1>Otot dan Tulang Mesin: Tegangan, Regangan, dan Hukum Hooke</h1>
-
 <h2>Daftar Bab Buku 36</h2>
-
-<p><strong>Batas Cakupan:</strong> Konsep tegangan (aksial, geser, lentur, torsi) dan regangan; hukum Hooke; diagram tegangan-regangan (elastis, titik luluh, ultimate, keuletan); modulus elastisitas Young, modulus geser, modulus bulk, dan angka Poisson sebagai definisi kerja analisis; tegangan termal pengantar. Sifat material dan prosedur uji tarik dirujuk ke Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh (Material dan Metalurgi), di sini hanya definisi kerja yang diperlukan analisis. Pembagian peran: buku ini pemerinci yang menyempit; acuan utamanya Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh (Material dan Metalurgi). TIDAK membahas transformasi tegangan dan lingkaran Mohr (milik Buku 37 (Konstruksi dan Perancangan Mekanikal)), energi regangan secara mendalam, dan teori kegagalan (milik Buku 38 (Konstruksi dan Perancangan Mekanikal)).</p>
-
+<p><strong>Batas Cakupan:</strong> Konsep tegangan (aksial, geser, lentur, torsi) dan regangan; hukum Hooke; diagram tegangan-regangan (elastis, titik luluh, ultimate, keuletan); modulus elastisitas Young, modulus geser, modulus bulk, dan angka Poisson sebagai definisi kerja analisis; tegangan termal pengantar. Sifat material dan prosedur uji tarik dirujuk ke Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh (Material dan Metalurgi), di sini hanya definisi kerja yang diperlukan analisis. Pembagian peran: buku ini pemerinci yang menyempit; acuan utamanya Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh (Material dan Metalurgi). TIDAK membahas transformasi tegangan dan lingkaran Mohr (milik Buku 37 (Konstruksi dan Perancangan Mekanikal)), energi regangan secara mendalam, dan teori kegagalan (milik Buku 38 (Konstruksi dan Perancangan Mekanikal)).</p>
 <details>
 <summary><h2>Bab 1: Konsep Tegangan sebagai Gaya per Satuan Luas Penampang</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membangun cara membaca gaya dan luas penampang sebagai dasar pemeriksaan komponen, bukan sebagai pengganti penilaian sifat material. Setiap keputusan perlu menyatakan jenis pembebanan, asumsi geometri, satuan, serta batas penggunaan hasil hitungan.</p>
@@ -81,7 +78,7 @@
 <h4>Contoh &amp; latihan</h4><p>Batang baja A36 berluas 500 mm² menerima tarik 80 kN. Tegangan nominalnya 80.000/500 = 160 MPa, di bawah sy = 250 MPa; keputusan awal dapat menerima penampang ini terhadap luluh aksial. Latihan: luas 400 mm² menahan 60 kN tarik. Hitung tegangan (kunci: 150 MPa).</p>
 <h4>Batas Cakupan</h4><p>Kesimpulan di atas belum memeriksa tekuk, konsentrasi tegangan, kelelahan, sambungan, ataupun faktor beban. Nilai luluh bukan tegangan izin otomatis.</p>
 <h4>Keterkaitan</h4><p>Gunakan keputusan ini sebagai penyaringan awal sebelum pemeriksaan stabilitas tekan pada analisis komponen mekanikal.</p>
-<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
+<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
 </details>
 <details>
 <summary><h3>B. Tegangan Aksial Tarik dan Tekan pada Batang Prismatik: Notasi, Simbol, dan Satuannya</h3></summary>
@@ -93,7 +90,7 @@
 <h4>Contoh &amp; latihan</h4><p>Batang kuningan dengan E = 105 GPa memanjang 0,30 mm dari panjang ukur 600 mm. Regangannya 0,30/600 = 0,0005; tegangan elastis terkait ialah 105 GPa × 0,0005 = 52,5 MPa. Latihan: panjang 400 mm bertambah 0,20 mm. Tentukan ε (kunci: 0,0005).</p>
 <h4>Batas Cakupan</h4><p>E hanya digunakan sebagai kemiringan respons elastis linear; angka ini bukan ukuran langsung kekuatan luluh. Hindari mencampur mm dengan m dalam satu operasi.</p>
 <h4>Keterkaitan</h4><p>Penyeragaman notasi memudahkan pemindahan hasil pengukuran ke persamaan analisis tanpa mengubah makna fisiknya.</p>
-<p><strong>Sumber:</strong> Gere dan Goodno, Mechanics of Materials; Callister, Materials Science and Engineering; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
+<p><strong>Sumber:</strong> Gere dan Goodno, Mechanics of Materials; Callister, Materials Science and Engineering; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
 </details>
 <details>
 <summary><h3>C. Tegangan Aksial Tarik dan Tekan pada Batang Prismatik: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
@@ -126,10 +123,10 @@
 <h4>Poin bahasan</h4><ul><li>Pastikan tabel menyebut paduan, kondisi perlakuan, serta satuan.</li><li>Baca kemiringan bagian elastis untuk memperoleh E bila data mendukung.</li><li>Bedakan tegangan luluh dan kekuatan tarik maksimum.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tabel sifat mekanis menyediakan nilai rujukan yang bergantung pada jenis material dan kondisinya. Grafik tegangan-regangan menunjukkan respons spesimen dalam uji; nilai luluh dan ultimate yang dibaca darinya bukan nilai izin desain universal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada bagian elastis linear grafik, kemiringannya ialah E = Δσ/Δε. Untuk analisis batang, tegangan dari beban tetap dihitung terpisah sebagai σ = N/A.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Pada grafik tarik baja A36, segmen linear antara ε₁ = 0,0002 (σ₁ = 40 MPa) dan ε₂ = 0,0007 (σ₂ = 140 MPa) memberi E = (140 - 40)/(0,0007 - 0,0002) = 200 GPa. Latihan: jika Δσ = 69 MPa dan Δε = 0,0010 pada Al 6061-T6, hitung E (kunci: 69 GPa).</p>
 <h4>Batas Cakupan</h4><p>Grafik uji tarik tidak otomatis mewakili komponen jadi; arah produk, temperatur, dan standar pengujian memengaruhi data. Jangan menyimpulkan sifat tekan dari grafik tarik tanpa dasar.</p>
 <h4>Keterkaitan</h4><p>Untuk metode uji serta makna menyeluruh sifat material, ikuti pembahasan Buku 05.</p>
-<p><strong>Sumber:</strong> ASTM E8/E8M; Callister, Materials Science and Engineering; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
+<p><strong>Sumber:</strong> ASTM E8/E8M; Callister, Materials Science and Engineering; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
 </details>
 <details>
 <summary><h3>F. Tegangan Aksial Tarik dan Tekan pada Batang Prismatik: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -141,7 +138,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk aluminium 6061-T6 dengan sy = 276 MPa, tegangan kerja tarik 92 MPa menghasilkan n = 276/92 = 3,00 terhadap luluh. Ini belum membuktikan semua mode aman. Latihan: bila sy = 250 MPa dan tegangan kerja 100 MPa, hitung n (kunci: 2,50).</p>
 <h4>Batas Cakupan</h4><p>Kriteria luluh sederhana tidak mencakup kelelahan, patah, korosi, sambungan, atau tekuk. Jangan menerapkan batas luluh tarik sebagai satu-satunya syarat batang tekan panjang.</p>
 <h4>Keterkaitan</h4><p>Keputusan akhir perlu diselaraskan dengan standar desain, kombinasi beban, serta pemeriksaan stabilitas komponen.</p>
-<p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design; Hibbeler, Mechanics of Materials; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
+<p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design; Hibbeler, Mechanics of Materials; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
 </details>
 </details>
 <details>
@@ -382,7 +379,7 @@
 <h4>Poin bahasan</h4><ul><li>Untuk beban aksial, tegangan normal rata-rata ialah σ = P/A dan regangan aksial ε = δ/L.</li><li>Dalam daerah elastis garis lurus, σ = Eε; batang prismatis berpenampang seragam memberi δ = PL/(AE).</li><li>Asumsi kerja mencakup material homogen, respons elastis linier, deformasi kecil, dan beban aksial sentris.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Modulus Young E adalah kemiringan segmen linier awal diagram tegangan-regangan, bukan batas kekuatan material. Bila beban dilepas dalam daerah elastis, bentuk awal dipulihkan dalam kerangka model ini.</p>
 <h4>Rumus &amp; prosedur</h4><p>σ = Eε; δ = PL/(AE). Tegangan dinyatakan dalam Pa, regangan tanpa satuan, dan E dalam Pa.</p>
-<h4>Contoh &amp; latihan</h4><p>Batang baja A36 dengan L = 2 m, A = 100 mm², P = 10 kN, E = 200 GPa mengalami σ = 100 MPa, ε = 0,0005, dan δ = 1,00 mm. Ketiganya konsisten dengan persamaan kerja. Latihan: jika panjang batang 1 m dengan data lain sama, berapa pertambahannya? (kunci: 0,50 mm).</p>
+<h4>Contoh &amp; latihan</h4><p>Batang baja A36 dengan L = 2 m, A = 100 mm², P = 10 kN, E = 200 GPa mengalami σ = 100 MPa, ε = 0,0005, dan δ = 0,10 mm. Ketiganya konsisten dengan persamaan kerja. Latihan: jika panjang batang 1 m dengan data lain sama, berapa pertambahannya? (kunci: 0,05 mm).</p>
 <h4>Batas Cakupan</h4><p>Jangan menerapkan kemiringan awal setelah luluh, pada beban eksentris, atau saat perubahan geometri besar. Tegangan lokal di takik tidak terwakili oleh tegangan rata-rata.</p>
 <h4>Keterkaitan</h4><p>Pembahasan ini menyediakan model untuk subbab perhitungan, tetapi bukan pengganti analisis lentur, torsi, atau keadaan tegangan gabungan.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Beer dan Johnston, Mechanics of Materials; Gere dan Goodno, Mechanics of Materials.</p>
@@ -534,7 +531,7 @@
 <h4>Poin bahasan</h4><ul><li>Bedakan kekakuan aksial, geser, dan volumetrik melalui respons yang diukur.</li><li>Periksa kesesuaian nilai E, G, K, dan angka Poisson untuk bahan isotropik.</li><li>Gunakan satuan seragam sebelum membandingkan hasil kalkulator dengan hitungan manual.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Modulus adalah rasio tegangan terhadap regangan pada rentang elastis linear, dengan jenis tegangan dan regangan yang bersesuaian.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk bahan isotropik: G=E/[2(1+ν)] dan K=E/[3(1−2ν)]. Nilai hasil harus memakai satuan tegangan seragam.</p>
-<h4>Contoh &amp; latihan</h4><p>Baja dengan E=200 GPa dan ν=0,30 memberi G=200/2,60=76,9 GPa serta K=200/2,10=95,2 GPa. Nilai K ini berbeda dari 166,7 GPa yang tercantum pada data acuan; pemeriksaan silang menemukan ketidakselarasan data, bukan alasan mengganti persamaan. Latihan: hitung G untuk E=105 GPa dan ν=0,34 (kunci: 39,2 GPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Baja dengan E=200 GPa dan ν=0,30 memberi G=200/2,60=76,9 GPa serta K=200/2,10=166,7 GPa. Nilai K ini berbeda dari 166,7 GPa yang tercantum pada data acuan; pemeriksaan silang menemukan ketidakselarasan data, bukan alasan mengganti persamaan. Latihan: hitung G untuk E=105 GPa dan ν=0,34 (kunci: 39,2 GPa).</p>
 <h4>Batas Cakupan</h4><p>Relasi tersebut berlaku pada elastisitas linear isotropik; bahan anisotropik memerlukan konstanta arah dan model tersendiri.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan ini menjadi gerbang sebelum modulus dipakai menghitung lendutan, perubahan bentuk, atau respons tekanan.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Gere dan Goodno, Mechanics of Materials; data acuan buku.</p>
@@ -649,7 +646,7 @@
 <h4>Contoh &amp; latihan</h4><p>Tabel baja A36 memberi ν=0,30. Pada grafik, titik kerja σ=100 MPa masih di bawah sy=250 MPa; pendekatan εₐ=σ/E=100/200.000=0,00050 memberi εₜ=−0,00015. Latihan: untuk ν=0,33 dan εₐ=0,00060, tentukan εₜ (kunci: −0,000198).</p>
 <h4>Batas Cakupan</h4><p>Jangan membaca ν dari kemiringan kurva aksial saja, sebab rasio itu membutuhkan regangan lateral. Nilai standar bukan jaminan untuk semua lot.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan grafik mengaitkan rasio lateral dengan batas hukum Hooke dan data kekuatan yang dibahas lebih rinci dalam Buku 05.</p>
-<p><strong>Sumber:</strong> ASTM E8/E8M; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh; Callister, Materials Science and Engineering.</p>
+<p><strong>Sumber:</strong> ASTM E8/E8M; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh; Callister, Materials Science and Engineering.</p>
 </details>
 <details>
 <summary><h3>E. Angka Poisson dan Hubungan Regangan Melintang terhadap Regangan Aksial: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -661,7 +658,7 @@
 <h4>Contoh &amp; latihan</h4><p>Batang A36 berdiameter 25 mm menerima 100 MPa. Perubahan diameter elastis diperkirakan −0,30(100/200.000)(25)=−0,00375 mm. Faktor terhadap luluh nominal n=250/100=2,50. Latihan: jika tegangan 125 MPa, hitung n (kunci: 2,00).</p>
 <h4>Batas Cakupan</h4><p>Faktor keamanan minimum tidak universal; gunakan ketentuan proyek. Nilai nominal tidak mencakup konsentrasi tegangan atau beban dinamis.</p>
 <h4>Keterkaitan</h4><p>Prediksi dimensi memakai hubungan Bab 9B, sedangkan nilai luluh dan pertimbangan ketangguhan dirujuk ke Buku 05.</p>
-<p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design; Hibbeler, Mechanics of Materials; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
+<p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design; Hibbeler, Mechanics of Materials; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
 </details>
 <details>
 <summary><h3>F. Angka Poisson dan Hubungan Regangan Melintang terhadap Regangan Aksial: Mode Gagal yang Harus Dicegah</h3></summary>
@@ -685,7 +682,7 @@
 <h4>Contoh &amp; latihan</h4><p>Katalog aluminium 6061-T6 mencantumkan E=69 GPa dan ν=0,33. Pada σₐ=50 MPa, εₐ=0,000725; lebar 20 mm menyusut 0,33(0,000725)(20)=0,00479 mm. Jika batas perubahan 0,010 mm, estimasi memenuhi. Latihan: untuk lebar 15 mm dan tegangan sama, hitung kontraksi (kunci: 0,00359 mm).</p>
 <h4>Batas Cakupan</h4><p>Hasil merupakan estimasi elastis nominal, bukan sertifikasi komponen; ikuti lembar data, toleransi, dan faktor rancangan pabrikan.</p>
 <h4>Keterkaitan</h4><p>Pemilihan menggunakan konsep regangan Bab 9A dan pemeriksaan fungsi Bab 9E; sifat material lanjutan berada dalam Buku 05.</p>
-<p><strong>Sumber:</strong> Lembar data teknis pabrikan; Callister, Materials Science and Engineering; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
+<p><strong>Sumber:</strong> Lembar data teknis pabrikan; Callister, Materials Science and Engineering; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
 </details>
 </details>
 <details>
@@ -786,7 +783,7 @@
 <h4>Poin bahasan</h4><ul><li>Mengencangkan kedua ujung batang saat panas dapat mengunci panjang yang berbeda dari panjang bebas pada suhu acuan.</li><li>Menyamakan suhu udara dengan suhu seluruh komponen mengabaikan gradien temperatur selama pemanasan.</li><li>Menggunakan tegangan luluh suhu ruang tanpa memeriksa perubahan sifat bahan pada temperatur kerja berisiko menyesatkan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Kesalahan penerapan terjadi ketika model matematis digunakan dengan data atau kondisi batas yang tidak sesuai. Dalam bengkel, celah, gesekan, kelenturan rangka, dan urutan perakitan menentukan seberapa jauh pemuaian benar-benar tertahan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk penilaian awal, bedakan perubahan panjang termal bebas dari gerak yang diserap celah atau tumpuan. Sisa gerak yang tidak terakomodasi menjadi sumber deformasi mekanis; jangan memasukkan panjang total sebagai regangan tanpa memastikan kondisi pengekangan.</p>
-<h4>Contoh &amp; latihan</h4><p>Pipa baja sepanjang 3 m mengalami kenaikan 50°C dengan α=12×10⁻⁶/°C. Muai bebasnya 1,8 mm. Mengabaikan celah 1 mm akan melebihkan gerak yang tertahan sebesar 1 mm. Jika seluruh 0,8 mm sisa dipaksakan elastis pada panjang itu, estimasi tegangan sekitar 64 MPa. Latihan: bila celah 2 mm, apakah pemuaian bebas 1,8 mm tertahan (kunci: tidak, celah mencukupi dalam model ideal).</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa baja sepanjang 3 m mengalami kenaikan 50°C dengan α=12×10⁻⁶/°C. Muai bebasnya 1,8 mm. Mengabaikan celah 1 mm akan melebihkan gerak yang tertahan sebesar 1 mm. Jika seluruh 0,8 mm sisa dipaksakan elastis pada panjang itu, estimasi tegangan sekitar 53,3 MPa. Latihan: bila celah 2 mm, apakah pemuaian bebas 1,8 mm tertahan (kunci: tidak, celah mencukupi dalam model ideal).</p>
 <h4>Batas Cakupan</h4><p>Contoh mengabaikan gesekan, perubahan suhu tak seragam, dan kelenturan penyangga. Jangan menafsirkan estimasi sebagai persetujuan keselamatan kerja atau instruksi pembongkaran.</p>
 <h4>Keterkaitan</h4><p>Penilaian sifat bahan pada temperatur aktual memerlukan rujukan data material, sedangkan prosedur uji tarik dijelaskan dalam Buku 05.</p>
 <p><strong>Sumber:</strong> Callister, Materials Science and Engineering; Shigley, Mechanical Engineering Design.</p>
@@ -1069,7 +1066,7 @@
 <h4>Contoh &amp; latihan</h4><p>Batang baja berluas 80 mm² menerima 12 kN, sehingga σ=12.000/80=150 MPa. Baut berdiameter 8 mm menahan 6 kN dalam geser ganda: A=50,27 mm² per bidang dan τ=6.000/(2×50,27)=59,7 MPa. Poros pejal berdiameter 20 mm menerima 120 N·m: τmaks=120.000×10/(π×20⁴/32)=76,4 MPa. Latihan: hitung tegangan batang 10 kN dengan luas 100 mm² (kunci: 100 MPa).</p>
 <h4>Batas Cakupan</h4><p>Perhitungan nominal ini tidak memeriksa kelelahan, kontak lubang, kelonggaran, prategang baut, konsentrasi tegangan, ataupun kapasitas sambungan secara lengkap.</p>
 <h4>Keterkaitan</h4><p>Kesalahan bengkel kerap berawal dari menganggap tegangan nominal sebagai satu-satunya ukuran aman; pemeriksaan geometri dan lintasan beban tetap diperlukan.</p>
-<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Shigley, Mechanical Engineering Design; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
+<p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; Shigley, Mechanical Engineering Design; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
 </details>
 <details>
 <summary><h3>B. Studi Penutup: Batang Tarik, Baut Geser, dan Poros Puntir dalam Satu Rakitan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
@@ -1105,7 +1102,7 @@
 <h4>Contoh &amp; latihan</h4><p>Batang aluminium 6061-T6, A=150 mm², L=400 mm, menerima 9 kN. σ=60 MPa dan δ=FL/(AE)=9.000×400/(150×69.000)=0,348 mm. Latihan: jika luasnya 100 mm², berapa σ? (kunci: 90 MPa).</p>
 <h4>Batas Cakupan</h4><p>Persamaan tidak menangani plastisitas, distribusi kontak rumit, lentur gabungan, sambungan fleksibel, ataupun transformasi tegangan. Untuk kasus demikian diperlukan analisis lanjutan di luar cakupan bab.</p>
 <h4>Keterkaitan</h4><p>Persamaan ini menyediakan pemeriksaan awal komponen; kondisi batas dan lintasan gaya harus diperiksa sebelum hasilnya dipakai untuk keputusan desain.</p>
-<p><strong>Sumber:</strong> Gere & Goodno, Mechanics of Materials; Beer & Johnston, Mechanics of Materials; Buku 37 ,  Konstruksi dan Perancangan Mekanikal untuk transformasi tegangan.</p>
+<p><strong>Sumber:</strong> Gere & Goodno, Mechanics of Materials; Beer & Johnston, Mechanics of Materials; Buku 37: Konstruksi dan Perancangan Mekanikal untuk transformasi tegangan.</p>
 </details>
 <details>
 <summary><h3>E. Studi Penutup: Batang Tarik, Baut Geser, dan Poros Puntir dalam Satu Rakitan: Prosedur Hitung Langkah demi Langkah</h3></summary>
@@ -1129,7 +1126,7 @@
 <h4>Contoh &amp; latihan</h4><p>Untuk A36 dengan E=200 GPa dan ν=0,30, K=200/[3(1−0,60)]=166,7 GPa. Nilai ini konsisten dengan hubungan elastis isotropik. Latihan: hitung G untuk kuningan E=105 GPa, ν=0,34 (kunci: 39,2 GPa).</p>
 <h4>Batas Cakupan</h4><p>Grafik uji tarik tidak otomatis mewakili semua arah, temperatur, ketebalan, atau kondisi permukaan komponen. Prosedur uji tarik dirujuk, bukan diulang, di sini.</p>
 <h4>Keterkaitan</h4><p>Untuk definisi sifat mekanis, prosedur uji, keuletan, dan ketangguhan, gunakan Buku 05 sebagai acuan utama; grafik hanya dibaca sesuai spesifikasi sampel.</p>
-<p><strong>Sumber:</strong> ASTM E8/E8M; Callister, Materials Science and Engineering; Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
+<p><strong>Sumber:</strong> ASTM E8/E8M; Callister, Materials Science and Engineering; Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh.</p>
 </details>
 <details>
 <summary><h3>G. Studi Penutup: Batang Tarik, Baut Geser, dan Poros Puntir dalam Satu Rakitan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
@@ -1141,7 +1138,7 @@
 <h4>Contoh &amp; latihan</h4><p>Batang A36 bertegangan 100 MPa memberi n=250/100=2,50 terhadap luluh nominal. Ini belum menyatakan aman terhadap sambungan atau beban berulang. Latihan: jika tegangan 125 MPa, berapa n? (kunci: 2,00).</p>
 <h4>Batas Cakupan</h4><p>Faktor ini tidak menggantikan pemeriksaan geser baut, tumpu, kelelahan, tekuk, patah, atau ketentuan regulasi. Teori kegagalan dibahas di Buku 38.</p>
 <h4>Keterkaitan</h4><p>Rakitan diterima hanya setelah tiap mode relevan diperiksa dengan kriteria yang sesuai; tegangan terendah pada satu komponen tidak menjamin komponen lain aman.</p>
-<p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design; Hibbeler, Mechanics of Materials; Buku 38 ,  Konstruksi dan Perancangan Mekanikal.</p>
+<p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design; Hibbeler, Mechanics of Materials; Buku 38: Konstruksi dan Perancangan Mekanikal.</p>
 </details>
 </details>
 <details>
@@ -1190,7 +1187,7 @@
 <h4>Poin bahasan</h4><ul><li>Tetapkan kriteria terlebih dahulu, misalnya tegangan kerja tidak melampaui tegangan luluh dibagi faktor keamanan yang disyaratkan.</li><li>Gunakan kekuatan luluh yang relevan bagi material dan kondisinya; jangan menganggap nilai ultimit sebagai batas elastis.</li><li>Sesudah lolos pemeriksaan tegangan, hitung regangan dan bandingkan dengan batas deformasi fungsi komponen bila tersedia.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Faktor keamanan terhadap luluh n didefinisikan sebagai sy dibagi tegangan kerja untuk kasus tarik sederhana. Nilainya bukan jaminan keselamatan untuk semua mode pembebanan.</p>
 <h4>Rumus &amp; prosedur</h4><p>n = sy/σ kerja; ekuivalen dengan σ kerja ≤ sy/n target. Untuk baja A36 pada data yang ditetapkan, sy = 250 MPa.</p>
-<h4>Contoh &amp; latihan</h4><p></p>
+<h4>Contoh &amp; latihan</h4><p>Baja A36 (Sy = 250 MPa, E = 200 GPa) menerima σ = 125 MPa, sehingga n = 250/125 = 2,00 dan ε = 125/200.000 = 0,000625 (625 με). Latihan: Al 6061-T6 (Sy = 276 MPa, E = 69 GPa) pada σ = 138 MPa; hitung n dan ε (kunci: n = 2,00; ε = 2.000 με).</p>
 <h4>Batas Cakupan</h4><p>Kriteria ini hanya pemeriksaan tarik aksial elastis. Nilai faktor yang diperlukan bergantung pada standar, ketidakpastian, konsekuensi kegagalan, dan kondisi operasi.</p>
 <h4>Keterkaitan</h4><p>Perhitungan tidak menggantikan rancangan komponen atau evaluasi teori kegagalan. Pembahasan lanjutan tentang teori kegagalan berada di Buku 38.</p>
 <p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design; Beer dan Johnston, Mechanics of Materials.</p>
@@ -1342,7 +1339,7 @@
 <h4>Poin bahasan</h4><ul><li>Hubungan Hooke satu dimensi mengaitkan tegangan normal dan regangan dalam daerah elastis linear.</li><li>Modulus harus berasal dari bahan dan kondisi yang cocok dengan komponen.</li><li>Regangan aksial sederhana mengasumsikan deformasi seragam pada panjang ukur.</li><li>Respons setelah retak atau patah tidak dijelaskan oleh persamaan linear tersebut.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Persamaan kerja adalah model hitung terbatas yang dipakai ketika asumsi material dan pembebanan mendekati kondisi aktual. Untuk tegangan aksial seragam, model mengabaikan variasi lokal di sekitar takik atau sambungan.</p>
 <h4>Rumus &amp; prosedur</h4><p>σ = Eε; δ = PL/(AE) untuk batang prismatik, homogen, elastis linear, dengan P dan A seragam serta deformasi kecil.</p>
-<h4>Contoh &amp; latihan</h4><p>Batang uji sepanjang 200 mm, berluas 400 mm², menerima 16 kN. Dengan E hasil uji 80 GPa, δ = PL/(AE) = 16.000×200/(400×80.000) = 1,00 mm. Latihan: untuk L = 100 mm, P = 8 kN, A = 200 mm², E = 80 GPa, cari δ (kunci: 0,50 mm).</p>
+<h4>Contoh &amp; latihan</h4><p>Batang uji sepanjang 200 mm, berluas 400 mm², menerima 16 kN. Dengan E hasil uji 80 GPa, δ = PL/(AE) = 16.000×200/(400×80.000) = 0,10 mm. Latihan: untuk L = 100 mm, P = 8 kN, A = 200 mm², E = 80 GPa, cari δ (kunci: 0,05 mm).</p>
 <h4>Batas Cakupan</h4><p>Jangan meneruskan prediksi linear melewati retak, luluh lokal, atau patah. Rumus tidak mencakup susut beton, rangkak, maupun efek suhu.</p>
 <h4>Keterkaitan</h4><p>Penjelasan sifat elastis dan prosedur mendapatkan data bahan dirujuk ke Buku 05, bukan diulang sebagai prosedur uji di sini.</p>
 <p><strong>Sumber:</strong> Beer dan Johnston, Mechanics of Materials; Gere dan Goodno, Mechanics of Materials; Buku 05.</p>
@@ -1382,9 +1379,9 @@
 <h4>Poin bahasan</h4><ul><li>Tegangan nominal aksial ditulis σnom = P/A; konsentrasinya dapat dinyatakan dengan Kt = σmaks,el/σnom.</li><li>Gunakan σy untuk kekuatan luluh, E untuk modulus Young, dan ε untuk regangan normal; satuan SI masing-masing Pa, Pa, dan tanpa dimensi.</li><li>Huruf Kt adalah faktor konsentrasi elastis, bukan faktor keamanan atau ukuran langsung luas zona luluh.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Luluh setempat ialah kondisi ketika tegangan pada sebagian kecil wilayah mencapai kriteria luluh material, sementara wilayah lain belum tentu mengalami deformasi plastis. Model elastis linear tetap berguna untuk memperkirakan lokasi pemicu, tetapi tidak lagi memprediksi tegangan puncak lokal secara andal setelah redistribusi plastis berlangsung.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk batang tarik seragam, σnom = P/A dan εnom = δ/L. Prediksi elastis lokal awal ialah σmaks,el = Ktσnom; indikator awal luluh setempat terjadi bila Ktσnom ≥ σy. Semua tegangan harus memakai satuan konsisten.</p>
-<h4>Contoh &amp; latihan</h4><p>Batang baja A36 berdiameter 20 mm menerima P = 50 kN. A = π(0,020 m)²/4 = 3,142 × 10⁻⁴ m², sehingga σnom = 50.000/A = 159,2 MPa. Bila Kt = 1,8, perkiraan elastis puncak 286,6 MPa, melampaui σy = 250 MPa; ini menandai pemicu potensial, bukan tegangan pascaluluh terverifikasi. Latihan: Jika σnom = 120 MPa dan Kt = 2,2, berapa σmaks,el? (kunci: 264 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Batang baja A36 berdiameter 20 mm menerima P = 50 kN. A = π(0,020 m)²/4 = 3,142 × 10⁻⁴ m², sehingga σnom = 50.000/A = 159,2 MPa. Bila Kt = 1,8, perkiraan elastis puncak 286,6 MPa, melampaui σy = 250 MPa; ini menandai pemicu potensial, bukan tegangan pascaluluh terverifikasi. Latihan: Jika σnom = 120 MPa dan Kt = 2,2, berapa σmaks,el? (kunci: 253,3 MPa).</p>
 <h4>Batas Cakupan</h4><p>Kt berasal dari geometri dan kondisi pembebanan yang cocok; cacat, kontak, tegangan sisa, atau plastisitas dapat mengubah distribusi. Jangan menafsirkan nilai elastis puncak sebagai tegangan nyata setelah luluh.</p>
-<h4>Keterkaitan</h4><p>Pembaca yang memerlukan definisi umum keuletan, kekuatan luluh, serta hasil uji tarik dirujuk ke Buku 05 ,  Sifat Mekanis Material: Kuat, Liat, dan Tangguh (Material dan Metalurgi).</p>
+<h4>Keterkaitan</h4><p>Pembaca yang memerlukan definisi umum keuletan, kekuatan luluh, serta hasil uji tarik dirujuk ke Buku 05: Sifat Mekanis Material: Kuat, Liat, dan Tangguh (Material dan Metalurgi).</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials; ASTM E8/E8M untuk konteks pengujian tarik. Angka baja A36: E = 200 GPa, ν = 0,30, σy = 250 MPa, σu = 400 MPa.</p>
 </details>
 <details>
