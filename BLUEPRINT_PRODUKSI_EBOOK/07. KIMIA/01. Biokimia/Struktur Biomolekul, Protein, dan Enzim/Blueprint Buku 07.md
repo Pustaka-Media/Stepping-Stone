@@ -2111,7 +2111,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memperkenalkan rumus baru; seluruh persamaan berasal dari Bab 1–18.</p>
   <h4>Keterkaitan</h4>
-  <p>Berfungsi sebagai lembar rujukan cepat terpadu bagi seluruh pembaca Buku 07.</p>
+  <p>Berfungsi sebagai lembar rujukan cepat terpadu bagi seluruh pembaca Buku 07. Sumber: Lehninger Principles of Biochemistry ed. 8 (Bab 3–6), Berg et al. ed. 9, dan Pace et al. (1995).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur satuan kcal/mol dan kJ/mol (1 kcal = 4,184 kJ) dalam perhitungan ΔG_D dan stabilitas hidrofobik.</p>
   </details>
