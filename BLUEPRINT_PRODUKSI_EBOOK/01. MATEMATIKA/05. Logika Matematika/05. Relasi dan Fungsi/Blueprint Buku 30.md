@@ -1207,7 +1207,7 @@
 <ul>
 <li><strong>Contoh:</strong> Untuk $f(x)=3x-23$, tetapkan $y=3x-23$. Maka $x=(y+23)/3$ dan diperoleh $f^{-1}(x)=(x+23)/3$. Pemeriksaan nilai: $f^{-1}(7)=10$, lalu $f(10)=30-23=7$.</li>
 <li><strong>Latihan 1:</strong> Tentukan invers $g(x)=4x+33$, dengan domain dan kodomain $\mathbb{R}$. <strong>Kunci:</strong> $y=4x+33$ memberi $x=(y-33)/4$, sehingga $g^{-1}(x)=(x-33)/4$; domain dan kodomain invers adalah $\mathbb{R}$.</li>
-<li><strong>Latihan 2:</strong> Tentukan invers $h(x)=-2x+42$. <strong>Kunci:</strong> Dari $y=-2x+42$ diperoleh $x=(42-y)/2$, sehingga $h^{-1}(x)=(42-x)/2=21-x$.</li>
+<li><strong>Latihan 2:</strong> Tentukan invers $h(x)=-2x+42$. <strong>Kunci:</strong> Dari $y=-2x+42$ diperoleh $x=(42-y)/2$, sehingga $h^{-1}(x)=(42-x)/2=21-\frac{x}{2}$.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Fokus: komposisi/invers (Buku 30); dasar (29), relasi (26–28).</p>
@@ -1843,7 +1843,7 @@
 <p>Untuk menyimpulkan rumus, mulai dari $y=f(g(x))$. Terapkan $f^{-1}$ pada kedua sisi sehingga $f^{-1}(y)=g(x)$, lalu terapkan $g^{-1}$ sehingga $x=g^{-1}(f^{-1}(y))$; hasil ini menunjukkan $(f\circ g)^{-1}(y)=g^{-1}(f^{-1}(y))$.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li><strong>Contoh:</strong> Ambil $f(x)=5x+2$ dan $g(x)=x/4$ pada $\mathbb{R}$. Keduanya bijektif, dengan $f^{-1}(y)=(y-2)/5$ dan $g^{-1}(u)=4u$. Komposisinya $(f\circ g)(x)=5(x/4)+2=5x/4+2$, sehingga inversnya $g^{-1}(f^{-1}(y))=4((y-2)/5)=(4y-8)/5$. Untuk $x=49$, hasil komposisi ialah $269/4$ dan inversnya mengembalikan $49$.</li>
+<li><strong>Contoh:</strong> Ambil $f(x)=5x+2$ dan $g(x)=x/4$ pada $\mathbb{R}$. Keduanya bijektif, dengan $f^{-1}(y)=(y-2)/5$ dan $g^{-1}(u)=4u$. Komposisinya $(f\circ g)(x)=5(x/4)+2=5x/4+2$, sehingga inversnya $g^{-1}(f^{-1}(y))=4((y-2)/5)=(4y-8)/5$. Untuk $x=49$, hasil komposisi ialah $253/4$ dan inversnya mengembalikan $49$.</li>
 <li><strong>Latihan 1:</strong> Untuk $f(x)=2x-1$ dan $g(x)=3x+4$ pada $\mathbb{R}$, tentukan invers $f\circ g$. <strong>Kunci:</strong> $f(g(x))=6x+7$, jadi inversnya $(y-7)/6$. Rumus berurutan memberi $g^{-1}(f^{-1}(y))=((y+1)/2-4)/3=(y-7)/6$.</li>
 <li><strong>Latihan 2:</strong> Untuk $f(x)=x+6$ dan $g(x)=4x-3$ pada $\mathbb{R}$, tentukan invers $f\circ g$. <strong>Kunci:</strong> $f(g(x))=4x+3$, sehingga inversnya $(y-3)/4$. Dengan urutan terbalik, $g^{-1}(f^{-1}(y))=((y-6)+3)/4=(y-3)/4$.</li>
 </ul>
@@ -2667,7 +2667,7 @@
 </details>
 
 <details><summary><h2>Bab 18: Kajian kasus konversi suhu dan mata uang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji cara menyusun, menguji, dan menuliskan komposisi fungsi pada konversi suhu dan mata uang dengan memperhatikan satuan serta domainnya.</p>
+<p><strong>Catatan:</strong> Kajian utama bab ini berfokus pada konversi mata uang berantai (USD ke EUR ke IDR) dengan konversi suhu sebagai pembanding ketidakcocokan satuan dan domain pada komposisi.</p>
 <details><summary><h3>A. Menyusun dua fungsi</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
